@@ -51,6 +51,28 @@ async function save(change) {
   events?.postMessage('change')
 }
 
+async function openHostedCourse(accessKey) {
+  const response = await fetch(new URL('n1-locked.json', location.href))
+  if (!response.ok) throw new Error('Chưa tải được giáo trình. Hãy thử lại.')
+  const envelope = await response.json()
+  const pack = validatePack(await unlockCourse(envelope, accessKey))
+  await save(next => { next.packs[pack.datasetId] = pack })
+  level = pack.level
+}
+
+async function openHostedLink() {
+  const prefix = '#n1='
+  if (!lockedCourse || !location.hash.startsWith(prefix)) return
+  const key = location.hash.slice(prefix.length)
+  history.replaceState(history.state, '', '#today')
+  try {
+    await openHostedCourse(key)
+  } catch (error) {
+    history.replaceState(history.state, '', '#unlock')
+    return error.message
+  }
+}
+
 function showDialog(html) {
   document.querySelector('#item-dialog')?.remove()
   root.insertAdjacentHTML('beforeend', html)
@@ -202,12 +224,7 @@ root.addEventListener('submit', event => {
     const values = new FormData(form)
     let notice
     if (type === 'unlock' && lockedCourse) {
-      const response = await fetch(new URL('n1-locked.json', location.href))
-      if (!response.ok) throw new Error('Chưa tải được giáo trình. Hãy thử lại.')
-      const envelope = await response.json()
-      const pack = validatePack(await unlockCourse(envelope, values.get('access')))
-      await save(next => { next.packs[pack.datasetId] = pack })
-      level = pack.level
+      await openHostedCourse(values.get('access'))
       location.hash = '#today'
       return
     } else if (type === 'search') {
@@ -297,11 +314,13 @@ root.addEventListener('change', event => {
   })
 })
 
-window.addEventListener('hashchange', () => {
+window.addEventListener('hashchange', async () => {
   if (!data) return
+  const notice = await openHostedLink()
   ui = {}
   render()
   scrollTo(0, 0)
+  if (notice) toast(notice)
 })
 events?.addEventListener('message', async () => {
   if (!busy && data) {
@@ -312,6 +331,7 @@ events?.addEventListener('message', async () => {
 
 async function initialize() {
   data = await load()
+  const notice = await openHostedLink()
   const mode = import.meta.env.MODE
   if ((mode === 'portable' || mode === 'private') && !Object.keys(data.packs).length) {
     try {
@@ -332,6 +352,7 @@ async function initialize() {
     }
   }
   render()
+  if (notice) toast(notice)
 }
 initialize().catch(error => {
   console.error(error)

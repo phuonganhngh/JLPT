@@ -30,6 +30,8 @@ Chạy `npm run export:portable` để tạo `private/Kotoba-N1.html` với giá
 
 Quy trình [GitHub Actions](.github/workflows/pages.yml) kiểm thử, build và đăng `dist` khi `main` được cập nhật. Kiểm tra **Settings → Pages → Source** của repo dùng **GitHub Actions**. Bản trên Pages tải `public/n1-locked.json` và giải mã N1 trên trình duyệt khi người học nhập mã truy cập. Mã truy cập được cấp riêng. Trình duyệt lưu giáo trình và tiến độ sau khi mở khóa.
 
+Liên kết riêng có thể mở giáo trình trực tiếp bằng mã trong phần sau dấu `#` của URL. Trình duyệt xóa phần này khỏi thanh địa chỉ trước khi tải giáo trình. Hãy giữ liên kết riêng như giữ mã truy cập.
+
 Để tạo gói mã hóa, chạy `node scripts/encrypt-course.mjs`. Script ghi khóa vào `private/n1-access-key.txt` và dữ liệu mã hóa vào `private/n1-locked.json`. Chỉ chép dữ liệu mã hóa sang `public/`. Giữ `private/`, bảng tính, PDF nguồn và bản sao lưu cá nhân ngoài repo và artifact công khai.
 
 ## Phạm vi hiện tại
