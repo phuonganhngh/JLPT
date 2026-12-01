@@ -6,6 +6,8 @@ import { analyse } from './reading.js'
 import { escape } from './markup.js'
 import { growth } from './kitsune.js'
 import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
+import { vocabularyJourney } from './journey-view.js'
+import { usage } from './journeys.js'
 
 const icons = {
   focus: '<circle cx="12" cy="12" r="3"/><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',
@@ -148,9 +150,7 @@ export function learn(ctx) {
   const stage = ctx.ui.stage ?? Math.min(saved, 4)
   let contents
   if (stage === 0) {
-    contents = `<p>Quan sát cụm từ theo thứ tự nguyên nhân và quyết định trong một tình huống kinh doanh.</p>
-    ${ctx.data.game.focus ? '' : illustration('topic-0', { style: 'learning-art' })}<div class="word-map">${['収益の減少', '経費の見直し', '経費の削減'].map((term, index) => `${index ? icon('arrow') : ''}<div>${jp(term)}</div>`).join('')}</div>
-    <div class="word-grid">${words.slice(0, 3).map(wordCard).join('')}</div>`
+    contents = vocabularyJourney(ctx)
   } else if (stage === 1 || stage === 2) {
     const targets = stage === 1 ? words : grammar
     contents = `<p>${stage === 1 ? 'Mở từng mục để xem cách đọc Hán Việt, nghĩa Việt và nghĩa Anh đã biên tập.' : 'Xem một mẫu nêu căn cứ và một mẫu diễn đạt quyết định do hoàn cảnh bắt buộc.'}</p>
@@ -165,7 +165,7 @@ export function learn(ctx) {
   }
   return heading(unit.title, unit.description) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>Các chặng</h2>
     ${unit.stages.map((title, index) => `<button type="button" data-action="stage" data-value="${index}" class="${stage === index ? 'selected' : ''}"><span>${saved > index ? icon('check') : index + 1}</span>${title}</button>`).join('')}</aside>
-    <section class="panel content-panel"><div class="chapter-label">CHẶNG ${stage + 1} / 5</div><h2>${unit.stages[stage]}</h2>${contents}
+    <section class="panel content-panel"><div class="chapter-label">CHẶNG ${stage + 1} / 5</div>${stage ? `<h2>${unit.stages[stage]}</h2>` : ''}${contents}
     <div class="actions">${stage ? action('stage', 'Quay lại', 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? 'Hoàn thành bài học' : `Tiếp tục ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
 }
 
@@ -193,10 +193,10 @@ export function detail(ctx, item) {
   const grammar = item.kind === 'grammar'
   const group = grammar ? (unit.patterns.includes(item.jp) ? unitItems(ctx.items).words : []) : relatedWords(item, ctx.items)
   const connection = grammar && item.jp.match(/^(N|V|A) /)?.[1]
-  const collocations = { '収益': '収益が減少する', '経費': '経費を削減する', '削減': '経費の削減' }
+  const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? 'Từ vựng' : 'Ngữ pháp', 'green')}<form method="dialog"><button class="icon-button" aria-label="Đóng">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label('Kana', item.kana) : ''}${item.han ? label('Hán Việt', item.han) : ''}
-  ${label('Tiếng Việt', item.vi)}${label('Tiếng Anh', item.en || 'Chưa có bản dịch kiểm chứng')}${connection ? label('Dạng kết nối', { N: 'Danh từ', V: 'Động từ', A: 'Tính từ' }[connection]) : ''}${item.note ? label('Giải thích', item.note) : ''}${Object.hasOwn(collocations, item.jp) ? label('Cụm từ trong bài học', collocations[item.jp]) : ''}
+  ${label('Tiếng Việt', item.vi)}${label('Tiếng Anh', item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng')}${connection ? label('Dạng kết nối', { N: 'Danh từ', V: 'Động từ', A: 'Tính từ' }[connection]) : ''}${item.note ? label('Giải thích', item.note) : ''}${wordUsage ? label('Cụm từ trong bài học', wordUsage.collocations.join(' · ')) : ''}
   <div class="tags">${item.domains.map(name => pill(name)).join('')}</div>
   <div class="review-status">${Object.entries(dimensions).map(([dimension, title]) => label(title, statusFor(state, item.id, dimension))).join('')}</div>
   ${item.examples?.length ? `<h3>Ví dụ từ nguồn</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span>${escape(example.vi)}</span></p>`).join('')}` : ''}

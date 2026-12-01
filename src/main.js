@@ -1,5 +1,6 @@
 import './style.css'
 import './kitsune.css'
+import './journey.css'
 import { load, update } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
 import { catalogs, domainMap, unit, unitItems, unitPractice } from './curriculum.js'
@@ -312,6 +313,12 @@ root.addEventListener('input', event => {
 root.addEventListener('change', event => {
   const field = event.target
   void handle(async () => {
+    if (field.id === 'journey-type') {
+      ui.journey = field.value
+      render()
+      root.querySelector('#journey-type')?.focus()
+      return
+    }
     if (field.id === 'fox-season' || field.id === 'fox-pose') {
       await changeCompanion({ [field.id === 'fox-season' ? 'season' : 'pose']: field.value })
       return

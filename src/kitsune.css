@@ -125,10 +125,6 @@
 .topic-item { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 7px 5px; text-align: center; font-size: 11px; font-weight: 650; color: var(--text); }
 .topic-item[aria-pressed="true"] { border-color: #a9b9a0; background: #e9efdf; }
 .topic-item img { width: min(58px,100%); }
-.learning-art { float: right; margin: -5px 0 0 8px; width: min(22%, 104px); }
-.word-map > div { background: #f3e6e0; border: 1px solid #e6d4ca; color: #634d42; }
-.word-map > div:nth-of-type(2n) { background: #e9eadb; border-color: #dce4d0; }
-.word-map > div:nth-of-type(3n) { background: #ebe5f4; border-color: #e1d7ee; }
 .route-reading .reading-layout .panel { background: #fff9f2; }
 .route-reading .article-text { padding: 15px 18px; background: #fffcf5; border: 1px solid var(--border); border-radius: 12px; }
 .review-cheer { display: flex; align-items: center; justify-content: center; gap: 8px; color: #6a5044; font-size: 13px; }
