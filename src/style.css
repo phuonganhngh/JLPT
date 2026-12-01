@@ -138,7 +138,6 @@ dialog::backdrop { background: #14251d80; }
 .dialog-top { display: flex; justify-content: space-between; align-items: center; }
 .dialog-body h2 { font-size: 27px; padding-top: 12px; white-space: pre-line; }
 .dialog-body h3 { margin: 17px 0 8px; }
-.dialog-body details { padding: 12px 0; font-size: 13px; color: var(--muted); }
 .icon-button { border: none; background: #edf2ed; color: var(--text); border-radius: 8px; height: 35px; width: 35px; font-size: 23px; }
 .detail-line { display: grid; grid-template-columns: minmax(90px, 115px) 1fr; gap: 12px; border-bottom: 1px solid var(--border); padding: 8px 0; font-size: 14px; }
 .detail-line > span:first-child { color: var(--muted); }

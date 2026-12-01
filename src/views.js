@@ -201,7 +201,6 @@ export function detail(ctx, item) {
   <div class="review-status">${Object.entries(dimensions).map(([dimension, title]) => label(title, statusFor(state, item.id, dimension))).join('')}</div>
   ${item.examples?.length ? `<h3>Ví dụ từ nguồn</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span>${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${group.length ? `<h3>${grammar ? 'Từ vựng cùng bài học' : 'Mục liên quan theo chữ hoặc chủ đề'}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
-  <details><summary>Nguồn dữ liệu</summary><ul>${item.sources.map(source => `<li>${escape(source.location)}${source.review ? ' · Ví dụ chờ rà soát' : ''}</li>`).join('')}</ul></details>
   ${state.cards[cardKey(item.id, 'recognition')] ? link('review', 'Mở ôn tập') : action('enroll', `Thêm vào lịch ôn ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`
 }
