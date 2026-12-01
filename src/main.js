@@ -1,0 +1,321 @@
+import './style.css'
+import { load, update } from './storage.js'
+import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
+import { catalogs, unit, unitItems, unitPractice } from './curriculum.js'
+import { analyse, extractFile } from './reading.js'
+import * as views from './views.js'
+
+const root = document.querySelector('#app')
+const routes = {
+  today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
+  progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
+}
+let data
+let level = 'N1'
+let ui = {}
+let toastTimer
+let busy = false
+const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
+
+function route() {
+  const name = location.hash.slice(1)
+  return Object.hasOwn(routes, name) ? name : 'today'
+}
+
+function context() {
+  const items = catalogs(data, level)
+  const byId = new Map(items.map(item => [item.id, item]))
+  return { data, level, ui, items, byId, ids: new Set(byId.keys()), route: route() }
+}
+
+function render() {
+  const ctx = context()
+  root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+}
+
+function toast(message) {
+  const node = document.querySelector('#toast')
+  if (!node) return
+  node.textContent = message
+  node.hidden = false
+  clearTimeout(toastTimer)
+  toastTimer = setTimeout(() => { node.hidden = true }, 3400)
+}
+
+async function save(change) {
+  data = await update(change)
+  events?.postMessage('change')
+}
+
+function showDialog(html) {
+  document.querySelector('#item-dialog')?.remove()
+  root.insertAdjacentHTML('beforeend', html)
+  const dialog = document.querySelector('#item-dialog')
+  dialog.addEventListener('close', () => dialog.remove(), { once: true })
+  dialog.showModal()
+}
+
+function itemDialog(ctx, id) {
+  const item = ctx.byId.get(id)
+  if (item) showDialog(views.detail(ctx, item))
+}
+
+function download(name, value) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(value)], { type: 'application/json' }))
+  const button = document.createElement('a')
+  button.href = url
+  button.download = name
+  button.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
+async function dispatch(button) {
+  const { action, value, id, ids, reps } = button.dataset
+  const ctx = context()
+  let notice
+  switch (action) {
+    case 'level':
+      if (!levels.includes(value)) return
+      level = value
+      ui = {}
+      break
+    case 'item':
+      itemDialog(ctx, id)
+      return
+    case 'match': {
+      const selected = ids.split(',')
+      if (selected.length === 1) itemDialog(ctx, selected[0])
+      else showDialog(views.choiceDialog(ctx, selected))
+      return
+    }
+    case 'page':
+      ui.page = Number(value)
+      break
+    case 'enroll':
+      if (!ctx.ids.has(id)) return
+      await save(next => enroll(next, id))
+      notice = 'Đã thêm hai thẻ vào lịch ôn.'
+      break
+    case 'enroll-stage': {
+      const contents = unitItems(ctx.items)
+      const targets = value === '1' ? contents.words : contents.grammar
+      await save(next => targets.forEach(item => enroll(next, item.id)))
+      notice = 'Đã cập nhật lịch ôn.'
+      break
+    }
+    case 'stage':
+      ui.stage = Number(value)
+      break
+    case 'advance':
+      ui.stage = Math.min(Number(value) + 1, 4)
+      await save(next => { next.units[unit.id] = Math.max(next.units[unit.id] ?? 0, Number(value) + 1) })
+      if (value === '4') notice = 'Đã hoàn thành bài học.'
+      break
+    case 'reveal':
+      ui.revealed = id
+      break
+    case 'rate': {
+      let accepted = false
+      await save(next => { accepted = grade(next, id, value, Number(reps)) })
+      delete ui.revealed
+      if (!accepted) notice = 'Thẻ đã được cập nhật. Hãy chọn lại từ lịch ôn.'
+      break
+    }
+    case 'practice-mode':
+      ui.practiceMode = value
+      break
+    case 'reset-practice':
+      delete ui.choice
+      break
+    case 'show-answer':
+      if (!ui.sentence?.trim()) {
+        toast('Hãy thử viết câu trước khi xem mẫu.')
+        document.querySelector('#sentence')?.focus()
+        return
+      }
+      ui.answer = true
+      break
+    case 'drill': {
+      ui.choice = value
+      const target = ctx.items.find(item => item.jp === 'N を踏まえて')
+      if (!target) return
+      await save(next => practice(next, [target.id], 'drill', { correct: value === '0' }, 'multiple-choice'))
+      break
+    }
+    case 'assess': {
+      if (ui.assessed) return
+      const targets = ctx.items.filter(item => unitPractice.targets.includes(item.jp)).map(item => item.id)
+      await save(next => practice(next, targets, 'sentence', {
+        vocabulary: document.querySelector('#assess-vocab').checked,
+        grammar: document.querySelector('#assess-grammar').checked,
+      }, ui.difficulty || '1'))
+      ui.assessed = true
+      notice = 'Đã lưu tự đánh giá.'
+      break
+    }
+    case 'article':
+      ui.article = id
+      break
+    case 'dismiss':
+      await save(next => { next.dismissed[id] = true })
+      break
+    case 'backup':
+      download(`kotoba-backup-${new Date().toISOString().slice(0,10)}.json`, {
+        format: 'kotoba-backup', version: 1, created: new Date().toISOString(), data: await load(),
+      })
+      return
+    default:
+      return
+  }
+  render()
+  if (notice) toast(notice)
+}
+
+async function handle(operation) {
+  if (busy || !data) return
+  busy = true
+  try {
+    await operation()
+  } catch (error) {
+    console.error(error)
+    toast(error instanceof Error ? error.message : 'Thao tác chưa hoàn tất.')
+  } finally {
+    busy = false
+  }
+}
+
+root.addEventListener('click', event => {
+  const button = event.target.closest('[data-action]')
+  if (button) void handle(() => dispatch(button))
+})
+
+root.addEventListener('submit', event => {
+  const form = event.target
+  const type = form.dataset.form
+  if (!type) return
+  event.preventDefault()
+  void handle(async () => {
+    const values = new FormData(form)
+    let notice
+    if (type === 'search') {
+      Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
+    } else if (type === 'article') {
+      const text = values.get('text').trim()
+      if (!text) throw new Error('Hãy nhập văn bản tiếng Nhật.')
+      if (text.length > 250000) throw new Error('Bài đọc cần ít hơn 250.000 ký tự.')
+      const article = { id: crypto.randomUUID(), at: new Date().toISOString(), title: values.get('title').trim() || 'Bài đọc', source: values.get('source').trim(), text }
+      const result = analyse(text, context().items)
+      const matches = [...result.vocabularyMatches, ...result.grammarMatches]
+      await save(next => saveArticle(next, article, matches.filter(match => match.ids.length === 1).flatMap(match => match.ids)))
+      Object.assign(ui, { article: article.id, readTitle: '', readSource: '', readText: '' })
+      notice = 'Đã phân tích và lưu bài đọc.'
+    } else if (type === 'example') {
+      const article = data.articles.find(value => value.id === ui.article)
+      const sentences = article.text.split(/(?<=[。！？])|\n/u).map(value => value.trim()).filter(Boolean)
+      const quote = sentences[Number(values.get('sentence'))]
+      if (!quote) return
+      const result = analyse(quote, context().items)
+      const matches = [...result.vocabularyMatches, ...result.grammarMatches]
+      await save(next => {
+        if (next.examples.some(example => example.articleId === article.id && example.quote === quote)) return
+        next.examples.push({
+          id: crypto.randomUUID(), articleId: article.id, title: article.title, source: article.source, quote,
+          start: article.text.indexOf(quote), ids: [...new Set(matches.filter(match => match.ids.length === 1).flatMap(match => match.ids))],
+        })
+      })
+      notice = 'Đã lưu ví dụ.'
+    }
+    render()
+    if (notice) toast(notice)
+  })
+})
+
+root.addEventListener('input', event => {
+  if (event.target.id === 'sentence') ui.sentence = event.target.value
+  if (event.target.form?.dataset.form === 'article') {
+    const mapping = { text: 'readText', title: 'readTitle', source: 'readSource' }
+    if (mapping[event.target.name]) ui[mapping[event.target.name]] = event.target.value
+  }
+})
+
+root.addEventListener('change', event => {
+  const field = event.target
+  void handle(async () => {
+    if (field.id === 'difficulty') {
+      Object.assign(ui, { difficulty: field.value, answer: false, assessed: false })
+      render()
+    }
+    if (field.id === 'read-filter') {
+      ui.readFilter = field.value
+      render()
+    }
+    const file = field.files?.[0]
+    if (!file) return
+    if (field.id === 'article-file') {
+      const text = (await extractFile(file)).trim()
+      if (!text) throw new Error('Tệp không có lớp chữ đọc được. Với bản scan, hãy trích chữ rồi nhập lại.')
+      if (text.length > 250000) throw new Error('Tệp có quá nhiều văn bản. Hãy nhập một phần dưới 250.000 ký tự.')
+      ui.readText = text
+      ui.readTitle ||= file.name.replace(/\.[^.]+$/, '')
+      render()
+      toast('Đã trích xuất văn bản. Hãy xem lại trước khi lưu.')
+      return
+    }
+    if (file.size > 25 * 1024 * 1024) throw new Error('Tệp dữ liệu vượt quá 25 MB.')
+    const payload = JSON.parse(await file.text())
+    if (field.id === 'pack-file') {
+      const pack = validatePack(payload)
+      await save(next => { next.packs[pack.datasetId] = pack })
+      level = pack.level
+      ui = {}
+      render()
+      toast(`Đã nhập ${pack.items.length} mục.`)
+    } else if (field.id === 'backup-file') {
+      const recovered = validateBackup(payload)
+      if (!window.confirm('Thay thế dữ liệu hiện tại bằng bản sao lưu này?')) {
+        field.value = ''
+        return
+      }
+      await save(() => recovered)
+      ui = {}
+      render()
+      toast('Đã khôi phục bản sao lưu.')
+    }
+  })
+})
+
+window.addEventListener('hashchange', () => {
+  if (!data) return
+  ui = {}
+  render()
+  scrollTo(0, 0)
+})
+events?.addEventListener('message', async () => {
+  if (!busy && data) {
+    data = await load()
+    render()
+  }
+})
+
+async function initialize() {
+  data = await load()
+  if (import.meta.env.MODE === 'private' && !Object.keys(data.packs).length) {
+    try {
+      const response = await fetch('./n1.json')
+      if (!response.ok) throw new Error('Không tìm thấy gói N1.')
+      const pack = validatePack(await response.json())
+      await save(next => { next.packs[pack.datasetId] = pack })
+    } catch (error) {
+      render()
+      toast(error.message)
+      return
+    }
+  }
+  render()
+}
+initialize().catch(error => {
+  console.error(error)
+  data = emptyState()
+  render()
+  toast('Không truy cập được bộ nhớ trên trình duyệt. Hãy kiểm tra cài đặt lưu trữ.')
+})
