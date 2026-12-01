@@ -64,3 +64,25 @@ test('evolution requires reviewed days and verified, stable retention even if XP
   data.cards['item-1:recognition'].state = State.Relearning
   assert.equal(growth(reconcileGame(data, result, date), date).retained, 3)
 })
+
+test('a new lesson only unlocks its completion reward from its own drill and writing', async () => {
+  const { lessonUnits } = await import('../src/curriculum.js')
+  const lesson = lessonUnits.find(value => value.id === 'marketing-response')
+  const data = learning()
+  const words = [lesson.drill.target, ...lesson.practice.targets]
+  data.packs.marketing = { items: words.map((jp, index) => ({ jp, id: 'mkt-' + index, kind: 'vocabulary' })) }
+  data.units[lesson.id] = 5
+  data.events.push({
+    type: 'practice', mode: 'drill', ids: ['mkt-0'], result: { lessonId: lesson.id, correct: true }, at,
+  })
+  const sentence = { type: 'practice', mode: 'sentence', ids: words.slice(1).map((_, index) => 'mkt-' + (index + 1)),
+    result: { lessonId: 'business-response', grammar: true, vocabulary: true, submittedJapanese: true }, at }
+  data.events.push(sentence)
+  const unrelated = reconcileGame(data, null, date)
+  assert.equal(unrelated.credit['unit:' + lesson.id], undefined)
+  sentence.result.lessonId = lesson.id
+  const completed = reconcileGame(data, unrelated, date)
+  assert.equal(completed.credit['unit:' + lesson.id].xp, 30)
+  assert.equal(completed.credit['unit:business-response'], undefined)
+  assert.equal(growth(reconcileGame(data, completed, date), date).xp, growth(completed, date).xp)
+})

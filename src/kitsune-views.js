@@ -17,9 +17,14 @@ export function illustration(name, options = {}) {
 }
 
 function avatarKey(stage, pose) {
-  if (stage >= 2 || pose === 'sitting') return `fox-${foxStages[stage]}`
+  if (pose === 'sitting') return `fox-${foxStages[stage]}`
+  if (stage >= 2) return `fox-${foxStages[stage]}-${pose}`
   if (pose === 'reading') return 'fox-little'
   return `fox-${pose}`
+}
+
+export function reviewCompanion(game) {
+  return illustration(avatarKey(growth(game).stage, 'celebrating'))
 }
 
 function foxPose(game, summary, pose) {
@@ -99,7 +104,6 @@ export function companionDialog(game, tab) {
         </form>
         <label for="fox-season">Mùa trong nhà</label><select id="fox-season">${optionList(seasons, game.season)}</select>
         <label for="fox-pose">Hoạt động của cáo</label><select id="fox-pose">${optionList(poses, game.pose)}</select>
-        ${summary.stage >= 2 ? '<small>Tư thế giữ dáng cáo ở cấp hiện tại; lời thoại thay đổi theo hoạt động.</small>' : ''}
         </div></div>
         <div class="growth-stages" aria-label="Các giai đoạn lớn lên">${stages.map((entry,index) =>
           `<div class="${summary.stage === index ? 'stage-current' : ''}">${illustration(`fox-${foxStages[index]}`)}<strong>${escape(entry.label)}</strong><span>Cấp ${entry.at}${entry.days ? ` · ${entry.days} ngày ôn · ${entry.retained} mục ghi nhớ` : ''}</span></div>`).join('')}</div>

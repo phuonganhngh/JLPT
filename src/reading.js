@@ -1,16 +1,23 @@
 import { grammarDetectionRules } from './curriculum.js'
 
 const segmenter = new Intl.Segmenter('ja', { granularity: 'word' })
+const checkedSuru = new Set(['分析', '改善', '削減', '宣伝', '促進', '育成', '異動', '勤務', '適応', '継続', '繁盛', '雇用'])
+const suruForms = ['する', 'した', 'しない', 'しなかった', 'します', 'しました', 'しません', 'して', 'している', 'していた',
+  'される', 'された', 'されて', 'されない', 'させる', 'させた', 'させて', 'させない', 'できる', 'できた', 'できない']
+  .sort((a, b) => b.length - a.length)
 
 export function analyse(text, items) {
   const vocabulary = new Map()
+  const suruStems = new Set()
   for (const item of items.filter(value => value.kind === 'vocabulary')) {
     const key = item.jp.normalize('NFC')
     const candidates = vocabulary.get(key) ?? []
     candidates.push(item.id)
     vocabulary.set(key, candidates)
+    if (item.pos === 'する動詞' || checkedSuru.has(key)) suruStems.add(key)
   }
   const tokens = [...segmenter.segment(text)].filter(token => token.isWordLike && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(token.segment))
+  const tokenEnds = new Map(tokens.map((token, index) => [token.index + token.segment.length, index]))
   const vocabularyMatches = []
   const grammarMatches = []
   let coveredTokens = 0
@@ -21,9 +28,13 @@ export function analyse(text, items) {
       const span = text.slice(position, finish).normalize('NFC')
       const ids = vocabulary.get(span)
       if (!ids) continue
-      vocabularyMatches.push({ start: position, end: finish, ids, kind: 'vocabulary' })
-      if (ids.length === 1) coveredTokens += end - start + 1
-      start = end
+      const suffix = ids.length === 1 && suruStems.has(span)
+        ? suruForms.find(form => text.startsWith(form, finish) && tokenEnds.has(finish + form.length)) : undefined
+      const matchEnd = finish + (suffix?.length ?? 0)
+      const lastToken = tokenEnds.get(matchEnd)
+      vocabularyMatches.push({ start: position, end: matchEnd, ids, kind: 'vocabulary' })
+      if (ids.length === 1) coveredTokens += lastToken - start + 1
+      start = lastToken
       break
     }
   }

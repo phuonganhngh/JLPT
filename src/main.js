@@ -8,7 +8,7 @@ import './kitsune.css'
 import './journey.css'
 import { load, update } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
-import { catalogs, domainMap, unit, unitItems, unitPractice } from './curriculum.js'
+import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { unlockCourse } from './hosted-course.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
@@ -38,7 +38,10 @@ function context() {
   const items = catalogs(data, level)
   const byId = new Map(items.map(item => [item.id, item]))
   const needsUnlock = lockedCourse && !Object.values(data.packs).some(pack => pack.level === 'N1')
-  return { data, level, ui, items, byId, ids: new Set(byId.keys()), route: route(), needsUnlock }
+  const lessons = availableUnits(items, level)
+  const lesson = lessons.find(entry => entry.id === data.activeLesson)
+    ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
+  return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock }
 }
 
 function render() {
@@ -138,6 +141,13 @@ async function dispatch(button) {
       render()
       root.querySelector('#journey-type')?.focus({ preventScroll: true })
       return
+    case 'select-lesson':
+      if (!ctx.lessons.some(lesson => lesson.id === id)) return
+      await save(next => { next.activeLesson = id })
+      ui = {}
+      render()
+      root.querySelector('.lesson-choice[aria-pressed="true"]')?.focus({ preventScroll: true })
+      return
     case 'equip': {
       const item = collectibles.find(entry => entry.id === id && entry.category === value && entry.category !== 'keepsake')
       if (!item || !Object.hasOwn(data.game.collection, item.id)) return
@@ -167,7 +177,8 @@ async function dispatch(button) {
       notice = 'Đã thêm hai thẻ vào lịch ôn.'
       break
     case 'enroll-stage': {
-      const contents = unitItems(ctx.items)
+      if (!ctx.lesson) return
+      const contents = unitItems(ctx.items, ctx.lesson)
       const targets = value === '1' ? contents.words : contents.grammar
       await save(next => targets.forEach(item => enroll(next, item.id)))
       notice = 'Đã cập nhật lịch ôn.'
@@ -177,9 +188,13 @@ async function dispatch(button) {
       ui.stage = Number(value)
       break
     case 'advance':
-      ui.stage = Math.min(Number(value) + 1, 4)
-      await save(next => { next.units[unit.id] = Math.max(next.units[unit.id] ?? 0, Number(value) + 1) })
-      if (value === '4') notice = 'Đã hoàn thành bài học.'
+      if (!ctx.lesson) return
+      ui.stage = Math.min(Number(value) + 1, ctx.lesson.stages.length - 1)
+      await save(next => {
+        next.activeLesson = ctx.lesson.id
+        next.units[ctx.lesson.id] = Math.max(next.units[ctx.lesson.id] ?? 0, Number(value) + 1)
+      })
+      if (Number(value) + 1 === ctx.lesson.stages.length) notice = 'Đã hoàn thành bài học.'
       break
     case 'reveal':
       ui.revealed = id
@@ -210,16 +225,19 @@ async function dispatch(button) {
       ui.answer = true
       break
     case 'drill': {
-      ui.choice = value
-      const target = ctx.items.find(item => item.jp === 'N を踏まえて')
+      if (!ctx.lesson || ui.choice !== undefined) return
+      const { drill } = ctx.lesson
+      const target = ctx.items.find(item => item.kind === 'grammar' && item.jp === drill.target)
       if (!target) return
-      await save(next => practice(next, [target.id], 'drill', { correct: value === '0' }, 'multiple-choice'))
+      ui.choice = value
+      await save(next => practice(next, [target.id], 'drill', { correct: Number(value) === drill.answer, lessonId: ctx.lesson.id }, 'multiple-choice'))
       break
     }
     case 'assess': {
-      if (ui.assessed) return
-      const targets = ctx.items.filter(item => unitPractice.targets.includes(item.jp)).map(item => item.id)
+      if (!ctx.lesson || ui.assessed) return
+      const targets = ctx.items.filter(item => ctx.lesson.practice.targets.includes(item.jp)).map(item => item.id)
       await save(next => practice(next, targets, 'sentence', {
+        lessonId: ctx.lesson.id,
         vocabulary: document.querySelector('#assess-vocab').checked,
         grammar: document.querySelector('#assess-grammar').checked,
         submittedJapanese: (ui.sentence?.match(/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu)?.length ?? 0) >= 8,

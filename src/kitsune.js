@@ -1,5 +1,5 @@
 import { statusFor } from './model.js'
-import { domainMap, unit, unitPractice } from './curriculum.js'
+import { domainMap, lessonUnits } from './curriculum.js'
 
 export const seasons = { spring: 'Xuân · Sakura', summer: 'Hạ · Cẩm tú cầu', autumn: 'Thu · Momiji', winter: 'Đông · Tuyết' }
 export const poses = { sitting: 'Ngồi', sleeping: 'Ngủ', reading: 'Đọc sách', studying: 'Học bài', eating: 'Ăn', playing: 'Chơi', celebrating: 'Ăn mừng' }
@@ -34,6 +34,7 @@ export const items = [
 ]
 
 const itemIds = new Set(items.map(item => item.id))
+const lessonsById = new Map(lessonUnits.map(lesson => [lesson.id, lesson]))
 const dayFormat = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' })
 const pointsPerLevel = 30
 export const gameDay = timestamp => dayFormat.format(new Date(timestamp))
@@ -122,9 +123,8 @@ export function reconcileGame(data, previous, now = new Date()) {
   }
   const documents = new Map(data.articles.map(article => [article.id, article.text]))
   const catalog = new Map(Object.values(data.packs).flatMap(pack => pack.items.map(item => [item.id, item])))
-  const unitAward = game.credit[`unit:${unit.id}`]
-  let unitDrill = false
-  let unitWriting = false
+  const drillEvidence = new Set()
+  const writingEvidence = new Set()
   for (const event of data.events) {
     if (event.type === 'review' && ['recognition', 'production'].includes(event.dimension)
         && ['Again', 'Hard', 'Good', 'Easy'].includes(event.rating) && catalog.has(event.itemId)) {
@@ -134,13 +134,14 @@ export function reconcileGame(data, previous, now = new Date()) {
       const targets = event.ids.map(id => catalog.get(id).jp)
       const signature = [...new Set(event.ids)].sort().join('.')
       const assessed = event.result?.grammar && event.result?.vocabulary && event.result?.submittedJapanese !== false
+      const lesson = lessonsById.get(event.result?.lessonId ?? 'business-response')
       if (event.mode === 'drill' && event.result?.correct === true) {
         add('drill', signature, 12, event.at)
-        unitDrill ||= targets.includes('N を踏まえて')
+        if (lesson && targets.includes(lesson.drill.target)) drillEvidence.add(lesson.id)
       }
       if (event.mode === 'sentence' && assessed) {
         add('sentence', signature, 18, event.at)
-        unitWriting ||= unitPractice.targets.every(target => targets.includes(target))
+        if (lesson && lesson.practice.targets.every(target => targets.includes(target))) writingEvidence.add(lesson.id)
       }
     }
     if (event.type === 'encounter' && event.ids?.some(id => catalog.has(id))) {
@@ -150,8 +151,10 @@ export function reconcileGame(data, previous, now = new Date()) {
       }
     }
   }
-  if (!unitAward && data.units[unit.id] === unit.stages.length && unitDrill && unitWriting) {
-    add('unit', unit.id, 30, timestamp)
+  for (const lesson of lessonUnits) {
+    if (data.units[lesson.id] === lesson.stages.length && drillEvidence.has(lesson.id) && writingEvidence.has(lesson.id)) {
+      add('unit', lesson.id, 30, timestamp)
+    }
   }
   for (const card of Object.values(data.cards)) {
     if (card.stability >= 30 && catalog.has(card.itemId) && !game.credit[`retained:${card.itemId}`]

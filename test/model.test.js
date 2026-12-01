@@ -50,3 +50,22 @@ test('reading matches compound vocabulary and inflected grammar with overlapping
   assert.deepEqual(data.events[0].ids, ['v-1'])
   assert.deepEqual(data.cards, {})
 })
+
+test('reading keeps canonical IDs for reviewed suru forms and separates similar grammar patterns', () => {
+  const items = [
+    { id: 'analyse', jp: '分析', kind: 'vocabulary' },
+    { id: 'reduce', jp: '削減', kind: 'vocabulary' },
+    { id: 'facility', jp: '施設', kind: 'vocabulary', pos: '名詞' },
+    { id: 'circumstance', jp: '〜とあって', kind: 'grammar' },
+    { id: 'conditional', jp: '〜とあっては', kind: 'grammar' },
+    { id: 'ahead', jp: '〜に先立ち', kind: 'grammar' },
+  ]
+  const text = '勤務に先立って施設を分析しました。予算が削減された。休日とあって人が多い。閉館するとあっては困る。'
+  const result = analyse(text, items)
+  assert.deepEqual(result.vocabularyMatches.map(match => [match.ids[0], text.slice(match.start, match.end)]),
+    [['facility', '施設'], ['analyse', '分析しました'], ['reduce', '削減された']])
+  assert.deepEqual(new Set(result.grammarMatches.map(match => match.ids[0])), new Set(['circumstance', 'conditional', 'ahead']))
+  assert.equal(result.grammarMatches.length, 3)
+  assert.equal(analyse('施設した。分析、した。', items).vocabularyMatches[0].end, '施設'.length)
+  assert.equal(analyse('分析、しました。', items).vocabularyMatches[0].end, '分析'.length)
+})

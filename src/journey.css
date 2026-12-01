@@ -138,3 +138,9 @@
   .journey-branch-condition { text-align: center; }
   .journey-family .journey-branch-root::after, .journey-family .journey-branches::before { border-style: dashed; }
 }
+
+.lesson-picker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0 0 16px; }
+.lesson-choice { display: grid; align-content: start; gap: 4px; padding: 10px 12px; text-align: left; color: var(--text); font-size: 13px; font-weight: 650; }
+.lesson-choice small { color: var(--muted); font-size: 11px; font-weight: 500; }
+.lesson-choice[aria-pressed="true"] { border-color: #adbc9f; background: var(--green-light); color: var(--green-dark); }
+@media (min-width: 1100px) { .lesson-picker { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

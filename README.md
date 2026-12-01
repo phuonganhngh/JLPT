@@ -2,7 +2,7 @@
 
 きつねと日本語
 
-Ứng dụng học tiếng Nhật JLPT chạy trong trình duyệt. Bản hiện tại có bài N1 theo chủ đề Kinh doanh, thư viện có tìm kiếm, Grammar Drill, tự đánh giá câu viết, lịch FSRS cho Nhận biết và Sản sinh, phân tích bài đọc và sao lưu IndexedDB. N2 và N3 có bộ lọc riêng và chưa có nội dung đi kèm.
+Ứng dụng học tiếng Nhật JLPT chạy trong trình duyệt. Bản hiện tại có bốn bài N1 về Kinh doanh, Marketing, Nhân sự và Du lịch, thư viện có tìm kiếm, Grammar Drill, tự đánh giá câu viết, lịch FSRS cho Nhận biết và Sản sinh, phân tích bài đọc và sao lưu IndexedDB. N2 và N3 có bộ lọc riêng và chưa có nội dung đi kèm.
 
 Nhà Kitsune dùng tiến độ học để mở các giai đoạn lớn lên, vật phẩm và phòng mới. Thưởng được ghi riêng trong IndexedDB và xuất cùng bản sao lưu. Hồ sơ học và bản sao lưu cũ vẫn dùng được. Mỗi thẻ hợp lệ chỉ tính XP một lần mỗi ngày theo giờ Nhật, bất kể xếp hạng. Các mốc lớn lên còn cần nhiều ngày ôn và mục đạt ghi nhớ ổn định. Chế độ Tập trung ẩn minh họa trong lúc học.
 
@@ -42,6 +42,6 @@ Chạy `node scripts/set-course-password.mjs` với mật mã trên đầu vào 
 
 ## Phạm vi hiện tại
 
-- Một bài hướng dẫn N1, tám mục từ và hai mẫu. Phân loại chín miền ban đầu và một số bản dịch EN được bổ sung thủ công.
-- Bài đọc tách từ bằng Intl.Segmenter, tra cụm từ và nhận diện một số biến thể ngữ pháp bằng quy tắc. Có thể bỏ sót từ biến hình và cần người học xác nhận kết quả mơ hồ.
+- Bốn bài hướng dẫn N1 dùng từ vựng Tettei và ngữ pháp tab NEW, có hành trình từ vựng, bài luyện riêng và tiến độ từng bài. Chú giải EN và ví dụ ngữ cảnh được bổ sung ở các mục thuộc bài học.
+- Bài đọc tách từ bằng Intl.Segmenter, tra cụm từ và nhận diện một số dạng する cùng mẫu ngữ pháp đã đối chiếu. Các biến thể ngoài tập hỗ trợ vẫn có thể bị bỏ sót.
 - TXT, PDF có lớp chữ và DOCX được xử lý cục bộ. PDF ảnh cần trích chữ trước. IndexedDB phụ thuộc vào trình duyệt và địa chỉ web. Chuyển thiết bị bằng bản sao lưu JSON.

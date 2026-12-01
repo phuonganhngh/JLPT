@@ -1,3 +1,5 @@
+import { lessonUsage } from './lesson-data.js'
+
 // The map links phrases to existing vocabulary records. Phrases are context, not study cards.
 const phrases = {
   decline: {
@@ -108,6 +110,7 @@ const maps = [
 ]
 
 export const usage = {
+  ...lessonUsage,
   '収益': { collocations: ['収益が減少する', '収益を上げる'], example: ['新しいサービスで収益が増えた。', 'Doanh thu tăng nhờ dịch vụ mới.'] },
   '減少': { en: 'decrease / decline', vi: 'giảm sút, sụt giảm', collocations: ['売上が減少する'], example: ['昨年より売上が減少した。', 'Doanh số giảm so với năm ngoái.'] },
   '経費': { collocations: ['経費を見直す', '経費を削減する'], example: ['来月の経費を見直す。', 'Chúng tôi sẽ rà soát chi phí tháng tới.'] },
@@ -120,8 +123,13 @@ export const usage = {
   '浪費': { en: 'waste / wasteful spending', collocations: ['資金を浪費する', '浪費を防ぐ'], example: ['使わない設備に資金を浪費しないようにする。', 'Chúng tôi cố tránh lãng phí tiền vào thiết bị không dùng.'] },
 }
 
-export function journeysFor(catalog) {
+export function journeysFor(catalog, lesson) {
   const words = new Map(catalog.filter(item => item.kind === 'vocabulary').map(item => [item.jp, item]))
+  if (lesson?.journey) {
+    const map = lesson.journey
+    if (!map.nodes.every(node => node.words.every(term => words.has(term)))) return []
+    return [{ ...map, nodes: map.nodes.map(node => ({ ...node, entries: node.words.map(term => words.get(term)) })) }]
+  }
   return maps.filter(map => map.steps.every(step => phrases[step].words.every(term => words.has(term))))
     .map(map => ({
       ...map,

@@ -1,11 +1,11 @@
 import { dimensions, ratings, dueQueue, localDayStart, recommendations, statusFor, schedule, cardKey } from './model.js'
 import { Rating } from 'ts-fsrs'
-import { domainMap, unit, unitItems, unitPractice, relatedWords } from './curriculum.js'
+import { domainMap, unitItems, relatedWords } from './curriculum.js'
 import { analyse } from './reading.js'
 
 import { escape } from './markup.js'
 import { growth } from './kitsune.js'
-import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
+import { foxWorld, illustration, reviewCompanion, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 
@@ -96,8 +96,10 @@ export function today(ctx) {
   const numbers = counts(ctx)
   const game = ctx.data.game
   const summary = growth(game)
-  const progress = ctx.data.units[unit.id] ?? 0
-  const unitAvailable = ctx.level === 'N1' && unitItems(ctx.items).words.length > 0
+  const unit = ctx.lesson
+  const progress = unit ? ctx.data.units[unit.id] ?? 0 : 0
+  const unitAvailable = Boolean(unit)
+  const complete = unit && progress === unit.stages.length
   const locked = ctx.level === 'N1' && ctx.needsUnlock
   const courseAction = locked ? link('unlock', 'Mở giáo trình N1', 'primary') : link('settings', 'Nhập giáo trình', 'primary')
   return `<div class="welcome">
@@ -113,8 +115,8 @@ export function today(ctx) {
           <small>${fmt(numbers.recognition)} nhận biết · ${fmt(numbers.production)} sản sinh</small>${link('review', `Mở ôn tập ${icon('arrow')}`, 'secondary')}</section>
         <section class="panel task-card task-learn"><span class="mini-icon lilac">${icon('learn')}</span>
           <h3>Bài học hiện tại</h3><strong>${unitAvailable ? unit.title : `Giáo trình ${ctx.level}`}</strong>
-          <p>${unitAvailable ? `Chặng ${Math.min(progress + 1, unit.stages.length)}/${unit.stages.length}` : 'Mở giáo trình để bắt đầu học.'}</p>
-          ${unitAvailable ? link('learn', `${progress ? 'Tiếp tục học' : 'Bắt đầu bài học'} ${icon('arrow')}`, 'primary') : courseAction}</section>
+          <p>${unitAvailable ? (complete ? 'Đã hoàn thành' : `Chặng ${progress + 1}/${unit.stages.length}`) : 'Mở giáo trình để bắt đầu học.'}</p>
+          ${unitAvailable ? link('learn', `${complete ? 'Chọn bài học' : progress ? 'Tiếp tục học' : 'Bắt đầu bài học'} ${icon('arrow')}`, 'primary') : courseAction}</section>
         <section class="panel task-card task-goals"><span class="mini-icon amber">${icon('spark')}</span>
           <h3>Mục tiêu nhẹ nhàng</h3>
           <ul class="daily-goals">${[[summary.reviewsToday >= 5, `Ôn 5 thẻ · ${Math.min(summary.reviewsToday, 5)}/5`], [summary.learnedToday, 'Hoàn thành một bài luyện'], [summary.readToday, 'Đọc một đoạn tiếng Nhật']].map(([done, text]) =>
@@ -143,9 +145,20 @@ function wordCard(item) {
     ${item.kana ? `<small lang="ja">${escape(item.kana)}</small>` : ''}<span>${escape(item.vi)}</span></button>`
 }
 
+function lessonChooser(ctx) {
+  if (ctx.lessons.length < 2) return ''
+  return `<div class="lesson-picker" role="group" aria-label="Chọn bài học N1">${ctx.lessons.map(lesson => {
+    const saved = ctx.data.units[lesson.id] ?? 0
+    const status = saved === lesson.stages.length ? 'Đã hoàn thành' : saved ? `Chặng ${saved + 1}/${lesson.stages.length}` : 'Chưa bắt đầu'
+    return `<button class="panel lesson-choice" type="button" data-action="select-lesson" data-id="${lesson.id}" aria-pressed="${lesson.id === ctx.lesson.id}">
+      <span>${escape(lesson.title)}</span><small>${status}</small></button>`
+  }).join('')}</div>`
+}
+
 export function learn(ctx) {
-  const { words, grammar } = unitItems(ctx.items)
-  if (!words.length || ctx.level !== 'N1') return heading('Học', 'Bài học theo chủ đề') + blank('Chưa có bài học cho cấp độ này', 'Bài học N1 cần gói giáo trình N1.', link('settings', 'Nhập giáo trình'))
+  const unit = ctx.lesson
+  if (!unit) return heading('Học', 'Bài học theo chủ đề') + blank('Chưa có bài học cho cấp độ này', 'Bài học N1 cần gói giáo trình N1.', link('settings', 'Nhập giáo trình'))
+  const { words, grammar } = unitItems(ctx.items, unit)
   const saved = ctx.data.units[unit.id] ?? 0
   const stage = ctx.ui.stage ?? Math.min(saved, 4)
   let contents
@@ -153,7 +166,7 @@ export function learn(ctx) {
     contents = vocabularyJourney(ctx)
   } else if (stage === 1 || stage === 2) {
     const targets = stage === 1 ? words : grammar
-    contents = `<p>${stage === 1 ? 'Mở từng mục để xem cách đọc Hán Việt, nghĩa Việt và nghĩa Anh đã biên tập.' : 'Xem một mẫu nêu căn cứ và một mẫu diễn đạt quyết định do hoàn cảnh bắt buộc.'}</p>
+    contents = `<p>${stage === 1 ? 'Mở từng mục để xem cách đọc Hán Việt, nghĩa Việt và nghĩa Anh đã biên tập.' : 'Mở từng mẫu để xem cách dùng và ví dụ trong ngữ cảnh.'}</p>
       <div class="word-grid">${targets.map(wordCard).join('')}</div>
       ${action('enroll-stage', 'Thêm các mục vào lịch ôn', 'secondary', `data-value="${stage}"`)}`
   } else if (stage === 3) {
@@ -163,7 +176,7 @@ export function learn(ctx) {
     contents = `<p>Đã thêm <strong>${started}</strong> trong số <strong>${words.length + grammar.length}</strong> mục của bài vào lịch ôn.</p>
       <p>Xem các thẻ nhận biết và sản sinh đến hạn để tiếp tục.</p>${link('review', 'Mở lịch ôn')}`
   }
-  return heading(unit.title, unit.description) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>Các chặng</h2>
+  return heading(unit.title, unit.description) + lessonChooser(ctx) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>Các chặng</h2>
     ${unit.stages.map((title, index) => `<button type="button" data-action="stage" data-value="${index}" class="${stage === index ? 'selected' : ''}"><span>${saved > index ? icon('check') : index + 1}</span>${title}</button>`).join('')}</aside>
     <section class="panel content-panel"><div class="chapter-label">CHẶNG ${stage + 1} / 5</div>${stage ? `<h2>${unit.stages[stage]}</h2>` : ''}${contents}
     <div class="actions">${stage ? action('stage', 'Quay lại', 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? 'Hoàn thành bài học' : `Tiếp tục ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
@@ -191,7 +204,9 @@ export function library(ctx) {
 export function detail(ctx, item) {
   const state = ctx.data
   const grammar = item.kind === 'grammar'
-  const group = grammar ? (unit.patterns.includes(item.jp) ? unitItems(ctx.items).words : []) : relatedWords(item, ctx.items)
+  const lessonWords = grammar ? ctx.lessons.filter(lesson => lesson.patterns.includes(item.jp))
+    .flatMap(lesson => unitItems(ctx.items, lesson).words) : []
+  const group = grammar ? [...new Map(lessonWords.map(word => [word.id, word])).values()] : relatedWords(item, ctx.items)
   const connection = grammar && item.jp.match(/^(N|V|A) /)?.[1]
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? 'Từ vựng' : 'Ngữ pháp', 'green')}<form method="dialog"><button class="icon-button" aria-label="Đóng">×</button></form></div>
@@ -207,7 +222,7 @@ export function detail(ctx, item) {
 
 export function review(ctx) {
   const list = dueQueue(ctx.data, ctx.ids)
-  const cheer = ctx.ui.celebrate && !ctx.data.game.focus ? `<div class="review-cheer">${illustration('fox-celebrating')}<span lang="ja">よくできました！</span></div>` : ''
+  const cheer = ctx.ui.celebrate && !ctx.data.game.focus ? `<div class="review-cheer">${reviewCompanion(ctx.data.game)}<span lang="ja">よくできました！</span></div>` : ''
   if (!list.length) return heading('Ôn tập', 'Thẻ nhận biết và sản sinh có lịch riêng.') + blank('Đã ôn hết thẻ đến hạn', 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', cheer + link('learn', 'Quay lại học', 'primary'))
   const [key, card] = list[0]
   const item = ctx.byId.get(card.itemId)
@@ -229,20 +244,22 @@ function practicePanel(ctx, location) {
   const difficulty = ctx.ui.difficulty || '1'
   const answer = ctx.ui.answer
   const selected = ctx.ui.choice
-  const targets = unitPractice.targets.map(name => ctx.items.find(item => item.jp === name)).filter(Boolean)
+  const { drill, practice } = ctx.lesson
+  const correct = selected !== undefined && Number(selected) === drill.answer
+  const targets = practice.targets.map(name => ctx.items.find(item => item.jp === name)).filter(Boolean)
   return `<div class="practice-form"><div class="segments" aria-label="Loại bài luyện">
       ${action('practice-mode', 'Viết câu', mode === 'sentence' ? 'active' : '', 'data-value="sentence"')}
       ${action('practice-mode', 'Grammar Drill', mode === 'drill' ? 'active' : '', 'data-value="drill"')}</div>
-    ${mode === 'drill' ? `<h3>Chọn mẫu để nêu căn cứ</h3><p lang="ja" class="prompt">今年の業績（　）、来期の計画を立てた。</p>
-      <div class="drill-choices">${['を踏まえて', 'を余儀なくされた', 'ならでは'].map((choice, index) =>
-        action('drill', jp(choice), selected === String(index) ? (index === 0 ? 'positive' : 'negative') : 'secondary', `data-value="${index}" ${selected !== undefined ? 'disabled' : ''}`)
+    ${mode === 'drill' ? `<h3>${escape(drill.instruction)}</h3><p lang="ja" class="prompt">${escape(drill.prompt)}</p>
+      <div class="drill-choices">${drill.options.map((choice, index) =>
+        action('drill', jp(choice), selected === String(index) ? (index === drill.answer ? 'positive' : 'negative') : 'secondary', `data-value="${index}" ${selected !== undefined ? 'disabled' : ''}`)
       ).join('')}</div>
-      ${selected !== undefined ? `<p role="status">${selected === '0' ? 'Chính xác. ' : 'Cùng xem lại nhé. Đáp án là を踏まえて. '}Mẫu này chỉ căn cứ để lập kế hoạch.</p>${action('reset-practice', 'Làm lại')}` : ''}` : `
+      ${selected !== undefined ? `<p role="status">${correct ? 'Chính xác. ' : `Cùng xem lại nhé. Đáp án là ${jp(drill.options[drill.answer])}. `}${escape(drill.explanation)}</p>${action('reset-practice', 'Làm lại')}` : ''}` : `
     <label class="difficulty">Mức gợi ý <select id="difficulty" aria-label="Mức gợi ý"><option value="1" ${difficulty === '1' ? 'selected' : ''}>Có từ và mẫu</option><option value="2" ${difficulty === '2' ? 'selected' : ''}>Có nghĩa và mẫu</option><option value="3" ${difficulty === '3' ? 'selected' : ''}>Tự viết</option></select></label>
-    <div class="prompt"><strong>${unitPractice.promptVi}</strong><span lang="en">${unitPractice.promptEn}</span></div>
+    <div class="prompt"><strong>${escape(practice.promptVi)}</strong><span lang="en">${escape(practice.promptEn)}</span></div>
     ${difficulty !== '3' ? `<div class="tags">${targets.map(item => pill(difficulty === '1' || item.kind === 'grammar' ? [item.jp, item.kana, item.han, item.vi].filter(Boolean).join(' · ') : [item.vi, item.en].filter(Boolean).join(' / '))).join('')}</div>` : ''}
     <label for="sentence">Câu của bạn</label><textarea id="sentence" rows="3" lang="ja" placeholder="日本語で書いてみましょう。">${escape(ctx.ui.sentence)}</textarea>
-    ${answer ? `<div class="answer"><span>Câu mẫu</span><strong lang="ja">${unitPractice.example}</strong></div>
+    ${answer ? `<div class="answer"><span>Câu mẫu</span><strong lang="ja">${escape(practice.example)}</strong></div>
     ${ctx.ui.assessed ? '<p role="status">Đã lưu tự đánh giá cho lần luyện này.</p>' : `<p>Cách diễn đạt khác câu mẫu vẫn có thể phù hợp.</p><div class="self-assess">
       <label><input type="checkbox" id="assess-vocab"> Tôi dùng từ vựng phù hợp</label>
       <label><input type="checkbox" id="assess-grammar"> Tôi dùng mẫu ngữ pháp phù hợp</label>
@@ -252,7 +269,7 @@ function practicePanel(ctx, location) {
 
 export function practiceView(ctx) {
   return heading('Luyện tập', 'Tự viết câu và ôn lại cách dùng ngữ pháp.') +
-    (ctx.level === 'N1' && ctx.items.length ? `<section class="panel content-panel"><h2>Tình huống kinh doanh</h2>${practicePanel(ctx, 'practice')}</section>` :
+    (ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h2>${escape(ctx.lesson.title)}</h2>${practicePanel(ctx, 'practice')}</section>` :
       blank('Chưa có bài luyện cho cấp độ này', 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', 'Nhập giáo trình')))
 }
 
@@ -272,7 +289,7 @@ export function progress(ctx) {
     ${stat('Lượt làm bài luyện', practiceEvents.length, 'Grammar Drill và tự viết', 'practice', 'amber')}</div>
     <div class="split-panels"><section class="panel content-panel"><h2>Tiến độ theo chủ đề</h2><div class="domain-list">${domainRows.join('')}</div></section>
     <section class="panel content-panel"><h2>Ghi nhớ ổn định</h2>${label('Nhận biết', maturity('recognition'))}${label('Sản sinh', maturity('production'))}<p class="subtle">Nhãn FSRS dựa trên độ ổn định và nhiều lần nhớ ở những ngày khác nhau.</p>
-    <h2>Bằng chứng từ luyện tập</h2>${label('Câu đã tự đánh giá', practiceEvents.filter(event => event.mode === 'sentence').length)}${label('Bài học hoàn thành', ctx.level === 'N1' && ctx.data.units[unit.id] === 5 ? 1 : 0)}</section></div>`
+    <h2>Bằng chứng từ luyện tập</h2>${label('Câu đã tự đánh giá', practiceEvents.filter(event => event.mode === 'sentence').length)}${label('Bài học hoàn thành', ctx.lessons.filter(lesson => ctx.data.units[lesson.id] === lesson.stages.length).length)}</section></div>`
 }
 
 function highlighted(text, matches) {
@@ -337,7 +354,7 @@ function articleView(ctx, article) {
   ${pill(`${uniqueVocabulary} từ duy nhất`)}${pill(`${result.grammarMatches.length} lượt khớp mẫu`, 'lilac')}
   ${pill(`${result.vocabularyMatches.filter(match => match.ids.length > 1).length} lượt còn mơ hồ`)}</div>
   <label class="difficulty">Làm nổi bật <select id="read-filter"><option value="all" ${mode === 'all' ? 'selected' : ''}>Tất cả</option><option value="vocabulary" ${mode === 'vocabulary' ? 'selected' : ''}>Từ vựng</option><option value="grammar" ${mode === 'grammar' ? 'selected' : ''}>Ngữ pháp</option><option value="learning" ${mode === 'learning' ? 'selected' : ''}>Đang học</option></select></label>
-  <p class="subtle">Khớp theo phân đoạn văn bản và một số mẫu đã hỗ trợ. Độ phủ tính trên các token tiếng Nhật, không tính dấu câu.</p>
+  <p class="subtle">Nhận diện từ, một số dạng động từ する và các mẫu ngữ pháp đã hỗ trợ. Độ phủ tính trên các token tiếng Nhật, không tính dấu câu.</p>
   <div class="article-text" lang="ja">${highlighted(article.text, filtered)}</div>
   ${lines.length ? `<form class="stack example-form" data-form="example">
     <label>Chọn câu để lưu <select name="sentence">${lines.map((line, index) => `<option value="${index}">${escape(line.slice(0, 130))}</option>`).join('')}</select></label>

@@ -58,7 +58,7 @@ function branch(map, ctx) {
 }
 
 export function vocabularyJourney(ctx) {
-  const maps = journeysFor(ctx.items)
+  const maps = journeysFor(ctx.items, ctx.lesson)
   const active = maps.find(map => map.id === ctx.ui.journey) ?? maps[0]
   if (!active) return '<h2>Hành trình từ vựng</h2><p>Giáo trình hiện tại chưa có đủ từ vựng để hiển thị hành trình này.</p>'
   const [jp, en, vi] = active.summary
@@ -67,11 +67,11 @@ export function vocabularyJourney(ctx) {
     <header class="journey-header">
       <div><h2 id="journey-title">Hành trình từ vựng</h2><p>Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
       <div class="journey-picker"><span id="journey-type-label">Kiểu bản đồ</span>
-        <details><summary id="journey-type" aria-labelledby="journey-type-label journey-type-value"><span id="journey-type-value">${escape(active.title)}</span><span class="journey-picker-chevron" aria-hidden="true"></span></summary>
+        ${maps.length === 1 ? `<span class="pill green">${escape(active.title)}</span>` : `<details><summary id="journey-type" aria-labelledby="journey-type-label journey-type-value"><span id="journey-type-value">${escape(active.title)}</span><span class="journey-picker-chevron" aria-hidden="true"></span></summary>
           <ul class="journey-options" aria-label="Các kiểu bản đồ">
             ${maps.map(map => `<li><button type="button" data-action="journey-kind" data-value="${map.id}" aria-pressed="${map === active}">${escape(map.title)}</button></li>`).join('')}
           </ul>
-        </details>
+        </details>`}
       </div>
     </header>
     ${layout === 'groups'
