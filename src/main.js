@@ -1,9 +1,12 @@
 import './style.css'
+import './kitsune.css'
 import { load, update } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
-import { catalogs, unit, unitItems, unitPractice } from './curriculum.js'
+import { catalogs, domainMap, unit, unitItems, unitPractice } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { unlockCourse } from './hosted-course.js'
+import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
+import { companionDialog } from './kitsune-views.js'
 import * as views from './views.js'
 
 const root = document.querySelector('#app')
@@ -86,6 +89,17 @@ function itemDialog(ctx, id) {
   if (item) showDialog(views.detail(ctx, item))
 }
 
+function showCompanion(tab = 'companion') {
+  ui.gameTab = tab
+  showDialog(companionDialog(data.game, tab))
+}
+
+async function changeCompanion(change) {
+  await save(next => updateGame(next.game, change))
+  render()
+  showCompanion(ui.gameTab)
+}
+
 function download(name, value) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(value)], { type: 'application/json' }))
   const button = document.createElement('a')
@@ -100,6 +114,25 @@ async function dispatch(button) {
   const ctx = context()
   let notice
   switch (action) {
+    case 'companion':
+    case 'game-tab':
+      showCompanion(value)
+      return
+    case 'focus':
+      await save(next => updateGame(next.game, { focus: !next.game.focus }))
+      notice = data.game.focus ? 'Đã bật chế độ tập trung.' : 'Đã tắt chế độ tập trung.'
+      break
+    case 'topic':
+      if (!domainMap[Number(value)]) return
+      ui.domain = ui.domain === domainMap[Number(value)][0] ? '' : domainMap[Number(value)][0]
+      ui.page = 0
+      break
+    case 'equip': {
+      const item = collectibles.find(entry => entry.id === id && entry.category === value && entry.category !== 'keepsake')
+      if (!item || !Object.hasOwn(data.game.collection, item.id)) return
+      await changeCompanion({ [item.category]: data.game[item.category] === item.id ? '' : item.id })
+      return
+    }
     case 'level':
       if (!levels.includes(value)) return
       level = value
@@ -141,10 +174,14 @@ async function dispatch(button) {
       ui.revealed = id
       break
     case 'rate': {
+      const before = growth(data.game)
       let accepted = false
       await save(next => { accepted = grade(next, id, value, Number(reps)) })
+      const after = growth(data.game)
+      ui.celebrate = accepted && (after.stage > before.stage || (before.reviewsToday < 5 && after.reviewsToday >= 5))
       delete ui.revealed
       if (!accepted) notice = 'Thẻ đã được cập nhật. Hãy chọn lại từ lịch ôn.'
+      else if (ui.celebrate) notice = 'よくできました！ Bạn đã hoàn thành một cột mốc ôn tập.'
       break
     }
     case 'practice-mode':
@@ -174,6 +211,7 @@ async function dispatch(button) {
       await save(next => practice(next, targets, 'sentence', {
         vocabulary: document.querySelector('#assess-vocab').checked,
         grammar: document.querySelector('#assess-grammar').checked,
+        submittedJapanese: (ui.sentence?.match(/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu)?.length ?? 0) >= 8,
       }, ui.difficulty || '1'))
       ui.assessed = true
       notice = 'Đã lưu tự đánh giá.'
@@ -223,7 +261,10 @@ root.addEventListener('submit', event => {
   void handle(async () => {
     const values = new FormData(form)
     let notice
-    if (type === 'unlock' && lockedCourse) {
+    if (type === 'fox-name') {
+      await changeCompanion({ name: values.get('name')?.trim() || data.game.name })
+      return
+    } else if (type === 'unlock' && lockedCourse) {
       await openHostedCourse(values.get('access'))
       location.hash = '#today'
       return
@@ -271,6 +312,10 @@ root.addEventListener('input', event => {
 root.addEventListener('change', event => {
   const field = event.target
   void handle(async () => {
+    if (field.id === 'fox-season' || field.id === 'fox-pose') {
+      await changeCompanion({ [field.id === 'fox-season' ? 'season' : 'pose']: field.value })
+      return
+    }
     if (field.id === 'difficulty') {
       Object.assign(ui, { difficulty: field.value, answer: false, assessed: false })
       render()
@@ -306,7 +351,7 @@ root.addEventListener('change', event => {
         field.value = ''
         return
       }
-      await save(() => recovered)
+      await save(next => ({ ...recovered, game: recovered.game ?? next.game }))
       ui = {}
       render()
       toast('Đã khôi phục bản sao lưu.')
@@ -356,7 +401,7 @@ async function initialize() {
 }
 initialize().catch(error => {
   console.error(error)
-  data = emptyState()
+  data = { ...emptyState(), game: emptyGame() }
   render()
   toast('Không truy cập được bộ nhớ trên trình duyệt. Hãy kiểm tra cài đặt lưu trữ.')
 })

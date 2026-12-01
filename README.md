@@ -1,6 +1,10 @@
-# Kotoba
+# Kitsune — Japanese Learning Adventure
+
+きつねと日本語
 
 Ứng dụng học tiếng Nhật JLPT chạy trong trình duyệt. Bản hiện tại có bài N1 theo chủ đề Kinh doanh, thư viện có tìm kiếm, Grammar Drill, tự đánh giá câu viết, lịch FSRS cho Nhận biết và Sản sinh, phân tích bài đọc và sao lưu IndexedDB. N2 và N3 có bộ lọc riêng và chưa có nội dung đi kèm.
+
+Nhà Kitsune dùng tiến độ học để mở các giai đoạn lớn lên, vật phẩm và phòng mới. Thưởng được ghi riêng trong IndexedDB và xuất cùng bản sao lưu. Hồ sơ học và bản sao lưu cũ vẫn dùng được. Mỗi thẻ hợp lệ chỉ tính XP một lần mỗi ngày theo giờ Nhật, bất kể xếp hạng. Các mốc lớn lên còn cần nhiều ngày ôn và mục đạt ghi nhớ ổn định. Chế độ Tập trung ẩn minh họa trong lúc học.
 
 ## Chạy và kiểm tra
 

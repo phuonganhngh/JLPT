@@ -1,5 +1,6 @@
 import { openDB } from 'idb'
 import { emptyState } from './model.js'
+import { emptyGame, reconcileGame, restoreGame } from './kitsune.js'
 
 const open = () => openDB('kotoba-jlpt', 1, {
   upgrade(db) {
@@ -10,7 +11,10 @@ const open = () => openDB('kotoba-jlpt', 1, {
 export async function load() {
   const db = await open()
   try {
-    return await db.get('workspace', 'main') ?? emptyState()
+    const tx = db.transaction('workspace')
+    const [record, game] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
+    if (!game) return await update(() => {})
+    return { ...(record ?? emptyState()), game: restoreGame(game) }
   } finally {
     db.close()
   }
@@ -20,11 +24,14 @@ export async function update(change) {
   const db = await open()
   try {
     const tx = db.transaction('workspace', 'readwrite')
-    const data = await tx.store.get('main') ?? emptyState()
+    const [record, storedGame] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
+    const data = { ...(record ?? emptyState()), game: storedGame ? restoreGame(storedGame) : emptyGame() }
     const next = change(data) ?? data
-    await tx.store.put(next, 'main')
+    const { game, ...learning } = next
+    const nextGame = reconcileGame(learning, game)
+    await Promise.all([tx.store.put(learning, 'main'), tx.store.put(nextGame, 'kitsune')])
     await tx.done
-    return next
+    return { ...learning, game: nextGame }
   } finally {
     db.close()
   }
