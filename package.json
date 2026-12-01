@@ -16,6 +16,10 @@
     "export:portable": "node scripts/export-portable.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/montserrat": "5.3.0",
+    "@fontsource-variable/noto-sans-jp": "5.3.1",
+    "@fontsource-variable/roboto": "5.3.0",
+    "@fontsource-variable/roboto-serif": "5.3.0",
     "idb": "8.0.3",
     "mammoth": "1.12.0",
     "pdfjs-dist": "5.7.284",

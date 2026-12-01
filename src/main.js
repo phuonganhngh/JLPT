@@ -1,3 +1,8 @@
+import '@fontsource-variable/montserrat/wght.css'
+import '@fontsource-variable/roboto/wght.css'
+import '@fontsource-variable/roboto-serif/wght.css'
+import '@fontsource-variable/roboto-serif/wght-italic.css'
+import '@fontsource-variable/noto-sans-jp/wght.css'
 import './style.css'
 import './kitsune.css'
 import './journey.css'
@@ -128,6 +133,11 @@ async function dispatch(button) {
       ui.domain = ui.domain === domainMap[Number(value)][0] ? '' : domainMap[Number(value)][0]
       ui.page = 0
       break
+    case 'journey-kind':
+      ui.journey = value
+      render()
+      root.querySelector('#journey-type')?.focus({ preventScroll: true })
+      return
     case 'equip': {
       const item = collectibles.find(entry => entry.id === id && entry.category === value && entry.category !== 'keepsake')
       if (!item || !Object.hasOwn(data.game.collection, item.id)) return
@@ -250,8 +260,18 @@ async function handle(operation) {
 }
 
 root.addEventListener('click', event => {
+  const picker = root.querySelector('.journey-picker details[open]')
+  if (picker && !picker.contains(event.target)) picker.open = false
   const button = event.target.closest('[data-action]')
   if (button) void handle(() => dispatch(button))
+})
+
+root.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return
+  const picker = event.target.closest('.journey-picker details[open]')
+  if (!picker) return
+  picker.open = false
+  picker.querySelector('summary').focus({ preventScroll: true })
 })
 
 root.addEventListener('submit', event => {
@@ -313,12 +333,6 @@ root.addEventListener('input', event => {
 root.addEventListener('change', event => {
   const field = event.target
   void handle(async () => {
-    if (field.id === 'journey-type') {
-      ui.journey = field.value
-      render()
-      root.querySelector('#journey-type')?.focus()
-      return
-    }
     if (field.id === 'fox-season' || field.id === 'fox-pose') {
       await changeCompanion({ [field.id === 'fox-season' ? 'season' : 'pose']: field.value })
       return

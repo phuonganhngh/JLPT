@@ -6,6 +6,7 @@ import { validatePack } from '../src/model.js'
 const [destination = 'private/Kotoba-N1.html'] = process.argv.slice(2)
 const raw = await readFile('private/n1.json', 'utf8')
 const curriculum = validatePack(JSON.parse(raw))
+const fontLicenses = await readFile('public/font-licenses.txt', 'utf8')
 
 const result = await build({
   mode: 'portable',
@@ -31,7 +32,7 @@ const html = String(page.source)
   .replace(/<link rel="stylesheet" crossorigin href="[^"]+">/, () =>
     `<style>${String(style.source).replace(/<\/style/gi, '<\\/style')}</style>`)
   .replace('</body>', () =>
-    `<script type="application/json" id="embedded-curriculum">${embedded}</script>\n</body>`)
+    `<script type="application/json" id="embedded-curriculum">${embedded}</script>\n<!--\n${fontLicenses.replaceAll('-->', '--&gt;')}\n-->\n</body>`)
 
 if (!html.includes('<script type="module">') || !html.includes('<style>')) {
   throw new Error('Could not embed the generated JavaScript and CSS in the portable export.')

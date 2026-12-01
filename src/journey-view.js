@@ -66,9 +66,13 @@ export function vocabularyJourney(ctx) {
   return `<section class="vocabulary-journey" aria-labelledby="journey-title" data-journey="${active.id}">
     <header class="journey-header">
       <div><h2 id="journey-title">Hành trình từ vựng</h2><p>Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
-      <div class="journey-picker"><label for="journey-type">Kiểu bản đồ</label><select id="journey-type">
-      ${maps.map(map => `<option value="${map.id}" ${map === active ? 'selected' : ''}>${escape(map.title)}</option>`).join('')}
-      </select></div>
+      <div class="journey-picker"><span id="journey-type-label">Kiểu bản đồ</span>
+        <details><summary id="journey-type" aria-labelledby="journey-type-label journey-type-value"><span id="journey-type-value">${escape(active.title)}</span><span class="journey-picker-chevron" aria-hidden="true"></span></summary>
+          <ul class="journey-options" aria-label="Các kiểu bản đồ">
+            ${maps.map(map => `<li><button type="button" data-action="journey-kind" data-value="${map.id}" aria-pressed="${map === active}">${escape(map.title)}</button></li>`).join('')}
+          </ul>
+        </details>
+      </div>
     </header>
     ${layout === 'groups'
       ? `<div class="journey-groups">${active.nodes.map(step => node(step, ctx)).join('')}</div>`

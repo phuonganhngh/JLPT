@@ -53,7 +53,6 @@
 .summer-flowers { position: absolute; z-index: 2; width: clamp(45px, 13%, 100px); bottom: 0; right: 0; }
 .season-summer .world-background { filter: hue-rotate(11deg) saturate(.95); }
 .season-autumn .world-background { filter: sepia(.18) saturate(1.05); }
-.season-winter .world-background { filter: saturate(.66) brightness(1.06); }
 .world-season { position: absolute; z-index: 2; inset: 0; overflow: hidden; pointer-events: none; }
 .world-season i { position: absolute; right: 9%; top: -8%; height: 9px; width: 6px; border-radius: 65% 25% 60% 25%; background: #f2b0baae; animation: petals 9s linear infinite; }
 .world-season i:nth-child(2) { right: 25%; animation-delay: -2.6s; }

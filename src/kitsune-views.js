@@ -31,8 +31,11 @@ function foxPose(game, summary, pose) {
 export function foxWorld(game, summary, celebrate = false) {
   const phase = stages[summary.stage]
   const pose = celebrate ? 'celebrating' : game.pose
+  const winter = game.season === 'winter'
+  const backdrop = `home-${phase.art}${winter ? '-winter' : ''}`
+  const furniture = game.furniture === 'cushion' && winter ? 'cushion-winter' : game.furniture
   return `<section class="fox-world season-${game.season} home-${phase.art} stage-${summary.stage} pose-${pose}" aria-label="${escape(phase.home)}">
-    ${illustration(`home-${phase.art}`, { style: 'world-background', immediate: true })}
+    ${illustration(backdrop, { style: 'world-background', immediate: true })}
     <span class="world-light" aria-hidden="true"></span>
     <div class="world-copy">
       <span class="world-home">${escape(phase.home)}</span>
@@ -48,7 +51,7 @@ export function foxWorld(game, summary, celebrate = false) {
       ${game.wear ? illustration(`item-${game.wear}`, { style: `fox-accessory wear-${game.wear}`, immediate: true }) : ''}
       <span class="fox-hello" lang="ja">${reactions[pose]}</span>
     </div>
-    ${game.furniture ? illustration(`item-${game.furniture}`, { style: 'world-furniture' }) : ''}
+    ${furniture ? illustration(`item-${furniture}`, { style: 'world-furniture' }) : ''}
     <div class="world-season" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     ${game.season === 'summer' ? illustration('season-summer', { style: 'summer-flowers' }) : ''}
   </section>`
