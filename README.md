@@ -34,6 +34,8 @@ Liên kết riêng có thể mở giáo trình trực tiếp bằng mã trong ph
 
 Để tạo gói mã hóa, chạy `node scripts/encrypt-course.mjs`. Script ghi khóa vào `private/n1-access-key.txt` và dữ liệu mã hóa vào `private/n1-locked.json`. Chỉ chép dữ liệu mã hóa sang `public/`. Giữ `private/`, bảng tính, PDF nguồn và bản sao lưu cá nhân ngoài repo và artifact công khai.
 
+Chạy `node scripts/set-course-password.mjs` với mật mã trên đầu vào chuẩn để bổ sung cách mở bằng mật mã. GitHub Pages phục vụ gói mã hóa tĩnh, nên người có gói có thể thử đoán mật mã ngay trên máy họ.
+
 ## Phạm vi hiện tại
 
 - Một bài hướng dẫn N1, tám mục từ và hai mẫu. Phân loại chín miền ban đầu và một số bản dịch EN được bổ sung thủ công.

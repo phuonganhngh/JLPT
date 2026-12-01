@@ -345,7 +345,7 @@ export function settings(ctx) {
 export function unlock(ctx) {
   if (!ctx.needsUnlock) return heading('Giáo trình N1') + blank('Giáo trình đã được mở', 'Bạn có thể tiếp tục học trên thiết bị này.', link('today', 'Hôm nay', 'primary'))
   return heading('Mở giáo trình N1') + `<section class="panel content-panel unlock-panel"><form class="stack" data-form="unlock">
-    <label>Mã truy cập <input type="password" name="access" placeholder="Dán mã truy cập" required autocomplete="off" spellcheck="false"></label>
+    <label>Mật mã <input type="password" name="access" placeholder="Nhập mật mã" required autocomplete="off" spellcheck="false"></label>
     <button class="button primary" type="submit">Mở giáo trình ${icon('arrow')}</button></form></section>`
 }
 
