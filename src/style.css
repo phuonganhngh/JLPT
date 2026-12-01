@@ -175,6 +175,7 @@ dialog::backdrop { background: #14251d80; }
 .domain-row span { color: var(--muted); }
 .subtle { color: var(--muted); font-size: 13px; margin-top: 13px; line-height: 1.45; }
 .stack { display: grid; gap: 10px; justify-items: start; }
+.unlock-panel { max-width: 460px; }
 .stack label, .file-label { display: grid; align-self: start; width: 100%; gap: 5px; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
 .file-label { margin: 13px 0; }
 .article-list { display: flex; flex-direction: column; gap: 7px; align-items: stretch; margin-bottom: 20px; }

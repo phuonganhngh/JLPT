@@ -3,12 +3,15 @@ import { load, update } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
 import { catalogs, unit, unitItems, unitPractice } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
+import { unlockCourse } from './hosted-course.js'
 import * as views from './views.js'
 
 const root = document.querySelector('#app')
+const lockedCourse = import.meta.env.MODE === 'hosted-locked'
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
+  ...(lockedCourse ? { unlock: views.unlock } : {}),
 }
 let data
 let level = 'N1'
@@ -25,7 +28,8 @@ function route() {
 function context() {
   const items = catalogs(data, level)
   const byId = new Map(items.map(item => [item.id, item]))
-  return { data, level, ui, items, byId, ids: new Set(byId.keys()), route: route() }
+  const needsUnlock = lockedCourse && !Object.values(data.packs).some(pack => pack.level === 'N1')
+  return { data, level, ui, items, byId, ids: new Set(byId.keys()), route: route(), needsUnlock }
 }
 
 function render() {
@@ -197,7 +201,16 @@ root.addEventListener('submit', event => {
   void handle(async () => {
     const values = new FormData(form)
     let notice
-    if (type === 'search') {
+    if (type === 'unlock' && lockedCourse) {
+      const response = await fetch(new URL('n1-locked.json', location.href))
+      if (!response.ok) throw new Error('Chưa tải được giáo trình. Hãy thử lại.')
+      const envelope = await response.json()
+      const pack = validatePack(await unlockCourse(envelope, values.get('access')))
+      await save(next => { next.packs[pack.datasetId] = pack })
+      level = pack.level
+      location.hash = '#today'
+      return
+    } else if (type === 'search') {
       Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
     } else if (type === 'article') {
       const text = values.get('text').trim()
@@ -299,11 +312,18 @@ events?.addEventListener('message', async () => {
 
 async function initialize() {
   data = await load()
-  if (import.meta.env.MODE === 'private' && !Object.keys(data.packs).length) {
+  const mode = import.meta.env.MODE
+  if ((mode === 'portable' || mode === 'private') && !Object.keys(data.packs).length) {
     try {
-      const response = await fetch('./n1.json')
-      if (!response.ok) throw new Error('Không tìm thấy gói N1.')
-      const pack = validatePack(await response.json())
+      let payload
+      if (mode === 'portable') {
+        payload = JSON.parse(document.querySelector('#embedded-curriculum').textContent)
+      } else {
+        const response = await fetch('./n1.json')
+        if (!response.ok) throw new Error('Không tìm thấy gói N1.')
+        payload = await response.json()
+      }
+      const pack = validatePack(payload)
       await save(next => { next.packs[pack.datasetId] = pack })
     } catch (error) {
       render()

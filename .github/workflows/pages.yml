@@ -23,7 +23,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - run: npm run build
+      - run: npm run build -- --mode hosted-locked
       - uses: actions/upload-pages-artifact@v5
         with:
           name: github-pages

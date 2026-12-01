@@ -33,7 +33,7 @@ const nav = [
 ]
 const more = [['reading', 'Đọc tiếng Nhật'], ['settings', 'Dữ liệu & cài đặt']]
 const routeLabel = {
-  ...Object.fromEntries([...nav, ...more]), review: 'Ôn tập',
+  ...Object.fromEntries([...nav, ...more]), review: 'Ôn tập', unlock: 'Mở giáo trình',
 }
 const fmt = number => new Intl.NumberFormat('vi-VN').format(number)
 const date = value => new Intl.DateTimeFormat('vi-VN', { dateStyle: 'medium' }).format(new Date(value))
@@ -92,14 +92,16 @@ export function today(ctx) {
   const numbers = counts(ctx)
   const progress = ctx.data.units[unit.id] ?? 0
   const unitAvailable = ctx.level === 'N1' && unitItems(ctx.items).words.length > 0
+  const locked = ctx.level === 'N1' && ctx.needsUnlock
   return `<div class="welcome"><p class="date-heading">${escape(new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))}</p>
     <h1>Hôm nay bạn học gì?</h1><p>Ôn lại những gì đã học và tiếp tục với bài học ${ctx.level}.</p></div>
     <div class="dashboard-grid">
       <section class="hero">
         <div class="hero-copy"><span class="eyebrow"><span></span>${unitAvailable ? 'BÀI HỌC N1' : 'GIÁO TRÌNH JLPT'}</span>
         <h2>${unitAvailable ? unit.title : `Học tiếng Nhật ${ctx.level}`}</h2>
-        <p>${unitAvailable ? unit.description : 'Nhập giáo trình để mở thư viện và bắt đầu lưu tiến độ.'}</p>
-        ${unitAvailable ? link('learn', `${progress ? 'Tiếp tục học' : 'Bắt đầu bài học'} ${icon('arrow')}`, 'primary') : link('settings', `Nhập giáo trình ${icon('arrow')}`, 'primary')}</div>
+        <p>${unitAvailable ? unit.description : locked ? 'Dùng mã truy cập để mở giáo trình N1 trên thiết bị này.' : 'Nhập giáo trình để mở thư viện và bắt đầu lưu tiến độ.'}</p>
+        ${unitAvailable ? link('learn', `${progress ? 'Tiếp tục học' : 'Bắt đầu bài học'} ${icon('arrow')}`, 'primary') :
+          link(locked ? 'unlock' : 'settings', `${locked ? 'Mở giáo trình N1' : 'Nhập giáo trình'} ${icon('arrow')}`, 'primary')}</div>
         <div class="hero-art" aria-hidden="true"><span class="orbit orbit-1"></span><span class="orbit orbit-2"></span><span class="orb"></span><span class="glyph" lang="ja">学</span><span class="twinkle">✦</span></div>
       </section>
       <div class="stats">
@@ -329,6 +331,7 @@ export function settings(ctx) {
   const packs = Object.values(ctx.data.packs)
   return heading('Dữ liệu & cài đặt', 'Quản lý giáo trình và tiến độ đang lưu trên thiết bị.') + `
     <div class="split-panels"><section class="panel content-panel"><span class="mini-icon green">${icon('upload')}</span><h2>Giáo trình</h2>
+    ${ctx.needsUnlock ? link('unlock', 'Mở giáo trình N1 bằng mã') : ''}
     <p>Nhập gói JSON Kotoba để mở thư viện. Gói N1 sử dụng Tettei và tab NEW của bảng ngữ pháp.</p>
     <label class="file-label">Tệp JSON giáo trình <input type="file" id="pack-file" accept=".json,application/json"></label>
     <div class="pack-list">${packs.map(pack => `<div>${pill(pack.level, 'green')} <strong>${escape(pack.datasetId)}</strong> · ${fmt(pack.items.length)} mục</div>`).join('')}</div>
@@ -337,6 +340,13 @@ export function settings(ctx) {
     <div class="actions">${action('backup', 'Tải bản sao lưu', 'primary')}</div>
     <label class="file-label">Tệp JSON sao lưu <input type="file" id="backup-file" accept=".json,application/json"></label>
     <p class="subtle">Khôi phục thay thế bản dữ liệu hiện tại trên thiết bị sau khi bạn xác nhận.</p></section></div>`
+}
+
+export function unlock(ctx) {
+  if (!ctx.needsUnlock) return heading('Giáo trình N1') + blank('Giáo trình đã được mở', 'Bạn có thể tiếp tục học trên thiết bị này.', link('today', 'Hôm nay', 'primary'))
+  return heading('Mở giáo trình N1') + `<section class="panel content-panel unlock-panel"><form class="stack" data-form="unlock">
+    <label>Mã truy cập <input type="password" name="access" placeholder="Dán mã truy cập" required autocomplete="off" spellcheck="false"></label>
+    <button class="button primary" type="submit">Mở giáo trình ${icon('arrow')}</button></form></section>`
 }
 
 export function choiceDialog(ctx, ids) {

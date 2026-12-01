@@ -24,9 +24,13 @@ private/venv/bin/python scripts/prepare_n1.py '/path/Tettei.xlsx' '/path/Grammar
 
 Script đọc `Vocabulary` và đúng tab `NEW`. Hai dòng về `Vたところで` chung một mục. Các mục lặp giữ tham chiếu nguồn. Ví dụ Nhật–Việt đã phát hiện lệch được lưu để biên tập và ẩn khỏi phần ví dụ học. Nhập `private/n1.json` từ trình duyệt. Để xem bản Cloud đã nạp sẵn giáo trình trong một phiên riêng tư, dùng `npm run build:private` rồi `npm run serve:private`. Chỉ cấp quyền truy cập dựa trên quyền sử dụng giáo trình.
 
+Chạy `npm run export:portable` để tạo `private/Kotoba-N1.html` với giáo trình và tài sản web trong một tệp. Bạn có thể mở tệp bằng trình duyệt hoặc đặt trên máy chủ HTTP riêng. Tiến độ theo bộ nhớ của địa chỉ đang mở. Dùng bản sao lưu khi chuyển sang địa chỉ hoặc trình duyệt khác.
+
 ## Triển khai GitHub Pages
 
-Build công khai chỉ bao gồm ứng dụng. Quy trình [GitHub Actions](.github/workflows/pages.yml) kiểm thử, build và đăng `dist` khi `main` được cập nhật. Xác nhận mục **Settings → Pages → Source** của repo dùng **GitHub Actions**. Có thể chạy lại workflow bằng **Run workflow** sau khi thiết lập Pages. Không đưa `private/`, bảng tính, PDF nguồn hoặc bản sao lưu cá nhân vào repo hay artifact công khai.
+Quy trình [GitHub Actions](.github/workflows/pages.yml) kiểm thử, build và đăng `dist` khi `main` được cập nhật. Kiểm tra **Settings → Pages → Source** của repo dùng **GitHub Actions**. Bản trên Pages tải `public/n1-locked.json` và giải mã N1 trên trình duyệt khi người học nhập mã truy cập. Mã truy cập được cấp riêng. Trình duyệt lưu giáo trình và tiến độ sau khi mở khóa.
+
+Để tạo gói mã hóa, chạy `node scripts/encrypt-course.mjs`. Script ghi khóa vào `private/n1-access-key.txt` và dữ liệu mã hóa vào `private/n1-locked.json`. Chỉ chép dữ liệu mã hóa sang `public/`. Giữ `private/`, bảng tính, PDF nguồn và bản sao lưu cá nhân ngoài repo và artifact công khai.
 
 ## Phạm vi hiện tại
 
