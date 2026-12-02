@@ -29,9 +29,52 @@ export async function update(change) {
     const next = change(data) ?? data
     const { game, ...learning } = next
     const nextGame = reconcileGame(learning, game)
-    await Promise.all([tx.store.put(learning, 'main'), tx.store.put(nextGame, 'kitsune')])
+    await Promise.all([tx.store.put(learning, 'main'), tx.store.put(nextGame, 'kitsune'), advanceRevision(tx.store)])
     await tx.done
     return { ...learning, game: nextGame }
+  } finally {
+    db.close()
+  }
+}
+
+
+async function advanceRevision(store) {
+  const revision = (await store.get('sync-revision')) ?? 0
+  await store.put(revision + 1, 'sync-revision')
+}
+
+export async function readSyncState() {
+  const db = await open()
+  try {
+    const tx = db.transaction('workspace')
+    const [learning, game, meta, revision] = await Promise.all(
+      ['main', 'kitsune', 'sync-meta', 'sync-revision'].map(key => tx.store.get(key)),
+    )
+    await tx.done
+    return { data: { ...(learning ?? emptyState()), game: restoreGame(game) }, meta, revision: revision ?? 0 }
+  } finally {
+    db.close()
+  }
+}
+
+export async function writeSyncState(revision, meta, progress) {
+  const db = await open()
+  try {
+    const tx = db.transaction('workspace', 'readwrite')
+    if (((await tx.store.get('sync-revision')) ?? 0) !== revision) {
+      await tx.done
+      return false
+    }
+    if (progress) {
+      const current = (await tx.store.get('main')) ?? emptyState()
+      const { game, ...learning } = progress
+      await tx.store.put({ ...learning, packs: current.packs }, 'main')
+      await tx.store.put(restoreGame(game), 'kitsune')
+    }
+    await tx.store.put(meta, 'sync-meta')
+    await advanceRevision(tx.store)
+    await tx.done
+    return true
   } finally {
     db.close()
   }
