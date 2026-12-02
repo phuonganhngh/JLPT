@@ -250,7 +250,7 @@ function studyNotes(ctx) {
       <button class="button primary" type="submit">ノートを保存</button>
     </form>
     ${notes.length ? '<h3>保存したノート</h3>' : ''}
-    ${notes.map(note => `<div class="study-note"><div class="actions">${action('edit-note','編集','secondary',`data-id="${escape(note.id)}"`)}${action('delete-note','×','secondary',`data-id="${escape(note.id)}" aria-label="ノートを削除"`)}</div><p class="note-text">${escape(note.text)}</p>${note.images.map((image,i) => /^data:image\\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(image) ? `<div><img class="note-image" src="${image}" alt="学習ノート画像"><button type="button" class="text-button" data-action="delete-note-image" data-id="${escape(note.id)}" data-value="${i}">画像を削除</button></div>` : '').join('')}</div>`).join('')}
+    ${notes.map(note => `<div class="study-note"><div class="actions">${action('edit-note','編集','secondary',`data-id="${escape(note.id)}"`)}${action('delete-note','×','secondary',`data-id="${escape(note.id)}" aria-label="ノートを削除"`)}</div><p class="note-text">${escape(note.text)}</p>${note.images.map((image,i) => /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(image) ? `<div><img class="note-image" src="${image}" alt="学習ノート画像"><button type="button" class="text-button" data-action="delete-note-image" data-id="${escape(note.id)}" data-value="${i}">画像を削除</button></div>` : '').join('')}</div>`).join('')}
   </section>`
 }
 
