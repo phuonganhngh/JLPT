@@ -327,15 +327,20 @@ export function reading(ctx) {
     <label>${ui.japaneseText} <textarea name="text" required rows="7" maxlength="250000" lang="ja">${escape(ctx.ui.readText)}</textarea></label>
     ${fileInput('article-file', '.txt,.pdf,.docx', ui.articleFile)}<small lang="vi">Hỗ trợ TXT, PDF có lớp chữ hoặc DOCX.</small>
     <button class="button primary" type="submit">${icon('spark')} ${ui.analyzeAndSave}</button></form></section>
-    <section class="panel content-panel"><h2>${ui.savedArticles}</h2><div class="article-list">${ctx.data.articles.length ?
-      ctx.data.articles.slice().reverse().map(article => action('article', escape(article.title), 'secondary', `data-id="${escape(article.id)}"`)).join('') :
-      '<p lang="vi">Chưa có bài đọc.</p>'}</div>
-    <h2>${ui.recommendations}</h2>${suggested.length ? suggested.map(({ item, hits }) => `<div class="suggestion"><span><strong lang="ja">${escape(item.jp)}</strong><small>${ui.article} ${fmt(hits)}件</small></span>
+    <section class="panel content-panel"><h2>${ui.recommendations}</h2>${suggested.length ? suggested.map(({ item, hits }) => `<div class="suggestion"><span><strong lang="ja">${escape(item.jp)}</strong><small>${ui.article} ${fmt(hits)}件</small></span>
       ${action('enroll', ui.add, 'secondary compact', `data-id="${item.id}"`)}${action('dismiss', ui.skip, 'text-button compact', `data-id="${item.id}"`)}</div>`).join('') : '<p lang="vi">Các mục mới đã gặp sẽ xuất hiện ở đây.</p>'}
     </section></div>
     ${active ? articleView(ctx, active) : ''}
-    <section class="panel content-panel"><h2>${ui.savedExamples}</h2>${ctx.data.examples.length ? ctx.data.examples.slice().reverse().map(example =>
-      `<p class="example"><strong lang="ja">${escape(example.quote)}</strong><span>${escape(example.title || ui.article)}${example.source ? ' · ' + escape(example.source) : ''}</span>${action('delete-example', ui.deleteSentence, 'text-button compact', `data-id="${escape(example.id)}"`)}</p>`).join('') : '<p lang="vi">Mở một bài đọc và lưu câu bạn muốn ôn lại.</p>'}</section>`
+    <div class="saved-reading-grid">
+      <section class="panel content-panel"><h2>${ui.savedExamples}</h2><div class="saved-reading-list">${ctx.data.examples.length ? ctx.data.examples.slice().reverse().map(example =>
+        `<div class="saved-reading-row">${readingDelete('delete-example', ui.deleteSentence, example.id)}<div class="saved-reading-content"><strong lang="ja">${escape(example.quote)}</strong><small>${escape(example.title || ui.article)}${example.source ? ' · ' + escape(example.source) : ''}</small></div></div>`).join('') : '<p lang="vi">Mở một bài đọc và lưu câu bạn muốn ôn lại.</p>'}</div></section>
+      <section class="panel content-panel"><h2>${ui.savedArticles}</h2><div class="saved-reading-list">${ctx.data.articles.length ? ctx.data.articles.slice().reverse().map(article =>
+        `<div class="saved-reading-row">${readingDelete('delete-article', ui.deleteArticle, article.id)}<button type="button" class="saved-reading-title" data-action="article" data-id="${escape(article.id)}">${escape(article.title)}</button></div>`).join('') : '<p lang="vi">Chưa có bài đọc.</p>'}</div></section>
+    </div>`
+}
+
+function readingDelete(actionName, label, id) {
+  return `<button type="button" class="saved-reading-delete" data-action="${actionName}" data-id="${escape(id)}" aria-label="${escape(label)}" title="${escape(label)}">×</button>`
 }
 
 function articleView(ctx, article) {
@@ -350,7 +355,6 @@ function articleView(ctx, article) {
   const uniqueVocabulary = new Set(result.vocabularyMatches.filter(match => match.ids.length === 1).flatMap(match => match.ids)).size
   const lines = article.text.split(/(?<=[。！？])|\n/u).map(value => value.trim()).filter(Boolean)
   return `<section class="panel content-panel"><h2>${escape(article.title)}</h2>
-   ${action('delete-article', ui.deleteArticle, 'text-button compact', `data-id="${escape(article.id)}"`)}
   <p>${escape([article.source, date(article.at)].filter(Boolean).join(' · '))}</p>
   <div class="tags">${pill(`${ui.matchedTokens} ${result.coveredTokens} / ${result.tokens}`, 'green')}
   ${pill(`${ui.uniqueWords} ${uniqueVocabulary}`)}${pill(`${ui.grammarMatches} ${result.grammarMatches.length}`, 'lilac')}

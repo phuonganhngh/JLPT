@@ -225,3 +225,16 @@ dialog::backdrop { background: #14251d80; }
   .lesson-steps button { width: auto; }
   .rating-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
+
+/* Compact saved reading lists */
+.saved-reading-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; margin-top: 15px; align-items: start; }
+.saved-reading-grid > section { min-width: 0; }
+.saved-reading-list { display: grid; gap: 4px; }
+.saved-reading-row { display: grid; grid-template-columns: 32px minmax(0,1fr); align-items: start; gap: 6px; padding: 4px 0; border-bottom: 1px solid #e8e1d8; }
+.saved-reading-delete { width: 32px; min-height: 36px; padding: 0; border: 0; background: transparent; color: #876d66; font-size: 20px; cursor: pointer; }
+.saved-reading-delete:hover, .saved-reading-delete:focus-visible { color: #a43d35; background: #f6e7e2; border-radius: 6px; }
+.saved-reading-content { min-width: 0; overflow-wrap: anywhere; padding: 6px 0; }
+.saved-reading-content small { display: block; margin-top: 2px; }
+.saved-reading-title { text-align: left; min-width: 0; overflow-wrap: anywhere; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; padding: 8px 0; }
+.saved-reading-title:hover { text-decoration: underline; }
+@media (max-width: 600px) { .saved-reading-grid { grid-template-columns: minmax(0,1fr); gap: 10px; } }
