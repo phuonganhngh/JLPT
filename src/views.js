@@ -40,8 +40,8 @@ const routeLabel = {
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
 }
 const fmt = number => new Intl.NumberFormat('ja-JP').format(number)
-const date = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'medium', timeZone: 'Asia/Tokyo' }).format(new Date(value))
-const time = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Tokyo' }).format(new Date(value))
+const date = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'medium' }).format(new Date(value))
+const time = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'short', timeStyle: 'short' }).format(new Date(value))
 const jp = value => `<span lang="ja">${escape(value)}</span>`
 const action = (name, title, styles = 'secondary', data = '') =>
   `<button type="button" class="button ${styles}" data-action="${name}" ${data}>${title}</button>`
@@ -106,7 +106,7 @@ export function today(ctx) {
   const locked = ctx.level === 'N1' && ctx.needsUnlock
   const courseAction = locked ? link('unlock', ui.n1Unlock, 'primary') : link('settings', ui.importCourse, 'primary')
   return `<div class="welcome">
-      <p class="date-heading">${escape(new Intl.DateTimeFormat('ja-JP', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Tokyo' }).format(new Date()))}</p>
+      <p class="date-heading">${escape(new Intl.DateTimeFormat('ja-JP', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))}</p>
       <h1>${game.focus ? ui.today : ui.todayWithFox}</h1></div>
     <div class="today-layout">
       ${game.focus ? '' : foxWorld(game, summary, ctx.ui.celebrate)}
