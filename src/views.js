@@ -378,14 +378,21 @@ function articleView(ctx, article) {
 }
 
 export function settings(ctx) {
-  return heading(ui.settings) + (ctx.needsUnlock ? link('unlock', ui.n1Unlock) : '')
+  return heading(ui.settings) + (ctx.needsUnlock ? link('unlock', ui.n1Unlock) : ctx.needsCourseUpdate ? courseUpdateNotice() : '')
+}
+
+export function courseUpdateNotice() {
+  return `<section class="panel content-panel"><h2>${ui.courseUpdate}</h2>
+    <p lang="vi">Đã có bộ từ vựng N1 mở rộng từ Tettei và Riki. Dùng mã mở giáo trình hiện tại để cập nhật trên thiết bị này. Lịch ôn và tiến độ vẫn được giữ.</p>
+    ${link('unlock', ui.courseUpdate, 'primary')}</section>`
 }
 
 export function unlock(ctx) {
-  if (!ctx.needsUnlock) return heading(`N1${ui.course}`) + blank(ui.courseUnlocked, 'Bạn có thể tiếp tục học trên thiết bị này.', link('today', ui.today, 'primary'))
-  return heading(ui.n1Unlock) + `<section class="panel content-panel unlock-panel"><form class="stack" data-form="unlock">
+  if (!ctx.needsUnlock && !ctx.needsCourseUpdate) return heading(`N1${ui.course}`) + blank(ui.courseUnlocked, 'Bạn có thể tiếp tục học trên thiết bị này.', link('today', ui.today, 'primary'))
+  const title = ctx.needsCourseUpdate ? ui.courseUpdate : ui.n1Unlock
+  return heading(title) + `<section class="panel content-panel unlock-panel"><form class="stack" data-form="unlock">
     <label>${ui.password} <input type="password" name="access" placeholder="${ui.passwordPlaceholder}" required autocomplete="off" spellcheck="false"></label>
-    <button class="button primary" type="submit">${ui.unlockAction} ${icon('arrow')}</button></form></section>`
+    <button class="button primary" type="submit">${ctx.needsCourseUpdate ? ui.courseUpdate : ui.unlockAction} ${icon('arrow')}</button></form></section>`
 }
 
 export function backupConfirmation() {

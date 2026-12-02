@@ -12,7 +12,7 @@ import { load, readSyncState, update, writeSyncState } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, dueQueue } from './model.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
-import { unlockCourse } from './hosted-course.js'
+import { installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
 import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
@@ -22,7 +22,8 @@ import * as views from './views.js'
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
 const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
-const lockedCourse = syncPreview || import.meta.env.MODE === 'hosted-locked'
+const publishedCourse = import.meta.env.MODE === 'hosted-locked'
+const lockedCourse = syncPreview || publishedCourse
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
@@ -45,10 +46,11 @@ function context() {
   const items = catalogs(data, level)
   const byId = new Map(items.map(item => [item.id, item]))
   const needsUnlock = lockedCourse && !Object.values(data.packs).some(pack => pack.level === 'N1')
+  const needsCourseUpdate = publishedCourse && needsHostedCourseUpdate(data.packs)
   const lessons = availableUnits(items, level)
   const lesson = lessons.find(entry => entry.id === data.activeLesson)
     ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
-  return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock }
+  return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
 }
 
 const sync = lockedCourse ? createSyncPanel(root, {
@@ -70,6 +72,9 @@ function render(petEvent) {
     main.insertAdjacentHTML('afterbegin', '<div class="actions"><a href="#settings" class="pill green" data-sync-status aria-live="polite"></a></div>')
     if (ctx.route === 'settings') main.insertAdjacentHTML('beforeend', syncPanel)
     sync.paint()
+  }
+  if (ctx.needsCourseUpdate && ctx.level === 'N1' && ['today', 'library'].includes(ctx.route)) {
+    root.querySelector('main').insertAdjacentHTML('afterbegin', views.courseUpdateNotice())
   }
   if (ctx.route !== petRoute) {
     if (ctx.route === 'today') petEvent ??= { name: 'greet', source: 'opening' }
@@ -110,11 +115,11 @@ async function save(change) {
 }
 
 async function openHostedCourse(accessKey) {
-  const response = await fetch(new URL('n1-locked.json', location.href))
+  const response = await fetch(new URL('n1-locked.json', location.href), { cache: 'no-cache' })
   if (!response.ok) throw new Error('Chưa tải được giáo trình. Hãy thử lại.')
   const envelope = await response.json()
   const pack = validatePack(await unlockCourse(envelope, accessKey))
-  await save(next => { next.packs[pack.datasetId] = pack })
+  await save(next => installHostedPack(next.packs, pack, publishedCourse))
   level = pack.level
 }
 

@@ -20,6 +20,7 @@ export const ui = {
   noUnits: 'このレベルのユニットはありません', addReview: '復習に追加', finishUnit: 'ユニットを完了',
   noCourse: '教材がありません', importCourse: '教材を読み込む', unlock: '教材のロック解除', n1Unlock: 'N1教材のロック解除',
   unlockAction: 'ロックを解除', courseUnlocked: '教材のロック解除済み', password: 'パスワード', passwordPlaceholder: 'パスワードを入力',
+  courseUpdate: 'N1教材を更新',
   keyword: 'キーワード', searchPlaceholder: '日本語・かな・漢越音・意味で検索…', kind: '項目の種類', all: 'すべて',
   category: '分野', allCategories: 'すべての分野', noResults: '該当する項目がありません', page: 'ページ', previousPage: '前へ',
 

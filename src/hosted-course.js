@@ -1,3 +1,20 @@
+const hostedN1Id = 'tettei-new-n1'
+export const hostedN1Revision = 2
+
+export function needsHostedCourseUpdate(packs) {
+  const pack = packs[hostedN1Id]
+  return Boolean(pack && (pack.contentRevision ?? 1) < hostedN1Revision)
+}
+
+export function installHostedPack(packs, pack, requireCurrent = false) {
+  if (requireCurrent && (pack.datasetId !== hostedN1Id || !(pack.contentRevision >= hostedN1Revision))) {
+    throw new Error('Chưa tải được bản N1 mới. Hãy thử lại sau.')
+  }
+  const existing = packs[pack.datasetId]
+  if (existing && (existing.contentRevision ?? 1) > (pack.contentRevision ?? 1)) return
+  packs[pack.datasetId] = pack
+}
+
 function decodeBase64(text) {
   return Uint8Array.from(atob(text), char => char.charCodeAt(0))
 }
