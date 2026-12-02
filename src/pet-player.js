@@ -23,6 +23,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
   let lastLook = 0
   let stroke
   const renderer = createPetRenderer(now)
+  let rig
+  let rigModule
+  let rigFailed = false
   let roomOffset = 0
   let spriteKey
   let nextIdle = 0
@@ -52,11 +55,44 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     if (isPaused) {
       clearTimeout(timer)
       renderer.pause()
+      rig?.pause()
     } else {
       renderer.resume()
+      rig?.resume()
+      mountRig()
       paint()
       schedule()
     }
+  }
+
+  let rigTarget
+  function mountRig() {
+    const target = scene
+    if (reduced() || paused() || rigFailed || rigTarget === target || !target?.querySelector('[data-pet-rig]')) return
+    rigTarget = target
+    void import('./pet-rig.js').then(module => {
+      if (target !== scene) return null
+      rigModule = module
+      return module.createBabyRig(target, () => {
+        if (scene !== target) return
+        rig?.destroy()
+        rig = undefined
+        rigFailed = true
+        spriteKey = undefined
+        paint()
+      })
+    }).then(player => {
+      if (target !== scene) return player?.destroy()
+      rig = player
+      rigFailed = !player
+      if (paused()) rig?.pause()
+      paint()
+    }).catch(() => {
+      if (target === scene) {
+        rigFailed = true
+        paint()
+      }
+    })
   }
 
   function reduced() { return preference || media.matches }
@@ -71,6 +107,15 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
 
   function sprite(name) {
     const layer = scene.querySelector('[data-pet-sprite]')
+    if (rig && !reduced() && rigModule.rigCanPlay(state?.name ?? 'idle')) {
+      if (spriteKey !== null) renderer.stop(layer)
+      spriteKey = null
+      scene.querySelector('[data-pet-object]').hidden = true
+      rig.show(state ?? { name: 'idle' })
+      return
+    }
+    if (!reduced() && rigTarget === scene && !rig && !rigFailed && state?.name === 'greet') return
+    rig?.stop()
     const clip = reduced() ? null : petClip(config.stage, name)
     const move = state
     const key = clip ? move : null
@@ -158,6 +203,10 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const time = now()
     const next = nextPetMove(state, name, source, time, object)
     if (next === state) return false
+    if (rig && !reduced() && name === 'feed') {
+      next.duration = 3200
+      next.ends = time + next.duration
+    }
     if (source !== 'idle') lastInteraction = time
     if (name === 'walk' || name === 'run') {
       const distance = name === 'run' ? 10 : 6
@@ -177,6 +226,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     observer?.disconnect()
     clearTimeout(timer)
     renderer.stop()
+    rig?.destroy()
+    rig = undefined
+    rigTarget = undefined
     spriteKey = undefined
     scene = target
     config = nextConfig
@@ -193,10 +245,13 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       roomOffset = 0
     }
     observer?.observe(scene)
-    if (!reduced()) renderer.preload(petClip(config.stage, 'blink'), petArt(config.stage, config.pose))
+    if (!reduced() && (rigFailed || !scene.querySelector('[data-pet-rig]'))) {
+      renderer.preload(petClip(config.stage, 'blink'), petArt(config.stage, config.pose))
+    }
     if (paused()) renderer.pause()
     else renderer.resume()
     applyMotionSettings(paused())
+    mountRig()
     if (!event || !play(event.name, event.source, event.object)) {
       paint()
       schedule()

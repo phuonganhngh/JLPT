@@ -45,6 +45,7 @@ function petLayers(game, summary, pose, interactive) {
   const src = petArt(summary.stage, pose)
   const style = poseStyle(petPoseName(summary.stage, pose))
   const label = `${escape(game.name)} · ${foxStagesJa[summary.stage]}`
+  const rig = interactive && summary.stage === 0 && pose === 'sitting' && !game.wear
   const interaction = interactive ? `<div class="pet-touch" role="group" aria-label="${petJa.controls}">
     <button type="button" class="pet-hit pet-hit-ear" data-pet-action="ears" aria-label="${petJa.ear}" title="${petJa.ear}"></button>
     <button type="button" class="pet-hit pet-hit-head" data-pet-action="pet" aria-label="${petJa.head}" title="${petJa.head}"></button>
@@ -53,11 +54,13 @@ function petLayers(game, summary, pose, interactive) {
   return `<div class="pet-actors">
     <div class="pet-body" role="img" aria-label="${label}">
       <canvas class="pet-sprite" data-pet-sprite width="256" height="256" aria-hidden="true" hidden></canvas>
+      ${rig ? '<canvas class="pet-rig" data-pet-rig aria-hidden="true" hidden></canvas>' : ''}
       <img class="fox-character pet-pose is-active" src="${src}" alt="" decoding="async" style="${style}" data-pet-pose>
       <img class="fox-character pet-pose" src="${src}" alt="" decoding="async" style="${style}" data-pet-pose>
       ${interactive && game.wear ? illustration(`item-${game.wear}`, { style: `fox-accessory wear-${game.wear}`, immediate: true }) : ''}
     </div>
     <img class="pet-prop" data-pet-object alt="" hidden>
+    ${rig ? '<img class="pet-rig-prop" data-pet-rig-prop alt="" hidden>' : ''}
     <span class="pet-effect" aria-hidden="true"><i></i><i></i><i></i></span>
     ${interaction}
   </div>`

@@ -8,12 +8,14 @@
   animation: pet-breath 5.1s ease-in-out infinite;
 }
 .world-fox:not([data-pet-state="idle"]):not([data-pet-state="rest"]) .pet-body { animation-play-state: paused; }
-.pet-pose, .pet-sprite { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pet-pose, .pet-sprite, .pet-rig { position: absolute; inset: 0; width: 100%; height: 100%; }
 .pet-pose { opacity: 0; object-fit: contain; transition: opacity .15s ease-out;
   transform-origin: 0 0; transform: translate(var(--pose-x), var(--pose-y)) scale(var(--pose-scale));
 }
 .pet-pose.is-active { opacity: 1; }
-.pet-sprite:not([hidden]) ~ .pet-pose { opacity: 0; transition: none; }
+.pet-sprite:not([hidden]) ~ .pet-pose, .pet-rig:not([hidden]) ~ .pet-pose { opacity: 0; transition: none; }
+.world-fox[data-pet-rig-active] .pet-body { animation: none; }
+.pet-rig-prop { position: absolute; z-index: 3; height: auto; transform: translate(-50%, -89%); pointer-events: none; }
 /* The prop sits in the foreground only alongside the body, below the muzzle. */
 .pet-prop {
   position: absolute; inset-block-end: 4%; inset-inline-end: 2%; width: 21%; height: 21%;
