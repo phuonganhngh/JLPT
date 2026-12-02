@@ -1,29 +1,31 @@
 .pet-actors { position: relative; width: 100%; aspect-ratio: 1; }
 .world-fox .pet-actors { translate: var(--pet-room-offset, 0%) 0; transition: translate 1.18s linear; }
 .world-fox[data-pet-state="run"] .pet-actors { transition-duration: .95s; }
-[data-pet-mirror] .pet-sprite { scale: -1 1; }
 .pet-body { position: absolute; inset: 0; isolation: isolate; }
 .world-fox .pet-body {
   filter: drop-shadow(0 13px 13px #64413049);
-  transform-origin: 49% 78%;
+  transform-origin: 50% 92.1875%;
   animation: pet-breath 5.1s ease-in-out infinite;
 }
-.world-fox[data-pet-pose="sleeping"] .pet-body { animation-duration: 7.1s; }
+.world-fox:not([data-pet-state="idle"]):not([data-pet-state="rest"]) .pet-body { animation-play-state: paused; }
 .pet-pose, .pet-sprite { position: absolute; inset: 0; width: 100%; height: 100%; }
-.pet-pose { opacity: 0; object-fit: contain; transition: opacity .2s ease-out; }
+.pet-pose { opacity: 0; object-fit: contain; transition: opacity .15s ease-out;
+  transform-origin: 0 0; transform: translate(var(--pose-x), var(--pose-y)) scale(var(--pose-scale));
+}
 .pet-pose.is-active { opacity: 1; }
 .pet-sprite:not([hidden]) ~ .pet-pose { opacity: 0; transition: none; }
-.pet-sprite {
-  background-repeat: no-repeat;
-}
+/* The prop sits in the foreground only alongside the body, below the muzzle. */
 .pet-prop {
-  position: absolute; bottom: 15%; right: 2%; width: 24%; height: 24%;
+  position: absolute; inset-block-end: 4%; inset-inline-end: 2%; width: 21%; height: 21%;
   object-fit: contain; z-index: 2; filter: drop-shadow(0 2px 3px #64413046);
 }
 .world-fox[data-pet-state="feed"] .pet-prop, .world-fox[data-pet-state="play"] .pet-prop {
-  right: auto; left: 13%; bottom: 12%; width: 18%; height: 18%;
+  inset-inline-start: calc(var(--pet-dish, 14%) - 9%); inset-inline-end: auto;
+  inset-block-end: 6.5%; width: 18%; height: 12%; object-position: bottom center; z-index: 0;
 }
-.stage-1 .world-fox[data-pet-state="feed"] .pet-prop, .stage-1 .world-fox[data-pet-state="play"] .pet-prop { left: 48%; }
+.world-fox[data-pet-state="feed"] .pet-body, .world-fox[data-pet-state="play"] .pet-body { z-index: 1; }
+.stage-1 { --pet-dish: 76%; }
+.stage-4 { --pet-dish: 20%; }
 .pet-touch, .pet-effect { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
 .pet-hit {
   position: absolute; pointer-events: auto; touch-action: pan-y;
@@ -39,7 +41,7 @@
 .pet-hit-belly { --part-x: 36%; --part-y: 68%; --part-w: 34%; --part-h: 25%; }
 .fox-world:not(.stage-0) .pet-hit { left: calc(var(--part-x) + 9% - var(--part-w) / 2); }
 .pet-items {
-  display: flex; gap: 5px; position: absolute; z-index: 4; right: 9px; bottom: 9px;
+  display: flex; justify-content: end; gap: 6px; position: relative; z-index: 4; padding-block-start: 8px;
 }
 .pet-items button {
   display: grid; place-items: center; width: 44px; height: 44px; padding: 5px;
@@ -49,7 +51,7 @@
 .pet-items img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
 .pet-movement { position: relative; align-self: center; font-size: 11px; }
 .pet-movement summary { cursor: pointer; border-radius: 8px; padding: 4px 6px; background: #fff8efee; }
-.pet-movement > div { position: absolute; right: 0; bottom: 30px; padding: 4px; background: #fff8ef; border-radius: 8px; }
+.pet-movement > div { position: absolute; right: 0; top: calc(100% + 4px); padding: 4px; background: #fff8ef; border-radius: 8px; }
 .pet-movement button { min-width: 75px; width: max-content; height: 34px; }
 .pet-effect i {
   position: absolute; left: 24%; top: 29%; width: 9%; aspect-ratio: 1;
@@ -85,7 +87,4 @@
 @media (prefers-reduced-motion: reduce) {
   :is(.pet-actors, .pet-body, .pet-pose, .pet-effect i, .world-season i) { animation: none !important; transition: none !important; translate: none !important; }
   .pet-effect { display: none; }
-}
-@media (max-width: 600px) {
-  .pet-items { right: 7px; bottom: 7px; }
 }

@@ -23,7 +23,7 @@
   width: 72%; margin-left: auto; object-position: center 64%;
 }
 .world-light { z-index: -1; background: linear-gradient(90deg, #fff4e5 1%, #fff4e5ef 28%, #fff4e587 43%, transparent 65%); }
-.world-copy { position: relative; z-index: 3; width: min(51%, 360px); padding: 30px 0 30px clamp(20px, 4vw, 43px); }
+.world-copy { position: relative; z-index: 3; width: min(51%, 360px); padding: 30px 0 30px clamp(20px, 4vw, 43px); pointer-events: none; }
 .world-home { display: inline-block; background: #fffaf1db; border: 1px solid #e8cec0; color: #76564b; border-radius: 999px; padding: 5px 11px; font-size: 12px; font-weight: 700; }
 .world-copy h2 { margin: 10px 0 6px; font: 650 clamp(37px, 5.5vw, 65px)/.99 var(--display); overflow-wrap: anywhere; letter-spacing: -.055em; }
 .world-stage { color: #684f40; font-size: 13px; font-weight: 700; margin: 11px 0 16px; }
@@ -33,13 +33,13 @@
 .world-xp { margin: 7px 0 12px; color: #634a3a; font-size: 12px; font-weight: 720; }
 .world-xp span { font-weight: 550; }
 .world-gate { font-size: 12px; color: #65483a; margin: 0 0 9px; }
-.button.world-button { color: #65473e; background: #fff8ef; border-color: #e4cbbd; border-radius: 10px; }
+.button.world-button { color: #65473e; background: #fff8ef; border-color: #e4cbbd; border-radius: 10px; pointer-events: auto; }
 .button.world-button:hover { background: #f9e5dc; }
-.world-fox { position: absolute; right: 7%; bottom: -5%; width: min(46%, 335px); z-index: 1; aspect-ratio: 1; pointer-events: none; }
-.home-room .world-fox { right: 9%; bottom: -8%; }
+.world-fox { position: absolute; right: 7%; bottom: -10px; width: min(46%, 335px); z-index: 1; aspect-ratio: 1; pointer-events: none; }
+.home-room .world-fox { right: 9%; bottom: -14px; }
 .stage-1 .world-fox { width: min(48%, 350px); }
-.stage-2 .world-fox { width: min(49%, 360px); }
-.stage-3 .world-fox, .stage-4 .world-fox { width: min(52%, 386px); }
+.stage-2 .world-fox { width: min(49%, 350px); }
+.stage-3 .world-fox, .stage-4 .world-fox { width: min(52%, 354px); }
 .fox-hello { display: block; position: absolute; right: 1%; top: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #ecd6c5; border-radius: 11px 11px 11px 3px; background: #fffdf1f2; color: #67482f; font-size: 12px; font-weight: 650; }
 .fox-accessory { position: absolute; z-index: 2; max-width: 30%; width: 28%; min-width: 0; object-fit: contain; top: 13%; left: 26%; filter: drop-shadow(0 3px 3px #65413655); }
 .fox-accessory.wear-glasses { top: 36%; width: 29%; }

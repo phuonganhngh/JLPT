@@ -1,3 +1,4 @@
+import { poseStyle } from './pet-alignment.js'
 import { foxStages, petClip } from './pet-frames.js'
 import { items, stages, growth } from './kitsune.js'
 import { escape } from './markup.js'
@@ -25,9 +26,13 @@ function avatarKey(stage, pose) {
   return `fox-${pose}`
 }
 
+export function petPoseName(stage, pose) {
+  const name = avatarKey(stage, pose)
+  return art[`./assets/kitsune/${name}.webp`] ? name : `fox-${foxStages[stage]}`
+}
+
 export function petArt(stage, pose, object) {
-  return pose === 'object' ? art[`./assets/kitsune/item-${object}.webp`]
-    : art[`./assets/kitsune/${avatarKey(stage, pose)}.webp`] ?? art[`./assets/kitsune/fox-${foxStages[stage]}.webp`]
+  return art[`./assets/kitsune/${pose === 'object' ? 'item-' + object : petPoseName(stage, pose)}.webp`]
 }
 
 function foxPose(game, summary, pose) {
@@ -38,6 +43,7 @@ function foxPose(game, summary, pose) {
 
 function petLayers(game, summary, pose, interactive) {
   const src = petArt(summary.stage, pose)
+  const style = poseStyle(petPoseName(summary.stage, pose))
   const label = `${escape(game.name)} · ${foxStagesJa[summary.stage]}`
   const interaction = interactive ? `<div class="pet-touch" role="group" aria-label="${petJa.controls}">
     <button type="button" class="pet-hit pet-hit-ear" data-pet-action="ears" aria-label="${petJa.ear}" title="${petJa.ear}"></button>
@@ -46,9 +52,9 @@ function petLayers(game, summary, pose, interactive) {
   </div>` : ''
   return `<div class="pet-actors">
     <div class="pet-body" role="img" aria-label="${label}">
-      <span class="pet-sprite" data-pet-sprite aria-hidden="true" hidden></span>
-      <img class="fox-character pet-pose is-active" src="${src}" alt="" decoding="async" data-pet-pose>
-      <img class="fox-character pet-pose" src="${src}" alt="" decoding="async" data-pet-pose>
+      <canvas class="pet-sprite" data-pet-sprite width="256" height="256" aria-hidden="true" hidden></canvas>
+      <img class="fox-character pet-pose is-active" src="${src}" alt="" decoding="async" style="${style}" data-pet-pose>
+      <img class="fox-character pet-pose" src="${src}" alt="" decoding="async" style="${style}" data-pet-pose>
       ${interactive && game.wear ? illustration(`item-${game.wear}`, { style: `fox-accessory wear-${game.wear}`, immediate: true }) : ''}
     </div>
     <img class="pet-prop" data-pet-object alt="" hidden>
@@ -71,7 +77,7 @@ export function foxWorld(game, summary) {
   const backdrop = `home-${phase.art}${winter ? '-winter' : ''}`
   const furniture = game.furniture === 'cushion' && winter ? 'cushion-winter' : game.furniture
   const movements = locomotion.filter(([name]) => petClip(summary.stage, name))
-  return `<section class="fox-world season-${game.season} home-${phase.art} stage-${summary.stage}" aria-label="${homesJa[phase.art]}">
+  return `<div class="pet-home" data-pet-home><section class="fox-world season-${game.season} home-${phase.art} stage-${summary.stage}" aria-label="${homesJa[phase.art]}">
     ${illustration(backdrop, { style: 'world-background', immediate: true })}
     <span class="world-light" aria-hidden="true"></span>
     <div class="world-copy">
@@ -87,16 +93,17 @@ export function foxWorld(game, summary) {
       ${petLayers(game, summary, pose, true)}
       <span class="fox-hello" data-pet-words data-default="${reactions[pose]}" role="status" lang="ja">${reactions[pose]}</span>
     </div>
+    ${furniture ? illustration(`item-${furniture}`, { style: 'world-furniture' }) : ''}
+    <div class="world-season" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    ${game.season === 'summer' ? illustration('season-summer', { style: 'summer-flowers' }) : ''}
+  </section>
     <div class="pet-items" role="group" aria-label="${petJa.controls}">
       ${movements.length ? `<details class="pet-movement"><summary>${petJa.controls}</summary><div>${movements.map(([name, label]) =>
         `<button type="button" data-pet-action="${name}">${label}</button>`).join('')}</div></details>` : ''}
       <button type="button" data-pet-action="play" aria-label="${petJa.toy}" title="${petJa.toy}">${illustration('item-toy', { immediate: true })}</button>
       <button type="button" data-pet-action="feed" aria-label="${petJa.treat}" title="${petJa.treat}">${illustration('item-taiyaki', { immediate: true })}</button>
     </div>
-    ${furniture ? illustration(`item-${furniture}`, { style: 'world-furniture' }) : ''}
-    <div class="world-season" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    ${game.season === 'summer' ? illustration('season-summer', { style: 'summer-flowers' }) : ''}
-  </section>`
+  </div>`
 }
 
 export function rewardsStrip(game) {

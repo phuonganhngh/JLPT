@@ -1,6 +1,8 @@
 import { availableIdleMove, idleDelay, nextPetMove } from './pet-motion.js'
 import { petJa } from './ui-ja.js'
-import { petArt } from './kitsune-views.js'
+import { petArt, petPoseName } from './kitsune-views.js'
+import { poseStyle } from './pet-alignment.js'
+import { createPetRenderer } from './pet-renderer.js'
 import { petClip } from './pet-frames.js'
 
 const motionKey = 'kitsune-pet-reduced-motion'
@@ -20,11 +22,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
   let lastInteraction = now()
   let lastLook = 0
   let stroke
-  let animation
+  const renderer = createPetRenderer(now)
   let roomOffset = 0
-  const atlases = new Map()
   let spriteKey
-  let paintId = 0
   let nextIdle = 0
 
   const observer = typeof IntersectionObserver === 'function'
@@ -51,9 +51,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     applyMotionSettings(isPaused)
     if (isPaused) {
       clearTimeout(timer)
-      animation?.pause()
+      renderer.pause()
     } else {
-      animation?.play()
+      renderer.resume()
       paint()
       schedule()
     }
@@ -72,34 +72,24 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
   function sprite(name) {
     const layer = scene.querySelector('[data-pet-sprite]')
     const clip = reduced() ? null : petClip(config.stage, name)
-    const key = clip ? `${clip.url}:${state?.started}` : ''
+    const move = state
+    const key = clip ? move : null
     if (key === spriteKey) return
     spriteKey = key
-    const index = ++paintId
-    layer.hidden = true
-    animation?.cancel()
-    animation = undefined
-    layer.style.removeProperty('background-image')
-    if (!clip) return
-    if (!atlases.has(clip.url)) {
-      const image = new Image()
-      image.src = clip.url
-      atlases.set(clip.url, image.decode().catch(() => false))
+    if (!clip) {
+      renderer.stop(layer)
+      return
     }
-    void atlases.get(clip.url).then(loaded => {
-      if (loaded === false || index !== paintId || !scene?.isConnected || reduced()) return
-      if (state?.ends && state.ends <= now()) return
-      layer.style.backgroundImage = `url("${clip.url}")`
-      layer.style.backgroundSize = `${clip.columns * 100}% ${clip.rows * 100}%`
-      const positions = clip.sequence.map((cell, i) => ({
-        backgroundPosition: `${cell % clip.columns * 100 / (clip.columns - 1)}% ${Math.floor(cell / clip.columns) * 100 / (clip.rows - 1)}%`,
-        offset: i / clip.sequence.length, easing: 'steps(1, end)',
-      }))
-      positions.push({ ...positions.at(-1), offset: 1 })
-      layer.hidden = false
-      animation = layer.animate(positions, { duration: clip.duration, fill: 'both' })
-      animation.currentTime = Math.min(clip.duration, now() - (state?.started ?? now()))
-      if (paused()) animation.pause()
+    const base = config.pose
+    renderer.show({ canvas: layer, clip, stage: config.stage,
+      art: petArt(config.stage, base), name: petPoseName(config.stage, base),
+      neutral: petPoseName(config.stage, 'sitting'),
+      hold: !move.duration, mirror: move.mirror, duration: move.duration,
+      onStart() {
+        if (move !== state || !move.duration) return
+        move.ends = now() + move.duration
+        schedule()
+      },
     })
   }
 
@@ -107,17 +97,21 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     if (!scene) return
     const move = state ?? { name: 'idle' }
     const pose = move.pose ?? config.pose
-    const art = petArt(config.stage, pose)
+    const fallback = !reduced() && petClip(config.stage, move.cue) ? config.pose : pose
+    const art = petArt(config.stage, fallback)
     const images = scene.querySelectorAll('[data-pet-pose]')
     const active = scene.querySelector('[data-pet-pose].is-active')
     if (active.getAttribute('src') !== art && !Array.from(images).some(image => image.dataset.pending === art)) {
       const incoming = Array.from(images).find(image => image !== active)
       incoming.dataset.pending = art
       incoming.src = art
+      incoming.style.cssText = poseStyle(petPoseName(config.stage, fallback))
       const finish = () => {
         if (incoming.dataset.pending !== art) return
         delete incoming.dataset.pending
-        if (!incoming.isConnected || petArt(config.stage, state?.pose ?? config.pose) !== art) return
+        if (!incoming.isConnected) return
+        const current = !reduced() && petClip(config.stage, state?.cue) ? config.pose : (state?.pose ?? config.pose)
+        if (petArt(config.stage, current) !== art) return
         active.classList.remove('is-active')
         incoming.classList.add('is-active')
       }
@@ -133,7 +127,6 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     scene.dataset.petState = move.name
     scene.dataset.petEffect = move.effect ?? ''
     scene.dataset.petPose = pose
-    scene.toggleAttribute('data-pet-mirror', Boolean(move.mirror))
     scene.style.setProperty('--pet-room-offset', `${roomOffset}%`)
     if (config.route !== 'today') scene.hidden = move.name === 'idle'
     sprite(move.cue)
@@ -183,9 +176,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const previous = config
     observer?.disconnect()
     clearTimeout(timer)
-    ++paintId
-    animation?.cancel()
-    animation = undefined
+    renderer.stop()
     spriteKey = undefined
     scene = target
     config = nextConfig
@@ -202,6 +193,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       roomOffset = 0
     }
     observer?.observe(scene)
+    if (!reduced()) renderer.preload(petClip(config.stage, 'blink'), petArt(config.stage, config.pose))
+    if (paused()) renderer.pause()
+    else renderer.resume()
     applyMotionSettings(paused())
     if (!event || !play(event.name, event.source, event.object)) {
       paint()
@@ -210,7 +204,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
   }
 
   function touch(control) {
-    if (!control || !scene?.closest('.fox-world')?.contains(control)) return false
+    if (!control || !scene?.closest('[data-pet-home]')?.contains(control)) return false
     const action = control.dataset.petAction
     const waking = action !== 'feed' && action !== 'play' && (state?.name === 'rest' || (!state && config.pose === 'sleeping'))
     return play(waking ? 'wake' : action, 'touch')
