@@ -1,6 +1,7 @@
 import { availableIdleMove, idleDelay, nextPetMove } from './pet-motion.js'
 import { petJa } from './ui-ja.js'
-import { petArt, petClip } from './kitsune-views.js'
+import { petArt } from './kitsune-views.js'
+import { petClip } from './pet-frames.js'
 
 const motionKey = 'kitsune-pet-reduced-motion'
 const defaultTiming = { now: () => performance.now(), random: Math.random }
@@ -18,6 +19,10 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
   let visible = true
   let lastInteraction = now()
   let lastLook = 0
+  let stroke
+  let animation
+  let roomOffset = 0
+  const atlases = new Map()
   let spriteKey
   let paintId = 0
   let nextIdle = 0
@@ -44,8 +49,11 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     if (!scene) return
     const isPaused = paused()
     applyMotionSettings(isPaused)
-    if (isPaused) clearTimeout(timer)
-    else {
+    if (isPaused) {
+      clearTimeout(timer)
+      animation?.pause()
+    } else {
+      animation?.play()
       paint()
       schedule()
     }
@@ -57,7 +65,6 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     preference = value
     try { localStorage.setItem(motionKey, value ? '1' : '0') } catch { /* the toggle still works for this session */ }
     if (scene) {
-      scene.style.removeProperty('--pet-look')
       updatePause()
     }
   }
@@ -70,18 +77,30 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     spriteKey = key
     const index = ++paintId
     layer.hidden = true
+    animation?.cancel()
+    animation = undefined
     layer.style.removeProperty('background-image')
     if (!clip) return
-    const image = new Image()
-    image.onload = () => {
-      if (index !== paintId || !scene?.isConnected || reduced()) return
-      layer.style.backgroundImage = `url("${clip.url}")`
-      layer.style.setProperty('--pet-frames', clip.frames)
-      layer.style.setProperty('--pet-cel-time', `${clip.duration}ms`)
-      layer.hidden = false
+    if (!atlases.has(clip.url)) {
+      const image = new Image()
+      image.src = clip.url
+      atlases.set(clip.url, image.decode().catch(() => false))
     }
-    image.onerror = () => { if (index === paintId) layer.hidden = true }
-    image.src = clip.url
+    void atlases.get(clip.url).then(loaded => {
+      if (loaded === false || index !== paintId || !scene?.isConnected || reduced()) return
+      if (state?.ends && state.ends <= now()) return
+      layer.style.backgroundImage = `url("${clip.url}")`
+      layer.style.backgroundSize = `${clip.columns * 100}% ${clip.rows * 100}%`
+      const positions = clip.sequence.map((cell, i) => ({
+        backgroundPosition: `${cell % clip.columns * 100 / (clip.columns - 1)}% ${Math.floor(cell / clip.columns) * 100 / (clip.rows - 1)}%`,
+        offset: i / clip.sequence.length, easing: 'steps(1, end)',
+      }))
+      positions.push({ ...positions.at(-1), offset: 1 })
+      layer.hidden = false
+      animation = layer.animate(positions, { duration: clip.duration, fill: 'both' })
+      animation.currentTime = Math.min(clip.duration, now() - (state?.started ?? now()))
+      if (paused()) animation.pause()
+    })
   }
 
   function paint() {
@@ -114,6 +133,8 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     scene.dataset.petState = move.name
     scene.dataset.petEffect = move.effect ?? ''
     scene.dataset.petPose = pose
+    scene.toggleAttribute('data-pet-mirror', Boolean(move.mirror))
+    scene.style.setProperty('--pet-room-offset', `${roomOffset}%`)
     if (config.route !== 'today') scene.hidden = move.name === 'idle'
     sprite(move.cue)
   }
@@ -145,6 +166,13 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const next = nextPetMove(state, name, source, time, object)
     if (next === state) return false
     if (source !== 'idle') lastInteraction = time
+    if (name === 'walk' || name === 'run') {
+      const distance = name === 'run' ? 10 : 6
+      const limit = 11
+      const nextOffset = roomOffset <= -distance ? Math.min(limit, roomOffset + distance) : Math.max(-limit, roomOffset - distance)
+      next.mirror = (nextOffset > roomOffset) !== (config.stage === 1)
+      roomOffset = nextOffset
+    }
     state = next
     paint()
     schedule()
@@ -156,18 +184,22 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     observer?.disconnect()
     clearTimeout(timer)
     ++paintId
+    animation?.cancel()
+    animation = undefined
     spriteKey = undefined
     scene = target
     config = nextConfig
     visible = true
     if (!scene) {
       state = null
+      stroke = null
       return
     }
     if (!previous || previous.route !== config.route || previous.pose !== config.pose) {
       state = null
       nextIdle = 0
       lastInteraction = now()
+      roomOffset = 0
     }
     observer?.observe(scene)
     applyMotionSettings(paused())
@@ -177,27 +209,38 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     }
   }
 
-  root.addEventListener('click', event => {
-    const control = event.target.closest('[data-pet-action]')
-    if (!control || !scene?.closest('.fox-world')?.contains(control)) return
+  function touch(control) {
+    if (!control || !scene?.closest('.fox-world')?.contains(control)) return false
     const action = control.dataset.petAction
     const waking = action !== 'feed' && action !== 'play' && (state?.name === 'rest' || (!state && config.pose === 'sleeping'))
-    play(waking ? 'wake' : action, 'touch')
+    return play(waking ? 'wake' : action, 'touch')
+  }
+
+  root.addEventListener('click', event => {
+    touch(event.target.closest('[data-pet-action]'))
   })
+  root.addEventListener('pointerdown', event => {
+    const control = event.target.closest('.pet-hit')
+    if (control) stroke = { control, pointer: event.pointerId, x: event.clientX, y: event.clientY }
+  })
+  const releaseStroke = event => { if (stroke?.pointer === event.pointerId) stroke = null }
+  window.addEventListener('pointerup', releaseStroke)
+  window.addEventListener('pointercancel', releaseStroke)
   root.addEventListener('pointermove', event => {
+    if (stroke?.pointer === event.pointerId && Math.hypot(event.clientX - stroke.x, event.clientY - stroke.y) > 12) {
+      touch(stroke.control)
+      stroke = null
+    }
     if (!scene || config.route !== 'today' || reduced() || paused() || (state?.pose ?? config.pose) === 'sleeping') return
-    if (!event.target.closest('.fox-world') || now() - lastLook < 60) return
+    if (!event.target.closest('.fox-world') || now() - lastLook < 380) return
     lastLook = now()
     const bounds = scene.getBoundingClientRect()
-    const factor = (event.clientX - bounds.left) / bounds.width - .5
-    scene.style.setProperty('--pet-look', `${Math.max(-4, Math.min(4, factor * 8))}px`)
-    lastInteraction = lastLook
-  }, { passive: true })
-  root.addEventListener('pointerout', event => {
-    if (event.target.closest('.fox-world') && !event.relatedTarget?.closest?.('.fox-world')) {
-      scene?.style.removeProperty('--pet-look')
+    const factor = (event.clientX - bounds.left) / bounds.width
+    if (factor < .4 || factor > .6) {
+      lastInteraction = lastLook
+      play(factor < .4 ? 'lookLeft' : 'lookRight', 'pointer')
     }
-  })
+  }, { passive: true })
   document.addEventListener('visibilitychange', updatePause)
   media.addEventListener('change', updatePause)
 

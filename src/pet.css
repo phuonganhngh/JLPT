@@ -1,29 +1,29 @@
 .pet-actors { position: relative; width: 100%; aspect-ratio: 1; }
+.world-fox .pet-actors { translate: var(--pet-room-offset, 0%) 0; transition: translate 1.18s linear; }
+.world-fox[data-pet-state="run"] .pet-actors { transition-duration: .95s; }
+[data-pet-mirror] .pet-sprite { scale: -1 1; }
 .pet-body { position: absolute; inset: 0; isolation: isolate; }
 .world-fox .pet-body {
-  translate: var(--pet-look, 0px) 0;
-  transition: translate .28s ease-out;
   filter: drop-shadow(0 13px 13px #64413049);
   transform-origin: 49% 78%;
   animation: pet-breath 5.1s ease-in-out infinite;
 }
 .world-fox[data-pet-pose="sleeping"] .pet-body { animation-duration: 7.1s; }
-.world-fox[data-pet-state="look"] .pet-actors { animation: pet-glance 1.4s ease-in-out both; }
-.world-fox[data-pet-state="walk"] .pet-actors { animation: pet-cross 1.15s ease-in-out; --pet-travel: -9%; }
-.world-fox[data-pet-state="run"] .pet-actors { animation: pet-cross .95s ease-in-out; --pet-travel: -16%; }
 .pet-pose, .pet-sprite { position: absolute; inset: 0; width: 100%; height: 100%; }
 .pet-pose { opacity: 0; object-fit: contain; transition: opacity .2s ease-out; }
 .pet-pose.is-active { opacity: 1; }
 .pet-sprite:not([hidden]) ~ .pet-pose { opacity: 0; transition: none; }
 .pet-sprite {
-  background-size: calc(var(--pet-frames) * 100%) 100%;
   background-repeat: no-repeat;
-  animation: pet-cels var(--pet-cel-time) steps(calc(var(--pet-frames) - 1), end) both;
 }
 .pet-prop {
   position: absolute; bottom: 15%; right: 2%; width: 24%; height: 24%;
   object-fit: contain; z-index: 2; filter: drop-shadow(0 2px 3px #64413046);
 }
+.world-fox[data-pet-state="feed"] .pet-prop, .world-fox[data-pet-state="play"] .pet-prop {
+  right: auto; left: 13%; bottom: 12%; width: 18%; height: 18%;
+}
+.stage-1 .world-fox[data-pet-state="feed"] .pet-prop, .stage-1 .world-fox[data-pet-state="play"] .pet-prop { left: 48%; }
 .pet-touch, .pet-effect { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
 .pet-hit {
   position: absolute; pointer-events: auto; touch-action: pan-y;
@@ -72,9 +72,6 @@
 .companion-controls .pet-motion-setting { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
 
 @keyframes pet-breath { 0%, 100% { scale: 1; } 50% { scale: 1.009 1.017; } }
-@keyframes pet-glance { 0%, 100% { translate: 0 0; } 45% { translate: 2px 0; } }
-@keyframes pet-cross { 0%, 100% { translate: 0 0; } 47%, 57% { translate: var(--pet-travel) 0; } }
-@keyframes pet-cels { from { background-position: 0 0; } to { background-position: 100% 0; } }
 @keyframes pet-bloom {
   0% { opacity: 0; transform: translateY(4px) scale(.65); }
   24% { opacity: 1; }

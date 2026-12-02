@@ -1,16 +1,9 @@
+import { foxStages, petClip } from './pet-frames.js'
 import { items, stages, growth } from './kitsune.js'
 import { escape } from './markup.js'
 import { ui, seasonsJa, posesJa, itemsJa, homesJa, foxStagesJa, petJa } from './ui-ja.js'
 
 const art = import.meta.glob('./assets/kitsune/*.webp', { eager: true, query: '?url', import: 'default' })
-const motion = import.meta.glob('./assets/kitsune/motion/*.webp', { eager: true, query: '?url', import: 'default' })
-const foxStages = ['baby', 'little', 'growing', 'magical', 'legendary']
-const clipTiming = {
-  blink: [5, 430], 'ear-twitch': [7, 700], 'tail-wag': [9, 1120], look: [9, 1200], 'head-tilt': [9, 1200],
-  'lie-down': [12, 1450], wake: [12, 1150], stretch: [14, 1550], turn: [12, 1200], 'roll-over': [15, 1450],
-  walk: [12, 1050], run: [12, 850], jump: [12, 1150], play: [15, 1900], eat: [12, 1600],
-  study: [9, 1600], celebrate: [14, 1750], 'level-up': [16, 1950], curious: [9, 1100],
-}
 const reactions = {
   sitting: 'おかえり！', sleeping: 'おやすみ。', reading: '一緒に読もう！', studying: '今日も頑張ろう！',
   eating: 'いただきます！', playing: 'また一緒に遊ぼう！', celebrating: 'よくできました！',
@@ -35,13 +28,6 @@ function avatarKey(stage, pose) {
 export function petArt(stage, pose, object) {
   return pose === 'object' ? art[`./assets/kitsune/item-${object}.webp`]
     : art[`./assets/kitsune/${avatarKey(stage, pose)}.webp`] ?? art[`./assets/kitsune/fox-${foxStages[stage]}.webp`]
-}
-
-export function petClip(stage, cue) {
-  if (!Object.hasOwn(clipTiming, cue)) return null
-  const url = motion[`./assets/kitsune/motion/${foxStages[stage]}-${cue}.webp`]
-  const [frames, duration] = clipTiming[cue]
-  return url ? { url, frames, duration } : null
 }
 
 function foxPose(game, summary, pose) {

@@ -3,8 +3,11 @@ export const petMoves = {
   idle: { duration: 0 },
   greet: { pose: 'sitting', duration: 1600, effect: 'warm', cue: 'tail-wag' },
   look: { pose: 'sitting', duration: 1500, cue: 'look' },
+  lookLeft: { pose: 'sitting', duration: 1350, cue: 'look-left' },
+  lookRight: { pose: 'sitting', duration: 1350, cue: 'look-right' },
   blink: { pose: 'sitting', duration: 900, cue: 'blink' },
   twitch: { pose: 'sitting', duration: 1100, cue: 'ear-twitch' },
+  wag: { pose: 'sitting', duration: 1250, cue: 'tail-wag' },
   tilt: { pose: 'sitting', duration: 1550, cue: 'head-tilt' },
   stretch: { pose: 'sitting', duration: 1700, cue: 'stretch' },
   rest: { pose: 'sleeping', duration: 0, cue: 'lie-down' },
@@ -19,7 +22,7 @@ export const petMoves = {
   run: { pose: 'sitting', duration: 1100, cue: 'run' },
   jump: { pose: 'celebrating', duration: 1450, effect: 'warm', cue: 'jump' },
   study: { pose: 'sitting', duration: 3200, object: 'book', cue: 'study' },
-  correct: { pose: 'celebrating', duration: 2850, effect: 'warm', cue: 'tail-wag' },
+  correct: { pose: 'celebrating', duration: 2850, effect: 'warm', cue: 'celebrate' },
   encourage: { pose: 'sitting', duration: 3100, effect: 'warm' },
   review: { pose: 'celebrating', duration: 3150, effect: 'sparkle', cue: 'jump' },
   unit: { pose: 'celebrating', duration: 3500, effect: 'sparkle', cue: 'celebrate' },
@@ -27,17 +30,17 @@ export const petMoves = {
   reward: { pose: 'sitting', duration: 3100, effect: 'warm', cue: 'curious' },
 }
 
-const priorities = { idle: 0, opening: 1, touch: 2, learning: 3 }
+const priorities = { idle: 0, pointer: 1, opening: 1, touch: 2, learning: 3 }
 export const idleDelay = random => 7500 + Math.floor(random() * 8000)
 export const availableIdleMove = (hasClip, random) => {
-  const choices = ['look', ...['blink', 'twitch', 'tilt', 'stretch'].filter(move => hasClip(petMoves[move].cue))]
+  const choices = ['look', ...['blink', 'twitch', 'wag', 'tilt', 'stretch'].filter(move => hasClip(petMoves[move].cue))]
   return choices[Math.floor(random() * choices.length)]
 }
 
 export function nextPetMove(current, name, source, now, object) {
   if (!Object.hasOwn(petMoves, name) || !Object.hasOwn(priorities, source)) return current
   const priority = priorities[source]
-  if (current?.ends > now && (current.priority > priority || (current.name === name && source === 'touch'))) return current
+  if (current?.ends > now && (current.priority > priority || (current.name === name && (source === 'touch' || source === 'pointer')))) return current
   const move = petMoves[name]
   return { name, ...move, object: object || move.object, priority, started: now, ends: move.duration ? now + move.duration : 0 }
 }

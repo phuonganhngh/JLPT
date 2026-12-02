@@ -1,39 +1,22 @@
-# Bộ khung hoạt ảnh Kitsune
+# Khung chuyển động Kitsune
 
-## Hình tham chiếu
+Mỗi giai đoạn có một atlas WebP nền trong suốt, 4 cột × 10 hàng, mỗi ô 256 × 256 px. Hình tạo dựa trên các ảnh gốc `../fox-baby.webp`, `../fox-little.webp`, `../fox-growing.webp`, `../fox-magical.webp` và `../fox-legendary.webp`. Các ảnh gốc, phòng, thức ăn, đồ chơi và hiệu ứng vẫn là tài nguyên riêng.
 
-Dùng `../fox-baby.webp`, `../fox-little.webp`, `../fox-growing.webp`, `../fox-magical.webp` và `../fox-legendary.webp` làm mẫu riêng cho từng giai đoạn. Giữ hình dáng mắt, má hồng, mõm màu kem, tỷ lệ đầu, màu và số lượng đuôi của mẫu tương ứng. Các ảnh tư thế `fox-*-sleeping.webp`, `fox-*-playing.webp`, `fox-*-eating.webp` và `fox-*-celebrating.webp` cung cấp tham chiếu cho tư thế đích. Căn phòng, đồ chơi, thức ăn, sách, trang phục và hiệu ứng nằm ở lớp riêng.
+| Tệp | Dáng tham chiếu |
+| --- | --- |
+| `baby-atlas.webp` | Cáo nhỏ, đuôi xù bên phải |
+| `little-atlas.webp` | Cáo non, tai cao, đuôi bên trái |
+| `growing-atlas.webp` | Cáo trưởng thành, chân dài hơn và một đuôi lớn |
+| `magical-atlas.webp` | Cáo phép, hai đuôi, áo choàng và trang sức |
+| `legendary-atlas.webp` | Cáo chín đuôi, hoa văn vàng và bờm kem |
 
-## Định dạng
+`src/pet-frames.js` ánh xạ từng hành động sang thứ tự ô và thời lượng. Các hàng đầu chứa dáng đứng hoặc ngồi và các biến thể mắt, tai và đuôi. Những hàng tiếp theo chứa dáng di chuyển và chuyển tiếp. Các hàng cuối chứa động tác sinh hoạt. Ảnh chỉ tải khi trình phát cần atlas của giai đoạn đang hiện.
 
-- Khung vuông 320 × 320 px, WebP RGBA có alpha thật. Nền hoàn toàn trong suốt, cạnh lông sạch và không có viền màu nền.
-- Xếp khung từ trái sang phải thành một hàng. Ví dụ, `baby-blink.webp` rộng 1600 × 320 px với 5 khung. Không thêm lề giữa các khung.
-- Căn bàn chân ở cùng đường sàn. Giữ cùng góc máy, ánh sáng và kích thước nhân vật. Chớp mắt, vẫy đuôi và giật tai cần giữ thân và các vùng khác đứng yên.
-- Bắt đầu và kết thúc bằng dáng gốc hoặc dáng đích tương ứng của chuyển động. Giữ đồ chơi, thức ăn, sách và các hạt trang trí ngoài bộ khung để lớp tương tác đặt đúng vị trí.
-- Lưu trong `src/assets/kitsune/motion/` dưới dạng `<stage>-<motion>.webp`. Các tên giai đoạn là `baby`, `little`, `growing`, `magical`, `legendary`. Trình phát tải bộ khung khi chuyển động được chọn.
+Khi tạo thêm khung, giữ góc máy, tỷ lệ đầu, chiều cao so với mặt sàn và các đặc điểm riêng của giai đoạn. Dùng nền alpha thật, tránh chữ và bóng đổ trong ảnh. Nếu sửa thứ tự ô, cập nhật trình tự khung tương ứng.
 
-## Danh sách cần sản xuất
+## Kiểm tra trên thiết bị
 
-| Hậu tố tên tệp | Chuyển động | Số khung | Thời lượng |
-| --- | --- | ---: | ---: |
-| `blink` | Chớp mắt, mở → nhắm → mở | 5 | 430 ms |
-| `ear-twitch` | Giật tai nhẹ và về vị trí cũ | 7 | 700 ms |
-| `tail-wag` | Vẫy đuôi và về vị trí cũ | 9 | 1.120 ms |
-| `look` | Nhìn sang bên rồi nhìn lại | 9 | 1.200 ms |
-| `head-tilt` | Nghiêng đầu và trở về | 9 | 1.200 ms |
-| `lie-down` | Ngồi → cuộn người nằm | 12 | 1.450 ms |
-| `wake` | Mở mắt → ngồi | 12 | 1.150 ms |
-| `stretch` | Duỗi chân trước rồi ngồi lại | 14 | 1.550 ms |
-| `turn` | Quay đầu và thân rồi trở về góc ban đầu | 12 | 1.200 ms |
-| `roll-over` | Nằm ngửa, vui vẻ rồi trở về | 15 | 1.450 ms |
-| `walk` | Chu kỳ bước đi | 12 | 1.050 ms |
-| `run` | Chu kỳ chạy nhẹ | 12 | 850 ms |
-| `jump` | Chùng chân, nhảy lên, chạm đất | 12 | 1.150 ms |
-| `play` | Chồm chân trước về phía đồ chơi | 15 | 1.900 ms |
-| `eat` | Cúi đầu, nhai nhẹ rồi ngẩng lên | 12 | 1.600 ms |
-| `study` | Nhìn xuống sách và ngẩng lên | 9 | 1.600 ms |
-| `celebrate` | Hớn hở, nhấc hai chân trước | 14 | 1.750 ms |
-| `level-up` | Tư thế mừng lên cấp | 16 | 1.950 ms |
-| `curious` | Ngửi hoặc nghiêng đầu về phía quà | 9 | 1.100 ms |
-
-Bản hiện tại phát ảnh tư thế gốc khi thiếu bộ khung. Chớp mắt, vẫy đuôi, nghiêng đầu, lăn, đi, chạy, nhảy và các cử động cơ thể theo khung hình vẫn cần sản xuất. Các nút di chuyển chỉ xuất hiện khi có bộ khung đúng giai đoạn.
+- Laptop. Di chuột qua hai bên cáo và vuốt đầu. Dùng bàn phím mở **きつねとふれあう**, rồi thử quay, đi, chạy và nhảy.
+- iPad và iPhone. Chạm đầu, tai và bụng. Thử đồ chơi và đồ ăn bằng nút cạnh cáo. Đổi hướng màn hình và kiểm tra cuộn trang vẫn hoạt động.
+- Để yên khoảng một phút, rồi chạm để đánh thức. Bật **動きを減らす** trong **きつねの家へ**. Các nút và phản hồi chữ vẫn dùng được.
+- Hoàn thành một mục học và kiểm tra phản ứng của cáo. Không cần khôi phục hay chuyển dữ liệu học để làm phép thử.
