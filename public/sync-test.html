@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-JgL4v0jzN1qQx4uwJLUeeao5GwXSzeYAxmMarJCxQ4M='; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-TBTKCZCcxOxhMfqpGVxrcp+9C8cxiUwm0i1HPcFwui4='; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
 <title>Kitsune · Thử đồng bộ riêng tư</title>
 <style>
   :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #42352e; background: #fff8f0; }
@@ -100,9 +100,10 @@
   let active = false
 
   class HttpError extends Error {
-    constructor(response) {
+    constructor(response, phase) {
       super('GitHub HTTP ' + response.status)
       this.status = response.status
+      this.phase = phase
       this.limited = response.status === 429 || (response.status === 403 &&
         (response.headers.get('x-ratelimit-remaining') === '0' || response.headers.has('retry-after')))
     }
@@ -173,7 +174,7 @@
         credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer',
         signal: controller.signal,
       })
-      if (!response.ok) throw new HttpError(response)
+      if (!response.ok) throw new HttpError(response, options.phase)
       return await response.json()
     } finally {
       clearTimeout(timer)
@@ -204,7 +205,7 @@
     for (let attempt = 0; attempt < 3; attempt++) {
       let snapshot
       try {
-        snapshot = await github(current, path + '?ref=' + encodeURIComponent(current.branch))
+        snapshot = await github(current, path + '?ref=' + encodeURIComponent(current.branch), { phase: 'read' })
       } catch (error) {
         if (error.status !== 404) throw error
       }
@@ -218,7 +219,7 @@
         if (raw.length > 400000) throw new Error('Tệp thử đạt giới hạn kích thước. Các mục chờ gửi vẫn được giữ.')
         try {
           await github(current, path, {
-            method: 'PUT', body: { message: 'Sync synthetic Kitsune test data', content: btoa(raw),
+            phase: 'write', method: 'PUT', body: { message: 'Sync synthetic Kitsune test data', content: btoa(raw),
               branch: current.branch, ...(snapshot ? { sha: snapshot.sha } : {}) },
           })
         } catch (error) {
@@ -256,7 +257,14 @@
       show('GitHub đang giới hạn số yêu cầu', 'Dữ liệu chờ vẫn còn. Hãy kết nối lại sau.', 'warning')
     } else if (error.status === 403 || error.status === 404) {
       end()
-      show('Không có quyền truy cập kho thử', 'Kiểm tra tên tài khoản, kho riêng và quyền Contents: Read and write. Dữ liệu chờ vẫn còn.', 'warning')
+      const hints = {
+        repository: ['Chưa mở được kho riêng', 'Trong cài đặt mã trên GitHub, chọn Resource owner là chủ kho, chọn Only select repositories và đánh dấu kitsune-progress. Mã có thể đang chờ phê duyệt.'],
+        private: ['Kho thử cần ở chế độ riêng tư', 'Giữ kho kitsune-progress ở chế độ Private và có nhánh mặc định.'],
+        read: ['Mở được kho nhưng chưa đọc được tệp', 'Trong Permissions của mã GitHub, đặt Contents thành Read and write. Kho cũng cần có README trên nhánh mặc định.'],
+        write: ['Đọc được kho nhưng chưa ghi được tệp', 'Đặt Contents thành Read and write. Nếu quyền đã đúng, kiểm tra quy tắc bảo vệ nhánh mặc định trong kho.'],
+      }
+      const [title, hint] = hints[error.phase] ?? hints.repository
+      show(title, hint + ' GitHub báo HTTP ' + error.status + '. Dữ liệu chờ vẫn còn.', 'warning')
     } else if (error instanceof TypeError || error.name === 'AbortError') {
       show('Tạm mất kết nối', 'Các mục mới được giữ trên thiết bị này. Trang sẽ thử lại khi kết nối trở lại.', 'warning')
     } else {
@@ -277,12 +285,15 @@
     let issue
     try {
       if (!current.branch) {
-        const metadata = await github(current, current.base)
+        const metadata = await github(current, current.base, { phase: 'repository' })
         if (session !== current) return
         if (metadata.private !== true || metadata.name !== name || !metadata.default_branch) {
           end()
-          issue = { status: 403 }
+          issue = { status: 403, phase: 'private' }
         } else {
+          const readme = current.base + '/readme?ref=' + encodeURIComponent(metadata.default_branch)
+          await github(current, readme, { phase: 'read' })
+          if (session !== current) return
           current.branch = metadata.default_branch
         }
       }
