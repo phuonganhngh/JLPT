@@ -28,9 +28,13 @@ export function createSyncSession({ local, notify, onDownload, online, available
       failures = 0
     } catch (error) {
       if (connection !== current) return
-      if ([401, 403].includes(error.status)) {
+      if ([401, 403, 404].includes(error.status)) {
         connection = undefined
         notify('reauthorize')
+      } else if (error.name === 'OperationError') {
+        notify('lockedData')
+      } else if (error.message === 'size') {
+        notify('tooLarge')
       } else if (!online()) {
         notify('offline')
       } else {

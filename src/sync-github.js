@@ -30,7 +30,8 @@ export function githubProgress({ owner, token, fetcher = fetch, signal, preview 
     if (branch) return
     const repo = await api(base)
     if (repo.private !== true || repo.full_name?.toLowerCase() !== target ||
-        typeof repo.default_branch !== 'string' || !repo.default_branch) throw new Error('private')
+        typeof repo.default_branch !== 'string' || !repo.default_branch) throw Object.assign(new Error('private'), { status: 403 })
+    await api(base + '/readme?ref=' + encodeURIComponent(repo.default_branch))
     branch = repo.default_branch
   }
 
@@ -45,8 +46,9 @@ export function githubProgress({ owner, token, fetcher = fetch, signal, preview 
         if (error.status === 404) return null
         throw error
       }
+      if (file.size > maxFileSize) throw new Error('size')
       if (file.type !== 'file' || file.encoding !== 'base64' || typeof file.sha !== 'string' ||
-          file.size > maxFileSize || typeof file.content !== 'string') throw new Error('file')
+          typeof file.content !== 'string') throw new Error('file')
       return { sha: file.sha, text: atob(file.content.replace(/\s/g, '')) }
     },
     async write(sha, text) {

@@ -51,7 +51,8 @@ function context() {
   return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock }
 }
 
-const sync = syncPreview ? createSyncPanel(root, {
+const sync = lockedCourse ? createSyncPanel(root, {
+  preview: syncPreview,
   local: { read: readSyncState, write: writeSyncState },
   available: () => Boolean(data) && !document.hidden,
   onDownload: async () => {

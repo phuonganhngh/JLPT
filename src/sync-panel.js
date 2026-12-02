@@ -6,7 +6,7 @@ import { enrollSyncVault, forgetSyncVault, openSyncVault, savedSyncCredentials }
 const labels = {
   idle: '未接続', locked: '同期のロック中', syncing: '同期中', synced: '同期済み',
   pending: '未同期', offline: 'オフライン', conflict: '同期の確認が必要', reauthorize: 'アクセスの再設定が必要',
-  invalid: '入力内容を確認', vault: '端末で確認してください',
+  invalid: '入力内容を確認', lockedData: '連携コードを確認', tooLarge: '同期できる容量を超えています',
 }
 const details = {
   idle: 'Thiết lập một lần cho mỗi thiết bị. Chọn thiết bị có tiến độ bạn muốn dùng làm bản đầu tiên.',
@@ -16,18 +16,21 @@ const details = {
   conflict: 'Kho và thiết bị có hai bản tiến độ khác nhau. Cả hai bản được giữ nguyên. Chức năng đồng bộ tạm dừng.',
   reauthorize: 'Kiểm tra quyền trên kho hoặc thay mã hết hạn. Dùng lại cùng mã ghép thiết bị để tiếp tục.',
   invalid: 'Kiểm tra tên GitHub, mã truy cập fine-grained và mã ghép thiết bị.',
+  lockedData: 'Dùng mã ghép đã tạo trên thiết bị đầu tiên để mở bản lưu. Cả hai bản hiện vẫn được giữ.',
+  tooLarge: 'Bản lưu vượt dung lượng đồng bộ hiện có. Tiến độ vẫn còn trên thiết bị và có thể sao lưu trong cài đặt.',
 }
 
 export const syncPanel = `
   <section class="panel content-panel" aria-labelledby="sync-title">
     <h2 id="sync-title">学習進捗の同期</h2>
-    <p lang="vi">Giáo trình vẫn lưu riêng trên từng thiết bị. Chỉ bản thử tiến độ đã mã hóa được ghi vào kho GitHub riêng.</p>
+    <p lang="vi">Kitsune mã hóa tiến độ, bài đọc và ví dụ trước khi ghi vào kho GitHub riêng. Giáo trình lưu riêng trên từng thiết bị.</p>
     <p role="status" id="sync-status-message" lang="vi"></p>
     <div class="actions">
       <button type="button" class="button secondary" data-sync="unlock">端末でロック解除</button>
       <button type="button" class="button secondary" data-sync="resume">今すぐ同期</button>
       <button type="button" class="button secondary" data-sync="remember">端末に安全に保存</button>
       <button type="button" class="button secondary" data-sync="forget">保存した認証を削除</button>
+      <button type="button" class="button secondary" data-sync="disconnect">接続を解除</button>
     </div>
     <form id="sync-settings-form" class="stack" autocomplete="off">
       <label>GitHubユーザー名<input id="sync-owner" required autocapitalize="none" autocomplete="off" maxlength="39"></label>
@@ -41,7 +44,7 @@ export const syncPanel = `
     </form>
   </section>`
 
-export function createSyncPanel(root, { local, onDownload, available }) {
+export function createSyncPanel(root, { local, onDownload, available, preview = false }) {
   let status = savedSyncCredentials() ? 'locked' : 'idle'
   let message
   let settings
@@ -49,7 +52,12 @@ export function createSyncPanel(root, { local, onDownload, available }) {
   let request
   const session = createSyncSession({
     local, available, onDownload, online: () => navigator.onLine,
-    notify(next) { status = next; message = ''; paint() },
+    notify(next) {
+      if (next === 'reauthorize') settings = undefined
+      status = next
+      message = ''
+      paint()
+    },
   })
 
   function paint() {
@@ -66,7 +74,8 @@ export function createSyncPanel(root, { local, onDownload, available }) {
           button.textContent = enrollment ? '保存を確認' : '端末に安全に保存'
           break
         case 'forget': button.hidden = !savedSyncCredentials(); break
-        case 'resume': button.hidden = !settings; break
+        case 'resume':
+        case 'disconnect': button.hidden = !settings; break
       }
     }
   }
@@ -75,7 +84,7 @@ export function createSyncPanel(root, { local, onDownload, available }) {
     try {
       const key = await importSyncKey(candidate.code)
       const abort = new AbortController()
-      const remote = githubProgress({ ...candidate, preview: true, signal: abort.signal })
+      const remote = githubProgress({ ...candidate, preview, signal: abort.signal })
       request?.abort()
       request = abort
       settings = candidate
@@ -95,7 +104,18 @@ export function createSyncPanel(root, { local, onDownload, available }) {
     void connect({ owner, token: token.value.trim(), code: code.value.trim() })
     token.value = ''
     code.value = ''
+    code.type = 'password'
   })
+
+  function disconnect() {
+    request?.abort()
+    session.disconnect()
+    settings = undefined
+    enrollment = undefined
+    message = ''
+    status = savedSyncCredentials() ? 'locked' : 'idle'
+  }
+
   root.addEventListener('click', async event => {
     const control = event.target.closest('button[data-sync]')
     if (!control) return
@@ -108,9 +128,14 @@ export function createSyncPanel(root, { local, onDownload, available }) {
         return
       }
       case 'resume': session.resume(); return
+      case 'disconnect':
+        disconnect()
+        paint()
+        return
       case 'forget':
         try {
           forgetSyncVault()
+          disconnect()
           message = 'Thông tin đăng nhập lưu trên thiết bị đã được xóa. Tiến độ học vẫn còn.'
         } catch { message = 'Thiết bị chưa xóa được thông tin đăng nhập đã lưu.' }
         paint()

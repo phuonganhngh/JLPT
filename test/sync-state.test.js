@@ -136,6 +136,7 @@ test('GitHub transport refuses public repositories and attaches the observed SHA
   const client = githubProgress({ owner: 'example', token, fetcher })
   const old = await client.read()
   assert.deepEqual(old, { sha: 'observed-sha', text: 'abc' })
+  assert.ok(requests.some(request => new URL(request.url).pathname.endsWith('/readme')))
   await client.write(old.sha, 'ciphertext')
   assert.deepEqual(JSON.parse(requests.at(-1).init.body), {
     content: btoa('ciphertext'), message: 'Save encrypted Kitsune progress',
