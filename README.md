@@ -6,6 +6,8 @@
 
 Nhà Kitsune dùng tiến độ học để mở các giai đoạn lớn lên, vật phẩm và phòng mới. Thưởng được ghi riêng trong IndexedDB và xuất cùng bản sao lưu. Hồ sơ học và bản sao lưu cũ vẫn dùng được. Mỗi thẻ hợp lệ chỉ tính XP một lần mỗi ngày theo giờ Nhật, bất kể xếp hạng. Các mốc lớn lên còn cần nhiều ngày ôn và mục đạt ghi nhớ ổn định. Chế độ Tập trung ẩn minh họa trong lúc học.
 
+Nhãn giao diện mới dùng thuật ngữ tiếng Nhật trong `src/ui-ja.js`. Phần hướng dẫn, giải thích và phản hồi giữ tiếng Việt. Nội dung học lấy từ giáo trình và các bài hiện có.
+
 ## Chạy và kiểm tra
 
 Yêu cầu Node.js 22.12 trở lên.

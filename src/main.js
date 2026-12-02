@@ -13,6 +13,7 @@ import { analyse, extractFile } from './reading.js'
 import { unlockCourse } from './hosted-course.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
 import { companionDialog } from './kitsune-views.js'
+import { ui as uiLabels } from './ui-ja.js'
 import * as views from './views.js'
 
 const root = document.querySelector('#app')
@@ -91,6 +92,19 @@ function showDialog(html) {
   const dialog = document.querySelector('#item-dialog')
   dialog.addEventListener('close', () => dialog.remove(), { once: true })
   dialog.showModal()
+}
+
+function confirmRestore() {
+  document.body.insertAdjacentHTML('beforeend', views.backupConfirmation())
+  const dialog = document.body.lastElementChild
+  return new Promise(resolve => {
+    dialog.addEventListener('close', () => {
+      const confirmed = dialog.returnValue === 'restore'
+      dialog.remove()
+      resolve(confirmed)
+    }, { once: true })
+    dialog.showModal()
+  })
 }
 
 function itemDialog(ctx, id) {
@@ -313,7 +327,7 @@ root.addEventListener('submit', event => {
       const text = values.get('text').trim()
       if (!text) throw new Error('Hãy nhập văn bản tiếng Nhật.')
       if (text.length > 250000) throw new Error('Bài đọc cần ít hơn 250.000 ký tự.')
-      const article = { id: crypto.randomUUID(), at: new Date().toISOString(), title: values.get('title').trim() || 'Bài đọc', source: values.get('source').trim(), text }
+      const article = { id: crypto.randomUUID(), at: new Date().toISOString(), title: values.get('title').trim() || uiLabels.article, source: values.get('source').trim(), text }
       const result = analyse(text, context().items)
       const matches = [...result.vocabularyMatches, ...result.grammarMatches]
       await save(next => saveArticle(next, article, matches.filter(match => match.ids.length === 1).flatMap(match => match.ids)))
@@ -386,7 +400,7 @@ root.addEventListener('change', event => {
       toast(`Đã nhập ${pack.items.length} mục.`)
     } else if (field.id === 'backup-file') {
       const recovered = validateBackup(payload)
-      if (!window.confirm('Thay thế dữ liệu hiện tại bằng bản sao lưu này?')) {
+      if (!(await confirmRestore())) {
         field.value = ''
         return
       }

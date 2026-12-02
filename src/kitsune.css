@@ -174,11 +174,9 @@
 }
 
 @media (max-width: 360px) {
-  .topbar { padding-inline: 10px; }
-  .mobile-brand { gap: 4px; }
-  .mobile-brand .brand { gap: 5px; }
-  .mobile-brand .brand-icon { width: 31px; height: 31px; }
-  .mobile-brand .brand strong { font-size: 19px; }
-  .mobile-brand > a:last-child { padding: 5px; }
-  .levels button { min-width: 35px; padding-inline: 5px; }
+  .mobile-brand .brand-icon { width: 28px; height: 28px; }
+  .mobile-brand .brand strong { font-size: 12px; }
+  .mobile-brand > a:last-child { padding: 4px; }
+  .mobile-brand > a:last-child svg { width: 17px; height: 17px; }
+  .levels button { min-width: 32px; padding-inline: 5px; }
 }
