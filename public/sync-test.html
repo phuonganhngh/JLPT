@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-JgL4v0jzN1qQx4uwJLUeeao5GwXSzeYAxmMarJCxQ4M='; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<title>Kitsune · Thử đồng bộ riêng tư</title>
+<style>
+  :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #42352e; background: #fff8f0; }
+  body { margin: 0; }
+  main { box-sizing: border-box; width: min(100%, 610px); margin: 0 auto; padding: clamp(14px, 5vw, 36px); }
+  h1 { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.2; margin: 0 0 10px; }
+  p, h2 { margin: 0 0 10px; }
+  h2 { font-size: 1.12rem; }
+  section, form { background: #fffdf9; border: 1px solid #e1d3c7; border-radius: 14px; margin-block: 16px; padding: 13px; }
+  label { display: grid; gap: 4px; margin-bottom: 10px; font-weight: 600; }
+  input { box-sizing: border-box; width: 100%; min-width: 0; border: 1px solid #bba99d; border-radius: 8px; padding: 8px; }
+  input, button { font: inherit; min-height: 44px; }
+  button { background: #385740; color: white; border: 0; border-radius: 8px; padding: 7px 12px; }
+  button.secondary { background: #f4ecdf; color: #42352e; }
+  button:disabled { opacity: .55; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #765292; outline-offset: 2px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  #result[data-kind="warning"] { border-color: #b9755d; background: #faeee6; }
+  #result[data-kind="ready"] { border-color: #a9b795; background: #edf1e6; }
+  .muted { font-size: .92rem; color: #66584d; }
+  #details { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thử đồng bộ Kitsune</h1>
+  <p>Trang riêng để thử bằng mục học giả lập. Bản Kitsune đang học không bị thay đổi.</p>
+  <form id="connection" autocomplete="off">
+    <label>Tên tài khoản GitHub
+      <input id="owner" required maxlength="39" autocapitalize="none" spellcheck="false" autocomplete="off">
+    </label>
+    <label>Mã truy cập thử (fine-grained PAT)
+      <input id="access" type="password" required autocapitalize="none" spellcheck="false" autocomplete="off">
+    </label>
+    <p class="muted">Chỉ dùng mã được cấp quyền cho kho riêng <strong>kitsune-progress</strong>. Trang gửi mã thẳng tới GitHub. Trang chỉ giữ mã đọc được trong tab. Tùy chọn bên dưới có thể lưu một bản đã mã hóa.</p>
+    <div class="actions"><button id="connect">Kết nối</button><button type="button" class="secondary" id="disconnect" disabled>Ngắt kết nối</button></div>
+  </form>
+  <section aria-label="Mở lại bằng xác thực thiết bị">
+    <h2>Mở lại bằng xác thực thiết bị</h2>
+    <p class="muted">Tùy chọn này mã hóa mã truy cập ngay trên thiết bị. Lần sau chỉ cần xác thực bằng thiết bị nếu trình duyệt hỗ trợ. Dùng bản xem trước HTTPS trong tab riêng.</p>
+    <div class="actions">
+      <button id="remember" type="button" disabled>Bảo vệ mã trên thiết bị</button>
+      <button id="unlock" class="secondary" type="button" disabled>Mở khóa bằng thiết bị</button>
+      <button id="forget" class="secondary" type="button" disabled>Quên mã đã lưu</button>
+    </div>
+    <p id="vault-note" class="muted" role="status"></p>
+  </section>
+  <section id="result" role="status" aria-live="polite" aria-atomic="true">
+    <h2 id="status">Chưa kết nối</h2>
+    <p id="details">Thêm mục học giả để thử ghi, sau đó mở trang trên thiết bị còn lại để thử đọc.</p>
+  </section>
+  <section aria-label="Dữ liệu thử">
+    <h2>Dữ liệu thử</h2>
+    <p id="counts">Đã đọc từ GitHub 0 · Chờ gửi 0</p>
+    <p id="last" class="muted" hidden></p>
+    <div class="actions"><button type="button" id="add" disabled>Thêm một mục học giả</button><button type="button" class="secondary" id="sync" disabled>Đồng bộ ngay</button></div>
+  </section>
+</main>
+<script>
+(() => {
+  const name = 'kitsune-progress'
+  const file = 'progress-v1.safari-test.json'
+  const schema = 'kitsune-pat-demo-v1'
+  const root = 'https://api.github.com'
+  const ownerKey = 'kitsune-pat-demo-owner'
+  const ownerPattern = /^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/
+  const byId = id => document.getElementById(id)
+  const ownerInput = byId('owner')
+  const tokenInput = byId('access')
+  const connect = byId('connect')
+  const disconnect = byId('disconnect')
+  const add = byId('add')
+  const sync = byId('sync')
+  const remember = byId('remember')
+  const unlock = byId('unlock')
+  const forget = byId('forget')
+  const note = byId('vault-note')
+  const vaultKey = 'kitsune-pat-encrypted-v1'
+  const utf8 = new TextEncoder()
+  const base64 = array => btoa(String.fromCharCode(...new Uint8Array(array)))
+  const bytes = string => Uint8Array.from(atob(string), x => x.charCodeAt(0))
+  const random = length => crypto.getRandomValues(new Uint8Array(length))
+  const canUseCredential = () => Boolean(window.isSecureContext && window.PublicKeyCredential && navigator.credentials && crypto.subtle)
+  const vaultContext = owner => utf8.encode(JSON.stringify(['kitsune-pat-v1', location.origin, owner]))
+  const getVault = () => {
+    try { return JSON.parse(localStorage.getItem(vaultKey) ?? 'null') } catch { return null }
+  }
+  let enrollment
+  let vaultBusy = false
+  let session
+  let target = ''
+  let remote = []
+  let active = false
+
+  class HttpError extends Error {
+    constructor(response) {
+      super('GitHub HTTP ' + response.status)
+      this.status = response.status
+      this.limited = response.status === 429 || (response.status === 403 &&
+        (response.headers.get('x-ratelimit-remaining') === '0' || response.headers.has('retry-after')))
+    }
+  }
+
+  function show(title, note, kind = '') {
+    byId('status').textContent = title
+    byId('details').textContent = note
+    byId('result').dataset.kind = kind
+    connect.disabled = Boolean(session) || active
+    disconnect.disabled = !session
+    add.disabled = !target
+    sync.disabled = !session || active
+    vaultControls()
+  }
+
+  function vaultControls() {
+    const supported = canUseCredential()
+    const saved = getVault()
+    remember.disabled = !supported || !session?.branch || vaultBusy
+    unlock.disabled = !supported || !saved || Boolean(session) || active || vaultBusy
+    forget.disabled = !saved || vaultBusy
+    remember.textContent = enrollment ? 'Xác nhận lưu mã' : 'Bảo vệ mã trên thiết bị'
+  }
+
+  const prefix = () => 'kitsune-pat-demo-outbox/' + target + '/'
+  const keyFor = id => prefix() + id
+
+  function valid(entry) {
+    return typeof entry?.id === 'string' && /^[0-9a-f-]{36}$/.test(entry.id) &&
+      typeof entry.at === 'string' && Number.isFinite(Date.parse(entry.at)) && entry.sample === 'vocabulary-demo'
+  }
+
+  function pending() {
+    if (!target) return []
+    const prefixForRepo = prefix()
+    return Object.keys(localStorage).filter(key => key.startsWith(prefixForRepo)).map(key => {
+      const entry = JSON.parse(localStorage.getItem(key))
+      if (!valid(entry)) throw new Error('Dữ liệu thử lưu trên thiết bị không đọc được.')
+      return entry
+    })
+  }
+
+  function counts() {
+    const queued = pending()
+    byId('counts').textContent = 'Đã đọc từ GitHub ' + remote.length + ' · Chờ gửi ' + queued.length
+    const latest = [...remote, ...queued].sort((a, b) => b.at.localeCompare(a.at))[0]
+    byId('last').hidden = !latest
+    if (latest) byId('last').textContent = 'Mục gần nhất ' + latest.id.slice(0, 8)
+  }
+
+  async function github(current, path, options = {}) {
+    const controller = new AbortController()
+    const abort = () => controller.abort()
+    current.abort.signal.addEventListener('abort', abort, { once: true })
+    if (current.abort.signal.aborted) abort()
+    const timer = setTimeout(abort, 12000)
+    try {
+      const response = await fetch(root + path, {
+        method: options.method ?? 'GET',
+        headers: {
+          Authorization: 'Bearer ' + current.token,
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+          ...(options.body ? { 'Content-Type': 'application/json' } : {}),
+        },
+        body: options.body ? JSON.stringify(options.body) : undefined,
+        credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer',
+        signal: controller.signal,
+      })
+      if (!response.ok) throw new HttpError(response)
+      return await response.json()
+    } finally {
+      clearTimeout(timer)
+      current.abort.signal.removeEventListener('abort', abort)
+    }
+  }
+
+  function readEntries(response) {
+    if (response.type !== 'file' || response.encoding !== 'base64' ||
+        typeof response.sha !== 'string' || typeof response.content !== 'string' || response.content.length > 600000) {
+      throw new Error('GitHub không trả về tệp thử ở định dạng dự kiến.')
+    }
+    const raw = atob(response.content.replace(/\s/g, ''))
+    const payload = JSON.parse(raw)
+    if (payload.format !== schema || !Array.isArray(payload.entries) || !payload.entries.every(valid) ||
+        new Set(payload.entries.map(entry => entry.id)).size !== payload.entries.length) {
+      throw new Error('Tệp trên GitHub có nội dung khác bản thử. Dữ liệu được giữ nguyên.')
+    }
+    return payload.entries
+  }
+
+  function merge(left, right) {
+    return [...new Map([...left, ...right].map(entry => [entry.id, entry])).values()]
+  }
+
+  async function reconcile(current) {
+    const path = current.base + '/contents/' + file
+    for (let attempt = 0; attempt < 3; attempt++) {
+      let snapshot
+      try {
+        snapshot = await github(current, path + '?ref=' + encodeURIComponent(current.branch))
+      } catch (error) {
+        if (error.status !== 404) throw error
+      }
+      if (session !== current) return
+      const serverEntries = snapshot ? readEntries(snapshot) : []
+      const waiting = pending()
+      const merged = merge(waiting, serverEntries)
+      remote = serverEntries
+      if (merged.length > serverEntries.length) {
+        const raw = JSON.stringify({ format: schema, entries: merged })
+        if (raw.length > 400000) throw new Error('Tệp thử đạt giới hạn kích thước. Các mục chờ gửi vẫn được giữ.')
+        try {
+          await github(current, path, {
+            method: 'PUT', body: { message: 'Sync synthetic Kitsune test data', content: btoa(raw),
+              branch: current.branch, ...(snapshot ? { sha: snapshot.sha } : {}) },
+          })
+        } catch (error) {
+          if ((error.status === 409 || error.status === 422) && attempt < 2) continue
+          throw error
+        }
+        if (session !== current) return
+        remote = merged
+      }
+      const confirmed = new Set(remote.map(entry => entry.id))
+      for (const entry of waiting) {
+        if (confirmed.has(entry.id)) localStorage.removeItem(keyFor(entry.id))
+      }
+      counts()
+      const note = remote.length
+        ? 'Đã kiểm tra tệp thử trên GitHub. Thiết bị còn lại sẽ đọc các mục này khi mở bản thử.'
+        : 'Kho riêng đã kết nối. Thêm một mục học giả để thực hiện lần ghi đầu tiên.'
+      return note
+    }
+  }
+
+  function end() {
+    session?.abort.abort()
+    session = undefined
+    enrollment = undefined
+    tokenInput.value = ''
+  }
+
+  function failed(error) {
+    if (error.status === 401) {
+      end()
+      show('Mã truy cập hết hạn hoặc bị từ chối', 'Dữ liệu chờ vẫn còn trên thiết bị này. Nhập mã mới cho cùng kho để gửi tiếp.', 'warning')
+    } else if (error.limited) {
+      end()
+      show('GitHub đang giới hạn số yêu cầu', 'Dữ liệu chờ vẫn còn. Hãy kết nối lại sau.', 'warning')
+    } else if (error.status === 403 || error.status === 404) {
+      end()
+      show('Không có quyền truy cập kho thử', 'Kiểm tra tên tài khoản, kho riêng và quyền Contents: Read and write. Dữ liệu chờ vẫn còn.', 'warning')
+    } else if (error instanceof TypeError || error.name === 'AbortError') {
+      show('Tạm mất kết nối', 'Các mục mới được giữ trên thiết bị này. Trang sẽ thử lại khi kết nối trở lại.', 'warning')
+    } else {
+      show('Chưa thể đồng bộ', 'Các mục chờ vẫn còn. GitHub chưa xác nhận cập nhật tệp thử.', 'warning')
+    }
+  }
+
+  async function run() {
+    const current = session
+    if (!current || active || document.hidden) return
+    if (!navigator.onLine) {
+      show('Thiết bị đang ngoại tuyến', 'Dữ liệu chờ sẽ được gửi sau khi kết nối lại.', 'warning')
+      return
+    }
+    active = true
+    show('Đang đồng bộ', 'Đang đối chiếu các mục thử với GitHub.')
+    let note
+    let issue
+    try {
+      if (!current.branch) {
+        const metadata = await github(current, current.base)
+        if (session !== current) return
+        if (metadata.private !== true || metadata.name !== name || !metadata.default_branch) {
+          end()
+          issue = { status: 403 }
+        } else {
+          current.branch = metadata.default_branch
+        }
+      }
+      if (!issue) note = await reconcile(current)
+    } catch (error) {
+      if (session === current) issue = error
+    } finally {
+      active = false
+      if (issue) failed(issue)
+      else if (session === current) show('Đã kết nối', note, 'ready')
+      else show('Đã ngắt kết nối', 'Các mục chờ được giữ trên thiết bị này.')
+    }
+  }
+
+  byId('connection').addEventListener('submit', event => {
+    event.preventDefault()
+    if (session || active) return
+    const owner = ownerInput.value.trim().toLowerCase()
+    const token = tokenInput.value.trim()
+    tokenInput.value = ''
+    if (!ownerPattern.test(owner) ||
+        !/^github_pat_[a-zA-Z0-9_]{30,}$/.test(token)) {
+      show('Kiểm tra lại thông tin kết nối', 'Nhập tên tài khoản và một mã fine-grained PAT hợp lệ.', 'warning')
+      return
+    }
+    target = owner + '/' + name
+    remote = []
+    try {
+      localStorage.setItem(ownerKey, owner)
+      counts()
+    } catch {
+      show('Thiết bị chặn bộ nhớ bản thử', 'Mở trang trong trình duyệt thường để lưu các mục chờ.', 'warning')
+      return
+    }
+    connectSession(owner, token)
+  })
+
+  function connectSession(owner, token) {
+    session = { owner, token, base: '/repos/' + target, abort: new AbortController(), branch: '' }
+    tokenInput.value = ''
+    void run()
+  }
+
+  function credentialPRF(id, salt) {
+    return navigator.credentials.get({ publicKey: {
+      challenge: random(32), userVerification: 'required', timeout: 60000,
+      allowCredentials: [{ type: 'public-key', id }],
+      extensions: { prf: { eval: { first: salt } } },
+    } })
+  }
+
+  async function tokenKey(result) {
+    const secret = result?.getClientExtensionResults()?.prf?.results?.first
+    if (!secret) throw new Error('missing-prf')
+    return await crypto.subtle.importKey('raw', secret, 'AES-GCM', false, ['encrypt', 'decrypt'])
+  }
+
+  remember.addEventListener('click', async () => {
+    const current = session
+    if (!current?.branch || vaultBusy) return
+    vaultBusy = true
+    vaultControls()
+    try {
+      const salt = enrollment?.salt ?? random(32)
+      let credential
+      if (enrollment) {
+        credential = await credentialPRF(enrollment.id, salt)
+      } else {
+        credential = await navigator.credentials.create({ publicKey: {
+          rp: { name: 'Kitsune · Bản thử đồng bộ' },
+          challenge: random(32), user: { id: random(16), name: current.owner, displayName: 'Kitsune' },
+          pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
+          authenticatorSelection: { authenticatorAttachment: 'platform', residentKey: 'required', userVerification: 'required' },
+          timeout: 60000, attestation: 'none',
+          extensions: { prf: { eval: { first: salt } } },
+        } })
+        const prf = credential?.getClientExtensionResults()?.prf
+        if (prf?.enabled && !prf.results?.first) {
+          enrollment = { id: credential.rawId, salt }
+          note.textContent = 'Bấm Xác nhận lưu mã để kiểm tra thiết bị có thể mở lại mã đã bảo vệ.'
+          return
+        }
+      }
+
+      if (session !== current) return
+      const key = await tokenKey(credential)
+      const iv = random(12)
+      const ciphertext = await crypto.subtle.encrypt(
+        { name: 'AES-GCM', iv, additionalData: vaultContext(current.owner) }, key, utf8.encode(current.token),
+      )
+      if (session !== current) return
+      localStorage.setItem(vaultKey, JSON.stringify({
+        owner: current.owner, credential: base64(credential.rawId), salt: base64(salt),
+        iv: base64(iv), encrypted: base64(ciphertext),
+      }))
+      enrollment = undefined
+      note.textContent = 'Đã bảo vệ mã trên thiết bị này. Lần mở sau có thể xác thực bằng thiết bị.'
+    } catch (error) {
+      enrollment = undefined
+      note.textContent = error.message === 'missing-prf'
+        ? 'Thiết bị chưa cung cấp khóa cần để bảo vệ mã. Phiên hiện tại vẫn sử dụng được.'
+        : 'Chưa bảo vệ được mã. Bạn có thể thử lại hoặc tiếp tục dùng phiên hiện tại.'
+    } finally {
+      vaultBusy = false
+      vaultControls()
+    }
+  })
+
+  unlock.addEventListener('click', async () => {
+    const saved = getVault()
+    if (!saved || session || vaultBusy) return
+    vaultBusy = true
+    vaultControls()
+    try {
+      const owner = saved.owner
+      if (!ownerPattern.test(owner)) throw new Error('invalid-owner')
+      const result = await credentialPRF(bytes(saved.credential), bytes(saved.salt))
+      const key = await tokenKey(result)
+      const plaintext = await crypto.subtle.decrypt(
+        { name: 'AES-GCM', iv: bytes(saved.iv), additionalData: vaultContext(owner) }, key, bytes(saved.encrypted),
+      )
+      if (session) return
+      ownerInput.value = owner
+      target = owner + '/' + name
+      remote = []
+      counts()
+      note.textContent = 'Đã mở khóa. Trang đang kết nối lại với GitHub.'
+      connectSession(owner, new TextDecoder().decode(plaintext))
+    } catch {
+      note.textContent = 'Chưa mở khóa được. Có thể thử lại hoặc nhập mã mới. Dữ liệu chờ vẫn còn.'
+    } finally {
+      vaultBusy = false
+      vaultControls()
+    }
+  })
+
+  forget.addEventListener('click', () => {
+    try {
+      localStorage.removeItem(vaultKey)
+      note.textContent = 'Đã bỏ mã mã hóa trên thiết bị. Các mục học chờ gửi vẫn còn.'
+    } catch {
+      note.textContent = 'Thiết bị chưa xóa được mã đã lưu.'
+    }
+    vaultControls()
+  })
+
+  disconnect.addEventListener('click', () => {
+    end()
+    show('Đã ngắt kết nối', 'Các mục chờ được giữ trên thiết bị này.')
+  })
+
+  add.addEventListener('click', () => {
+    const entry = { id: crypto.randomUUID(), at: new Date().toISOString(), sample: 'vocabulary-demo' }
+    try {
+      localStorage.setItem(keyFor(entry.id), JSON.stringify(entry))
+      counts()
+    } catch {
+      show('Chưa lưu được mục mới', 'Trình duyệt không ghi được bộ nhớ của bản thử.', 'warning')
+      return
+    }
+    if (session) void run()
+    else show('Đã lưu mục chờ trên thiết bị', 'Kết nối lại để gửi tiếp mục này.')
+  })
+
+  try {
+    const previousOwner = localStorage.getItem(ownerKey)
+    if (previousOwner && ownerPattern.test(previousOwner)) {
+      ownerInput.value = previousOwner
+      target = previousOwner + '/' + name
+      counts()
+      show('Chưa kết nối', 'Mục chờ trên thiết bị vẫn còn sau khi tải lại trang. Nhập mã để tiếp tục đồng bộ.')
+    }
+  } catch { /* no connection can start without working storage */ }
+
+  vaultControls()
+  sync.addEventListener('click', () => { void run() })
+  window.addEventListener('online', () => { void run() })
+  document.addEventListener('visibilitychange', () => { void run() })
+  window.setInterval(() => { void run() }, 12000)
+})()
+</script>
+</body>
+</html>
