@@ -368,18 +368,7 @@ function articleView(ctx, article) {
 }
 
 export function settings(ctx) {
-  const packs = Object.values(ctx.data.packs)
-  return heading(ui.settings, 'Quản lý giáo trình và tiến độ đang lưu trên thiết bị.') + `
-    <div class="split-panels"><section class="panel content-panel"><span class="mini-icon green">${icon('upload')}</span><h2>${ui.course}</h2>
-    ${ctx.needsUnlock ? link('unlock', ui.n1Unlock) : ''}
-    <p lang="vi">Nhập gói JSON Kotoba để mở thư viện. Gói N1 sử dụng Tettei và tab NEW của bảng ngữ pháp.</p>
-    ${fileInput('pack-file', '.json,application/json', ui.courseFile)}
-    <div class="pack-list">${packs.map(pack => `<div>${pill(pack.level, 'green')} <strong>${escape(pack.datasetId)}</strong> · ${fmt(pack.items.length)}項目</div>`).join('')}</div>
-    </section><section class="panel content-panel"><span class="mini-icon lilac">${icon('layers')}</span><h2>${ui.backupAndRestore}</h2>
-    <p lang="vi">Bản sao lưu chứa giáo trình đã nhập, lịch ôn, bài đọc và bộ sưu tập Kitsune.</p>
-    <div class="actions">${action('backup', ui.downloadBackup, 'primary')}</div>
-    ${fileInput('backup-file', '.json,application/json', ui.backupFile)}
-    <p lang="vi" class="subtle">Khôi phục thay thế bản dữ liệu hiện tại trên thiết bị sau khi bạn xác nhận.</p></section></div>`
+  return heading(ui.settings) + (ctx.needsUnlock ? link('unlock', ui.n1Unlock) : '')
 }
 
 export function unlock(ctx) {
