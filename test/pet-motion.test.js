@@ -1,0 +1,31 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { availableIdleMove, idleDelay, nextPetMove } from '../src/pet-motion.js'
+
+test('learning reactions take priority over touch and automatic idles', () => {
+  const greet = nextPetMove(null, 'greet', 'opening', 0)
+  const pet = nextPetMove(greet, 'pet', 'touch', 100)
+  const review = nextPetMove(pet, 'review', 'learning', 200)
+  assert.equal(pet.name, 'pet')
+  assert.equal(review.name, 'review')
+  assert.equal(nextPetMove(review, 'feed', 'touch', 300), review)
+  assert.equal(nextPetMove(review, 'look', 'idle', 350), review)
+  assert.equal(nextPetMove(review, 'feed', 'touch', review.ends).name, 'feed')
+})
+
+test('repeated taps preserve the running reaction and a new learning outcome can replace it', () => {
+  const play = nextPetMove(null, 'play', 'touch', 0)
+  assert.equal(nextPetMove(play, 'play', 'touch', 20), play)
+  const correct = nextPetMove(play, 'correct', 'learning', 30, 'toy')
+  assert.equal(correct.object, 'toy')
+  assert.equal(nextPetMove(correct, 'unit', 'learning', 40).name, 'unit')
+  assert.equal(nextPetMove(correct, 'unknown', 'touch', 50), correct)
+})
+
+test('idle scheduling varies and only chooses clips that have assets', () => {
+  assert.equal(idleDelay(() => 0), 7500)
+  assert.equal(idleDelay(() => 0.9999), 15499)
+  assert.equal(availableIdleMove(() => false, () => 0.9), 'look')
+  assert.equal(availableIdleMove(name => name === 'blink', () => 0.9), 'blink')
+  assert.equal(nextPetMove(null, 'rest', 'idle', 100).ends, 0)
+})

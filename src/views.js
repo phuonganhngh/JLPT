@@ -5,7 +5,7 @@ import { analyse } from './reading.js'
 
 import { escape } from './markup.js'
 import { growth } from './kitsune.js'
-import { foxWorld, illustration, reviewCompanion, rewardsStrip } from './kitsune-views.js'
+import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
@@ -109,7 +109,7 @@ export function today(ctx) {
       <p class="date-heading">${escape(new Intl.DateTimeFormat('ja-JP', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))}</p>
       <h1>${game.focus ? ui.today : ui.todayWithFox}</h1></div>
     <div class="today-layout">
-      ${game.focus ? '' : foxWorld(game, summary, ctx.ui.celebrate)}
+      ${game.focus ? '' : foxWorld(game, summary)}
       <div class="section-line"><h2>${ui.tasks}</h2><span class="pill green">${ctx.level}</span></div>
       <div class="today-tasks">
         <section class="panel task-card task-review"><span class="mini-icon green">${icon('refresh')}</span>
@@ -181,7 +181,7 @@ export function learn(ctx) {
   return heading(unitTitlesJa[unit.id], unit.description) + lessonChooser(ctx) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>${ui.stages}</h2>
     ${unitStagesJa.map((title, index) => `<button type="button" data-action="stage" data-value="${index}" class="${stage === index ? 'selected' : ''}"><span>${saved > index ? icon('check') : index + 1}</span>${title}</button>`).join('')}</aside>
     <section class="panel content-panel"><div class="chapter-label">${ui.stage} ${stage + 1} / ${unitStagesJa.length}</div>${stage ? `<h2>${unitStagesJa[stage]}</h2>` : ''}${contents}
-    <div class="actions">${stage ? action('stage', ui.back, 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? ui.finishUnit : `${ui.next} ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
+    <div class="actions${stage === unitStagesJa.length - 1 ? ' unit-pet-anchor' : ''}">${stage ? action('stage', ui.back, 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? ui.finishUnit : `${ui.next} ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
 }
 
 export function library(ctx) {
@@ -224,8 +224,7 @@ export function detail(ctx, item) {
 
 export function review(ctx) {
   const list = dueQueue(ctx.data, ctx.ids)
-  const cheer = ctx.ui.celebrate && !ctx.data.game.focus ? `<div class="review-cheer">${reviewCompanion(ctx.data.game)}<span lang="ja">よくできました！</span></div>` : ''
-  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.') + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', cheer + link('learn', ui.backToStudy, 'primary'))
+  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.') + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link('learn', ui.backToStudy, 'primary'))
   const [key, card] = list[0]
   const item = ctx.byId.get(card.itemId)
   const revealed = ctx.ui.revealed === key
@@ -233,7 +232,7 @@ export function review(ctx) {
   const next = schedule.repeat(card, new Date())
   return heading(ui.review, `${ui.dueCards} ${fmt(list.length)}枚 · ${ctx.level}`, link('today', `${icon('back')} ${ui.today}`), 'ja') +
     `<section class="panel content-panel review-card">
-    ${cheer}<div class="tags">${pill(dimensionsJa[card.dimension], 'green')}${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar)}</div>
+    <div class="tags">${pill(dimensionsJa[card.dimension], 'green')}${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar)}</div>
     <h2 lang="${isRecognition ? 'ja' : 'vi'}">${escape(isRecognition ? item.jp : item.vi)}</h2><p lang="vi">${isRecognition ? 'Nhớ cách đọc và nghĩa.' : 'Tự nhớ lại từ hoặc mẫu tiếng Nhật.'}</p>
     ${revealed ? `<div class="answer"><strong lang="${isRecognition ? 'vi' : 'ja'}">${escape(isRecognition ? item.vi : item.jp)}</strong><p>${escape([item.kana, item.han, item.en].filter(Boolean).join(' · '))}</p></div>
       <div class="rating-grid">${Object.entries(ratingsJa).map(([rating, title]) => `<button type="button" class="button ${rating === 'Good' ? 'primary' : 'secondary'}" data-action="rate" data-id="${escape(key)}" data-value="${rating}" data-reps="${card.reps}"><strong>${title}</strong><small>${escape(time(next[Rating[rating]].card.due))}</small></button>`).join('')}</div>` :
@@ -256,7 +255,7 @@ function practicePanel(ctx, location) {
       <div class="drill-choices">${drill.options.map((choice, index) =>
         action('drill', jp(choice), selected === String(index) ? (index === drill.answer ? 'positive' : 'negative') : 'secondary', `data-value="${index}" ${selected !== undefined ? 'disabled' : ''}`)
       ).join('')}</div>
-      ${selected !== undefined ? `<p role="status" lang="vi">${correct ? 'Chính xác. ' : `Cùng xem lại nhé. Đáp án là ${jp(drill.options[drill.answer])}. `}${escape(drill.explanation)}</p>${action('reset-practice', ui.retry)}` : ''}` : `
+      ${selected !== undefined ? `<p class="drill-feedback" role="status" lang="vi">${correct ? 'Chính xác. ' : `Cùng xem lại nhé. Đáp án là ${jp(drill.options[drill.answer])}. `}${escape(drill.explanation)}</p>${action('reset-practice', ui.retry)}` : ''}` : `
     <label class="difficulty">${ui.hints} <select id="difficulty" aria-label="${ui.hints}"><option value="1" ${difficulty === '1' ? 'selected' : ''}>${ui.wordsAndPattern}</option><option value="2" ${difficulty === '2' ? 'selected' : ''}>${ui.meaningAndPattern}</option><option value="3" ${difficulty === '3' ? 'selected' : ''}>${ui.noHints}</option></select></label>
     <div class="prompt"><strong lang="vi">${escape(practice.promptVi)}</strong><span lang="en">${escape(practice.promptEn)}</span></div>
     ${difficulty !== '3' ? `<div class="tags">${targets.map(item => pill(difficulty === '1' || item.kind === 'grammar' ? [item.jp, item.kana, item.han, item.vi].filter(Boolean).join(' · ') : [item.vi, item.en].filter(Boolean).join(' / '))).join('')}</div>` : ''}

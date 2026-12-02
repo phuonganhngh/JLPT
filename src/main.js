@@ -6,17 +6,20 @@ import '@fontsource-variable/noto-sans-jp/wght.css'
 import './style.css'
 import './kitsune.css'
 import './journey.css'
+import './pet.css'
 import { load, update } from './storage.js'
-import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels } from './model.js'
+import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels, dueQueue } from './model.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { unlockCourse } from './hosted-course.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
-import { companionDialog } from './kitsune-views.js'
+import { companionDialog, learningPet } from './kitsune-views.js'
+import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
 import * as views from './views.js'
 
 const root = document.querySelector('#app')
+const pet = createPetPlayer(root)
 const lockedCourse = import.meta.env.MODE === 'hosted-locked'
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
@@ -28,6 +31,7 @@ let level = 'N1'
 let ui = {}
 let toastTimer
 let busy = false
+let petRoute
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
 
 function route() {
@@ -45,9 +49,30 @@ function context() {
   return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock }
 }
 
-function render() {
+function render(petEvent) {
   const ctx = context()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  if (ctx.route !== petRoute) {
+    if (ctx.route === 'today') petEvent ??= { name: 'greet', source: 'opening' }
+    if (ctx.lesson && ['learn', 'practice'].includes(ctx.route)) petEvent ??= { name: 'study', source: 'opening' }
+    petRoute = ctx.route
+  }
+  const showStudyPet = ['learn', 'practice', 'review', 'reading'].includes(ctx.route)
+  if (ctx.data.game.focus || (!showStudyPet && ctx.route !== 'today')) return pet.mount(null)
+  const { stage } = growth(ctx.data.game)
+  if (showStudyPet) {
+    const anchor = root.querySelector('.drill-feedback, .unit-pet-anchor') ?? root.querySelector('.section-heading')
+    anchor?.insertAdjacentHTML('afterend', learningPet(ctx.data.game, stage))
+  }
+  pet.mount(root.querySelector('[data-pet-scene]'), { route: ctx.route, stage, pose: ctx.route === 'today' ? ctx.data.game.pose : 'sitting' }, petEvent)
+}
+
+function learningReaction(name, previous) {
+  const unlocked = collectibles.filter(item => item.rule !== 'starter' && Object.hasOwn(data.game.collection, item.id)
+    && !Object.hasOwn(previous.collection, item.id))
+  const object = (unlocked.find(item => item.category === 'keepsake') ?? unlocked[0])?.id
+  const move = growth(data.game).level > growth(previous).level ? 'level' : name || (object && 'reward')
+  return move ? { name: move, object, source: 'learning' } : undefined
 }
 
 function toast(message) {
@@ -90,8 +115,12 @@ function showDialog(html) {
   document.querySelector('#item-dialog')?.remove()
   root.insertAdjacentHTML('beforeend', html)
   const dialog = document.querySelector('#item-dialog')
-  dialog.addEventListener('close', () => dialog.remove(), { once: true })
+  dialog.addEventListener('close', () => {
+    dialog.remove()
+    pet.updatePause()
+  }, { once: true })
   dialog.showModal()
+  pet.updatePause()
 }
 
 function confirmRestore() {
@@ -101,9 +130,11 @@ function confirmRestore() {
     dialog.addEventListener('close', () => {
       const confirmed = dialog.returnValue === 'restore'
       dialog.remove()
+      pet.updatePause()
       resolve(confirmed)
     }, { once: true })
     dialog.showModal()
+    pet.updatePause()
   })
 }
 
@@ -114,7 +145,7 @@ function itemDialog(ctx, id) {
 
 function showCompanion(tab = 'companion') {
   ui.gameTab = tab
-  showDialog(companionDialog(data.game, tab))
+  showDialog(companionDialog(data.game, tab, pet.preference()))
 }
 
 async function changeCompanion(change) {
@@ -136,6 +167,7 @@ async function dispatch(button) {
   const { action, value, id, ids, reps } = button.dataset
   const ctx = context()
   let notice
+  let petEvent
   switch (action) {
     case 'companion':
     case 'game-tab':
@@ -159,7 +191,7 @@ async function dispatch(button) {
       if (!ctx.lessons.some(lesson => lesson.id === id)) return
       await save(next => { next.activeLesson = id })
       ui = {}
-      render()
+      render({ name: 'study', source: 'opening' })
       root.querySelector('.lesson-choice[aria-pressed="true"]')?.focus({ preventScroll: true })
       return
     case 'equip': {
@@ -201,15 +233,19 @@ async function dispatch(button) {
     case 'stage':
       ui.stage = Number(value)
       break
-    case 'advance':
+    case 'advance': {
       if (!ctx.lesson) return
       ui.stage = Math.min(Number(value) + 1, ctx.lesson.stages.length - 1)
       await save(next => {
         next.activeLesson = ctx.lesson.id
         next.units[ctx.lesson.id] = Math.max(next.units[ctx.lesson.id] ?? 0, Number(value) + 1)
       })
-      if (Number(value) + 1 === ctx.lesson.stages.length) notice = 'Đã hoàn thành bài học.'
+      if (Number(value) + 1 === ctx.lesson.stages.length) {
+        notice = 'Đã hoàn thành bài học.'
+        if (ctx.data.units[ctx.lesson.id] !== ctx.lesson.stages.length) petEvent = learningReaction('unit', ctx.data.game)
+      }
       break
+    }
     case 'reveal':
       ui.revealed = id
       break
@@ -218,10 +254,11 @@ async function dispatch(button) {
       let accepted = false
       await save(next => { accepted = grade(next, id, value, Number(reps)) })
       const after = growth(data.game)
-      ui.celebrate = accepted && (after.stage > before.stage || (before.reviewsToday < 5 && after.reviewsToday >= 5))
+      const milestone = after.stage > before.stage || (before.reviewsToday < 5 && after.reviewsToday >= 5)
+      if (accepted) petEvent = learningReaction(milestone || !dueQueue(data, ctx.ids).length ? 'review' : '', ctx.data.game)
       delete ui.revealed
       if (!accepted) notice = 'Thẻ đã được cập nhật. Hãy chọn lại từ lịch ôn.'
-      else if (ui.celebrate) notice = 'よくできました！ Bạn đã hoàn thành một cột mốc ôn tập.'
+      else if (milestone) notice = 'よくできました！ Bạn đã hoàn thành một cột mốc ôn tập.'
       break
     }
     case 'practice-mode':
@@ -244,7 +281,9 @@ async function dispatch(button) {
       const target = ctx.items.find(item => item.kind === 'grammar' && item.jp === drill.target)
       if (!target) return
       ui.choice = value
-      await save(next => practice(next, [target.id], 'drill', { correct: Number(value) === drill.answer, lessonId: ctx.lesson.id }, 'multiple-choice'))
+      const correct = Number(value) === drill.answer
+      await save(next => practice(next, [target.id], 'drill', { correct, lessonId: ctx.lesson.id }, 'multiple-choice'))
+      petEvent = learningReaction(correct ? 'correct' : 'encourage', ctx.data.game)
       break
     }
     case 'assess': {
@@ -257,6 +296,7 @@ async function dispatch(button) {
         submittedJapanese: (ui.sentence?.match(/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu)?.length ?? 0) >= 8,
       }, ui.difficulty || '1'))
       ui.assessed = true
+      petEvent = learningReaction('', ctx.data.game)
       notice = 'Đã lưu tự đánh giá.'
       break
     }
@@ -274,7 +314,7 @@ async function dispatch(button) {
     default:
       return
   }
-  render()
+  render(petEvent)
   if (notice) toast(notice)
 }
 
@@ -314,6 +354,7 @@ root.addEventListener('submit', event => {
   void handle(async () => {
     const values = new FormData(form)
     let notice
+    let petEvent
     if (type === 'fox-name') {
       await changeCompanion({ name: values.get('name')?.trim() || data.game.name })
       return
@@ -324,6 +365,7 @@ root.addEventListener('submit', event => {
     } else if (type === 'search') {
       Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
     } else if (type === 'article') {
+      const previous = data.game
       const text = values.get('text').trim()
       if (!text) throw new Error('Hãy nhập văn bản tiếng Nhật.')
       if (text.length > 250000) throw new Error('Bài đọc cần ít hơn 250.000 ký tự.')
@@ -331,6 +373,7 @@ root.addEventListener('submit', event => {
       const result = analyse(text, context().items)
       const matches = [...result.vocabularyMatches, ...result.grammarMatches]
       await save(next => saveArticle(next, article, matches.filter(match => match.ids.length === 1).flatMap(match => match.ids)))
+      petEvent = learningReaction('', previous)
       Object.assign(ui, { article: article.id, readTitle: '', readSource: '', readText: '' })
       notice = 'Đã phân tích và lưu bài đọc.'
     } else if (type === 'example') {
@@ -349,7 +392,7 @@ root.addEventListener('submit', event => {
       })
       notice = 'Đã lưu ví dụ.'
     }
-    render()
+    render(petEvent)
     if (notice) toast(notice)
   })
 })
@@ -364,6 +407,10 @@ root.addEventListener('input', event => {
 
 root.addEventListener('change', event => {
   const field = event.target
+  if (field.id === 'pet-motion-setting') {
+    pet.setReduced(field.checked)
+    return
+  }
   void handle(async () => {
     if (field.id === 'fox-season' || field.id === 'fox-pose') {
       await changeCompanion({ [field.id === 'fox-season' ? 'season' : 'pose']: field.value })

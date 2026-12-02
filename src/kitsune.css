@@ -36,15 +36,12 @@
 .button.world-button { color: #65473e; background: #fff8ef; border-color: #e4cbbd; border-radius: 10px; }
 .button.world-button:hover { background: #f9e5dc; }
 .world-fox { position: absolute; right: 7%; bottom: -5%; width: min(46%, 335px); z-index: 1; aspect-ratio: 1; pointer-events: none; }
-.world-fox .fox-character { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 13px 13px #64413049); transform-origin: 50% 80%; animation: fox-breath 4.2s ease-in-out infinite; }
 .home-room .world-fox { right: 9%; bottom: -8%; }
 .stage-1 .world-fox { width: min(48%, 350px); }
 .stage-2 .world-fox { width: min(49%, 360px); }
 .stage-3 .world-fox, .stage-4 .world-fox { width: min(52%, 386px); }
-.pose-sleeping .world-fox .fox-character { animation-duration: 6s; }
-.pose-playing .world-fox .fox-character, .pose-celebrating .world-fox .fox-character { animation: fox-bounce 1.1s cubic-bezier(.2,.65,.55,1) 2; }
-.fox-hello { display: block; position: absolute; right: 1%; top: 0; padding: 7px 10px; border: 1px solid #ecd6c5; border-radius: 11px 11px 11px 3px; background: #fffdf1f2; color: #67482f; white-space: nowrap; font-size: 12px; font-weight: 650; }
-.fox-accessory { position: absolute; z-index: 2; max-width: 30%; width: 28%; min-width: 0; object-fit: contain; top: 13%; left: 26%; filter: drop-shadow(0 3px 3px #65413655); animation: fox-breath 4.2s ease-in-out infinite; }
+.fox-hello { display: block; position: absolute; right: 1%; top: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #ecd6c5; border-radius: 11px 11px 11px 3px; background: #fffdf1f2; color: #67482f; font-size: 12px; font-weight: 650; }
+.fox-accessory { position: absolute; z-index: 2; max-width: 30%; width: 28%; min-width: 0; object-fit: contain; top: 13%; left: 26%; filter: drop-shadow(0 3px 3px #65413655); }
 .fox-accessory.wear-glasses { top: 36%; width: 29%; }
 .fox-accessory.wear-blossom { max-width: 17%; top: 22%; left: 52%; }
 .fox-accessory.wear-kimono, .fox-accessory.wear-festival, .fox-accessory.wear-scarf { top: 58%; left: 38%; width: 29%; }
@@ -126,10 +123,6 @@
 .topic-item img { width: min(58px,100%); }
 .route-reading .reading-layout .panel { background: #fff9f2; }
 .route-reading .article-text { padding: 15px 18px; background: #fffcf5; border: 1px solid var(--border); border-radius: 12px; }
-.review-cheer { display: flex; align-items: center; justify-content: center; gap: 8px; color: #6a5044; font-size: 13px; }
-.review-cheer img { width: 44px; height: 44px; object-fit: contain; animation: fox-bounce .7s ease 1; }
-@keyframes fox-breath { 0%,100% { scale: 1; } 50% { scale: 1.014 1.025; } }
-@keyframes fox-bounce { 0%,100% { translate: 0 0; } 45% { translate: 0 -7px; } }
 @keyframes petals { to { transform: translate(-30px, 510px) rotate(255deg); } }
 
 @media (max-width: 1000px) {
@@ -168,7 +161,6 @@
   .topic-shelf { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .world-fox .fox-character, .fox-accessory, .review-cheer img, .world-season i { animation: none !important; }
   .world-season i { display: none; }
   .growth-meter span { transition: none; }
 }

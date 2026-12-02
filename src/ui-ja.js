@@ -88,3 +88,15 @@ export const itemsJa = {
   lamp: '読書灯', cushion: '桜の座布団', tea: 'ミニ茶器セット', bed: '畳の寝床', plant: '花の鉢植え',
   garden: '庭の飾り', taiyaki: 'たい焼き', toy: '木彫りのきつねとボール', book: '小さな日本語の本',
 }
+
+export const petJa = {
+  controls: 'きつねとふれあう', head: '頭をなでる', ear: '耳にさわる', tummy: 'おなかをなでる',
+  toy: 'おもちゃで遊ぶ', treat: 'おやつをあげる', reduce: '動きを減らす',
+  turnControl: '振り返る', walkControl: '歩く', runControl: '走る', jumpControl: 'ジャンプ',
+  greet: 'おかえり！', rest: 'すやすや…', wake: 'おはよう！', jump: 'ぴょん！',
+  pet: 'なでてくれてありがとう！', ears: 'くすぐったい！', belly: '気持ちいいな。',
+  play: '一緒に遊ぼう！', feed: 'いただきます！', study: '一緒に勉強しよう！',
+  correct: 'よくできました！', encourage: '大丈夫、ゆっくりいこう。',
+  review: '復習お疲れさま！', unit: 'ユニット完了、おめでとう！',
+  level: 'レベルアップ！', reward: 'すてきなごほうびだね！',
+}
