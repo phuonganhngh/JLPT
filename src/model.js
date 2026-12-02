@@ -104,6 +104,12 @@ export function saveArticle(data, article, ids) {
   if (uniqueIds.length) addEvent(data, { type: 'encounter', articleId: article.id, ids: uniqueIds })
 }
 
+export function deleteExample(data, id) {
+  data.examples = data.examples.filter(example => example.id !== id)
+}
+export function deleteArticle(data, id) {
+  data.articles = data.articles.filter(article => article.id !== id)
+}
 export function dueQueue(data, itemIds, now = new Date()) {
   return Object.entries(data.cards).filter(([, card]) =>
     itemIds.has(card.itemId) && new Date(card.due) <= now)

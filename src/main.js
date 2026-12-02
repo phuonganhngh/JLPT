@@ -8,7 +8,7 @@ import './kitsune.css'
 import './journey.css'
 import './pet.css'
 import { load, update } from './storage.js'
-import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, levels, dueQueue } from './model.js'
+import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, dueQueue } from './model.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { unlockCourse } from './hosted-course.js'
@@ -302,6 +302,17 @@ async function dispatch(button) {
     }
     case 'article':
       ui.article = id
+      break
+    case 'delete-example':
+      if (!data.examples.some(example => example.id === id) || !window.confirm('Bạn có muốn xóa câu đã lưu này không?')) return
+      await save(next => deleteExample(next, id))
+      notice = 'Đã xóa câu đã lưu.'
+      break
+    case 'delete-article':
+      if (!data.articles.some(article => article.id === id) || !window.confirm('Bạn có muốn xóa bài đọc này không? Các câu đã lưu riêng vẫn được giữ lại.')) return
+      await save(next => deleteArticle(next, id))
+      if (ui.article === id) delete ui.article
+      notice = 'Đã xóa bài đọc.'
       break
     case 'dismiss':
       await save(next => { next.dismissed[id] = true })

@@ -335,7 +335,7 @@ export function reading(ctx) {
     </section></div>
     ${active ? articleView(ctx, active) : ''}
     <section class="panel content-panel"><h2>${ui.savedExamples}</h2>${ctx.data.examples.length ? ctx.data.examples.slice().reverse().map(example =>
-      `<p class="example"><strong lang="ja">${escape(example.quote)}</strong><span>${escape(example.title || ui.article)}${example.source ? ' · ' + escape(example.source) : ''}</span></p>`).join('') : '<p lang="vi">Mở một bài đọc và lưu câu bạn muốn ôn lại.</p>'}</section>`
+      `<p class="example"><strong lang="ja">${escape(example.quote)}</strong><span>${escape(example.title || ui.article)}${example.source ? ' · ' + escape(example.source) : ''}</span>${action('delete-example', ui.deleteSentence, 'text-button compact', `data-id="${escape(example.id)}"`)}</p>`).join('') : '<p lang="vi">Mở một bài đọc và lưu câu bạn muốn ôn lại.</p>'}</section>`
 }
 
 function articleView(ctx, article) {
@@ -350,6 +350,7 @@ function articleView(ctx, article) {
   const uniqueVocabulary = new Set(result.vocabularyMatches.filter(match => match.ids.length === 1).flatMap(match => match.ids)).size
   const lines = article.text.split(/(?<=[。！？])|\n/u).map(value => value.trim()).filter(Boolean)
   return `<section class="panel content-panel"><h2>${escape(article.title)}</h2>
+   ${action('delete-article', ui.deleteArticle, 'text-button compact', `data-id="${escape(article.id)}"`)}
   <p>${escape([article.source, date(article.at)].filter(Boolean).join(' · '))}</p>
   <div class="tags">${pill(`${ui.matchedTokens} ${result.coveredTokens} / ${result.tokens}`, 'green')}
   ${pill(`${ui.uniqueWords} ${uniqueVocabulary}`)}${pill(`${ui.grammarMatches} ${result.grammarMatches.length}`, 'lilac')}

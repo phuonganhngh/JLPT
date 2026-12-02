@@ -37,7 +37,7 @@ export const ui = {
   articleFile: 'ファイルを選択（TXT・PDF・DOCX）', analyzeAndSave: '分析して保存', savedArticles: '保存した読解文',
   recommendations: '学習のおすすめ', add: '追加', skip: 'スキップ', savedExamples: '保存した例文',
   matchedTokens: '一致したトークン', uniqueWords: '異なり語数', grammarMatches: '文型の一致数', ambiguousMatches: '判定が曖昧な箇所',
-  highlight: 'ハイライト', saveSentenceChoice: '保存する文', saveSentence: '文を保存', analysisResults: '検出結果',
+  highlight: 'ハイライト', saveSentenceChoice: '保存する文', saveSentence: '文を保存', deleteSentence: '文を削除', deleteArticle: '記事を削除', analysisResults: '検出結果',
   courseFile: '教材のJSONファイル', backupAndRestore: 'バックアップと復元', downloadBackup: 'バックアップを保存',
   backupFile: 'バックアップのJSONファイル', restoreBackup: '復元する', cancel: 'キャンセル',
 
