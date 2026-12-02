@@ -238,3 +238,5 @@ dialog::backdrop { background: #14251d80; }
 .saved-reading-title { text-align: left; min-width: 0; overflow-wrap: anywhere; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; padding: 8px 0; }
 .saved-reading-title:hover { text-decoration: underline; }
 @media (max-width: 600px) { .saved-reading-grid { grid-template-columns: minmax(0,1fr); gap: 10px; } }
+
+.study-notes { margin-top: 16px; display: grid; gap: 10px; } .study-note { border-top: 1px solid #e8e1d8; padding: 10px 0; min-width: 0; } .note-text { white-space: pre-wrap; overflow-wrap: anywhere; } .note-image { display: block; max-width: 100%; height: auto; border-radius: 8px; } .study-notes input[type=file] { max-width: 100%; }

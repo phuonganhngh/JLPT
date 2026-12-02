@@ -306,20 +306,21 @@ async function dispatch(button) {
       petEvent = learningReaction(correct ? 'correct' : 'encourage', ctx.data.game)
       break
     }
-    case 'assess': {
-      if (!ctx.lesson || ui.assessed) return
-      const targets = ctx.items.filter(item => ctx.lesson.practice.targets.includes(item.jp)).map(item => item.id)
-      await save(next => practice(next, targets, 'sentence', {
-        lessonId: ctx.lesson.id,
-        vocabulary: document.querySelector('#assess-vocab').checked,
-        grammar: document.querySelector('#assess-grammar').checked,
-        submittedJapanese: (ui.sentence?.match(/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu)?.length ?? 0) >= 8,
-      }, ui.difficulty || '1'))
-      ui.assessed = true
-      petEvent = learningReaction('', ctx.data.game)
-      notice = 'Đã lưu tự đánh giá.'
+    case 'edit-note':
+      ui.editNote = id
       break
-    }
+    case 'delete-note':
+      if (!window.confirm('Xóa ghi chú này?')) return
+      await save(next => { next.notes = (next.notes || []).filter(note => note.id !== id) })
+      delete ui.editNote
+      break
+    case 'delete-note-image':
+      if (!window.confirm('Xóa ảnh này?')) return
+      await save(next => {
+        const note = (next.notes || []).find(note => note.id === id)
+        if (note) note.images.splice(Number(value), 1)
+      })
+      break
     case 'article':
       ui.article = id
       break
@@ -395,6 +396,40 @@ root.addEventListener('submit', event => {
       return
     } else if (type === 'search') {
       Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
+    } else if (type === 'study-note') {
+      const ctx = context()
+      if (!ctx.lesson) return
+      const text = String(values.get('note') || '').trim()
+      const files = values.getAll('images').filter(file => file.size)
+      const existing = (data.notes || []).find(note => note.id === ui.editNote && note.lessonId === ctx.lesson.id)
+      if (files.length + (existing?.images.length || 0) > 5) throw new Error('Tối đa 5 ảnh mỗi ghi chú.')
+      const images = [...(existing?.images || [])]
+      for (const file of files) {
+        if (!file.type.startsWith('image/') || file.size > 20 * 1024 * 1024) throw new Error('Ảnh không hợp lệ hoặc vượt 20 MB.')
+        const url = URL.createObjectURL(file)
+        try {
+          const image = new Image()
+          image.src = url
+          await image.decode()
+          const scale = Math.min(1, 1600 / Math.max(image.width, image.height))
+          const canvas = document.createElement('canvas')
+          canvas.width = Math.max(1, Math.round(image.width * scale))
+          canvas.height = Math.max(1, Math.round(image.height * scale))
+          const c = canvas.getContext('2d')
+          c.fillStyle = '#fff'
+          c.fillRect(0, 0, canvas.width, canvas.height)
+          c.drawImage(image, 0, 0, canvas.width, canvas.height)
+          images.push(canvas.toDataURL('image/jpeg', .78))
+        } finally { URL.revokeObjectURL(url) }
+      }
+      if (!text && !images.length) throw new Error('Nhập ghi chú hoặc thêm ảnh.')
+      const note = { id: existing?.id || crypto.randomUUID(), lessonId: ctx.lesson.id, text, images, at: new Date().toISOString() }
+      await save(next => {
+        next.notes = (next.notes || []).filter(entry => entry.id !== note.id)
+        next.notes.push(note)
+      })
+      delete ui.editNote
+      notice = 'Đã lưu ghi chú.'
     } else if (type === 'article') {
       const previous = data.game
       const text = values.get('text').trim()

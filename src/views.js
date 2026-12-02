@@ -240,6 +240,20 @@ export function review(ctx) {
     </section>`
 }
 
+function studyNotes(ctx) {
+  const notes = (ctx.data.notes || []).filter(note => note.lessonId === ctx.lesson.id)
+  const editing = notes.find(note => note.id === ctx.ui.editNote)
+  return `<section class="study-notes"><h3>学習ノート</h3>
+    <form data-form="study-note" class="stack">
+      <textarea name="note" rows="4" placeholder="Nhập câu đã sửa hoặc giải thích của AI...">${escape(editing?.text || '')}</textarea>
+      <label>画像を追加 <input name="images" type="file" accept="image/*" multiple></label>
+      <button class="button primary" type="submit">ノートを保存</button>
+    </form>
+    ${notes.length ? '<h3>保存したノート</h3>' : ''}
+    ${notes.map(note => `<div class="study-note"><div class="actions">${action('edit-note','編集','secondary',`data-id="${escape(note.id)}"`)}${action('delete-note','×','secondary',`data-id="${escape(note.id)}" aria-label="ノートを削除"`)}</div><p class="note-text">${escape(note.text)}</p>${note.images.map((image,i) => /^data:image\\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(image) ? `<div><img class="note-image" src="${image}" alt="学習ノート画像"><button type="button" class="text-button" data-action="delete-note-image" data-id="${escape(note.id)}" data-value="${i}">画像を削除</button></div>` : '').join('')}</div>`).join('')}
+  </section>`
+}
+
 function practicePanel(ctx, location) {
   const mode = ctx.ui.practiceMode || 'sentence'
   const difficulty = ctx.ui.difficulty || '1'
@@ -261,11 +275,7 @@ function practicePanel(ctx, location) {
     ${difficulty !== '3' ? `<div class="tags">${targets.map(item => pill(difficulty === '1' || item.kind === 'grammar' ? [item.jp, item.kana, item.han, item.vi].filter(Boolean).join(' · ') : [item.vi, item.en].filter(Boolean).join(' / '))).join('')}</div>` : ''}
     <label for="sentence">${ui.yourSentence}</label><textarea id="sentence" rows="3" lang="ja" placeholder="${ui.sentencePlaceholder}">${escape(ctx.ui.sentence)}</textarea>
     ${answer ? `<div class="answer"><span>${ui.sampleSentence}</span><strong lang="ja">${escape(practice.example)}</strong></div>
-    ${ctx.ui.assessed ? '<p role="status" lang="vi">Đã lưu tự đánh giá cho lần luyện này.</p>' : `<p lang="vi">Cách diễn đạt khác câu mẫu vẫn có thể phù hợp.</p><div class="self-assess">
-      <label><input type="checkbox" id="assess-vocab"> ${ui.vocabSelfCheck}</label>
-      <label><input type="checkbox" id="assess-grammar"> ${ui.grammarSelfCheck}</label>
-      ${action('assess', ui.saveAssessment, 'primary', `data-location="${location}"`)}
-    </div>`}` : action('show-answer', ui.checkAnswers, 'secondary')}`}</div>`
+    ${studyNotes(ctx)}` : action('show-answer', ui.checkAnswers, 'secondary')}`}</div>`
 }
 
 export function practiceView(ctx) {
