@@ -1,7 +1,16 @@
 import { journeysFor, usage } from './journeys.js'
 import { escape } from './markup.js'
+import { journeyIcons } from './journey-icons.js'
 import { illustration } from './kitsune-views.js'
 import { ui, mapTypesJa, mapRolesJa, mapConnectionsJa } from './ui-ja.js'
+
+const sheets = import.meta.glob('./assets/journey-icons/*.webp', { eager: true, query: '?url', import: 'default' })
+
+function nodeIcon(icon) {
+  if (!icon) return ''
+  const src = sheets[`./assets/journey-icons/${icon.sheet}.webp`]
+  return `<span class="journey-node-art" aria-hidden="true" style="--icon-sheet:url('${src}');--icon-x:${icon.column * (100 / 9)}%;--icon-y:${icon.row * 25}%"></span>`
+}
 
 const languageFields = ([jp, vi]) => `<span lang="ja">${escape(jp)}</span><small lang="vi">${escape(vi)}</small>`
 const fact = (label, value, lang = '') => `<div><dt>${label}</dt><dd${lang ? ` lang="${lang}"` : ''}>${escape(value || '—')}</dd></div>`
@@ -19,7 +28,7 @@ function word(item) {
   </article>`
 }
 
-function node(step, ctx, shared = '') {
+function node(step, icon, shared = '') {
   const phrase = shared && step.jp.includes(shared)
     ? escape(step.jp).replace(shared, `<mark>${shared}</mark>`)
     : escape(step.jp)
@@ -30,7 +39,7 @@ function node(step, ctx, shared = '') {
         <strong lang="ja">${phrase}</strong>
         <span class="journey-kana" lang="ja">${escape(step.kana)}</span>
       </span>
-      ${ctx.data.game.focus ? '' : illustration(step.art, { style: 'journey-node-art' })}
+      ${nodeIcon(icon)}
       <span class="journey-node-gloss"><span lang="en">${escape(step.en)}</span><span lang="vi">${escape(step.vi)}</span></span>
       <span class="journey-chevron" aria-hidden="true"></span>
     </summary>
@@ -40,20 +49,20 @@ function node(step, ctx, shared = '') {
   </details>`
 }
 
-function flow(map, ctx) {
+function flow(map, icons) {
   const steps = map.nodes.map((step, index) => `
     ${index ? `<div class="journey-connector"><span>${mapConnectionsJa[map.links[index - 1]] ?? `<span lang="vi">${escape(map.links[index - 1])}</span>`}</span></div>` : ''}
-    ${node(step, ctx)}`)
+    ${node(step, icons[index])}`)
   return `<div class="journey-flow ${map.layout === 'compare' ? 'journey-compare' : ''}" style="--nodes:${map.nodes.length}">${steps.join('')}</div>`
 }
 
-function branch(map, ctx) {
+function branch(map, icons) {
   const family = map.layout === 'family'
   return `<div class="journey-branch${family ? ' journey-family' : ''}">
-    <div class="journey-branch-root">${node(map.nodes[0], ctx)}</div>
+    <div class="journey-branch-root">${node(map.nodes[0], icons[0])}</div>
     <div class="journey-branches">
       ${map.nodes.slice(1).map((step, index) =>
-        `<div class="journey-branch-arm"><span class="journey-branch-condition" lang="vi">${escape(map.links[index])}</span>${node(step, ctx, family ? '費' : '')}</div>`).join('')}
+        `<div class="journey-branch-arm"><span class="journey-branch-condition" lang="vi">${escape(map.links[index])}</span>${node(step, icons[index + 1], family ? '費' : '')}</div>`).join('')}
     </div>
   </div>`
 }
@@ -64,6 +73,7 @@ export function vocabularyJourney(ctx) {
   if (!active) return `<h2>${ui.map}</h2><p lang="vi">Giáo trình hiện tại chưa có đủ từ vựng để hiển thị hành trình này.</p>`
   const [jp, en, vi] = active.summary
   const layout = active.layout
+  const icons = ctx.data.game.focus ? [] : journeyIcons(active.nodes)
   return `<section class="vocabulary-journey" aria-labelledby="journey-title" data-journey="${active.id}">
     <header class="journey-header">
       <div><h2 id="journey-title">${ui.map}</h2><p lang="vi">Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
@@ -76,8 +86,8 @@ export function vocabularyJourney(ctx) {
       </div>
     </header>
     ${layout === 'groups'
-      ? `<div class="journey-groups">${active.nodes.map(step => node(step, ctx)).join('')}</div>`
-      : layout === 'branch' || layout === 'family' ? branch(active, ctx) : flow(active, ctx)}
+      ? `<div class="journey-groups">${active.nodes.map((step, index) => node(step, icons[index])).join('')}</div>`
+      : layout === 'branch' || layout === 'family' ? branch(active, icons) : flow(active, icons)}
     <section class="journey-summary" aria-label="${ui.mapSummary}">
       ${ctx.data.game.focus ? '' : illustration('fox-little', { style: 'journey-companion' })}
       <div><h4>${ui.mapSummary}</h4><p lang="ja">${escape(jp)}</p><p lang="en">${escape(en)}</p><p lang="vi">${escape(vi)}</p></div>
