@@ -1,14 +1,13 @@
 const root = 'https://api.github.com'
 const ownerPattern = /^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/
 const repository = 'kitsune-progress'
-const filename = 'progress-v1.json'
 const maxFileSize = 850000
 
-export function githubProgress({ owner, token, fetcher = fetch, signal }) {
+export function githubProgress({ owner, token, fetcher = fetch, signal, preview = false }) {
   if (!ownerPattern.test(owner) || !/^github_pat_[A-Za-z0-9_]{30,}$/.test(token)) throw new Error('credentials')
   const target = owner + '/' + repository
   const base = '/repos/' + target
-  const contents = base + '/contents/' + filename
+  const contents = base + '/contents/' + (preview ? 'progress-v1.preview.json' : 'progress-v1.json')
   let branch
 
   async function api(path, body) {

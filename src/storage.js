@@ -2,7 +2,8 @@ import { openDB } from 'idb'
 import { emptyState } from './model.js'
 import { emptyGame, reconcileGame, restoreGame } from './kitsune.js'
 
-const open = () => openDB('kotoba-jlpt', 1, {
+const workspaceName = import.meta.env?.MODE === 'hosted-sync-preview' ? 'kotoba-jlpt-sync-preview' : 'kotoba-jlpt'
+const open = () => openDB(workspaceName, 1, {
   upgrade(db) {
     db.createObjectStore('workspace')
   },

@@ -52,6 +52,7 @@ export function createSyncSession({ local, notify, onDownload, online, available
       failures = 0
       void run()
     },
+    disconnect() { clearTimeout(timer); connection = undefined },
     resume() { void run() },
     changed() {
       if (!connection) return

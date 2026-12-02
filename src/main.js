@@ -1,3 +1,4 @@
+import { createSyncPanel, syncPanel } from './sync-panel.js'
 import '@fontsource-variable/montserrat/wght.css'
 import '@fontsource-variable/roboto/wght.css'
 import '@fontsource-variable/roboto-serif/wght.css'
@@ -7,7 +8,7 @@ import './style.css'
 import './kitsune.css'
 import './journey.css'
 import './pet.css'
-import { load, update } from './storage.js'
+import { load, readSyncState, update, writeSyncState } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, dueQueue } from './model.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
@@ -20,7 +21,8 @@ import * as views from './views.js'
 
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
-const lockedCourse = import.meta.env.MODE === 'hosted-locked'
+const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
+const lockedCourse = syncPreview || import.meta.env.MODE === 'hosted-locked'
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
@@ -49,9 +51,25 @@ function context() {
   return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock }
 }
 
+const sync = syncPreview ? createSyncPanel(root, {
+  local: { read: readSyncState, write: writeSyncState },
+  available: () => Boolean(data) && !document.hidden,
+  onDownload: async () => {
+    data = await load()
+    events?.postMessage('change')
+    render()
+  },
+}) : null
+
 function render(petEvent) {
   const ctx = context()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  if (sync) {
+    const main = root.querySelector('main')
+    main.insertAdjacentHTML('afterbegin', '<div class="actions"><a href="#settings" class="pill green" data-sync-status aria-live="polite"></a></div>')
+    if (ctx.route === 'settings') main.insertAdjacentHTML('beforeend', syncPanel)
+    sync.paint()
+  }
   if (ctx.route !== petRoute) {
     if (ctx.route === 'today') petEvent ??= { name: 'greet', source: 'opening' }
     if (ctx.lesson && ['learn', 'practice'].includes(ctx.route)) petEvent ??= { name: 'study', source: 'opening' }
@@ -87,6 +105,7 @@ function toast(message) {
 async function save(change) {
   data = await update(change)
   events?.postMessage('change')
+  sync?.changed()
 }
 
 async function openHostedCourse(accessKey) {
