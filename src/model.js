@@ -14,19 +14,29 @@ export function validatePack(pack) {
       || typeof pack.datasetId !== 'string' || !matchId(pack.datasetId) || !Array.isArray(pack.items) || !pack.items.length) {
     throw new Error('Gói giáo trình không đúng định dạng.')
   }
-  const ids = new Set()
+  const ids = new Map()
   for (const item of pack.items) {
     if (!item || !['vocabulary', 'grammar'].includes(item.kind)
         || !matchId(item.id) || ids.has(item.id)
         || typeof item.jp !== 'string' || !item.jp.trim() || typeof item.vi !== 'string'
         || !['kana', 'han', 'en', 'note', 'chapter', 'pos'].every(field => item[field] === undefined || typeof item[field] === 'string')
+        || (item.alternativeSpellings !== undefined && (!Array.isArray(item.alternativeSpellings)
+          || !item.alternativeSpellings.every(spelling => typeof spelling === 'string' && spelling.trim())))
+        || (item.replacedBy !== undefined && (item.kind !== 'vocabulary' || !matchId(item.replacedBy)))
         || !Array.isArray(item.sources)
         || !item.sources.every(source => typeof source?.location === 'string')
         || (item.examples !== undefined && (!Array.isArray(item.examples) || !item.examples.every(example =>
           typeof example?.jp === 'string' && typeof example?.vi === 'string')))) {
       throw new Error('Gói giáo trình có mục thiếu dữ liệu hoặc trùng ID.')
     }
-    ids.add(item.id)
+    ids.set(item.id, item)
+  }
+  for (const item of ids.values()) {
+    if (!item.replacedBy) continue
+    const target = ids.get(item.replacedBy)
+    if (target?.kind !== 'vocabulary' || target.replacedBy) {
+      throw new Error('Gói giáo trình có liên kết từ vựng không hợp lệ.')
+    }
   }
   return pack
 }

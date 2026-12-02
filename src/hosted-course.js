@@ -1,5 +1,5 @@
 const hostedN1Id = 'tettei-new-n1'
-export const hostedN1Revision = 2
+export const hostedN1Revision = 3
 
 export function needsHostedCourseUpdate(packs) {
   const pack = packs[hostedN1Id]

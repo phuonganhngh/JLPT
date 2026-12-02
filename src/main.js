@@ -43,14 +43,22 @@ function route() {
 }
 
 function context() {
-  const items = catalogs(data, level)
-  const byId = new Map(items.map(item => [item.id, item]))
+  const allItems = catalogs(data, level)
+  const byId = new Map(allItems.map(item => [item.id, item]))
+  const items = allItems.filter(item => !item.replacedBy)
+  const legacyIds = new Map()
+  for (const item of allItems) {
+    if (!item.replacedBy) continue
+    const aliases = legacyIds.get(item.replacedBy) ?? []
+    aliases.push(item.id)
+    legacyIds.set(item.replacedBy, aliases)
+  }
   const needsUnlock = lockedCourse && !Object.values(data.packs).some(pack => pack.level === 'N1')
   const needsCourseUpdate = publishedCourse && needsHostedCourseUpdate(data.packs)
   const lessons = availableUnits(items, level)
   const lesson = lessons.find(entry => entry.id === data.activeLesson)
     ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
-  return { data, level, ui, items, byId, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
+  return { data, level, ui, items, byId, legacyIds, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
 }
 
 const sync = lockedCourse ? createSyncPanel(root, {
@@ -165,7 +173,7 @@ function confirmRestore() {
 
 function itemDialog(ctx, id) {
   const item = ctx.byId.get(id)
-  if (item) showDialog(views.detail(ctx, item))
+  if (item) showDialog(views.detail(ctx, ctx.byId.get(item.replacedBy) ?? item))
 }
 
 function showCompanion(tab = 'companion') {
@@ -242,11 +250,13 @@ async function dispatch(button) {
     case 'page':
       ui.page = Number(value)
       break
-    case 'enroll':
-      if (!ctx.ids.has(id)) return
+    case 'enroll': {
+      const item = ctx.byId.get(id)
+      if (!item || item.replacedBy) return
       await save(next => enroll(next, id))
       notice = 'Đã thêm hai thẻ vào lịch ôn.'
       break
+    }
     case 'enroll-stage': {
       if (!ctx.lesson) return
       const contents = unitItems(ctx.items, ctx.lesson)

@@ -11,9 +11,12 @@ export function analyse(text, items) {
   const suruStems = new Set()
   for (const item of items.filter(value => value.kind === 'vocabulary')) {
     const key = item.jp.normalize('NFC')
-    const candidates = vocabulary.get(key) ?? []
-    candidates.push(item.id)
-    vocabulary.set(key, candidates)
+    const spellings = new Set([key, ...(item.alternativeSpellings ?? []).map(spelling => spelling.normalize('NFC'))])
+    for (const spelling of spellings) {
+      const candidates = vocabulary.get(spelling) ?? []
+      candidates.push(item.id)
+      vocabulary.set(spelling, candidates)
+    }
     if (item.pos === 'する動詞' || checkedSuru.has(key)) suruStems.add(key)
   }
   const tokens = [...segmenter.segment(text)].filter(token => token.isWordLike && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(token.segment))

@@ -77,10 +77,10 @@ export function shell(ctx, body) {
   </div><div id="toast" class="toast" role="status" lang="vi" hidden></div>`
 }
 
-function counts({ data, items, ids }) {
+function counts({ data, items, ids, byId }) {
   const cards = Object.values(data.cards).filter(card => ids.has(card.itemId))
   const due = dueQueue(data, ids).map(([, card]) => card)
-  const learned = new Set(cards.map(card => card.itemId)).size
+  const learned = new Set(cards.map(card => byId.get(card.itemId)?.replacedBy ?? card.itemId)).size
   return {
     due: due.length, recognition: due.filter(card => card.dimension === 'recognition').length,
     production: due.filter(card => card.dimension === 'production').length,
@@ -188,7 +188,7 @@ export function library(ctx) {
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const filtered = ctx.items.filter(item => (kind === 'all' || kind === item.kind) &&
-    (!domain || item.domains.includes(domain)) && [item.jp, item.kana, item.han, item.vi, item.en].some(value => norm(value).includes(norm(query.trim()))))
+    (!domain || item.domains.includes(domain)) && [item.jp, item.kana, item.han, item.vi, item.en, ...(item.alternativeSpellings ?? [])].some(value => norm(value).includes(norm(query.trim()))))
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
@@ -203,6 +203,11 @@ export function library(ctx) {
     ${pages > 1 ? `<div class="pagination">${visiblePage ? action('page', `${icon('back')} ${ui.previousPage}`, 'secondary', `data-value="${visiblePage - 1}"`) : ''}<span>${ui.page} ${visiblePage + 1} / ${pages}</span>${visiblePage + 1 < pages ? action('page', `${ui.next} ${icon('arrow')}`, 'secondary', `data-value="${visiblePage + 1}"`) : ''}</div>` : ''}`)
 }
 
+function learnedId(ctx, itemId, dimension) {
+  return [itemId, ...(ctx.legacyIds.get(itemId) ?? [])]
+    .find(id => ctx.data.cards[cardKey(id, dimension)])
+}
+
 export function detail(ctx, item) {
   const state = ctx.data
   const grammar = item.kind === 'grammar'
@@ -215,10 +220,10 @@ export function detail(ctx, item) {
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
   <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
-  <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, item.id, dimension)])).join('')}</div>
+  <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${group.length ? `<h3>${grammar ? ui.relatedUnitWords : ui.relatedWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
-  ${state.cards[cardKey(item.id, 'recognition')] ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
+  ${learnedId(ctx, item.id, 'recognition') ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`
 }
 
@@ -288,7 +293,7 @@ export function progress(ctx) {
   const numbers = counts(ctx)
   const reviews = ctx.data.events.filter(event => event.type === 'review' && ctx.ids.has(event.itemId))
   const practiceEvents = ctx.data.events.filter(event => event.type === 'practice' && event.ids?.some(id => ctx.ids.has(id)))
-  const maturity = dimension => ctx.items.filter(item => statusFor(ctx.data, item.id, dimension) === 'Ghi nhớ ổn định').length
+  const maturity = dimension => ctx.items.filter(item => statusFor(ctx.data, learnedId(ctx, item.id, dimension) ?? item.id, dimension) === 'Ghi nhớ ổn định').length
   const domainRows = domainMap.map(([domain]) => {
     const subset = ctx.items.filter(item => item.domains.includes(domain))
     const started = subset.filter(item => ctx.data.cards[cardKey(item.id, 'recognition')]).length
@@ -329,7 +334,7 @@ function highlighted(text, matches) {
 
 export function reading(ctx) {
   const active = ctx.data.articles.find(article => article.id === ctx.ui.article)
-  const suggested = recommendations(ctx.data, ctx.items).slice(0, 6)
+  const suggested = recommendations(ctx.data, ctx.items.filter(item => !learnedId(ctx, item.id, 'recognition'))).slice(0, 6)
   return heading(ui.reading, 'Phân tích từ và mẫu câu trong văn bản ngay trên thiết bị.') + `
     <div class="split-panels reading-layout"><section class="panel content-panel"><h2>${ui.importArticle}</h2>
     <form class="stack" data-form="article"><label>${ui.title} <input name="title" value="${escape(ctx.ui.readTitle)}" maxlength="150"></label>
@@ -383,7 +388,7 @@ export function settings(ctx) {
 
 export function courseUpdateNotice() {
   return `<section class="panel content-panel"><h2>${ui.courseUpdate}</h2>
-    <p lang="vi">Đã có bộ từ vựng N1 mở rộng từ Tettei và Riki. Dùng mã mở giáo trình hiện tại để cập nhật trên thiết bị này. Lịch ôn và tiến độ vẫn được giữ.</p>
+    <p lang="vi">Đã có bản N1 mới với nội dung đối chiếu từ Tettei và Riki. Dùng mã mở giáo trình hiện tại để cập nhật trên thiết bị này. Lịch ôn và tiến độ vẫn được giữ.</p>
     ${link('unlock', ui.courseUpdate, 'primary')}</section>`
 }
 
