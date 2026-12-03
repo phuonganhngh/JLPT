@@ -3,6 +3,7 @@ export const ui = {
   brand: 'きつねと日本語', today: '今日', learn: '学習', practice: '練習', library: 'ライブラリ',
   progress: '学習進捗', reading: '読解', settings: '設定', review: '復習', vocabulary: '語彙', grammar: '文法',
   listeningAnalysis: '聴解の解説', readingAnalysis: '読解の解説', analysisAwaitingMaterial: '教材の追加待ち',
+  practiceExplanations: '試験対策',
   map: '語彙マップ', unit: '学習ユニット', writing: '作文練習', drill: '文法練習',
   recognition: '認識', production: '産出', retention: '記憶の定着', new: '未学習', learning: '学習中',
   reviewing: '復習中', relearning: '再学習', due: '復習期限', newVocabulary: '新出語彙',

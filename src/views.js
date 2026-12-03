@@ -2,6 +2,7 @@ import { dueQueue, localDayStart, recommendations, statusFor, schedule, cardKey 
 import { Rating } from 'ts-fsrs'
 import { domainMap, unitItems, relatedWords } from './curriculum.js'
 import { analyse } from './reading.js'
+import { analysisLessons } from './analysis-lessons.js'
 
 import { escape } from './markup.js'
 import { growth } from './kitsune.js'
@@ -17,6 +18,7 @@ const icons = {
   practice: '<path d="m16 3 5 5-12 12-6 1 1-6L16 3Zm-2 2 5 5"/>',
   library: '<path d="M4 5h4v15H4zm7-2h4v17h-4zm7 3 4-1 3 14-4 1z" transform="translate(-1 0)"/>',
   progress: '<path d="M3 3v18h18M8 17v-5m5 5V8m5 9V4"/>',
+  listening: '<path d="M3 14v-3a9 9 0 0 1 18 0v3M3 13h3a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2zm18 0h-3a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h1a2 2 0 0 0 2-2z"/>',
   reading: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/>',
   settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2m0-14-2 2M7 17l-2 2"/><circle cx="12" cy="12" r="8"/>',
   refresh: '<path d="M20 10a8 8 0 1 0-2 8m2-13v5h-5"/>',
@@ -286,12 +288,34 @@ function practicePanel(ctx, location) {
 }
 
 export function practiceView(ctx) {
-  const readingLink = ctx.level === 'N2' ? link('reading/n2', 'N2 読解') : link('reading-analysis', ui.readingAnalysis)
-  const analyses = `<div class="actions">${link('listening-analysis', ui.listeningAnalysis)}${readingLink}</div>`
-  return heading(ui.practice, 'Tự viết câu và ôn lại cách dùng ngữ pháp.') + analyses +
-    (ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h2>${unitTitlesJa[ctx.lesson.id]}</h2>${practicePanel(ctx, 'practice')}</section>` :
-      (ctx.level === 'N1' ? blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)) :
-        blank(ui.noPractice, `Bài luyện theo giáo trình ${ctx.level} sẽ xuất hiện khi có tài liệu.`)))
+  const hasN2Exams = ctx.level === 'N2'
+  const skills = [
+    ['listening', 'listening-analysis', ui.listeningAnalysis, 'green', 'Dấu hiệu nghe và bẫy đáp án'],
+    hasN2Exams
+      ? ['reading', 'reading/n2', 'N2 読解', 'lilac', 'Đề đọc hiểu các kỳ trước']
+      : ['reading', 'reading-analysis', ui.readingAnalysis, 'lilac', 'Căn cứ trong bài và cách loại đáp án'],
+  ]
+  const analysisLinks = skills.map(([skill, route, title, tone, note]) => {
+    const hasLessons = route === 'reading/n2' || analysisLessons[ctx.level][skill].length > 0
+    return `<a class="practice-skill panel" href="#${route}" aria-labelledby="practice-${skill}-label" aria-describedby="practice-${skill}-note">
+      <span class="mini-icon ${tone}">${icon(skill)}</span>
+      <span class="practice-skill-copy"><strong lang="ja" id="practice-${skill}-label">${title}</strong>
+        <small id="practice-${skill}-note" lang="${hasLessons ? 'vi' : 'ja'}">${hasLessons ? note : ui.analysisAwaitingMaterial}</small></span>
+      <span class="practice-skill-arrow">${icon('chevron')}</span>
+    </a>`
+  }).join('')
+  return `<div class="practice-page">${heading(ui.practice)}
+    <section class="practice-explanations" aria-labelledby="practice-explanations-title">
+      <h2 id="practice-explanations-title" lang="ja">${ui.practiceExplanations}</h2>
+      <div class="practice-skill-links">${analysisLinks}</div>
+    </section>
+    <section class="practice-units" aria-labelledby="practice-units-title">
+      <h2 id="practice-units-title" lang="ja">${ui.integratedPractice}</h2>
+      ${ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h3>${unitTitlesJa[ctx.lesson.id]}</h3>${practicePanel(ctx, 'practice')}</section>` :
+        (ctx.level === 'N1' ? blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)) :
+          blank(ui.noPractice, `Bài luyện theo giáo trình ${ctx.level} sẽ xuất hiện khi có tài liệu.`))}
+    </section>
+  </div>`
 }
 
 export function progress(ctx) {
