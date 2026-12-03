@@ -20,6 +20,7 @@ import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
 import * as views from './views.js'
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
+import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
 
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
@@ -28,7 +29,8 @@ const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
-  progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
+  progress: views.progress, review: views.review,
+  reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
 }
@@ -62,7 +64,7 @@ function context() {
   const lesson = lessons.find(entry => entry.id === data.activeLesson)
     ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
   const analysisId = location.hash.slice(1).split('/', 2)[1]
-  return { data, level, ui, items, byId, legacyIds, lessons, lesson, analysisId, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
+  return { data, level, ui, items, byId, legacyIds, lessons, lesson, analysisId, ids: new Set(byId.keys()), route: route(), hash: location.hash, needsUnlock, needsCourseUpdate }
 }
 
 const sync = lockedCourse ? createSyncPanel(root, {
@@ -77,8 +79,11 @@ const sync = lockedCourse ? createSyncPanel(root, {
 }) : null
 
 function render(petEvent) {
+  if (dokkaiLocation(location.hash)) level = 'N2'
   const ctx = context()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  const dokkai = root.querySelector('[data-dokkai]')
+  if (dokkai) void mountDokkai(dokkai, ctx.hash)
   if (sync) {
     const main = root.querySelector('main')
     main.insertAdjacentHTML('afterbegin', '<div class="actions"><a href="#settings" class="pill green" data-sync-status aria-live="polite"></a></div>')
@@ -239,6 +244,7 @@ async function dispatch(button) {
     }
     case 'level':
       if (!levels.includes(value)) return
+      if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
       level = value
       ui = {}
       break

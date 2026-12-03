@@ -204,6 +204,7 @@ dialog::backdrop { background: #14251d80; }
   .mobile-brand .brand strong { font-size: clamp(12px, 4vw, 18px); }
   .mobile-brand > a:last-child { padding: 5px; color: var(--muted); }
   .mobile-nav { position: fixed; z-index: 3; bottom: 0; inset-inline: 0; display: grid; grid-template-columns: repeat(5, 1fr); padding: 6px 8px max(8px, env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--border); }
+  .mobile-nav-n2 { grid-template-columns: repeat(6, 1fr); }
   .mobile-nav .nav-link { flex-direction: column; justify-content: center; padding: 6px 2px; gap: 3px; font-size: 10px; }
   main { padding-bottom: 80px; }
   .toast { bottom: 65px; }

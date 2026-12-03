@@ -61,6 +61,7 @@ function navLink([name, title], route) {
 
 export function shell(ctx, body) {
   const focus = ctx.data.game.focus
+  const mobileNav = ctx.level === 'N2' ? [...nav, more[0]] : nav
   return `<div class="layout${focus ? ' focus-mode' : ''} route-${ctx.route}">
     <aside class="sidebar">
       <a class="brand" href="#today"><span class="brand-icon" aria-hidden="true">${illustration('fox-baby', { immediate: true })}</span><strong>${ui.brand}</strong></a>
@@ -74,7 +75,7 @@ export function shell(ctx, body) {
       <div class="topbar-actions"><button class="focus-switch" type="button" data-action="focus" aria-pressed="${focus}" aria-label="${ui.focus}" title="${ui.focus}">${icon('focus')} <span>${ui.focus}</span></button><div class="levels" aria-label="${ui.jlptLevel}">${['N1', 'N2', 'N3'].map(level => `<button type="button" data-action="level" data-value="${level}" aria-pressed="${ctx.level === level}" class="${ctx.level === level ? 'selected' : ''}">${level}</button>`).join('')}</div></div></header>
       <main id="main">${body}</main>
     </div>
-    <nav class="mobile-nav" aria-label="${ui.navigation}">${nav.map(entry => navLink(entry, ctx.route)).join('')}</nav>
+    <nav class="mobile-nav${ctx.level === 'N2' ? ' mobile-nav-n2' : ''}" aria-label="${ui.navigation}">${mobileNav.map(entry => navLink(entry, ctx.route)).join('')}</nav>
   </div><div id="toast" class="toast" role="status" lang="vi" hidden></div>`
 }
 
@@ -119,7 +120,7 @@ export function today(ctx) {
         <section class="panel task-card task-learn"><span class="mini-icon lilac">${icon('learn')}</span>
           <h3>${ui.currentUnit}</h3><strong>${unitAvailable ? unitTitlesJa[unit.id] : `${ctx.level}${ui.course}`}</strong>
           <p${unitAvailable ? '' : ' lang="vi"'}>${unitAvailable ? (complete ? ui.done : `${ui.stage} ${progress + 1}/${unit.stages.length}`) : 'Mở giáo trình để bắt đầu học.'}</p>
-          ${unitAvailable ? link('learn', `${complete ? ui.chooseUnit : progress ? ui.resume : ui.start} ${icon('arrow')}`, 'primary') : courseAction}</section>
+          ${unitAvailable ? link('learn', `${complete ? ui.chooseUnit : progress ? ui.resume : ui.start} ${icon('arrow')}`, 'primary') : ctx.level === 'N2' ? link('reading/n2', 'N2 読解', 'primary') : courseAction}</section>
         <section class="panel task-card task-goals"><span class="mini-icon amber">${icon('spark')}</span>
           <h3>${ui.goal}</h3>
           <ul class="daily-goals">${[[summary.reviewsToday >= 5, `${ui.fiveReviews} · ${Math.min(summary.reviewsToday, 5)}/5`], [summary.learnedToday, ui.oneExercise], [summary.readToday, ui.oneReading]].map(([done, text]) =>
@@ -285,7 +286,8 @@ function practicePanel(ctx, location) {
 }
 
 export function practiceView(ctx) {
-  const analyses = `<div class="actions">${link('listening-analysis', ui.listeningAnalysis)}${link('reading-analysis', ui.readingAnalysis)}</div>`
+  const readingLink = ctx.level === 'N2' ? link('reading/n2', 'N2 読解') : link('reading-analysis', ui.readingAnalysis)
+  const analyses = `<div class="actions">${link('listening-analysis', ui.listeningAnalysis)}${readingLink}</div>`
   return heading(ui.practice, 'Tự viết câu và ôn lại cách dùng ngữ pháp.') + analyses +
     (ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h2>${unitTitlesJa[ctx.lesson.id]}</h2>${practicePanel(ctx, 'practice')}</section>` :
       (ctx.level === 'N1' ? blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)) :

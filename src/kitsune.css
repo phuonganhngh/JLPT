@@ -165,7 +165,7 @@
   .growth-meter span { transition: none; }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 420px) {
   .mobile-brand .brand-icon { width: 28px; height: 28px; }
   .mobile-brand .brand strong { font-size: 12px; }
   .mobile-brand > a:last-child { padding: 4px; }
