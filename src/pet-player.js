@@ -138,11 +138,16 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     })
   }
 
+  function fallbackPose(move) {
+    if (move?.name === 'feed') return config.pose === 'eating' ? 'sitting' : config.pose
+    return !reduced() && petClip(config.stage, move?.cue) ? config.pose : (move?.pose ?? config.pose)
+  }
+
   function paint() {
     if (!scene) return
     const move = state ?? { name: 'idle' }
     const pose = move.pose ?? config.pose
-    const fallback = !reduced() && petClip(config.stage, move.cue) ? config.pose : pose
+    const fallback = fallbackPose(move)
     const art = petArt(config.stage, fallback)
     const images = scene.querySelectorAll('[data-pet-pose]')
     const active = scene.querySelector('[data-pet-pose].is-active')
@@ -155,7 +160,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
         if (incoming.dataset.pending !== art) return
         delete incoming.dataset.pending
         if (!incoming.isConnected) return
-        const current = !reduced() && petClip(config.stage, state?.cue) ? config.pose : (state?.pose ?? config.pose)
+        const current = fallbackPose(state)
         if (petArt(config.stage, current) !== art) return
         active.classList.remove('is-active')
         incoming.classList.add('is-active')
@@ -163,7 +168,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       incoming.decode().then(finish, () => { if (incoming.dataset.pending === art) delete incoming.dataset.pending })
     }
     const object = scene.querySelector('[data-pet-object]')
-    const propInPose = ['play', 'feed'].includes(move.name) && (reduced() || !petClip(config.stage, move.cue))
+    const propInPose = move.name === 'play' && (reduced() || !petClip(config.stage, move.cue))
     object.hidden = !move.object || propInPose
     if (!object.hidden) object.src = petArt(config.stage, 'object', move.object)
     const words = scene.querySelector('[data-pet-words]')

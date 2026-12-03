@@ -28,11 +28,17 @@ const mat = (pivot, target, angle) => {
 const apply = ([c, s, tx, ty], [x, y]) => [c * x - s * y + tx, s * x + c * y + ty]
 const bone = (parent, pivot, angle = 0, offset = [0, 0]) =>
   mat(pivot, apply(parent, [pivot[0] + offset[0], pivot[1] + offset[1]]), Math.atan2(parent[1], parent[0]) + angle)
-const rest = [1, 0, 0, 0], muzzle = [144, 213]
+const rest = [1, 0, 0, 0]
+// The neutral and lowered artwork are 420px square. The previous marker
+// at [144, 213] was on the lowered fox's nose, above the lips.
+const feedingMouth = [145, 229]
 const shoulder = [91, 302], elbow = [86, 347], leftPaw = [111, 378]
 const toyTarget = [47, 352]
 let feedDrop = 0
 const ground = 386
+const dishGround = ground + 8
+const dishSize = 46
+const dishCenterAhead = 17
 const pose = (t, kind, d) => {
   const greeting = ['greet','wag'].includes(kind) ? Math.sin(Math.PI * Math.min(1,d / 1550)) : 0
   const reaction = Math.sin(Math.PI * Math.min(1, d / 1550))
@@ -72,8 +78,8 @@ const pose = (t, kind, d) => {
   return { rig: [rest, chest, head, earA, earB, tail, tailTip, arm, paw], grip, feeding, pet }
 }
 
-const startingReach = apply(pose(0, 'eat', 1700).rig[2], muzzle)
-const foodTarget = [startingReach[0], ground - 19]
+const startingReach = apply(pose(0, 'eat', 1700).rig[2], feedingMouth)
+const foodTarget = [startingReach[0], dishGround - 27]
 feedDrop = foodTarget[1] - startingReach[1]
 
 const vertices = [], indices = [], grid = 35
@@ -149,7 +155,7 @@ function createProgram(gl) {
       if (upper < 0.5) { gl_FragColor = texture2D(body, pixel); return; }
       vec4 a = texture2D(head, pixel);
       vec4 b = texture2D(lids, pixel);
-      vec4 c = texture2D(lips, pixel);
+      vec4 c = texture2D(lips, pixel - vec2(0.0, 16.0 / 420.0));
       a.rgb = mix(a.rgb, b.rgb, b.a * blink);
       a.rgb = mix(a.rgb, c.rgb, c.a * bite);
       vec4 d = texture2D(feedingHead, pixel);
@@ -291,8 +297,8 @@ export async function createBabyRig(scene, onLoss) {
       draw(sample.rig, true)
 
       if (name === 'eat') {
-        place(d >= 1480 ? emptyPlate : foodArt, foodTarget[0] - 4, ground, 54, 0)
-        if (d >= 1350 && d < 1480 && distance(apply(sample.rig[2], muzzle), foodTarget) < 2) scene.dataset.petContact = 'mouth'
+        place(d >= 1480 ? emptyPlate : foodArt, foodTarget[0] - dishCenterAhead, dishGround, dishSize, 0)
+        if (d >= 1350 && d < 1480 && distance(apply(sample.rig[2], feedingMouth), foodTarget) < 2) scene.dataset.petContact = 'mouth'
       } else if (name === 'play') {
         const roll = d < 970 ? 0 : -25 * smooth(970, 1510, d)
         place(toyArt, toyTarget[0] - 23 + roll, ground, 47, roll * 1.2)
