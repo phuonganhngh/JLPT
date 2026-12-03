@@ -1,4 +1,4 @@
-export const analysisLessons = {
+const n1 = {
   listening: [{
     id: 'training-preparations',
     title: '研修の準備',
@@ -96,4 +96,10 @@ export const analysisLessons = {
       rule: 'Xác định đối tượng trước khi chọn quy định áp dụng.',
     },
   }],
+}
+
+export const analysisLessons = {
+  N1: n1,
+  N2: { listening: [], reading: [] },
+  N3: { listening: [], reading: [] },
 }

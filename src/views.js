@@ -288,7 +288,8 @@ export function practiceView(ctx) {
   const analyses = `<div class="actions">${link('listening-analysis', ui.listeningAnalysis)}${link('reading-analysis', ui.readingAnalysis)}</div>`
   return heading(ui.practice, 'Tự viết câu và ôn lại cách dùng ngữ pháp.') + analyses +
     (ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h2>${unitTitlesJa[ctx.lesson.id]}</h2>${practicePanel(ctx, 'practice')}</section>` :
-      blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)))
+      (ctx.level === 'N1' ? blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)) :
+        blank(ui.noPractice, `Bài luyện theo giáo trình ${ctx.level} sẽ xuất hiện khi có tài liệu.`)))
 }
 
 export function progress(ctx) {

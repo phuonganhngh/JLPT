@@ -70,13 +70,22 @@ function reasoningBlock(rows) {
   </div>`).join('')}</dl>`
 }
 
-function renderAnalysis(kind, lessonId) {
-  const list = analysisLessons[kind]
-  const lesson = list.find(item => item.id === lessonId) ?? list[0]
+function renderAnalysis(kind, { level, analysisId }) {
+  const list = analysisLessons[level][kind]
+  const lesson = list.find(item => item.id === analysisId) ?? list[0]
   const labels = titles[kind]
-  return `<article class="lesson-analysis" data-analysis-kind="${kind}">
+  const title = `<h1>${bilingual([`${level} ${labels.page[0]}`, labels.page[1]])}</h1>`
+  const article = `<article class="lesson-analysis" data-analysis-kind="${kind}" data-analysis-level="${level}">`
+  if (!lesson) return `${article}
+    <header class="analysis-title">${title}</header>
+    <section class="analysis-card analysis-question" aria-labelledby="analysis-material-status">
+      <h2 class="analysis-kicker" id="analysis-material-status" lang="ja">${ui.analysisAwaitingMaterial}</h2>
+      <p lang="vi">Bài chữa ${kind === 'listening' ? 'nghe' : 'đọc'} ${level} sẽ xuất hiện ở đây khi có tài liệu.</p>
+    </section>
+  </article>`
+  return `${article}
     <header class="analysis-title">
-      <h1>${bilingual(labels.page)}</h1>
+      ${title}
       <p lang="ja">${escape(lesson.title)}</p>
       ${lesson.sample ? '<p class="analysis-caption" lang="vi">Bài mẫu tự soạn để minh họa cách chữa đề.</p>' : ''}
       ${list.length > 1 ? `<ul class="analysis-lessons">${list.map(item =>
@@ -100,5 +109,5 @@ function renderAnalysis(kind, lessonId) {
   </article>`
 }
 
-export const listeningAnalysis = ctx => renderAnalysis('listening', ctx.analysisId)
-export const readingAnalysis = ctx => renderAnalysis('reading', ctx.analysisId)
+export const listeningAnalysis = ctx => renderAnalysis('listening', ctx)
+export const readingAnalysis = ctx => renderAnalysis('reading', ctx)
