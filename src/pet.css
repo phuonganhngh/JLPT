@@ -31,30 +31,42 @@
 .pet-touch, .pet-effect { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
 .pet-hit {
   position: absolute; pointer-events: auto; touch-action: pan-y;
-  min-width: 32px; min-height: 32px; border: 0; background: transparent;
+  min-width: 28px; min-height: 28px; border: 0; background: transparent;
   border-radius: 50%; cursor: pointer;
   left: calc(var(--part-x) - var(--part-w) / 2);
   top: calc(var(--part-y) - var(--part-h) / 2);
   width: var(--part-w); height: var(--part-h);
 }
 .pet-hit:focus-visible { outline: 3px solid #507450; outline-offset: 1px; background: #fff8f065; }
-.pet-hit-ear { --part-x: 35%; --part-y: 26%; --part-w: 37%; --part-h: 23%; }
-.pet-hit-head { --part-x: 34%; --part-y: 46%; --part-w: 34%; --part-h: 20%; }
-.pet-hit-belly { --part-x: 36%; --part-y: 68%; --part-w: 34%; --part-h: 25%; }
-.fox-world:not(.stage-0) .pet-hit { left: calc(var(--part-x) + 9% - var(--part-w) / 2); }
-.pet-items {
-  display: flex; justify-content: end; gap: 6px; position: relative; z-index: 4; padding-block-start: 8px;
+.pet-hit-wake {
+  --part-x: 50%; --part-y: 67%; --part-w: 74%; --part-h: 44%;
+  display: none;
 }
+.world-fox[data-pet-pose="sleeping"] .pet-hit-wake { display: block; }
+.world-fox:not([data-pet-pose="sitting"]) .pet-hit:not(.pet-hit-wake),
+.world-fox:is([data-pet-state="walk"], [data-pet-state="run"], [data-pet-state="turn"], [data-pet-state="wake"]) .pet-hit:not(.pet-hit-wake) {
+  display: none;
+}
+.pet-items {
+  display: flex; flex-wrap: wrap; justify-content: end; gap: 6px 12px;
+  position: relative; padding-block-start: 8px;
+}
+.pet-item-group { display: flex; gap: 6px; }
 .pet-items button {
   display: grid; place-items: center; width: 44px; height: 44px; padding: 5px;
   background: #fff8efee; border: 1px solid #e4cbbd; border-radius: 12px; touch-action: manipulation;
 }
-.pet-items button:hover { background: #f9e5dc; }
+.pet-items button:hover, .pet-items button[data-active] { background: #f9e5dc; border-color: #b8866d; }
 .pet-items img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
-.pet-movement { position: relative; align-self: center; font-size: 11px; }
-.pet-movement summary { cursor: pointer; border-radius: 8px; padding: 4px 6px; background: #fff8efee; }
-.pet-movement > div { position: absolute; right: 0; top: calc(100% + 4px); padding: 4px; background: #fff8ef; border-radius: 8px; }
-.pet-movement button { min-width: 75px; width: max-content; height: 34px; }
+.pet-items svg { width: 28px; height: 28px; pointer-events: none; }
+@media (max-width: 860px) {
+  .pet-items { flex-direction: column; align-items: flex-end; }
+  .pet-item-group:last-child {
+    display: grid; grid-template-columns: repeat(6, minmax(0, 44px)); gap: 4px;
+    width: min(100%, 284px);
+  }
+  .pet-item-group:last-child button { width: 100%; }
+}
 .pet-effect i {
   position: absolute; left: 24%; top: 29%; width: 9%; aspect-ratio: 1;
   background: #f7b6aa; opacity: 0;

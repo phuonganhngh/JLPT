@@ -29,3 +29,15 @@ test('idle scheduling varies and only chooses clips that have assets', () => {
   assert.equal(availableIdleMove(name => name === 'blink', () => 0.9), 'blink')
   assert.equal(nextPetMove(null, 'rest', 'idle', 100).ends, 0)
 })
+
+test('touching a body part selects the corresponding reaction', () => {
+  for (const [action, cue] of [
+    ['pet', 'head-tilt'], ['earLeft', 'ear-left'], ['earRight', 'ear-right'],
+    ['ears', 'ear-twitch'], ['belly', 'roll-over'], ['tail', 'tail-wag'],
+  ]) {
+    const move = nextPetMove(null, action, 'touch', 100)
+    assert.equal(move.name, action)
+    assert.equal(move.cue, cue)
+    assert.equal(move.pose, 'sitting')
+  }
+})

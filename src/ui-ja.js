@@ -94,10 +94,13 @@ export const itemsJa = {
 
 export const petJa = {
   controls: 'きつねとふれあう', head: '頭をなでる', ear: '耳にさわる', tummy: 'おなかをなでる',
+  tailControl: 'しっぽにさわる', leftEar: '左側の耳にタッチ', rightEar: '右側の耳にタッチ',
+  touchHead: '頭にタッチ', touchBelly: 'おなかにタッチ', touchTail: 'しっぽにタッチ', wakeControl: 'きつねを起こす',
   toy: 'おもちゃで遊ぶ', treat: 'おやつをあげる', reduce: '動きを減らす',
   turnControl: '振り返る', walkControl: '歩く', runControl: '走る', jumpControl: 'ジャンプ',
   greet: 'おかえり！', rest: 'すやすや…', wake: 'おはよう！', jump: 'ぴょん！',
-  pet: 'なでてくれてありがとう！', ears: 'くすぐったい！', belly: '気持ちいいな。',
+  pet: 'なでてくれてありがとう！', ears: 'くすぐったい！', earLeft: 'くすぐったい！', earRight: 'くすぐったい！',
+  belly: '気持ちいいな。', tail: 'しっぽがふわふわ！',
   play: '一緒に遊ぼう！', feed: 'いただきます！', study: '一緒に勉強しよう！',
   correct: 'よくできました！', encourage: '大丈夫、ゆっくりいこう。',
   review: '復習お疲れさま！', unit: 'ユニット完了、おめでとう！',

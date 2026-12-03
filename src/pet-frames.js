@@ -19,6 +19,8 @@ function poses(stage) {
   return {
     blink: [430, [0, 0, half, closed, half, 0, 0]],
     'ear-twitch': [700, [0, earA, earA, 0, earB, 0]],
+    'ear-left': [720, [0, earA, earA, 0, earA, 0]],
+    'ear-right': [720, [0, earB, earB, 0, earB, 0]],
     'tail-wag': [1120, [0, tailA, 0, tailB, 0, tailA, 0, tailB, 0]],
     look: [1350, [0, left, left, 0, right, right, 0]],
     'look-left': [1300, [0, left, left, left, left, 0]],

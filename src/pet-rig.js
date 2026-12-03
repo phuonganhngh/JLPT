@@ -35,7 +35,12 @@ let feedDrop = 0
 const ground = 386
 const pose = (t, kind, d) => {
   const greeting = ['greet','wag'].includes(kind) ? Math.sin(Math.PI * Math.min(1,d / 1550)) : 0
-  const earTouch = ['ears','twitch'].includes(kind) ? Math.sin(Math.PI * Math.min(1,d / 1550)) : 0
+  const reaction = Math.sin(Math.PI * Math.min(1, d / 1550))
+  const earFlutter = reaction * Math.sin(d / 87)
+  const leftEarTouch = ['ears', 'earLeft', 'twitch'].includes(kind) ? earFlutter : 0
+  const rightEarTouch = ['ears', 'earRight', 'twitch'].includes(kind) ? earFlutter : 0
+  const tailTouch = kind === 'tail' ? reaction : 0
+  const bellyTouch = kind === 'belly' ? reaction * Math.sin(d / 136) : 0
   const lookDirection = kind === 'lookLeft' ? -1 : kind === 'lookRight' ? 1 : 0
   const look = lookDirection * Math.sin(Math.PI * Math.min(1,d / 1550)) +
     (kind === 'look' || kind === 'tilt' ? Math.sin(2 * Math.PI * d / 1550) * .45 : 0)
@@ -45,14 +50,15 @@ const pose = (t, kind, d) => {
   const pet = kind === 'pet' ? Math.sin(Math.PI * Math.min(1, d / 1550)) : 0
   const gaze = kind === 'play' ? smooth(120, 690, d) * (1 - smooth(1330, 1950, d)) : 0
   const still = 1 - Math.max(feeding, gaze * .5)
-  const chest = bone(rest, [174, 353], -.12 * feeding, [-13 * feeding, 34 * feeding + Math.sin(t / 740) * 2.0 * still])
+  const chest = bone(rest, [174, 353], -.12 * feeding + .038 * bellyTouch,
+    [-13 * feeding + 2 * bellyTouch, 34 * feeding + Math.sin(t / 740) * 2.0 * still + bellyTouch])
   const head = bone(chest, [150, 259], -.23 * feeding - .06 * notice - .09 * pet - .10 * gaze + .065 * look,
      [-15 * feeding - 3 * notice - 11 * gaze + 4 * look, 85 * feeding + 4 * pet + 15 * gaze])
   head[3] += feedDrop * feeding
-  const earA = bone(head, [104, 129], (Math.sin(t / 490 + 1.3) * .026 + .16 * Math.pow(Math.max(0, Math.sin(t / 1350)), 12)) * still + .08 * pet + .19 * earTouch)
-  const earB = bone(head, [251, 170], (Math.sin(t / 437) * -.025 - .12 * Math.pow(Math.max(0, Math.sin(t / 1700 + 2)), 14)) * still - .045 * pet - .11 * earTouch)
-  const tail = bone(rest, [226, 343], Math.sin(t / 650) * .07 + Math.sin(d / 100) * (pet + .45 * greeting) * .07)
-  const tailTip = bone(tail, [331, 204], Math.sin(t / 580 - 1.4) * .053 + Math.sin(d / 113) * pet * .063)
+  const earA = bone(head, [104, 129], (Math.sin(t / 490 + 1.3) * .026 + .16 * Math.pow(Math.max(0, Math.sin(t / 1350)), 12)) * still + .17 * leftEarTouch)
+  const earB = bone(head, [251, 170], (Math.sin(t / 437) * -.025 - .12 * Math.pow(Math.max(0, Math.sin(t / 1700 + 2)), 14)) * still - .15 * rightEarTouch)
+  const tail = bone(rest, [226, 343], Math.sin(t / 650) * .07 + Math.sin(d / 100) * (.035 * greeting + .13 * tailTouch))
+  const tailTip = bone(tail, [331, 204], Math.sin(t / 580 - 1.4) * .053 + Math.sin(d / 113 - .5) * tailTouch * .11)
   const reach = kind === 'play' ? smooth(480, 970, d) * (1 - smooth(1150, 1680, d)) : 0
   const grip = mix(leftPaw, toyTarget, reach)
   const armStart = mix(shoulder, apply(chest, shoulder), .21)
@@ -100,7 +106,7 @@ for (let row = 0; row <= grid; row++) for (let col = 0; col <= grid; col++) {
 }
 const coordinates = new Float32Array(vertices.flatMap(({x,y}) => [x / side, y / side]))
 const triangles = new Uint16Array(indices)
-const motion = new Set(['idle', 'greet', 'pet', 'ears', 'blink', 'twitch', 'wag', 'look', 'lookLeft', 'lookRight', 'tilt', 'feed', 'play'])
+const motion = new Set(['idle', 'greet', 'pet', 'ears', 'earLeft', 'earRight', 'belly', 'tail', 'blink', 'twitch', 'wag', 'look', 'lookLeft', 'lookRight', 'tilt', 'feed', 'play'])
 export function rigCanPlay(name) { return motion.has(name) }
 
 let textures

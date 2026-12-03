@@ -1,4 +1,5 @@
 import { poseStyle } from './pet-alignment.js'
+import { petControlArt, petTouchZones } from './pet-controls.js'
 import { foxStages, petClip } from './pet-frames.js'
 import { items, stages, growth } from './kitsune.js'
 import { escape } from './markup.js'
@@ -11,6 +12,23 @@ const reactions = {
 }
 const tabs = { companion: ui.companion, wear: ui.wardrobe, furniture: ui.decoration, keepsake: ui.collection }
 const locomotion = [['turn', petJa.turnControl], ['walk', petJa.walkControl], ['run', petJa.runControl], ['jump', petJa.jumpControl]]
+const touchControls = [['ears', petJa.ear], ['pet', petJa.head], ['belly', petJa.tummy], ['tail', petJa.tailControl]]
+const hitRegions = [
+  ['earLeft', petJa.leftEar], ['earRight', petJa.rightEar], ['pet', petJa.touchHead],
+  ['belly', petJa.touchBelly], ['tail', petJa.touchTail], ['tail', petJa.touchTail],
+]
+
+function petItem(name, label, art = petControlArt(name)) {
+  return `<button type="button" data-pet-action="${name}" aria-label="${label}" title="${label}">${art}</button>`
+}
+
+function touchTargets(stage) {
+  return petTouchZones[stage].map(([x, y, w, h], index) => {
+    const [name, label] = hitRegions[index]
+    return `<button type="button" class="pet-hit" tabindex="-1" data-pet-action="${name}" aria-label="${label}"
+      style="--part-x:${x}%;--part-y:${y}%;--part-w:${w}%;--part-h:${h}%"></button>`
+  }).join('')
+}
 
 export function illustration(name, options = {}) {
   const source = art[`./assets/kitsune/${name}.webp`]
@@ -47,9 +65,8 @@ function petLayers(game, summary, pose, interactive) {
   const label = `${escape(game.name)} · ${foxStagesJa[summary.stage]}`
   const rig = interactive && summary.stage === 0 && pose === 'sitting' && !game.wear
   const interaction = interactive ? `<div class="pet-touch" role="group" aria-label="${petJa.controls}">
-    <button type="button" class="pet-hit pet-hit-ear" data-pet-action="ears" aria-label="${petJa.ear}" title="${petJa.ear}"></button>
-    <button type="button" class="pet-hit pet-hit-head" data-pet-action="pet" aria-label="${petJa.head}" title="${petJa.head}"></button>
-    <button type="button" class="pet-hit pet-hit-belly" data-pet-action="belly" aria-label="${petJa.tummy}" title="${petJa.tummy}"></button>
+    ${touchTargets(summary.stage)}
+    <button type="button" class="pet-hit pet-hit-wake" tabindex="-1" data-pet-action="wake" aria-label="${petJa.wakeControl}"></button>
   </div>` : ''
   return `<div class="pet-actors">
     <div class="pet-body" role="img" aria-label="${label}">
@@ -101,10 +118,12 @@ export function foxWorld(game, summary) {
     ${game.season === 'summer' ? illustration('season-summer', { style: 'summer-flowers' }) : ''}
   </section>
     <div class="pet-items" role="group" aria-label="${petJa.controls}">
-      ${movements.length ? `<details class="pet-movement"><summary>${petJa.controls}</summary><div>${movements.map(([name, label]) =>
-        `<button type="button" data-pet-action="${name}">${label}</button>`).join('')}</div></details>` : ''}
-      <button type="button" data-pet-action="play" aria-label="${petJa.toy}" title="${petJa.toy}">${illustration('item-toy', { immediate: true })}</button>
-      <button type="button" data-pet-action="feed" aria-label="${petJa.treat}" title="${petJa.treat}">${illustration('item-taiyaki', { immediate: true })}</button>
+      ${movements.length ? `<div class="pet-item-group">${movements.map(([name, label]) => petItem(name, label)).join('')}</div>` : ''}
+      <div class="pet-item-group">
+        ${touchControls.map(([name, label]) => petItem(name, label)).join('')}
+        ${petItem('play', petJa.toy, illustration('item-toy', { immediate: true }))}
+        ${petItem('feed', petJa.treat, illustration('item-taiyaki', { immediate: true }))}
+      </div>
     </div>
   </div>`
 }

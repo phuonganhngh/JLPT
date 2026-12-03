@@ -172,6 +172,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     scene.dataset.petState = move.name
     scene.dataset.petEffect = move.effect ?? ''
     scene.dataset.petPose = pose
+    const activeControl = move.name === 'earLeft' || move.name === 'earRight' ? 'ears' : move.name
+    const controls = scene.closest('[data-pet-home]')?.querySelectorAll('.pet-items button') ?? []
+    for (const control of controls) control.toggleAttribute('data-active', control.dataset.petAction === activeControl)
     scene.style.setProperty('--pet-room-offset', `${roomOffset}%`)
     if (config.route !== 'today') scene.hidden = move.name === 'idle'
     sprite(move.cue)
