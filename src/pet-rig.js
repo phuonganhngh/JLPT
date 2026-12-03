@@ -37,8 +37,8 @@ const toyTarget = [47, 352]
 let feedDrop = 0
 const ground = 386
 const dishGround = ground + 8
-const dishSize = 46
-const dishCenterAhead = 17
+const dishSize = 54
+const dishCenterAhead = 25
 const pose = (t, kind, d) => {
   const greeting = ['greet','wag'].includes(kind) ? Math.sin(Math.PI * Math.min(1,d / 1550)) : 0
   const reaction = Math.sin(Math.PI * Math.min(1, d / 1550))

@@ -16,7 +16,11 @@
 .pet-sprite:not([hidden]) ~ .pet-pose, .pet-rig:not([hidden]) ~ .pet-pose { opacity: 0; transition: none; }
 .world-fox[data-pet-rig-active] .pet-body { animation: none; }
 .pet-rig-prop { position: absolute; z-index: 3; height: auto; transform: translate(-50%, -89%); pointer-events: none; }
-.world-fox[data-pet-state="feed"] .pet-rig-prop { z-index: 0; }
+.world-fox[data-pet-state="feed"] .pet-rig-prop { filter: drop-shadow(0 1px 1px #64413055); }
+@media (max-width: 600px) {
+  /* The mobile room leaves space in front of the paws for the plate. */
+  .world-fox[data-pet-state="feed"] .pet-rig-prop { transform: translate(-50%, calc(-89% + 9px)); }
+}
 /* The prop sits in the foreground only alongside the body, below the muzzle. */
 .pet-prop {
   position: absolute; inset-block-end: 4%; inset-inline-end: 2%; width: 21%; height: 21%;
@@ -26,7 +30,7 @@
   inset-inline-start: calc(var(--pet-dish, 14%) - 9%); inset-inline-end: auto;
   inset-block-end: 6.5%; width: 18%; height: 12%; object-position: bottom center; z-index: 0;
 }
-.world-fox[data-pet-state="feed"] .pet-prop { inset-block-end: 2.5%; }
+.world-fox[data-pet-state="feed"] .pet-prop { inset-block-end: 2.5%; z-index: 2; }
 .world-fox[data-pet-state="feed"] .pet-body, .world-fox[data-pet-state="play"] .pet-body { z-index: 1; }
 .stage-1 { --pet-dish: 76%; }
 .stage-4 { --pet-dish: 20%; }
