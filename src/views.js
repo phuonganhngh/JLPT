@@ -38,6 +38,7 @@ const nav = [
 const more = [['reading', ui.reading], ['settings', ui.settings]]
 const routeLabel = {
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
+  'listening-analysis': ui.listeningAnalysis, 'reading-analysis': ui.readingAnalysis,
 }
 const fmt = number => new Intl.NumberFormat('ja-JP').format(number)
 const date = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'medium' }).format(new Date(value))
@@ -284,7 +285,8 @@ function practicePanel(ctx, location) {
 }
 
 export function practiceView(ctx) {
-  return heading(ui.practice, 'Tự viết câu và ôn lại cách dùng ngữ pháp.') +
+  const analyses = `<div class="actions">${link('listening-analysis', ui.listeningAnalysis)}${link('reading-analysis', ui.readingAnalysis)}</div>`
+  return heading(ui.practice, 'Tự viết câu và ôn lại cách dùng ngữ pháp.') + analyses +
     (ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h2>${unitTitlesJa[ctx.lesson.id]}</h2>${practicePanel(ctx, 'practice')}</section>` :
       blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)))
 }
@@ -335,7 +337,7 @@ function highlighted(text, matches) {
 export function reading(ctx) {
   const active = ctx.data.articles.find(article => article.id === ctx.ui.article)
   const suggested = recommendations(ctx.data, ctx.items.filter(item => !learnedId(ctx, item.id, 'recognition'))).slice(0, 6)
-  return heading(ui.reading, 'Phân tích từ và mẫu câu trong văn bản ngay trên thiết bị.') + `
+  return heading(ui.reading, 'Phân tích từ và mẫu câu trong văn bản ngay trên thiết bị.', link('reading-analysis', ui.readingAnalysis)) + `
     <div class="split-panels reading-layout"><section class="panel content-panel"><h2>${ui.importArticle}</h2>
     <form class="stack" data-form="article"><label>${ui.title} <input name="title" value="${escape(ctx.ui.readTitle)}" maxlength="150"></label>
     <label>${ui.sourceUrl} <input name="source" value="${escape(ctx.ui.readSource)}" maxlength="500"></label>

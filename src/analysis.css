@@ -1,0 +1,200 @@
+.lesson-analysis {
+  --analysis-card: var(--card);
+  --analysis-border: var(--border);
+  --analysis-text: var(--text);
+  --analysis-muted: var(--muted);
+  --analysis-key: #2f654a;
+  --analysis-excluded: #933e38;
+  width: min(100%, 48rem);
+  margin: 0 auto;
+  color: var(--analysis-text);
+  overflow-wrap: anywhere;
+}
+[data-theme="dark"] .lesson-analysis {
+  --analysis-card: #221e1d;
+  --analysis-border: #4b423d;
+  --analysis-text: #f1e7e0;
+  --analysis-muted: #c9b9ae;
+  --analysis-key: #a1d8b0;
+  --analysis-excluded: #eea5a0;
+  background: #1b1817;
+}
+.lesson-analysis p {
+  margin: 0;
+  color: inherit;
+  line-height: 1.65;
+}
+.lesson-analysis [lang="ja"] {
+  line-break: strict;
+}
+.analysis-title {
+  margin-bottom: 16px;
+}
+.analysis-title h1, .analysis-section h2, .analysis-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 9px;
+}
+.analysis-title h1 {
+  margin-bottom: 7px;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+.analysis-title .analysis-translation {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+}
+.analysis-title > p[lang="ja"] {
+  font-weight: 650;
+}
+.analysis-translation, .lesson-analysis .analysis-caption {
+  font-size: .9rem;
+  font-weight: 400;
+  color: var(--analysis-muted);
+}
+.analysis-card {
+  border: 1px solid var(--analysis-border);
+  border-radius: 12px;
+  background: var(--analysis-card);
+}
+.analysis-question {
+  padding: clamp(13px, 3vw, 20px);
+}
+.analysis-kicker {
+  margin: 0 0 7px;
+  font-size: .86rem;
+}
+.analysis-kicker .analysis-translation {
+  font-size: .82rem;
+}
+.analysis-question-ja, .analysis-answer-ja {
+  font-size: clamp(1.05rem, 2vw, 1.18rem);
+}
+.analysis-answer {
+  margin-top: 11px;
+  padding-top: 11px;
+  border-top: 1px solid var(--analysis-border);
+}
+.analysis-answer-ja {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+.analysis-check {
+  color: var(--analysis-key);
+  width: 1.2em;
+  height: 1.2em;
+  margin-top: .24em;
+}
+.analysis-section {
+  min-width: 0;
+  margin-top: 21px;
+}
+.analysis-section h2 {
+  margin-bottom: 8px;
+  font-size: clamp(1.06rem, 2.5vw, 1.3rem);
+  letter-spacing: normal;
+}
+.analysis-number {
+  flex: none;
+}
+.analysis-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  line-height: 1.55;
+}
+.analysis-table th, .analysis-table td {
+  padding: 8px 9px;
+  border-bottom: 1px solid var(--analysis-border);
+  vertical-align: top;
+  text-align: left;
+}
+.analysis-table th {
+  font-size: .86rem;
+  color: var(--analysis-muted);
+}
+.analysis-table th:first-child {
+  width: 38%;
+}
+.analysis-table td {
+  font-size: .95rem;
+}
+.lesson-analysis .analysis-key {
+  font-weight: 690;
+  color: var(--analysis-key);
+}
+.lesson-analysis .analysis-excluded {
+  color: var(--analysis-excluded);
+}
+.analysis-quote {
+  margin: 0;
+  font-size: clamp(1.02rem, 2.3vw, 1.2rem);
+  line-height: 1.7;
+}
+.lesson-analysis .analysis-definition, .analysis-passage p + p {
+  margin-top: 4px;
+}
+.analysis-pattern {
+  margin-top: 9px;
+  padding: 11px 13px;
+}
+.analysis-flow {
+  margin: 0;
+  padding: 0 12px;
+}
+.analysis-flow-row {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, .29fr) minmax(0, 1fr);
+  gap: 7px 12px;
+  padding: 9px 0;
+}
+.analysis-flow-row + .analysis-flow-row {
+  border-top: 1px solid var(--analysis-border);
+}
+.analysis-flow-row dt {
+  font-size: .9rem;
+  font-weight: 660;
+}
+.analysis-flow-row dd {
+  position: relative;
+  padding-inline-end: 1.45rem;
+  margin: 0;
+}
+.analysis-flow-row dd > .analysis-check {
+  position: absolute;
+  inset-inline-end: 0;
+  top: 0;
+}
+.lesson-analysis .analysis-tip {
+  margin-top: 9px;
+}
+.lesson-analysis .analysis-rule {
+  margin-top: 4px;
+}
+.analysis-lessons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.analysis-lessons a {
+  text-decoration: underline;
+}
+.analysis-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .analysis-table th, .analysis-table td {
+    padding: 7px 5px;
+  }
+  .analysis-flow-row {
+    gap: 5px 8px;
+  }
+}

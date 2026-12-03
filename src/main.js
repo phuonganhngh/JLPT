@@ -8,6 +8,7 @@ import './style.css'
 import './kitsune.css'
 import './journey.css'
 import './pet.css'
+import './analysis.css'
 import { load, readSyncState, update, writeSyncState } from './storage.js'
 import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, dueQueue } from './model.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
@@ -18,6 +19,7 @@ import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
 import * as views from './views.js'
+import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
@@ -27,6 +29,7 @@ const lockedCourse = syncPreview || publishedCourse
 const routes = {
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review, reading: views.reading, settings: views.settings,
+  'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
 }
 let data
@@ -38,7 +41,7 @@ let petRoute
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
 
 function route() {
-  const name = location.hash.slice(1)
+  const name = location.hash.slice(1).split('/', 1)[0]
   return Object.hasOwn(routes, name) ? name : 'today'
 }
 
@@ -58,7 +61,8 @@ function context() {
   const lessons = availableUnits(items, level)
   const lesson = lessons.find(entry => entry.id === data.activeLesson)
     ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
-  return { data, level, ui, items, byId, legacyIds, lessons, lesson, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
+  const analysisId = location.hash.slice(1).split('/', 2)[1]
+  return { data, level, ui, items, byId, legacyIds, lessons, lesson, analysisId, ids: new Set(byId.keys()), route: route(), needsUnlock, needsCourseUpdate }
 }
 
 const sync = lockedCourse ? createSyncPanel(root, {
