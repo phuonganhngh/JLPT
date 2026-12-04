@@ -1,3 +1,5 @@
+import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
+
 const words = new Map([
   ['促す', {
     reading: ['うな', 'がす'],
@@ -38,7 +40,7 @@ const words = new Map([
 export function vocabularyMemory(item) {
   if (item?.kind !== 'vocabulary') return
   for (const spelling of [item.jp, ...(item.alternativeSpellings ?? [])]) {
-    const memory = words.get(spelling)
+    const memory = words.get(spelling) ?? lessonVocabularyMemory.get(spelling)
     if (memory && memory.reading.join('') === item.kana) return memory
   }
 }
