@@ -1,6 +1,14 @@
 import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
 
 const words = new Map([
+  ['収益', {
+    reading: ['しゅう', 'えき'],
+    meaning: 'Khoản thu tạo ra từ hoạt động kinh doanh. Trong kế toán, đây là khoản thu trước khi trừ chi phí.',
+    methods: ['sound'],
+    sequence: [['収入（しゅうにゅう）', 'ja', 'Thu nhập. Lấy âm đầu しゅう.'], ['利益（りえき）', 'ja', 'Lợi nhuận. Lấy âm cuối えき.']],
+    cue: 'Lấy đầu của 収入, lấy đuôi của 利益 để nhớ しゅう・えき. Nhìn sổ quán, bán được 3.000 yên là 収益. Trừ 2.000 yên chi phí, còn 1.000 yên là 利益.',
+    example: ['広告から収益を得る。', 'Thu được doanh thu từ quảng cáo.'],
+  }],
   ['徒歩', {
     reading: ['と', 'ほ'],
     meaning: 'Đi bộ, đi bằng chân.',

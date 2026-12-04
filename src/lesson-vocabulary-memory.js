@@ -1,9 +1,5 @@
 // Each pair uses the readings in the compound. The Vietnamese scene is a memory cue.
 const entries = [
-  ['収益', ['しゅう', 'えき'], ['THU · thu về', 'ÍCH · lợi ích'],
-    'Khoản thu hoặc lợi ích thu được từ hoạt động kinh doanh.',
-    'Hình dung một cửa hàng cộng các khoản thu cuối tháng. 収 gợi phần thu về, 益 gợi lợi ích.',
-    '広告から収益を得る。', 'Thu được doanh thu từ quảng cáo.'],
   ['経費', ['けい', 'ひ'], ['KINH · như trong 経営', 'PHÍ · khoản chi'],
     'Chi phí phát sinh để thực hiện công việc hoặc vận hành hoạt động.',
     'Trên sổ của cửa hàng, khoanh tiền điện, tiền thuê và tiền vận chuyển. Đó là các khoản 費 để cửa hàng hoạt động.',
