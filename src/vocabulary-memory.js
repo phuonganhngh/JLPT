@@ -1,6 +1,14 @@
 import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
 
 const words = new Map([
+  ['反応', {
+    reading: ['はん', 'のう'],
+    meaning: 'Phản ứng trước một lời nói, sự việc hoặc tác động.',
+    methods: ['sound', 'image'],
+    sequence: [['反対（はんたい）', 'ja', 'Lấy âm đầu はん'], ['脳（のう）', 'ja', 'Não. Lấy âm のう']],
+    cue: 'Nghe “Mai học lúc 5 giờ sáng nhé!”, bộ não đang ngái ngủ bật dậy hét 「反対！」. Vừa nghe 5 giờ, não đã phản ứng. Nhớ はん＋のう theo hai từ gợi âm ở trên.',
+    example: ['新しい広告に対する顧客の反応を見る。', 'Xem phản ứng của khách hàng đối với quảng cáo mới.'],
+  }],
   ['促す', {
     reading: ['うな', 'がす'],
     meaning: 'Thúc giục ai làm gì hoặc thúc đẩy một việc tiến triển.',
