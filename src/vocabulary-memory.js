@@ -1,6 +1,14 @@
 import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
 
 const words = new Map([
+  ['徒歩', {
+    reading: ['と', 'ほ'],
+    meaning: 'Đi bộ, đi bằng chân.',
+    methods: ['multilingual', 'image'],
+    sequence: [['と・ほ', 'ja'], ['“Tô phở”', 'vi'], ['Đi bộ ra đầu ngõ ăn phở', 'vi']],
+    cue: 'Thèm một tô phở, quán ngay đầu ngõ, xỏ dép đi bộ ra ăn. “Tô phở” chỉ gợi âm gần đúng. Đọc tiếng Nhật thành hai nhịp ngắn と・ほ.',
+    example: ['駅からホテルまで徒歩で10分です。', 'Từ ga đến khách sạn đi bộ mất mười phút.'],
+  }],
   ['反応', {
     reading: ['はん', 'のう'],
     meaning: 'Phản ứng trước một lời nói, sự việc hoặc tác động.',
