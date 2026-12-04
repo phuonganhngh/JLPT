@@ -10,7 +10,8 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
-import { vocabularyMemory } from './vocabulary-memory.js'
+import { illustratedMemoryExamples, memorySpelling, vocabularyMemory } from './vocabulary-memory.js'
+import { vocabularyMemorySection } from './vocabulary-memory-view.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
 const icons = {
@@ -191,16 +192,23 @@ export function learn(ctx) {
 }
 
 export function library(ctx) {
+  if (ctx.hash === '#library/memory') {
+    return heading(ui.memoryGallery, 'Sáu ví dụ về cách nối âm hoặc hình chữ với nghĩa.', link('library', ui.back)) +
+      `<div class="memory-gallery">${illustratedMemoryExamples.map(memory =>
+        vocabularyMemorySection(memory, memory.word, { sample: true })).join('')}</div>`
+  }
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
   const filtered = ctx.items.filter(item => (kind === 'all' || kind === item.kind) &&
     (!domain || item.domains.includes(domain)) && (!keyword ||
-      [item.jp, item.kana, item.han, item.vi, item.en, ...(item.alternativeSpellings ?? []),
+      [item.jp, item.kana, item.han, item.vi, item.en, memorySpelling(item), ...(item.alternativeSpellings ?? []),
         ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword))))
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
-  return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
+  const tools = link('reading', `${icon('reading')} ${ui.reading}`)
+  return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`,
+    ctx.level === 'N1' && ctx.items.length ? `<div class="memory-library-links">${link('library/memory', ui.memoryGallery)}${tools}</div>` : tools) +
     (!ctx.items.length ? blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse)) :
     `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}
@@ -235,23 +243,6 @@ function grammarMemorySection(memory, itemId) {
   </section>`
 }
 
-function vocabularyMemorySection(memory, word) {
-  const { reading, meaning, methods, parts, sequence, diagram, cue, example } = memory
-  return `<section class="vocabulary-memory" aria-labelledby="vocabulary-memory-heading">
-    <h3 id="vocabulary-memory-heading">${ui.grammarMemory}</h3>
-    <div class="tags">${methods.map(method => pill(ui.memoryMethod[method], 'green')).join('')}</div>
-    <p lang="ja"><strong>${escape(word)}</strong> <span class="memory-reading">${reading.map(segment => `<span>${escape(segment)}</span>`).join('')}</span></p>
-    <p><strong>${ui.memoryMeaning}</strong> <span lang="vi">${escape(meaning)}</span></p>
-    ${parts ? `<div class="memory-parts">${parts.map(([kanji, kana, explanation]) =>
-      `<div><strong lang="ja">${escape(kanji)}</strong><span lang="ja">${escape(kana)}</span><small lang="vi">${escape(explanation)}</small></div>`).join('')}</div>` : ''}
-    ${sequence ? `<ol class="memory-sequence">${sequence.map(([text, language, caption], index) =>
-      `<li>${index ? '<span class="memory-arrow" aria-hidden="true">→</span>' : ''}<div><span lang="${language}">${escape(text)}</span>${caption ? `<small lang="vi">${escape(caption)}</small>` : ''}</div></li>`).join('')}</ol>` : ''}
-    ${diagram === 'remaining' ? `<div class="memory-space" lang="ja"><span>${ui.memoryUsedSpace}</span><strong>${ui.memoryFreeSpace}</strong></div>` : ''}
-    <p><strong>${ui.memoryCue}</strong> <span lang="vi">${escape(cue)}</span></p>
-    <div><strong>${ui.memoryExample}</strong><p class="example"><strong lang="ja">${escape(example[0])}</strong><span lang="vi">${escape(example[1])}</span></p></div>
-  </section>`
-}
-
 export function detail(ctx, item) {
   const state = ctx.data
   const grammar = item.kind === 'grammar'
@@ -269,7 +260,7 @@ export function detail(ctx, item) {
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${memory ? grammarMemorySection(memory, item.id) : ''}
-  ${wordMemory ? vocabularyMemorySection(wordMemory, item.jp) : ''}
+  ${wordMemory ? vocabularyMemorySection(wordMemory, memorySpelling(item) ?? item.jp) : ''}
   ${group.length ? `<h3>${grammar ? ui.relatedUnitWords : ui.relatedWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
   ${learnedId(ctx, item.id, 'recognition') ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`

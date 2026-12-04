@@ -186,23 +186,6 @@ dialog::backdrop { background: #14251d80; }
 .grammar-mini-choices button { min-height: 44px; text-align: start; }
 .grammar-mini-choices button[aria-pressed="true"] { border-color: var(--green); background: var(--green-light); }
 .grammar-mini-feedback:not(:empty) { display: grid; gap: 4px; margin-top: 10px; padding: 10px 12px; background: var(--green-light); border-radius: 8px; }
-.vocabulary-memory { margin-block: 20px; padding: 0 12px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); overflow-wrap: anywhere; }
-.vocabulary-memory p { margin: 8px 0; }
-.vocabulary-memory p > strong:first-child { margin-inline-end: 4px; }
-.memory-reading { font-size: 1.3rem; font-weight: 700; }
-.memory-reading span:first-child { color: var(--green-dark); }
-.memory-reading span + span { color: #82513c; }
-.memory-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-block: 8px; }
-.memory-parts > div, .memory-sequence li > div { padding: 6px 8px; border-radius: 8px; background: var(--green-light); }
-.memory-parts > div:nth-child(even), .memory-sequence li:last-child > div { background: var(--cream); border: 1px solid var(--border); }
-.memory-parts strong { margin-inline-end: 6px; }
-.memory-parts small, .memory-sequence small { display: block; }
-.memory-sequence { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; list-style: none; margin: 8px 0; padding: 0; }
-.memory-sequence li { display: flex; align-items: center; min-width: 0; gap: 6px; }
-.memory-arrow { color: var(--green-dark); }
-.memory-space { display: grid; grid-template-columns: 2fr 1fr; overflow: hidden; border: 1px solid var(--border); border-radius: 8px; text-align: center; }
-.memory-space > * { padding: 6px; background: var(--cream); }
-.memory-space strong { border-inline-start: 1px dashed var(--green); background: var(--green-light); color: var(--green-dark); }
 .review-card { max-width: 680px; margin-inline: auto; text-align: center; }
 .review-card .tags { justify-content: center; margin-top: 4px; }
 .review-card h2 { margin-top: 26px; font-size: clamp(23px, 3.5vw, 42px); }
