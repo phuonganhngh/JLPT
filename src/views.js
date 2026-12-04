@@ -9,6 +9,7 @@ import { growth } from './kitsune.js'
 import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
+import { grammarMemory } from './grammar-memory.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
 const icons = {
@@ -191,8 +192,11 @@ export function learn(ctx) {
 export function library(ctx) {
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
+  const keyword = norm(query.trim())
   const filtered = ctx.items.filter(item => (kind === 'all' || kind === item.kind) &&
-    (!domain || item.domains.includes(domain)) && [item.jp, item.kana, item.han, item.vi, item.en, ...(item.alternativeSpellings ?? [])].some(value => norm(value).includes(norm(query.trim()))))
+    (!domain || item.domains.includes(domain)) && (!keyword ||
+      [item.jp, item.kana, item.han, item.vi, item.en, ...(item.alternativeSpellings ?? []),
+        ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword))))
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
@@ -212,6 +216,24 @@ function learnedId(ctx, itemId, dimension) {
     .find(id => ctx.data.cards[cardKey(id, dimension)])
 }
 
+function grammarMemorySection(memory, itemId) {
+  return `<section class="grammar-memory" aria-labelledby="grammar-memory-heading">
+  <h3 id="grammar-memory-heading">${ui.grammarMemory}</h3>
+  <p lang="vi">${escape(memory.tip)}</p>
+  ${memory.note ? `<p lang="vi">${escape(memory.note)}</p>` : ''}
+  <h3>${ui.grammarContrast}</h3>
+  ${memory.examples.map(([before, pattern, after, meaning]) =>
+    `<p class="example"><span lang="ja">${escape(before)}<strong>${escape(pattern)}</strong>${escape(after)}</span><span lang="vi">${escape(meaning)}</span></p>`).join('')}
+  <h3 id="grammar-mini-heading">${ui.grammarMiniQuestion}</h3>
+  <p id="grammar-mini-prompt" lang="ja">${escape(memory.question)}</p>
+  <div class="grammar-mini-choices" role="group" aria-labelledby="grammar-mini-heading grammar-mini-prompt">
+    ${memory.choices.map((choice, index) => action('grammar-mini-choice', jp(choice), 'secondary',
+      `data-id="${escape(itemId)}" data-value="${index}" aria-pressed="false"`)).join('')}
+  </div>
+  <div class="grammar-mini-feedback" role="status" aria-atomic="true"></div>
+  </section>`
+}
+
 export function detail(ctx, item) {
   const state = ctx.data
   const grammar = item.kind === 'grammar'
@@ -220,12 +242,14 @@ export function detail(ctx, item) {
   const group = grammar ? [...new Map(lessonWords.map(word => [word.id, word])).values()] : relatedWords(item, ctx.items)
   const connection = grammar && item.jp.match(/^(N|V|A) /)?.[1]
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
+  const memory = grammarMemory(item, ctx.level)
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
   <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
+  ${memory ? grammarMemorySection(memory, item.id) : ''}
   ${group.length ? `<h3>${grammar ? ui.relatedUnitWords : ui.relatedWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
   ${learnedId(ctx, item.id, 'recognition') ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`

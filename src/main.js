@@ -18,6 +18,7 @@ import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.
 import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
+import { grammarMemory } from './grammar-memory.js'
 import * as views from './views.js'
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
@@ -251,6 +252,25 @@ async function dispatch(button) {
     case 'item':
       itemDialog(ctx, id)
       return
+    case 'grammar-mini-choice': {
+      const memory = grammarMemory(ctx.byId.get(id), ctx.level)
+      const section = button.closest('.grammar-memory')
+      const index = Number(value)
+      if (!memory?.choices[index] || !section) return
+      for (const choice of section.querySelectorAll('[data-action="grammar-mini-choice"]')) {
+        choice.setAttribute('aria-pressed', String(choice === button))
+      }
+      const correct = index === memory.answer
+      const feedback = section.querySelector('.grammar-mini-feedback')
+      const result = document.createElement('strong')
+      result.lang = 'ja'
+      result.textContent = `${correct ? uiLabels.correctAnswer : uiLabels.answerExample}　${memory.choices[memory.answer]}`
+      const explanation = document.createElement('span')
+      explanation.lang = 'vi'
+      explanation.textContent = memory.explanation
+      feedback.replaceChildren(result, explanation)
+      return
+    }
     case 'match': {
       const selected = ids.split(',')
       if (selected.length === 1) itemDialog(ctx, selected[0])

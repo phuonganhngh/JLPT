@@ -180,6 +180,12 @@ dialog::backdrop { background: #14251d80; }
 .detail-line > span:last-child { white-space: pre-line; overflow-wrap: anywhere; }
 .example { display: grid; gap: 3px; border-left: 3px solid #98ba9f; padding-left: 10px; }
 .example strong { color: var(--text); }
+.grammar-memory { margin-block: 20px; padding-block: 0 16px; border-block: 1px solid var(--border); overflow-wrap: anywhere; }
+.grammar-memory .example [lang="ja"] { font-family: 'Noto Sans JP Variable', 'Hiragino Sans', sans-serif; }
+.grammar-mini-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.grammar-mini-choices button { min-height: 44px; text-align: start; }
+.grammar-mini-choices button[aria-pressed="true"] { border-color: var(--green); background: var(--green-light); }
+.grammar-mini-feedback:not(:empty) { display: grid; gap: 4px; margin-top: 10px; padding: 10px 12px; background: var(--green-light); border-radius: 8px; }
 .review-card { max-width: 680px; margin-inline: auto; text-align: center; }
 .review-card .tags { justify-content: center; margin-top: 4px; }
 .review-card h2 { margin-top: 26px; font-size: clamp(23px, 3.5vw, 42px); }
