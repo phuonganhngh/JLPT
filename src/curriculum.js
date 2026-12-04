@@ -1,4 +1,5 @@
 import { additionalLessons, lessonGlosses } from './lesson-data.js'
+import { supplementalVocabulary } from './vocabulary-memory.js'
 
 export const domainMap = [
   ['Kinh doanh', '収益 経費 経営 業績 削減 規模 簿記 主導 契約 黒字 赤字 部署'],
@@ -67,7 +68,9 @@ export function catalogs(data, level) {
       })
     }
   }
-  return [...items.values()]
+  const entries = [...items.values()]
+  if (level === 'N1' && data.packs['tettei-new-n1']?.level === level) entries.push(...supplementalVocabulary(entries))
+  return entries
 }
 
 export function unitItems(items, lesson = unit) {
