@@ -373,5 +373,76 @@ export const reviewedN1Comparisons = [
       ['閉鎖', 'へいさ', 'Đóng cửa, ngừng hoạt động', '閉 gợi đóng. Một cơ sở hoặc lối đi thôi mở.', '工場を閉鎖する'],
       ['封鎖', 'ふうさ', 'Phong tỏa', '封 gợi niêm chặn. Chặn người hoặc phương tiện qua một vùng.', '道路を封鎖する'],
     ]],
+  ['贈呈・贈与', 'Trao quà trong một dịp hay chuyển tài sản cho người khác?', [
+    ['贈呈', 'ぞうてい', 'Trao tặng', '呈 gợi đưa ra trước người nhận. Hình dung lễ trao bó hoa.', '受賞者に花束を贈呈する'],
+    ['贈与', 'ぞうよ', 'Tặng cho, chuyển giao không hoàn lại', '与 là cho. Hình dung quyền sở hữu căn nhà chuyển sang con.', '子に土地を贈与する'],
+  ]],
+  ['投棄・陶器・騰貴', 'Cùng đọc とうき. Một vật bị vứt bỏ, một đồ gốm, hay giá đang leo lên?', [
+    ['投棄', 'とうき', 'Vứt, đổ bỏ', '投 gợi ném, 棄 gợi bỏ. Túi rác bị vứt ngoài đường.', 'ごみを不法に投棄する'],
+    ['陶器', 'とうき', 'Đồ gốm', '器 gợi vật đựng. Nghĩ đến chiếc bát gốm.', '陶器の茶碗'],
+    ['騰貴', 'とうき', 'Giá tăng cao', '騰 gợi vọt lên. Thường gặp khi nói về giá cả hoặc vật giá.', '物価が騰貴する'],
+  ]],
+  ['優位・優勢', '位 gợi vị trí thuận lợi. 勢 gợi thế đang lấn át.', [
+    ['優位', 'ゆうい', 'Vị thế vượt trội', 'Một bên có lợi thế so với bên kia, chẳng hạn nhờ công nghệ tốt hơn.', '技術面で優位に立つ'],
+    ['優勢', 'ゆうせい', 'Đang chiếm ưu thế', 'Nhìn diễn biến trận đấu để xem bên nào đang lấn lướt.', '前半は相手チームが優勢だった'],
+  ]],
+  ['好況・不況', 'Cùng nói về 経済の状況. 好 gợi lúc làm ăn tốt, 不 gợi lúc làm ăn đi xuống.', [
+    ['好況', 'こうきょう', 'Kinh tế thịnh vượng', 'Đơn đặt hàng nhiều, sản xuất và mua bán sôi động.', '好況が続く', ['flow', 'Nhiều đơn hàng', 'Sản xuất sôi động']],
+    ['不況', 'ふきょう', 'Suy thoái, kinh tế trì trệ', 'Đơn hàng sụt, công ty phải giảm sản xuất.', '不況で生産を縮小する', ['flow', 'Ít đơn hàng', 'Giảm sản xuất']],
+  ]],
+  ['方策・豊作・凶作', 'ほうさく có thể là cách giải quyết hoặc vụ mùa được mùa. Hỏi xem câu đang nói về kế hoạch hay đồng ruộng.', [
+    ['方策', 'ほうさく', 'Phương sách, biện pháp', '策 gợi kế sách. Chọn cách làm để giải quyết vấn đề.', '再発を防ぐ方策を考える'],
+    ['豊作', 'ほうさく', 'Được mùa', '豊 gợi dồi dào. Thóc đầy kho.', '今年は米が豊作だった'],
+    ['凶作', 'きょうさく', 'Mất mùa', 'Cùng 作 như 豊作, nhưng vụ thu hoạch kém.', '冷害で凶作になった'],
+  ]],
+  ['動脈・静脈', 'Đặt tim ở giữa sơ đồ. Động mạch đi từ tim ra, tĩnh mạch đưa máu về tim.', [
+    ['動脈', 'どうみゃく', 'Động mạch', 'Nhìn hướng mũi tên đi ra khỏi tim.', '心臓から動脈に血液が送り出される', ['flow', 'Tim', 'Cơ thể hoặc phổi']],
+    ['静脈', 'じょうみゃく', 'Tĩnh mạch', 'Nhìn hướng mũi tên quay về tim.', '静脈を通って血液が心臓に戻る', ['flow', 'Cơ thể hoặc phổi', 'Tim']],
+  ]],
+  ['収集・収拾', 'Cùng đọc しゅうしゅう. Gom nhiều thứ hay dọn một việc đang rối?', [
+    ['収集', 'しゅうしゅう', 'Thu thập, sưu tầm', '集 gợi tập hợp. Gom tem rời vào cùng một cuốn sổ.', '切手を収集する'],
+    ['収拾', 'しゅうしゅう', 'Thu xếp, ổn định tình hình', '拾 gợi nhặt. Nhặt những thứ vương vãi để nhớ việc thu xếp mớ hỗn loạn.', '事態の収拾を図る'],
+  ]],
+  ['就業・就労', 'Hai từ đều có thể chỉ việc đi làm. Nhớ qua cụm thường gặp.', [
+    ['就業', 'しゅうぎょう', 'Đi làm, làm việc', '業 gợi công việc. Nhớ 就業規則 khi đọc nội quy nơi làm việc.', '就業規則を確認する'],
+    ['就労', 'しゅうろう', 'Lao động, làm việc', '労 gợi lao động. Nhớ 就労支援 khi nói về hỗ trợ đi làm.', '障害のある人の就労を支援する'],
+  ]],
+  ['仲介・仲裁・調停', 'Bên thứ ba kết nối giao dịch, phân xử tranh chấp, hay giúp hai bên thương lượng?', [
+    ['仲介', 'ちゅうかい', 'Làm trung gian, môi giới', '介 gợi bước vào giữa. Người môi giới kết nối người mua và người bán.', '不動産の売買を仲介する'],
+    ['仲裁', 'ちゅうさい', 'Phân xử, trọng tài', '裁 gợi phán xử. Trong thủ tục trọng tài, bên thứ ba đưa ra phán quyết.', '紛争を仲裁に付す'],
+    ['調停', 'ちょうてい', 'Hòa giải, điều đình', 'Người ở giữa giúp các bên tìm được thỏa thuận.', '労使紛争の調停を行う'],
+  ]],
+  ['重傷・重症', 'Cùng đọc じゅうしょう. 傷 gợi vết thương, 症 gợi tình trạng bệnh lý.', [
+    ['重傷', 'じゅうしょう', 'Thương tích nặng', 'Nói đến tổn thương do một tai nạn hoặc va đập.', '事故で重傷を負う'],
+    ['重症', 'じゅうしょう', 'Tình trạng bệnh lý nghiêm trọng', 'Nói đến mức độ nghiêm trọng về mặt y khoa, chẳng hạn khi bệnh chuyển nặng.', '感染症が重症化する'],
+  ]],
+  ['強調・協調', 'Cùng đọc きょうちょう. Làm nổi bật một ý hay phối hợp với nhiều người?', [
+    ['強調', 'きょうちょう', 'Nhấn mạnh', '強 gợi làm mạnh lên. Gạch dưới câu cần người đọc chú ý.', '安全の重要性を強調する'],
+    ['協調', 'きょうちょう', 'Phối hợp, hiệp đồng', '協 gợi cùng làm. Nhiều bên điều chỉnh để hành động ăn khớp.', '各国が協調して対応する'],
+  ]],
+  ['照合・照会', 'Có sẵn hai nguồn để so khớp hay cần hỏi một nơi khác để lấy thông tin?', [
+    ['照合', 'しょうごう', 'Đối chiếu, so khớp', '合 gợi khớp. So số trên hai giấy tờ.', '名簿と身分証を照合する'],
+    ['照会', 'しょうかい', 'Hỏi để tra cứu, xác minh', 'Gửi câu hỏi đến nơi có thông tin, chẳng hạn tra cứu số dư.', '口座の残高を照会する'],
+  ]],
+  ['昇給・昇進', 'Cùng có 昇 là lên. Xem thứ đi lên là tiền lương hay chức vụ.', [
+    ['昇給', 'しょうきゅう', 'Tăng lương', '給 gợi 給料. Số trên phiếu lương tăng.', '来月から昇給する'],
+    ['昇進', 'しょうしん', 'Thăng chức', '進 gợi tiến lên. Tên chức vụ đổi thành trưởng phòng.', '部長に昇進する'],
+  ]],
+  ['証明・照明', 'Cùng đọc しょうめい. Chứng minh điều gì hay chiếu sáng chỗ nào?', [
+    ['証明', 'しょうめい', 'Chứng minh, chứng nhận', '証 gợi bằng chứng. Dùng giấy tờ xác nhận danh tính.', '身分を証明する'],
+    ['照明', 'しょうめい', 'Chiếu sáng, hệ thống đèn', '照 gợi rọi sáng. Bật đèn trên sân khấu.', '舞台の照明をつける'],
+  ]],
+  ['障害・生涯', 'Cùng đọc しょうがい. Nhìn thấy vật cản trên đường hay cả đường đời?', [
+    ['障害', 'しょうがい', 'Trở ngại, chướng ngại', '障 gợi chắn. Điều cản một việc tiến triển.', '交渉の障害を取り除く'],
+    ['生涯', 'しょうがい', 'Cả cuộc đời', '生 gợi cuộc sống. Từ lúc sinh ra đến hết đời.', '生涯を研究に捧げる'],
+  ]],
+  ['驚異・脅威', 'Cùng đọc きょうい. Kinh ngạc vì điều phi thường hay lo vì có mối đe dọa?', [
+    ['驚異', 'きょうい', 'Điều gây kinh ngạc', '驚 gợi giật mình. Mức hồi phục vượt xa điều người ta tưởng.', '驚異の回復力'],
+    ['脅威', 'きょうい', 'Mối đe dọa', '脅 gợi uy hiếp. Mực nước dâng đe dọa những nhà ven sông.', '洪水の脅威にさらされる'],
+  ]],
+  ['謄本・抄本', 'Trang sao lại đầy đủ hay chỉ chép phần liên quan?', [
+    ['謄本', 'とうほん', 'Bản sao toàn bộ', 'Với sổ hộ tịch, nghĩ đến bản ghi toàn bộ nội dung.', '戸籍謄本を取得する'],
+    ['抄本', 'しょうほん', 'Bản sao trích một phần', 'Với sổ hộ tịch, nghĩ đến bản trích thông tin của người cần chứng minh.', '戸籍抄本を提出する'],
+  ]],
 
 ]

@@ -261,6 +261,50 @@ const diagrams = {
   'price-spike': () => figure('price-spike', 'Đường giá đang thấp rồi tăng rất nhanh', svg('0 0 200 72', `
     <path class="memory-alternative" d="M17 58h171M17 58V9"/>
     <path class="memory-lead" d="M26 51 58 50l24 2 29-41h60m-7-5 7 5-7 5"/>`)),
+  postbox: () => figure('postbox', 'Phong bì đi qua khe ở mặt trước hòm thư', svg('0 0 200 83', `
+    <rect x="48" y="32" width="103" height="46" rx="5" class="memory-viewfinder"/>
+    <path class="memory-barrier" d="M66 52h67"/>
+    <rect x="84" y="7" width="31" height="20" rx="2" class="memory-viewfinder"/>
+    <path class="memory-lead" d="m84 9 16 11 15-11m-15 21v13m-5-5 5 5 5-5"/>
+  `)),
+  'grace-period': () => figure('grace-period', 'Ba ngày được gia hạn nằm giữa hạn cũ và hạn mới', `
+    <div class="memory-pair">
+      <div lang="vi"><strong>Hạn cũ</strong><small>Ngày 10</small></div>
+      <span class="memory-arrow" lang="vi">+ 3 ngày →</span>
+      <div lang="vi"><strong>Hạn mới</strong><small>Ngày 13</small></div>
+    </div>
+    <figcaption lang="vi">Ba ngày được phép hoãn là 猶予.</figcaption>
+  `),
+  'blind-spot': () => figure('blind-spot', 'Chiếc xe bên cạnh nằm ngoài vùng nhìn qua gương', `
+    ${svg('0 0 200 85', `
+      <path class="memory-alternative" d="M16 8v69M67 8v69m67-69v69m51-69v69"/>
+      <path class="memory-hill" d="m115 29-32 26v26h29Z"/>
+      <rect x="96" y="12" width="25" height="42" rx="6" class="memory-viewfinder"/>
+      <rect x="44" y="37" width="21" height="38" rx="6" fill="#eed0b7" stroke="#925f45" stroke-width="2"/>
+      <path class="memory-lead" d="M54 28V14m-4 4 4-4 4 4M108 9V1"/>
+    `)}
+    <figcaption lang="vi">Xe màu cam ở ngoài vùng xanh mà gương nhìn thấy.</figcaption>
+  `),
+  'mid-slope': () => figure('mid-slope', 'Vị trí lưng chừng nằm trên sườn giữa chân và đỉnh', svg('0 0 200 76', `
+    <path class="memory-hill" d="M13 69 102 10l85 59Z"/>
+    <circle cx="61" cy="37" r="5" fill="#925f45"/>
+    <path class="memory-alternative" d="M61 37h-30"/>
+    <text x="5" y="33" font-size="13" lang="ja">中腹</text>
+  `)),
+  distillation: () => figure('distillation', 'Nước muối được đun, hơi đi qua ống lạnh rồi ngưng tụ vào bình hứng', `
+    <div class="memory-pair">
+      <div lang="vi"><strong>Nước muối</strong><small>Đun sôi</small></div>
+      <div lang="vi"><strong>Hơi nước →</strong><small>Qua ống lạnh</small></div>
+      <div lang="vi"><strong>Nước ngưng</strong><small>Rơi vào bình hứng</small></div>
+    </div>
+    <figcaption lang="vi">Muối ở lại bình đầu.</figcaption>
+  `),
+  'focus-rays': () => figure('focus-rays', 'Ba tia sáng qua thấu kính gặp nhau ở một điểm', svg('0 0 200 70', `
+    <ellipse cx="91" cy="35" rx="10" ry="31" class="memory-viewfinder"/>
+    <path class="memory-lead" d="M20 17h71l58 18M20 35h129M20 53h71l58-18"/>
+    <circle cx="149" cy="35" r="4" fill="#925f45"/>
+    <text x="157" y="30" font-size="13" lang="ja">焦点</text>
+  `)),
 }
 
 export function vocabularyMemorySection(memory, word) {
