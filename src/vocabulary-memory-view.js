@@ -240,6 +240,27 @@ const diagrams = {
     <rect x="53" y="13" width="63" height="46" class="memory-viewfinder"/>
     <path class="memory-alternative" d="M58 21h52m-52 9h52m-52 9h52m-52 9h52"/>
     <path class="memory-lead" d="M123 27q7-7 11 0t13 0m-24 10h22"/>`)),
+
+  'side-by-side': () => figure('side-by-side', 'Hai cách ghi tên địa danh xuất hiện cạnh nhau trên một biển', `
+    <div class="memory-pair">
+      <div><strong lang="ja">東京</strong></div><span aria-hidden="true">｜</span>
+      <div><strong lang="en">Tokyo</strong></div>
+    </div>`),
+  strait: () => figure('strait', 'Hai bờ với lối nước hẹp ở giữa để tàu đi qua', svg('0 0 200 72', `
+    <rect x="8" y="4" width="184" height="64" rx="6" fill="#c4ded9"/>
+    <path class="memory-hill" d="M8 4h57l16 11 8 18-17 20-5 15H8Zm184 0h-53l-8 13-19 17 10 17 18 17h52Z"/>
+    <path d="M99 49h9l-1-14-4-7-3 7Z" fill="var(--card)" stroke="var(--brown)" stroke-width="1.5"/>
+    <path class="memory-lead" d="M102 24V13m-4 4 4-4 4 4"/>`)),
+  'sea-level': () => figure('sea-level', 'Đo từ vạch mực nước biển lên tới điểm đang xét', svg('0 0 200 72', `
+    <path d="M10 55h180v12H10Z" fill="#c4ded9"/>
+    <path class="memory-hill" d="M72 55l23-23 28 6 14-21h20l29 38Z"/>
+    <path class="memory-alternative" d="M10 55h129m-92-33h90"/>
+    <path class="memory-lead" d="M47 55V22m-5 5 5-5 5 5"/>
+    <text x="15" y="50" font-size="12">0 m</text>
+    <text x="54" y="18" font-size="12">100 m</text>`)),
+  'price-spike': () => figure('price-spike', 'Đường giá đang thấp rồi tăng rất nhanh', svg('0 0 200 72', `
+    <path class="memory-alternative" d="M17 58h171M17 58V9"/>
+    <path class="memory-lead" d="M26 51 58 50l24 2 29-41h60m-7-5 7 5-7 5"/>`)),
 }
 
 export function vocabularyMemorySection(memory, word) {

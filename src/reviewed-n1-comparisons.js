@@ -281,5 +281,97 @@ export const reviewedN1Comparisons = [
       ['類似', 'るいじ', 'Tương tự', '似 gợi giống nhau. Chỉ nêu sự tương đồng.', '類似した例を挙げる'],
       ['類推', 'るいすい', 'Suy luận bằng loại suy', '推 gợi suy. Dùng cái đã biết để suy ra điều tương tự.', '既存の事例から類推する', ['flow', 'Ca đã biết', 'Ca tương tự']],
     ]],
+  ['配置・配列・配属', 'Đặt vào vị trí, xếp theo thứ tự, hay đưa một người về một bộ phận?',
+    [
+      ['配置', 'はいち', 'Bố trí', '置 gợi đặt vào chỗ. Sắp vị trí đồ vật hoặc nhân lực.', '机の配置を変える'],
+      ['配列', 'はいれつ', 'Xếp theo thứ tự', '列 gợi hàng. Quan trọng là phần tử nào đứng trước, phần tử nào đứng sau.', 'データを日付順に配列する'],
+      ['配属', 'はいぞく', 'Phân về đơn vị', '属 gợi thuộc về. Một người được phân về phòng ban cụ thể.', '営業部に配属される'],
+    ]],
+  ['配布・配給', 'Phát tài liệu cho người nhận hay cấp phần hàng thiết yếu theo một cơ chế phân phối?',
+    [
+      ['配布', 'はいふ', 'Phân phát', 'Thường gặp với tờ rơi, tài liệu hoặc phần mềm.', '資料を配布する'],
+      ['配給', 'はいきゅう', 'Cấp phát', '給 gợi cấp. Thường dùng khi cấp lương thực, hàng thiết yếu hoặc tiếp tế.', '住民に食料を配給する'],
+    ]],
+  ['解雇・回顧', 'Cùng đọc かいこ. Một bên chấm dứt việc làm; một bên quay lại nhìn quá khứ.',
+    [
+      ['解雇', 'かいこ', 'Sa thải', '雇 là thuê. Quan hệ thuê lao động bị chấm dứt.', '従業員を解雇する'],
+      ['回顧', 'かいこ', 'Hồi tưởng, nhìn lại', '回 gợi quay lại. Nhìn về những chuyện đã qua.', '当時の出来事を回顧する'],
+    ]],
+  ['開幕・開催', 'Màn vừa mở hay cả sự kiện được tổ chức?',
+    [
+      ['開幕', 'かいまく', 'Khai mạc', '幕 là màn. Nhấn vào khoảnh khắc bắt đầu.', '大会が開幕した'],
+      ['開催', 'かいさい', 'Tổ chức', 'Nói về việc đứng ra tổ chức sự kiện, không chỉ thời điểm mở màn.', '来週、会議を開催する'],
+    ]],
+  ['推敲・遂行', 'Cùng đọc すいこう. Sửa câu chữ hay hoàn thành việc đã nhận?',
+    [
+      ['推敲', 'すいこう', 'Trau chuốt câu chữ', 'Đọc lại bản nháp để chọn cách viết tốt hơn.', '原稿を推敲する'],
+      ['遂行', 'すいこう', 'Thực hiện đến cùng', '遂 gợi làm cho xong. Nhiệm vụ được thực hiện cho tới kết quả.', '任務を遂行する'],
+    ]],
+  ['堆積・累積', 'Từng lớp vật chất chồng lên nhau hay số lượng dồn tích qua thời gian?',
+    [
+      ['堆積', 'たいせき', 'Tích tụ thành lớp hoặc đống', 'Cát, bùn hay trầm tích chồng dần lên nhau.', '川底に砂が堆積する'],
+      ['累積', 'るいせき', 'Tích lũy, dồn lại', 'Cộng dồn điểm, tổn thất hay sai số qua nhiều lần.', '誤差が累積する'],
+    ]],
+  ['拝啓・背景', 'Cùng đọc はいけい. Dòng chào mở đầu thư hay thứ nằm phía sau sự việc?',
+    [
+      ['拝啓', 'はいけい', 'Kính gửi', 'Lời mở đầu trang trọng của thư, thường đi với 敬具 ở cuối.', '拝啓　皆様にはますますご清栄のことと存じます'],
+      ['背景', 'はいけい', 'Bối cảnh, phông nền', '背 gợi phía sau. Tìm điều đứng sau cảnh hoặc sự việc.', '事件の背景を調べる'],
+    ]],
+  ['街頭・街灯', 'Cùng đọc がいとう. Đang ở ngoài phố hay nhìn chiếc đèn trên phố?',
+    [
+      ['街頭', 'がいとう', 'Ngoài phố, đường phố', 'Nơi diễn ra hoạt động trước công chúng, như khảo sát ngoài đường.', '街頭でインタビューする'],
+      ['街灯', 'がいとう', 'Đèn đường', '灯 gợi ánh đèn. Nhìn cột đèn thắp sáng lối đi.', '街灯がともる'],
+    ]],
+  ['財源・財政', 'Tiền lấy từ đâu hay việc thu chi được quản lý thế nào?',
+    [
+      ['財源', 'ざいげん', 'Nguồn tiền', '源 gợi nguồn. Xác định tiền để tài trợ cho khoản chi.', '事業の財源を確保する'],
+      ['財政', 'ざいせい', 'Tài chính công', 'Nói về việc cân đối thu chi của nhà nước hoặc chính quyền.', '自治体の財政が悪化する'],
+    ]],
+  ['債権・債務', 'Cùng một khoản nợ. Bên cho vay có quyền đòi, bên vay có nghĩa vụ trả.',
+    [
+      ['債権', 'さいけん', 'Quyền yêu cầu thực hiện nghĩa vụ', '権 là quyền. Với khoản vay, bên cho vay có quyền đòi tiền.', '債権を回収する', ['flow', 'Bên cho vay', 'Có quyền đòi']],
+      ['債務', 'さいむ', 'Nghĩa vụ đối với bên có quyền', '務 là nghĩa vụ. Với khoản vay, bên vay phải trả.', '債務を履行する', ['flow', 'Bên vay', 'Có nghĩa vụ trả']],
+    ]],
+  ['後悔・航海', 'Cùng đọc こうかい. Nghĩ lại điều đã làm hay đưa tàu ra biển?',
+    [
+      ['後悔', 'こうかい', 'Hối hận', '後 là sau, 悔 là tiếc. Sau việc ấy mới thấy hối hận.', '自分の発言を後悔する'],
+      ['航海', 'こうかい', 'Đi biển, hành trình đường biển', '航 gợi đi tàu, 海 là biển.', '船で長い航海に出る'],
+    ]],
+  ['捜査・捜索', 'Điều tra để làm rõ một vụ việc hay lục tìm một người hoặc vật?',
+    [
+      ['捜査', 'そうさ', 'Điều tra', '査 gợi xem xét. Thu thập chứng cứ để làm rõ vụ án.', '警察が事件を捜査する'],
+      ['捜索', 'そうさく', 'Tìm kiếm, truy tìm', '索 gợi tìm. Đi khắp khu vực để tìm người hay vật.', '行方不明者を捜索する'],
+    ]],
+  ['投入・導入', 'Đưa thêm nguồn lực vào công việc hay đưa một cách làm mới vào sử dụng?',
+    [
+      ['投入', 'とうにゅう', 'Đưa vào, dồn vào', '投 gợi bỏ vào. Thường gặp với tiền, người hoặc vật liệu.', '開発に資金を投入する'],
+      ['導入', 'どうにゅう', 'Đưa vào áp dụng', '導 gợi dẫn vào. Triển khai hệ thống hoặc phương pháp mới.', '新しい制度を導入する'],
+    ]],
+  ['要請・要望・養成', 'Một lời yêu cầu, một mong muốn được nêu ra, hay việc đào tạo? 要請 và 養成 cùng đọc ようせい.',
+    [
+      ['要請', 'ようせい', 'Yêu cầu, đề nghị', 'Một bên đề nghị bên kia hành động, thường trong bối cảnh chính thức.', '協力を要請する'],
+      ['要望', 'ようぼう', 'Mong muốn, yêu cầu', '望 gợi điều muốn có. Nêu nguyện vọng hoặc điều muốn được cải thiện.', '住民の要望を聞く'],
+      ['養成', 'ようせい', 'Đào tạo, bồi dưỡng', '養 gợi nuôi dưỡng. Đào tạo người để họ có năng lực làm việc.', '指導者を養成する'],
+    ]],
+  ['抗争・構想', 'Cùng đọc こうそう. Các phe xung đột hay đang hình dung một dự án?',
+    [
+      ['抗争', 'こうそう', 'Tranh chấp, xung đột', '争 gợi tranh giành. Hai phe đối đầu với nhau.', '勢力間の抗争が続く'],
+      ['構想', 'こうそう', 'Ý tưởng, kế hoạch tổng thể', '想 gợi nghĩ. Vạch ý tưởng về cách một công trình hay dự án sẽ thành hình.', '新事業の構想を練る'],
+    ]],
+  ['放棄・放置', 'Chủ động từ bỏ hay để đó mà không xử lý?',
+    [
+      ['放棄', 'ほうき', 'Từ bỏ', '棄 gợi bỏ. Từ bỏ quyền, trách nhiệm hoặc một nỗ lực đang làm.', '権利を放棄する'],
+      ['放置', 'ほうち', 'Để mặc, bỏ mặc', '置 gợi để nguyên tại chỗ. Vấn đề còn đó nhưng không được xử lý.', '問題を放置する'],
+    ]],
+  ['添付・同封', 'Gắn thêm tài liệu vào thứ gửi đi hay bỏ tài liệu vào cùng phong bì?',
+    [
+      ['添付', 'てんぷ', 'Đính kèm', 'Gửi kèm giấy tờ hoặc gắn tệp vào thư điện tử.', '写真をメールに添付する'],
+      ['同封', 'どうふう', 'Bỏ chung phong bì', '封 gợi phong bì. Các giấy tờ ở trong cùng bì gửi đi.', '返信用の封筒を同封する'],
+    ]],
+  ['閉鎖・封鎖', 'Đóng cửa một cơ sở hay chặn đường ra vào một khu vực?',
+    [
+      ['閉鎖', 'へいさ', 'Đóng cửa, ngừng hoạt động', '閉 gợi đóng. Một cơ sở hoặc lối đi thôi mở.', '工場を閉鎖する'],
+      ['封鎖', 'ふうさ', 'Phong tỏa', '封 gợi niêm chặn. Chặn người hoặc phương tiện qua một vùng.', '道路を封鎖する'],
+    ]],
 
 ]
