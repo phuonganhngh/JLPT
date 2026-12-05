@@ -188,5 +188,98 @@ export const reviewedN1Comparisons = [
       ['沈殿', 'ちんでん', 'Lắng, kết tủa', 'Hạt rắn tụ dưới đáy chất lỏng.', '粒子が底に沈殿する'],
       ['沈没', 'ちんぼつ', 'Chìm, đắm', 'Cả vật mất dưới nước, điển hình là tàu.', '船が沈没する'],
     ]],
+  ['反響・反応', 'Một tín hiệu dội lại và được chú ý, hay một phản ứng cụ thể trước tín hiệu đó?',
+    [
+      ['反響', 'はんきょう', 'Tiếng vang, phản hồi rộng', '響 gợi âm vang. Một tin phát ra rồi nhận nhiều phản hồi.', '発表が大きな反響を呼んだ'],
+      ['反応', 'はんのう', 'Phản ứng', 'Một người, cơ thể hoặc chất phản ứng trước một tác động.', '質問への反応を見る'],
+    ]],
+  ['分担・分配', 'Chia việc cho người làm hay chia thứ đang có cho người nhận?',
+    [
+      ['分担', 'ぶんたん', 'Chia nhau gánh vác', '担 là gánh. Giao từng phần công việc cho từng người.', '作業を分担する', ['flow', 'Một việc lớn', 'Mỗi người một phần']],
+      ['分配', 'ぶんぱい', 'Phân chia, phân phối', '配 gợi phân phát. Chia khoản tiền, lợi nhuận hay tài nguyên.', '利益を分配する'],
+    ]],
+  ['噴出・噴射', 'Thứ gì đó phun ra hay có tác động đẩy nó phun thành tia?',
+    [
+      ['噴出', 'ふんしゅつ', 'Phun ra, tuôn ra', '出 là ra. Tập trung vào thứ thoát ra ngoài.', '蒸気が噴出する'],
+      ['噴射', 'ふんしゃ', 'Phun thành tia', '射 gợi bắn. Thiết bị đẩy chất phun ra theo hướng.', 'ノズルから水を噴射する'],
+    ]],
+  ['延滞・滞納', 'Bị chậm so với hạn nói chung hay đã quá hạn nộp một khoản?',
+    [
+      ['延滞', 'えんたい', 'Quá hạn, chậm trễ', 'Mốc trả đã qua mà việc trả chưa xong.', '本の返却が延滞する'],
+      ['滞納', 'たいのう', 'Chậm nộp, nợ quá hạn', '納 gợi nộp tiền. Thường nói về thuế hay tiền thuê chưa nộp.', '家賃を滞納する'],
+    ]],
+  ['緊迫・緊急', 'Tình hình đang căng hay phải xử lý ngay?',
+    [
+      ['緊迫', 'きんぱく', 'Căng thẳng, bức bách', '迫 gợi sức ép dồn tới. Nói về không khí hoặc tình hình.', '現場の状況が緊迫する'],
+      ['緊急', 'きんきゅう', 'Khẩn cấp', '急 gợi việc không thể chờ.', '緊急の連絡が入った'],
+    ]],
+  ['頻発・多発・乱発', 'Nhiều lần xảy ra, xảy ra thường xuyên, hay chính ai đó ban ra bừa bãi?',
+    [
+      ['頻発', 'ひんぱつ', 'Liên tiếp, thường xuyên xảy ra', 'Nhấn vào tần suất lặp lại.', '停電が頻発する'],
+      ['多発', 'たはつ', 'Xảy ra nhiều', 'Nhấn vào số vụ hoặc số lần lớn.', '事故が多発する'],
+      ['乱発', 'らんぱつ', 'Phát ra bừa bãi', '乱 gợi thiếu kiểm soát. Có chủ thể tung ra quá nhiều.', 'クーポンを乱発する'],
+    ]],
+  ['観客・観衆', 'Nhìn những người xem với tư cách khán giả hay cả đám đông đang xem?',
+    [
+      ['観客', 'かんきゃく', 'Khán giả', '客 gợi người đến xem một buổi diễn hoặc trận đấu.', '観客が拍手する'],
+      ['観衆', 'かんしゅう', 'Đám đông người xem', '衆 gợi số đông; nhấn vào cả đám đông đang theo dõi.', '大勢の観衆が集まる'],
+    ]],
+  ['権限・権力・権威', 'Được phép làm gì, có sức chi phối tới đâu, hay lời nói được coi trọng nhờ uy tín?',
+    [
+      ['権限', 'けんげん', 'Thẩm quyền, quyền hạn', '限 gợi ranh giới. Quyền quyết định trong phạm vi được giao.', '決裁の権限を持つ'],
+      ['権力', 'けんりょく', 'Quyền lực', '力 gợi sức mạnh để chi phối người khác hoặc xã hội.', '権力が集中する'],
+      ['権威', 'けんい', 'Uy tín, uy quyền', 'Sự công nhận khiến ý kiến có trọng lượng, như một chuyên gia đầu ngành.', 'その分野の権威だ'],
+    ]],
+  ['山腹・山頂・山脈', '腹 là thân bên sườn, 頂 ở chóp, 脈 là dãy núi nối tiếp.',
+    [
+      ['山腹', 'さんぷく', 'Sườn núi', 'Vùng lưng chừng hai bên của một ngọn núi.', '山腹に小屋がある'],
+      ['山頂', 'さんちょう', 'Đỉnh núi', '頂 là chóp. Nơi cao nhất của ngọn núi.', '山頂に着く'],
+      ['山脈', 'さんみゃく', 'Dãy núi', 'Nhìn một chuỗi nhiều núi nối nhau.', '山脈が東西に延びる'],
+    ]],
+  ['沿岸・湾岸', 'Bờ ven biển nói chung hay phần bờ ôm quanh một vịnh?',
+    [
+      ['沿岸', 'えんがん', 'Vùng ven biển', '沿 gợi dọc theo bờ.', '沿岸の町に住む'],
+      ['湾岸', 'わんがん', 'Bờ vịnh', '湾 là vịnh. Bờ cong bao xung quanh vùng nước.', '湾岸に工場が並ぶ'],
+    ]],
+  ['回収・改修', 'Cùng đọc かいしゅう. Thu đồ về hay sửa một công trình?',
+    [
+      ['回収', 'かいしゅう', 'Thu hồi, thu gom', '回 gợi quay về; 収 gợi gom lại.', '空き瓶を回収する'],
+      ['改修', 'かいしゅう', 'Sửa chữa, cải tạo', '改 gợi thay đổi; 修 gợi sửa chỗ cần sửa.', '古い建物を改修する'],
+    ]],
+  ['採決・採択', 'Đưa ra biểu quyết rồi mới biết có thông qua hay không.',
+    [
+      ['採決', 'さいけつ', 'Tiến hành biểu quyết', 'Tổ chức lấy phiếu để đi tới quyết định.', '議案を採決に付す'],
+      ['採択', 'さいたく', 'Chọn và thông qua', 'Nêu kết quả đề án được chấp nhận.', '決議案を採択する', ['flow', 'Biểu quyết', 'Được thông qua']],
+    ]],
+  ['頻度・頻繁', 'Một bên là thước đo số lần. Một bên mô tả việc xảy ra lặp lại nhiều.',
+    [
+      ['頻度', 'ひんど', 'Tần suất', 'Đếm số lần trong một khoảng thời gian.', '利用頻度を調べる'],
+      ['頻繁', 'ひんぱん', 'Thường xuyên', 'Diễn tả việc lặp đi lặp lại nhiều lần.', '頻繁に連絡を取る'],
+    ]],
+  ['提案・提示', 'Đề xuất một cách làm hay đưa thông tin hoặc vật ra cho xem?',
+    [
+      ['提案', 'ていあん', 'Đề xuất', '案 gợi phương án. Đem một ý tưởng ra để người khác cân nhắc.', '新しい計画を提案する'],
+      ['提示', 'ていじ', 'Trình ra, xuất trình', '示 gợi cho xem. Đưa giấy tờ, điều kiện hoặc con số ra trước mặt.', '身分証を提示する'],
+    ]],
+  ['提供・提携', 'Trao thứ gì cho bên khác hay cùng bắt tay làm việc?',
+    [
+      ['提供', 'ていきょう', 'Cung cấp', '供 gợi cung ứng thứ có thể sử dụng.', '必要な情報を提供する'],
+      ['提携', 'ていけい', 'Liên kết, hợp tác', '携 gợi cùng nắm tay. Hai tổ chức phối hợp với nhau.', '企業同士が提携する'],
+    ]],
+  ['抵抗・対抗', 'Chống lại lực ép hay đưa sức ra đối đầu với một đối thủ?',
+    [
+      ['抵抗', 'ていこう', 'Kháng cự, chống lại', 'Gặp lực ép hoặc sự ép buộc rồi cố chống lại.', '圧力に抵抗する'],
+      ['対抗', 'たいこう', 'Đối kháng, cạnh tranh chống lại', '対 gợi đối diện: có một bên cụ thể để so sức.', '競合他社に対抗する'],
+    ]],
+  ['廃棄・廃止', 'Bỏ vật đi hay dừng hẳn một quy định, dịch vụ?',
+    [
+      ['廃棄', 'はいき', 'Vứt bỏ, hủy bỏ', '棄 gợi vứt. Xử lý đồ vật hoặc thứ cần loại đi.', '廃棄物を処理する'],
+      ['廃止', 'はいし', 'Bãi bỏ, dừng hẳn', '止 là dừng. Một chế độ hay dịch vụ thôi tồn tại.', '制度を廃止する'],
+    ]],
+  ['類似・類推', 'Hai thứ giống nhau, hay dựa vào chỗ giống để suy thêm điều chưa biết?',
+    [
+      ['類似', 'るいじ', 'Tương tự', '似 gợi giống nhau. Chỉ nêu sự tương đồng.', '類似した例を挙げる'],
+      ['類推', 'るいすい', 'Suy luận bằng loại suy', '推 gợi suy. Dùng cái đã biết để suy ra điều tương tự.', '既存の事例から類推する', ['flow', 'Ca đã biết', 'Ca tương tự']],
+    ]],
 
 ]

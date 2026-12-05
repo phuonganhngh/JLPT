@@ -1,5 +1,8 @@
 // Existing N1 headwords with a concrete image or contrast that recalls the meaning.
 const entries = [
+  ['鈍る', ['にぶ', 'る'], 'Trở nên cùn hoặc kém nhạy.',
+    'sharp-dull', 'Nhớ にぶい là “cùn”. Từ にぶる diễn tả sự thay đổi: đang sắc hoặc nhạy rồi kém dần.',
+    '刃が鈍って、紙が切れなくなった。', 'Lưỡi dao cùn đi, đến mức không còn cắt được giấy.'],
   ['手掛かり', ['て', 'がかり'], 'Manh mối để lần ra sự thật. Nghĩa cụ thể là chỗ vịn tay.',
     'handhold', 'Tay có chỗ bám thì leo tiếp được. Vụ án có manh mối thì lần tiếp được.',
     '防犯カメラの映像が事件解決の手掛かりになった。', 'Hình ảnh từ camera an ninh trở thành manh mối giúp phá án.'],

@@ -14,6 +14,17 @@ function spokenAndThought(type, description) {
 }
 
 const diagrams = {
+  'sharp-dull': () => figure('sharp-dull', 'Đặt cạnh nhau chữ, cách đọc và hình mũi sắc hoặc cùn', `
+    <div class="memory-pair">
+      <div><strong>鋭い（するどい）</strong><small>金 ＋ <b>兑</b></small>
+      ${svg('0 0 100 32', '<path class="memory-hill" d="M8 8h83L8 26Z"/>')}
+      <small lang="vi">Sắc bén. “Sắc” gợi âm す.</small></div>
+      <span class="memory-arrow" aria-hidden="true">↔</span>
+      <div><strong>鈍い（にぶい）</strong><small>金 ＋ <b>屯</b></small>
+      ${svg('0 0 100 32', '<path d="M8 8h66q13 1 18 9-5 8-18 9H8Z" fill="#edd0b1" stroke="#9a6242" stroke-width="2"/>')}
+      <small lang="vi">Cùn. Nét dưới của 屯 cong, gợi đầu tù.</small></div>
+    </div>
+    <figcaption lang="vi">Hình mũi dao và âm “sắc” chỉ dùng để liên tưởng.</figcaption>`),
   eel: () => figure('eel', 'Thúc con lươn bơi nhanh hơn', svg('0 0 260 72', `
     <path class="memory-water" d="M9 58q15-5 30 0t30 0m116 0q15-5 30 0t30 0M20 15q13-5 26 0t26 0m124 0q13-5 26 0t26 0"/>
     <path class="memory-lead" d="M7 33h29M18 45h21"/>
@@ -203,6 +214,32 @@ const diagrams = {
     <path class="memory-hill" d="M100 13 86 65h28Z"/>
     <path class="memory-lead" d="M38 23h124m-112 0-14 28h28L50 23Zm100 0-14 28h28l-14-28Z"/>
     <path class="memory-barrier" d="M33 51h34m66 0h34"/>`)),
+
+  fork: () => figure('fork', 'Một đường tách làm hai ngả', svg('0 0 200 72', `
+    <path class="memory-lead" d="M17 36h56q16 0 29-12l16-14h58M73 36q16 0 29 12l16 14h58m-7-58 7 6-7 6m0 40 7 6-7 6"/>
+    <circle cx="78" cy="36" r="4" fill="var(--green-dark)"/>`)),
+  'cross-section': () => figure('cross-section', 'Cắt ngang quả táo làm lộ mặt cắt với hạt bên trong', svg('0 0 200 72', `
+    <path d="M38 24c-13-10-27 0-27 15 0 23 17 30 27 22 10 8 27 1 27-22 0-15-14-25-27-15ZM151 24c-13-10-27 0-27 15 0 23 17 30 27 22 10 8 27 1 27-22 0-15-14-25-27-15Z" fill="#d9a684" stroke="#925f45" stroke-width="2"/>
+    <path d="M151 30c-11-8-21 0-21 11 0 18 13 23 21 15 8 8 21 3 21-15 0-11-10-19-21-11Z" fill="#fff4cf"/>
+    <path class="memory-lead" d="M38 23l5-12m39 29h27m-6-6 6 6-6 6"/>
+    <path d="m148 38-4 5 3 3 4-5Zm8 0 4 5-3 3-4-5Z" fill="#76523c"/>`)),
+  denominator: () => figure('denominator', 'Số bốn ở dưới vạch phân số là mẫu số', svg('0 0 200 72', `
+    <circle cx="51" cy="36" r="24" class="memory-viewfinder"/>
+    <path d="M51 36V12a24 24 0 0 1 24 24Z" fill="var(--sage)"/>
+    <path class="memory-lead" d="M27 36h48M51 12v48m61-24h40"/>
+    <text x="126" y="30" font-size="17">1</text>
+    <rect x="116" y="41" width="32" height="25" rx="4" fill="var(--sage)"/>
+    <text x="126" y="59" font-size="17" fill="var(--green-dark)">4</text>`)),
+  'outside-range': () => figure('outside-range', 'Điện thoại nằm ngoài vòng phủ sóng', svg('0 0 200 72', `
+    <ellipse cx="70" cy="36" rx="57" ry="26" class="memory-hill"/>
+    <path class="memory-lead" d="M55 31q15-13 30 0m-25 6q10-8 20 0m-15 6q5-4 10 0"/>
+    <rect x="151" y="15" width="25" height="43" rx="4" class="memory-viewfinder"/>
+    <path class="memory-barrier" d="m158 31 10 10m0-10-10 10"/>`)),
+  'margin-note': () => figure('margin-note', 'Một ghi chú nằm bên ngoài khung chữ, ở lề trang', svg('0 0 200 72', `
+    <rect x="43" y="6" width="113" height="60" rx="3" class="memory-viewfinder"/>
+    <rect x="53" y="13" width="63" height="46" class="memory-viewfinder"/>
+    <path class="memory-alternative" d="M58 21h52m-52 9h52m-52 9h52m-52 9h52"/>
+    <path class="memory-lead" d="M123 27q7-7 11 0t13 0m-24 10h22"/>`)),
 }
 
 export function vocabularyMemorySection(memory, word) {
