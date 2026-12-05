@@ -129,11 +129,25 @@ const diagrams = {
     <path class="memory-barrier" d="M86 23h129"/>
     <path class="memory-lead" d="M21 59 48 52l24-6 26-17h112"/>`)),
 
-  'view-field': () => figure('view-field', 'Cùng một mắt nhìn, cửa rộng cho thấy một vùng rộng hơn khe hẹp', svg('0 0 240 72', `
-    <path class="memory-hill" d="M26 36 105 22v28Zm104 0 100-28v56Z"/>
-    <path class="memory-lead" d="M6 36q10-14 20 0-10 14-20 0Zm104 0q10-14 20 0-10 14-20 0Z"/>
-    <path class="memory-alternative" d="M38 5v26m0 10v26m105-62v21m0 20v21"/>
-    <circle cx="16" cy="36" r="2.5" fill="var(--green-dark)"/><circle cx="120" cy="36" r="2.5" fill="var(--green-dark)"/>`)),
+  'view-field': () => figure('view-field', 'Cửa hé chỉ thấy một cây. Mở cửa ra thấy cả công viên.', `
+    <div class="memory-pair">
+      <div>${svg('0 0 108 66', `
+        <rect x="5" y="5" width="98" height="55" rx="4" class="memory-viewfinder"/>
+        <path class="memory-hill" d="M41 49q13-7 26 0v11H41Z"/>
+        <path class="memory-lead" d="M54 48V34"/>
+        <circle cx="54" cy="29" r="10" class="memory-hill"/>
+        <path d="M5 8q0-3 4-3h32v55H9q-4 0-4-4Zm62-3h32q4 0 4 4v47q0 4-4 4H67Z" fill="#dec5ad"/>
+        <path d="M37 35h4m26 0h4" stroke="var(--brown)" stroke-width="2"/>`)}
+        <strong>視野が狭い</strong><small lang="vi">Cửa hé, chỉ thấy một cây.</small></div>
+      <span class="memory-arrow" aria-hidden="true">→</span>
+      <div>${svg('0 0 108 66', `
+        <rect x="5" y="5" width="98" height="55" rx="4" class="memory-viewfinder"/>
+        <path class="memory-hill" d="M5 49q20-6 44 0 26-11 54 0v11H5Z"/>
+        <circle cx="84" cy="18" r="6" fill="#be744f"/>
+        <path class="memory-lead" d="M26 49V34m21 15V38m16 5h27m-27 4h27m-25 0v5m23-5v5"/>
+        <circle cx="26" cy="29" r="10" class="memory-hill"/><circle cx="47" cy="34" r="8" class="memory-hill"/>`)}
+        <strong>視野が広い</strong><small lang="vi">Mở cửa, thấy cả công viên.</small></div>
+    </div>`),
 
   'time-zone': () => figure('time-zone', 'Cùng một lúc, đồng hồ Hà Nội chỉ 8 giờ và đồng hồ Tokyo chỉ 10 giờ', `
     <div class="memory-pair">
