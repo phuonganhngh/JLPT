@@ -56,6 +56,17 @@ export function practiceTasks(item, items, comparison, examples) {
 }
 
 export function renderVocabularyPractice(tasks) {
+  if (tasks.every(task => task.translation)) return `<form class="vocab-practice" aria-label="翻訳練習">
+    <strong>翻訳練習</strong><small>ベトナム語 → 日本語</small>
+    <div class="vocab-translation-nav"><button type="button" class="button secondary" data-vocab-practice="previous">前へ</button>
+      <span class="vocab-translation-count" aria-live="polite"></span>
+      <button type="button" class="button secondary" data-vocab-practice="next">次へ</button></div>
+    <input type="hidden" name="task" value="${tasks[0].key}">
+    <div class="vocab-practice-question"></div>
+    <div class="vocab-practice-actions"><button type="submit" class="button primary">${ui.checkAnswers}</button>
+      <button type="button" class="button secondary" data-vocab-practice="reveal">答えを見る</button>
+      <button type="button" class="button secondary" data-vocab-practice="retry">もう一度</button></div>
+    <p class="vocab-practice-feedback" role="status"></p></form>`
   return `<form class="vocab-practice" aria-label="${ui.practice}">
     <label><span>練習の種類</span><select name="task">${Object.entries({ recognition: '認識練習', production: '産出練習' }).map(([dimension, label]) => {
       const group = tasks.filter(task => task.dimension === dimension)
@@ -84,6 +95,12 @@ export function attachVocabularyPractice(form, tasks, record) {
           : '<label>解答<input name="answer" lang="ja" autocomplete="off" spellcheck="false"></label>'}`
     feedback.textContent = ''
     check.disabled = false
+    if (task.translation) {
+      const index = tasks.indexOf(task)
+      form.querySelector('.vocab-translation-count').textContent = '問題 ' + (index + 1) + ' / ' + tasks.length
+      form.querySelector('[data-vocab-practice="previous"]').disabled = index === 0
+      form.querySelector('[data-vocab-practice="next"]').disabled = index === tasks.length - 1
+    }
   }
   function reveal(task, title, explanation) {
     feedback.textContent = ''
@@ -109,6 +126,12 @@ export function attachVocabularyPractice(form, tasks, record) {
       feedback.textContent = '解答を入力するか選んでください。'
       return
     }
+    if (task.translation) {
+      const exact = acceptsVocabularyAnswer(task, answer)
+      reveal(task, exact ? '正解！' : '模範解答', exact ? 'Đáp án trùng khớp.' : 'Đối chiếu nghĩa và cách dùng với câu mẫu. Cách diễn đạt khác vẫn có thể đúng.')
+      if (exact) record(task, true)
+      return
+    }
     if (task.selfCheck) {
       reveal(task, '例文で確認', 'Đối chiếu nghĩa và cách dùng với câu mẫu. Bạn có thể diễn đạt theo cách khác.')
       return
@@ -119,8 +142,20 @@ export function attachVocabularyPractice(form, tasks, record) {
   })
   form.addEventListener('click', event => {
     const action = event.target.closest('[data-vocab-practice]')?.dataset.vocabPractice
+    if (action === 'previous' || action === 'next') {
+      const index = tasks.indexOf(selected()) + (action === 'next' ? 1 : -1)
+      if (tasks[index]) { form.elements.task.value = tasks[index].key; reset() }
+    }
     if (action === 'retry') reset()
     if (action === 'reveal' && selected()) reveal(selected(), '正解例')
   })
   reset()
+}
+
+export function translationTasks(item, examples, supplement) {
+  const phrases = (supplement?.usage ?? []).filter(([jp,vi]) => jp && vi && !jp.includes('〜') && !jp.includes('～'))
+  const rows = [...phrases.slice(0,1).map(([jp,vi]) => ({jp,vi})), ...examples].filter(row => row.jp && row.vi)
+  const distinct = [...new Map(rows.map(row => [row.vi,row])).values()].slice(0,3)
+  if (!distinct.length && item.jp && item.vi) distinct.push({jp:item.jp,vi:item.vi})
+  return distinct.map((row,i) => ({key:'translation-'+i,label:'翻訳練習',prompt:row.vi,answers:[row.jp],dimension:'production',selfCheck:true,translation:true}))
 }
