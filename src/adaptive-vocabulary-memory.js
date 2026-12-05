@@ -94,3 +94,9 @@ adaptiveVocabularyMemory.set('錆', {"reading":["さび"],"methods":["kanji","so
 
 adaptiveVocabularyMemory.set('定める', {"reading":["さ","だめ","る"],"methods":["sound"],"sequence":[["差（さ）","ja","Chênh lệch"],["駄目（だめ）","ja","Không được"],["る","ja","Đuôi động từ"]],"cue":"Có sự chênh lệch（差）là không được（駄目）, nên phải quy định tiêu chuẩn（定める）.","note":"Ghép âm さ＋だめ＋る để ghi nhớ, không phải nguồn gốc của từ.","collocation":["基準を定める","きじゅんをさだめる","Xác lập tiêu chuẩn."]})
 adaptiveVocabularyMemory.set('さだめる', adaptiveVocabularyMemory.get('定める'))
+
+adaptiveVocabularyMemory.set('加工', {"reading":["か","こう"],"methods":["image"],"diagram":"kakou-homophones","meaning":"Chế biến, gia công.","collocation":["食品加工","しょくひんかこう","Chế biến thực phẩm."]})
+
+adaptiveVocabularyMemory.set('下降', {"reading":["か","こう"],"methods":["image"],"diagram":"kakou-homophones","meaning":"Đi xuống, suy giảm.","collocation":["気温が下降する","きおんがかこうする","Nhiệt độ giảm."]})
+
+adaptiveVocabularyMemory.set('河口', {"reading":["か","こう"],"methods":["image"],"diagram":"kakou-homophones","meaning":"Cửa sông.","collocation":["川の河口","かわのかこう","Cửa sông."]})
