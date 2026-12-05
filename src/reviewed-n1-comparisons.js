@@ -1249,5 +1249,152 @@ export const reviewedN1Comparisons = [
     ['完了', 'かんりょう', 'Hoàn tất, xong', 'Công việc đã đi đến bước cuối.', '手続きが完了する'],
     ['未完', 'みかん', 'Chưa hoàn thành, còn dang dở', '未 gợi chưa. Tác phẩm vẫn còn thiếu phần kết.', '未完の小説'],
   ]],
+  ["心情・心境・心中", "Cảm xúc cần thấu hiểu, trạng thái tâm trí đã thay đổi, hay điều giữ kín trong lòng?", [
+    ["心情", "しんじょう", "Tình cảm, tâm tư", "Thường nhấn vào cảm xúc của một người trước sự việc.", "遺族の心情をくむ"],
+    ["心境", "しんきょう", "Tâm trạng, trạng thái tâm trí", "境 gợi hoàn cảnh tâm lý ở một thời điểm, chẳng hạn trước và sau một bước ngoặt.", "心境の変化"],
+    ["心中", "しんちゅう", "Trong lòng", "Đọc しんちゅう trong 心中を察する. しんじゅう là cách đọc của một từ có nghĩa khác.", "相手の心中を察する"],
+  ]],
+  ["願望・志願・悲願", "Mong trong lòng, chủ động xin tham gia, hay ước nguyện lớn ấp ủ lâu?", [
+    ["願望", "がんぼう", "Mong muốn, nguyện vọng", "Điều mình muốn xảy ra, có thể chỉ là mong ước.", "海外で働きたいという願望"],
+    ["志願", "しがん", "Tình nguyện, xin ứng tuyển", "Chủ động xin vào một vị trí hay xin đảm nhận nhiệm vụ.", "任務に志願する"],
+    ["悲願", "ひがん", "Ước nguyện tha thiết lâu nay", "Thường dùng khi cuối cùng đạt được điều đã trông đợi từ lâu.", "悲願の優勝を果たす"],
+  ]],
+  ["限界・限度・期限", "Cùng 限, nhưng xem giới hạn nằm ở sức chịu đựng, mức cho phép hay thời gian.", [
+    ["限界", "げんかい", "Giới hạn khả năng", "Đã đến mức không thể tiếp tục chịu đựng hay làm được thêm.", "体力の限界", ["flow", "Cố thêm", "Cơ thể hết sức"]],
+    ["限度", "げんど", "Mức giới hạn", "度 gợi mức độ. Vượt mức đó thì quá giới hạn cho phép hoặc chấp nhận được.", "利用限度額", ["flow", "Hạn mức 5万円", "Không chi vượt mốc"]],
+    ["期限", "きげん", "Hạn chót", "期 gợi thời gian. Đến ngày đó thì hết hạn.", "提出期限を過ぎる", ["flow", "Thứ Sáu, 17 giờ", "Hết hạn nộp"]],
+  ]],
+  ["無限・有限", "無 và 有 cho biết có điểm kết thúc hay không.", [
+    ["無限", "むげん", "Vô hạn", "無 gợi không có giới hạn.", "無限に続く"],
+    ["有限", "ゆうげん", "Hữu hạn", "有 gợi có giới hạn. Thời gian hoặc tài nguyên có thể cạn.", "資源は有限だ"],
+  ]],
+  ["進度・進展", "Đo đang ở đâu trên kế hoạch, hay nói sự việc đã chuyển biến?", [
+    ["進度", "しんど", "Tiến độ", "度 gợi mức độ. So lớp học đã học đến đâu với kế hoạch.", "授業の進度"],
+    ["進展", "しんてん", "Tiến triển", "展 gợi mở ra. Một cuộc đàm phán bế tắc đã có bước chuyển.", "交渉が進展する"],
+  ]],
+  ["選出・選定・選抜", "Chọn ra người đại diện, chốt phương án, hay sàng lọc ứng viên?", [
+    ["選出", "せんしゅつ", "Chọn ra, bầu ra", "出 gợi đưa một người ra đại diện cho tập thể.", "代表を選出する"],
+    ["選定", "せんてい", "Lựa chọn và quyết định", "定 gợi chốt lựa chọn sau khi xem xét các phương án.", "開催地を選定する"],
+    ["選抜", "せんばつ", "Tuyển chọn qua sàng lọc", "抜 gợi rút một số người ra khỏi tập ứng viên theo tiêu chí.", "選抜試験"],
+  ]],
+  ["当選・落選", "Cùng 選, chữ đứng đầu cho biết kết quả có trúng hay bị loại.", [
+    ["当選", "とうせん", "Trúng cử, trúng thưởng", "当 gợi trúng. Tên có trong danh sách được chọn.", "選挙で当選する"],
+    ["落選", "らくせん", "Thất cử, không được chọn", "落 gợi rơi khỏi danh sách được chọn.", "選挙で落選する"],
+  ]],
+  ["診断・判断", "Cùng 断. Nhìn dấu hiệu để xác định tình trạng, hay cân nhắc để đi đến nhận định?", [
+    ["診断", "しんだん", "Chẩn đoán", "診 gợi khám. Bác sĩ dựa vào triệu chứng và xét nghiệm để xác định bệnh.", "病気を診断する"],
+    ["判断", "はんだん", "Phán đoán, quyết định", "判断 rộng hơn, dùng khi xem thông tin rồi kết luận hoặc quyết định làm gì.", "状況を見て判断する"],
+  ]],
+  ["反芻・反復", "反芻 gợi đưa một điều trở lại để nhai hoặc nghĩ kỹ. 反復 gợi lặp cùng một thao tác.", [
+    ["反芻", "はんすう", "Nhai lại, ngẫm đi ngẫm lại", "Dùng cho động vật nhai lại hoặc khi đem lời nói, ký ức ra ngẫm lại.", "彼の言葉を反芻する"],
+    ["反復", "はんぷく", "Lặp lại", "復 gợi quay lại thao tác cũ, chẳng hạn làm cùng bài tập nhiều lần.", "反復練習"],
+  ]],
+  ["反感・反抗・反論", "Cùng 反, nhìn chữ sau để biết phản ứng nằm ở cảm xúc, hành vi hay lập luận.", [
+    ["反感", "はんかん", "Ác cảm, phản cảm", "感 gợi cảm xúc. Thấy khó chịu hoặc không ưa một lời nói.", "反感を抱く"],
+    ["反抗", "はんこう", "Chống đối, phản kháng", "抗 gợi chống lại, chẳng hạn cư xử trái với mệnh lệnh.", "親に反抗する"],
+    ["反論", "はんろん", "Phản biện", "論 gợi lập luận. Đáp lại ý kiến bằng lý lẽ.", "相手の主張に反論する"],
+  ]],
+  ["返金・返品・返送", "Cùng 返, phân biệt thứ được trả và hành động gửi trả.", [
+    ["返金", "へんきん", "Hoàn tiền", "金 là tiền. Khách nhận lại tiền đã thanh toán.", "代金を返金する"],
+    ["返品", "へんぴん", "Trả lại hàng", "品 là món hàng. Khách trả món đã mua.", "不良品を返品する"],
+    ["返送", "へんそう", "Gửi trả, gửi lại", "送 là gửi. Gửi giấy tờ hoặc đồ về cho người gửi.", "書類を返送する"],
+  ]],
+  ["原本・見本", "Dùng giấy gốc để đối chiếu, hay xem mẫu để hình dung sản phẩm?", [
+    ["原本", "げんぽん", "Bản gốc", "原 gợi bản ban đầu. Giấy tờ gốc dùng để đối chiếu với bản sao.", "契約書の原本"],
+    ["見本", "みほん", "Mẫu để xem", "見 gợi xem. Một mẫu để biết hàng hay thành phẩm sẽ trông ra sao.", "生地の見本"],
+  ]],
+  ["満室・満席・満杯", "Cùng 満. Nhìn phần sau để biết phòng, ghế hay vật chứa đã đầy.", [
+    ["満室", "まんしつ", "Kín phòng", "室 là phòng. Khách sạn không còn phòng trống.", "ホテルは満室です"],
+    ["満席", "まんせき", "Kín chỗ ngồi", "席 là ghế. Nhà hàng không còn chỗ ngồi.", "店内は満席です"],
+    ["満杯", "まんぱい", "Đầy đến sức chứa", "杯 gợi vật chứa đầy. Dùng được với thùng rác hoặc lịch đã kín.", "ごみ箱が満杯になる"],
+  ]],
+  ["連盟・連名", "Cùng đọc れんめい. Nhìn 盟 và 名 để phân biệt tổ chức với tên người ký.", [
+    ["連盟", "れんめい", "Liên đoàn, liên minh", "盟 gợi liên minh. Nhiều tổ chức hợp lại thành một liên đoàn.", "サッカー連盟"],
+    ["連名", "れんめい", "Cùng đứng tên", "名 là tên. Hai hay nhiều tên xuất hiện chung trên văn bản.", "連名で署名する"],
+  ]],
+  ["連結・連鎖・連動", "Nối vật lại, phản ứng nối tiếp, hay hai hệ thống thay đổi theo nhau?", [
+    ["連結", "れんけつ", "Nối, ghép lại", "結 gợi buộc lại. Hai toa tàu được móc nối trực tiếp.", "車両を連結する"],
+    ["連鎖", "れんさ", "Chuỗi liên tiếp", "鎖 là xích. Một việc kéo theo việc kế như các mắt xích.", "連鎖反応"],
+    ["連動", "れんどう", "Hoạt động hoặc thay đổi theo nhau", "動 gợi chuyển động. Hệ thống này thay đổi theo hệ thống kia.", "価格が相場に連動する"],
+  ]],
+  ["総論・各論", "Tổng quan cả chủ đề rồi đi vào từng vấn đề cụ thể.", [
+    ["総論", "そうろん", "Phần bàn chung", "総 gợi toàn thể. Đọc bức tranh chung trước.", "総論から始める"],
+    ["各論", "かくろん", "Phần bàn từng vấn đề", "各 gợi từng mục. Tách ra và xem xét từng trường hợp.", "各論に入る"],
+  ]],
+  ["持論・論点・論証", "Trong tranh luận, phân biệt quan điểm mình giữ, điểm đang bàn và việc chứng minh.", [
+    ["持論", "じろん", "Quan điểm riêng", "持 gợi nắm giữ. Đó là quan điểm một người đã có và thường bảo vệ.", "持論を述べる"],
+    ["論点", "ろんてん", "Điểm cần bàn", "点 là điểm. Xác định vấn đề cụ thể mà hai bên đang bàn.", "論点を整理する"],
+    ["論証", "ろんしょう", "Chứng minh bằng lập luận", "証 gợi chứng cứ. Dùng lý lẽ và căn cứ để chứng minh một kết luận.", "仮説を論証する"],
+  ]],
+  ["音声・音節・音程・音量", "Giọng nghe được, nhịp âm tiết, khoảng cao độ hay độ to?", [
+    ["音声", "おんせい", "Tiếng nói, âm thanh ghi hoặc phát", "声 gợi giọng. Đây là phần âm thanh phát hoặc ghi lại.", "音声を録音する"],
+    ["音節", "おんせつ", "Âm tiết", "節 gợi đoạn. Chia lời nói thành từng đơn vị phát âm.", "単語を音節に分ける"],
+    ["音程", "おんてい", "Quãng giữa hai cao độ", "Trong nhạc, nghe nốt này cao hay thấp hơn nốt kia bao nhiêu.", "音程を取る"],
+    ["音量", "おんりょう", "Âm lượng", "量 gợi lượng. Vặn nút để tiếng to hoặc nhỏ.", "音量を下げる"],
+  ]],
+  ["感知・関知", "Cùng đọc かんち. 感 là nhận tín hiệu. 関 là việc mình có liên can hoặc biết tới.", [
+    ["感知", "かんち", "Phát hiện, cảm nhận", "Thiết bị hoặc giác quan nhận ra một tín hiệu, chẳng hạn có khói.", "煙を感知する"],
+    ["関知", "かんち", "Biết tới, liên can tới", "Thường gặp trong 関知しない khi nói một việc nằm ngoài phạm vi mình biết hay chịu trách nhiệm.", "その件には関知しない"],
+  ]],
+  ["元旦・元年", "旦 chỉ buổi sáng đầu năm. 年 mở rộng mốc ra cả năm đầu.", [
+    ["元旦", "がんたん", "Sáng mùng Một đầu năm", "Nhớ ngày đầu năm qua hình ảnh mặt trời đầu tiên vừa lên.", "元旦に初日の出を見る"],
+    ["元年", "がんねん", "Năm đầu của thời kỳ hoặc niên hiệu", "年 là năm. Chẳng hạn năm đầu của niên hiệu Reiwa.", "令和元年"],
+  ]],
+  ["金利・元金", "Khoản gốc là số tiền. Lãi suất cho biết tỷ lệ tính lãi trên số tiền đó.", [
+    ["金利", "きんり", "Lãi suất", "Trong hợp đồng vay, thường biểu thị bằng tỷ lệ phần trăm.", "金利が上がる"],
+    ["元金", "がんきん", "Tiền gốc", "元 gợi phần ban đầu. Vay 100万円 thì 100万円 là tiền gốc.", "元金を返済する"],
+  ]],
+  ["検察・検事", "Cơ quan hoặc hoạt động công tố, hay người làm công tố?", [
+    ["検察", "けんさつ", "Công tố, phía công tố", "Chủ thể là phía công tố trong vụ án.", "検察が起訴する"],
+    ["検事", "けんじ", "Công tố viên", "Chỉ người đảm nhiệm công việc công tố.", "担当の検事"],
+  ]],
+  ["検証・検診・検定", "Cùng 検. Nhìn thứ được kiểm tra: giả thuyết, sức khỏe hay năng lực.", [
+    ["検証", "けんしょう", "Kiểm chứng", "証 gợi chứng cứ. Đối chiếu kết quả với dữ liệu hoặc thực tế.", "仮説を検証する"],
+    ["検診", "けんしん", "Khám sàng lọc", "診 gợi khám. Kiểm tra để phát hiện sớm bệnh.", "がん検診を受ける"],
+    ["検定", "けんてい", "Kiểm định, thi chứng nhận", "Đánh giá theo một chuẩn để xác định đạt mức nào.", "日本語の検定を受ける"],
+  ]],
+  ["実現・体現・表現", "Cùng 現. Điều hiện ra là kế hoạch thành sự thật, tư tưởng qua hành động, hay ý nghĩ qua lời và hình ảnh?", [
+    ["実現", "じつげん", "Hiện thực hóa", "実 gợi thực. Điều mong muốn hoặc dự định đã trở thành hiện thực.", "夢を実現する"],
+    ["体現", "たいげん", "Hiện thân, thể hiện bằng hành động", "体 gợi bản thân. Một người sống hoặc hành động theo lý tưởng họ đại diện.", "理念を体現する"],
+    ["表現", "ひょうげん", "Biểu đạt", "表 gợi đưa ra ngoài. Cảm xúc được thể hiện bằng lời, cử chỉ hoặc nghệ thuật.", "言葉で気持ちを表現する"],
+  ]],
+  ["幻影・幻覚・幻想", "Ảnh hiện trước mắt, cảm giác như thật, hay cảnh do trí tưởng tượng dựng lên?", [
+    ["幻影", "げんえい", "Ảo ảnh", "影 gợi bóng, hình ảnh. Tập trung vào hình bóng thoáng hiện.", "幻影が浮かぶ"],
+    ["幻覚", "げんかく", "Ảo giác", "覚 gợi tri giác. Có thể thấy hoặc nghe thứ không thực sự có mặt.", "幻覚が現れる"],
+    ["幻想", "げんそう", "Ảo tưởng, cảnh tưởng tượng", "想 gợi tưởng tượng. Tâm trí dựng ra một cảnh hay kỳ vọng không sát thực tế.", "幻想を抱く"],
+  ]],
+  ["原形・原型", "Cùng げんけい. 形 là hình dạng ban đầu. 型 là mẫu làm cơ sở tạo phiên bản khác.", [
+    ["原形", "げんけい", "Hình dạng ban đầu", "Thường hỏi vật còn giữ được dáng cũ hay đã biến dạng.", "原形をとどめない"],
+    ["原型", "げんけい", "Nguyên mẫu", "型 gợi mẫu hoặc khuôn. Các phiên bản sau dựa trên mẫu này.", "製品の原型を作る"],
+  ]],
+  ["原作・原書・原文", "Gốc của bản chuyển thể, sách trước khi dịch, hay chính câu chữ ban đầu?", [
+    ["原作", "げんさく", "Nguyên tác", "作 gợi tác phẩm. Tiểu thuyết gốc trước khi chuyển thành phim.", "映画の原作"],
+    ["原書", "げんしょ", "Sách nguyên bản", "書 gợi sách. Đọc bản sách bằng ngôn ngữ gốc.", "原書で読む"],
+    ["原文", "げんぶん", "Nguyên văn", "文 gợi câu chữ. Đối chiếu đúng đoạn chữ gốc để kiểm tra bản dịch.", "原文と訳文を照らし合わせる"],
+  ]],
+  ["根幹・根源", "Phần làm hệ thống đứng vững, hay nơi sự việc bắt đầu?", [
+    ["根幹", "こんかん", "Nền tảng cốt lõi", "幹 gợi thân cây. Đụng vào phần này thì cả hệ thống bị ảnh hưởng.", "制度の根幹を揺るがす"],
+    ["根源", "こんげん", "Nguồn gốc sâu xa", "源 gợi nguồn nước. Lần ngược để tìm nơi vấn đề phát sinh.", "争いの根源"],
+  ]],
+  ["散発・散髪", "Cùng đọc さんぱつ. 発 gợi sự việc phát sinh. 髪 là tóc.", [
+    ["散発", "さんぱつ", "Xảy ra lác đác", "Những vụ việc xuất hiện rải rác ở vài nơi hoặc thời điểm.", "停電が散発する"],
+    ["散髪", "さんぱつ", "Cắt tóc", "Thấy 髪 là biết đang nói đến tóc.", "散髪に行く"],
+  ]],
+  ["残存・残留", "Cùng 残. 存 là còn tồn tại. 留 là còn ở lại tại nơi hay trong vật nào đó.", [
+    ["残存", "ざんそん", "Còn tồn tại", "Dùng khi một phần của cái đã mất vẫn tồn tại tới nay.", "古い制度が残存する"],
+    ["残留", "ざんりゅう", "Còn lưu lại", "Dùng cho chất còn trong thực phẩm hoặc người ở lại một nơi.", "残留農薬"],
+  ]],
+  ["新人・新任", "Cùng 新. 人 nhấn người mới vào. 任 nhấn chức vụ mới được giao.", [
+    ["新人", "しんじん", "Người mới, nhân viên mới", "Tập trung vào người vừa tham gia một nơi hoặc nghề.", "新人研修"],
+    ["新任", "しんにん", "Mới được bổ nhiệm", "Tập trung vào nhiệm vụ vừa nhận, kể cả khi người đó đã nhiều kinh nghiệm.", "新任の部長"],
+  ]],
+  ["背信・配信", "Cùng はいしん. 背 gợi quay lưng với niềm tin. 配 gợi phân phối nội dung.", [
+    ["背信", "はいしん", "Bội tín, phản bội lòng tin", "Vi phạm sự tin cậy hoặc bổn phận mà người khác trông đợi.", "背信行為"],
+    ["配信", "はいしん", "Phát hoặc phân phối nội dung", "Đưa video, tin hay dữ liệu đến người xem qua mạng.", "動画を配信する"],
+  ]],
+  ["順路・道順", "Cùng hai chữ với thứ tự đảo. Quan sát lộ trình tham quan hay chỉ từng bước tìm đường?", [
+    ["順路", "じゅんろ", "Lộ trình định sẵn", "Biển ở bảo tàng chỉ đường nên đi lần lượt qua các phòng.", "順路に沿って進む"],
+    ["道順", "みちじゅん", "Chỉ dẫn đường đi", "Nhớ thứ tự các chỗ cần rẽ để tìm tới một điểm.", "駅までの道順を教える"],
+  ]],
 
 ]

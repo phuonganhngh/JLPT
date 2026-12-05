@@ -31,7 +31,9 @@ test('only renders the memory sections a word supplies', () => {
   assert.match(sproutMarkup, /漢字の覚え方/)
   assert.match(sproutMarkup, /問題が生じる（もんだいがしょうじる）/)
   const collocation = entry('物議', 'ぶつぎ')
-  assert.doesNotMatch(vocabularyMemorySection(vocabularyMemory(collocation), collocation.jp), /memory-adaptive-grid/)
+  const compactMarkup = vocabularyMemorySection(vocabularyMemory(collocation), collocation.jp, [], { compact: true })
+  assert.doesNotMatch(compactMarkup, /memory-adaptive-grid/)
+  assert.match(compactMarkup, /物議を醸す（ぶつぎをかもす）/)
 })
 
 test('contrasts spelling and preserves the shared sound for existing paired entries', () => {

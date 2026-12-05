@@ -15,6 +15,35 @@ function spokenAndThought(type, description) {
 }
 
 const diagrams = {
+  'thermal-barrier': () => figure('thermal-barrier', 'Lớp cách nhiệt làm chậm nhiệt truyền từ trong ra ngoài', svg('0 0 260 83', `
+    <rect x="12" y="11" width="106" height="38" rx="7" fill="#c16b60" opacity=".17"/>
+    <rect x="143" y="11" width="105" height="38" rx="7" fill="#659bbd" opacity=".19"/>
+    <rect x="119" y="7" width="22" height="47" rx="4" fill="#568a78"/>
+    <path d="M44 30h64m-8-7 8 7-8 7" stroke="#a24a40" stroke-width="3" fill="none"/>
+    <path d="M150 30h26m-6-5 6 5-6 5" stroke="#a24a40" stroke-width="2" stroke-dasharray="3 3" fill="none" opacity=".65"/>
+    <path d="M130 55v10" stroke="#568a78" stroke-width="2"/>
+    <text x="130" y="78" text-anchor="middle" fill="currentColor" font-size="13">Lớp cách nhiệt</text>
+  `)),
+  'torn-piece': () => figure('torn-piece', 'Một góc ảnh bị rách rời khỏi tấm ảnh', svg('0 0 260 77', `
+    <path d="M58 9h104v25l-22 7 7 11-26 13H58Z" fill="#568a78" fill-opacity=".17" stroke="#568a78" stroke-width="2"/>
+    <circle cx="82" cy="28" r="6" fill="#aa8650"/>
+    <path d="m69 54 21-18 12 10 15-14 15 12" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="m177 46 24-9v35h-44l26-13Z" fill="#aa8650" fill-opacity=".27" stroke="#aa8650" stroke-width="2"/>
+  `)),
+  'high-tide': () => figure('high-tide', 'Nước chạm mốc triều cao trên cùng một cọc ven bờ', svg('0 0 260 81', `
+    <path d="M15 54Q38 46 62 54T110 54 158 54 206 54 245 54V77H15Z" fill="#659bbd" opacity=".25"/>
+    <path d="M15 31Q38 23 62 31T110 31 158 31 206 31 245 31V77H15Z" fill="#659bbd" opacity=".30"/>
+    <path d="M129 8V75" stroke="#aa8650" stroke-width="6"/>
+    <path d="M129 29h113M129 53h113" stroke="#365b71" stroke-dasharray="4 4"/>
+    <g fill="currentColor" font-size="12"><text x="149" y="23">Triều cao</text><text x="149" y="47">Triều thấp</text></g>
+  `)),
+  'lingering-heat': () => figure('lingering-heat', 'Dải nóng kéo dài qua mốc lập thu', svg('0 0 260 78', `
+    <path d="M14 54H244m-8-6 8 6-8 6" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".55"/>
+    <path d="M21 33H113" stroke="#aa8650" stroke-width="12" stroke-linecap="round"/>
+    <path d="M125 33H205" stroke="#c16b60" stroke-width="12" stroke-linecap="round"/>
+    <path d="M119 21V59" stroke="currentColor" stroke-dasharray="3 3"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="162" y="15">Nóng còn kéo dài</text><text x="119" y="73">Lập thu</text></g>
+  `)),
   'accept-adopt': () => figure('accept-adopt', 'Phân biệt tiếp nhận nghiêm túc, chấp nhận và áp dụng', `
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px"><div style="min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:5px"><strong lang="ja">受け止める</strong><small lang="ja">うけとめる</small>${svg('0 0 100 65', "<circle cx=\"50\" cy=\"10\" r=\"7\" fill=\"#aa8650\"/><path d=\"M50 20V36M45 31L50 36 55 31\" stroke=\"#aa8650\" stroke-width=\"2\" fill=\"none\"/><path d=\"M23 34Q25 62 50 54Q75 62 77 34\" stroke=\"#568a78\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"50\" cy=\"46\" r=\"7\" fill=\"#aa8650\"/>")}<small lang="vi">Tiếp nhận nghiêm túc, chưa chắc đã đồng ý.</small><small lang="ja">意見を受け止める</small></div>
 <div style="min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:5px"><strong lang="ja">受け入れる</strong><small lang="ja">うけいれる</small>${svg('0 0 100 65', "<path d=\"M35 9H87V58H35V42M35 9V23\" stroke=\"#568a78\" stroke-width=\"2\" fill=\"#568a78\" fill-opacity=\".08\"/><circle cx=\"12\" cy=\"32\" r=\"7\" fill=\"#aa8650\"/><path d=\"M22 32H59M53 26L59 32 53 38\" stroke=\"#aa8650\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"72\" cy=\"32\" r=\"7\" fill=\"#568a78\"/>")}<small lang="vi">Chấp nhận, cho phép tiếp nhận vào.</small><small lang="ja">意見を受け入れる</small></div>
@@ -447,7 +476,7 @@ export function vocabularyMemorySection(memory, word, hanViet = [], { compact = 
     ${cue ? `<p class="memory-cue" lang="vi">${escape(cue)}</p>` : ''}
     ${meaning ? `<p class="memory-meaning" lang="vi">${escape(meaning)}</p>` : ''}
     ${note ? `<p class="memory-note" lang="vi">${escape(note)}</p>` : ''}
-    ${!compact && collocation ? `<p class="memory-collocation"><strong>${ui.memoryCollocation}</strong> <span lang="ja">${escape(collocation[0])}（${escape(collocation[1])}）</span> <small lang="vi">${escape(collocation[2])}</small></p>` : ''}
+    ${collocation && (!compact || methods.includes('collocation')) ? `<p class="memory-collocation"><strong>${ui.memoryCollocation}</strong> <span lang="ja">${escape(collocation[0])}（${escape(collocation[1])}）</span> <small lang="vi">${escape(collocation[2])}</small></p>` : ''}
     ${!compact && example ? `<div class="memory-example"><strong>${ui.memoryExample}</strong><div class="example"><strong lang="ja">${escape(example[0])}</strong><span lang="vi">${escape(example[1])}</span></div></div>` : ''}
   </section>`
 }
