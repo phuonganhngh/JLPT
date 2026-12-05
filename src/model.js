@@ -84,11 +84,11 @@ function addEvent(data, event, at = new Date()) {
   data.events.push({ ...event, at: at.toISOString() })
 }
 
-export function enroll(data, id, now = new Date()) {
+export function enroll(data, id, now = new Date(), equivalentId) {
   let added = false
   for (const dimension of Object.keys(dimensions)) {
     const key = cardKey(id, dimension)
-    if (data.cards[key]) continue
+    if (data.cards[key] || (equivalentId && data.cards[cardKey(equivalentId, dimension)])) continue
     data.cards[key] = { ...createEmptyCard(now), itemId: id, dimension }
     added = true
   }

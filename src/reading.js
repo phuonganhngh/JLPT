@@ -17,7 +17,7 @@ export function analyse(text, items) {
       candidates.push(item.id)
       vocabulary.set(spelling, candidates)
     }
-    if (item.pos === 'する動詞' || checkedSuru.has(key)) suruStems.add(key)
+    if (item.suruForm || item.pos === 'する動詞' || checkedSuru.has(key)) suruStems.add(key)
   }
   const tokens = [...segmenter.segment(text)].filter(token => token.isWordLike && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(token.segment))
   const tokenEnds = new Map(tokens.map((token, index) => [token.index + token.segment.length, index]))
