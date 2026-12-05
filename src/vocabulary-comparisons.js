@@ -2,6 +2,14 @@ import { reviewedN1Comparisons } from './reviewed-n1-comparisons.js'
 
 // Only authored contrasts are shown. A shared kanji or pronunciation alone is not a group.
 const groups = [
+  ['鋭い・鈍い', 'Cả hai có bên trái là 金. Nhìn 兑 gợi nét nhọn ở 鋭 và 屯 gợi đầu tù ở 鈍.', [
+    ['鋭い', 'するどい', 'Sắc bén, nhạy', '鋭 có 兑 phía bên phải. Nghĩ đến mũi nhọn.', '鋭い刃'],
+    ['鈍い', 'にぶい', 'Cùn, kém nhạy hoặc chậm', '鈍 có 屯 phía bên phải. Nét dưới cong gợi đầu tù.', '反応が鈍い'],
+  ], 'glyph'],
+  ['維持・支持', 'Cả hai đọc 持 là じ. 維 gợi giữ trạng thái, 支 gợi nâng đỡ hoặc ủng hộ.', [
+    ['維持', 'いじ', 'Duy trì', 'Giữ chất lượng hiện có để chất lượng không giảm.', '品質を維持する'],
+    ['支持', 'しじ', 'Ủng hộ', 'Bày tỏ sự ủng hộ với đề xuất, chính sách hoặc ứng viên.', '提案を支持する'],
+  ], 'shared'],
   ['小柄・大柄', '小（こ）và 大（おお）đổi theo tầm vóc. Cả hai dùng 柄（がら）, với âm が hữu thanh.', [
     ['小柄', 'こがら', 'Tầm vóc nhỏ nhắn', '小 gợi nhỏ. Nhớ âm ngắn こ trước がら.', '小柄な人'],
     ['大柄', 'おおがら', 'Tầm vóc to lớn', '大 gợi lớn. Nhớ hai nhịp おお trước がら.', '大柄な人'],
@@ -144,11 +152,11 @@ export function vocabularyComparison(item, entries) {
   if (item.kind !== 'vocabulary') return
   const group = groupByWord.get(canonical(item.jp))
   if (!group || !group[2].some(([word, kana]) => word === canonical(item.jp) && kana === item.kana)) return
-  const [title, cue, authored] = group
+  const [title, cue, authored, kind] = group
   const cards = authored.flatMap(([word, kana, meaning, distinction, example, diagram]) => {
     const entry = word === canonical(item.jp) ? item : entries.find(candidate =>
       candidate.kind === 'vocabulary' && canonical(candidate.jp) === word && candidate.kana === kana)
     return entry ? [{ entry, word, kana, meaning, distinction, example, diagram }] : []
   })
-  if (cards.length > 1) return { title, cue, cards }
+  if (cards.length > 1) return { title, cue, cards, ...(kind && { kind }) }
 }

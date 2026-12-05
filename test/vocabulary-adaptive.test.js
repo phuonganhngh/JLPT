@@ -43,3 +43,33 @@ test('contrasts spelling and preserves the shared sound for existing paired entr
   assert.match(result, /こ<mark>が<\/mark><mark>ら<\/mark>/)
   assert.equal(vocabularyComparison(small, [small]), undefined)
 })
+
+test('vocabulary practice accepts stored variants and leaves original examples intact', async () => {
+  const { acceptsVocabularyAnswer, practiceTasks } = await import('../src/vocabulary-detail-practice.js')
+  const item = {
+    ...entry('取引', 'とりひき'),
+    vi: 'giao dịch',
+    alternativeSpellings: ['取り引き'],
+  }
+  const examples = [{ jp: '取引を続ける。', vi: 'Tiếp tục giao dịch.' }]
+  const tasks = practiceTasks(item, [item], undefined, examples)
+  const spelling = tasks.find(task => task.key === 'spelling')
+  const recall = tasks.find(task => task.key === 'recall')
+  assert.equal(acceptsVocabularyAnswer(spelling, ' 取り引き。 '), true)
+  assert.equal(acceptsVocabularyAnswer(spelling, 'とりひき'), false)
+  assert.equal(acceptsVocabularyAnswer(recall, 'トリヒキ'), true)
+  assert.equal(tasks.find(task => task.key === 'blank').prompt, '［　］を続ける。')
+  assert.equal(tasks.find(task => task.key === 'sentence').selfCheck, true)
+  assert.equal(examples[0].jp, '取引を続ける。')
+})
+
+test('vocabulary detail starts with five tabs and contains no offscreen lesson or exercise', async () => {
+  const { vocabularyDetailDialog } = await import('../src/vocabulary-detail-view.js')
+  const item = { ...entry('維持', 'いじ', 'DUY TRÌ'), vi: 'duy trì trạng thái hiện có', en: 'maintenance' }
+  const markup = vocabularyDetailDialog(item, { recognition: '未学習', production: '復習中' }, '復習に追加')
+  assert.equal([...markup.matchAll(/role="tab"/g)].length, 5)
+  assert.match(markup, /id="vocab-tab-meaning"[^>]+aria-selected="true"/)
+  assert.match(markup, /maintenance/)
+  assert.doesNotMatch(markup, /maintain \/ sustain/)
+  assert.doesNotMatch(markup, /vocab-practice-question|教材例文|品質を維持する/)
+})

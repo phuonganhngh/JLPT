@@ -590,5 +590,101 @@ export const reviewedN1Comparisons = [
     ['安易', 'あんい', 'Dễ dãi, thiếu cân nhắc', 'Đánh giá một cách làm quá dễ dãi với việc lẽ ra cần nghĩ kỹ.', '安易な判断を避ける'],
     ['簡易', 'かんい', 'Đơn giản, giản lược', 'Tả bản rút gọn để dùng hoặc thực hiện dễ hơn.', '簡易な手続き'],
   ]],
+  ['簡素・質素・簡略', 'Nhìn cách bài trí, mức chi tiêu hay lượng chi tiết được giữ lại.', [
+    ['簡素', 'かんそ', 'Đơn giản, ít trang trí hoặc thủ tục', 'Lễ cưới tổ chức gọn, vắng phần nghi thức cầu kỳ.', '式を簡素に行う'],
+    ['質素', 'しっそ', 'Đạm bạc, giản dị trong sinh hoạt', 'Nghĩ đến bữa cơm thường ngày với vài món đơn sơ.', '質素な食事をとる'],
+    ['簡略', 'かんりゃく', 'Giản lược', '略 gợi lược. Bỏ các bước để quy trình ngắn hơn.', '手続きを簡略化する'],
+  ]],
+  ['顕著・鮮明・明瞭', 'Mức khác biệt nổi bật, ký ức rõ nét, hay lời nói dễ nghe hiểu?', [
+    ['顕著', 'けんちょ', 'Rõ rệt, nổi bật', 'Nhìn đồ thị rồi thấy chênh lệch đủ lớn để nhận ra.', '地域差が顕著だ'],
+    ['鮮明', 'せんめい', 'Sắc nét, sống động', '鮮 gợi tươi rõ. Ký ức hiện lại như một bức ảnh nét.', '記憶が鮮明に残っている'],
+    ['明瞭', 'めいりょう', 'Rõ ràng, dễ nghe hoặc dễ hiểu', 'Từng tiếng nghe rõ và phân biệt được.', '明瞭な発音で話す'],
+  ]],
+  ['早急・性急', 'Việc cần xử lý gấp hay người quyết định quá nóng vội?', [
+    ['早急', 'そうきゅう', 'Gấp, khẩn trương', 'Nhìn việc đang cần làm sớm. Từ này cũng đọc さっきゅう.', '早急に対応する'],
+    ['性急', 'せいきゅう', 'Nóng vội, hấp tấp', '性 gợi tính hay thái độ. Vội chốt khi còn thiếu thông tin.', '性急に結論を出す'],
+  ]],
+  ['甚大・膨大・壮大・盛大', 'Cùng có 大. Hỏi độ lớn nằm ở thiệt hại, số lượng, tầm vóc hay buổi lễ.', [
+    ['甚大', 'じんだい', 'Rất lớn, nghiêm trọng', 'Thường gặp khi nói về quy mô thiệt hại hoặc ảnh hưởng.', '甚大な被害が出た'],
+    ['膨大', 'ぼうだい', 'Khổng lồ về lượng', '膨 gợi phình lên. Hình dung dữ liệu chất lên thành kho.', '膨大な量のデータ'],
+    ['壮大', 'そうだい', 'Hùng vĩ, có tầm vóc lớn', 'Nghĩ đến dãy núi hùng vĩ hoặc kế hoạch tầm vóc lớn.', '壮大な計画を立てる'],
+    ['盛大', 'せいだい', 'Long trọng, rầm rộ', 'Nhớ buổi lễ đông vui và được tổ chức quy mô lớn.', '式典を盛大に行う'],
+  ]],
+  ['柔軟・軟弱・脆弱', 'Đổi theo tình huống được, không đủ rắn, hay dễ hỏng khi chịu tác động?', [
+    ['柔軟', 'じゅうなん', 'Mềm dẻo, linh hoạt', 'Kế hoạch có thể điều chỉnh khi điều kiện thay đổi.', '状況に柔軟に対応する'],
+    ['軟弱', 'なんじゃく', 'Mềm yếu, thiếu vững', 'Nền đất mềm và yếu. Cũng có thể chê tính khí nhu nhược.', '地盤が軟弱だ'],
+    ['脆弱', 'ぜいじゃく', 'Mong manh, dễ bị tổn thương', '脆 gợi giòn dễ vỡ. Hệ thống dễ gặp sự cố khi có tác động.', '通信網の脆弱性を調べる'],
+  ]],
+  ['豪快・爽快', '豪 gợi sức mạnh và sự hào sảng. 爽 gợi cảm giác sảng khoái.', [
+    ['豪快', 'ごうかい', 'Mạnh mẽ, hào sảng', 'Cú đánh mạnh đầy dứt khoát hoặc tiếng cười vang.', '豪快に笑う'],
+    ['爽快', 'そうかい', 'Sảng khoái, khoan khoái', 'Cảm giác nhẹ nhõm, dễ chịu sau khi vận động.', '運動の後は気分が爽快だ'],
+  ]],
+  ['寛大・寛容', 'Dễ rộng lượng với một người hay chấp nhận sự khác biệt của nhiều người?', [
+    ['寛大', 'かんだい', 'Rộng lượng, khoan hồng', 'Đối xử rộng rãi với người mắc lỗi, chẳng hạn giảm mức phạt.', '寛大な処分を求める'],
+    ['寛容', 'かんよう', 'Bao dung, cởi mở với sự khác biệt', '容 gợi dung chứa. Chấp nhận ý kiến hay văn hóa khác mình.', '異なる価値観に寛容だ'],
+  ]],
+  ['巧妙・精巧・絶妙', 'Khéo ở cách làm, tinh xảo ở sản phẩm, hay vừa đúng ở mức độ và thời điểm?', [
+    ['巧妙', 'こうみょう', 'Khéo léo, tinh vi', 'Nhớ cách sắp đặt khéo, đôi khi dùng cho mánh khóe.', '巧妙な手口'],
+    ['精巧', 'せいこう', 'Tinh xảo', 'Tinh xảo đến từng chi tiết của vật được chế tạo.', '精巧な模型を作る'],
+    ['絶妙', 'ぜつみょう', 'Khéo đến mức tuyệt vời', 'Nhớ khoảnh khắc đúng lúc đến mức khó chọn tốt hơn.', '絶妙なタイミングで声をかける'],
+  ]],
+  ['鋭敏・鈍感', 'Hai mức độ nhạy. 鋭 gợi sắc, 鈍 gợi cùn.', [
+    ['鋭敏', 'えいびん', 'Rất nhạy bén', '敏 gợi nhạy. Cảm nhận được một khác biệt rất nhỏ.', '嗅覚が鋭敏だ'],
+    ['鈍感', 'どんかん', 'Kém nhạy, khó nhận ra', '感 gợi cảm nhận. Người khác đã khó chịu mà mình vẫn chưa nhận ra.', '人の気持ちに鈍感だ'],
+  ]],
+  ['精密・綿密・丹念', 'Độ chính xác, mức chuẩn bị kỹ, hay sự chăm chút khi làm?', [
+    ['精密', 'せいみつ', 'Chính xác, tinh vi', 'Độ sai lệch nhỏ của thiết bị hoặc phép đo.', '精密な測定を行う'],
+    ['綿密', 'めんみつ', 'Kỹ lưỡng, chi li', 'Vạch kế hoạch có tính đến từng chi tiết.', '綿密な計画を立てる'],
+    ['丹念', 'たんねん', 'Tỉ mỉ và chăm chút', 'Dành công sức làm kỹ từng bước hay kiểm từng dòng.', '資料を丹念に調べる'],
+  ]],
+  ['凶悪・凶暴', 'Nhìn mức độ tàn ác của hành vi hay tính hung dữ lúc tấn công.', [
+    ['凶悪', 'きょうあく', 'Hung ác, hiểm ác', '悪 gợi ác. Thường thấy trong cụm chỉ tội phạm nghiêm trọng.', '凶悪な犯罪'],
+    ['凶暴', 'きょうぼう', 'Hung dữ, hung bạo', '暴 gợi bạo. Nhớ một con vật có xu hướng lao vào tấn công.', '凶暴な動物'],
+  ]],
+  ['忠実・誠実', '忠 gợi trung thành. 誠 gợi thành thật và có trách nhiệm.', [
+    ['忠実', 'ちゅうじつ', 'Trung thành, bám sát', 'Khi chuyển thể, giữ sát nội dung của tác phẩm gốc.', '原作に忠実な映画'],
+    ['誠実', 'せいじつ', 'Chân thành, nghiêm túc', 'Đối xử ngay thẳng và có trách nhiệm với người khác.', '誠実に対応する'],
+  ]],
+  ['意図的・作為的・恣意的', 'Có chủ đích, bị sắp đặt để tạo ấn tượng, hay tùy ý người làm?', [
+    ['意図的', 'いとてき', 'Có chủ đích', 'Cố tình chọn làm việc đó, chẳng hạn trì hoãn việc công bố.', '公表を意図的に遅らせる'],
+    ['作為的', 'さくいてき', 'Có vẻ dàn dựng, sắp đặt', '作 gợi cố tạo ra. Câu chuyện nghe như đã được bày sẵn để dẫn người nghe.', '作為的な演出に見える'],
+    ['恣意的', 'しいてき', 'Tùy tiện, theo ý riêng', 'Đổi cách áp dụng quy tắc theo ý mình thay vì theo tiêu chuẩn chung.', '規則を恣意的に運用する'],
+  ]],
+  ['依然として・一向に', 'Một tình trạng vẫn kéo dài, hoặc mong đợi thay đổi mà hoàn toàn chưa thấy.', [
+    ['依然として', 'いぜんとして', 'Vẫn như trước', 'Vụ việc đã qua thời gian mà tình trạng cũ vẫn tiếp diễn.', '依然として品薄だ'],
+    ['一向に', 'いっこうに', 'Chẳng chút nào', 'Thường đi với phủ định, nhấn mạnh chưa có tiến triển.', '一向に改善しない'],
+  ]],
+  ['呆然と・愕然と', '呆 gợi ngẩn người. 愕 gợi cú sửng sốt trước tin bất ngờ.', [
+    ['呆然と', 'ぼうぜんと', 'Sững sờ, ngẩn người', 'Nhìn một chỗ, nhất thời chưa nói hay làm được gì.', '呆然と立ち尽くす'],
+    ['愕然と', 'がくぜんと', 'Sửng sốt, kinh ngạc mạnh', 'Nhận ra một sự thật bất ngờ làm mình bàng hoàng.', '結果を知って愕然とする'],
+  ]],
+  ['閑散と・騒然と', 'Cùng nhìn một địa điểm. Một cảnh vắng người, một cảnh náo động.', [
+    ['閑散と', 'かんさんと', 'Vắng ngắt, thưa thớt', '閑 gợi yên, 散 gợi tản. Sân ga thưa người.', '駅前は閑散としている'],
+    ['騒然と', 'そうぜんと', 'Náo động, ồn ào', '騒 gợi xôn xao. Cả hội trường rộ lên vì một lời thông báo.', '会場が騒然となる'],
+  ]],
+  ['即座に・即刻', 'Cùng là ngay. 座 gợi tại chỗ, 刻 gợi thời điểm không trì hoãn.', [
+    ['即座に', 'そくざに', 'Ngay lập tức tại chỗ', 'Vừa nghe câu hỏi đã đưa ra câu trả lời.', '質問に即座に答える'],
+    ['即刻', 'そっこく', 'Ngay tức khắc', 'Thường gặp khi yêu cầu làm ngay, chẳng hạn phải rời đi.', '即刻退去するよう求める'],
+  ]],
+  ['一律に・一様に', 'Áp cùng một chuẩn cho mọi trường hợp, hay nhiều thứ cùng có một trạng thái?', [
+    ['一律に', 'いちりつに', 'Đồng loạt theo một mức', '律 gợi quy định. Mọi người đều được tính cùng mức phí.', '料金を一律に引き上げる'],
+    ['一様に', 'いちように', 'Đều giống nhau', '様 gợi dáng vẻ. Nhiều người có cùng phản ứng.', '皆が一様に驚いた'],
+  ]],
+  ['一挙に・一気に', 'Làm nhiều việc trong một lượt, hoặc làm liền một mạch với đà mạnh.', [
+    ['一挙に', 'いっきょに', 'Một lượt, cùng lúc', 'Nhiều vấn đề được xử lý trong một lần.', '問題を一挙に解決する'],
+    ['一気に', 'いっきに', 'Một mạch, trong một hơi', '気 gợi hơi. Uống cạn luôn, rồi nhớ cách dùng cho thay đổi rất nhanh.', '水を一気に飲み干す'],
+  ]],
+  ['人柄・間柄', 'Đều có 柄（がら）. Xem câu tả tính cách một người hay mối quan hệ giữa hai người.', [
+    ['人柄', 'ひとがら', 'Tính cách, phẩm chất của một người', '人 gợi con người. Thái độ thường ngày bộc lộ con người ấy.', '温かい人柄にひかれる'],
+    ['間柄', 'あいだがら', 'Mối quan hệ giữa người với người', '間 gợi khoảng giữa. Hai người thân thiết hoặc ở quan hệ như thầy trò.', '気軽に話せる間柄だ'],
+  ]],
+  ['手際・腕前', 'Cách xử lý một việc có gọn không, hay người làm có tay nghề đến mức nào?', [
+    ['手際', 'てぎわ', 'Cách xử lý, sự thạo việc', 'Nhìn từng bước thực hiện. Làm gọn, nhanh và đúng thứ tự.', '手際よく片付ける'],
+    ['腕前', 'うでまえ', 'Tay nghề, trình độ thực hành', '腕 gợi tay nghề, chẳng hạn khả năng nấu ăn.', '料理の腕前を披露する'],
+  ]],
+  ['懸命に・賢明', 'Cùng có âm けんめい. Cố hết sức hay lựa chọn khôn ngoan?', [
+    ['懸命に', 'けんめいに', 'Một cách hết sức, hết mình', '命 gợi dốc cả sức lực. Cố tập mỗi ngày.', '懸命に練習する'],
+    ['賢明', 'けんめい', 'Khôn ngoan, sáng suốt', '賢 gợi khôn. Chọn hoãn khi điều kiện chưa an toàn.', '延期するのが賢明だ'],
+  ]],
 
 ]

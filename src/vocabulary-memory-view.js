@@ -319,6 +319,9 @@ const semanticPictures = {
   chain: '<rect class="memory-viewfinder" x="18" y="23" width="39" height="21" rx="10"/><rect class="memory-hill" x="61" y="23" width="39" height="21" rx="10"/><rect class="memory-viewfinder" x="104" y="23" width="39" height="21" rx="10"/><path class="memory-lead" d="M47 33h23m20 0h23"/>',
   density: '<rect class="memory-viewfinder" x="17" y="11" width="48" height="45" rx="6"/><rect class="memory-viewfinder" x="95" y="11" width="48" height="45" rx="6"/><path d="M27 21h.1m10 0h.1m10 0h.1m9 0h.1M27 33h.1m10 0h.1m10 0h.1m9 0h.1M27 45h.1m10 0h.1m10 0h.1m9 0h.1m50-19h.1m18 17h.1" fill="none" stroke="var(--green-dark)" stroke-linecap="round" stroke-width="4"/>',
   indirect: '<circle class="memory-viewfinder" cx="25" cy="45" r="7"/><circle class="memory-viewfinder" cx="135" cy="45" r="7"/><path class="memory-alternative" d="M32 45h96"/><path class="memory-lead" d="M32 43q47-62 95-5m-8-1 8 1-3-8"/>',
+  repetition: '<path class="memory-alternative" d="M12 47h136"/><path class="memory-lead" d="M15 45h12V26h10v19h24V26h10v19h24V26h10v19h24V26h10v19h7"/>',
+  fragments: '<rect x="7" y="16" width="35" height="30" rx="3" class="memory-viewfinder"/><rect x="64" y="26" width="30" height="29" rx="3" class="memory-viewfinder"/><rect x="116" y="13" width="35" height="30" rx="3" class="memory-viewfinder"/><path class="memory-alternative" d="M13 25h23m-23 10h23m34 2h17m-17 9h17m35-24h23m-23 11h23"/>',
+  tether: '<path class="memory-hill" d="M123 9h25v49h-25z"/><path class="memory-lead" d="M52 39q38 22 72-12m-69 8-13 5-8 14m20-13 2 12"/><circle cx="48" cy="27" r="6" class="memory-viewfinder"/><circle cx="124" cy="27" r="4" fill="var(--green-dark)"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {
@@ -335,8 +338,8 @@ function marked([before, match, after]) {
 }
 
 function readingLinks(links) {
-  return `<ul class="memory-reading-links">${links.map(({ word, kana, meaning, change }) => `
-    <li><strong lang="ja">${marked(word)}（${marked(kana)}）</strong><small lang="vi">${escape(meaning)}</small>
+  return `<ul class="memory-reading-links">${links.map(({ word, kana, meaning, change, changedReading }) => `
+    <li><strong lang="ja">${marked(word)}（${changedReading ? escape(kana.join('')) : marked(kana)}）</strong><small lang="vi">${escape(meaning)}</small>
       ${change ? `<small lang="vi">${escape(change)}</small>` : ''}</li>`).join('')}</ul>`
 }
 
@@ -363,27 +366,27 @@ function associationSequence(sequence) {
     `<li>${index ? '<span class="memory-arrow" aria-hidden="true">→</span>' : ''}<div><strong lang="${escape(language)}">${escape(value)}</strong>${caption ? `<small lang="vi">${escape(caption)}</small>` : ''}</div></li>`).join('')}</ol>`
 }
 
-export function vocabularyMemorySection(memory, word, hanViet = []) {
+export function vocabularyMemorySection(memory, word, hanViet = [], { compact = false } = {}) {
   const { reading, meaning, methods, parts, sequence, diagram, visual, cue, note, example, links, senses, collocation } = memory
   const soundMethod = methods.some(method => method === 'sound' || method === 'multilingual')
   const visualMarkup = visual ? semanticVisual(visual) : diagrams[diagram]?.() ?? ''
   const shape = parts || visual?.kind === 'shape'
     ? `<div><h4>${ui.memoryKanji}</h4>${parts ? kanjiParts(parts, hanViet) : ''}${visual?.kind === 'shape' ? visualMarkup : ''}</div>` : ''
-  const readingMethod = links?.length ? ui.memoryMethod.sharedReading :
+  const readingMethod = links?.length ? (links.every(link => link.changedReading) ? '音の変化' : ui.memoryMethod.sharedReading) :
     methods.includes('multilingual') ? ui.memoryMethod.multilingual : ui.memoryMethod.sound
   const pronunciation = links?.length || (soundMethod && sequence)
     ? `<div><h4>${ui.memoryPronunciation}</h4><p class="memory-method-note">${readingMethod}</p>${links?.length ? readingLinks(links) : associationSequence(sequence)}</div>` : ''
   const title = `<strong>${escape(word)}</strong> <span class="memory-reading">${reading.map(segment => `<span>${escape(segment)}</span>`).join('')}</span>`
   return `<section class="vocabulary-memory" aria-label="${ui.grammarMemory}">
-    <h3>${ui.grammarMemory}</h3><p class="memory-word" lang="ja">${title}</p>
-    ${meaning ? `<p class="memory-meaning" lang="vi">${escape(meaning)}</p>` : ''}
+    ${compact ? '' : `<h3>${ui.grammarMemory}</h3><p class="memory-word" lang="ja">${title}</p>`}
     ${shape || pronunciation ? `<div class="memory-adaptive-grid">${shape}${pronunciation}</div>` : ''}
     ${senses?.length ? meaningCards(senses) : ''}
     ${sequence && (!soundMethod || links?.length) ? associationSequence(sequence) : ''}
     ${visual?.kind !== 'shape' ? visualMarkup : ''}
     ${cue ? `<p class="memory-cue" lang="vi">${escape(cue)}</p>` : ''}
+    ${meaning ? `<p class="memory-meaning" lang="vi">${escape(meaning)}</p>` : ''}
     ${note ? `<p class="memory-note" lang="vi">${escape(note)}</p>` : ''}
-    ${collocation ? `<p class="memory-collocation"><strong>${ui.memoryCollocation}</strong> <span lang="ja">${escape(collocation[0])}（${escape(collocation[1])}）</span> <small lang="vi">${escape(collocation[2])}</small></p>` : ''}
-    ${example ? `<div class="memory-example"><strong>${ui.memoryExample}</strong><div class="example"><strong lang="ja">${escape(example[0])}</strong><span lang="vi">${escape(example[1])}</span></div></div>` : ''}
+    ${!compact && collocation ? `<p class="memory-collocation"><strong>${ui.memoryCollocation}</strong> <span lang="ja">${escape(collocation[0])}（${escape(collocation[1])}）</span> <small lang="vi">${escape(collocation[2])}</small></p>` : ''}
+    ${!compact && example ? `<div class="memory-example"><strong>${ui.memoryExample}</strong><div class="example"><strong lang="ja">${escape(example[0])}</strong><span lang="vi">${escape(example[1])}</span></div></div>` : ''}
   </section>`
 }

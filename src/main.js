@@ -9,6 +9,8 @@ import '@fontsource-variable/noto-sans-jp/wght.css'
 import './style.css'
 import './vocabulary-memory.css'
 import './vocabulary-comparison.css'
+import './vocabulary-detail.css'
+import { attachVocabularyDetail } from './vocabulary-detail-view.js'
 import './kitsune.css'
 import './journey.css'
 import './pet.css'
@@ -170,6 +172,7 @@ function showDialog(html) {
   }, { once: true })
   dialog.showModal()
   pet.updatePause()
+  return dialog
 }
 
 function confirmRestore() {
@@ -188,8 +191,15 @@ function confirmRestore() {
 }
 
 function itemDialog(ctx, id) {
-  const item = ctx.byId.get(id)
-  if (item) showDialog(views.detail(ctx, ctx.byId.get(item.replacedBy) ?? item))
+  const selected = ctx.byId.get(id)
+  if (!selected) return
+  const item = ctx.byId.get(selected.replacedBy) ?? selected
+  const dialog = showDialog(views.detail(ctx, item))
+  if (item.kind === 'vocabulary') {
+    attachVocabularyDetail(dialog, item, ctx.items, (task, correct) => void handle(() =>
+      save(next => practice(next, [item.id], 'vocabulary-detail', { correct, dimension: task.dimension, task: task.key },
+        task.options?.length ? 'multiple-choice' : 'typed'))))
+  }
 }
 
 function showCompanion(tab = 'companion') {
