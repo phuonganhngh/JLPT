@@ -1141,5 +1141,113 @@ export const reviewedN1Comparisons = [
     ['所在', 'しょざい', 'Nơi chốn, chỗ tồn tại', 'Xác định một vật hoặc người đang ở đâu.', '資料の所在を確認する'],
     ['所存', 'しょぞん', 'Ý định, suy nghĩ của mình', 'Cách khiêm nhường và trang trọng để nói mình định làm gì.', '改善に努める所存です'],
   ]],
+  ['書簡・書評・投書', 'Thư từ giữa người với người, bài đánh giá sách, hay ý kiến gửi đến tòa soạn?', [
+    ['書簡', 'しょかん', 'Thư từ', 'Thư gửi qua lại, thường gặp khi nói về thư từ trang trọng hoặc trong tài liệu.', '作家の書簡を読む'],
+    ['書評', 'しょひょう', 'Bài điểm sách, bài phê bình sách', '評 gợi đánh giá. Có người nhận xét một cuốn sách đã đọc.', '新刊の書評を書く'],
+    ['投書', 'とうしょ', 'Thư góp ý gửi tòa soạn hoặc cơ quan', '投 gợi gửi vào nơi tiếp nhận. Một độc giả gửi ý kiến để được xem xét.', '新聞社に投書する'],
+  ]],
+  ['書式・清書', 'Dùng mẫu có sẵn hay chép bản nháp thành bản sạch?', [
+    ['書式', 'しょしき', 'Mẫu, định dạng văn bản', '式 gợi khuôn thức. Điền theo bố cục được chỉ định.', '所定の書式に記入する'],
+    ['清書', 'せいしょ', 'Chép lại thành bản sạch', '清 gợi sạch. Chép lại bản nháp sau khi đã sửa.', '下書きを清書する'],
+  ]],
+  ['序文・序論', 'Lời nói đầu cho một tác phẩm hay phần dẫn nhập trước lập luận chính?', [
+    ['序文', 'じょぶん', 'Lời tựa, lời nói đầu', 'Phần đầu giới thiệu lý do viết hoặc hoàn cảnh ra đời của sách.', '著者が序文を書く'],
+    ['序論', 'じょろん', 'Phần mở đầu của bài luận', '論 gợi lập luận. Nêu vấn đề trước khi vào phần phân tích chính.', '序論で研究の目的を示す'],
+  ]],
+  ['序列・順序', 'Thứ bậc cao thấp hay trình tự trước sau?', [
+    ['序列', 'じょれつ', 'Thứ bậc, trật tự xếp hạng', 'Xếp người hoặc tổ chức theo vị thế.', '組織内の序列'],
+    ['順序', 'じゅんじょ', 'Thứ tự, trình tự', '順 gợi thứ tự thao tác. Làm bước một rồi bước hai.', '正しい順序で進める'],
+  ]],
+  ['図案・図面・構図', 'Mẫu thiết kế, bản vẽ kỹ thuật, hay cách sắp các yếu tố trong khung hình?', [
+    ['図案', 'ずあん', 'Mẫu thiết kế, mẫu hình', '案 gợi phương án để chọn, ví dụ mẫu họa tiết trên vải.', 'ポスターの図案を考える'],
+    ['図面', 'ずめん', 'Bản vẽ kỹ thuật', 'Bản vẽ dùng để thi công hoặc chế tạo, có vị trí và kích thước cụ thể.', '建物の図面を確認する'],
+    ['構図', 'こうず', 'Bố cục hình ảnh', 'Xem chủ thể và các phần khác được đặt ở đâu trong khung.', '写真の構図を決める'],
+  ]],
+  ['図解・図式', 'Dùng hình để giải thích, hay chỉ một sơ đồ biểu diễn quan hệ?', [
+    ['図解', 'ずかい', 'Giải thích bằng hình', '解 gợi làm cho hiểu. Có hình để thấy cách một thứ hoạt động.', '仕組みを図解する'],
+    ['図式', 'ずしき', 'Sơ đồ, mô hình quan hệ', '式 gợi dạng biểu diễn. Tóm quan hệ giữa các yếu tố thành sơ đồ.', '関係を図式で示す'],
+  ]],
+  ['世間・世相', 'Người đời và cách họ nhìn mình, hay diện mạo xã hội vào một thời?', [
+    ['世間', 'せけん', 'Người đời, xã hội xung quanh', 'Nhớ phản ứng của những người xung quanh.', '世間の目を気にする'],
+    ['世相', 'せそう', 'Tình hình, diện mạo xã hội', '相 gợi dáng vẻ. Một truyện phản ánh trào lưu và hoàn cảnh thời đó.', '当時の世相を映す'],
+  ]],
+  ['世代・後世・前世', 'Một thế hệ trong xã hội, các thời sau mình, hay đời trước của một người?', [
+    ['世代', 'せだい', 'Thế hệ', 'Nhóm người thuộc cùng một lớp tuổi hoặc thời kỳ.', '世代によって考え方が違う'],
+    ['後世', 'こうせい', 'Hậu thế, đời sau', '後 nói các thế hệ tương lai sẽ tiếp nhận điều hiện nay để lại.', '記録を後世に残す'],
+    ['前世', 'ぜんせ', 'Kiếp trước', 'Nói đến đời trước theo quan niệm luân hồi.', '前世の記憶'],
+  ]],
+  ['地上・地中・地階', 'Lấy mặt đất làm mốc. Trên mặt đất, trong đất, hay tầng nằm dưới đất của tòa nhà?', [
+    ['地上', 'ちじょう', 'Trên mặt đất', '上 gợi phía trên. Từ hầm đi lên mặt đất.', '地下から地上に出る'],
+    ['地中', 'ちちゅう', 'Trong lòng đất', '中 gợi bên trong. Rễ cây đi sâu trong đất.', '根が地中に伸びる'],
+    ['地階', 'ちかい', 'Tầng hầm', '階 là tầng nhà. Một tầng nằm dưới mặt đất.', '地階に売り場がある'],
+  ]],
+  ['比重・比率', '比率 là tỷ lệ nói chung. 比重 có nghĩa vật lý, và nghĩa bóng là mức chiếm phần quan trọng trong tổng.', [
+    ['比重', 'ひじゅう', 'Tỷ trọng, mức chiếm phần', '重 gợi trọng lượng. Trong câu về kinh doanh, xem mảng nào chiếm phần lớn.', '海外事業の比重が高まる'],
+    ['比率', 'ひりつ', 'Tỷ lệ giữa các lượng', '率 gợi tỷ lệ. Tính nhóm này chiếm bao nhiêu phần trăm.', '参加者の男女の比率を調べる'],
+  ]],
+  ['正比例・反比例', 'Khi một lượng gấp đôi, lượng kia gấp đôi hay giảm còn một nửa?', [
+    ['正比例', 'せいひれい', 'Tỷ lệ thuận', 'Giữ đơn giá không đổi. Mua gấp đôi thì trả gấp đôi.', '代金は個数に正比例する', ['flow', 'x gấp đôi', 'y gấp đôi']],
+    ['反比例', 'はんぴれい', 'Tỷ lệ nghịch', 'Cùng quãng đường. Tốc độ gấp đôi thì thời gian đi còn một nửa.', '時間は速度に反比例する', ['flow', 'x gấp đôi', 'y còn một nửa']],
+  ]],
+  ['余談・予断', 'Cùng đọc よだん. 余 nói chuyện ngoài đề. 予 gợi phán đoán trước.', [
+    ['余談', 'よだん', 'Chuyện bên lề', 'Đang kể chuyện chính thì rẽ sang một chi tiết ngoài đề.', '余談だが、以前にも同じことがあった'],
+    ['予断', 'よだん', 'Phán đoán trước', 'Tình hình còn thay đổi nên chưa thể kết luận.', '予断を許さない状況だ'],
+  ]],
+  ['予感・予想・予告', 'Linh cảm, dự đoán, hay thông báo trước cho người khác?', [
+    ['予感', 'よかん', 'Linh cảm, dự cảm', '感 gợi cảm giác rằng một chuyện sắp xảy ra.', '嫌な予感がする'],
+    ['予想', 'よそう', 'Dự đoán', 'Dựa vào dữ kiện hoặc suy luận để hình dung kết quả.', '結果を予想する'],
+    ['予告', 'よこく', 'Thông báo trước', '告 gợi báo cho người khác biết việc sắp làm.', '公開日を予告する'],
+  ]],
+  ['路上・路面・路線', 'Đang ở trên đường, nói về bề mặt đường, hay chỉ tuyến đi từ nơi này đến nơi khác?', [
+    ['路上', 'ろじょう', 'Trên đường', '上 gợi vị trí diễn ra hành động.', '路上で演奏する'],
+    ['路面', 'ろめん', 'Mặt đường', '面 gợi bề mặt tiếp xúc với bánh xe.', '路面が凍結する'],
+    ['路線', 'ろせん', 'Tuyến đường, tuyến giao thông', '線 gợi đường nối các trạm trên bản đồ.', 'バスの路線を調べる'],
+  ]],
+  ['和式・和風・和食', 'Kiểu cấu tạo của Nhật, phong cách Nhật, hay món ăn Nhật?', [
+    ['和式', 'わしき', 'Kiểu Nhật', '式 gợi kiểu cấu tạo hay hình thức cụ thể.', '和式の便器'],
+    ['和風', 'わふう', 'Phong cách Nhật', '風 gợi sắc thái, ví dụ cách bài trí hoặc hương vị.', '和風の庭園'],
+    ['和食', 'わしょく', 'Ẩm thực Nhật', '食 nói tới món ăn hoặc bữa ăn.', '和食を作る'],
+  ]],
+  ['座礁・難破', 'Tàu mắc vào nơi cạn hay tàu gặp nạn đến mức hư hỏng nặng hoặc đắm?', [
+    ['座礁', 'ざしょう', 'Mắc cạn', '礁 gợi bãi đá. Tàu vướng vào bãi đá hoặc bãi cạn và không đi tiếp được.', '船が浅瀬に座礁する'],
+    ['難破', 'なんぱ', 'Tàu gặp nạn, bị hỏng nặng hoặc đắm', '破 gợi hư hỏng. Bão có thể làm tàu bị phá hỏng nghiêm trọng.', '嵐で船が難破する'],
+  ]],
+  ['紙上・紙面', 'Ở trên trang giấy hoặc qua báo chí, hay chính bề mặt và bố cục của trang?', [
+    ['紙上', 'しじょう', 'Trên giấy, trên báo', '上 gợi nơi cuộc tranh luận hoặc bài viết xuất hiện.', '紙上で議論する'],
+    ['紙面', 'しめん', 'Mặt trang, trang báo', '面 gợi phần không gian có thể dành để in bài.', '紙面を割いて特集する'],
+  ]],
+  ['作用・作動', 'Một thứ gây tác dụng lên thứ khác, hay bộ phận máy bắt đầu chạy?', [
+    ['作用', 'さよう', 'Tác dụng, ảnh hưởng', 'Hỏi một chất hoặc yếu tố gây ra thay đổi gì.', '薬が体に作用する'],
+    ['作動', 'さどう', 'Hoạt động, vận hành', '動 gợi chuyển động. Thiết bị được kích hoạt và bắt đầu chạy.', '警報装置が作動する'],
+  ]],
+  ['査察する・査定する', 'Kiểm tra thực tế tại chỗ hay đánh giá để ra mức tiền hoặc giá trị?', [
+    ['査察する', 'ささつする', 'Thị sát, thanh tra', '察 gợi quan sát. Đến nơi để kiểm tra tình hình thực tế.', '現地を査察する'],
+    ['査定する', 'さていする', 'Thẩm định, định giá', '定 gợi xác định. Đánh giá để chốt mức giá hay mức chi trả.', '車の価格を査定する'],
+  ]],
+  ['腐敗・腐食する', 'Đồ hữu cơ thối rữa hay bề mặt vật liệu bị ăn mòn?', [
+    ['腐敗', 'ふはい', 'Thối rữa, mục nát', 'Thực phẩm bị hư. Nghĩa bóng cũng dùng cho tham nhũng.', '食品が腐敗する'],
+    ['腐食する', 'ふしょくする', 'Ăn mòn', 'Bề mặt kim loại dần bị hư do môi trường hoặc phản ứng hóa học.', '金属が腐食する'],
+  ]],
+  ['露出する・露呈', 'Thứ vốn bị che trở nên nhìn thấy, hay vấn đề vốn giấu kín bị lộ?', [
+    ['露出する', 'ろしゅつする', 'Lộ ra, phơi ra ngoài', '出 gợi ra ngoài. Một phần da hoặc vật bị che nay nhìn thấy được.', '岩肌が露出する'],
+    ['露呈', 'ろてい', 'Bộc lộ, làm lộ', '呈 gợi hiện ra trước mắt. Yếu kém trước đó không rõ nay bị lộ.', '計画の欠点が露呈する'],
+  ]],
+  ['運休・運行', 'Tàu xe tạm ngừng chạy hay vẫn chạy theo tuyến và lịch?', [
+    ['運休', 'うんきゅう', 'Tạm ngừng chạy', '休 gợi nghỉ. Chuyến hoặc dịch vụ bị ngừng.', '大雪で電車が運休する'],
+    ['運行', 'うんこう', 'Vận hành, chạy theo chuyến', '行 gợi đi. Tàu xe chạy theo tuyến hoặc giờ đã định.', 'バスは通常どおり運行する'],
+  ]],
+  ['円形・楕円', 'Hình tròn hay hình kéo dài theo một trục?', [
+    ['円形', 'えんけい', 'Hình tròn', 'Khoảng cách từ tâm đến đường tròn đều nhau.', '円形のテーブル'],
+    ['楕円', 'だえん', 'Hình elip', 'Nhớ hình có một trục dài hơn trục kia, như đường chạy bầu dục.', '楕円を描く'],
+  ]],
+  ['完売・完敗', 'かんばい bán sạch hàng. かんぱい thua hoàn toàn. Nghe kỹ ば và ぱ.', [
+    ['完売', 'かんばい', 'Bán hết', '売 gợi bán. Hết vé để bán.', 'チケットが完売した'],
+    ['完敗', 'かんぱい', 'Thua hoàn toàn', '敗 gợi thất bại. Đối thủ thắng áp đảo.', '決勝で完敗した'],
+  ]],
+  ['完備・完了・未完', 'Trang bị đầy đủ, hoàn tất một công việc, hay tác phẩm còn dang dở?', [
+    ['完備', 'かんび', 'Trang bị đầy đủ', '備 gợi chuẩn bị. Phòng đã có đủ thiết bị cần thiết.', '冷暖房を完備する'],
+    ['完了', 'かんりょう', 'Hoàn tất, xong', 'Công việc đã đi đến bước cuối.', '手続きが完了する'],
+    ['未完', 'みかん', 'Chưa hoàn thành, còn dang dở', '未 gợi chưa. Tác phẩm vẫn còn thiếu phần kết.', '未完の小説'],
+  ]],
 
 ]

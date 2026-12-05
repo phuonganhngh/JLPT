@@ -373,6 +373,10 @@ const semanticPictures = {
   excess: '<path class="memory-alternative" d="M15 34h130"/><rect class="memory-hill" x="54" y="34" width="51" height="24" rx="3"/><path class="memory-barrier" d="M54 28V15h51v13m11-11v17"/>',
   'dashed-line': '<path class="memory-alternative" d="M12 34h136"/>',
   'lower-limit': '<path class="memory-alternative" d="M12 37h40"/><path class="memory-lead" d="M53 37h95m-7-6 7 6-7 6"/><path class="memory-barrier" d="M52 25v23"/>',
+  foundation: '<rect class="memory-viewfinder" x="51" y="11" width="58" height="20" rx="3"/><rect class="memory-viewfinder" x="39" y="32" width="82" height="16" rx="3"/><rect class="memory-hill" x="25" y="49" width="110" height="13" rx="3"/>',
+  blemish: '<rect class="memory-viewfinder" x="38" y="8" width="84" height="55" rx="5"/><path class="memory-alternative" d="M49 21h62m-62 12h62m-62 16h62"/><path class="memory-barrier" d="M94 41q-7-7 1-12 4-8 9-2 8 1 7 7-1 8-8 7-4 5-9 0Z"/>',
+  'elevated-route': '<path class="memory-lead" d="M11 20h138M18 28h124m-111 0v27m46-27v27m47-27v27"/><path class="memory-alternative" d="M9 56h142"/><rect class="memory-hill" x="41" y="8" width="52" height="12" rx="3"/>',
+  'canal-link': '<path class="memory-water" d="M5 19q15-8 31 0t30 0m28 0q14-8 30 0t30 0M5 49q15 8 31 0t30 0m28 0q14 8 30 0t30 0"/><path class="memory-lead" d="M22 34h114m-8-6 8 6-8 6"/><path class="memory-alternative" d="M58 24h44m-44 20h44"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {
