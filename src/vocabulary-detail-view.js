@@ -137,9 +137,12 @@ function vocabularyMap(item, entries) {
 }
 
 function relatedTable(entries) {
-  return `<table class="vocab-table vocab-related-table"><thead><tr><th scope="col">語彙・読み方</th><th scope="col">${ui.vietnamese}</th></tr></thead>
-    <tbody>${entries.map(entry => `<tr><th scope="row">${openWord(entry)}
-      ${entry.kana ? `<small lang="ja">${escape(entry.kana)}</small>` : ''}${han(entry) || ''}</th><td lang="vi">${escape(entry.vi)}</td></tr>`).join('')}</tbody></table>`
+  return `<table class="vocab-table vocab-related-table" aria-label="関連語彙">
+    <tbody>${entries.map(entry => {
+      const readingHan = vocabularyHanViet(entry).map(({ reading }) => reading || '').filter(Boolean).join(' ').toLocaleUpperCase('vi')
+      return `<tr><td lang="vi">${readingHan ? `<strong>${escape(readingHan)}</strong>${entry.vi ? ' – ' : ''}` : ''}${escape(entry.vi)}</td><th scope="row">${openWord(entry)}
+      ${entry.kana ? `<small lang="ja">${escape(entry.kana)}</small>` : ''}</th></tr>`
+    }).join('')}</tbody></table>`
 }
 
 function relatedPanel(item, items, comparison) {
