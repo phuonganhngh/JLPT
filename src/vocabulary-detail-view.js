@@ -95,16 +95,16 @@ function examplesPanel(item, { original, additions }) {
 
 function usagePanel(item, memory, wordUsage, supplement) {
   const rows = [
-    ...(wordUsage?.collocations ?? []).map(phrase => [phrase, '']),
-    ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2]]] : []),
     ...(supplement?.usage ?? []),
+    ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2]]] : []),
+    ...(wordUsage?.collocations ?? []).map(phrase => [phrase, '']),
   ]
-  const entries = unique(rows, ([phrase]) => phrase)
-  return `${item.suruForm ? `<p class="vocab-usage-note" lang="ja">${ui.verbForm} <strong>${escape(item.suruForm)}（${escape(item.suruKana)}）</strong></p>` : ''}
-    ${item.note ? `<p class="vocab-usage-note" lang="vi">${escape(item.note)}</p>` : ''}
-    ${entries.length ? `${supplementLabel}<table class="vocab-table"><thead><tr><th scope="col">表現・文型</th><th scope="col">${ui.vietnamese}</th></tr></thead>
-      <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning) || missing}</td></tr>`).join('')}</tbody></table>`
-      : !item.suruForm && !item.note ? unavailable : ''}`
+  const entries = unique(rows, ([phrase]) => phrase).filter(([phrase, meaning]) =>
+    phrase && meaning && !/^(?:N|名詞|[〜～])\s*を/u.test(phrase))
+  return `${entries.length ? `<table class="vocab-table" aria-label="使い方">
+      <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning)}</td></tr>`).join('')}</tbody></table>`
+      : unavailable}
+    ${item.note ? `<p class="vocab-usage-note" lang="vi">${escape(item.note)}</p>` : ''}`
 }
 
 function meaningPanel(item, memory, spelling) {
