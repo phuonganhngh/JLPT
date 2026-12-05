@@ -360,6 +360,11 @@ const semanticPictures = {
   fluctuation: '<path class="memory-alternative" d="M12 54h137M12 12v42"/><path class="memory-lead" d="m14 46 23-28 22 36 24-40 18 30 19-26 28 25"/>',
   'paper-thin': '<path class="memory-viewfinder" d="M9 15h65v39H9zm77 0h65v39H86z"/><path class="memory-barrier" d="M80 6v56"/>',
   imbalance: '<path class="memory-viewfinder" d="m80 34 17 24H63z"/><path class="memory-lead" d="m20 48 120-28"/><circle class="memory-hill" cx="31" cy="34" r="8"/><circle class="memory-hill" cx="51" cy="29" r="8"/><circle class="memory-viewfinder" cx="130" cy="12" r="7"/>',
+  support: '<path class="memory-alternative" d="M19 59h123"/><path class="memory-lead" d="M79 59V18q-16-10-29-3 8 14 29 15 17-20 34-17-5 15-34 19"/><path class="memory-barrier" d="M101 60 83 32"/><path class="memory-water" d="M77 35h14"/>',
+  shelter: '<circle class="memory-hill" cx="68" cy="19" r="8"/><path class="memory-lead" d="M68 28v17l-10 12m10-12 10 12m-22-20h24"/><circle class="memory-viewfinder" cx="108" cy="24" r="6"/><path class="memory-alternative" d="M108 31v23"/><path class="memory-barrier" d="M39 21v35"/><path class="memory-water" d="M15 37h17m-5-4 5 4-5 4"/>',
+  'through-line': '<path class="memory-alternative" d="M45 15v39m34-39v39m34-39v39"/><path class="memory-lead" d="M13 35h134m-7-6 7 6-7 6"/>',
+  bounce: '<path class="memory-alternative" d="M12 55h135"/><path class="memory-lead" d="M20 12q25-2 54 38 30-39 63-34m-7-6 7 6-7 5"/><circle class="memory-hill" cx="74" cy="46" r="6"/>',
+  obstruction: '<path class="memory-lead" d="M18 34h77m-8-7 8 7-8 7"/><path class="memory-barrier" d="M105 11v46"/><path class="memory-alternative" d="M114 34h32"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {

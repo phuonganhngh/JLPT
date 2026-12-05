@@ -861,5 +861,91 @@ export const reviewedN1Comparisons = [
     ['提げる', 'さげる', 'Xách, cầm để rủ xuống', 'Túi treo xuống từ bàn tay.', '手に袋を提げる'],
     ['捧げる', 'ささげる', 'Dâng, hiến, dành trọn', 'Dâng hoa cho ai, hoặc dành cả đời cho một việc.', '故人に花を捧げる'],
   ]],
+  ['締める・絞める', 'Cùng đọc しめる. 締 gợi làm chặt một vật. 絞 gợi ép siết, thường gặp với 首.', [
+    ['締める', 'しめる', 'Buộc, vặn hoặc thắt chặt', 'Làm cho dây hoặc thắt lưng ôm chặt hơn.', 'ベルトを締める'],
+    ['絞める', 'しめる', 'Siết, bóp chặt', 'Nhớ cụm 首を絞める để phân biệt chữ 絞.', '首を絞める'],
+  ]],
+  ['極める・究める', 'Cùng đọc きわめる và có chỗ chồng nghĩa. 極 gợi đỉnh giới hạn, 究 gợi nghiên cứu đến tận cùng.', [
+    ['極める', 'きわめる', 'Đạt mức cao nhất, tới cực điểm', '極 gợi tới đỉnh. Cũng dùng cho trạng thái đạt mức cực độ.', 'ぜいたくを極める'],
+    ['究める', 'きわめる', 'Nghiên cứu tới tận cùng, tìm đến cốt lõi', '究 gợi đào sâu một vấn đề để hiểu rõ.', '真理を究める'],
+  ]],
+  ['傷める・炒める', 'Cùng đọc いためる. 傷 gợi bị tổn thương. 炒 có 火 gợi xào trên lửa.', [
+    ['傷める', 'いためる', 'Làm tổn thương, làm hư hại', 'Vận động quá sức khiến một bộ phận bị đau hoặc hư tổn.', '練習で膝を傷める'],
+    ['炒める', 'いためる', 'Xào', 'Thức ăn được đảo trên chảo nóng.', '野菜を炒める'],
+  ]],
+  ['絶える・耐える', 'Cùng đọc たえる. Một dòng bị đứt hay người chịu đựng được áp lực?', [
+    ['絶える', 'たえる', 'Đứt, ngừng, tuyệt', 'Vật vốn tiếp tục nay không còn nữa.', '連絡が絶える', ['flow', 'Có liên lạc', 'Mất liên lạc']],
+    ['耐える', 'たえる', 'Chịu đựng, chống chịu', 'Sự lạnh vẫn kéo dài và người vẫn chịu được.', '寒さに耐える', ['flow', 'Trời rét', 'Vẫn chịu được']],
+  ]],
+  ['応える・堪える', 'Cùng có cách đọc こたえる. Đáp lại kỳ vọng, hay cảm thấy một điều tác động rất mạnh lên mình?', [
+    ['応える', 'こたえる', 'Đáp lại, đáp ứng', 'Làm điều phù hợp với lời đề nghị hoặc kỳ vọng.', '期待に応える'],
+    ['堪える', 'こたえる', 'Tác động mạnh, khiến thấy khó chịu đựng', '寒さが身にこたえる nói cái rét thấm vào người. Nghĩa này thường viết bằng kana.', '寒さが身にこたえる'],
+  ]],
+  ['群れる・蒸れる', 'Cùng đọc むれる. 群 gợi đàn đông. 蒸 gợi hơi ẩm và nóng bị giữ lại.', [
+    ['群れる', 'むれる', 'Tụ thành bầy, tụ lại', 'Nhiều con vật hoặc người tập trung thành nhóm.', '鳥が群れる'],
+    ['蒸れる', 'むれる', 'Nóng ẩm, bí hơi', 'Bên trong giày ẩm và bí khi mang lâu.', '靴の中が蒸れる'],
+  ]],
+  ['裂く・割く', 'Cùng đọc さく. 裂 gợi xé một vật. 割 gợi trích một phần cho việc khác.', [
+    ['裂く', 'さく', 'Xé, tách ra', 'Tách mảnh vải thành hai theo đường rách.', '布を二つに裂く'],
+    ['割く', 'さく', 'Dành ra, trích ra', 'Lấy một phần quỹ thời gian của mình để làm việc khác.', '相談のために時間を割く'],
+  ]],
+  ['侵す・冒す', 'Cùng đọc おかす. 侵 gợi lấn qua ranh giới. 冒 gợi dám đối mặt với rủi ro.', [
+    ['侵す', 'おかす', 'Xâm phạm', 'Lấn vào quyền hoặc phạm vi của người khác.', '他人の権利を侵す'],
+    ['冒す', 'おかす', 'Liều, chấp nhận rủi ro', 'Biết có nguy hiểm nhưng vẫn dấn vào.', '危険を冒す'],
+  ]],
+  ['負う・担う', 'Gánh điều phát sinh với mình, hay đảm nhận vai trò đang cần người làm?', [
+    ['負う', 'おう', 'Gánh, mang, chịu', 'Thường đi với trách nhiệm, nợ hoặc thương tích.', '責任を負う'],
+    ['担う', 'になう', 'Đảm nhiệm, gánh vác', 'Đảm nhận một vai trò trong nhóm hoặc xã hội.', '重要な役割を担う'],
+  ]],
+  ['抑える・控える', 'Hạ mức của một thứ đang tăng, hay tự hạn chế một hành động?', [
+    ['抑える', 'おさえる', 'Kìm, giữ cho thấp', 'Kìm đà tăng hoặc cường độ, chẳng hạn giảm chi phí.', '費用を抑える'],
+    ['控える', 'ひかえる', 'Tiết chế, kiêng hoặc hạn chế', 'Giảm bớt hoặc tránh một hành động do hoàn cảnh.', '塩分を控える'],
+  ]],
+  ['添える・供える', 'そえる thêm một thứ vào thứ chính. そなえる dâng lên như lễ vật.', [
+    ['添える', 'そえる', 'Thêm vào, đặt kèm', 'Có món chính rồi đặt một thứ bên cạnh để bổ sung.', '料理にレモンを添える'],
+    ['供える', 'そなえる', 'Dâng, cúng', 'Đặt hoa hoặc đồ lễ trước nơi thờ.', '仏壇に花を供える'],
+  ]],
+  ['逃れる・免れる・逃す', 'Thoát khỏi tình thế, tránh được hậu quả, hay để lỡ cơ hội?', [
+    ['逃れる', 'のがれる', 'Thoát khỏi, lánh khỏi', 'Thoát ra khỏi hoàn cảnh đang đe dọa hoặc đuổi theo mình.', '追跡から逃れる'],
+    ['免れる', 'まぬがれる', 'Tránh được, thoát được', 'Một hậu quả có khả năng xảy ra cuối cùng không xảy đến với mình.', '被害を免れる'],
+    ['逃す', 'のがす', 'Để thoát, bỏ lỡ', 'Thứ mình muốn nắm giữ đã vụt qua.', '機会を逃す'],
+  ]],
+  ['陥る・陥れる', 'Tự rơi vào tình thế khó, hay có người đẩy người khác vào đó?', [
+    ['陥る', 'おちいる', 'Rơi vào', 'Chủ thể rơi vào một trạng thái xấu hoặc khó khăn.', '混乱に陥る'],
+    ['陥れる', 'おとしいれる', 'Đẩy vào cảnh khó, hãm hại', 'Một người tìm cách khiến người khác rơi vào bẫy.', '人を罠に陥れる'],
+  ]],
+  ['癒える・癒す', 'Vết thương tự lành, hay một thứ làm dịu vết thương và cảm xúc?', [
+    ['癒える', 'いえる', 'Lành, hồi phục', 'Vết thương là chủ thể đang lành dần.', '傷が癒える'],
+    ['癒す', 'いやす', 'Chữa lành, làm dịu', 'Âm nhạc là thứ làm lòng mình dịu lại.', '音楽で心を癒す'],
+  ]],
+  ['崩れる・崩す・壊す', 'Dáng đang giữ bị sụp, có người làm dáng ấy mất đi, hay có người làm vật hỏng?', [
+    ['崩れる', 'くずれる', 'Sụp, đổ, mất hình dạng', 'Khối đã xếp tự sụp xuống.', '積んだ箱が崩れる'],
+    ['崩す', 'くずす', 'Làm sụp, làm mất dạng', 'Tác động làm hình dạng hoặc thế cân bằng mất đi.', 'バランスを崩す'],
+    ['壊す', 'こわす', 'Làm hỏng, phá', 'Vật bị hỏng đến mức không hoạt động như trước.', '機械を壊す'],
+  ]],
+  ['漏れる・漏らす', 'Tự rò ra hay để một thứ rò ra?', [
+    ['漏れる', 'もれる', 'Rò ra, lọt ra ngoài', 'Thông tin là thứ bị lọt ra ngoài.', '情報が外部に漏れる'],
+    ['漏らす', 'もらす', 'Để lọt, tiết lộ', 'Chủ thể để người khác biết điều cần giữ kín.', '秘密を漏らす'],
+  ]],
+  ['紛れる・紛らす', 'Nỗi lo dịu vì mình bị cuốn vào việc khác, hay mình chủ động làm việc khác để khuây khỏa?', [
+    ['紛れる', 'まぎれる', 'Lẫn vào, được khuây khỏa', 'Khi nói chuyện, cảm giác bất an tự vơi đi.', '話しているうちに不安が紛れる'],
+    ['紛らす', 'まぎらす', 'Làm khuây, đánh lạc hướng cảm giác', 'Chủ động nghe nhạc để bớt cô đơn.', '音楽で寂しさを紛らす'],
+  ]],
+  ['緩む・緩める', 'Hai phía của cùng thay đổi. Đồ vật lỏng ra, hoặc người nào đó nới cho lỏng.', [
+    ['緩む', 'ゆるむ', 'Tự lỏng ra, dịu đi', 'Sợi dây trở nên lỏng.', '靴ひもが緩む'],
+    ['緩める', 'ゆるめる', 'Nới lỏng, làm dịu', 'Có người chủ động nới sợi dây.', '靴ひもを緩める'],
+  ]],
+  ['潤う・潤す', 'Thứ được làm ẩm hoặc được hưởng lợi, và thứ đem ẩm hoặc lợi ích tới.', [
+    ['潤う', 'うるおう', 'Được thấm ẩm, được hưởng lợi', 'Ruộng là thứ nhận nước từ mưa.', '雨で田畑が潤う'],
+    ['潤す', 'うるおす', 'Làm ẩm, đem lợi ích đến', 'Mưa tác động lên đất và làm đất ẩm.', '雨が大地を潤す'],
+  ]],
+  ['乱れる・乱す', 'Trật tự bị xáo trộn hay có thứ làm nó xáo trộn?', [
+    ['乱れる', 'みだれる', 'Rối loạn, mất trật tự', 'Lịch chạy tàu là thứ bị đảo lộn.', '電車のダイヤが乱れる'],
+    ['乱す', 'みだす', 'Làm rối, gây xáo trộn', 'Xáo trộn thứ tự hay nhịp đang ổn định.', '生活のリズムを乱す'],
+  ]],
+  ['企てる・企む', 'Cùng có 企 là tính trước. 企てる nhấn vào việc hoạch định một hành động, 企む thường gợi ý đồ kín.', [
+    ['企てる', 'くわだてる', 'Dự tính, lập kế hoạch', 'Lên kế hoạch để thực hiện một việc.', '新事業を企てる'],
+    ['企む', 'たくらむ', 'Bày mưu, toan tính', 'Ôm ý đồ và tính cách thực hiện, thường với sắc thái đáng ngờ.', '何か悪いことを企む'],
+  ]],
 
 ]
