@@ -140,8 +140,8 @@ function relatedTable(entries) {
   return `<table class="vocab-table vocab-related-table" aria-label="関連語彙">
     <tbody>${entries.map(entry => {
       const readingHan = vocabularyHanViet(entry).map(({ reading }) => reading || '').filter(Boolean).join(' ').toLocaleUpperCase('vi')
-      return `<tr><td lang="vi">${readingHan ? `<strong>${escape(readingHan)}</strong>${entry.vi ? ' – ' : ''}` : ''}${escape(entry.vi)}</td><th scope="row">${openWord(entry)}
-      ${entry.kana ? `<small lang="ja">${escape(entry.kana)}</small>` : ''}</th></tr>`
+      return `<tr><th scope="row">${openWord(entry)}
+      ${entry.kana ? `<small lang="ja">${escape(entry.kana)}</small>` : ''}</th><td lang="vi">${readingHan ? `<strong>${escape(readingHan)}</strong>${entry.vi ? ' – ' : ''}` : ''}${escape(entry.vi)}</td></tr>`
     }).join('')}</tbody></table>`
 }
 
