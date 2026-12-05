@@ -38,7 +38,7 @@ export function vocabularyDetailDialog(item, statuses, reviewAction) {
           ${!english && supplement?.en ? supplementLabel : ''}</div></div>
       <dl class="vocab-meta">
         ${readingHan ? meta('', escape(readingHan), 'vi') : ''}
-        ${meta('品詞', escape(pos || supplement?.pos) + (!pos && supplement?.pos ? ' ' + supplementLabel : ''), 'ja')}
+        ${pos || supplement?.pos ? meta('', escape(pos || supplement?.pos), 'ja') : ''}
         ${item.domains?.length ? meta('分野', item.domains.map(domain => escape(domainsJa[domain] ?? domain)).join('・'), 'ja') : ''}
       </dl>
       <dl class="vocab-status">${Object.entries(dimensionsJa).map(([key, label]) => meta(label, escape(statuses[key]), 'ja')).join('')}</dl>
@@ -99,12 +99,12 @@ function usagePanel(item, memory, wordUsage, supplement) {
     ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2]]] : []),
     ...(wordUsage?.collocations ?? []).map(phrase => [phrase, '']),
   ]
-  const entries = unique(rows, ([phrase]) => phrase).filter(([phrase, meaning]) =>
+  const entries = unique(rows.filter(([phrase, meaning]) => phrase && meaning), ([phrase]) => phrase).filter(([phrase, meaning]) =>
     phrase && meaning && !/^(?:N|名詞|[〜～])\s*を/u.test(phrase))
   return `${entries.length ? `<table class="vocab-table" aria-label="使い方">
       <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning)}</td></tr>`).join('')}</tbody></table>`
       : unavailable}
-    ${item.note ? `<p class="vocab-usage-note" lang="vi">${escape(item.note)}</p>` : ''}`
+    ${item.note || supplement?.usageNote ? `<p class="vocab-usage-note" lang="vi">${escape(item.note || supplement.usageNote)}</p>` : ''}`
 }
 
 function meaningPanel(item, memory, spelling) {
@@ -151,7 +151,7 @@ function relatedPanel(item, items, comparison) {
   const letters = new Set(vocabularyHanViet(item).map(entry => entry.character))
   const curatedIds = new Set(comparison?.cards.map(card => card.entry.id))
   const shared = peers.filter(entry => [...entry.jp].some(char => letters.has(char))
-    && (!curatedIds.has(entry.id) || comparison.kind === 'shared')).slice(0, 8)
+    && (!curatedIds.has(entry.id) || comparison?.kind === 'shared')).slice(0, 8)
   const homophones = item.kana ? peers.filter(entry => entry.kana === item.kana && !curatedIds.has(entry.id)).slice(0, 4) : []
   const sameSound = comparison?.cards.every(card => card.kana === item.kana)
   const category = sameSound ? '同音異義語' : comparison?.kind === 'glyph' ? '類似漢字' : comparison?.kind === 'reading' ? '読み方・使い分け' : comparison?.kind === 'shared' ? '共通漢字' : '類義語・反対語'
