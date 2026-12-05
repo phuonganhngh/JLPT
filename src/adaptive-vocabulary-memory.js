@@ -100,3 +100,7 @@ adaptiveVocabularyMemory.set('加工', {"reading":["か","こう"],"methods":["i
 adaptiveVocabularyMemory.set('下降', {"reading":["か","こう"],"methods":["image"],"diagram":"kakou-homophones","meaning":"Đi xuống, suy giảm.","collocation":["気温が下降する","きおんがかこうする","Nhiệt độ giảm."]})
 
 adaptiveVocabularyMemory.set('河口', {"reading":["か","こう"],"methods":["image"],"diagram":"kakou-homophones","meaning":"Cửa sông.","collocation":["川の河口","かわのかこう","Cửa sông."]})
+
+adaptiveVocabularyMemory.set('尖る', {"reading":["とが","る"],"methods":["image","kanji"],"diagram":"togaru-otoru","meaning":"Nhọn, sắc nhọn.","collocation":["先が尖る","さきがとがる","Đầu nhọn."]})
+
+adaptiveVocabularyMemory.set('劣る', {"reading":["おと","る"],"methods":["image","kanji"],"diagram":"togaru-otoru","meaning":"Kém hơn, thua kém.","collocation":["性能が劣る","せいのうがおとる","Hiệu năng kém hơn."]})
