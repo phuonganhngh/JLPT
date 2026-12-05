@@ -104,3 +104,9 @@ adaptiveVocabularyMemory.set('河口', {"reading":["か","こう"],"methods":["i
 adaptiveVocabularyMemory.set('尖る', {"reading":["とが","る"],"methods":["image","kanji"],"diagram":"togaru-otoru","meaning":"Nhọn, sắc nhọn.","collocation":["先が尖る","さきがとがる","Đầu nhọn."]})
 
 adaptiveVocabularyMemory.set('劣る', {"reading":["おと","る"],"methods":["image","kanji"],"diagram":"togaru-otoru","meaning":"Kém hơn, thua kém.","collocation":["性能が劣る","せいのうがおとる","Hiệu năng kém hơn."]})
+
+adaptiveVocabularyMemory.set('受け止める', {"reading":["うけ","とめる"],"methods":["image"],"diagram":"accept-adopt","meaning":"Tiếp nhận nghiêm túc, chưa chắc đã đồng ý.","collocation":["意見を受け止める","いけんをうけとめる","Tiếp nhận ý kiến nghiêm túc."]})
+
+adaptiveVocabularyMemory.set('受け入れる', {"reading":["うけ","いれる"],"methods":["image"],"diagram":"accept-adopt","meaning":"Chấp nhận, tiếp nhận.","collocation":["意見を受け入れる","いけんをうけいれる","Chấp nhận ý kiến."]})
+
+adaptiveVocabularyMemory.set('取り入れる', {"reading":["とり","いれる"],"methods":["image"],"diagram":"accept-adopt","meaning":"Tiếp thu và đưa vào áp dụng.","collocation":["意見を取り入れる","いけんをとりいれる","Tiếp thu và áp dụng ý kiến."]})
