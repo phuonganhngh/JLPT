@@ -365,6 +365,10 @@ const semanticPictures = {
   'through-line': '<path class="memory-alternative" d="M45 15v39m34-39v39m34-39v39"/><path class="memory-lead" d="M13 35h134m-7-6 7 6-7 6"/>',
   bounce: '<path class="memory-alternative" d="M12 55h135"/><path class="memory-lead" d="M20 12q25-2 54 38 30-39 63-34m-7-6 7 6-7 5"/><circle class="memory-hill" cx="74" cy="46" r="6"/>',
   obstruction: '<path class="memory-lead" d="M18 34h77m-8-7 8 7-8 7"/><path class="memory-barrier" d="M105 11v46"/><path class="memory-alternative" d="M114 34h32"/>',
+  watermark: '<circle class="memory-hill" cx="29" cy="31" r="11"/><path class="memory-water" d="M44 18h25m-25 13h25m-25 13h25"/><rect class="memory-viewfinder" x="73" y="7" width="60" height="53" rx="4"/><path class="memory-alternative" d="m103 17 16 16-16 16-16-16Z"/>',
+  bridge: '<path class="memory-water" d="M62 53h38m-35 7h34"/><path class="memory-hill" d="M10 42h47v19H10zm94 0h46v19h-46z"/><path class="memory-lead" d="M48 44q32-38 63 0M51 31h57"/>',
+  graduation: '<path class="memory-viewfinder" d="M42 10h75l-10 47H52z"/><path class="memory-water" d="M46 29h67l-6 28H52z"/><path class="memory-barrier" d="M89 29h22"/><path class="memory-lead" d="M97 17h16m-16 24h13m-13 10h11"/>',
+  shortfall: '<rect class="memory-viewfinder" x="15" y="24" width="130" height="21" rx="5"/><path class="memory-hill" d="M18 26h99v17H18z"/><path class="memory-barrier" d="M117 20v29"/><path class="memory-alternative" d="M143 18v34"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {

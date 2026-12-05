@@ -947,5 +947,85 @@ export const reviewedN1Comparisons = [
     ['企てる', 'くわだてる', 'Dự tính, lập kế hoạch', 'Lên kế hoạch để thực hiện một việc.', '新事業を企てる'],
     ['企む', 'たくらむ', 'Bày mưu, toan tính', 'Ôm ý đồ và tính cách thực hiện, thường với sắc thái đáng ngờ.', '何か悪いことを企む'],
   ]],
+  ['狩り・借り', 'Cùng đọc かり. 狩 gợi đi săn. 借 gợi thứ mình đã mượn hoặc còn mắc nợ.', [
+    ['狩り', 'かり', 'Cuộc đi săn', 'Đi tìm và săn bắt thú.', '狩りに出る'],
+    ['借り', 'かり', 'Món nợ, điều còn phải trả', 'Cũng dùng khi mắc nợ ai vì được giúp đỡ.', '友人への借りを返す'],
+  ]],
+  ['乾き・渇き', 'Cùng đọc かわき. 乾 gợi vật trở nên khô. 渇 gợi cảm giác thiếu nước.', [
+    ['乾き', 'かわき', 'Độ khô, sự khô', 'Sờ xem quần áo đã khô đến đâu.', '洗濯物の乾きを確かめる'],
+    ['渇き', 'かわき', 'Cơn khát', 'Uống nước để dịu cảm giác khát cổ.', '喉の渇きを癒す'],
+  ]],
+  ['攻め・責め', 'Cùng đọc せめ. 攻 là tiến công. 責 gợi trách nhiệm hoặc trách móc.', [
+    ['攻め', 'せめ', 'Thế tiến công', 'Một đội chủ động tấn công để ghi điểm.', '攻めに転じる'],
+    ['責め', 'せめ', 'Sự trách móc, điều phải chịu trách nhiệm', 'Nhận phần trách nhiệm về một việc sai sót.', '失敗の責めを負う'],
+  ]],
+  ['夜更かし・夜更け', 'Một người thức tới khuya, hoặc thời điểm đêm đã khuya.', [
+    ['夜更かし', 'よふかし', 'Thức khuya', 'Hành động còn thức sau giờ ngủ.', '夜更かしをして本を読む'],
+    ['夜更け', 'よふけ', 'Đêm khuya', 'Khoảng thời gian phố đã vắng.', '夜更けまで雨が降った'],
+  ]],
+  ['見込み・見積もり・見通し', 'Cả ba đều nhìn về phía trước. Hỏi đang dự kiến kết quả, tính con số để báo giá, hay nhìn triển vọng chung.', [
+    ['見込み', 'みこみ', 'Dự kiến, khả năng xảy ra', 'Nói kết quả mình nghĩ sẽ xảy ra, chẳng hạn doanh số tháng sau tăng.', '来月は売上が伸びる見込みだ'],
+    ['見積もり', 'みつもり', 'Ước tính, báo giá', 'Tính trước chi phí hoặc khối lượng công việc.', '工事の見積もりを依頼する'],
+    ['見通し', 'みとおし', 'Triển vọng, dự báo chiều hướng', 'Nhìn toàn cảnh để biết tình hình sắp tới diễn biến ra sao.', '景気の見通しを示す'],
+  ]],
+  ['仕掛け・仕組み', 'Một cơ cấu để tạo tác động, hay cách những bộ phận phối hợp thành hệ thống?', [
+    ['仕掛け', 'しかけ', 'Cơ cấu, cách bố trí để tạo hiệu ứng', 'Một bộ phận cụ thể làm cửa tự mở.', '扉が自動で開く仕掛け'],
+    ['仕組み', 'しくみ', 'Cơ chế vận hành, cấu trúc', 'Toàn hệ thống đặt chỗ được tổ chức và vận hành ra sao.', '予約の仕組みを説明する'],
+  ]],
+  ['好ましい・望ましい', 'Cả hai có thể nêu điều tích cực. 好 gợi ấn tượng tốt. 望 gợi điều nên hướng tới.', [
+    ['好ましい', 'このましい', 'Đáng ưa, được đánh giá tốt', 'Đánh giá một dấu hiệu là tích cực.', '好ましい変化が見られた'],
+    ['望ましい', 'のぞましい', 'Đáng mong muốn, nên có', 'Nêu điều được khuyến nghị cho tình huống đó.', '事前に連絡することが望ましい'],
+  ]],
+  ['紛らわしい・煩わしい', 'Âm gần nhau. まぎらわしい gây lẫn lộn. わずらわしい gây phiền.', [
+    ['紛らわしい', 'まぎらわしい', 'Dễ gây nhầm lẫn', 'Hai nhãn trông giống đến mức dễ cầm nhầm.', '紛らわしい表示を改める'],
+    ['煩わしい', 'わずらわしい', 'Phiền toái, rắc rối', 'Thủ tục có quá nhiều bước khiến mình thấy phiền.', '煩わしい手続きを省く'],
+  ]],
+  ['痛ましい・嘆かわしい', 'Một cảnh đau lòng gợi thương xót, hay một tình trạng đáng buồn khiến mình lên án?', [
+    ['痛ましい', 'いたましい', 'Đau lòng, thương tâm', 'Nghĩ tới nỗi đau của những người chịu hậu quả.', '痛ましい事故が起きた'],
+    ['嘆かわしい', 'なげかわしい', 'Đáng buồn, đáng than trách', 'Bất bình vì tình trạng lẽ ra nên tốt hơn.', '規則違反が続くのは嘆かわしい'],
+  ]],
+  ['疑わしい・疑い深い', 'Một thông tin có vẻ đáng ngờ, hay một người thường hay nghi người khác?', [
+    ['疑わしい', 'うたがわしい', 'Đáng ngờ, khó tin', 'Xem xét một điều có đáng tin không.', '情報の信頼性が疑わしい'],
+    ['疑い深い', 'うたがいぶかい', 'Đa nghi', 'Tả xu hướng dễ sinh nghi của một người.', '疑い深い性格'],
+  ]],
+  ['心強い・心細い', 'Cùng nhìn lúc gặp khó. Có chỗ dựa thì vững dạ, thiếu người trông cậy thì bất an.', [
+    ['心強い', 'こころづよい', 'Vững dạ, yên lòng', 'Có đồng đội giúp khiến mình tự tin hơn.', '仲間がいると心強い'],
+    ['心細い', 'こころぼそい', 'Bất an, trơ trọi', 'Một mình nơi lạ, không biết nhờ ai.', '初めての土地で心細い'],
+  ]],
+  ['暑苦しい・息苦しい・寝苦しい', 'Cùng có 苦しい. Hỏi khó chịu vì nóng, khó thở, hay khó ngủ.', [
+    ['暑苦しい', 'あつくるしい', 'Nóng nực, gây cảm giác bí nóng', 'Đồ mặc dày khiến người nhìn cũng thấy nóng nực.', '暑苦しい服装'],
+    ['息苦しい', 'いきぐるしい', 'Khó thở, ngột ngạt', '息 gợi hơi thở. Có thể tả nơi chật đến mức thấy khó thở.', '満員電車は息苦しい'],
+    ['寝苦しい', 'ねぐるしい', 'Khó ngủ vì khó chịu', '寝 gợi ngủ. Trời oi mãi không ngủ được.', '寝苦しい夜が続く'],
+  ]],
+  ['重苦しい・堅苦しい・心苦しい', 'Nặng bầu không khí, cứng nhắc vì lễ nghi hay thấy áy náy trong lòng?', [
+    ['重苦しい', 'おもくるしい', 'Nặng nề, căng thẳng', 'Cả phòng im lặng, không ai thoải mái mở lời.', '重苦しい沈黙が続く'],
+    ['堅苦しい', 'かたくるしい', 'Cứng nhắc, quá câu nệ', 'Cách chào quá nghi thức làm người ta khó gần.', '堅苦しい挨拶は省く'],
+    ['心苦しい', 'こころぐるしい', 'Áy náy, khó xử', 'Không giúp được ai đó nên trong lòng thấy nặng.', 'お力になれず心苦しい'],
+  ]],
+  ['真新しい・目新しい', 'Mới tinh về tình trạng hay mới lạ trong mắt người thấy?', [
+    ['真新しい', 'まあたらしい', 'Mới tinh, mới toanh', 'Đôi giày chưa có dấu đã dùng.', '真新しい靴を履く'],
+    ['目新しい', 'めあたらしい', 'Mới lạ, mới đối với người thấy', 'Một ý tưởng mình ít gặp trước đây.', '目新しい企画を考える'],
+  ]],
+  ['根強い・根深い', 'Cùng có 根. 強 gợi sức bám lâu. 深 gợi rễ nằm sâu, khó nhổ.', [
+    ['根強い', 'ねづよい', 'Bền dai, vẫn tồn tại mạnh', 'Một trào lưu cũ vẫn được nhiều người ưa chuộng.', '根強い人気がある'],
+    ['根深い', 'ねぶかい', 'Ăn sâu, có gốc rễ sâu xa', 'Vấn đề kéo dài vì nguyên nhân ăn sâu.', '根深い対立が残る'],
+  ]],
+  ['がまん強い・辛抱強い・粘り強い', 'Đều có sức bền. Nhớ ba cảnh là chịu khó chịu, kiên nhẫn chờ và tiếp tục thử.', [
+    ['がまん強い', 'がまんづよい', 'Chịu đựng giỏi', 'Chịu được khó chịu mà không than phiền.', 'がまん強く続ける'],
+    ['辛抱強い', 'しんぼうづよい', 'Kiên nhẫn, nhẫn nại', 'Dành thời gian chờ hoặc giải thích lại nhiều lần.', '辛抱強く待つ'],
+    ['粘り強い', 'ねばりづよい', 'Bền bỉ, kiên trì', 'Gặp trở ngại vẫn tiếp tục thử.', '粘り強く交渉する'],
+  ]],
+  ['後ろ暗い・後ろめたい', 'Cùng gợi điều khiến mình không yên lòng. 暗い gợi chuyện không muốn lộ. 後ろめたい gợi cảm giác áy náy.', [
+    ['後ろ暗い', 'うしろぐらい', 'Có điều khuất tất, không dám công khai', 'Nhớ một chuyện người ta muốn giấu đi.', '後ろ暗い過去がある'],
+    ['後ろめたい', 'うしろめたい', 'Áy náy, thấy có lỗi', 'Trót nói dối nên thấy không yên lòng.', 'うそをついて後ろめたい'],
+  ]],
+  ['手っ取り早い・手早い', 'Đường tắt để xong việc hay đôi tay làm thao tác nhanh?', [
+    ['手っ取り早い', 'てっとりばやい', 'Nhanh gọn, tốn ít công hoặc ít bước', 'Chọn cách nhanh nhất để đạt mục tiêu.', '手っ取り早い方法を選ぶ'],
+    ['手早い', 'てばやい', 'Nhanh tay, thao tác mau', 'Động tác làm việc diễn ra nhanh và gọn.', '手早く支度をする'],
+  ]],
+  ['か細い・か弱い', '細 gợi sợi mảnh hoặc tiếng nhỏ. 弱 gợi yếu và cần được bảo vệ.', [
+    ['か細い', 'かほそい', 'Mảnh, nhỏ yếu', 'Tiếng nói nhỏ đến mức gần như khó nghe.', 'か細い声が聞こえる'],
+    ['か弱い', 'かよわい', 'Yếu ớt, mong manh', 'Thể trạng hoặc sinh vật còn yếu.', 'か弱いひなを守る'],
+  ]],
 
 ]
