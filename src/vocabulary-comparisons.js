@@ -1,3 +1,5 @@
+import { reviewedN1Comparisons } from './reviewed-n1-comparisons.js'
+
 // Only authored contrasts are shown. A shared kanji or pronunciation alone is not a group.
 const groups = [
   ['中継・中断・油断', 'Tín hiệu được nối, công việc bị ngắt, còn người thì mất cảnh giác.',
@@ -126,7 +128,7 @@ const groups = [
 ]
 
 const aliases = new Map([['手がかり', '手掛かり']])
-const groupByWord = new Map(groups.flatMap(group =>
+const groupByWord = new Map([...groups, ...reviewedN1Comparisons].flatMap(group =>
   group[2].map(([word]) => [word, group])))
 const canonical = word => aliases.get(word) ?? word
 

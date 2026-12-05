@@ -1,5 +1,6 @@
 import { illustratedVocabularyMemory } from './illustrated-vocabulary-memory.js'
 import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
+import { reviewedN1Memory } from './reviewed-n1-memory.js'
 
 const variants = new Map([['あえて', '敢えて'], ['おおむね', '概ね'], ['手がかり', '手掛かり']])
 
@@ -97,7 +98,8 @@ export function memorySpelling(item) {
 export function vocabularyMemory(item) {
   if (item?.kind !== 'vocabulary') return
   for (const spelling of [item.jp, memorySpelling(item), ...(item.alternativeSpellings ?? [])]) {
-    const memory = words.get(spelling) ?? illustratedVocabularyMemory.get(spelling) ?? lessonVocabularyMemory.get(spelling)
+    const memory = words.get(spelling) ?? illustratedVocabularyMemory.get(spelling) ??
+      lessonVocabularyMemory.get(spelling) ?? reviewedN1Memory.get(spelling)
     if (memory && memory.reading.join('') === item.kana) return memory
   }
 }

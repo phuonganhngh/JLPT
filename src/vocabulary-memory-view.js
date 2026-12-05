@@ -128,6 +128,31 @@ const diagrams = {
     <path class="memory-alternative" d="M19 64H224M19 64V12"/>
     <path class="memory-barrier" d="M86 23h129"/>
     <path class="memory-lead" d="M21 59 48 52l24-6 26-17h112"/>`)),
+
+  'view-field': () => figure('view-field', 'Cùng một mắt nhìn, cửa rộng cho thấy một vùng rộng hơn khe hẹp', svg('0 0 240 72', `
+    <path class="memory-hill" d="M26 36 105 22v28Zm104 0 100-28v56Z"/>
+    <path class="memory-lead" d="M6 36q10-14 20 0-10 14-20 0Zm104 0q10-14 20 0-10 14-20 0Z"/>
+    <path class="memory-alternative" d="M38 5v26m0 10v26m105-62v21m0 20v21"/>
+    <circle cx="16" cy="36" r="2.5" fill="var(--green-dark)"/><circle cx="120" cy="36" r="2.5" fill="var(--green-dark)"/>`)),
+
+  'time-zone': () => figure('time-zone', 'Cùng một lúc, đồng hồ Hà Nội chỉ 8 giờ và đồng hồ Tokyo chỉ 10 giờ', `
+    <div class="memory-pair">
+      <div><strong>08:00</strong><small>ハノイ</small></div>
+      <strong class="memory-arrow">＋2時間</strong>
+      <div><strong>10:00</strong><small>東京</small></div>
+    </div>`),
+
+  podium: () => figure('podium', 'Vị trí thứ nhất đứng cao nhất trên bục', `
+    <div class="memory-podium"><span>2</span><strong>1</strong><span>3</span></div>`),
+
+  plots: () => figure('plots', 'Ranh giới chia một mảnh đất thành ba ô riêng', svg('0 0 240 70', `
+    <path class="memory-viewfinder" d="M43 8h155v54H43Z"/>
+    <path class="memory-hill" d="M43 8h50v54H43Zm101 0h54v54h-54Z"/>
+    <path class="memory-alternative" d="M93 8v54m51-54v54"/>`)),
+
+  fall: () => figure('fall', 'Đường giá hạ dần theo thời gian', svg('0 0 240 70', `
+    <path class="memory-alternative" d="M14 59h212M14 59V9"/>
+    <path class="memory-lead" d="M20 13h42v10h44v11h44v12h49m-9-7 9 7-9 7"/>`)),
 }
 
 export function vocabularyMemorySection(memory, word) {

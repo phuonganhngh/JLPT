@@ -74,3 +74,7 @@
 .memory-voices > div { display: grid; }
 .memory-voices > .memory-emphasis { background: var(--green-light); color: var(--green-dark); }
 .memory-barrier { stroke: #ad634d; fill: none; stroke-width: 3; stroke-linecap: round; }
+.memory-podium { display: flex; justify-content: center; align-items: end; gap: 4px; }
+.memory-podium > * { width: 48px; min-height: 29px; padding: 3px; background: var(--card); border: 1px solid var(--border); border-radius: 5px 5px 0 0; }
+.memory-podium > strong { min-height: 46px; background: var(--green-light); color: var(--green-dark); }
+.memory-podium > :last-child { min-height: 24px; }
