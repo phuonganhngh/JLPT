@@ -14,7 +14,63 @@ function spokenAndThought(type, description) {
   </div>`)
 }
 
+function tideDiagram(high) {
+  const type = high ? 'high-tide' : 'low-tide'
+  const label = high ? 'Nước chạm mốc triều cao' : 'Nước rút xuống mốc triều thấp'
+  const water = high
+    ? 'M15 31Q38 23 62 31T110 31 158 31 206 31 245 31V77H15Z'
+    : 'M15 54Q38 46 62 54T110 54 158 54 206 54 245 54V77H15Z'
+  return figure(type, label, svg('0 0 260 81', `
+    <path d="M15 77H245" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <path d="M42 57l10-16 17-2 14 18Z" fill="#aa8650" opacity=".65"/>
+    <path d="${water}" fill="#659bbd" opacity=".42"/>
+    <path d="M129 8V75" stroke="#aa8650" stroke-width="6"/>
+    <path d="M129 29h113M129 53h113" stroke="#365b71" stroke-dasharray="4 4"/>
+    <path d="M119 ${high ? 29 : 53}h22" stroke="#365b71" stroke-width="3"/>
+    <g fill="currentColor" font-size="12">
+      <text x="149" y="23" font-weight="${high ? 700 : 400}">Triều cao</text>
+      <text x="149" y="47" font-weight="${high ? 400 : 700}">Triều thấp</text>
+    </g>
+  `))
+}
+
 const diagrams = {
+  'braille-cell': () => figure('braille-cell', 'Ô chữ nổi với sáu vị trí chấm, trong đó ba chấm nhô lên', svg('0 0 240 81', `
+    <rect x="54" y="7" width="53" height="68" rx="8" fill="none" stroke="#568a78" stroke-width="2"/>
+    <g fill="#568a78"><circle cx="70" cy="22" r="5"/><circle cx="70" cy="41" r="5"/><circle cx="90" cy="22" r="5"/></g>
+    <g fill="none" stroke="#568a78" opacity=".55"><circle cx="70" cy="60" r="5"/><circle cx="90" cy="41" r="5"/><circle cx="90" cy="60" r="5"/></g>
+    <path d="M96 22h30" fill="none" stroke="currentColor" opacity=".6"/>
+    <text x="132" y="26" font-size="13" fill="currentColor">Chấm nổi</text>
+  `)),
+  'dotted-line': () => figure('dotted-line', 'Vạch chỉ đường cắt bằng những nét rời trên tờ giấy', svg('0 0 240 74', `
+    <rect x="38" y="8" width="164" height="58" rx="5" fill="#aa8650" opacity=".16"/>
+    <path d="M51 37h138" fill="none" stroke="#568a78" stroke-width="3" stroke-dasharray="5 6"/>
+    <path d="M59 18h28m-28 37h28" fill="none" stroke="currentColor" opacity=".4"/>
+  `)),
+  'flashing-light': () => figure('flashing-light', 'Cùng một đèn theo thời gian: sáng, tắt, rồi sáng lại', svg('0 0 260 73', `
+    <g fill="#aa8650"><circle cx="52" cy="32" r="14"/><circle cx="208" cy="32" r="14"/></g>
+    <circle cx="130" cy="32" r="14" fill="none" stroke="currentColor" opacity=".45"/>
+    <path d="M77 32h26m-6-5 6 5-6 5m58-5h26m-6-5 6 5-6 5" fill="none" stroke="currentColor" opacity=".65"/>
+    <g fill="currentColor" text-anchor="middle" font-size="13"><text x="52" y="66">Sáng</text><text x="130" y="66">Tắt</text><text x="208" y="66">Sáng</text></g>
+  `)),
+  'tree-rings': () => figure('tree-rings', 'Ba vòng sinh trưởng lồng nhau trên mặt cắt gốc cây', svg('0 0 250 82', `
+    <ellipse cx="81" cy="41" rx="44" ry="36" fill="#aa8650" fill-opacity=".18" stroke="#aa8650" stroke-width="2"/>
+    <g fill="none" stroke="#8a6239" stroke-width="1.7">
+      <ellipse cx="81" cy="41" rx="32" ry="26"/><ellipse cx="81" cy="41" rx="21" ry="17"/><ellipse cx="81" cy="41" rx="10" ry="8"/>
+    </g>
+    <path d="M108 28h40" stroke="currentColor" opacity=".65"/>
+    <text x="154" y="32" font-size="13" fill="currentColor">Một vòng</text>
+  `)),
+  'trunk-line': () => figure('trunk-line', 'Các đường nhánh nhập vào tuyến chính', svg('0 0 260 71', `
+    <path d="M36 12l51 34m33-34 30 34m51-34 24 34" fill="none" stroke="#aa8650" stroke-width="2.5"/>
+    <path d="M15 46h230m-11-7 11 7-11 7" fill="none" stroke="#568a78" stroke-width="4"/>
+    <text x="130" y="67" text-anchor="middle" font-size="13" fill="currentColor">Tuyến chính</text>
+  `)),
+  'through-tunnel': () => figure('through-tunnel', 'Đường hầm xuyên từ cửa bên này núi sang cửa bên kia', svg('0 0 250 73', `
+    <path d="M41 58l53-37 18 9 27-24 59 52Z" fill="#568a78" fill-opacity=".20" stroke="#568a78" stroke-width="2"/>
+    <path d="M24 52h196m-9-7 9 7-9 7" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <circle cx="50" cy="52" r="5" fill="currentColor"/><circle cx="191" cy="52" r="5" fill="currentColor"/>
+  `)),
   'thermal-barrier': () => figure('thermal-barrier', 'Lớp cách nhiệt làm chậm nhiệt truyền từ trong ra ngoài', svg('0 0 260 83', `
     <rect x="12" y="11" width="106" height="38" rx="7" fill="#c16b60" opacity=".17"/>
     <rect x="143" y="11" width="105" height="38" rx="7" fill="#659bbd" opacity=".19"/>
@@ -30,13 +86,8 @@ const diagrams = {
     <path d="m69 54 21-18 12 10 15-14 15 12" fill="none" stroke="#568a78" stroke-width="2"/>
     <path d="m177 46 24-9v35h-44l26-13Z" fill="#aa8650" fill-opacity=".27" stroke="#aa8650" stroke-width="2"/>
   `)),
-  'high-tide': () => figure('high-tide', 'Nước chạm mốc triều cao trên cùng một cọc ven bờ', svg('0 0 260 81', `
-    <path d="M15 54Q38 46 62 54T110 54 158 54 206 54 245 54V77H15Z" fill="#659bbd" opacity=".25"/>
-    <path d="M15 31Q38 23 62 31T110 31 158 31 206 31 245 31V77H15Z" fill="#659bbd" opacity=".30"/>
-    <path d="M129 8V75" stroke="#aa8650" stroke-width="6"/>
-    <path d="M129 29h113M129 53h113" stroke="#365b71" stroke-dasharray="4 4"/>
-    <g fill="currentColor" font-size="12"><text x="149" y="23">Triều cao</text><text x="149" y="47">Triều thấp</text></g>
-  `)),
+  'high-tide': () => tideDiagram(true),
+  'low-tide': () => tideDiagram(false),
   'lingering-heat': () => figure('lingering-heat', 'Dải nóng kéo dài qua mốc lập thu', svg('0 0 260 78', `
     <path d="M14 54H244m-8-6 8 6-8 6" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".55"/>
     <path d="M21 33H113" stroke="#aa8650" stroke-width="12" stroke-linecap="round"/>

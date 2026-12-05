@@ -1396,5 +1396,174 @@ export const reviewedN1Comparisons = [
     ["順路", "じゅんろ", "Lộ trình định sẵn", "Biển ở bảo tàng chỉ đường nên đi lần lượt qua các phòng.", "順路に沿って進む"],
     ["道順", "みちじゅん", "Chỉ dẫn đường đi", "Nhớ thứ tự các chỗ cần rẽ để tìm tới một điểm.", "駅までの道順を教える"],
   ]],
+  ["戦術・戦略", "Chiến thuật trả lời “làm thế nào ở bước này?”. Chiến lược trả lời “đi theo hướng nào để đạt mục tiêu lớn?”.", [
+    ["戦術", "せんじゅつ", "Chiến thuật", "術 gợi cách thực hiện. Ví dụ, trong một trận bóng, đổi người kèm để đối phó đối thủ ngay lúc đó.", "試合中に戦術を変える"],
+    ["戦略", "せんりゃく", "Chiến lược", "Kế hoạch tổng thể và cách ưu tiên nguồn lực. Dùng được trong kinh doanh hoặc thể thao.", "長期戦略を立てる"],
+  ]],
+  ["前夜・直前・目前", "Xác định đang nói đêm hôm trước, thời khắc ngay trước, hay sự việc đã ở ngay trước mắt.", [
+    ["前夜", "ぜんや", "Đêm hôm trước", "夜 gợi đêm. Ngày mai thi thì tối nay là 試験の前夜.", "試験の前夜"],
+    ["直前", "ちょくぜん", "Ngay trước", "直 gợi sát mốc. Thông báo đến ngay trước lúc bắt đầu.", "出発の直前"],
+    ["目前", "もくぜん", "Ngay trước mắt", "目 gợi mắt. Dùng được cho điều sắp tới hoặc mục tiêu đã gần đạt.", "ゴールを目前にする"],
+  ]],
+  ["前例・判例", "Cả hai dùng làm căn cứ nhìn lại. 判例 chỉ các quyết định xét xử trước đó.", [
+    ["前例", "ぜんれい", "Tiền lệ nói chung", "前 là trước. Cách một tổ chức từng xử lý việc tương tự là 前例.", "前例のない事例"],
+    ["判例", "はんれい", "Án lệ, tiền lệ xét xử", "判 gợi phán quyết. Xem cách tòa từng giải quyết vấn đề tương tự.", "過去の判例を調べる"],
+  ]],
+  ["全額・半額・単価", "Với cùng một món hàng, phân biệt cả số tiền, một nửa số tiền và giá tính cho một đơn vị.", [
+    ["全額", "ぜんがく", "Toàn bộ số tiền", "全 là toàn bộ. Khách được trả lại hết số tiền đã đóng.", "全額返金"],
+    ["半額", "はんがく", "Nửa giá, nửa số tiền", "半 là một nửa. Giá giảm còn 50% giá gốc.", "半額セール"],
+    ["単価", "たんか", "Đơn giá", "単 gợi một đơn vị. Mua mười món giống nhau thì hỏi giá của từng món.", "商品の単価を確認する"],
+  ]],
+  ["全快・全壊", "Cùng đọc ぜんかい. 快 gợi khỏe trở lại. 壊 gợi hư hỏng hoàn toàn.", [
+    ["全快", "ぜんかい", "Khỏi hẳn", "Người bệnh đã bình phục hoàn toàn.", "病気が全快する"],
+    ["全壊", "ぜんかい", "Bị phá hủy hoàn toàn", "Dùng cho nhà hoặc công trình bị hư hỏng ở mức toàn bộ.", "家屋が全壊した"],
+  ]],
+  ["探究・探査・探索", "Cùng 探. Chọn theo việc đang tìm lời giải, khảo sát một nơi hay tìm thứ chưa thấy.", [
+    ["探究", "たんきゅう", "Tìm hiểu đến tận cùng", "究 gợi đào sâu một câu hỏi để làm rõ bản chất.", "真理を探究する"],
+    ["探査", "たんさ", "Thăm dò, khảo sát", "査 gợi khảo sát một khu vực để thu dữ liệu.", "海底を探査する"],
+    ["探索", "たんさく", "Tìm kiếm, dò tìm", "索 gợi tìm thứ chưa biết ở đâu, như tìm đường trong hang.", "洞窟を探索する"],
+  ]],
+  ["欠点・弱点・難点", "欠 là thiếu sót. 弱 là chỗ yếu. 難 là điểm gây khó.", [
+    ["欠点", "けってん", "Khuyết điểm", "Điểm khiếm khuyết của người, vật, phương án.", "製品の欠点"],
+    ["弱点", "じゃくてん", "Điểm yếu", "Khía cạnh làm kém hơn hoặc dễ bị tác động.", "守備の弱点"],
+    ["難点", "なんてん", "Trở ngại, điểm gây bất tiện", "Phương án vẫn dùng được, nhưng có một điểm khiến việc thực hiện khó hơn.", "費用が高いのが難点だ"],
+  ]],
+  ["点灯・点滅", "So trạng thái đèn sáng với đèn lặp lại sáng rồi tắt.", [
+    ["点灯", "てんとう", "Bật đèn, đèn sáng", "灯 gợi đèn. Sau khi bật, đèn sáng. Cùng âm với 転倒, té ngã.", "ランプが点灯する"],
+    ["点滅", "てんめつ", "Nhấp nháy", "滅 gợi tắt. Đèn cứ sáng rồi tắt.", "ランプが点滅する"],
+  ]],
+  ["天才・天災・転載", "Cùng đọc てんさい. 才 là tài năng, 災 là tai họa, 載 là đăng.", [
+    ["天才", "てんさい", "Thiên tài", "才 gợi tài năng nổi trội.", "数学の天才"],
+    ["天災", "てんさい", "Thiên tai", "災 là tai họa do hiện tượng tự nhiên.", "天災に備える"],
+    ["転載", "てんさい", "Đăng lại", "載 gợi đăng tải. Đưa nội dung đã đăng ở nơi khác lên ấn phẩm hoặc trang của mình.", "記事を無断で転載する"],
+  ]],
+  ["転校・転向", "Cùng đọc てんこう. Nhìn 校 để nhớ trường học và 向 để nhớ hướng.", [
+    ["転校", "てんこう", "Chuyển trường", "校 gợi trường. Học sinh đổi sang trường khác.", "別の学校に転校する"],
+    ["転向", "てんこう", "Chuyển hướng, đổi lập trường", "向 gợi hướng. Một người đổi lĩnh vực, tư tưởng hoặc lập trường đã theo.", "プロに転向する"],
+  ]],
+  ["転出・転入", "Cùng 転. 出 nhìn từ nơi rời đi. 入 nhìn từ nơi chuyển đến.", [
+    ["転出", "てんしゅつ", "Chuyển đi", "Ở địa phương cũ, nộp 転出届 để báo rời đi.", "市外へ転出する"],
+    ["転入", "てんにゅう", "Chuyển đến", "Ở địa phương mới, nộp 転入届 để báo chuyển vào.", "新しい市に転入する"],
+  ]],
+  ["難題・難問", "Cả hai đều khó giải quyết. 題 thiên về nhiệm vụ hay vấn đề được đặt ra. 問 thiên về câu hỏi cần trả lời.", [
+    ["難題", "なんだい", "Bài toán khó, nhiệm vụ khó", "Việc thử thách mà người ta phải tìm cách xử lý.", "難題に取り組む"],
+    ["難問", "なんもん", "Câu hỏi khó, vấn đề hóc búa", "Nhấn vào vấn đề khó tìm đáp án, như đề kiểm tra có một câu hóc búa.", "入試の難問"],
+  ]],
+  ["認可・認証・認定", "可 là cho phép. 証 là xác thực. 定 là công nhận đạt điều kiện.", [
+    ["認可", "にんか", "Cấp phép, chấp thuận chính thức", "Cơ quan có thẩm quyền cho phép thành lập hoặc hoạt động.", "事業の認可を受ける"],
+    ["認証", "にんしょう", "Xác thực, chứng nhận", "Kiểm tra danh tính hoặc sự phù hợp với chuẩn.", "本人認証"],
+    ["認定", "にんてい", "Công nhận, xác định chính thức", "Cơ quan xác định người hoặc trường hợp đủ điều kiện theo chuẩn.", "資格を認定する"],
+  ]],
+  ["否認・黙認", "Cùng 認. 否 nói rõ là phủ nhận. 黙 im lặng dù biết sự việc.", [
+    ["否認", "ひにん", "Phủ nhận, bác bỏ", "Tuyên bố rằng mình không thừa nhận điều bị nêu.", "容疑を否認する"],
+    ["黙認", "もくにん", "Ngầm cho qua", "Biết việc đang diễn ra và làm ngơ, khiến việc vẫn tiếp tục.", "規則違反を黙認する"],
+  ]],
+  ["年始・年頭・年末", "Sắp theo lịch. 年頭 thường đi với lời mở đầu năm, 年始 với kỳ đầu năm, 年末 với cuối năm.", [
+    ["年始", "ねんし", "Đầu năm", "始 gợi lúc bắt đầu. Hay gặp khi nói lịch nghỉ đầu năm.", "年始の休業"],
+    ["年頭", "ねんとう", "Đầu năm, dịp mở đầu năm", "頭 gợi đầu. Thường dùng trong lời chào hoặc thông điệp đầu năm.", "年頭のあいさつ"],
+    ["年末", "ねんまつ", "Cuối năm", "末 gợi đoạn cuối. Dùng khi nói công việc hoặc lịch cuối năm.", "年末の大掃除"],
+  ]],
+  ["半数・大半", "半数 là một nửa số lượng. 大半 là phần lớn.", [
+    ["半数", "はんすう", "Một nửa số lượng", "Trong 100 người, 半数 là 50 người.", "参加者の半数"],
+    ["大半", "たいはん", "Phần lớn, đại đa số", "大 nhấn phần chiếm nhiều. Trong 100 người, có thể là 80 người.", "参加者の大半"],
+  ]],
+  ["半減・折半", "Giảm còn một nửa so với trước, hay chia thành hai phần bằng nhau cho hai bên?", [
+    ["半減", "はんげん", "Giảm còn một nửa", "減 gợi giảm. So số lượng sau với chính số lượng trước.", "売上が半減する"],
+    ["折半", "せっぱん", "Chia đôi", "Chia chi phí hoặc lợi ích thành hai phần ngang nhau. Chú ý せっぱん có っ.", "費用を折半する"],
+  ]],
+  ["判決・裁判・公判", "Phân biệt quá trình xét xử, phiên tòa hình sự công khai và quyết định của tòa.", [
+    ["判決", "はんけつ", "Phán quyết", "決 gợi quyết định. Tòa tuyên phán quyết về vụ án.", "判決を言い渡す"],
+    ["裁判", "さいばん", "Việc xét xử", "Cách gọi rộng cho việc tòa án xem xét và giải quyết vụ việc.", "民事裁判"],
+    ["公判", "こうはん", "Phiên xét xử hình sự tại tòa", "公 gợi công khai. Hay gặp trong bản tin khi nói đến lần mở phiên xử.", "初公判が開かれる"],
+  ]],
+  ["下品・上品", "Cùng 品 và đọc ひん. 下 gợi thô tục, 上 gợi thanh nhã.", [
+    ["下品", "げひん", "Thô tục, kém thanh nhã", "Thường đánh giá lời nói hay hành vi thiếu lịch sự.", "下品な冗談"],
+    ["上品", "じょうひん", "Thanh nhã, tao nhã", "Đánh giá phong thái, cách ăn nói hoặc màu sắc tạo cảm giác tinh tế.", "上品な話し方"],
+  ]],
+  ["分割・分散・分断", "Cùng 分. Hình dung chia phần, phân ra nhiều nơi, hay cắt đứt liên hệ.", [
+    ["分割", "ぶんかつ", "Chia thành nhiều phần", "割 gợi chia khối. Có thể chia một khoản tiền thành nhiều lần trả.", "分割払い"],
+    ["分散", "ぶんさん", "Phân tán", "散 gợi rải ra. Tránh dồn tiền, người hoặc rủi ro vào cùng một nơi.", "リスクを分散する"],
+    ["分断", "ぶんだん", "Chia cắt", "断 gợi đứt. Việc chia làm mất kết nối giữa hai phần.", "地域が分断される"],
+  ]],
+  ["文頭・文末", "Cùng 文. 頭 nhận diện đầu câu, 末 nhận diện cuối câu.", [
+    ["文頭", "ぶんとう", "Đầu câu", "頭 gợi đầu. Vị trí mở đầu của câu.", "文頭に接続詞を置く"],
+    ["文末", "ぶんまつ", "Cuối câu", "末 gợi đoạn cuối. Phần kết câu có thể ảnh hưởng sắc thái.", "文末の表現"],
+  ]],
+  ["変換・変形・変質", "Đổi dạng biểu diễn, đổi hình dáng, hay đổi tính chất?", [
+    ["変換", "へんかん", "Chuyển đổi", "換 gợi đổi từ hệ, dạng hoặc cấu trúc biểu diễn này sang dạng khác.", "文字コードを変換する"],
+    ["変形", "へんけい", "Biến dạng", "形 gợi hình dáng. Kim loại bị uốn cong do lực tác động.", "衝撃で金属が変形する"],
+    ["変質", "へんしつ", "Biến chất", "質 gợi tính chất. Chất bên trong thay đổi theo thời gian hoặc môi trường.", "熱で成分が変質する"],
+  ]],
+  ["変身・変装", "Cả hai có thể làm người khác nhìn mình khác đi. 身 gợi hóa thành một dạng khác. 装 gợi đổi vẻ ngoài để che thân phận.", [
+    ["変身", "へんしん", "Biến hình, lột xác", "Nhân vật từ dạng bình thường hóa thành anh hùng.", "ヒーローに変身する"],
+    ["変装", "へんそう", "Cải trang", "Đổi trang phục hoặc trang điểm để khó bị nhận ra.", "変装して街を歩く"],
+  ]],
+  ["詭弁・弁解・弁明", "Phân biệt lý lẽ đánh tráo, lời phân bua và lời giải trình lập trường.", [
+    ["詭弁", "きべん", "Ngụy biện", "Lời có vẻ hợp lý nhưng đánh tráo hoặc che giấu chỗ sai của lập luận.", "詭弁を弄する"],
+    ["弁解", "べんかい", "Phân bua, biện bạch", "Lời giải thích để tự bảo vệ khi bị trách, chẳng hạn vì sao đến muộn.", "遅刻について弁解する"],
+    ["弁明", "べんめい", "Giải trình, biện minh", "Trình bày hoàn cảnh hoặc lập trường của mình, thường trong tình huống chính thức.", "弁明の機会を与える"],
+  ]],
+  ["面談・面会", "Nhấn nội dung trao đổi thì nhìn 談. Nhấn việc được gặp người kia thì nhìn 会.", [
+    ["面談", "めんだん", "Gặp trực tiếp để trao đổi", "談 gợi nói chuyện. Quản lý hẹn nhân viên trao đổi về công việc.", "上司と面談する"],
+    ["面会", "めんかい", "Gặp mặt, vào thăm", "会 gợi gặp. Hay gặp trong quy định thăm bệnh nhân, gặp người đang được quản lý.", "入院中の友人に面会する"],
+  ]],
+  ["開演・講演", "Cùng 演. 開 cho biết buổi diễn bắt đầu, 講 cho biết có người diễn thuyết.", [
+    ["開演", "かいえん", "Bắt đầu buổi biểu diễn", "開 gợi mở màn. Nhìn vé để biết giờ bắt đầu.", "午後七時開演"],
+    ["講演", "こうえん", "Bài nói chuyện, diễn thuyết", "講 gợi giảng hoặc nói về một chủ đề trước người nghe.", "専門家の講演を聞く"],
+  ]],
+  ["満潮・干潮", "Cùng nhìn vạch nước trên một cọc ven bờ. 満 là mực cao nhất, 干 là mực thấp nhất trong chu kỳ.", [
+    ["満潮", "まんちょう", "Triều cao nhất", "満 gợi đầy. Nước che phần đá trước đó lộ ra.", "満潮で岩が隠れる"],
+    ["干潮", "かんちょう", "Triều thấp nhất", "干 gợi khô. Nước xuống thấp và bãi đá lộ ra.", "干潮時に岩場が現れる"],
+  ]],
+  ["慣行・慣習・習慣", "Thông lệ trong thực tế, tập tục của cộng đồng, hay thói quen lặp lại?", [
+    ["慣行", "かんこう", "Thông lệ, cách làm lâu nay", "行 gợi cách thực hiện. Hay nói về thực tiễn của một ngành hoặc tổ chức.", "商取引の慣行"],
+    ["慣習", "かんしゅう", "Tập tục, lệ cộng đồng", "Thực hành đã bén rễ trong một nhóm hoặc xã hội qua thời gian.", "地域の慣習"],
+    ["習慣", "しゅうかん", "Thói quen", "Hành động đã thành nếp vì lặp lại. Thường dùng cho sinh hoạt cá nhân.", "朝に散歩する習慣"],
+  ]],
+  ["歓喜・喚起", "Cùng đọc かんき. 喜 là niềm vui. 起 gợi khơi một phản ứng lên.", [
+    ["歓喜", "かんき", "Vui mừng khôn xiết", "Thường dùng trước một tin hoặc kết quả làm mọi người vỡ òa.", "勝利の歓喜"],
+    ["喚起", "かんき", "Khơi gợi, đánh thức", "Khơi sự chú ý hay quan tâm của người khác.", "注意を喚起する"],
+  ]],
+  ["監禁・換金", "Cùng đọc かんきん. 禁 gợi giam giữ. 金 là tiền mặt.", [
+    ["監禁", "かんきん", "Giam giữ, giữ người trái ý muốn", "Người bị giữ và không thể tự do rời đi.", "監禁事件"],
+    ["換金", "かんきん", "Đổi ra tiền mặt", "換 gợi đổi. Đổi tài sản hay phiếu quà thành tiền.", "商品券を換金する"],
+  ]],
+  ["頑固・頑迷", "固 gợi giữ chặt ý mình. 迷 nhấn sự cố chấp đến mức khó tiếp nhận lý lẽ.", [
+    ["頑固", "がんこ", "Cứng đầu, kiên cố", "Người không dễ đổi ý. Nghĩa mở rộng dùng cho thứ khó thay đổi hoặc khó làm mất đi.", "頑固な汚れ"],
+    ["頑迷", "がんめい", "Bảo thủ mù quáng, cố chấp", "Thiên về phê phán thái độ khép kín trước cách nghĩ khác.", "頑迷な態度"],
+  ]],
+  ["兼用・兼任", "Cùng 兼. 用 là hai công dụng. 任 là hai chức vụ.", [
+    ["兼用", "けんよう", "Dùng chung hoặc dùng cho hai mục đích", "Một phòng dùng cả để học và làm việc.", "書斎と仕事部屋を兼用する"],
+    ["兼任", "けんにん", "Kiêm nhiệm", "Một người đảm nhiệm từ hai vai trò trở lên.", "二つの役職を兼任する"],
+  ]],
+  ["献金・献血", "Cùng 献. Nhìn thứ được hiến là tiền hay máu.", [
+    ["献金", "けんきん", "Đóng góp tiền", "金 là tiền. Hay gặp trong ngữ cảnh đóng góp chính trị.", "政治献金"],
+    ["献血", "けんけつ", "Hiến máu", "血 là máu. Người đủ điều kiện hiến máu tại điểm tiếp nhận.", "献血に協力する"],
+  ]],
+  ["浸水・浸透", "Nước tràn vào một chỗ, hay chất lỏng ngấm dần qua vật liệu?", [
+    ["浸水", "しんすい", "Bị ngập nước", "Nước từ bên ngoài tràn vào nhà, xe hoặc khu vực.", "大雨で床上浸水した"],
+    ["浸透", "しんとう", "Thấm, ngấm sâu", "透 gợi xuyên qua. Nước ngấm vào đất, hoặc một ý tưởng dần được nhiều người tiếp nhận.", "水が土に浸透する"],
+  ]],
+  ["先行・専攻", "Cùng せんこう. 先 là đi trước. 専 là học chuyên.", [
+    ["先行", "せんこう", "Đi trước, làm trước", "Diễn ra sớm hơn phần khác, chẳng hạn bán vé sớm cho hội viên.", "先行販売"],
+    ["専攻", "せんこう", "Chuyên ngành, học chuyên về", "Môn hoặc lĩnh vực sinh viên chọn học chuyên sâu.", "経済学を専攻する"],
+  ]],
+  ["専用・専売", "Cùng 専. 用 chỉ dành riêng để dùng. 売 chỉ dành độc quyền để bán.", [
+    ["専用", "せんよう", "Dùng riêng, dành riêng", "Chỉ người hay mục đích được nêu mới dùng, chẳng hạn chỗ đỗ xe cho khách.", "お客様専用駐車場"],
+    ["専売", "せんばい", "Bán độc quyền", "Quyền bán thuộc về một chủ thể nhất định.", "専売制度"],
+  ]],
+  ["談合・談判・談話", "Cùng 談. Xem cuộc nói chuyện là thông đồng, thương lượng trực tiếp hay lời phát biểu.", [
+    ["談合", "だんごう", "Thông đồng, dàn xếp với nhau", "Thường nói nhà thầu thỏa thuận ngầm trước về giá hay người sẽ trúng.", "入札談合"],
+    ["談判", "だんぱん", "Thương lượng, nói chuyện để đòi giải quyết", "Thường gặp ở 直談判, trực tiếp gặp người có trách nhiệm để yêu cầu giải quyết.", "責任者に直談判する"],
+    ["談話", "だんわ", "Cuộc nói chuyện, lời phát biểu", "Trong tin tức, thường là lời phát biểu chính thức nêu quan điểm.", "首相の談話"],
+  ]],
+  ["陳述・陳情", "述 gợi trình bày sự việc. 情 gợi nêu hoàn cảnh cùng lời thỉnh cầu.", [
+    ["陳述", "ちんじゅつ", "Trình bày, khai báo", "Trình bày điều đã thấy hoặc lập trường, chẳng hạn trước tòa.", "法廷で意見を陳述する"],
+    ["陳情", "ちんじょう", "Trình kiến nghị", "Người dân trình bày tình hình và đề nghị cơ quan giải quyết.", "市に陳情する"],
+  ]],
+  ["鎮火・沈下", "Cùng ちんか. 火 gợi lửa đã tắt. 下 gợi nền đất lún xuống.", [
+    ["鎮火", "ちんか", "Đám cháy tắt, dập được lửa", "鎮 gợi làm yên. Dùng khi lửa đã được dập tắt hoàn toàn.", "火災が鎮火する"],
+    ["沈下", "ちんか", "Lún, chìm xuống", "沈 và 下 đều gợi chuyển động xuống.", "地盤沈下"],
+  ]],
 
 ]
