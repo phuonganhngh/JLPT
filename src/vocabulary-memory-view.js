@@ -34,7 +34,48 @@ function tideDiagram(high) {
   `))
 }
 
+function waterMeasure(type, label, reference) {
+  const arrowEnd = reference - 4
+  return figure(type, label, svg('0 0 260 92', `
+    <path d="M11 26h166v37H11Z" fill="#659bbd" opacity=".24"/>
+    <path d="M11 26h166" stroke="#365b71" stroke-width="2"/>
+    <path d="M11 63h166" stroke="#aa8650" stroke-width="3"/>
+    <path d="M11 81h166" stroke="currentColor" stroke-dasharray="4 4" opacity=".6"/>
+    <path d="M73 30V${arrowEnd}M69 35l4-5 4 5M69 ${arrowEnd - 5}l4 5 4-5" fill="none" stroke="#568a78" stroke-width="2" stroke-linecap="round"/>
+    <g fill="currentColor" font-size="13"><text x="186" y="30">Mặt nước</text><text x="186" y="67">Đáy</text><text x="186" y="85">Mốc đo</text></g>
+  `))
+}
+
 const diagrams = {
+  'line-break': () => figure('line-break', 'Con trỏ rời cuối dòng trên rồi về đầu dòng dưới', svg('0 0 250 75', `
+    <path d="M25 19h129M25 59h129" fill="none" stroke="#568a78" stroke-width="2" opacity=".4"/>
+    <path d="M162 10v18M27 49v18" stroke="#aa8650" stroke-width="3"/>
+    <path d="M171 19h19v21H33m8-6-8 6 8 6" fill="none" stroke="currentColor" stroke-width="2"/>
+  `)),
+  'track-marks': () => figure('track-marks', 'Dấu chân còn lại ở nơi người đã đi qua', svg('0 0 250 73', `
+    <path d="M18 63c52-8 107 5 158-14 27-10 41-21 53-34" fill="none" stroke="#568a78" opacity=".27" stroke-width="2"/>
+    <g fill="#aa8650" opacity=".75"><ellipse cx="54" cy="53" rx="5" ry="9" transform="rotate(70 54 53)"/><ellipse cx="83" cy="61" rx="5" ry="9" transform="rotate(73 83 61)"/><ellipse cx="111" cy="47" rx="5" ry="9" transform="rotate(64 111 47)"/><ellipse cx="139" cy="52" rx="5" ry="9" transform="rotate(58 139 52)"/></g>
+    <path d="M110 37l21-14h33" fill="none" stroke="currentColor" opacity=".6"/>
+    <text x="170" y="26" fill="currentColor" font-size="13">Dấu còn lại</text>
+  `)),
+  'step-back': () => figure('step-back', 'Một bước tiến theo mũi tên trên, rồi một bước lùi theo mũi tên dưới', svg('0 0 250 80', `
+    <g fill="currentColor" font-size="13" text-anchor="middle"><text x="125" y="15">Tiến một bước</text><text x="125" y="76">Lùi một bước</text></g>
+    <path d="M62 26h126m-10-7 10 7-10 7" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M188 55H62m10-7-10 7 10 7" fill="none" stroke="#aa8650" stroke-width="3"/>
+  `)),
+  'cat-back': () => figure('cat-back', 'Nét cong lưng mèo nổi bật so với phần còn lại', svg('0 0 250 75', `
+    <path d="M65 56c-28-5-35-27-14-36m19 34c11-40 62-49 101-6" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M70 54l-3 16m80-22 3 22m21-22 9-13 7 6 8-4 2 11-9 11-18 3" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M83 27q35-32 67-7" fill="none" stroke="#aa8650" stroke-width="2" stroke-dasharray="3 4"/>
+  `)),
+  'water-level': () => waterMeasure('water-level', 'Đo từ mốc quy ước đến mặt nước', 81),
+  'water-depth': () => waterMeasure('water-depth', 'Đo từ mặt nước xuống đáy', 63),
+  'water-gate': () => figure('water-gate', 'Bên trái cửa hạ chặn nước, bên phải cửa nâng cho nước đi qua', svg('0 0 260 78', `
+    <g fill="#659bbd" opacity=".38"><path d="M12 32h50v23H12Z"/><path d="M147 42h102v13H147Z"/></g>
+    <path d="M62 17v39M198 10v25" stroke="#aa8650" stroke-width="8"/>
+    <path d="M159 47h72m-6-4 6 4-6 4" fill="none" stroke="#365b71" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle" font-size="13"><text x="63" y="73">Hạ cửa</text><text x="198" y="73">Nâng cửa</text></g>
+  `)),
   'braille-cell': () => figure('braille-cell', 'Ô chữ nổi với sáu vị trí chấm, trong đó ba chấm nhô lên', svg('0 0 240 81', `
     <rect x="54" y="7" width="53" height="68" rx="8" fill="none" stroke="#568a78" stroke-width="2"/>
     <g fill="#568a78"><circle cx="70" cy="22" r="5"/><circle cx="70" cy="41" r="5"/><circle cx="90" cy="22" r="5"/></g>
@@ -421,6 +462,8 @@ const diagrams = {
 }
 
 const semanticPictures = {
+  'thaw-food': '<path class="memory-viewfinder" d="M33 16h42v34H33z"/><path class="memory-lead" d="M86 33h31m-6-5 6 5-6 5"/><path class="memory-water" d="M130 24q12 14 12 22a12 12 0 1 1-24 0q0-8 12-22Z"/>',
+  'unpack-file': '<rect class="memory-viewfinder" x="19" y="16" width="38" height="39" rx="4"/><path class="memory-alternative" d="M37 19v34"/><path class="memory-lead" d="M64 35h29m-6-5 6 5-6 5"/><path class="memory-hill" d="M100 10h43v12h-43zm0 21h43v12h-43zm0 21h43v12h-43z"/>',
   sprout: '<path class="memory-barrier" d="M18 52h124"/><path class="memory-lead" d="M82 53V21q-16-18-37-10 5 21 37 22 16-21 36-14-6 18-36 21"/>',
   collision: '<rect class="memory-viewfinder" x="10" y="21" width="35" height="28" rx="5"/><rect class="memory-viewfinder" x="115" y="21" width="35" height="28" rx="5"/><path class="memory-lead" d="M28 35h43m-6-5 6 5-6 5m67-5H90m6-5-6 5 6 5"/><path fill="#9a6242" d="m81 17 3 13 11-4-9 9 9 9-11-4-3 12-3-12-11 4 9-9-9-9 11 4z"/>',
   disagreement: '<path class="memory-viewfinder" d="M9 8h51v27H31l-11 10V35H9zm91 23h51v27h-11v10l-11-10h-29z"/><path class="memory-lead" d="M23 22h23m-11-6v12m80 17h22"/><path class="memory-barrier" d="m84 18-10 18h11l-9 16"/>',

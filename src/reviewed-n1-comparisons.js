@@ -1565,5 +1565,189 @@ export const reviewedN1Comparisons = [
     ["鎮火", "ちんか", "Đám cháy tắt, dập được lửa", "鎮 gợi làm yên. Dùng khi lửa đã được dập tắt hoàn toàn.", "火災が鎮火する"],
     ["沈下", "ちんか", "Lún, chìm xuống", "沈 và 下 đều gợi chuyển động xuống.", "地盤沈下"],
   ]],
+  ["搬送・搬入", "搬送 nhấn việc chở tới nơi tiếp nhận. 搬入 nhấn chở đồ vào một địa điểm.", [
+    ["搬送", "はんそう", "Vận chuyển tới nơi tiếp nhận", "送 gợi gửi đi. Hay gặp khi cấp cứu đưa người bệnh đến bệnh viện.", "患者を病院に搬送する"],
+    ["搬入", "はんにゅう", "Chở hoặc đưa vào", "入 là vào. Đồ được chuyển qua cửa vào kho hay khu trưng bày.", "会場に機材を搬入する"],
+  ]],
+  ["編成・編入・再編", "Cùng 編, nhìn xem đang lập đội hình, nhập vào hệ thống có sẵn hay tổ chức lại.", [
+    ["編成", "へんせい", "Tổ chức, sắp xếp thành một đội", "成 gợi hình thành. Gom thành viên vào các đội hoặc lập một lịch chương trình.", "チームを編成する"],
+    ["編入", "へんにゅう", "Nhập vào một tổ chức hoặc hệ thống có sẵn", "入 là vào. Có thể vào học ở bậc đã học dở tại nơi khác.", "大学の三年次に編入する"],
+    ["再編", "さいへん", "Tái tổ chức", "再 gợi một lần nữa. Sắp xếp lại các bộ phận đã tồn tại.", "組織を再編する"],
+  ]],
+  ["愛着・愛用・愛護", "Cùng 愛. Chữ còn lại gợi sự gắn bó, thường dùng hoặc chăm sóc bảo vệ.", [
+    ["愛着", "あいちゃく", "Sự gắn bó, quyến luyến", "着 gợi bám. Lâu ngày, tình cảm gắn với vật hoặc nơi quen thuộc.", "故郷に愛着がある"],
+    ["愛用", "あいよう", "Ưa dùng, thường xuyên dùng", "用 là dùng. Luôn chọn một món vì thấy hợp và thích dùng.", "愛用の万年筆"],
+    ["愛護", "あいご", "Yêu thương, bảo vệ", "護 là bảo vệ. Tình thương đi kèm chăm sóc và giữ cho đối tượng an toàn.", "動物愛護"],
+  ]],
+  ["開館・開店・開業", "館 là cơ sở như bảo tàng. 店 là cửa hàng. 業 là bắt đầu hành nghề hoặc kinh doanh.", [
+    ["開館", "かいかん", "Mở cửa cơ sở", "Thư viện hoặc bảo tàng mở cửa cho công chúng, theo giờ hoặc nhân dịp ra mắt.", "図書館は九時に開館する"],
+    ["開店", "かいてん", "Mở cửa tiệm, khai trương", "店 gợi cửa hàng. Có thể là giờ mở cửa mỗi ngày hoặc lần đầu tiệm mở.", "開店時間を確認する"],
+    ["開業", "かいぎょう", "Khai nghiệp, bắt đầu kinh doanh", "業 gợi hoạt động kinh doanh hoặc hành nghề. Thường nói về việc mở cơ sở mới.", "歯科医院を開業する"],
+  ]],
+  ["開示・公開", "開示 nhấn việc cung cấp thông tin được yêu cầu hoặc cần thông báo. 公開 nhấn mở cho công chúng.", [
+    ["開示", "かいじ", "Công bố hoặc cung cấp thông tin", "示 gợi cho thấy. Có thể cung cấp thông tin cho một người có quyền yêu cầu.", "情報開示を請求する"],
+    ["公開", "こうかい", "Công khai, mở cho công chúng", "公 gợi công chúng. Đưa phim, tư liệu hoặc nơi chốn ra cho công chúng tiếp cận.", "資料をウェブで公開する"],
+  ]],
+  ["開戦・改選・回線", "Cùng đọc かいせん. 戦 là chiến tranh, 選 là bầu chọn, 線 là đường dây.", [
+    ["開戦", "かいせん", "Bắt đầu chiến tranh", "開 gợi mở đầu, 戦 là chiến tranh.", "開戦前の交渉"],
+    ["改選", "かいせん", "Bầu lại", "改 gợi làm lại, 選 gợi bầu chọn. Tổ chức bầu lại các ghế hoặc chức vụ.", "役員を改選する"],
+    ["回線", "かいせん", "Đường truyền, đường dây", "線 là đường truyền tín hiệu như điện thoại hoặc Internet.", "インターネット回線"],
+  ]],
+  ["傷害・損害・冷害", "Cùng 害. Xem thiệt hại là thương tích, tổn thất nói chung hay do rét.", [
+    ["傷害", "しょうがい", "Gây thương tích, thương tích", "Sắc thái thường gặp trong tin tức và pháp lý, nhấn tổn hại thân thể.", "傷害事件"],
+    ["損害", "そんがい", "Tổn thất, thiệt hại", "Số tiền, tài sản hoặc lợi ích bị mất do một sự việc.", "損害を賠償する"],
+    ["冷害", "れいがい", "Thiệt hại do lạnh", "Lạnh bất thường làm hại cây trồng hoặc sản lượng.", "冷害で米の収穫が減る"],
+  ]],
+  ["外形・外観・外面", "Cùng chỉ bên ngoài, nhưng lần lượt nhấn hình dáng, vẻ nhìn thấy và mặt ngoài.", [
+    ["外形", "がいけい", "Hình dáng bên ngoài", "形 gợi đường bao hoặc hình khối có thể đo được.", "部品の外形寸法"],
+    ["外観", "がいかん", "Vẻ ngoài, diện mạo", "観 gợi nhìn. Diện mạo một công trình hoặc sản phẩm nhìn từ bên ngoài.", "建物の外観を保つ"],
+    ["外面", "がいめん", "Bề mặt ngoài, mặt bên ngoài", "面 là mặt. Có thể nói mặt ngoài của vật hoặc phía biểu hiện ra ngoài.", "容器の外面を洗う"],
+  ]],
+  ["再三・再度", "再三 nhắc việc đã lặp đi lặp lại. 再度 chỉ một lần nữa.", [
+    ["再三", "さいさん", "Nhiều lần, hết lần này đến lần khác", "Thường đi với việc từng phải nhắc hoặc yêu cầu nhiều lần.", "再三注意する"],
+    ["再度", "さいど", "Một lần nữa", "度 gợi một lượt. Thực hiện thêm một lần, chẳng hạn kiểm tra hồ sơ.", "書類を再度確認する"],
+  ]],
+  ["再会・再開", "Cùng đọc さいかい. 会 là gặp lại người. 開 là mở lại hoặc tiếp tục một việc.", [
+    ["再会", "さいかい", "Gặp lại", "会 gợi gặp. Hai người gặp lại sau một khoảng thời gian xa cách.", "旧友と再会する"],
+    ["再開", "さいかい", "Mở lại, tiếp tục", "開 gợi mở. Cửa hàng mở lại hoặc hoạt động tiếp tục sau một lần gián đoạn.", "営業を再開する"],
+  ]],
+  ["再起・再生・再現", "Cùng 再. Chú ý cái quay trở lại là người, sự sống/hoạt động, hay một hình ảnh hoặc tình huống.", [
+    ["再起", "さいき", "Gượng dậy, trở lại sau thất bại hoặc sa sút", "起 gợi đứng dậy. Người hay tổ chức nỗ lực trở lại sau khó khăn.", "再起を図る"],
+    ["再生", "さいせい", "Tái sinh, phục hồi; phát lại", "生 gợi sống lại khi phục hồi nguồn lực. Với 動画, chỉ việc phát nội dung đã ghi.", "動画を再生する"],
+    ["再現", "さいげん", "Tái hiện, tái tạo", "現 gợi hiện ra. Làm cho cảnh, trạng thái hoặc kết quả xuất hiện lại.", "実験結果を再現する"],
+  ]],
+  ["成功・成立・成就", "Cùng 成. Nhìn điều đã đạt là kết quả tốt, việc có hiệu lực hay ước nguyện thành hiện thực.", [
+    ["成功", "せいこう", "Thành công", "Kết quả diễn ra tốt theo mục tiêu, như một dự án đạt mục tiêu.", "計画が成功する"],
+    ["成立", "せいりつ", "Được xác lập, có hiệu lực", "Điều kiện đã đủ để thỏa thuận hoặc luật được xác lập.", "契約が成立する"],
+    ["成就", "じょうじゅ", "Thành tựu, đạt ước nguyện", "Thường nói điều đã cầu mong hoặc theo đuổi nay thành hiện thực. Chú ý 成 đọc じょう.", "願いが成就する"],
+  ]],
+  ["成否・採否", "Cùng 否. 成否 hỏi thành hay bại. 採否 hỏi có chọn hoặc chấp nhận hay không.", [
+    ["成否", "せいひ", "Thành hay bại", "成 gợi thành công. Đánh giá kết quả của một dự án hoặc kế hoạch.", "計画の成否を分ける"],
+    ["採否", "さいひ", "Chấp nhận hay bác bỏ", "採 gợi chọn dùng. Có thể dùng với ứng viên, bài báo hoặc một phương án.", "提案の採否を決める"],
+  ]],
+  ["対案・名案", "Cùng 案. 対 là đề án đưa ra đối ứng. 名 khen ý tưởng rất hay.", [
+    ["対案", "たいあん", "Đề xuất đối ứng, phương án thay thế", "Đem ra một phương án khác để trả lời phương án đang được bàn.", "予算案に対案を出す"],
+    ["名案", "めいあん", "Ý tưởng hay", "Đánh giá ý tưởng là rất tốt hoặc giải được vấn đề.", "名案を思いつく"],
+  ]],
+  ["絶対・相対", "Phân biệt giá trị độc lập với giá trị khi đặt trong quan hệ so sánh.", [
+    ["絶対", "ぜったい", "Tuyệt đối, nhất định", "Khi nói 絶対評価, dùng một tiêu chí cố định để chấm.", "絶対評価"],
+    ["相対", "そうたい", "Tương đối, xét trong quan hệ", "Khi nói 相対評価, kết quả được xác định qua so sánh với các thành viên khác.", "相対評価"],
+  ]],
+  ["対応・応対", "Hai chữ đảo chỗ. 対応 dùng rộng cho tình huống, yêu cầu hoặc sự tương thích. 応対 tập trung vào việc tiếp chuyện người.", [
+    ["対応", "たいおう", "Xử lý, ứng phó, đáp ứng", "Chọn cách xử lý vấn đề hoặc đáp ứng điều kiện.", "問い合わせに対応する"],
+    ["応対", "おうたい", "Tiếp đón, ứng đáp", "Đón và trao đổi với người đến hoặc người gọi điện.", "来客に応対する"],
+  ]],
+  ["対決・対峙", "対決 hướng đến cuộc đối đầu để phân thắng bại. 対峙 nhấn trạng thái hai bên đối mặt nhau.", [
+    ["対決", "たいけつ", "Đối đầu", "決 gợi giải quyết hoặc phân định trong cuộc tranh chấp hay thi đấu.", "決勝で対決する"],
+    ["対峙", "たいじ", "Đối mặt, đứng giằng co", "Hai bên ở vị trí đối diện hoặc giữ hai lập trường đối đầu.", "双方が対峙する"],
+  ]],
+  ["対談・対話・対面", "談 là cuộc trò chuyện, 話 nhấn trao đổi, 面 nhấn gặp mặt trực tiếp.", [
+    ["対談", "たいだん", "Cuộc trò chuyện giữa hai người", "Hay dùng với cuộc trò chuyện có chủ đề để đăng, ghi hình hoặc phát sóng.", "作家との対談"],
+    ["対話", "たいわ", "Đối thoại", "Trao đổi để hiểu quan điểm hoặc tìm tiếng nói chung.", "住民との対話を重ねる"],
+    ["対面", "たいめん", "Gặp trực tiếp, mặt đối mặt", "Nhấn hai người có mặt cùng nơi, như phỏng vấn trực tiếp.", "対面で面接する"],
+  ]],
+  ["大吉・大凶", "Hai đầu đối lập trên quẻ おみくじ. 吉 là may, 凶 là xấu.", [
+    ["大吉", "だいきち", "Đại cát", "Rút được quẻ rất may.", "おみくじで大吉を引く"],
+    ["大凶", "だいきょう", "Đại hung", "Rút được quẻ rất xấu. Lưu ý 凶 đọc きょう.", "おみくじで大凶を引く"],
+  ]],
+  ["偉大・雄大", "偉 gợi sự vĩ đại đáng kính. 雄 gợi cảnh quan rộng lớn, hùng vĩ.", [
+    ["偉大", "いだい", "Vĩ đại", "Thường khen nhân vật hoặc thành tựu có tầm ảnh hưởng lớn.", "偉大な功績"],
+    ["雄大", "ゆうだい", "Hùng vĩ, rộng lớn", "Thường tả cảnh quan hoặc quy mô gây ấn tượng vì rộng lớn.", "雄大な山並み"],
+  ]],
+  ["退席・退場・退去", "席 là chỗ ngồi hoặc cuộc họp. 場 là sân hay khu diễn ra sự kiện. 去 là rời khỏi địa điểm đang ở.", [
+    ["退席", "たいせき", "Rời chỗ ngồi, rời cuộc họp", "Rời cuộc họp giữa chừng hoặc rời bàn.", "会議の途中で退席する"],
+    ["退場", "たいじょう", "Rời sân, rời hội trường", "Ra khỏi sân hoặc địa điểm diễn ra sự kiện. Cầu thủ cũng có thể bị buộc rời sân.", "選手が退場する"],
+    ["退去", "たいきょ", "Rời khỏi nơi đang ở", "Rời nhà, phòng thuê hoặc một nơi theo yêu cầu hay vì hết quyền sử dụng.", "賃貸住宅から退去する"],
+  ]],
+  ["退任・引退・解任", "Rời chức vụ, rời sự nghiệp, hay bị bên có thẩm quyền cho thôi chức?", [
+    ["退任", "たいにん", "Thôi đảm nhiệm chức vụ", "任 gợi vai trò. Có thể thôi chức vì hết nhiệm kỳ.", "任期満了で退任する"],
+    ["引退", "いんたい", "Giải nghệ, rút khỏi hoạt động", "Rút khỏi đời thi đấu hoặc một sự nghiệp, chẳng hạn một vận động viên giải nghệ.", "現役を引退する"],
+    ["解任", "かいにん", "Cách chức, cho thôi nhiệm vụ", "解 gợi gỡ bỏ chức vụ. Bên có thẩm quyền quyết định cho người đó thôi giữ chức.", "取締役を解任する"],
+  ]],
+  ["早退・退社", "早退 luôn nhấn rời sớm. 退社 có thể là rời văn phòng sau giờ làm hoặc thôi việc tùy câu.", [
+    ["早退", "そうたい", "Về sớm", "早 gợi sớm. Rời trường hoặc nơi làm việc trước giờ bình thường.", "体調不良で早退する"],
+    ["退社", "たいしゃ", "Rời văn phòng hoặc thôi việc", "時刻 như 六時に thường nói giờ rời công ty. 会社を退社する có thể nói về thôi việc.", "六時に退社する"],
+  ]],
+  ["配達・配分・配当", "Cùng 配. Phân biệt giao tới người nhận, chia nguồn lực và khoản chia cho người có cổ phần.", [
+    ["配達", "はいたつ", "Giao hàng, chuyển phát", "達 gợi tới đích. Đưa món đồ đến đúng người hoặc địa chỉ.", "荷物を配達する"],
+    ["配分", "はいぶん", "Phân bổ", "分 gợi chia phần. Chia thời gian hoặc ngân sách cho các hạng mục.", "予算を配分する"],
+    ["配当", "はいとう", "Cổ tức; phần được chia", "Trong tài chính thường chỉ phần lợi nhuận chi trả cho cổ đông.", "株主に配当を支払う"],
+  ]],
+  ["背後・背面", "Cùng 背. 後 chỉ vị trí ở phía sau. 面 chỉ chính mặt sau của vật.", [
+    ["背後", "はいご", "Phía sau", "Đứng ở vị trí đằng sau người hoặc vật. Có thể nói nguyên nhân ẩn phía sau sự việc.", "背後から声をかける"],
+    ["背面", "はいめん", "Mặt sau", "面 là mặt. Đầu cắm có thể nằm ngay trên bề mặt phía sau của thiết bị.", "機器の背面に端子がある"],
+  ]],
+  ["名義・姓名・命名", "Dùng tên ai đứng giấy tờ, ghi họ tên, hay đặt tên mới?", [
+    ["名義", "めいぎ", "Tên đứng trên giấy tờ", "Thường đi với tài khoản, hợp đồng hoặc tài sản đứng tên một người.", "本人名義の口座"],
+    ["姓名", "せいめい", "Họ và tên", "姓 là họ, 名 là tên. Nhìn ô điền cả hai trên giấy tờ.", "姓名を記入する"],
+    ["命名", "めいめい", "Đặt tên", "Đặt tên cho đứa trẻ, công trình hoặc thứ mới được tìm thấy.", "新しい品種に命名する"],
+  ]],
+  ["名声・汚名・売名", "Danh tiếng tốt, tiếng xấu, hay hành động tự đánh bóng tên tuổi?", [
+    ["名声", "めいせい", "Danh tiếng, tên tuổi được trọng vọng", "Thường dùng với danh tiếng được gây dựng nhờ thành tựu.", "名声を得る"],
+    ["汚名", "おめい", "Ô danh, tiếng xấu", "汚 gợi vết bẩn. Danh dự bị hoen ố vì một sự việc.", "汚名をそそぐ"],
+    ["売名", "ばいめい", "Tự quảng bá để kiếm danh", "売 gợi đem tên ra chào bán. Thường có sắc thái chê việc làm chỉ để nổi tiếng.", "売名行為"],
+  ]],
+  ["明記・明言・明示", "Cùng 明. 記 là ghi, 言 là nói, 示 là chỉ ra rõ ràng.", [
+    ["明記", "めいき", "Ghi rõ", "Dùng khi thông tin được viết tường minh trong văn bản hoặc hợp đồng.", "契約書に条件を明記する"],
+    ["明言", "めいげん", "Nói rõ, tuyên bố rõ", "Dùng khi người nói nêu thẳng kết luận hoặc lập trường.", "辞任しないと明言する"],
+    ["明示", "めいじ", "Chỉ rõ, nêu rõ", "Dùng rộng cho việc trình bày rõ điều kiện hay tiêu chí, bằng chữ hoặc cách thể hiện khác.", "判断基準を明示する"],
+  ]],
+  ["類例・同類・分類", "Cùng 類. Tìm ví dụ tương tự, nhận ra cùng nhóm, hay thực hiện việc chia nhóm?", [
+    ["類例", "るいれい", "Trường hợp tương tự", "例 gợi trường hợp. Tìm sự việc khác có đặc điểm tương tự để đối chiếu.", "過去の類例を探す"],
+    ["同類", "どうるい", "Cùng loại", "同 là cùng. Hai đối tượng có thể xếp vào cùng một loại.", "同類の商品"],
+    ["分類", "ぶんるい", "Phân loại", "分 gợi chia. Chủ động xếp nhiều đối tượng thành từng nhóm theo tiêu chí.", "資料を分類する"],
+  ]],
+  ["回送・回想", "Cùng かいそう. 送 là chuyển đi. 想 là nghĩ lại.", [
+    ["回送", "かいそう", "Điều chuyển, chuyển tiếp", "Trên bảng xe, 回送 chỉ xe đang di chuyển để điều chuyển, không đón khách.", "回送列車"],
+    ["回想", "かいそう", "Hồi tưởng", "想 gợi nghĩ. Tâm trí quay về chuyện từng xảy ra.", "学生時代を回想する"],
+  ]],
+  ["見解・理解・曲解", "Cùng 解. Nhìn xem đây là quan điểm, sự hiểu đúng nội dung hay cách hiểu bóp méo.", [
+    ["見解", "けんかい", "Quan điểm, nhận định", "見 gợi nhìn nhận. Đây là cách một người hay tổ chức nhìn vấn đề.", "公式見解を示す"],
+    ["理解", "りかい", "Hiểu, nắm được", "理 gợi lẽ. Nắm được ý và nguyên do của nội dung đã nghe hoặc đọc.", "説明を理解する"],
+    ["曲解", "きょっかい", "Hiểu lệch, bóp méo ý", "曲 gợi cong. Hiểu theo cách méo đi so với ý định ban đầu.", "発言を曲解する"],
+  ]],
+  ["解体・分解", "Tháo dỡ một kết cấu, hay tách thành các phần để thấy bên trong?", [
+    ["解体", "かいたい", "Tháo dỡ, giải thể", "体 gợi toàn bộ kết cấu. Dỡ nhà hoặc giải thể một tổ chức.", "古い建物を解体する"],
+    ["分解", "ぶんかい", "Tháo rời, phân giải", "分 gợi chia ra. Tách thiết bị thành linh kiện hoặc chất thành thành phần nhỏ hơn.", "機械を分解する"],
+  ]],
+  ["海草・海藻", "Cùng đọc かいそう. Trong cách dùng sinh học, 草 là thực vật có hoa ở biển, 藻 là tảo biển.", [
+    ["海草", "かいそう", "Cỏ biển", "草 gợi thực vật như アマモ có rễ và hoa.", "海草のアマモ"],
+    ["海藻", "かいそう", "Tảo biển, rong biển", "藻 gợi tảo như ワカメ hoặc コンブ.", "海藻のワカメ"],
+  ]],
+  ["軽傷・軽症", "Cùng đọc けいしょう. 傷 là vết thương. 症 là triệu chứng hay tình trạng bệnh.", [
+    ["軽傷", "けいしょう", "Bị thương nhẹ", "傷 nhắc đến thương tích, chẳng hạn bị xước khi xảy ra tai nạn.", "事故で軽傷を負う"],
+    ["軽症", "けいしょう", "Tình trạng bệnh nhẹ", "症 nhắc đến mức độ triệu chứng hoặc bệnh.", "軽症の患者"],
+  ]],
+  ["在宅・在室・在中", "Cùng 在 chỉ sự có mặt. Xem người ở nhà, ở phòng hay vật nằm trong bì.", [
+    ["在宅", "ざいたく", "Ở nhà", "宅 gợi nhà. Thường gặp khi nói làm việc tại nhà.", "在宅勤務"],
+    ["在室", "ざいしつ", "Đang có mặt trong phòng", "室 là phòng. Có thể dùng để báo người phụ trách đang có mặt.", "担当者は在室中です"],
+    ["在中", "ざいちゅう", "Có ở bên trong", "中 là trong. Ghi trên phong bì để chỉ giấy tờ bên trong.", "応募書類在中"],
+  ]],
+  ["在住・在留・滞在", "住 nhấn nơi sống, 留 nhấn tư cách hoặc việc lưu trú, 滞在 chỉ một đợt ở lại.", [
+    ["在住", "ざいじゅう", "Cư trú, sống tại", "住 gợi nơi sinh sống. Thường nói người ở lâu tại thành phố hoặc quốc gia nào.", "東京在住"],
+    ["在留", "ざいりゅう", "Lưu trú, cư trú", "Thường gặp trong giấy tờ hoặc tư cách cư trú của người nước ngoài.", "在留資格"],
+    ["滞在", "たいざい", "Ở lại trong một khoảng thời gian", "Nhấn một đợt lưu lại, chẳng hạn ba ngày ở Osaka.", "大阪に三日間滞在する"],
+  ]],
+  ["水位・水深", "Cùng mặt nước. 水位 đo từ mốc quy ước đến mặt. 水深 đo từ mặt xuống đáy.", [
+    ["水位", "すいい", "Mực nước", "位 gợi vị trí. Mặt sông cao hay thấp so với một mốc đo cố định.", "川の水位が上がる"],
+    ["水深", "すいしん", "Độ sâu của nước", "深 là sâu. Đo từ mặt nước xuống đáy ở vị trí đó.", "水深を測る"],
+  ]],
+  ["水洗・推薦", "Cùng đọc すいせん. 洗 là rửa bằng nước. 薦 là tiến cử.", [
+    ["水洗", "すいせん", "Rửa hoặc xả bằng nước", "洗 gợi rửa. Nước được dùng để rửa hay xả trôi chất bẩn.", "水洗トイレ"],
+    ["推薦", "すいせん", "Giới thiệu, tiến cử", "Đề xuất một người hay một lựa chọn phù hợp.", "候補者を推薦する"],
+  ]],
+  ["生後・生前・生誕", "後 chỉ thời gian sau khi sinh. 生前 nhìn lại lúc một người còn sống. 誕 chỉ sự ra đời.", [
+    ["生後", "せいご", "Sau khi sinh", "Đếm tuổi từ lúc sinh, nhất là với trẻ nhỏ.", "生後三か月"],
+    ["生前", "せいぜん", "Sinh thời, lúc còn sống", "Nhìn lại những việc một người làm khi họ còn sống.", "祖父が生前に書いた手紙"],
+    ["生誕", "せいたん", "Sự ra đời", "誕 gợi sinh ra. Hay dùng khi kỷ niệm ngày sinh của một nhân vật.", "生誕百年"],
+  ]],
+  ["生息・生存", "Cùng 生. 生息 tập trung nơi loài sống. 生存 tập trung việc còn sống, còn tồn tại.", [
+    ["生息", "せいそく", "Sinh sống, có mặt trong sinh cảnh", "Thường dùng cho động vật trong một khu vực hoặc môi trường sống.", "湿地に生息する鳥"],
+    ["生存", "せいぞん", "Sống sót, tồn tại", "存 gợi còn tồn tại. Dùng để hỏi còn sống hay điều kiện cần để sống.", "生存者を確認する"],
+  ]],
+  ["正解・正答", "解 gợi lời giải hoặc lựa chọn đúng. 答 gợi đáp án đúng, thường dùng trong chấm điểm.", [
+    ["正解", "せいかい", "Lời giải, lựa chọn đúng", "Dùng tự nhiên khi tìm ra đáp án của câu đố hoặc khi nhận ra một lựa chọn là đúng.", "クイズの正解"],
+    ["正答", "せいとう", "Câu trả lời đúng", "Tập trung vào đáp án được chấm đúng. Hay gặp trong báo cáo số câu hoặc tỷ lệ đúng.", "正答率を調べる"],
+  ]],
 
 ]
