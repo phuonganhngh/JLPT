@@ -1,0 +1,37 @@
+// Existing N1 headwords with a concrete image or contrast that recalls the meaning.
+const entries = [
+  ['手掛かり', ['て', 'がかり'], 'Manh mối để lần ra sự thật. Nghĩa cụ thể là chỗ vịn tay.',
+    'handhold', 'Tay có chỗ bám thì leo tiếp được. Vụ án có manh mối thì lần tiếp được.',
+    '防犯カメラの映像が事件解決の手掛かりになった。', 'Hình ảnh từ camera an ninh trở thành manh mối giúp phá án.'],
+  ['見落とす', ['み', 'おとす'], 'Bỏ sót thứ lẽ ra phải nhìn thấy.',
+    'overlook', 'Mắt rà từ dòng 1 xuống dòng 3. Dòng 2 đã “rơi” khỏi tầm nhìn.',
+    '書類の小さな誤りを見落とした。', 'Tôi bỏ sót một lỗi nhỏ trong tài liệu.'],
+  ['食い違う', ['くい', 'ちがう'], 'Không khớp nhau, thường nói về lời kể, số liệu hoặc ý kiến.',
+    'mismatch', 'Cùng một cuộc hẹn, người nhớ 10 giờ, người nhớ 12 giờ. Hai lời kể lệch nhau.',
+    '二人の証言が食い違っている。', 'Lời khai của hai người không khớp nhau.'],
+  ['打ち切る', ['うち', 'きる'], 'Dừng hẳn một việc khi nó còn đang diễn ra.',
+    'stop', 'Cắt ngang đường thời gian. Phần còn lại theo kế hoạch bị bỏ.',
+    'その番組は三回で打ち切られた。', 'Chương trình đó bị dừng sau ba tập.'],
+  ['根回し', ['ね', 'まわし'], 'Trao đổi trước với những người liên quan để việc sau đó diễn ra thuận lợi.',
+    'consult', 'Cuộc họp chưa bắt đầu, người đề xuất đã đi hỏi từng bên.',
+    '会議の前に、関係者に根回しをしておいた。', 'Trước cuộc họp, tôi đã trao đổi trước với những người liên quan.'],
+  ['行き詰まる', ['いき', 'づまる'], 'Lâm vào bế tắc, không tiến thêm được.',
+    'dead-end', 'Đang đi thì đường bị chặn kín → công việc cũng có thể rơi vào ngõ cụt.',
+    '交渉が行き詰まり、新しい案を出した。', 'Đàm phán rơi vào bế tắc, nên chúng tôi đưa ra phương án mới.'],
+  ['余波', ['よ', 'は'], 'Hệ quả còn lan hoặc kéo dài sau một biến cố.',
+    'afterwave', 'Viên sỏi đã chìm, vòng sóng ngoài xa vẫn còn chạy. Nhớ 余 là phần còn lại.',
+    '値上げの余波が取引先にも及んだ。', 'Hệ quả của đợt tăng giá lan cả đến các đối tác.'],
+  ['本音', ['ほん', 'ね'], 'Suy nghĩ hoặc cảm xúc thật trong lòng.',
+    'honest', 'Miệng nói “Để lần sau nhé”. Trong lòng nghĩ “Thật ra mình không muốn đi”. Phần trong lòng là 本音.',
+    '二人きりになると、彼は本音を話してくれた。', 'Khi chỉ còn hai người, anh ấy đã nói thật lòng với tôi.'],
+  ['建前', ['たて', 'まえ'], 'Lập trường thể hiện ra ngoài, thường theo phép lịch sự hoặc kỳ vọng xã hội.',
+    'outward', 'Miệng nói “Để lần sau nhé”. Trong lòng nghĩ “Thật ra mình không muốn đi”. Lời nói ra ngoài là 建前.',
+    '彼女は建前と本音を使い分けている。', 'Cô ấy biết khi nào nên nói theo phép xã giao và khi nào nên nói thật lòng.'],
+  ['頭打ち', ['あたま', 'うち'], 'Đã lên đến mức khó tăng thêm.',
+    'ceiling', 'Đường doanh số đang leo, đụng trần rồi chạy ngang.',
+    '今月に入って売上が頭打ちになった。', 'Từ đầu tháng này, doanh số đã chững lại.'],
+]
+
+export const illustratedVocabularyMemory = new Map(entries.map(([word, reading, meaning, diagram, cue, jp, vi]) => [
+  word, { reading, meaning, methods: ['image'], diagram, cue, example: [jp, vi] },
+]))

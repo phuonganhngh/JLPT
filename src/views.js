@@ -10,7 +10,7 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
-import { illustratedMemoryExamples, memorySpelling, vocabularyMemory } from './vocabulary-memory.js'
+import { memorySpelling, vocabularyMemory } from './vocabulary-memory.js'
 import { vocabularyMemorySection } from './vocabulary-memory-view.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
@@ -192,11 +192,6 @@ export function learn(ctx) {
 }
 
 export function library(ctx) {
-  if (ctx.hash === '#library/memory') {
-    return heading(ui.memoryGallery, 'Sáu ví dụ về cách nối âm hoặc hình chữ với nghĩa.', link('library', ui.back)) +
-      `<div class="memory-gallery">${illustratedMemoryExamples.map(memory =>
-        vocabularyMemorySection(memory, memory.word, { sample: true })).join('')}</div>`
-  }
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
@@ -206,9 +201,7 @@ export function library(ctx) {
         ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword))))
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
-  const tools = link('reading', `${icon('reading')} ${ui.reading}`)
-  return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`,
-    ctx.level === 'N1' && ctx.items.length ? `<div class="memory-library-links">${link('library/memory', ui.memoryGallery)}${tools}</div>` : tools) +
+  return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
     (!ctx.items.length ? blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse)) :
     `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}

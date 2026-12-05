@@ -6,6 +6,13 @@ const figure = (type, description, contents) =>
 const svg = (viewBox, contents) =>
   `<svg viewBox="${viewBox}" aria-hidden="true" focusable="false">${contents}</svg>`
 
+function spokenAndThought(type, description) {
+  return figure(type, description, `<div class="memory-voices">
+    <div class="${type === 'outward' ? 'memory-emphasis' : ''}"><strong>建前</strong><span>「また今度ね」</span></div>
+    <div class="${type === 'honest' ? 'memory-emphasis' : ''}"><strong>本音</strong><span>「本当は行きたくない」</span></div>
+  </div>`)
+}
+
 const diagrams = {
   eel: () => figure('eel', 'Thúc con lươn bơi nhanh hơn', svg('0 0 260 72', `
     <path class="memory-water" d="M9 58q15-5 30 0t30 0m116 0q15-5 30 0t30 0M20 15q13-5 26 0t26 0m124 0q13-5 26 0t26 0"/>
@@ -17,13 +24,6 @@ const diagrams = {
   remaining: () => figure('remaining', 'Phần đã sử dụng và khoảng còn trống để cải thiện', `
     <div class="memory-space"><span>${ui.memoryUsedSpace}</span><strong>${ui.memoryFreeSpace}</strong></div>
     <figcaption lang="vi">Còn chỗ để làm thêm.</figcaption>`),
-
-  forecast: () => figure('forecast', 'Từ dữ liệu hiện tại dự kiến kết quả tương lai', `
-    <div class="memory-forecast">
-      <div><strong>${ui.memoryNow}</strong><small lang="vi">Dữ liệu đang có</small></div>
-      <div class="memory-forecast-arrow"><span>見込む</span>${svg('0 0 80 16', '<path d="M1 8h74" stroke-dasharray="4 4"/><path d="m69 2 7 6-7 6"/>')}</div>
-      <div><strong>${ui.memoryFuture}</strong><small lang="vi">Kết quả dự kiến</small></div>
-    </div>`),
 
   threads: () => figure('threads', 'Hai sợi chỉ màu khác nhau bị rối, khó lần theo từng sợi', `
     <div class="memory-threads">
@@ -75,18 +75,66 @@ const diagrams = {
     <div class="memory-cut"><span>${ui.memoryBefore}</span><i aria-hidden="true"></i><span>${ui.memoryAfter}</span><i aria-hidden="true"></i></div>`),
 
   transfer: () => figure('transfer', 'Cùng một người được chuyển từ phòng kế toán sang phòng kinh doanh', `
-    <div class="memory-forecast">
+    <div class="memory-pair">
       <div><strong>経理部</strong><small lang="vi">Phòng kế toán</small></div>
       <span class="memory-arrow" aria-hidden="true">→</span>
       <div><strong>営業部</strong><small lang="vi">Phòng kinh doanh</small></div>
     </div>`),
+
+  handhold: () => figure('handhold', 'Tay bám vào chỗ vịn, người điều tra bám vào một manh mối để lần tiếp', `
+    <div class="memory-pair">
+      <div><strong>手 → 手すり</strong><small lang="vi">Bám tay vào chỗ vịn</small></div>
+      <span class="memory-arrow" aria-hidden="true">→</span>
+      <div><strong>捜査 → 手掛かり</strong><small lang="vi">Bám vào manh mối</small></div>
+    </div>`),
+
+  overlook: () => figure('overlook', 'Ba dòng cần xem, mắt nhảy từ dòng một sang dòng ba và bỏ sót dòng hai', `
+    <ol class="memory-checklist"><li>✓ 1</li><li>2 · ${ui.memoryMissed}</li><li>✓ 3</li></ol>`),
+
+  mismatch: () => figure('mismatch', 'Hai lời khai cùng một sự việc ghi hai giờ khác nhau', `
+    <div class="memory-pair">
+      <div><strong>${ui.memoryAccount} A</strong><small>10:00</small></div>
+      <span class="memory-arrow" aria-hidden="true">≠</span>
+      <div><strong>${ui.memoryAccount} B</strong><small>12:00</small></div>
+    </div>`),
+
+  stop: () => figure('stop', 'Lịch ban đầu có năm tập. Chương trình dừng hẳn ở tập ba', `
+    <ol class="memory-episodes"><li>1</li><li>2</li><li>3</li><li><s>4</s></li><li><s>5</s></li></ol>
+    <figcaption>${ui.memoryStopped}</figcaption>`),
+
+  consult: () => figure('consult', 'Trao đổi với từng bên trước khi đưa đề xuất ra cuộc họp', `
+    <div class="memory-pair">
+      <div><strong>${ui.memoryBeforeMeeting}</strong><small lang="vi">Hỏi từng bên</small></div>
+      <span class="memory-arrow" aria-hidden="true">→</span>
+      <div><strong>${ui.memoryMeeting}</strong><small lang="vi">Đưa đề xuất ra bàn</small></div>
+    </div>`),
+
+  'dead-end': () => figure('dead-end', 'Mũi tên tiến vào ngõ cụt và dừng ở bức tường', svg('0 0 240 70', `
+    <path class="memory-alternative" d="M14 20h198v31H14"/>
+    <path class="memory-lead" d="M34 35h162m-11-8 11 8-11 8"/>
+    <path class="memory-barrier" d="M211 10v50"/>`)),
+
+  afterwave: () => figure('afterwave', 'Sỏi đã chìm, sóng vẫn lan xa', svg('0 0 240 76', `
+    <ellipse class="memory-water" cx="120" cy="33" rx="102" ry="25"/>
+    <ellipse class="memory-water" cx="120" cy="33" rx="69" ry="16"/>
+    <ellipse class="memory-water" cx="120" cy="33" rx="35" ry="8"/>
+    <path class="memory-alternative" d="M120 36v21"/>
+    <ellipse cx="120" cy="64" rx="9" ry="4" fill="var(--brown)"/>`)),
+
+  honest: () => spokenAndThought('honest', 'Làm nổi bật lời nghĩ thật trong lòng'),
+  outward: () => spokenAndThought('outward', 'Làm nổi bật lời nói ra ngoài'),
+
+  ceiling: () => figure('ceiling', 'Đường doanh số đi lên, chạm trần và chuyển sang đi ngang', svg('0 0 240 76', `
+    <path class="memory-alternative" d="M19 64H224M19 64V12"/>
+    <path class="memory-barrier" d="M86 23h129"/>
+    <path class="memory-lead" d="M21 59 48 52l24-6 26-17h112"/>`)),
 }
 
-export function vocabularyMemorySection(memory, word, { sample = false } = {}) {
+export function vocabularyMemorySection(memory, word) {
   const { reading, meaning, methods, parts, sequence, diagram, cue, note, example } = memory
   const title = `<strong>${escape(word)}</strong> <span class="memory-reading">${reading.map(segment => `<span>${escape(segment)}</span>`).join('')}</span>`
-  return `<section class="vocabulary-memory"${sample ? '' : ` aria-label="${ui.grammarMemory}"`}>
-    ${sample ? `<h2 class="memory-word" lang="ja">${title}</h2>` : `<h3>${ui.grammarMemory}</h3><p class="memory-word" lang="ja">${title}</p>`}
+  return `<section class="vocabulary-memory" aria-label="${ui.grammarMemory}">
+    <h3>${ui.grammarMemory}</h3><p class="memory-word" lang="ja">${title}</p>
     <p class="memory-meaning" lang="vi">${escape(meaning)}</p>
     ${methods.length ? `<div class="memory-methods">${methods.map(method => `<span>${ui.memoryMethod[method]}</span>`).join('')}</div>` : ''}
     ${parts ? `<div class="memory-parts">${parts.map(([kanji, kana, explanation]) =>

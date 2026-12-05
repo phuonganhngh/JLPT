@@ -1,7 +1,7 @@
+import { illustratedVocabularyMemory } from './illustrated-vocabulary-memory.js'
 import { lessonVocabularyMemory } from './lesson-vocabulary-memory.js'
 
-const acceptanceWords = ['促す', '余地', '見込む', '紛らわしい', '敢えて', '概ね']
-const variants = new Map([['あえて', '敢えて'], ['おおむね', '概ね']])
+const variants = new Map([['あえて', '敢えて'], ['おおむね', '概ね'], ['手がかり', '手掛かり']])
 
 const words = new Map([
   ['収益', {
@@ -70,16 +70,6 @@ const words = new Map([
     cue: 'Đất còn dư → còn chỗ → vẫn có thể làm thêm hoặc cải thiện.',
     example: ['まだ改善の余地がある。', 'Vẫn còn khả năng cải thiện.'],
   }],
-  ['見込む', {
-    reading: ['み', 'こむ'],
-    meaning: 'Dự kiến một kết quả hoặc con số trong tương lai.',
-    methods: ['composition', 'image'],
-    parts: [['見', 'み', 'Nhìn'], ['込む', 'こむ', 'Vào sâu']],
-    diagram: 'forecast',
-    cue: 'Từ hiện tại, nhìn sâu vào tương lai → dự kiến.',
-    note: 'Đây là hình ảnh gợi nhớ cho nghĩa “dự kiến”.',
-    example: ['来月は売上の増加を見込んでいる。', 'Dự kiến doanh thu sẽ tăng vào tháng tới.'],
-  }],
   ['敢えて', {
     reading: ['あ', 'えて'],
     meaning: 'Chủ động chọn làm một việc dù biết khó, có rủi ro hoặc dễ gây phản đối.',
@@ -100,8 +90,6 @@ const words = new Map([
   }],
 ])
 
-export const illustratedMemoryExamples = acceptanceWords.map(word => ({ word, ...words.get(word) }))
-
 export function memorySpelling(item) {
   return item.kind === 'vocabulary' ? variants.get(item.jp) : undefined
 }
@@ -109,7 +97,7 @@ export function memorySpelling(item) {
 export function vocabularyMemory(item) {
   if (item?.kind !== 'vocabulary') return
   for (const spelling of [item.jp, memorySpelling(item), ...(item.alternativeSpellings ?? [])]) {
-    const memory = words.get(spelling) ?? lessonVocabularyMemory.get(spelling)
+    const memory = words.get(spelling) ?? illustratedVocabularyMemory.get(spelling) ?? lessonVocabularyMemory.get(spelling)
     if (memory && memory.reading.join('') === item.kana) return memory
   }
 }
