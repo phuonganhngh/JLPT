@@ -16,7 +16,7 @@
 .memory-word .memory-reading::before { content: '（'; color: var(--muted); }
 .memory-word .memory-reading::after { content: '）'; color: var(--muted); }
 .memory-meaning { color: var(--muted); }
-.memory-methods { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--green-dark); font-size: .78rem; font-weight: 700; }
+.vocabulary-memory p.memory-method-note { margin: 0 0 4px; color: var(--muted); font-size: .78rem; }
 .memory-parts { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 8px; }
 .memory-parts > div { flex: 1 1 95px; }
 .memory-parts > div, .memory-sequence li > div {
@@ -78,3 +78,21 @@
 .memory-podium > * { width: 48px; min-height: 29px; padding: 3px; background: var(--card); border: 1px solid var(--border); border-radius: 5px 5px 0 0; }
 .memory-podium > strong { min-height: 46px; background: var(--green-light); color: var(--green-dark); }
 .memory-podium > :last-child { min-height: 24px; }
+
+.memory-adaptive-grid { display: grid; gap: 8px; margin-block: 8px; }
+.memory-adaptive-grid:has(> :nth-child(2)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.memory-adaptive-grid > * { min-width: 0; }
+.memory-adaptive-grid h4, .memory-meaning-cards h4 { margin: 0 0 6px; font-size: .9rem; color: var(--green-dark); }
+.memory-adaptive-card { padding: 7px; border: 1px solid var(--border); border-radius: 8px; }
+.memory-adaptive-card small, .memory-reading-links small { display: block; color: var(--muted); }
+.memory-reading-links { padding: 0; margin: 0; list-style: none; display: grid; gap: 5px; }
+.memory-reading-links li, .memory-collocation { padding: 5px 8px; background: var(--cream); border-radius: 6px; }
+.memory-reading-links mark, .comparison-summary mark { background: var(--green-light); color: var(--green-dark); }
+.memory-han { font-weight: 700; }
+.memory-collocation strong { margin-inline-end: 4px; }
+@media (max-width: 360px) {
+  .memory-adaptive-grid:has(> :nth-child(2)) { grid-template-columns: minmax(0, 1fr); }
+}
+.memory-stages { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; list-style: none; margin: 0; padding: 0; font-size: .8rem; }
+.memory-stages li { background: var(--card); padding: 5px 3px; border-radius: 5px; }
+.memory-stages .memory-stage-active { background: var(--green-light); color: var(--green-dark); font-weight: 700; }

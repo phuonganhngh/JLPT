@@ -444,5 +444,81 @@ export const reviewedN1Comparisons = [
     ['謄本', 'とうほん', 'Bản sao toàn bộ', 'Với sổ hộ tịch, nghĩ đến bản ghi toàn bộ nội dung.', '戸籍謄本を取得する'],
     ['抄本', 'しょうほん', 'Bản sao trích một phần', 'Với sổ hộ tịch, nghĩ đến bản trích thông tin của người cần chứng minh.', '戸籍抄本を提出する'],
   ]],
+  ['革新・核心', 'Cùng đọc かくしん. Cái mới thay cái cũ hay điều cốt yếu nằm ở giữa?', [
+    ['革新', 'かくしん', 'Đổi mới, cách tân', '新 là mới. Nhớ bước chuyển sang một kỹ thuật mới.', '技術革新が進む'],
+    ['核心', 'かくしん', 'Cốt lõi, điểm mấu chốt', '芯 và 心 đều có thể gợi phần ở giữa. Trong từ này viết 心.', '問題の核心に迫る'],
+  ]],
+  ['即席・足跡', 'Cùng có cách đọc そくせき. Làm ngay tại chỗ hay dấu để lại trên đường?', [
+    ['即席', 'そくせき', 'Ứng biến tại chỗ, làm ngay', '即 gợi ngay lập tức. Bất ngờ được mời rồi đứng lên phát biểu luôn.', '即席でスピーチをする'],
+    ['足跡', 'そくせき', 'Dấu chân, dấu vết để lại', '足 là chân, 跡 là dấu vết. Dấu chân cụ thể cũng thường đọc あしあと.', '先人の足跡をたどる'],
+  ]],
+  ['各種・隔週', 'かくしゅ phân theo loại, かくしゅう đếm theo tuần. Nghe kỹ âm う cuối.', [
+    ['各種', 'かくしゅ', 'Các loại, nhiều loại', '種 gợi chủng loại. Một quầy có nhiều loại hồ sơ.', '各種の書類を用意する'],
+    ['隔週', 'かくしゅう', 'Cách tuần', '週 là tuần. Có lịch tuần này, nghỉ tuần sau, rồi lại có lịch.', '隔週で教室に通う'],
+  ]],
+  ['一員・一因', 'Cùng đọc いちいん. Một người trong nhóm hay một yếu tố dẫn tới kết quả?', [
+    ['一員', 'いちいん', 'Một thành viên', '員 gợi người có tên trong nhóm, như 社員.', 'チームの一員として働く'],
+    ['一因', 'いちいん', 'Một trong các nguyên nhân', '因 gợi nguyên nhân. Một trong nhiều yếu tố khiến dự án trễ.', '人手不足が遅れの一因だ'],
+  ]],
+  ['局限・極限', 'Cùng đọc きょくげん. Khoanh phạm vi hay chạm đến mức cùng cực?', [
+    ['局限', 'きょくげん', 'Giới hạn vào một phạm vi hẹp', '局 gợi một khu vực. Khoanh vùng để ảnh hưởng chỉ ở trong đó.', '被害を一部の地域に局限する'],
+    ['極限', 'きょくげん', 'Cực hạn, giới hạn cuối cùng', '極 gợi mức tột cùng. Sức chịu đựng đã gần chạm trần.', '体力が極限に達する'],
+  ]],
+  ['触覚・触感', 'Khả năng cảm nhận bằng da hay cảm giác cụ thể của bề mặt khi chạm vào?', [
+    ['触覚', 'しょっかく', 'Xúc giác', '覚 gợi giác quan, như 視覚. Cảm nhận được khi có vật chạm da.', '指先の触覚が鋭い'],
+    ['触感', 'しょっかん', 'Cảm giác khi chạm', '感 gợi cảm giác. Sờ vào thì thấy nhẵn, nhám hoặc mềm.', '布の柔らかい触感'],
+  ]],
+  ['連覇・連敗・連発', '連 là nối tiếp. Tìm xem thứ lặp lại là chức vô địch, trận thua hay hành động.', [
+    ['連覇', 'れんぱ', 'Vô địch liên tiếp', '覇 gợi ngôi vô địch. Hai mùa liền nâng cúp.', '大会で二連覇を達成する'],
+    ['連敗', 'れんぱい', 'Thua liên tiếp', '敗 gợi thua. Hai trận liền đều mất điểm.', 'チームは三連敗した'],
+    ['連発', 'れんぱつ', 'Phát ra liên tiếp', '発 gợi phát ra. Câu hỏi nối câu hỏi, đến dồn dập.', '質問を連発する'],
+  ]],
+  ['復興・復旧・復帰・復活', 'Cùng có 復. Nhìn đối tượng đang hồi phục, sử dụng lại hay quay trở về.', [
+    ['復興', 'ふっこう', 'Tái thiết, phục hưng', '興 gợi vực dậy. Một khu vực xây dựng lại sau thiên tai.', '被災地の復興を支援する'],
+    ['復旧', 'ふっきゅう', 'Khôi phục về trạng thái hoạt động', '旧 gợi trạng thái cũ. Hệ thống có điện và chạy lại.', '停電から復旧する'],
+    ['復帰', 'ふっき', 'Trở lại vị trí hoặc hoạt động trước đó', '帰 gợi quay về. Một người đi làm lại sau thời gian nghỉ.', '職場に復帰する'],
+    ['復活', 'ふっかつ', 'Hồi sinh, xuất hiện trở lại', '活 gợi sống lại. Món cũ quay trở lại thực đơn.', '人気メニューが復活する'],
+  ]],
+  ['告白・白状', 'Cùng có thể dịch là “thú nhận”. Nhớ tình huống nói ra và sắc thái của người nói.', [
+    ['告白', 'こくはく', 'Thổ lộ, thú nhận', 'Nói ra sự thật hoặc tình cảm đã giấu, chẳng hạn tỏ tình.', '好きな人に気持ちを告白する'],
+    ['白状', 'はくじょう', 'Khai thật, thú nhận', 'Thường nói ra việc sai trái hay điều muốn giấu, có thể sau khi bị hỏi.', 'うそをついたことを白状する'],
+  ]],
+  ['抑制・抑圧', '制 gợi kiềm mức độ. 圧 gợi sức ép đè xuống.', [
+    ['抑制', 'よくせい', 'Kiềm chế, hạn chế', 'Giữ một xu hướng trong giới hạn, như phanh đà tăng chi phí.', '医療費の増加を抑制する'],
+    ['抑圧', 'よくあつ', 'Đè nén, áp bức', 'Dùng sức ép làm một nhóm người hoặc một cảm xúc bị kìm xuống.', '言論の自由を抑圧する'],
+  ]],
+  ['設立・設置・設営', 'Cùng có 設. Nhìn thứ được lập, thứ được đặt, hoặc chỗ được dựng cho một sự kiện.', [
+    ['設立', 'せつりつ', 'Thành lập', '立 gợi dựng lên. Một tổ chức mới bắt đầu tồn tại.', '会社を設立する'],
+    ['設置', 'せっち', 'Đặt, lắp đặt, thiết lập', '置 gợi đặt vào vị trí. Gắn máy vào nơi sẽ dùng.', '監視カメラを設置する'],
+    ['設営', 'せつえい', 'Dựng và bố trí địa điểm', 'Dựng bàn ghế, sân khấu hay lều để buổi sự kiện có thể diễn ra.', '会場を設営する'],
+  ]],
+  ['欠如・欠乏', 'Một thứ đáng lẽ phải có đang vắng mặt hay nguồn cung thiếu hụt?', [
+    ['欠如', 'けつじょ', 'Thiếu vắng', 'Thường nói về phẩm chất, nhận thức hay điều kiện đáng lẽ phải có.', '責任感の欠如'],
+    ['欠乏', 'けつぼう', 'Thiếu hụt, khan hiếm', '乏 gợi thiếu. Nhớ tình huống cơ thể không nhận đủ chất dinh dưỡng.', 'ビタミンが欠乏する'],
+  ]],
+  ['脚本・脚色', 'Cùng có 脚. Cầm bản kịch hay đang chuyển một câu chuyện thành kịch?', [
+    ['脚本', 'きゃくほん', 'Kịch bản', '本 gợi bản viết. Đây là văn bản chứa lời thoại và hành động.', '映画の脚本を書く'],
+    ['脚色', 'きゃくしょく', 'Chuyển thể, thêm thắt', '色 gợi tô màu. Chuyển tiểu thuyết thành kịch, hoặc thêm thắt khi kể lại.', '小説を舞台用に脚色する'],
+  ]],
+  ['確保・確定', 'Giữ cho có đủ thứ cần dùng, hay chốt để một điều hết để ngỏ?', [
+    ['確保', 'かくほ', 'Bảo đảm, giữ được', '保 gợi giữ. Giữ chỗ hoặc kiếm đủ người trước khi cần.', '必要な人員を確保する'],
+    ['確定', 'かくてい', 'Xác định, chốt', '定 gợi cố định. Từ vài ngày dự kiến chốt một ngày chính thức.', '日程が確定する'],
+  ]],
+  ['切断・決断', 'せつだん cắt một vật. けつだん chốt một lựa chọn.', [
+    ['切断', 'せつだん', 'Cắt đứt, cắt rời', '切 gợi đường cắt. Một sợi dây thành hai đoạn.', 'ケーブルを切断する'],
+    ['決断', 'けつだん', 'Quyết định dứt khoát', '決 gợi quyết định. Chọn xong và thôi do dự.', '転職を決断する'],
+  ]],
+  ['失格・失脚', 'Cùng có 失. Mất tư cách dự thi hay rơi khỏi địa vị đang giữ?', [
+    ['失格', 'しっかく', 'Mất tư cách, bị loại', '格 gợi tư cách. Vi phạm quy định và bị loại khỏi cuộc thi.', '反則で失格になる'],
+    ['失脚', 'しっきゃく', 'Mất chức, mất địa vị', '脚 gợi chân. Hình dung người mất chỗ đứng trong chính trường.', '汚職で大臣が失脚する'],
+  ]],
+  ['発足・発掘', 'ほっそく là bắt đầu hoạt động. はっくつ là đào tìm hoặc phát hiện.', [
+    ['発足', 'ほっそく', 'Bắt đầu hoạt động', '足 gợi bước chân đầu tiên của một tổ chức mới.', '新しい委員会が発足する'],
+    ['発掘', 'はっくつ', 'Khai quật, phát hiện', '掘 gợi đào. Đào lên di vật, hoặc tìm ra tài năng chưa được biết.', '遺跡を発掘する'],
+  ]],
+  ['直感・直観', 'Cùng đọc ちょっかん. Nhiều ngữ cảnh gần nghĩa nhau. Nhớ 感 qua cảm giác và 観 qua cách nhìn trực tiếp.', [
+    ['直感', 'ちょっかん', 'Trực giác, linh cảm', '感 gợi cảm giác đến ngay trước khi phân tích.', '直感を信じる'],
+    ['直観', 'ちょっかん', 'Trực quan, nhận ra trực tiếp', '観 gợi nhìn. Trong triết học, chỉ sự nắm bắt trực tiếp, không qua suy luận.', '直観によって本質を捉える'],
+  ]],
 
 ]

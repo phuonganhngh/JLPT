@@ -13,14 +13,44 @@ function comparisonDiagram([type, first, second]) {
   return `<figure class="comparison-figure">${illustrations[type]}<figcaption lang="vi">${escape(first)}</figcaption></figure>`
 }
 
+function compareText(value, peers, highlightShared) {
+  const characters = [...value]
+  const alternatives = peers.map(peer => [...peer])
+  return characters.map((character, index) => {
+    const shared = alternatives.every(peer => peer.length === characters.length
+      ? peer[index] === character
+      : peer[index] === character || peer[peer.length - characters.length + index] === character)
+    return shared === highlightShared ? `<mark>${escape(character)}</mark>` : escape(character)
+  }).join('')
+}
+
+function comparisonSummary(cards, selectedId) {
+  const rows = cards.map(({ entry, word, kana, meaning }) => {
+    const peers = cards.filter(card => card.entry.id !== entry.id)
+    return {
+      current: entry.id === selectedId ? ' aria-current="true"' : '',
+      spell: compareText(word, peers.map(card => card.word), false),
+      reading: compareText(kana, peers.map(card => card.kana), true),
+      meaning: escape(meaning),
+    }
+  })
+  if (rows.length >= 4) return `<table class="comparison-summary comparison-summary-table" aria-label="${ui.vocabularyComparison}">
+    <thead><tr><th scope="col">${ui.vocabulary}</th><th scope="col">${ui.kana}</th><th scope="col">${ui.memoryMeaning}</th></tr></thead>
+    <tbody>${rows.map(({ current, spell, reading, meaning }) => `<tr${current}>
+      <th scope="row" lang="ja">${spell}</th><td lang="ja">${reading}</td><td lang="vi">${meaning}</td></tr>`).join('')}</tbody>
+  </table>`
+  return `<div class="comparison-summary">${rows.map(({ current, spell, reading, meaning }) => `
+    <div class="comparison-summary-card"${current}>
+      <strong lang="ja">${spell}</strong><span lang="ja">${reading}</span><small lang="vi">${meaning}</small>
+    </div>`).join('')}</div>`
+}
+
 export function renderVocabularyComparison({ title, cue, cards }, selectedId) {
   return `<section class="vocabulary-comparison" aria-labelledby="vocabulary-comparison-heading">
     <h3 id="vocabulary-comparison-heading">${ui.vocabularyComparison}</h3>
-    <p class="comparison-title" lang="ja">${escape(title)}</p>
-    <div class="comparison-summary">${cards.map(({ entry, word, kana, meaning }) => `
-      <div class="comparison-summary-card"${entry.id === selectedId ? ' aria-current="true"' : ''}>
-        <strong lang="ja">${escape(word)}</strong><span lang="ja">${escape(kana)}</span><small lang="vi">${escape(meaning)}</small>
-      </div>`).join('')}</div>
+    <p class="comparison-title" lang="ja">${escape(title)}${cards.every(card => card.kana === cards[0].kana)
+      ? ` <small>${ui.memoryHomophones}</small>` : ''}</p>
+    ${comparisonSummary(cards, selectedId)}
     <p class="comparison-cue" lang="vi">${escape(cue)}</p>
     <dl class="comparison-list">${cards.map(({ entry, word, distinction, example, diagram }) => `
       <div class="comparison-entry">

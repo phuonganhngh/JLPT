@@ -2,6 +2,14 @@ import { reviewedN1Comparisons } from './reviewed-n1-comparisons.js'
 
 // Only authored contrasts are shown. A shared kanji or pronunciation alone is not a group.
 const groups = [
+  ['小柄・大柄', '小（こ）và 大（おお）đổi theo tầm vóc. Cả hai dùng 柄（がら）, với âm が hữu thanh.', [
+    ['小柄', 'こがら', 'Tầm vóc nhỏ nhắn', '小 gợi nhỏ. Nhớ âm ngắn こ trước がら.', '小柄な人'],
+    ['大柄', 'おおがら', 'Tầm vóc to lớn', '大 gợi lớn. Nhớ hai nhịp おお trước がら.', '大柄な人'],
+  ]],
+  ['見当・検討', 'Cùng đọc けんとう. Một bên là mức ước chừng, một bên là quá trình xem xét.', [
+    ['見当', 'けんとう', 'Ước chừng, phỏng đoán', '見 gợi nhìn tình hình để ước chừng.', '見当をつける'],
+    ['検討', 'けんとう', 'Xem xét, cân nhắc', '検 gợi kiểm tra. Xem kỹ các phương án trước khi chọn.', '計画を検討する'],
+  ]],
   ['中継・中断・油断', 'Tín hiệu được nối, công việc bị ngắt, còn người thì mất cảnh giác.',
     [
       ['中継', 'ちゅうけい', 'Tiếp sóng, truyền tiếp', '中 là ở giữa, 継 là nối. Có trạm giữa để đưa tín hiệu đi tiếp.', '試合を生中継する', ['relay', 'Đi qua một trạm giữa']],

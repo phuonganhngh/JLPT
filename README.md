@@ -65,3 +65,7 @@ GitHub Pages công khai chỉ phục vụ bản mã AES-256-GCM của chỉ mụ
 PDF tự giải mã và tải xuống khi xem, được kiểm tra SHA-256 trước khi giữ trên thiết bị. Nút Giữ cả bộ sách trên iPad lưu toàn bộ để dùng ngoại tuyến. Bộ ứng dụng Kitsune và khung Nét Kanji có service worker riêng, với phạm vi tách biệt để không bắt nhầm các đường dẫn N1/N2/N3. Khi có mạng, ưu tiên bản mới; khi mất mạng, dùng bản đã lưu.
 
 Đánh dấu riêng đã lưu trong trình duyệt ở tên miền Nét Kanji cũ không thể đọc tự động từ GitHub Pages. Dùng Sao lưu toàn bộ thư viện ở web cũ, sau đó vào Thư viện sách → Khôi phục bản sao lưu trong tab mới. Định dạng ZIP và ID trích dẫn được giữ nguyên; thao tác khôi phục không làm thay đổi tiến độ học N1/N2/N3. Bản sao lưu Nét Kanji nằm trong chính tab này, riêng với bản sao lưu tiến độ học của Kitsune.
+
+### Âm Hán–Việt trong chi tiết từ vựng
+
+Kitsune ưu tiên âm có sẵn trong giáo trình nếu khớp từng chữ. Những thẻ còn thiếu tra bảng âm theo chữ của Thiều Chửu, bản số hoá của catusf/tudien (CC0-1.0). Các dạng giản hoá Nhật Bản được đối chiếu với bảng biến thể của @lazy-cjk/jp-table-convert 2.0.2, do bluelovers phát hành theo giấy phép ISC, và một số biến thể được kiểm tra bổ sung. [Hán Việt tự điển](https://github.com/catusf/tudien/tree/a7dd918ecc67de8c2d15034f885d919b9295eba4) · [Bảng biến thể](https://www.npmjs.com/package/@lazy-cjk/jp-table-convert/v/2.0.2)

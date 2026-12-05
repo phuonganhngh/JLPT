@@ -56,3 +56,8 @@
 .comparison-figure svg .comparison-warning { stroke: #aa5941; }
 .comparison-flow { display: flex; align-items: center; gap: 4px; font-size: .73rem; color: var(--green-dark); }
 .comparison-flow span:first-child, .comparison-flow span:last-child { padding: 3px 5px; border-radius: 5px; background: var(--green-light); }
+
+.comparison-summary-table { display: table; width: 100%; border-collapse: collapse; text-align: start; font-size: .86rem; }
+.comparison-summary-table th, .comparison-summary-table td { padding: 4px; text-align: start; border-bottom: 1px solid var(--border); }
+.comparison-summary-table tr[aria-current] { background: var(--green-light); }
+.comparison-title small { margin-inline-start: 5px; color: var(--muted); font-weight: 400; }
