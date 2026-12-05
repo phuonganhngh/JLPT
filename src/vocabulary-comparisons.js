@@ -144,18 +144,20 @@ const groups = [
 ]
 
 const aliases = new Map([['手がかり', '手掛かり']])
-const groupByWord = new Map([...groups, ...reviewedN1Comparisons].flatMap(group =>
-  group[2].map(([word]) => [word, group])))
-const canonical = word => aliases.get(word) ?? word
+const comparisonKey = (word, kana) => JSON.stringify([aliases.get(word) ?? word, kana])
+const groupByReading = new Map([...groups, ...reviewedN1Comparisons].flatMap(group =>
+  group[2].map(([word, kana]) => [comparisonKey(word, kana), group])))
 
 export function vocabularyComparison(item, entries) {
   if (item.kind !== 'vocabulary') return
-  const group = groupByWord.get(canonical(item.jp))
-  if (!group || !group[2].some(([word, kana]) => word === canonical(item.jp) && kana === item.kana)) return
+  const key = comparisonKey(item.jp, item.kana)
+  const group = groupByReading.get(key)
+  if (!group) return
   const [title, cue, authored, kind] = group
   const cards = authored.flatMap(([word, kana, meaning, distinction, example, diagram]) => {
-    const entry = word === canonical(item.jp) ? item : entries.find(candidate =>
-      candidate.kind === 'vocabulary' && canonical(candidate.jp) === word && candidate.kana === kana)
+    const memberKey = comparisonKey(word, kana)
+    const entry = memberKey === key ? item : entries.find(candidate =>
+      candidate.kind === 'vocabulary' && comparisonKey(candidate.jp, candidate.kana) === memberKey)
     return entry ? [{ entry, word, kana, meaning, distinction, example, diagram }] : []
   })
   if (cards.length > 1) return { title, cue, cards, ...(kind && { kind }) }

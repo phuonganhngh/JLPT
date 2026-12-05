@@ -14,7 +14,7 @@ export function practiceTasks(item, items, comparison, examples) {
   const spellings = unique([item.jp, ...(item.alternativeSpellings ?? []), item.suruForm])
   const readings = unique([item.kana, item.suruKana])
   const peers = [...(comparison?.cards.map(card => card.entry) ?? []), ...items]
-    .filter(entry => entry.kind === 'vocabulary' && entry.jp !== item.jp && !entry.replacedBy)
+    .filter(entry => entry.kind === 'vocabulary' && (entry.jp !== item.jp || entry.kana !== item.kana) && !entry.replacedBy)
   const choice = (key, label, prompt, answer, alternatives, reading = false) => {
     const answers = reading ? readings : [answer]
     const distractors = unique(alternatives).filter(value => !acceptsVocabularyAnswer({ answers, reading }, value)).slice(0, 3)
@@ -22,8 +22,11 @@ export function practiceTasks(item, items, comparison, examples) {
     return { key, label, prompt, answers, options, dimension: 'recognition', reading }
   }
   const tasks = []
-  if (item.kana) tasks.push(choice('kana', '読み方を選ぶ', item.jp, item.kana, peers.map(entry => entry.kana), true))
-  if (item.vi) tasks.push(choice('meaning', '意味を選ぶ', item.jp, item.vi, peers.map(entry => entry.vi)))
+  const ambiguousSpelling = peers.some(entry => entry.jp === item.jp && entry.kana && entry.kana !== item.kana)
+  const readingPrompt = ambiguousSpelling && item.vi ? `${item.jp} · ${item.vi}` : item.jp
+  const meaningPrompt = ambiguousSpelling && item.kana ? `${item.jp}（${item.kana}）` : item.jp
+  if (item.kana && (!ambiguousSpelling || item.vi)) tasks.push(choice('kana', '読み方を選ぶ', readingPrompt, item.kana, peers.map(entry => entry.kana), true))
+  if (item.vi && (!ambiguousSpelling || item.kana)) tasks.push(choice('meaning', '意味を選ぶ', meaningPrompt, item.vi, peers.map(entry => entry.vi)))
   const confusable = comparison?.cards.filter(card => card.entry.id !== item.id && card.kana === item.kana)
   if (confusable?.length && item.vi) {
     tasks.push(choice('homophone', '同音異義語を選ぶ', [item.kana, item.vi].join(' · '), item.jp, confusable.map(card => card.word)))
@@ -41,7 +44,7 @@ export function practiceTasks(item, items, comparison, examples) {
   // Suppress fill-in when inflection or token boundaries make the target ambiguous.
   const escaped = item.jp.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   const blank = new RegExp(`(?<!\\p{Script=Han})${escaped}(?!\\p{Script=Han}|[すしさせっ])`, 'u')
-  const example = examples.find(row => blank.test(row.jp))
+  const example = !ambiguousSpelling && examples.find(row => blank.test(row.jp))
   if (example) {
     tasks.push({ key: 'blank', label: '空欄に入れる', prompt: example.jp.replace(blank, '［　］'), hint: example.vi,
       answers: unique([item.jp, item.kana, ...(item.alternativeSpellings ?? [])]), dimension: 'production', reading: true })

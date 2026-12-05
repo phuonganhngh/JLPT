@@ -73,3 +73,23 @@ test('vocabulary detail starts with five tabs and contains no offscreen lesson o
   assert.doesNotMatch(markup, /maintain \/ sustain/)
   assert.doesNotMatch(markup, /vocab-practice-question|教材例文|品質を維持する/)
 })
+
+test('same spelling with different readings keeps distinct linked cards and unambiguous practice', async () => {
+  const dive = { ...entry('潜る', 'もぐる'), id: 'dive', vi: 'lặn xuống' }
+  const pass = { ...entry('潜る', 'くぐる'), id: 'pass', vi: 'chui qua' }
+  const items = [dive, pass]
+  const comparison = vocabularyComparison(dive, items)
+  assert.equal(comparison.kind, 'reading')
+  assert.deepEqual(comparison.cards.map(card => card.entry.id), ['dive', 'pass'])
+  assert.deepEqual(vocabularyComparison(pass, items).cards.map(card => card.entry.id), ['dive', 'pass'])
+  const markup = renderVocabularyComparison(comparison, dive.id)
+  assert.match(markup, /data-id="pass" aria-label="潜る（くぐる）を開く"/)
+  assert.doesNotMatch(markup, /data-id="dive"/)
+
+  const { practiceTasks } = await import('../src/vocabulary-detail-practice.js')
+  const tasks = practiceTasks(dive, items, comparison, [])
+  const reading = tasks.find(task => task.key === 'kana')
+  assert.match(reading.prompt, /lặn xuống/)
+  assert.deepEqual(reading.options, ['くぐる', 'もぐる'])
+  assert.match(tasks.find(task => task.key === 'meaning').prompt, /もぐる/)
+})

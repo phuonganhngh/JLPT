@@ -151,7 +151,7 @@ function relatedPanel(item, items, comparison) {
     && (!curatedIds.has(entry.id) || comparison.kind === 'shared')).slice(0, 8)
   const homophones = item.kana ? peers.filter(entry => entry.kana === item.kana && !curatedIds.has(entry.id)).slice(0, 4) : []
   const sameSound = comparison?.cards.every(card => card.kana === item.kana)
-  const category = sameSound ? '同音異義語' : comparison?.kind === 'glyph' ? '類似漢字' : comparison?.kind === 'shared' ? '共通漢字' : '類義語・反対語'
+  const category = sameSound ? '同音異義語' : comparison?.kind === 'glyph' ? '類似漢字' : comparison?.kind === 'reading' ? '読み方・使い分け' : comparison?.kind === 'shared' ? '共通漢字' : '類義語・反対語'
   const authored = comparison ? `<section class="vocab-related-group"><h3>${category}</h3>${renderVocabularyComparison(comparison, item.id, han)}</section>` : ''
   const soundGroup = homophones.length ? {
     title: item.kana,

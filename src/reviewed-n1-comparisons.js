@@ -767,5 +767,99 @@ export const reviewedN1Comparisons = [
     ['含有量', 'がんゆうりょう', 'Hàm lượng, lượng chất có trong vật', 'Câu hỏi là có bao nhiêu miligam trong khẩu phần hoặc vật đang xét.', '一食当たりの塩分含有量'],
     ['濃度', 'のうど', 'Nồng độ', 'Đo mức đậm đặc. Có thể cho biết bằng phần trăm so với tổng dung dịch.', '塩水の濃度を測る'],
   ]],
+  ['所有権・選挙権・著作権', '権 là quyền. Hỏi quyền được sở hữu, được bỏ phiếu hay quyền đối với tác phẩm.', [
+    ['所有権', 'しょゆうけん', 'Quyền sở hữu', 'Có quyền đối với tài sản mình sở hữu.', '土地の所有権を移転する'],
+    ['選挙権', 'せんきょけん', 'Quyền bầu cử', 'Có quyền bỏ phiếu trong cuộc bầu cử.', '選挙権を行使する'],
+    ['著作権', 'ちょさくけん', 'Quyền tác giả', 'Quyền liên quan đến việc sử dụng tác phẩm như sách, nhạc hoặc tranh.', '著作権を侵害する'],
+  ]],
+  ['贈答品・手土産', 'Quà biếu tặng nói chung hay món quà cầm theo khi tới thăm?', [
+    ['贈答品', 'ぞうとうひん', 'Tặng phẩm, quà biếu', '品 gợi món hàng. Thường gặp khi chọn quà cho dịp biếu tặng.', '贈答品を選ぶ'],
+    ['手土産', 'てみやげ', 'Quà mang theo khi tới thăm', '手 gợi thứ cầm trên tay. Mang một hộp bánh đến nhà người quen.', '手土産に菓子を持って行く'],
+  ]],
+  ['瀬戸際・土壇場・正念場', 'Sát bờ vực, sát phút cuối, hay đoạn phải thật tập trung để quyết định kết quả?', [
+    ['瀬戸際', 'せとぎわ', 'Bờ vực, thời điểm nguy cấp', '際 gợi bờ ranh. Chỉ một bước nữa là rơi vào kết cục nghiêm trọng.', '倒産の瀬戸際に立つ'],
+    ['土壇場', 'どたんば', 'Giây phút cuối, lúc đã sát nút', 'Việc xảy ra hoặc đổi khác khi đã đến phút cuối.', '土壇場で逆転する'],
+    ['正念場', 'しょうねんば', 'Giai đoạn then chốt, lúc thử bản lĩnh nhất', 'Đây là lúc phải dốc tâm sức vì kết quả phụ thuộc vào những gì làm tiếp.', 'これからが交渉の正念場だ'],
+  ]],
+  ['好都合・不都合', 'So cùng hoàn cảnh: có lợi hoặc thuận tiện, hay gây bất tiện và trở ngại?', [
+    ['好都合', 'こうつごう', 'Thuận tiện, có lợi cho mình', 'Điều kiện bất ngờ khớp với dự tính.', 'その日程は私にとって好都合だ'],
+    ['不都合', 'ふつごう', 'Bất tiện, trở ngại', 'Kế hoạch vướng việc phải xử lý hoặc không tiện thực hiện.', '不都合があれば知らせてください'],
+  ]],
+  ['無関係・無関心', '係 gợi mối liên hệ. 心 gợi sự quan tâm trong lòng.', [
+    ['無関係', 'むかんけい', 'Không liên quan', 'Hai việc không có mối liên hệ với nhau.', 'その問題とは無関係だ'],
+    ['無関心', 'むかんしん', 'Không quan tâm', 'Một người chẳng để tâm dù sự việc có thể liên quan đến họ.', '政治に無関心だ'],
+  ]],
+  ['無意識・無自覚', 'Làm một cách vô thức, hay thiếu nhận thức về vai trò và tác động của mình?', [
+    ['無意識', 'むいしき', 'Vô thức, không chủ ý', 'Chạm tóc theo thói quen mà không nhận ra mình đang làm.', '無意識に髪を触る'],
+    ['無自覚', 'むじかく', 'Thiếu tự nhận thức', 'Không nhận ra điều mình gây ra hoặc vai trò mình đang giữ.', '発言の影響に無自覚だ'],
+  ]],
+  ['無造作・無作為', 'Làm một cách hờ hững hoặc không cầu kỳ, hay chọn mà không cố ý thiên về ai?', [
+    ['無造作', 'むぞうさ', 'Đơn giản, xuề xòa hoặc tiện tay', 'Đặt đồ tiện đâu để đó, không chăm chút cách đặt.', '荷物を無造作に置く'],
+    ['無作為', 'むさくい', 'Ngẫu nhiên, không có sự lựa chọn chủ ý', 'Rút mẫu theo cách không thiên về một người cụ thể.', '無作為に抽出する'],
+  ]],
+  ['最高潮・最高峰・最盛期', 'Đỉnh cảm xúc, đỉnh về vị thế, hay thời kỳ hưng thịnh nhất?', [
+    ['最高潮', 'さいこうちょう', 'Cao trào, mức sôi nổi nhất', 'Cảm xúc dâng tới đỉnh trong lúc sự việc diễn ra.', '盛り上がりが最高潮に達する'],
+    ['最高峰', 'さいこうほう', 'Đỉnh cao nhất, hàng đầu', '峰 là đỉnh núi. Nghĩa bóng dùng cho thứ thuộc hạng cao nhất.', '日本の最高峰は富士山だ'],
+    ['最盛期', 'さいせいき', 'Thời kỳ cực thịnh, giai đoạn cao điểm', '期 gợi một quãng thời gian. Nghĩ đến mùa hoặc thời kỳ sôi động nhất.', '観光シーズンの最盛期'],
+  ]],
+  ['最前線・第一線', 'Đứng ở tuyến sát sự việc, hay hoạt động ở vị trí hàng đầu trong nghề?', [
+    ['最前線', 'さいぜんせん', 'Tuyến đầu, hàng đầu nơi sự việc diễn ra', '最前 là trước nhất. Thường gợi nơi trực tiếp đối mặt với vấn đề.', '災害対応の最前線に立つ'],
+    ['第一線', 'だいいっせん', 'Tuyến đầu, vị trí hoạt động hàng đầu', 'Thường nói người đang làm việc tích cực ở hàng đầu một lĩnh vực.', '第一線で活躍する'],
+  ]],
+  ['最大限・最低限', '限 là giới hạn. 大 gợi cao nhất có thể, 低 gợi mức sàn cần giữ.', [
+    ['最大限', 'さいだいげん', 'Tối đa, hết mức có thể', 'Dùng năng lực đến mức cao nhất.', '能力を最大限に生かす'],
+    ['最低限', 'さいていげん', 'Tối thiểu, thấp nhất cần thiết', 'Giữ ít nhất mức an toàn cơ bản.', '最低限の安全を確保する'],
+  ]],
+  ['図る・測る', 'Cùng đọc はかる. Cố đạt một mục tiêu hay đo một đại lượng?', [
+    ['図る', 'はかる', 'Tìm cách đạt được, mưu tính', 'Nghĩ đến việc tìm cách nâng hiệu quả.', '業務の効率化を図る'],
+    ['測る', 'はかる', 'Đo đạc', 'Dùng dụng cụ để có số đo chiều dài, nhiệt độ hoặc thời gian.', '体温を測る'],
+  ]],
+  ['収まる・納まる・治まる', 'Cùng đọc おさまる. Vừa vào chỗ, được bàn giao hay triệu chứng dịu xuống?', [
+    ['収まる', 'おさまる', 'Nằm gọn, lắng lại', '収 gợi thu vào phạm vi. Các món đồ vừa nằm trong hộp.', '荷物が箱に収まる'],
+    ['納まる', 'おさまる', 'Được giao hoặc đặt đúng nơi', '納 gợi đưa tới nơi phải nhận. Hàng về đúng cửa hàng.', '品物が店に納まる'],
+    ['治まる', 'おさまる', 'Dịu đi, lắng xuống', '治 gợi ổn lại. Cơn đau giảm dần.', '痛みが治まる'],
+  ]],
+  ['省みる・顧みる', 'Cùng đọc かえりみる. Soi lại việc mình làm, hay nhìn lại và để tâm đến điều gì?', [
+    ['省みる', 'かえりみる', 'Tự xét lại, tự nhìn lại', '省 gợi tự kiểm điểm như trong 反省.', '自分の行動を省みる'],
+    ['顧みる', 'かえりみる', 'Ngoảnh nhìn, nhớ lại hoặc bận tâm', 'Thường gặp với ～を顧みず khi hành động mà gạt một điều sang bên.', '危険を顧みず人を助ける'],
+  ]],
+  ['綻びる・滅びる', 'ほころびる là bung đường may. ほろびる là sụp đổ hoặc biến mất.', [
+    ['綻びる', 'ほころびる', 'Bung chỉ, sổ đường may', '糸 gợi sợi chỉ. Mép áo đã xổ vài mũi.', '袖の縫い目が綻びる'],
+    ['滅びる', 'ほろびる', 'Diệt vong, tiêu vong', '滅 gợi tiêu diệt. Một vương quốc không còn tồn tại.', '王国が滅びる'],
+  ]],
+  ['授かる・授ける', 'Cùng một sự trao nhận. 授かる nhìn từ phía người nhận, 授ける nhìn từ phía người trao.', [
+    ['授かる', 'さずかる', 'Được ban, được nhận', 'Người được nhận kiến thức hay điều quý giá.', '先生から知恵を授かる', ['flow', 'Từ thầy', 'Mình nhận']],
+    ['授ける', 'さずける', 'Trao, ban, truyền dạy', 'Người trao kiến thức cho học trò.', '弟子に技を授ける', ['flow', 'Mình trao', 'Cho học trò']],
+  ]],
+  ['隔たる・隔てる', 'Hai thứ tự có một khoảng cách, hoặc có thứ ngăn chúng ra.', [
+    ['隔たる', 'へだたる', 'Cách nhau, cách biệt', 'Đo khoảng cách sẵn có giữa hai nơi hoặc hai thế hệ.', '二つの町は十キロ隔たっている'],
+    ['隔てる', 'へだてる', 'Ngăn cách, chia ra', 'Bức tường là thứ tạo ra sự ngăn cách.', '壁が二つの部屋を隔てる'],
+  ]],
+  ['告げる・述べる', 'Báo một thông tin cho người khác, hay diễn đạt nội dung, ý kiến của mình?', [
+    ['告げる', 'つげる', 'Báo, cho biết', 'Phát tin hoặc nói để người kia biết một sự việc.', '結果を本人に告げる'],
+    ['述べる', 'のべる', 'Trình bày, phát biểu', 'Nói có nội dung, chẳng hạn trình bày lý do.', '反対の理由を述べる'],
+  ]],
+  ['耽る・老ける', 'Cùng đọc ふける. Đắm mình vào một việc hay trông già đi?', [
+    ['耽る', 'ふける', 'Mải mê, đắm chìm', 'Tâm trí mải trong một hoạt động hay dòng suy nghĩ.', '物思いに耽る'],
+    ['老ける', 'ふける', 'Già đi, trông già', '老 là già. Gương mặt trông già hơn trước.', '実年齢より老けて見える'],
+  ]],
+  ['駆ける・賭ける', 'Cùng đọc かける. 駆 gợi chạy nhanh. 賭 gợi đặt cược.', [
+    ['駆ける', 'かける', 'Chạy nhanh, lao đi', 'Di chuyển bằng chân. Nhớ người chạy lên cầu thang.', '階段を駆け上がる'],
+    ['賭ける', 'かける', 'Đặt cược, đánh cược', 'Đem tiền hoặc điều quan trọng ra đặt vào kết quả.', '勝負に金を賭ける'],
+  ]],
+  ['潜る（もぐる／くぐる）', 'Cùng viết 潜る. もぐる đi vào phía dưới hoặc bên trong, くぐる đi xuyên qua bên dưới một vật.', [
+    ['潜る', 'もぐる', 'Lặn xuống, chui vào bên dưới', 'Từ mặt nước đi xuống dưới, hoặc chui sâu vào trong chăn.', '海に潜る', ['flow', 'Mặt nước', 'Xuống dưới nước']],
+    ['潜る', 'くぐる', 'Chui qua bên dưới hoặc xuyên qua', 'Đi vào một đầu, luồn dưới cổng rồi ra đầu bên kia.', '門を潜る', ['flow', 'Trước cổng', 'Qua dưới cổng']],
+  ], 'reading'],
+  ['避ける（よける／さける）・裂ける', 'よける thường là né vật đang tới. さける thường là tránh tình huống. 裂ける cũng đọc さける và nói vật bị rách.', [
+    ['避ける', 'よける', 'Né, tránh sang một bên', 'Né quả bóng đang bay tới người mình.', '飛んできたボールを避ける'],
+    ['避ける', 'さける', 'Tránh, phòng để khỏi gặp', 'Lên lịch để không gặp giờ đông người.', '混雑を避ける'],
+    ['裂ける', 'さける', 'Bị rách, toạc ra', 'Vải bị xé tách thành đường rách.', '布が裂ける'],
+  ], 'reading'],
+  ['掲げる・提げる・捧げる', 'Vật được giơ lên cho thấy, xách để nó rủ xuống, hay dâng lên cho ai?', [
+    ['掲げる', 'かかげる', 'Giơ cao, treo lên, nêu ra', 'Treo cờ cho mọi người thấy, hoặc công bố một mục tiêu.', '旗を掲げる'],
+    ['提げる', 'さげる', 'Xách, cầm để rủ xuống', 'Túi treo xuống từ bàn tay.', '手に袋を提げる'],
+    ['捧げる', 'ささげる', 'Dâng, hiến, dành trọn', 'Dâng hoa cho ai, hoặc dành cả đời cho một việc.', '故人に花を捧げる'],
+  ]],
 
 ]

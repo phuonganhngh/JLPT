@@ -53,12 +53,15 @@ export function renderVocabularyComparison({ title, cue, cards }, selectedId, ha
       ? ` <small>${ui.memoryHomophones}</small>` : ''}</p>
     ${comparisonSummary(cards, selectedId, han)}
     <p class="comparison-cue" lang="vi">${escape(cue)}</p>
-    <dl class="comparison-list">${cards.map(({ entry, word, distinction, example, diagram }) => `
+    <dl class="comparison-list">${cards.map(({ entry, word, kana, distinction, example, diagram }) => {
+      const displayWord = cards.some(peer => peer.word === word && peer.kana !== kana) ? `${word}（${kana}）` : word
+      return `
       <div class="comparison-entry">
-        <dt lang="ja">${entry.id === selectedId ? escape(word) :
-          `<button type="button" class="comparison-open" data-action="item" data-id="${escape(entry.id)}" aria-label="${escape(word)}を開く">${escape(word)} <span aria-hidden="true">›</span></button>`}</dt>
+        <dt lang="ja">${entry.id === selectedId ? escape(displayWord) :
+          `<button type="button" class="comparison-open" data-action="item" data-id="${escape(entry.id)}" aria-label="${escape(displayWord)}を開く">${escape(displayWord)} <span aria-hidden="true">›</span></button>`}</dt>
         <dd><div>${distinction ? `<p lang="vi">${escape(distinction)}</p>` : ''}${example ? `<small lang="ja">${escape(example)}</small>` : ''}</div>
           ${diagram ? comparisonDiagram(diagram) : ''}</dd>
-      </div>`).join('')}</dl>
+      </div>`
+    }).join('')}</dl>
   </section>`
 }
