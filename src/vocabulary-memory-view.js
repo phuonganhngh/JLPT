@@ -314,6 +314,11 @@ const semanticPictures = {
   disagreement: '<path class="memory-viewfinder" d="M9 8h51v27H31l-11 10V35H9zm91 23h51v27h-11v10l-11-10h-29z"/><path class="memory-lead" d="M23 22h23m-11-6v12m80 17h22"/><path class="memory-barrier" d="m84 18-10 18h11l-9 16"/>',
   target: '<circle class="memory-viewfinder" cx="108" cy="32" r="28"/><circle class="memory-hill" cx="108" cy="32" r="18"/><circle cx="108" cy="32" r="6" fill="#925f45"/><path class="memory-lead" d="m16 52 91-20-10-4m10 4-7 8"/>',
   deviation: '<path class="memory-alternative" d="M13 20h130M13 55h130"/><path class="memory-lead" d="M13 37h58l68-30m-9-2 9 2-5 7"/>',
+  sever: '<circle class="memory-viewfinder" cx="24" cy="33" r="13"/><circle class="memory-viewfinder" cx="136" cy="33" r="13"/><path class="memory-lead" d="M37 33h28m30 0h28"/><path class="memory-barrier" d="m73 24 14 18m0-18L73 42"/>',
+  excerpt: '<path class="memory-viewfinder" d="M19 7h44v50H19zm77 10h45v40H96z"/><path class="memory-alternative" d="M27 18h28m-28 24h28m49-15h29m-29 18h29"/><path class="memory-lead" d="M27 30h28m12 0h23m-5-5 5 5-5 5m19 0h29"/>',
+  chain: '<rect class="memory-viewfinder" x="18" y="23" width="39" height="21" rx="10"/><rect class="memory-hill" x="61" y="23" width="39" height="21" rx="10"/><rect class="memory-viewfinder" x="104" y="23" width="39" height="21" rx="10"/><path class="memory-lead" d="M47 33h23m20 0h23"/>',
+  density: '<rect class="memory-viewfinder" x="17" y="11" width="48" height="45" rx="6"/><rect class="memory-viewfinder" x="95" y="11" width="48" height="45" rx="6"/><path d="M27 21h.1m10 0h.1m10 0h.1m9 0h.1M27 33h.1m10 0h.1m10 0h.1m9 0h.1M27 45h.1m10 0h.1m10 0h.1m9 0h.1m50-19h.1m18 17h.1" fill="none" stroke="var(--green-dark)" stroke-linecap="round" stroke-width="4"/>',
+  indirect: '<circle class="memory-viewfinder" cx="25" cy="45" r="7"/><circle class="memory-viewfinder" cx="135" cy="45" r="7"/><path class="memory-alternative" d="M32 45h96"/><path class="memory-lead" d="M32 43q47-62 95-5m-8-1 8 1-3-8"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {

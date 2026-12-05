@@ -520,5 +520,75 @@ export const reviewedN1Comparisons = [
     ['直感', 'ちょっかん', 'Trực giác, linh cảm', '感 gợi cảm giác đến ngay trước khi phân tích.', '直感を信じる'],
     ['直観', 'ちょっかん', 'Trực quan, nhận ra trực tiếp', '観 gợi nhìn. Trong triết học, chỉ sự nắm bắt trực tiếp, không qua suy luận.', '直観によって本質を捉える'],
   ]],
+  ['出産・出生・出世', 'Sản phụ sinh con, đứa trẻ chào đời, hay người lớn thăng tiến?', [
+    ['出産', 'しゅっさん', 'Sinh con, sinh nở', '産 gợi sinh nở. Nhìn từ phía người mẹ hoặc cuộc sinh.', '妻が無事に出産した'],
+    ['出生', 'しゅっしょう', 'Chào đời, sự ra đời', '生 gợi sự ra đời. Nhớ qua thông tin khai sinh của đứa trẻ.', '出生届を提出する'],
+    ['出世', 'しゅっせ', 'Thăng tiến, thành đạt', '世 gợi vị thế ngoài xã hội. Người đã đi làm vươn lên trong sự nghiệp.', '会社で出世する'],
+  ]],
+  ['欠航・出航', 'Cùng có 航. Chuyến đã lên lịch bị hủy hay con tàu rời cảng?', [
+    ['欠航', 'けっこう', 'Hủy chuyến tàu hoặc chuyến bay', '欠 gợi một chuyến bị khuyết trên bảng giờ.', '台風でフェリーが欠航する'],
+    ['出航', 'しゅっこう', 'Rời cảng, rời bến', '出 gợi đi ra. Con tàu đã rời cảng.', '船が港を出航する'],
+  ]],
+  ['決済・決算', '済 gợi trả cho xong một khoản. 算 gợi tính sổ cuối kỳ.', [
+    ['決済', 'けっさい', 'Thanh toán, tất toán giao dịch', 'Số tiền đã được trả và giao dịch hoàn tất.', 'カードで決済する'],
+    ['決算', 'けっさん', 'Kết toán cuối kỳ', 'Kế toán tổng hợp các khoản của cả kỳ để chốt sổ.', '年度末に決算を行う'],
+  ]],
+  ['欠陥・血管', 'Cùng đọc けっかん. Một lỗi của sản phẩm hay một ống dẫn máu?', [
+    ['欠陥', 'けっかん', 'Khiếm khuyết, lỗi', '欠 gợi phần thiếu hoặc lỗi làm vật không đạt yêu cầu.', '製品の欠陥が見つかる'],
+    ['血管', 'けっかん', 'Mạch máu', '血 là máu, 管 là ống. Máu đi qua hệ thống ống trong cơ thể.', '血管を血液が流れる'],
+  ]],
+  ['実態・実体', 'Cùng đọc じったい. 態 là tình trạng, 体 là cái thực thể.', [
+    ['実態', 'じったい', 'Tình hình thực tế', 'Điều tra xem nơi làm việc thực sự vận hành ra sao.', '労働の実態を調査する'],
+    ['実体', 'じったい', 'Thực thể, bản thể thực', 'Hỏi đằng sau tên gọi có một thực thể thật hay chỉ có danh nghĩa.', '実体のない会社'],
+  ]],
+  ['発注・出荷', 'Nhìn hai đầu của một đơn hàng, từ người mua đặt đến người bán xuất hàng.', [
+    ['発注', 'はっちゅう', 'Đặt hàng', 'Người mua gửi đơn yêu cầu hàng.', '部品を発注する', ['flow', 'Người mua', 'Gửi đơn']],
+    ['出荷', 'しゅっか', 'Xuất hàng', '荷 là kiện hàng. Người bán chuyển hàng ra khỏi kho.', '商品を出荷する', ['flow', 'Kho hàng', 'Hàng rời kho']],
+  ]],
+  ['撤回・撤去・撤退・撤廃', 'Cùng có 撤. Xem thứ bị rút là phát ngôn, vật cản, lực lượng hay quy định.', [
+    ['撤回', 'てっかい', 'Rút lại lời nói hoặc đề xuất', 'Điều đã nói ra được rút lại.', '発言を撤回する'],
+    ['撤去', 'てっきょ', 'Tháo dỡ, dọn đi', '去 gợi đi khỏi. Dời một vật hay công trình khỏi chỗ đó.', '古い看板を撤去する'],
+    ['撤退', 'てったい', 'Rút lui, rút khỏi', '退 gợi lùi. Một lực lượng hoặc doanh nghiệp rời một nơi đang hoạt động.', '市場から撤退する'],
+    ['撤廃', 'てっぱい', 'Bãi bỏ', '廃 gợi bỏ hẳn. Một quy định hoặc hạn chế hết được áp dụng.', '規制を撤廃する'],
+  ]],
+  ['接触・接着・接点', 'Cùng có 接. Hai vật chạm, dính, hay có một điểm chung?', [
+    ['接触', 'せっしょく', 'Tiếp xúc, chạm', '触 gợi chạm. Hai vật có thể chạm trong chốc lát rồi tách ra.', '金属が水に接触する'],
+    ['接着', 'せっちゃく', 'Gắn dính', '着 gợi gắn vào. Hai bề mặt đã dính với nhau.', '木材を接着する'],
+    ['接点', 'せってん', 'Điểm tiếp xúc, điểm chung', '点 gợi một điểm. Hai người hoặc lĩnh vực có một điểm để kết nối.', '二人の間に接点がない'],
+  ]],
+  ['接客・接待', 'Phục vụ khách tại nơi kinh doanh hay tiếp đãi đối tác?', [
+    ['接客', 'せっきゃく', 'Tiếp và phục vụ khách', '客 là khách. Nhân viên cửa hàng đón và hỗ trợ người mua.', '店員が接客する'],
+    ['接待', 'せったい', 'Tiếp đãi', 'Thường nói chuyện chiêu đãi khách hoặc đối tác của công ty.', '取引先を接待する'],
+  ]],
+  ['接戦・熱戦・圧勝', 'So tỷ số để biết trận có sít sao hay thắng áp đảo. Xem diễn biến để biết trận có sôi nổi không.', [
+    ['接戦', 'せっせん', 'Trận đấu sít sao', '接 gợi hai bên bám sát nhau về điểm số.', '一点差の接戦を制する'],
+    ['熱戦', 'ねっせん', 'Trận đấu sôi nổi, quyết liệt', '熱 gợi sức nóng của trận đấu và nỗ lực hai bên.', '熱戦が繰り広げられた'],
+    ['圧勝', 'あっしょう', 'Thắng áp đảo', '圧 gợi áp đảo. Tỷ số 7–0 cho hình ảnh dễ nhớ.', '決勝で圧勝する'],
+  ]],
+  ['月謝・月賦', 'Cùng trả theo tháng. Một khoản là tiền học, khoản kia là trả góp.', [
+    ['月謝', 'げっしゃ', 'Học phí hằng tháng', 'Nhớ tiền tháng của lớp nhạc hoặc lớp học thêm.', 'ピアノ教室の月謝を払う'],
+    ['月賦', 'げっぷ', 'Trả góp hằng tháng', 'Một giá mua được chia thành nhiều khoản trả từng tháng.', '月賦で家具を買う'],
+  ]],
+  ['発端・末端', 'Cùng có 端. Một đầu là chỗ sự việc bắt đầu, đầu kia là chỗ tận cùng của vật hoặc mạng lưới.', [
+    ['発端', 'ほったん', 'Khởi đầu của một sự việc', '発 gợi chỗ khởi phát. Lần ngược xem sự việc bắt đầu từ đâu.', '事件の発端を調べる'],
+    ['末端', 'まったん', 'Đầu mút, phần tận cùng', '末 gợi cuối. Nhìn nhánh xa nhất của một đường dây.', '神経の末端'],
+  ]],
+  ['一貫・一環', 'Cùng đọc いっかん. Một đường xuyên suốt hay một mắt xích của cả chuỗi?', [
+    ['一貫', 'いっかん', 'Nhất quán, xuyên suốt', '貫 gợi xuyên qua. Trước sau vẫn theo một chủ trương.', '主張が一貫している', ['flow', 'Lúc đầu', 'Vẫn giữ chủ trương']],
+    ['一環', 'いっかん', 'Một phần trong tổng thể', '環 gợi vòng. Chọn một mắt xích trong kế hoạch nhiều bước.', '研修の一環として行う', ['flow', 'Kế hoạch', 'Một hoạt động']],
+  ]],
+  ['合致・一致・統一', 'Khớp điều kiện, trùng nhau hoặc gom về một chuẩn chung.', [
+    ['合致', 'がっち', 'Phù hợp, khớp với', 'Đặt điều kiện cạnh thực tế rồi xem có khớp không.', '提案が条件に合致する'],
+    ['一致', 'いっち', 'Trùng khớp, nhất trí', 'Hai kết quả hoặc hai ý kiến giống nhau.', '二人の意見が一致する'],
+    ['統一', 'とういつ', 'Thống nhất về một chuẩn', 'Nhiều mẫu chữ đang khác nhau được đổi về cùng kiểu.', '表記を統一する'],
+  ]],
+  ['一転・一変', '転 là đổi hướng. 変 là biến đổi. Cả hai đều có thể tả một sự thay đổi rõ rệt.', [
+    ['一転', 'いってん', 'Đột ngột chuyển hẳn sang hướng khác', 'Không khí đang vui bỗng quay ngoắt thành căng thẳng.', '和やかな雰囲気が一転する'],
+    ['一変', 'いっぺん', 'Biến đổi hoàn toàn', 'Diện mạo hay tình hình khác hẳn trước đó.', '町の様子が一変する'],
+  ]],
+  ['安易・簡易', 'Có thể cùng gợi “dễ, đơn giản”. Hỏi câu đang chê cách nghĩ hay tả thứ được làm gọn.', [
+    ['安易', 'あんい', 'Dễ dãi, thiếu cân nhắc', 'Đánh giá một cách làm quá dễ dãi với việc lẽ ra cần nghĩ kỹ.', '安易な判断を避ける'],
+    ['簡易', 'かんい', 'Đơn giản, giản lược', 'Tả bản rút gọn để dùng hoặc thực hiện dễ hơn.', '簡易な手続き'],
+  ]],
 
 ]
