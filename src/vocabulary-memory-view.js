@@ -15,6 +15,12 @@ function spokenAndThought(type, description) {
 }
 
 const diagrams = {
+  'kakou-homophones': () => figure('kakou-homophones', 'Ba từ đồng âm かこう: gia công, suy giảm, cửa sông', `
+    <div lang="ja" style="display:grid;gap:10px">
+      <div style="display:flex;align-items:center;gap:12px"><div style="flex:1"><strong>加工（かこう）</strong><br/><small lang="vi">GIA CÔNG · Chế biến, gia công</small><br/><small>食品加工 — Chế biến thực phẩm</small></div><div style="width:92px;flex-shrink:0">${svg('0 0 100 65', '<rect x="5" y="18" width="25" height="28" rx="3" fill="#aa8650"/><path d="M37 32H61m-7-6 7 6-7 6" stroke="currentColor" fill="none" stroke-width="2"/><g fill="#568a78"><rect x="68" y="19" width="26" height="8" rx="2"/><rect x="68" y="31" width="26" height="8" rx="2"/><rect x="68" y="43" width="26" height="8" rx="2"/></g>')}</div></div>
+      <div style="display:flex;align-items:center;gap:12px;border-top:1px solid rgba(128,128,128,.3);padding-top:10px"><div style="flex:1"><strong>下降（かこう）</strong><br/><small lang="vi">HẠ GIÁNG · Đi xuống, suy giảm</small><br/><small>気温が下降する — Nhiệt độ giảm</small></div><div style="width:92px;flex-shrink:0">${svg('0 0 100 65','<path d="M10 8V56H94" stroke="currentColor" opacity=".4" fill="none"/><path d="M15 12 36 25 53 19 88 49m-12-1 12 1-2-12" stroke="#c16b60" stroke-width="3" fill="none"/>')}</div></div>
+      <div style="display:flex;align-items:center;gap:12px;border-top:1px solid rgba(128,128,128,.3);padding-top:10px"><div style="flex:1"><strong>河口（かこう）</strong><br/><small lang="vi">HÀ KHẨU · Cửa sông</small><br/><small>川の河口 — Cửa sông</small></div><div style="width:92px;flex-shrink:0">${svg('0 0 100 65','<path d="M42 0Q70 20 41 39L14 65H95L62 39Q88 15 62 0Z" fill="#659bbd" opacity=".7"/><path d="M0 53Q25 47 50 53T100 53V65H0Z" fill="#659bbd"/>')}</div></div>
+    </div>`),
   rust: () => figure('rust', '金 và 青 tạo thành mặt chữ 錆; liên tưởng kim loại bị gỉ', svg('0 0 250 82', `
     <g text-anchor="middle" font-weight="700" font-size="39">
       <text x="43" y="43" fill="#aa8650" lang="ja">金</text>
