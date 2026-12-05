@@ -26,7 +26,7 @@ const short = text => (text ?? '').split(/[,;\n]/u, 1)[0]
 export function vocabularyDetailDialog(item, statuses, reviewAction) {
   const supplement = detailSupplements.get(item.jp)
   const pos = item.pos || item.sources?.find(source => source.pos)?.pos
-  const readingHan = han(item)
+  const readingHan = vocabularyHanViet(item).map(({ reading }) => reading || '').filter(Boolean).join(' ').toLocaleUpperCase('vi')
   const english = item.en || usage[item.jp]?.en
   return `<dialog id="item-dialog" class="vocab-detail" aria-labelledby="vocab-title"><div class="dialog-body">
     <header class="vocab-header">
@@ -34,10 +34,10 @@ export function vocabularyDetailDialog(item, statuses, reviewAction) {
         <p class="vocab-reading" lang="ja" aria-label="読み方 ${escape(item.kana)}">${escape(item.kana) || missing}</p></div>
         <form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
       <div class="vocab-gloss"><p lang="vi" aria-label="ベトナム語">${escape(item.vi) || missing}</p>
-        <div class="vocab-english"><span>${ui.english}</span> <span lang="en">${escape(english || supplement?.en) || missing}</span>
+        <div class="vocab-english"><span lang="en">${escape(english || supplement?.en) || missing}</span>
           ${!english && supplement?.en ? supplementLabel : ''}</div></div>
       <dl class="vocab-meta">
-        ${readingHan ? meta(ui.hanViet, readingHan) : ''}
+        ${readingHan ? meta('', escape(readingHan), 'vi') : ''}
         ${meta('品詞', escape(pos || supplement?.pos) + (!pos && supplement?.pos ? ' ' + supplementLabel : ''), 'ja')}
         ${item.domains?.length ? meta('分野', item.domains.map(domain => escape(domainsJa[domain] ?? domain)).join('・'), 'ja') : ''}
       </dl>
