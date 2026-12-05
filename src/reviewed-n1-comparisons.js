@@ -686,5 +686,86 @@ export const reviewedN1Comparisons = [
     ['懸命に', 'けんめいに', 'Một cách hết sức, hết mình', '命 gợi dốc cả sức lực. Cố tập mỗi ngày.', '懸命に練習する'],
     ['賢明', 'けんめい', 'Khôn ngoan, sáng suốt', '賢 gợi khôn. Chọn hoãn khi điều kiện chưa an toàn.', '延期するのが賢明だ'],
   ]],
+  ['傷跡・傷口', '傷 ở cả hai từ là vết thương. 跡 gợi dấu để lại, 口 gợi chỗ hở.', [
+    ['傷跡', 'きずあと', 'Vết sẹo, dấu vết còn lại', 'Vết thương đã lành, trên da vẫn thấy một đường.', '腕に傷跡が残る'],
+    ['傷口', 'きずぐち', 'Miệng vết thương', 'Chỗ da đang hở vì bị thương.', '傷口を洗う'],
+  ]],
+  ['身柄・身元', 'Giữ một người hay xác minh người ấy là ai?', [
+    ['身柄', 'みがら', 'Người, thân thể của người bị bắt hoặc bảo hộ', 'Khi cơ quan chức năng giữ người, dùng 身柄.', '容疑者の身柄を拘束する'],
+    ['身元', 'みもと', 'Danh tính, lai lịch', 'Xác minh tên và thông tin xuất thân.', '身元を確認する'],
+  ]],
+  ['円高・円安', 'So cùng 1 USD. Từ tỷ giá 150 yên, nếu còn 130 yên thì đồng yên mạnh lên, nếu cần 160 yên thì đồng yên yếu đi.', [
+    ['円高', 'えんだか', 'Đồng yên lên giá', 'Đổi một đôla tốn ít yên hơn trước.', '円高で輸入品が安くなる', ['flow', '1 USD = 150 yên', '1 USD = 130 yên']],
+    ['円安', 'えんやす', 'Đồng yên xuống giá', 'Đổi một đôla tốn nhiều yên hơn trước.', '円安で輸入価格が上がる', ['flow', '1 USD = 150 yên', '1 USD = 160 yên']],
+  ]],
+  ['赤字・黒字', 'Cùng đem khoản thu so với khoản chi. Tiền còn thiếu ghi đỏ, tiền dư ghi đen.', [
+    ['赤字', 'あかじ', 'Thâm hụt, lỗ', 'Thu 80, chi 100, còn thiếu 20.', '今期は赤字だ', ['flow', 'Thu 80 − chi 100', '−20']],
+    ['黒字', 'くろじ', 'Thặng dư, có lãi', 'Thu 120, chi 100, còn dư 20.', '黒字に転じる', ['flow', 'Thu 120 − chi 100', '+20']],
+  ]],
+  ['株主・株式・株価', 'Người nắm giữ, cổ phần người đó giữ, hay giá của một cổ phiếu?', [
+    ['株主', 'かぶぬし', 'Cổ đông', '主 gợi người sở hữu cổ phần.', '株主総会に出席する'],
+    ['株式', 'かぶしき', 'Cổ phần, cổ phiếu', 'Nghĩ đến phần sở hữu công ty được phát hành.', '会社が株式を発行する'],
+    ['株価', 'かぶか', 'Giá cổ phiếu', '価 gợi giá. Nhìn con số thay đổi trên bảng giá.', '株価が下落する'],
+  ]],
+  ['指図・手順・手配', 'Người ra lệnh, thứ tự thao tác, hay việc lo sắp xếp từ trước?', [
+    ['指図', 'さしず', 'Chỉ bảo, sai khiến', 'Có người nói cho người khác phải làm thế nào. Có thể mang sắc thái áp đặt.', '人に指図する'],
+    ['手順', 'てじゅん', 'Trình tự các bước', '順 gợi thứ tự. Nhìn các bước 1, 2, 3.', '作業の手順を確認する'],
+    ['手配', 'てはい', 'Thu xếp, bố trí', 'Lo cho thứ cần dùng có sẵn đúng lúc.', '会議室を手配する'],
+  ]],
+  ['頭金・敷金', 'Cùng trả lúc đầu, nhưng lần lượt để giảm số tiền còn nợ hoặc bảo đảm hợp đồng thuê.', [
+    ['頭金', 'あたまきん', 'Tiền trả trước khi mua', 'Khoản ban đầu được tính vào giá mua. Sau đó trả phần còn lại.', '住宅ローンの頭金を用意する'],
+    ['敷金', 'しききん', 'Tiền đặt cọc khi thuê', 'Bảo đảm tiền thuê hoặc khoản người thuê phải chịu. Có thể nhận lại phần dư khi trả nhà.', '部屋を借りるときに敷金を払う'],
+  ]],
+  ['消印・必着', 'Cùng trên hồ sơ gửi bưu điện. Xem mốc là ngày đóng dấu hay ngày bên nhận có hồ sơ.', [
+    ['消印', 'けしいん', 'Dấu bưu điện', 'Dấu ngày bưu điện đóng lúc xử lý thư.', '当日消印有効', ['flow', 'Ngày bưu điện đóng dấu', 'Mốc xét hợp lệ']],
+    ['必着', 'ひっちゃく', 'Phải đến nơi đúng hạn', 'Hồ sơ phải có mặt ở nơi nhận chậm nhất vào ngày quy định.', '六月十日必着', ['flow', 'Ngày hồ sơ tới', 'Mốc xét hợp lệ']],
+  ]],
+  ['内輪・団扇', 'Cùng đọc うちわ. 輪 gợi vòng người thân quen, 扇 là quạt.', [
+    ['内輪', 'うちわ', 'Nội bộ, trong phạm vi người quen', 'Cuộc họp chỉ những người trong nhóm biết.', '内輪だけで話し合う'],
+    ['団扇', 'うちわ', 'Quạt tròn cầm tay', '扇 gợi quạt. Cầm và phe phẩy cho mát.', '団扇であおぐ'],
+  ]],
+  ['霧雨・小雨', '霧 gợi hạt li ti như sương. 小 gợi lượng mưa ít.', [
+    ['霧雨', 'きりさめ', 'Mưa phùn li ti', 'Hạt nhỏ đến mức trong không khí trông gần như sương.', '霧雨が降っている'],
+    ['小雨', 'こさめ', 'Mưa nhẹ, mưa nhỏ', 'Nhớ cường độ mưa yếu, chẳng hạn vẫn có thể đi bộ một đoạn.', '小雨の中を歩く'],
+  ]],
+  ['後継者・先駆者・創始者', 'Nhìn vai trò trên dòng thời gian. Ai sáng lập, ai mở đường, ai nối tiếp?', [
+    ['後継者', 'こうけいしゃ', 'Người kế nhiệm', '継 gợi nối. Tiếp nhận vị trí hoặc công việc đã có.', '社長の後継者を決める'],
+    ['先駆者', 'せんくしゃ', 'Người tiên phong', '先 gợi đi trước. Có người thử lĩnh vực hoặc phương pháp mới trước số đông.', '分野の先駆者'],
+    ['創始者', 'そうししゃ', 'Người sáng lập', '創 và 始 gợi tạo và bắt đầu. Người lập ra một tổ chức hoặc trường phái.', '学派の創始者'],
+  ]],
+  ['被害者・被災者・被災地', '害 gợi bị hại, 災 gợi chịu thiên tai. 者 chỉ người, 地 chỉ nơi.', [
+    ['被害者', 'ひがいしゃ', 'Người bị hại, nạn nhân', 'Người chịu thiệt hại do hành vi, tai nạn hoặc sự cố.', '詐欺の被害者'],
+    ['被災者', 'ひさいしゃ', 'Người chịu ảnh hưởng của thiên tai hoặc thảm họa', 'Nghĩ đến người phải rời nhà sau một trận lũ lớn.', '被災者を支援する'],
+    ['被災地', 'ひさいち', 'Khu vực bị thiên tai hoặc thảm họa', '地 gợi đất. Nơi chốn cần cứu trợ hoặc tái thiết.', '被災地に物資を送る'],
+  ]],
+  ['自主性・主体性', 'Một người tự bắt đầu việc mình cần làm, hoặc đứng ra dẫn dắt và chịu trách nhiệm.', [
+    ['自主性', 'じしゅせい', 'Tính tự giác, tự chủ', '自 gợi tự mình. Chủ động thực hiện mà không đợi nhắc.', '子どもの自主性を尊重する'],
+    ['主体性', 'しゅたいせい', 'Tính chủ động, làm chủ việc mình làm', '主体 gợi chủ thể. Tự định hướng, quyết định và chịu trách nhiệm với lựa chọn.', '主体性を持って課題に取り組む'],
+  ]],
+  ['優越感・劣等感', 'Cùng là cảm giác khi so bản thân với người khác. 優 gợi hơn, 劣 gợi kém.', [
+    ['優越感', 'ゆうえつかん', 'Cảm giác mình vượt trội', 'So sánh rồi thấy mình ở vị thế cao hơn.', '優越感を抱く'],
+    ['劣等感', 'れっとうかん', 'Mặc cảm thua kém', 'So sánh rồi luôn thấy mình kém người khác.', '劣等感を持つ'],
+  ]],
+  ['価値観・人生観・先入観', '観 là cách nhìn. Nhìn điều đáng coi trọng, nhìn đời, hay phán xét trước khi biết rõ?', [
+    ['価値観', 'かちかん', 'Hệ giá trị, quan niệm về điều quan trọng', 'Hỏi người đó coi trọng tiền bạc, thời gian hay điều gì khác.', '価値観の違いを認める'],
+    ['人生観', 'じんせいかん', 'Quan niệm về cuộc đời', 'Hỏi người đó cho rằng nên sống thế nào.', '人生観が変わる'],
+    ['先入観', 'せんにゅうかん', 'Định kiến có sẵn, ấn tượng hình thành trước', '先入 gợi thứ vào trước. Chưa tìm hiểu đã mang sẵn một cách nhìn.', '先入観を捨てる'],
+  ]],
+  ['参議院・衆議院', 'Hai viện của Quốc hội Nhật. Hạ viện có thể bị giải tán, Thượng viện thay một nửa thành viên mỗi ba năm.', [
+    ['参議院', 'さんぎいん', 'Thượng viện Nhật Bản', 'Nhiệm kỳ sáu năm và bầu lại một nửa mỗi ba năm.', '参議院選挙が行われる'],
+    ['衆議院', 'しゅうぎいん', 'Hạ viện Nhật Bản', 'Có thể giải tán trước khi hết nhiệm kỳ.', '衆議院が解散する'],
+  ]],
+  ['既製品・自家製', '既 gợi thứ đã được làm sẵn. 自家 gợi nơi tự làm ra.', [
+    ['既製品', 'きせいひん', 'Hàng làm sẵn', 'Mua sản phẩm có sẵn, chẳng hạn quần áo theo cỡ tiêu chuẩn.', '既製品のスーツを買う'],
+    ['自家製', 'じかせい', 'Tự làm tại nhà hoặc tại cơ sở', 'Quán tự làm nước sốt của mình.', '自家製のソース'],
+  ]],
+  ['視聴者・視聴率', '者 là người. 率 là tỷ lệ.', [
+    ['視聴者', 'しちょうしゃ', 'Người xem hoặc nghe', 'Người xem gửi góp ý sau chương trình.', '視聴者から意見が届く'],
+    ['視聴率', 'しちょうりつ', 'Tỷ lệ xem', 'Một con số cho biết tỷ lệ theo dõi chương trình.', '視聴率が上がる'],
+  ]],
+  ['含有量・濃度', '量 hỏi có bao nhiêu chất. 濃度 hỏi tỷ phần hay lượng chất trên một đơn vị hỗn hợp.', [
+    ['含有量', 'がんゆうりょう', 'Hàm lượng, lượng chất có trong vật', 'Câu hỏi là có bao nhiêu miligam trong khẩu phần hoặc vật đang xét.', '一食当たりの塩分含有量'],
+    ['濃度', 'のうど', 'Nồng độ', 'Đo mức đậm đặc. Có thể cho biết bằng phần trăm so với tổng dung dịch.', '塩水の濃度を測る'],
+  ]],
 
 ]

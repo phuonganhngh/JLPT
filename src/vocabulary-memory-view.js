@@ -322,11 +322,20 @@ const semanticPictures = {
   repetition: '<path class="memory-alternative" d="M12 47h136"/><path class="memory-lead" d="M15 45h12V26h10v19h24V26h10v19h24V26h10v19h24V26h10v19h7"/>',
   fragments: '<rect x="7" y="16" width="35" height="30" rx="3" class="memory-viewfinder"/><rect x="64" y="26" width="30" height="29" rx="3" class="memory-viewfinder"/><rect x="116" y="13" width="35" height="30" rx="3" class="memory-viewfinder"/><path class="memory-alternative" d="M13 25h23m-23 10h23m34 2h17m-17 9h17m35-24h23m-23 11h23"/>',
   tether: '<path class="memory-hill" d="M123 9h25v49h-25z"/><path class="memory-lead" d="M52 39q38 22 72-12m-69 8-13 5-8 14m20-13 2 12"/><circle cx="48" cy="27" r="6" class="memory-viewfinder"/><circle cx="124" cy="27" r="4" fill="var(--green-dark)"/>',
+  'behind-curtain': '<path class="memory-viewfinder" d="M75 8h23v51H75z"/><path class="memory-lead" d="M81 11v44m8-44v44"/><circle cx="38" cy="22" r="8" class="memory-hill"/><path class="memory-lead" d="M38 31v19m-12 6 12-6 12 6"/><circle cx="122" cy="24" r="8" class="memory-viewfinder"/><path class="memory-alternative" d="M122 33v16m-12 7 12-7 12 7"/>',
+  threshold: '<path class="memory-viewfinder" d="M45 57V9h70v48m-63 0V16h56v41"/><path class="memory-alternative" d="M10 57h140"/><path class="memory-barrier" d="M46 57h68"/>',
+  'base-width': '<path class="memory-hill" d="M10 54 70 10l18 19 11-8 50 33Z"/><path class="memory-water" d="M15 59h130m-122-5-8 5 8 5m114-10 8 5-8 5"/><path fill="var(--sage)" d="M11 50h138v4H11Z"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {
   const figureId = 'semantic-' + type
-  if (stages) return figure(figureId, escape(label), `<ol class="memory-stages">${stages.map(({ text, active }) => `<li${active ? ' class="memory-stage-active"' : ''}>${escape(text)}</li>`).join('')}</ol>`)
+  if (stages) {
+    const list = `<ol class="memory-stages">${stages.map(({ text, active }) => `<li${active ? ' class="memory-stage-active"' : ''}>${escape(text)}</li>`).join('')}</ol>`
+    const loop = type === 'loop'
+      ? svg('0 0 210 25', '<path class="memory-lead" d="M176 4v3q0 10-12 10H47Q35 17 35 7V4m-5 5 5-5 5 5"/>')
+      : ''
+    return figure(figureId, escape(label), list + loop)
+  }
   const picture = semanticPictures[type]
   if (!picture) return ''
   const character = glyph ? `<text x="38" y="47" font-size="28" fill="currentColor">${escape(glyph)}</text>` : ''
