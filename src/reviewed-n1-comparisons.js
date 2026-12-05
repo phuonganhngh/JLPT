@@ -95,4 +95,98 @@ export const reviewedN1Comparisons = [
       ['辞退', 'じたい', 'Xin từ chối, xin rút', 'Rút lui khỏi điều mình được mời hoặc đề cử.', '出場を辞退する'],
       ['謝絶', 'しゃぜつ', 'Từ chối trang trọng', 'Thường gặp trên thông báo không tiếp khách hoặc không nhận phỏng vấn.', '面会を謝絶する'],
     ]],
+  ['授与・進呈・受領', 'Nhìn người nào đang thực hiện hành động và họ trao thứ gì.',
+    [
+      ['授与', 'じゅよ', 'Trao danh hiệu, giải thưởng', 'Bên có thẩm quyền trao một giải thưởng, bằng hay danh hiệu.', '学位を授与する'],
+      ['進呈', 'しんてい', 'Kính tặng', 'Người tặng dùng cách nói lịch sự khi gửi quà.', '記念品を進呈する'],
+      ['受領', 'じゅりょう', 'Tiếp nhận', 'Ở phía nhận hàng, tiền hoặc giấy tờ đã gửi đến.', '書類を受領する', ['flow', 'Bên gửi', 'Bên nhận']],
+    ]],
+  ['疎外・阻害', 'Cùng đọc そがい. Một bên là bị đẩy ra ngoài, một bên là hoạt động bị cản.',
+    [
+      ['疎外', 'そがい', 'Xa lánh, gạt ra ngoài', '外 là bên ngoài. Một người cảm thấy bị gạt khỏi tập thể.', '疎外感を覚える'],
+      ['阻害', 'そがい', 'Cản trở, kìm hãm', '阻 gợi vật cản. Điều gì đó đang phát triển thì bị kìm lại.', '成長を阻害する'],
+    ]],
+  ['破綻・破滅', 'Một kế hoạch đổ vỡ hay cả sự việc đi đến tiêu vong?',
+    [
+      ['破綻', 'はたん', 'Đổ vỡ, mất khả năng duy trì', 'Thường gặp với tài chính, hôn nhân hoặc lập luận không còn đứng vững.', '計画が破綻する'],
+      ['破滅', 'はめつ', 'Diệt vong, sụp đổ hoàn toàn', '滅 gợi mất hẳn. Nhấn vào kết cục hủy hoại.', '身の破滅を招く'],
+    ]],
+  ['仮説・架空', 'Đưa ra giả thiết để kiểm chứng hay tạo ra thứ thuộc về hư cấu?',
+    [
+      ['仮説', 'かせつ', 'Giả thuyết', '仮 là tạm. Đưa ra một lời giải thích rồi thử kiểm chứng.', '実験で仮説を検証する', ['flow', 'Giả thuyết', 'Kiểm chứng']],
+      ['架空', 'かくう', 'Hư cấu, không có thật', 'Chỉ người, địa danh hay tổ chức được dựng lên.', '架空の町が舞台だ'],
+    ]],
+  ['化繊・河川', 'Cùng đọc かせん. 糸 trong 繊 gợi sợi vải; 氵 trong 河 gợi dòng nước.',
+    [
+      ['化繊', 'かせん', 'Sợi hóa học', 'Từ rút gọn của 化学繊維. Nhìn nhãn thành phần vải.', '化繊の衣類を洗う'],
+      ['河川', 'かせん', 'Sông ngòi', '河 và 川 đều chỉ dòng nước. Thường gặp trong tin về lũ và môi trường.', '河川の水位が上がる'],
+    ]],
+  ['由来・起源・語源', 'Hỏi nó đến từ đâu, bắt đầu từ khi nào, hay vì sao từ này có tên như vậy?',
+    [
+      ['由来', 'ゆらい', 'Xuất xứ, lai lịch', 'Kể câu chuyện giải thích tên gọi hoặc tập quán đến từ đâu.', '地名の由来を調べる'],
+      ['起源', 'きげん', 'Khởi nguồn', '起 gợi bắt đầu, 源 gợi đầu nguồn.', '文明の起源を探る'],
+      ['語源', 'ごげん', 'Nguồn gốc của từ', '語 giới hạn đối tượng: lần ngược nguồn của một từ.', '単語の語源を調べる'],
+    ]],
+  ['視点・視力・視覚', 'Đứng ở góc nào để nhìn, mắt nhìn rõ tới đâu, hay giác quan dùng để nhìn?',
+    [
+      ['視点', 'してん', 'Góc nhìn', '点 là điểm đứng. Đổi vị trí thì cách nhìn vấn đề thay đổi.', '利用者の視点で考える'],
+      ['視力', 'しりょく', 'Thị lực', '力 gợi khả năng: mắt còn đọc được dòng nhỏ nào?', '視力を測る'],
+      ['視覚', 'しかく', 'Thị giác', '覚 gợi cảm nhận: dùng mắt nhận biết hình dạng và màu sắc.', '視覚から情報を得る'],
+    ]],
+  ['紙幣・貨幣', 'Tờ tiền giấy nằm trong phạm vi rộng hơn của tiền tệ.',
+    [
+      ['紙幣', 'しへい', 'Tiền giấy', '紙 chỉ vật liệu. Nhìn tờ tiền cầm trên tay.', '千円紙幣を取り出す'],
+      ['貨幣', 'かへい', 'Tiền tệ', 'Nói về tiền với vai trò phương tiện trao đổi, có thể gồm tiền xu và tiền giấy.', '貨幣の歴史を学ぶ'],
+    ]],
+  ['不調・不振・不良', 'Trục trặc vận hành, kết quả sa sút, hay chất lượng không đạt?',
+    [
+      ['不調', 'ふちょう', 'Trục trặc, trạng thái không tốt', 'Cơ thể hoặc thiết bị hoạt động không như thường lệ.', '機械が不調だ'],
+      ['不振', 'ふしん', 'Sa sút, kết quả kém', 'Kết quả bán hàng hoặc thi đấu kéo dài ở mức thấp.', '売上不振が続く'],
+      ['不良', 'ふりょう', 'Chất lượng kém, có lỗi', '良 là tốt. Hàng hoặc linh kiện không đạt chất lượng.', '不良品を交換する'],
+    ]],
+  ['与党・野党', 'Nhìn đảng đang cầm quyền và phía đảng đối lập.',
+    [
+      ['与党', 'よとう', 'Đảng cầm quyền', 'Đảng đứng về phía chính phủ đương nhiệm.', '与党が法案を提出する'],
+      ['野党', 'やとう', 'Đảng đối lập', '野 gợi phía ngoài bộ máy đang cầm quyền.', '野党が法案に反対する'],
+    ]],
+  ['運営・運用・運搬', 'Điều hành một tổ chức, sử dụng một nguồn lực, hay chuyển đồ đi?',
+    [
+      ['運営', 'うんえい', 'Điều hành', 'Lo người, lịch và hoạt động để tổ chức chạy được.', '施設を運営する'],
+      ['運用', 'うんよう', 'Vận hành, sử dụng', '用 là dùng. Đưa hệ thống hoặc nguồn vốn vào sử dụng.', '資金を運用する'],
+      ['運搬', 'うんぱん', 'Vận chuyển', 'Đưa hàng vật lý từ nơi này đến nơi khác.', '荷物を運搬する', ['flow', 'Kho', 'Nơi nhận']],
+    ]],
+  ['審議・審査', 'Bàn về một đề xuất hay xét một hồ sơ theo tiêu chí?',
+    [
+      ['審議', 'しんぎ', 'Thảo luận, xem xét kỹ', '議 gợi nghị luận. Hội đồng bàn trước khi quyết định.', '法案を審議する'],
+      ['審査', 'しんさ', 'Thẩm tra, xét duyệt', '査 gợi kiểm tra. So hồ sơ với điều kiện để xét đạt hay không.', '申請書を審査する'],
+    ]],
+  ['信仰・進行・振興', 'Cùng đọc しんこう. Tôn giáo, tiến độ và phát triển một lĩnh vực là ba hướng khác nhau.',
+    [
+      ['信仰', 'しんこう', 'Tín ngưỡng, đức tin', '信 gợi tin, 仰 gợi tôn kính.', '信仰を大切にする'],
+      ['進行', 'しんこう', 'Tiến hành, tiến triển', '進 chỉ việc đang đi tiếp từ bước này sang bước sau.', '会議が進行している'],
+      ['振興', 'しんこう', 'Chấn hưng, thúc đẩy phát triển', 'Nâng đỡ một lĩnh vực như công nghiệp hoặc văn hóa.', '地域産業の振興を図る'],
+    ]],
+  ['陳列・展示', 'Bày thành hàng để chọn mua hay đưa ra cho mọi người xem?',
+    [
+      ['陳列', 'ちんれつ', 'Bày hàng theo dãy', '列 là hàng. Hình dung hàng hóa xếp trên kệ.', '棚に商品を陳列する'],
+      ['展示', 'てんじ', 'Trưng bày', '示 là cho thấy. Đưa hiện vật ra để khách xem.', '博物館で資料を展示する'],
+    ]],
+  ['返還・返却・返済', 'Đều có 返 là trả. Hỏi đang trả quyền hoặc tài sản, trả món mượn, hay trả nợ?',
+    [
+      ['返還', 'へんかん', 'Hoàn trả cho chủ thể có quyền', 'Thường gặp khi trả lãnh thổ, tài sản hoặc khoản đã nhận.', '文化財の返還を求める'],
+      ['返却', 'へんきゃく', 'Trả đồ đã mượn', 'Trả món đồ cho nơi đã cho mượn.', '本を図書館に返却する'],
+      ['返済', 'へんさい', 'Trả nợ', '済 gợi xong; trả dần cho hết khoản nợ.', '借金を返済する'],
+    ]],
+  ['侵入・潜入・侵略', 'Vào nơi không được phép, lẻn vào bí mật, hay xâm lược để chiếm đoạt?',
+    [
+      ['侵入', 'しんにゅう', 'Xâm nhập', 'Vượt qua ranh giới để vào khu vực không được phép.', '建物に侵入する'],
+      ['潜入', 'せんにゅう', 'Bí mật thâm nhập', '潜 gợi lẩn mình. Vào nơi đó mà tránh bị phát hiện.', '記者が現場に潜入する'],
+      ['侵略', 'しんりゃく', 'Xâm lược', 'Nói về hành động xâm lấn, thường liên quan đến quốc gia hoặc lãnh thổ.', '他国を侵略する'],
+    ]],
+  ['沈殿・沈没', 'Chất lắng xuống đáy hay cả vật chìm dưới mặt nước?',
+    [
+      ['沈殿', 'ちんでん', 'Lắng, kết tủa', 'Hạt rắn tụ dưới đáy chất lỏng.', '粒子が底に沈殿する'],
+      ['沈没', 'ちんぼつ', 'Chìm, đắm', 'Cả vật mất dưới nước, điển hình là tàu.', '船が沈没する'],
+    ]],
+
 ]

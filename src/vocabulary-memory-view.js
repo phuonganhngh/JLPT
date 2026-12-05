@@ -167,6 +167,42 @@ const diagrams = {
   fall: () => figure('fall', 'Đường giá hạ dần theo thời gian', svg('0 0 240 70', `
     <path class="memory-alternative" d="M14 59h212M14 59V9"/>
     <path class="memory-lead" d="M20 13h42v10h44v11h44v12h49m-9-7 9 7-9 7"/>`)),
+
+  hills: () => figure('hills', 'Con đường lên đồi, xuống thung lũng rồi lại lên', svg('0 0 240 66', `
+    <path class="memory-hill" d="M10 50C37 50 39 9 64 9s29 42 56 42 38-32 61-32 29 23 49 28v11H10Z"/>
+    <path class="memory-lead" stroke-dasharray="4 4" d="M10 50C37 50 39 9 64 9s29 42 56 42 38-32 61-32 29 23 49 28"/>`)),
+
+  coordinates: () => figure('coordinates', 'Đi ba ô sang phải và hai ô lên để đến điểm (3, 2)', svg('0 0 200 88', `
+    <path class="memory-water" d="M46 13h108m-108 17h108m-108 17h108m-108 17h108M46 13v51m21-51v51m21-51v51m21-51v51m21-51v51m24-51v51"/>
+    <path class="memory-lead" d="M46 64h63V30"/>
+    <circle cx="109" cy="30" r="4" fill="var(--green-dark)"/>
+    <text x="116" y="25" font-size="12" fill="var(--green-dark)">(3, 2)</text>`)),
+
+  buoyancy: () => figure('buoyancy', 'Nước đẩy quả bóng lên trên', svg('0 0 200 76', `
+    <path d="M28 33q14-5 28 0t28 0 28 0 28 0 28 0v37H28Z" fill="#c7e0dc"/>
+    <circle cx="100" cy="36" r="15" fill="#f1cfb4" stroke="var(--brown)" stroke-width="2"/>
+    <path class="memory-lead" d="M100 67V53m-5 5 5-5 5 5"/>
+    <path class="memory-water" d="M37 47h40m46 0h37"/>`)),
+
+  'tree-rings': () => figure('tree-rings', 'Các vòng năm hiện rõ ở mặt cắt thân cây', svg('0 0 200 77', `
+    <ellipse cx="87" cy="38" rx="53" ry="33" fill="#efd5ba"/>
+    <g fill="none" stroke="#a46e50" stroke-width="2">
+      <ellipse cx="87" cy="38" rx="48" ry="30"/>
+      <ellipse cx="85" cy="39" rx="36" ry="22"/>
+      <ellipse cx="83" cy="39" rx="24" ry="14"/>
+      <ellipse cx="80" cy="40" rx="11" ry="7"/>
+    </g>
+    <path class="memory-lead" d="M163 26h-26m5-4-5 4 5 4"/>`)),
+
+  layers: () => figure('layers', 'Ba dải đất đá xếp chồng trên một vách đất', svg('0 0 200 73', `
+    <path d="M22 12q42-8 78 0t78 0v16q-42 8-78 0t-78 0Z" fill="#d6b58f"/>
+    <path d="M22 28q42-8 78 0t78 0v17q-42 8-78 0t-78 0Z" fill="#c38e70"/>
+    <path d="M22 45q42-8 78 0t78 0v17q-42 8-78 0t-78 0Z" fill="#8c6653"/>`)),
+
+  balance: () => figure('balance', 'Hai đĩa cân nằm ngang bằng nhau', svg('0 0 200 75', `
+    <path class="memory-hill" d="M100 13 86 65h28Z"/>
+    <path class="memory-lead" d="M38 23h124m-112 0-14 28h28L50 23Zm100 0-14 28h28l-14-28Z"/>
+    <path class="memory-barrier" d="M33 51h34m66 0h34"/>`)),
 }
 
 export function vocabularyMemorySection(memory, word) {
