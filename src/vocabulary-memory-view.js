@@ -15,6 +15,15 @@ function spokenAndThought(type, description) {
 }
 
 const diagrams = {
+  rust: () => figure('rust', '金 và 青 tạo thành mặt chữ 錆; liên tưởng kim loại bị gỉ', svg('0 0 250 82', `
+    <g text-anchor="middle" font-weight="700" font-size="39">
+      <text x="43" y="43" fill="#aa8650" lang="ja">金</text>
+      <text x="125" y="43" fill="#568a78" lang="ja">青</text>
+      <text x="209" y="43" fill="currentColor" lang="ja">錆</text>
+    </g>
+    <g fill="currentColor" font-size="22" text-anchor="middle"><text x="85" y="39">+</text><text x="166" y="39">=</text></g>
+    <g fill="currentColor" font-size="13" text-anchor="middle"><text x="43" y="66">Kim loại</text><text x="125" y="66">Xanh</text><text x="209" y="66">Gỉ</text></g>
+  `)),
   'sharp-dull': () => figure('sharp-dull', 'Đặt cạnh nhau chữ, cách đọc và hình mũi sắc hoặc cùn', `
     <div class="memory-pair">
       <div><strong>鋭い（するどい）</strong><small>金 ＋ <b>兑</b></small>
