@@ -12,6 +12,8 @@ import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
 import { memorySpelling, vocabularyMemory } from './vocabulary-memory.js'
 import { vocabularyMemorySection } from './vocabulary-memory-view.js'
+import { vocabularyComparison } from './vocabulary-comparisons.js'
+import { renderVocabularyComparison } from './vocabulary-comparison-view.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
 const icons = {
@@ -246,6 +248,7 @@ export function detail(ctx, item) {
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   const memory = grammarMemory(item, ctx.level)
   const wordMemory = vocabularyMemory(item)
+  const comparison = vocabularyComparison(item, ctx.items)
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
@@ -254,6 +257,7 @@ export function detail(ctx, item) {
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${memory ? grammarMemorySection(memory, item.id) : ''}
   ${wordMemory ? vocabularyMemorySection(wordMemory, memorySpelling(item) ?? item.jp) : ''}
+  ${comparison ? renderVocabularyComparison(comparison, item.id) : ''}
   ${group.length ? `<h3>${grammar ? ui.relatedUnitWords : ui.relatedWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
   ${learnedId(ctx, item.id, 'recognition') ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`

@@ -1,0 +1,33 @@
+import { escape } from './markup.js'
+import { ui } from './ui-ja.js'
+
+const illustrations = {
+  relay: '<svg viewBox="0 0 134 30" aria-hidden="true"><rect x="2" y="3" width="29" height="24" rx="5"/><rect x="52" y="3" width="29" height="24" rx="5"/><rect x="102" y="3" width="29" height="24" rx="5"/><path d="M32 15h17m-5-4 5 4-5 4m38-4h17m-5-4 5 4-5 4"/><text x="17" y="19">A</text><text x="67" y="19">B</text><text x="117" y="19">C</text></svg>',
+  break: '<svg viewBox="0 0 134 30" aria-hidden="true"><path d="M5 15h46m32 0h46"/><path class="comparison-warning" d="m60 8 14 14m0-14L60 22"/></svg>',
+  shield: '<svg viewBox="0 0 80 42" aria-hidden="true"><path d="m40 3 14 5v11q0 11-14 19-14-8-14-19V8Z"/><path class="comparison-warning" d="m42 5-6 13 9 4-6 13"/></svg>',
+  mirror: '<svg viewBox="0 0 134 38" aria-hidden="true"><path stroke-dasharray="3 4" d="M67 2v34"/><path d="m58 7-25 12 25 12Zm18 0 25 12-25 12Z"/></svg>',
+}
+
+function comparisonDiagram([type, first, second]) {
+  if (type === 'flow') return `<div class="comparison-flow" lang="vi"><span>${escape(first)}</span><span aria-hidden="true">→</span><span>${escape(second)}</span></div>`
+  return `<figure class="comparison-figure">${illustrations[type]}<figcaption lang="vi">${escape(first)}</figcaption></figure>`
+}
+
+export function renderVocabularyComparison({ title, cue, cards }, selectedId) {
+  return `<section class="vocabulary-comparison" aria-labelledby="vocabulary-comparison-heading">
+    <h3 id="vocabulary-comparison-heading">${ui.vocabularyComparison}</h3>
+    <p class="comparison-title" lang="ja">${escape(title)}</p>
+    <div class="comparison-summary">${cards.map(({ entry, word, kana, meaning }) => `
+      <div class="comparison-summary-card"${entry.id === selectedId ? ' aria-current="true"' : ''}>
+        <strong lang="ja">${escape(word)}</strong><span lang="ja">${escape(kana)}</span><small lang="vi">${escape(meaning)}</small>
+      </div>`).join('')}</div>
+    <p class="comparison-cue" lang="vi">${escape(cue)}</p>
+    <dl class="comparison-list">${cards.map(({ entry, word, distinction, example, diagram }) => `
+      <div class="comparison-entry">
+        <dt lang="ja">${entry.id === selectedId ? escape(word) :
+          `<button type="button" class="comparison-open" data-action="item" data-id="${escape(entry.id)}" aria-label="${escape(word)}を開く">${escape(word)} <span aria-hidden="true">›</span></button>`}</dt>
+        <dd><div><p lang="vi">${escape(distinction)}</p><small lang="ja">${escape(example)}</small></div>
+          ${diagram ? comparisonDiagram(diagram) : ''}</dd>
+      </div>`).join('')}</dl>
+  </section>`
+}
