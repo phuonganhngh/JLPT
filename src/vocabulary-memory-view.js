@@ -47,6 +47,40 @@ function waterMeasure(type, label, reference) {
 }
 
 const diagrams = {
+  trapezoid: () => figure('trapezoid', 'Hình thang có đáy trên và đáy dưới song song', svg('0 0 250 83', `
+    <path d="M83 21h84l34 45H49Z" fill="#568a78" fill-opacity=".16" stroke="#568a78" stroke-width="2"/>
+    <path d="M83 21h84M49 66h152" stroke="#aa8650" stroke-width="4"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="125" y="13">Đáy trên</text><text x="125" y="81">Đáy dưới</text></g>
+  `)),
+  plateau: () => figure('plateau', 'Mặt đất cao và tương đối bằng nằm trên hai sườn dốc', svg('0 0 250 76', `
+    <path d="M11 63h32l49-38h77l40 38h29v10H11Z" fill="#568a78" fill-opacity=".20" stroke="#568a78" stroke-width="2"/>
+    <path d="M92 25h77" stroke="#aa8650" stroke-width="5"/>
+    <text x="130" y="14" fill="currentColor" font-size="13" text-anchor="middle">Mặt cao, khá bằng</text>
+  `)),
+  'parallel-lines': () => figure('parallel-lines', 'Hai công việc tiến hành cùng lúc theo hai mũi tên song song', svg('0 0 250 74', `
+    <path d="M20 35h203m-9-6 9 6-9 6" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M20 65h203m-9-6 9 6-9 6" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <g fill="currentColor" font-size="13"><text x="22" y="26">Dịch văn bản</text><text x="22" y="56">Chuẩn bị hình</text></g>
+  `)),
+  'crossing-lines': () => figure('crossing-lines', 'Hai đường khác màu cắt nhau ở giữa', svg('0 0 250 72', `
+    <path d="M15 12c76 0 115 48 215 48m-9-6 9 6-9 6" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M15 62c76 0 115-48 215-48m-9-6 9 6-9 6" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <circle cx="115" cy="36" r="5" fill="currentColor"/>
+  `)),
+  'wheel-spin': () => figure('wheel-spin', 'Bánh quay nhưng vị trí của xe không thay đổi', svg('0 0 250 80', `
+    <path d="M11 65h222" stroke="#659bbd" stroke-width="4" opacity=".5"/>
+    <path d="M49 46h113l19-18h33" fill="none" stroke="#568a78" stroke-width="3"/>
+    <circle cx="93" cy="48" r="17" fill="none" stroke="#aa8650" stroke-width="4"/>
+    <path d="M75 29a24 24 0 0 1 36 2m-8 0 8 0-1-8" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M93 39v18m-9-9h18" stroke="#aa8650" stroke-width="2"/>
+    <text x="149" y="79" text-anchor="middle" fill="currentColor" font-size="12">Bánh quay, xe đứng tại chỗ</text>
+  `)),
+  'pick-up-drop-off': () => figure('pick-up-drop-off', 'Xe đưa khách từ khách sạn đến sân bay và đón về theo chiều ngược lại', svg('0 0 260 78', `
+    <g fill="currentColor" font-size="12"><text x="5" y="44">Khách sạn</text><text x="205" y="44">Sân bay</text></g>
+    <path d="M75 25h110m-7-6 7 6-7 6" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M185 54H75m7-6-7 6 7 6" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="130" y="14">Đưa đi</text><text x="130" y="73">Đón về</text></g>
+  `)),
   'line-break': () => figure('line-break', 'Con trỏ rời cuối dòng trên rồi về đầu dòng dưới', svg('0 0 250 75', `
     <path d="M25 19h129M25 59h129" fill="none" stroke="#568a78" stroke-width="2" opacity=".4"/>
     <path d="M162 10v18M27 49v18" stroke="#aa8650" stroke-width="3"/>

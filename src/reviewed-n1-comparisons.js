@@ -1749,5 +1749,187 @@ export const reviewedN1Comparisons = [
     ["正解", "せいかい", "Lời giải, lựa chọn đúng", "Dùng tự nhiên khi tìm ra đáp án của câu đố hoặc khi nhận ra một lựa chọn là đúng.", "クイズの正解"],
     ["正答", "せいとう", "Câu trả lời đúng", "Tập trung vào đáp án được chấm đúng. Hay gặp trong báo cáo số câu hoặc tỷ lệ đúng.", "正答率を調べる"],
   ]],
+  ["作成・作製・製造", "作成 và 作製 cùng đọc さくせい. Nhìn 成 để nhớ làm tài liệu, 製 để nhớ chế tạo vật.", [
+    ["作成", "さくせい", "Lập, soạn tài liệu", "Thường dùng khi tạo văn bản, biểu mẫu, bảng số liệu hoặc kế hoạch.", "報告書を作成する"],
+    ["作製", "さくせい", "Chế tác, làm ra vật", "製 gợi chế tạo. Ví dụ làm một tiêu bản hoặc dụng cụ.", "観察用の標本を作製する"],
+    ["製造", "せいぞう", "Sản xuất, chế tạo", "Thường nói về việc sản xuất hàng hóa theo quy trình.", "工場で部品を製造する"],
+  ]],
+  ["体格・体型・体質", "Cùng 体. Phân biệt tầm vóc, dáng người và đặc tính cơ thể.", [
+    ["体格", "たいかく", "Tầm vóc, khổ người", "Thường nói người cao to, khỏe khoắn hoặc nhỏ người.", "体格のいい選手"],
+    ["体型", "たいけい", "Dáng người", "型 gợi hình dáng. Dùng khi nói chọn trang phục hợp dáng.", "体型に合う服"],
+    ["体質", "たいしつ", "Đặc tính cơ thể", "質 gợi tính chất. Dùng khi nói cơ thể dễ gặp một tình trạng nào đó.", "アレルギー体質"],
+  ]],
+  ["体調・体長", "Cùng たいちょう. 調 hỏi cơ thể hôm nay thế nào. 長 hỏi cơ thể dài bao nhiêu.", [
+    ["体調", "たいちょう", "Tình trạng sức khỏe", "調 gợi tình trạng đang tốt hay xấu.", "寝不足で体調を崩す"],
+    ["体長", "たいちょう", "Chiều dài cơ thể", "長 là dài. Hay gặp khi đo kích thước động vật.", "体長二メートルの魚"],
+  ]],
+  ["追及・追究・追求", "Cùng ついきゅう. 及 tìm đến người chịu trách nhiệm, 究 tìm đến tận cùng câu hỏi, 求 hướng đến điều muốn đạt.", [
+    ["追及", "ついきゅう", "Truy cứu, truy hỏi", "Đòi làm rõ trách nhiệm hoặc chất vấn về một việc.", "責任を追及する"],
+    ["追究", "ついきゅう", "Truy tìm đến tận cùng", "Đi sâu để làm rõ sự thật, nguyên nhân hoặc bản chất.", "事故の原因を追究する"],
+    ["追求", "ついきゅう", "Theo đuổi", "Đặt mục tiêu rồi tiếp tục tìm cách đạt được.", "利益を追求する"],
+  ]],
+  ["定額・低額・高額", "Định mức cố định, mức tiền thấp, hay khoản tiền cao?", [
+    ["定額", "ていがく", "Số tiền cố định", "定 gợi đã ấn định, chẳng hạn phí không đổi mỗi tháng.", "月額定額制"],
+    ["低額", "ていがく", "Số tiền thấp", "低 gợi thấp khi so với mặt bằng hoặc kỳ vọng.", "低額の手数料"],
+    ["高額", "こうがく", "Số tiền cao", "高 gợi cao, như khoản phí chữa trị lớn.", "高額な医療費"],
+  ]],
+  ["低温・低音", "Cùng ていおん. 温 hỏi ngưỡng nhiệt. 音 hỏi cao độ âm thanh.", [
+    ["低温", "ていおん", "Nhiệt độ thấp", "温 gợi nhiệt độ, chẳng hạn khi bảo quản trong lạnh.", "低温で保存する"],
+    ["低音", "ていおん", "Âm trầm, âm có cao độ thấp", "Âm trầm vẫn có thể phát to. Chỉnh độ to nhỏ dùng 音量.", "低音が響く"],
+  ]],
+  ["歳入・歳出", "Cùng 歳 trong ngân sách năm. 入 theo mũi tên vào, 出 theo mũi tên ra.", [
+    ["歳入", "さいにゅう", "Thu ngân sách", "Thuế và các khoản thu đi vào ngân sách công.", "税収は歳入に含まれる"],
+    ["歳出", "さいしゅつ", "Chi ngân sách", "Khoản chi đi ra từ ngân sách công để chi trả dịch vụ và hoạt động.", "歳出を削減する"],
+  ]],
+  ["停学・退学", "停 gợi tạm dừng. 退 gợi rời hẳn.", [
+    ["停学", "ていがく", "Đình chỉ học", "Việc học bị tạm dừng theo quyết định của nhà trường, thường có thời hạn.", "停学処分を受ける"],
+    ["退学", "たいがく", "Thôi học, rời trường", "Việc đang học ở trường đó kết thúc do tự nghỉ hoặc bị buộc thôi học.", "大学を退学する"],
+  ]],
+  ["代々・歴代", "代々 nhìn sự tiếp nối qua nhiều đời. 歴代 nhìn danh sách những người hoặc triều đại lần lượt kế nhiệm.", [
+    ["代々", "だいだい", "Đời này qua đời khác", "Thường nói truyền thống gia đình được trao lại nhiều thế hệ.", "代々受け継ぐ"],
+    ["歴代", "れきだい", "Các đời lần lượt kế nhiệm", "Thường nói những người từng giữ cùng một chức vụ qua các thời kỳ.", "歴代の会長"],
+  ]],
+  ["肯定・否定", "Cùng 定. 肯 gợi khẳng định hoặc thừa nhận. 否 gợi phủ định hoặc bác bỏ.", [
+    ["肯定", "こうてい", "Khẳng định, thừa nhận", "Nhìn nhận điều đó là có thật, là đúng hoặc có giá trị.", "自分の考えを肯定する"],
+    ["否定", "ひてい", "Phủ định, bác bỏ", "Nói rằng điều được nêu là sai, không có, hoặc không thể chấp nhận.", "事実を否定する"],
+  ]],
+  ["提起・提言", "Cùng 提. 起 gợi đưa vấn đề ra để bàn. 言 gợi lời đề xuất cách làm.", [
+    ["提起", "ていき", "Nêu vấn đề, khởi xướng", "Đặt một vấn đề để mọi người bắt đầu xem xét. Trong luật còn có 訴訟を提起する.", "問題を提起する"],
+    ["提言", "ていげん", "Kiến nghị, đề xuất chính sách", "Đưa ra nhận định hoặc phương án mong bên liên quan thực hiện.", "政策を提言する"],
+  ]],
+  ["内心・内面・内部", "Cùng 内. Xem bên trong là suy nghĩ thầm kín, đời sống nội tâm hay phần bên trong của một cấu trúc.", [
+    ["内心", "ないしん", "Trong lòng, thầm nghĩ", "Thường đặt trước cảm xúc hoặc suy nghĩ mà người ngoài chưa thấy.", "内心では不安だった"],
+    ["内面", "ないめん", "Mặt bên trong, nội tâm", "面 là mặt. Khi nói về con người, chỉ phần nội tâm sau vẻ bề ngoài.", "人の内面を描く"],
+    ["内部", "ないぶ", "Bên trong, nội bộ", "部 gợi bộ phận. Dùng với tổ chức, vật thể hoặc hệ thống.", "組織の内部"],
+  ]],
+  ["境内・構内", "Cả hai nói khu vực bên trong. 境内 gắn với đền chùa, 構内 gắn với khuôn viên cơ sở.", [
+    ["境内", "けいだい", "Khuôn viên đền, chùa", "Đọc けいだい. Đi qua cổng đền rồi đi dạo trong khuôn viên.", "神社の境内"],
+    ["構内", "こうない", "Trong khuôn viên nhà ga, trường, nhà máy", "構 gợi khu cơ sở có ranh giới rõ.", "駅の構内を歩く"],
+  ]],
+  ["栄冠・栄光", "Cùng 栄. 冠 gợi vòng miện giành được. 光 gợi ánh hào quang của thành tựu.", [
+    ["栄冠", "えいかん", "Vinh quang chiến thắng, ngôi quán quân", "Thường kết hợp với 勝ち取る hoặc 輝く khi nói về chiến thắng.", "栄冠を勝ち取る"],
+    ["栄光", "えいこう", "Vinh quang, hào quang", "Chỉ danh dự hoặc thời kỳ rực rỡ rộng hơn một danh hiệu cụ thể.", "過去の栄光"],
+  ]],
+  ["声明・公言", "声明 là tuyên bố đưa ra với công chúng. 公言 nhấn việc nói công khai rằng mình nghĩ hoặc định làm gì.", [
+    ["声明", "せいめい", "Tuyên bố chính thức", "Thường dùng khi tổ chức hoặc chính phủ phát biểu lập trường.", "共同声明を発表する"],
+    ["公言", "こうげん", "Công khai tuyên bố", "Nhấn nói điều đó ra trước mọi người.", "引退すると公言する"],
+  ]],
+  ["来客・来場", "客 gợi người tới thăm. 場 gợi đến địa điểm tổ chức.", [
+    ["来客", "らいきゃく", "Khách đến thăm", "Gặp khi nhà hoặc công ty có khách.", "来客の応対をする"],
+    ["来場", "らいじょう", "Đến nơi tổ chức sự kiện", "Thường thấy trong biển chỉ dẫn hoặc lời chào người dự sự kiện.", "ご来場ありがとうございます"],
+  ]],
+  ["応接・応答", "Cùng 応. 接 gợi tiếp khách trực tiếp. 答 gợi đáp lại một câu hỏi hay tín hiệu.", [
+    ["応接", "おうせつ", "Tiếp khách", "Trong công ty hay gặp 応接室, phòng dành để tiếp khách.", "来客を応接室に案内する"],
+    ["応答", "おうとう", "Đáp lại, phản hồi", "Dùng cho câu hỏi, cuộc gọi hoặc phản hồi do hệ thống gửi.", "呼びかけに応答する"],
+  ]],
+  ["交互・交錯", "交互 là lượt thay nhau A–B–A–B. 交錯 là đường đi hoặc ý nghĩ đan cắt nhau.", [
+    ["交互", "こうご", "Luân phiên, xen kẽ", "Hai việc hoặc hai người thay nhau theo từng lượt.", "二人が交互に読む"],
+    ["交錯", "こうさく", "Giao cắt, đan xen", "Nhiều đường, thông tin hoặc cảm xúc cắt và lẫn vào nhau.", "期待と不安が交錯する"],
+  ]],
+  ["親交・交際・交流", "Cùng 交. Nhìn mối thân tình, quan hệ qua lại hoặc quá trình giao lưu hai chiều.", [
+    ["親交", "しんこう", "Mối quan hệ thân tình", "親 gợi gần gũi. Nhấn mức thân thiết qua thời gian.", "親交を深める"],
+    ["交際", "こうさい", "Giao thiệp, hẹn hò", "Tùy ngữ cảnh là giao thiệp xã hội hay quan hệ yêu đương.", "交際を始める"],
+    ["交流", "こうりゅう", "Giao lưu, trao đổi", "流 gợi dòng qua lại giữa người, nhóm hoặc quốc gia.", "文化交流を進める"],
+  ]],
+  ["考証・考察・考案", "証 gợi tài liệu chứng minh, 察 gợi phân tích để rút nhận định, 案 gợi nghĩ ra một cách làm.", [
+    ["考証", "こうしょう", "Khảo chứng dựa trên tư liệu", "Dùng tư liệu để kiểm tra tính xác thực, chẳng hạn bối cảnh lịch sử của phim.", "時代考証"],
+    ["考察", "こうさつ", "Phân tích, xem xét để rút nhận định", "Suy xét kết quả và ý nghĩa, thường trong báo cáo hay nghiên cứu.", "実験結果を考察する"],
+    ["考案", "こうあん", "Nghĩ ra, thiết kế", "Chủ động tạo một công thức, phương pháp hoặc thiết kế mới.", "新しい方法を考案する"],
+  ]],
+  ["合憲・合法", "Cùng 合. 憲 là Hiến pháp. 法 là pháp luật.", [
+    ["合憲", "ごうけん", "Hợp hiến", "Phù hợp với Hiến pháp. Có thể nói một luật được tòa nhận định là hợp hiến.", "法律は合憲と判断された"],
+    ["合法", "ごうほう", "Hợp pháp", "Hành vi hoặc quy trình được pháp luật cho phép.", "合法的な手段"],
+  ]],
+  ["合成・混合・配合", "Cùng nói đưa nhiều thứ lại với nhau. Nhấn tạo thành thứ mới, làm hỗn hợp hay phối đúng tỷ lệ.", [
+    ["合成", "ごうせい", "Tổng hợp, ghép thành", "成 gợi thành phẩm. Ghép ảnh hoặc tổng hợp một chất.", "画像を合成する"],
+    ["混合", "こんごう", "Trộn thành hỗn hợp", "混 gợi trộn lẫn. Nhấn nhiều thứ được pha vào nhau.", "二種類の油を混合する"],
+    ["配合", "はいごう", "Phối trộn theo công thức", "配 gợi phân bố. Chú ý thành phần hoặc tỷ lệ khi phối.", "原料を一定の割合で配合する"],
+  ]],
+  ["同期・同級", "期 gợi cùng đợt. 級 gợi cùng lớp hoặc cấp.", [
+    ["同期", "どうき", "Cùng đợt, cùng khóa", "Hai người vào công ty cùng đợt, dù làm khác phòng.", "同期入社の仲間"],
+    ["同級", "どうきゅう", "Cùng lớp, cùng cấp", "Hai người ở cùng lớp hoặc cùng năm học, thường thấy trong 同級生.", "高校の同級生"],
+  ]],
+  ["同士・同志", "Cùng どうし. 同士 đặt sau các đối tượng cùng nhóm. 同志 là người chung mục tiêu hay chí hướng.", [
+    ["同士", "どうし", "Những người cùng loại với nhau", "Dùng sau danh từ để chỉ quan hệ giữa những người hoặc vật cùng nhóm.", "学生同士で話し合う"],
+    ["同志", "どうし", "Người chung chí hướng", "志 gợi ý chí hoặc lý tưởng cùng theo đuổi.", "志を同じくする同志"],
+  ]],
+  ["同感・同情・同調", "Cùng 同. Cảm thấy giống, cảm thông với cảnh ngộ, hay làm cho cùng nhịp/lập trường?", [
+    ["同感", "どうかん", "Đồng tình, thấy giống mình", "Cảm nhận hoặc ý kiến trùng với điều người kia vừa nói.", "私も同感です"],
+    ["同情", "どうじょう", "Cảm thông, thương cảm", "情 gợi tình cảm dành cho người đang gặp khó khăn.", "被害者に同情する"],
+    ["同調", "どうちょう", "Hưởng ứng, hòa theo", "Có thể là đứng theo ý kiến hoặc đồng bộ nhịp, tần số.", "周囲の意見に同調する"],
+  ]],
+  ["同居・同棲", "Cùng ở một nơi. 同居 dùng rộng. 同棲 thường chỉ hai người yêu sống chung như một cặp.", [
+    ["同居", "どうきょ", "Sống cùng nhà", "Dùng cho người thân hay người ở ghép, chẳng hạn cha mẹ và con.", "両親と同居する"],
+    ["同棲", "どうせい", "Sống chung như một cặp", "Thường nói hai người yêu sống cùng nhau mà chưa kết hôn.", "恋人と同棲する"],
+  ]],
+  ["同行・同伴・同席", "Cùng 同. 行 là đi cùng, 伴 là có người đi kèm, 席 là cùng có mặt ở buổi gặp.", [
+    ["同行", "どうこう", "Đi cùng", "Nhấn việc cùng đi một chuyến hoặc tới một nơi.", "取材に同行する"],
+    ["同伴", "どうはん", "Đi kèm, dẫn theo", "Thường nói người đi kèm theo điều kiện vào cửa hoặc tham dự.", "保護者同伴で参加する"],
+    ["同席", "どうせき", "Cùng có mặt", "Nhấn cùng có mặt trong cuộc họp hoặc buổi gặp.", "面談に同席する"],
+  ]],
+  ["用紙・養子", "Cùng đọc ようし. 紙 là giấy. 子 là con.", [
+    ["用紙", "ようし", "Giấy dùng cho một mục đích", "用 gợi công dụng. Chẳng hạn giấy đăng ký có ô cần điền.", "申込用紙に記入する"],
+    ["養子", "ようし", "Con nuôi", "養 gợi nuôi. Nói về đứa trẻ được nhận làm con.", "養子を迎える"],
+  ]],
+  ["空車・空席", "Cùng 空. 車 là xe đang trống. 席 là ghế còn trống.", [
+    ["空車", "くうしゃ", "Xe trống, xe chưa có khách", "Chữ 空車 trên taxi báo xe đang có thể đón khách.", "空車のタクシー"],
+    ["空席", "くうせき", "Ghế trống, chỗ còn trống", "席 là chỗ ngồi. Có thể hỏi còn ghế tại rạp, nhà hàng hoặc chuyến bay.", "空席を確認する"],
+  ]],
+  ["空洞・空白", "洞 gợi khoảng rỗng có bề sâu. 白 gợi phần chưa có chữ, dữ liệu hoặc sự kiện.", [
+    ["空洞", "くうどう", "Khoang rỗng", "Rỗng bên trong một vật hoặc dưới mặt đất.", "地中に空洞がある"],
+    ["空白", "くうはく", "Khoảng trống", "Nhìn ô giấy chưa điền, hoặc đoạn thời gian chưa được ghi nhận.", "空白の欄を埋める"],
+  ]],
+  ["公営・公立", "営 nhấn bên vận hành là cơ quan công. 立 nhấn cơ sở được khu vực công thành lập.", [
+    ["公営", "こうえい", "Do khu vực công vận hành", "Thường dùng cho dịch vụ hoặc cơ sở do chính quyền quản lý.", "公営住宅"],
+    ["公立", "こうりつ", "Công lập", "Thường dùng cho trường học hay bệnh viện do chính quyền địa phương thành lập.", "公立学校"],
+  ]],
+  ["工程・行程", "Cùng こうてい. 工 là các bước làm việc. 行 là các chặng của chuyến đi.", [
+    ["工程", "こうてい", "Công đoạn, quy trình làm việc", "Thường dùng cho sản xuất, xây dựng hoặc kế hoạch thực hiện.", "製造工程を見直す"],
+    ["行程", "こうてい", "Lộ trình, hành trình", "Thường dùng cho đường đi, thời gian hoặc các chặng của chuyến đi.", "登山の行程を確認する"],
+  ]],
+  ["口外・口述", "Cùng 口. 外 gợi nói cho người ngoài biết. 述 gợi trình bày bằng lời để ghi lại.", [
+    ["口外", "こうがい", "Tiết lộ ra ngoài", "Dùng khi thông tin nội bộ hay bí mật bị nói cho người ngoài.", "秘密を口外する"],
+    ["口述", "こうじゅつ", "Trình bày bằng lời", "Dùng khi đọc hoặc kể lại thành lời, ví dụ để người khác ghi chép.", "口述筆記"],
+  ]],
+  ["行使・実行", "行使 đi với quyền hay thẩm quyền có sẵn. 実行 đi với kế hoạch hoặc hành động cần thực hiện.", [
+    ["行使", "こうし", "Thực thi quyền", "使 gợi dùng. Đưa quyền đã có vào thực tế.", "権利を行使する"],
+    ["実行", "じっこう", "Thực hiện", "実 gợi thực tế. Làm điều đã định, chẳng hạn thực hiện kế hoạch.", "計画を実行する"],
+  ]],
+  ["好意・好感", "意 gợi thiện ý hướng đến người khác. 感 gợi cảm nhận tốt khi tiếp xúc.", [
+    ["好意", "こうい", "Thiện ý, tình cảm tốt", "Có thể là sự tử tế đã nhận hoặc tình cảm dành cho ai.", "ご好意に感謝します"],
+    ["好感", "こうかん", "Ấn tượng tốt, thiện cảm", "Cảm giác tích cực do cách nói chuyện, cách cư xử hoặc vẻ ngoài tạo nên.", "話し方に好感を持つ"],
+  ]],
+  ["好調・好転", "調 là trạng thái đang tốt. 転 là chuyển biến từ xấu hoặc khó khăn sang tốt hơn.", [
+    ["好調", "こうちょう", "Đang thuận lợi", "Thường nói việc bán hàng, thi đấu hoặc kinh doanh đang diễn ra tốt.", "売れ行きが好調だ"],
+    ["好転", "こうてん", "Chuyển biến tốt", "Tập trung vào sự thay đổi theo hướng tích cực.", "病状が好転する"],
+  ]],
+  ["数値・数量・数式", "値 là giá trị bằng số. 量 là có bao nhiêu. 式 là biểu thức hay công thức.", [
+    ["数値", "すうち", "Giá trị bằng số", "Kết quả viết thành một số đo, chẳng hạn nhiệt độ hay tỷ lệ.", "測定した数値"],
+    ["数量", "すうりょう", "Số lượng", "Đếm hay định lượng hàng hóa, vật phẩm hoặc thứ cần có.", "商品の数量を確認する"],
+    ["数式", "すうしき", "Biểu thức, công thức toán học", "Dãy số, chữ và ký hiệu biểu thị phép tính hoặc quan hệ toán học.", "数式で表す"],
+  ]],
+  ["奇数・偶数", "Thử chia nhóm thành từng cặp. Còn dư một là số lẻ, ghép hết là số chẵn.", [
+    ["奇数", "きすう", "Số lẻ", "Chia cho 2 dư 1, chẳng hạn 5.", "五は奇数です"],
+    ["偶数", "ぐうすう", "Số chẵn", "偶 gợi cặp. Chia hết cho 2, chẳng hạn 6.", "六は偶数です"],
+  ]],
+  ["定数・未知数", "定 là giá trị đã cho cố định. 未知 là chưa biết, cần tìm.", [
+    ["定数", "ていすう", "Hằng số", "Trong bài toán, đó là giá trị giữ nguyên.", "定数と変数"],
+    ["未知数", "みちすう", "Ẩn số; điều chưa biết", "Giá trị cần tìm như x. Cũng dùng bóng để nói khả năng chưa rõ.", "未知数を求める"],
+  ]],
+  ["創刊・創設・創立", "Cùng 創. 刊 gợi kỳ xuất bản đầu tiên. 設 gợi lập cơ chế. 立 gợi lập tổ chức.", [
+    ["創刊", "そうかん", "Ra số đầu tiên", "Dùng cho báo hoặc tạp chí bắt đầu xuất bản.", "雑誌を創刊する"],
+    ["創設", "そうせつ", "Thiết lập, lập mới", "Thường dùng cho chế độ, giải thưởng, quỹ hay tổ chức mới.", "奨学金制度を創設する"],
+    ["創立", "そうりつ", "Sáng lập", "Thường nói việc thành lập trường, công ty hoặc tổ chức.", "学校の創立記念日"],
+  ]],
+  ["送金・送付・送信", "Cùng 送. 金 chỉ tiền, 付 chỉ tài liệu hoặc vật gửi, 信 chỉ tin hoặc tín hiệu.", [
+    ["送金", "そうきん", "Chuyển tiền", "送 đi và 金 tiền. Thường dùng khi chuyển qua ngân hàng.", "海外に送金する"],
+    ["送付", "そうふ", "Gửi tài liệu, vật phẩm", "Chú ý thứ được gửi đến người nhận, thường thấy trong công việc.", "契約書を送付する"],
+    ["送信", "そうしん", "Gửi tin, truyền tín hiệu", "Chú ý thao tác truyền dữ liệu, chẳng hạn bấm gửi thư điện tử.", "メールを送信する"],
+  ]],
+  ["総額・総数・総勢", "Cùng 総. 額 cộng tiền. 数 cộng các đơn vị đếm. 勢 đếm số người cả đoàn.", [
+    ["総額", "そうがく", "Tổng số tiền", "Áp dụng cho số tiền của nhiều hạng mục cộng lại.", "費用の総額"],
+    ["総数", "そうすう", "Tổng số lượng", "Tất cả đối tượng được đếm cộng lại.", "応募者の総数"],
+    ["総勢", "そうぜい", "Tổng số người của một đoàn", "Tả quy mô nhóm người cùng đi hoặc cùng tham dự.", "総勢五十人が参加した"],
+  ]],
 
 ]
