@@ -15,6 +15,19 @@ function spokenAndThought(type, description) {
 }
 
 const diagrams = {
+  'togaru-otoru': () => figure('togaru-otoru', 'Phân biệt 尖る và 劣る bằng hình ảnh và cấu tạo chữ', `
+    <div class="memory-pair" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left">
+      <div><strong lang="ja">尖る（とがる）</strong><small lang="vi">TIÊM · Nhọn, sắc nhọn</small>
+        ${svg('0 0 140 75','<rect x="8" y="24" width="85" height="29" rx="2" fill="#aa8650"/><path d="M93 24L132 38.5 93 53Z" fill="#d9bd92"/><path d="M119 33L132 38.5 119 44Z" fill="currentColor"/><path d="M130 8V25m-5-5 5 5 5-5" fill="none" stroke="#c16b60" stroke-width="2"/>')}
+        <strong lang="ja">尖って（とがって）</strong><small lang="ja">鉛筆の先が尖っている。</small><small lang="vi">Đầu bút chì nhọn.</small>
+        <strong lang="ja" style="font-size:1.3em"><span style="color:#568a78">小</span>＋<span style="color:#aa8650">大</span>＝尖</strong><small lang="vi">Trên nhỏ, dưới lớn → hình chóp nhọn.</small>
+      </div>
+      <div><strong lang="ja">劣る（おとる）</strong><small lang="vi">LIỆT · Kém hơn, thua kém</small>
+        ${svg('0 0 140 75','<rect x="24" y="8" width="35" height="48" rx="3" fill="#568a78"/><rect x="82" y="35" width="35" height="21" rx="3" fill="#c16b60"/><g font-size="11" fill="currentColor" text-anchor="middle"><text x="41" y="70">優れる</text><text x="99" y="70">劣る</text></g>')}
+        <strong lang="ja">劣って（おとって）</strong><small lang="ja">性能が劣っている。</small><small lang="vi">Hiệu năng kém hơn.</small>
+        <strong lang="ja" style="font-size:1.3em"><span style="color:#568a78">少</span>＋<span style="color:#aa8650">力</span>＝劣</strong><small lang="vi">少ない力 — Ít sức mạnh → thua kém.</small>
+      </div>
+    </div>`),
   'kakou-homophones': () => figure('kakou-homophones', 'Ba từ đồng âm かこう: gia công, suy giảm, cửa sông', `
     <div lang="ja" style="display:grid;gap:10px">
       <div style="display:flex;align-items:center;gap:12px"><div style="flex:1"><strong>加工（かこう）</strong><br/><small lang="vi">GIA CÔNG · Chế biến, gia công</small><br/><small>食品加工 — Chế biến thực phẩm</small></div><div style="width:92px;flex-shrink:0">${svg('0 0 100 65', '<rect x="5" y="18" width="25" height="28" rx="3" fill="#aa8650"/><path d="M37 32H61m-7-6 7 6-7 6" stroke="currentColor" fill="none" stroke-width="2"/><g fill="#568a78"><rect x="68" y="19" width="26" height="8" rx="2"/><rect x="68" y="31" width="26" height="8" rx="2"/><rect x="68" y="43" width="26" height="8" rx="2"/></g>')}</div></div>
