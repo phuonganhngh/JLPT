@@ -44,6 +44,7 @@ const nav = [
 ]
 const more = [['reading', ui.reading], ['settings', ui.settings]]
 const routeLabel = {
+  kanji: 'Nét Kanji',
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
   'listening-analysis': ui.listeningAnalysis, 'reading-analysis': ui.readingAnalysis,
 }
@@ -79,7 +80,7 @@ export function shell(ctx, body) {
     <div class="workspace">
       <header class="topbar"><div class="breadcrumb"><a href="#today">${ui.studySpace}</a><span>${icon('chevron')}</span><strong>${routeLabel[ctx.route]}</strong></div>
       <div class="mobile-brand"><a class="brand" href="#today"><span class="brand-icon" aria-hidden="true">${illustration('fox-baby', { immediate: true })}</span><strong>${ui.brand}</strong></a><a href="#settings" aria-label="${ui.settings}">${icon('settings')}</a></div>
-      <div class="topbar-actions"><button class="focus-switch" type="button" data-action="focus" aria-pressed="${focus}" aria-label="${ui.focus}" title="${ui.focus}">${icon('focus')} <span>${ui.focus}</span></button><div class="levels" aria-label="${ui.jlptLevel}">${['N1', 'N2', 'N3'].map(level => `<button type="button" data-action="level" data-value="${level}" aria-pressed="${ctx.level === level}" class="${ctx.level === level ? 'selected' : ''}">${level}</button>`).join('')}</div></div></header>
+      <div class="topbar-actions"><button class="focus-switch" type="button" data-action="focus" aria-pressed="${focus}" aria-label="${ui.focus}" title="${ui.focus}">${icon('focus')} <span>${ui.focus}</span></button><div class="levels" aria-label="${ui.jlptLevel}">${['N1', 'N2', 'N3'].map(level => `<button type="button" data-action="level" data-value="${level}" aria-pressed="${ctx.route !== 'kanji' && ctx.level === level}" class="${ctx.route !== 'kanji' && ctx.level === level ? 'selected' : ''}">${level}</button>`).join('')}<button type="button" data-action="kanji" aria-pressed="${ctx.route === 'kanji'}" class="${ctx.route === 'kanji' ? 'selected' : ''}">Nét Kanji</button></div></div></header>
       <main id="main">${body}</main>
     </div>
     <nav class="mobile-nav${ctx.level === 'N2' ? ' mobile-nav-n2' : ''}" aria-label="${ui.navigation}">${mobileNav.map(entry => navLink(entry, ctx.route)).join('')}</nav>

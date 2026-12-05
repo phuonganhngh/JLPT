@@ -54,3 +54,14 @@ Chạy `node scripts/set-course-password.mjs` với mật mã trên đầu vào 
 ```sh
 python scripts/import-dokkai.py ../Dokkai
 ```
+
+
+## Nét Kanji trong Kitsune
+
+Tab **Nét Kanji** nằm ngang hàng N1, N2, N3, mở toàn bộ ứng dụng ngay trong cùng web và không phụ thuộc tên miền ChatGPT Sites. Có sẵn 943 trang PDF (12 tệp phục vụ, gồm các phần bổ sung của Tập 1), 443 nhóm và các vùng bài học đã đối chiếu. Tài nguyên nằm trong `public/net-kanji/`; mọi đường dẫn tương đối để chạy dưới `/JLPT/`.
+
+GitHub Pages công khai chỉ phục vụ bản mã AES-256-GCM của chỉ mục và các phần PDF. Khóa không có trong repo, artifact hay mã JavaScript. Liên kết thư viện riêng có dạng `#kanji=<mã>`; trình duyệt giữ mã ở bộ nhớ cục bộ rồi xóa khỏi thanh địa chỉ trước khi mở tab. Cần giữ liên kết riêng khi chuyển thiết bị, tương tự liên kết giáo trình N1. Không đưa liên kết chứa mã vào issue, commit, README, workflow log hoặc trang công khai. `scripts/prepare-net-kanji.mjs <checkout-nguồn>/dist` dành cho bảo trì từ nguồn riêng tư và sinh khóa mới; chỉ chạy trong phiên riêng tư khi cần đóng gói lại toàn bộ, không chạy trong CI.
+
+PDF tự giải mã và tải xuống khi xem, được kiểm tra SHA-256 trước khi giữ trên thiết bị. Nút Giữ cả bộ sách trên iPad lưu toàn bộ để dùng ngoại tuyến. Bộ ứng dụng Kitsune và khung Nét Kanji có service worker riêng, với phạm vi tách biệt để không bắt nhầm các đường dẫn N1/N2/N3. Khi có mạng, ưu tiên bản mới; khi mất mạng, dùng bản đã lưu.
+
+Đánh dấu riêng đã lưu trong trình duyệt ở tên miền Nét Kanji cũ không thể đọc tự động từ GitHub Pages. Dùng Sao lưu toàn bộ thư viện ở web cũ, sau đó vào Thư viện sách → Khôi phục bản sao lưu trong tab mới. Định dạng ZIP và ID trích dẫn được giữ nguyên; thao tác khôi phục không làm thay đổi tiến độ học N1/N2/N3. Bản sao lưu Nét Kanji nằm trong chính tab này, riêng với bản sao lưu tiến độ học của Kitsune.

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#175c4b">
+  <title>Nét Kanji · Tra chữ từ trang sách</title>
+  <link rel="stylesheet" href="./static/style.css">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <script src="./vendor/fflate.js" defer></script>
+  <script type="module" src="./static/ipad-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="Nét Kanji, trang chủ"><span class="brand-mark">字</span><span>Nét Kanji<small>THƯ VIỆN HÁN TỰ CỦA BẠN</small></span></a>
+    <button id="library-button" class="button secondary">▤ <span>Thư viện sách</span><span id="book-count" class="count">0</span></button>
+  </header>
+  <main>
+    <div class="device-strip"><span id="connection-state"></span><button id="ipad-help" class="text-button">Cách dùng trên iPad ↗</button></div><div class="intro"><div class="eyebrow">VIẾT MỘT CHỮ · MỞ MỘT TRANG SÁCH</div><h1>Tìm chữ từ <em>nét tay.</em></h1><p>Viết Hán tự, chọn chữ đúng và trở lại hình minh họa trong sách của bạn.</p></div>
+    <div class="workspace">
+      <aside class="write-panel panel">
+        <div class="panel-heading"><h2>Viết để tra</h2><span id="stroke-count">0 nét</span></div>
+        <div class="canvas-wrap"><canvas id="drawing" width="400" height="400" aria-label="Vùng viết Hán tự bằng Apple Pencil hoặc ngón tay"></canvas><div id="canvas-hint">Viết Hán tự ở đây<span>Apple Pencil hoặc ngón tay</span></div></div>
+        <div class="drawing-tools"><button id="undo" class="text-button">↶ Hoàn tác</button><button id="clear" class="text-button">Xóa hết</button></div>
+        <button id="recognize" class="button primary">Nhận dạng chữ <span>↗</span></button>
+        <p class="helper">Viết từng nét theo thứ tự chuẩn. Chọn chữ đúng trong các gợi ý bên dưới.</p>
+        <div id="candidates" aria-live="polite"></div>
+        <div class="divider"><span>hoặc nhập trực tiếp</span></div>
+        <form id="search-form"><label class="sr-only" for="query">Một Hán tự cần tra</label><input id="query" placeholder="Nhập hoặc dán Hán tự…" required autocomplete="off"><button class="button secondary" type="submit">Tra chữ</button></form>
+        <p class="local-note"><span class="dot"></span> Nhận dạng ngay trên iPad · Bộ sách đã gửi có sẵn</p>
+      </aside>
+      <section class="results-panel" aria-live="polite">
+        <div class="results-top"><h2>Trang sách của bạn</h2><span class="tag">CÓ NGUỒN TRÍCH DẪN</span></div>
+        <div id="results">
+          <div class="welcome panel"><div class="book-art"><span>漢</span><span>字</span></div><div class="eyebrow">TỪ NÉT VIẾT ĐẾN TRANG SÁCH</div><h2>Mỗi chữ, một câu chuyện.</h2><p>Thêm sách của bạn để lưu hình minh họa và nhóm chữ tương tự đúng như sách ghi.</p><button class="button primary" id="add-first">＋ Thêm sách PDF</button><div class="steps"><span><b>01</b> Thêm PDF</span><span><b>02</b> Đánh dấu trích dẫn</span><span><b>03</b> Viết & tra</span></div></div>
+          <div class="note-card"><span>✧</span><p><strong>Nhóm chữ theo đúng sách</strong><br>Chỉ những nhóm bạn đánh dấu từ trang gốc mới xuất hiện dưới dạng nhóm chữ liên quan. Chữ cùng xuất hiện trên một trang được liệt kê riêng.</p></div>
+        </div>
+      </section>
+    </div>
+    <footer>NÉT KANJI <span>Học từ nét tay. Nhớ qua hình ảnh.</span><a href="https://kanjivg.tagaini.net/" target="_blank" rel="noreferrer">Dữ liệu nét: KanjiVG · CC BY-SA 3.0</a></footer>
+  </main>
+  <div id="status" role="status" hidden></div>
+  <dialog id="library-dialog">
+    <div class="dialog-heading"><div><div class="eyebrow">TÀI LIỆU CÁ NHÂN</div><h2>Thư viện sách</h2></div><button class="icon-button close-dialog" aria-label="Đóng">×</button></div>
+    <p>Đã có sẵn các PDF bạn gửi, đã bổ sung đủ các trang nội dung còn thiếu của Tập 1, cùng các nhóm chữ và vùng ảnh đã xử lý. Bạn có thể tra ngay; sách tự tải từ nguồn riêng tư khi xem. Chỉ cần chọn PDF bên dưới nếu muốn thêm sách khác.</p>
+    <label class="upload-zone" for="pdf-file"><strong>＋ Chọn sách PDF</strong><span>Tối đa 512 MiB / tệp · Có thể thêm cả 3 tập</span><input type="file" id="pdf-file" accept="application/pdf,.pdf" multiple></label>
+    <section class="backup-panel"><h3>Giữ sách và đánh dấu của bạn</h3><p id="storage-info" class="helper"></p><div class="backup-actions"><button id="save-offline" class="button secondary">Giữ cả bộ sách trên iPad</button><button id="export-backup" class="button primary">Sao lưu toàn bộ thư viện</button><label class="button secondary" for="restore-file">Khôi phục bản sao lưu<input type="file" id="restore-file" accept=".zip,application/zip" class="sr-only"></label><button id="keep-storage" class="text-button">Yêu cầu giữ dữ liệu trên iPad</button></div><a id="backup-link" class="button primary" hidden>Lưu bản sao vào Tệp ↓</a><p id="backup-status" role="status"></p><p id="offline-state" class="helper">Đang chuẩn bị bộ ứng dụng ngoại tuyến…</p></section><p id="upload-status" role="status"></p><div id="book-list"></div>
+    <p class="helper">PDF có lớp văn bản sẽ được lập chỉ mục theo ký tự. PDF scan cần đánh dấu vùng trích dẫn; bản này chưa tự OCR hoặc tự xác định nhóm chữ.</p>
+  </dialog>
+  <dialog id="editor-dialog">
+    <div class="dialog-heading"><div><div class="eyebrow">ĐÁNH DẤU TỪ TRANG GỐC</div><h2 id="editor-title">Trích dẫn sách</h2></div><button class="icon-button close-dialog" aria-label="Đóng">×</button></div>
+    <div class="page-controls"><button id="prev-page" class="button secondary" aria-label="Trang trước">←</button><label>Trang PDF <input id="page-number" type="number" min="1" value="1"></label><span id="page-total"></span><button id="next-page" class="button secondary" aria-label="Trang sau">→</button></div>
+    <p class="helper">Kéo một vùng bao gồm chữ, hình minh họa và nhóm chữ sách ghi. Số trang ở đây là vị trí trong PDF, có thể khác số in trên sách.</p>
+    <div class="editor-layout"><div id="page-stage"><img id="page-image" alt="Trang sách gốc để chọn vùng trích dẫn" draggable="false"><div id="selection" hidden></div></div>
+      <form id="entry-form"><label>Hán tự chính<input id="entry-character" placeholder="例" required></label><label>Nhóm chữ giống / liên quan trong sách<input id="entry-related" placeholder="Chép các chữ từ vùng đã chọn"></label><p class="helper">Để trống nếu sách không ghi nhóm chữ. Ảnh được chọn cần chứa phần chứng minh nhóm này.</p><label>Ghi chú / số trang in trên sách<textarea id="entry-note" rows="3" placeholder="Tùy chọn"></textarea></label><p id="crop-state" class="helper">Chưa chọn vùng. Kéo trên trang sách để chọn.</p><button id="save-entry" class="button primary" type="submit" disabled>Lưu trích dẫn</button><p id="entry-status" role="status"></p></form>
+    </div>
+  </dialog>
+  <dialog id="help-dialog"><div class="dialog-heading"><h2>Dùng Nét Kanji trên iPad</h2><button class="icon-button close-dialog" aria-label="Đóng">×</button></div><ol class="ipad-instructions"><li>Mở <strong>Kitsune</strong> bằng Safari và chọn tab <strong>Nét Kanji</strong>. Dùng liên kết thư viện riêng để mở khóa một lần trên thiết bị.</li><li>Bạn có thể thêm Kitsune vào Màn hình chính bằng nút Chia sẻ của Safari.</li><li>Bộ PDF bạn đã gửi có sẵn, đã bổ sung đủ các trang nội dung còn thiếu của Tập 1. Viết hoặc nhập chữ để tra ngay; ảnh sách tự tải về khi xem. Không cần tải lên lại. Nếu muốn dùng toàn bộ khi mất mạng, vào <strong>Thư viện sách → Giữ cả bộ sách trên iPad</strong>.</li><li>Viết từng nét rồi chọn <strong>Nhận dạng chữ</strong>, hoặc nhập Hán tự. Để thêm trích dẫn, mở sách, kéo vùng ảnh và lưu chữ/nhóm đúng như sách ghi.</li><li>Chọn <strong>Sao lưu toàn bộ thư viện → Lưu bản sao vào Tệp</strong> sau khi thêm sách hoặc sửa đánh dấu. Bản ZIP chứa đủ PDF và đánh dấu, có thể khôi phục trên iPad khác.</li></ol><p>Thư viện trong Safari và app trên Màn hình chính có thể tách riêng. Hãy dùng một cách mở nhất quán, hoặc chuyển thư viện bằng sao lưu/khôi phục. Không xóa dữ liệu trang web khi chưa có bản sao lưu. Lần mở đầu cần mạng; khi bộ ứng dụng ngoại tuyến đã sẵn sàng, sách đã nhập và nhận dạng chạy ngay trên thiết bị.</p></dialog>
+<dialog id="access-dialog" aria-labelledby="access-title"><div class="dialog-heading"><h2 id="access-title">Mở thư viện Nét Kanji</h2></div><p>Bộ sách bạn đã gửi có sẵn và được bảo vệ. Mở Kitsune bằng liên kết thư viện riêng một lần để tự mở khóa, hoặc nhập mã thư viện dưới đây. Không cần tải lên PDF.</p><form id="access-form"><label for="access-code">Mã mở thư viện</label><input id="access-code" name="access" type="password" autocomplete="off" required><p id="access-error" role="status"></p><button class="button primary" type="submit">Mở thư viện sách</button></form></dialog></body>
+</html>

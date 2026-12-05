@@ -1,3 +1,3 @@
 import { defineConfig } from 'vite'
-
-export default defineConfig({ base: './' })
+import { offlineShell } from './scripts/offline-shell-plugin.mjs'
+export default defineConfig({ base: './', plugins: [offlineShell()] })

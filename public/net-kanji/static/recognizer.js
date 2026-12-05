@@ -1,0 +1,11 @@
+let meta;const templates=new Map();
+async function load(n){if(!meta){const r=await fetch(new URL('../model/index.json',import.meta.url));if(!r.ok)throw Error('Chưa tải được bộ mẫu nét. Hãy kết nối mạng và thử lại.');meta=await r.json();}
+  if(!meta[n])return null;if(!templates.has(n)){const r=await fetch(new URL(`../model/${n}.bin`,import.meta.url));if(!r.ok)throw Error('Không tải được mẫu cho số nét này.');templates.set(n,new Float32Array(await r.arrayBuffer()));if(templates.size>3)templates.delete(templates.keys().next().value);}return {chars:meta[n],points:templates.get(n)};}
+function normalize(strokes){const pts=strokes.flat();let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity;for(const[x,y]of pts){minX=Math.min(minX,x);minY=Math.min(minY,y);maxX=Math.max(maxX,x);maxY=Math.max(maxY,y);}const scale=Math.max(maxX-minX,maxY-minY);if(scale<2)throw Error('Hãy viết một chữ lớn hơn.');
+  return strokes.flatMap(s=>{const lengths=[0];for(let i=1;i<s.length;i++)lengths.push(lengths[i-1]+Math.hypot(s[i][0]-s[i-1][0],s[i][1]-s[i-1][1]));const total=lengths.at(-1);let j=1;const out=[];
+    for(let k=0;k<24;k++){const target=total*k/23;while(j<lengths.length-1&&lengths[j]<target)j++;const lo=Math.max(0,j-1),hi=Math.min(j,s.length-1),t=total<1e-8?0:(target-lengths[lo])/(lengths[hi]-lengths[lo]||1);out.push((s[lo][0]+(s[hi][0]-s[lo][0])*t-(minX+maxX)/2)/scale,(s[lo][1]+(s[hi][1]-s[lo][1])*t-(minY+maxY)/2)/scale);}return out;});}
+self.onmessage=async({data:{id,strokes}})=>{try{if(!Array.isArray(strokes)||!strokes.length||strokes.length>40||strokes.some(s=>!Array.isArray(s)||!s.length||s.length>3000||s.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!Number.isFinite(v)||v<0||v>4096))))throw Error('Nét viết không hợp lệ.');
+  const shape=normalize(strokes),model=await load(strokes.length);if(!model){self.postMessage({id,result:[]});return;}const scores=[];
+  for(let i=0;i<model.chars.length;i++){let error=0;for(let j=0;j<shape.length;j++)error+=(model.points[i*shape.length+j]-shape[j])**2;scores.push({character:model.chars[i],distance:error/shape.length});}
+  scores.sort((a,b)=>a.distance-b.distance);self.postMessage({id,result:scores.slice(0,10)});
+}catch(e){self.postMessage({id,error:e.message});}};

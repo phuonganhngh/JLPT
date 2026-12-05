@@ -1,0 +1,5 @@
+KanjiVG r20260714 — Ulrich Apel and contributors.
+Source: https://github.com/KanjiVG/kanjivg
+License: Creative Commons Attribution-ShareAlike 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Derived data: 24 arc-length samples per stroke, normalized coordinates, little-endian Float32 templates grouped by stroke count. These converted templates are distributed under the same CC BY-SA 3.0 license.

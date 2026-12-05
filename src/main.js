@@ -1,3 +1,5 @@
+import {acceptKanjiAccessLink,netKanjiView} from './net-kanji-route.js'
+import './net-kanji.css'
 import { createSyncPanel, syncPanel } from './sync-panel.js'
 import '@fontsource-variable/montserrat/wght.css'
 import '@fontsource-variable/roboto/wght.css'
@@ -31,6 +33,7 @@ const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
+  kanji: netKanjiView,
   today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review,
   reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
@@ -245,8 +248,12 @@ async function dispatch(button) {
       await changeCompanion({ [item.category]: data.game[item.category] === item.id ? '' : item.id })
       return
     }
+    case 'kanji':
+      location.hash = '#kanji'
+      return
     case 'level':
       if (!levels.includes(value)) return
+      if (ctx.route === 'kanji') history.replaceState(history.state, '', '#today')
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
       level = value
       ui = {}
@@ -574,6 +581,7 @@ root.addEventListener('change', event => {
 
 window.addEventListener('hashchange', async () => {
   if (!data) return
+  acceptKanjiAccessLink(location, history, localStorage)
   const notice = await openHostedLink()
   ui = {}
   render()
@@ -589,6 +597,7 @@ events?.addEventListener('message', async () => {
 
 async function initialize() {
   data = await load()
+  acceptKanjiAccessLink(location, history, localStorage)
   const notice = await openHostedLink()
   const mode = import.meta.env.MODE
   if ((mode === 'portable' || mode === 'private') && !Object.keys(data.packs).length) {
@@ -618,3 +627,7 @@ initialize().catch(error => {
   render()
   toast('Không truy cập được bộ nhớ trên trình duyệt. Hãy kiểm tra cài đặt lưu trữ.')
 })
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register(new URL('./sw.js', document.baseURI)).catch(() => {}), { once: true })
+}
