@@ -7,15 +7,15 @@ import { vocabularyComparison } from './vocabulary-comparisons.js'
 import { renderVocabularyComparison } from './vocabulary-comparison-view.js'
 import { usage } from './journeys.js'
 import { detailSupplements } from './vocabulary-detail-content.js'
-import { attachVocabularyPractice, practiceTasks, renderVocabularyPractice } from './vocabulary-detail-practice.js'
+import { attachVocabularyPractice, translationTasks, renderVocabularyPractice } from './vocabulary-detail-practice.js'
 import { ui, domainsJa, dimensionsJa } from './ui-ja.js'
 
 const tabs = [
   ['meaning', '意味'], ['usage', '使い方'], ['examples', '例文'], ['related', '関連語彙'], ['practice', '練習'],
 ]
-const unavailable = '<p class="vocab-unavailable" lang="ja">資料に情報がありません。</p>'
-const supplementLabel = '<small class="vocab-source-label" lang="ja">AI補足</small>'
-const missing = '<span class="vocab-unavailable" lang="ja">資料なし</span>'
+const unavailable = '<p class="vocab-unavailable" lang="ja">学習内容を準備中です。</p>'
+const supplementLabel = ''
+const missing = ''
 const unique = (records, key) => [...new Map(records.map(record => [key(record), record])).values()]
 const han = item => vocabularyHanViet(item).map(({ character, reading }) =>
   `<span class="vocab-han-pair"><span lang="ja">${escape(character)}</span> <span lang="vi">${escape(reading ?? ui.hanVietUnverified)}</span></span>`).join(' ')
@@ -78,19 +78,19 @@ function exampleSources(example) {
 
 function sourceExamples(item, memory, wordUsage, supplement) {
   const original = item.examples ?? []
-  const additions = unique([wordUsage?.example, memory?.example, supplement?.example].filter(example => example?.[0]), example => example[0])
+  const additions = unique([wordUsage?.example, memory?.example, supplement?.example, ...(supplement?.examples ?? [])].filter(example => example?.[0]), example => example[0])
     .filter(([jp]) => !original.some(example => example.jp === jp)).map(([jp, vi]) => ({ jp, vi }))
   return { original, additions }
 }
 
 function examplesPanel(item, { original, additions }) {
-  const examples = (title, list) => list.length ? `<section class="vocab-examples"><h3>${title}</h3>
+  const examples = (title, list) => list.length ? `<section class="vocab-examples">
     <ol>${list.map(example => `<li><strong lang="ja">${exampleHighlight(example.jp, item)}</strong>
       <span lang="vi">${escape(example.vi)}</span>
       ${example.senseLabel ? `<small lang="vi">${escape(example.senseLabel)}</small>` : ''}
-      ${exampleSources(example).map(source => `<small lang="ja">${escape(source)}</small>`).join('')}</li>`).join('')}</ol>
+      </li>`).join('')}</ol>
   </section>` : ''
-  return examples('教材例文', original) + examples('AI補足', additions) || unavailable
+  return examples('', [...original, ...additions]) || unavailable
 }
 
 function usagePanel(item, memory, wordUsage, supplement) {
@@ -117,7 +117,7 @@ function meaningPanel(item, memory, spelling) {
     ${chars.length ? `<section class="vocab-characters"><h3>漢字・漢越音</h3><div>${chars.map(({ character, reading }) =>
       `<div><strong lang="ja">${escape(character)}</strong><span lang="vi">${escape(reading ?? ui.hanVietUnverified)}</span></div>`).join('')}</div></section>` : ''}
     ${!hasStudy && !chars.length ? unavailable : ''}
-    ${locations.length ? `<details class="vocab-refs"><summary>教材出典</summary><ul>${locations.map(location => `<li>${escape(location)}</li>`).join('')}</ul></details>` : ''}`
+    `
 }
 
 function vocabularyMap(item, entries) {
@@ -192,7 +192,7 @@ export function attachVocabularyDetail(dialog, item, items, record) {
     if (!cache.has(key)) {
       const content = document.createElement('div')
       if (key === 'practice') {
-        const tasks = practiceTasks(item, items, comparison, [...examples.original, ...examples.additions])
+        const tasks = translationTasks(item, [...examples.original, ...examples.additions], supplement)
         content.innerHTML = tasks.length ? renderVocabularyPractice(tasks) : unavailable
         if (tasks.length) attachVocabularyPractice(content.querySelector('form'), tasks, record)
       } else content.innerHTML = sections[key]()
