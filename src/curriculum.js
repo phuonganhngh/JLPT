@@ -1,4 +1,5 @@
 import { additionalLessons, lessonGlosses } from './lesson-data.js'
+import { groupEquivalentSuru } from './suru-equivalents.js'
 
 export const domainMap = [
   ['Kinh doanh', '収益 経費 経営 業績 削減 規模 簿記 主導 契約 黒字 赤字 部署'],
@@ -67,6 +68,7 @@ export function catalogs(data, level) {
       })
     }
   }
+  if (level === 'N1') groupEquivalentSuru(items)
   return [...items.values()]
 }
 

@@ -8,6 +8,7 @@ export const ui = {
   grammarMemory: '覚え方', grammarContrast: '使い分け', grammarMiniQuestion: 'ミニ問題',
   correctAnswer: '正解', answerExample: '正解は',
   memoryExample: '用例',
+  verbForm: '動詞形',
   vocabularyComparison: '語彙の比較',
   memoryMethod: { sound: '音の連想', multilingual: '多言語連想', kanji: '漢字分解', composition: '意味の組み合わせ', image: 'イメージ記憶' },
   memoryUsedSpace: '使用済み', memoryFreeSpace: '余地',

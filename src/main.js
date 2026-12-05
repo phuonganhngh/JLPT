@@ -14,7 +14,8 @@ import './journey.css'
 import './pet.css'
 import './analysis.css'
 import { load, readSyncState, update, writeSyncState } from './storage.js'
-import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, dueQueue } from './model.js'
+import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
+import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
@@ -292,7 +293,7 @@ async function dispatch(button) {
     case 'enroll': {
       const item = ctx.byId.get(id)
       if (!item || item.replacedBy) return
-      await save(next => enroll(next, id))
+      await save(next => enroll(next, id, undefined, item.suruId))
       notice = 'Đã thêm hai thẻ vào lịch ôn.'
       break
     }
@@ -300,7 +301,7 @@ async function dispatch(button) {
       if (!ctx.lesson) return
       const contents = unitItems(ctx.items, ctx.lesson)
       const targets = value === '1' ? contents.words : contents.grammar
-      await save(next => targets.forEach(item => enroll(next, item.id)))
+      await save(next => targets.forEach(item => enroll(next, item.id, undefined, item.suruId)))
       notice = 'Đã cập nhật lịch ôn.'
       break
     }
@@ -329,7 +330,7 @@ async function dispatch(button) {
       await save(next => { accepted = grade(next, id, value, Number(reps)) })
       const after = growth(data.game)
       const milestone = after.stage > before.stage || (before.reviewsToday < 5 && after.reviewsToday >= 5)
-      if (accepted) petEvent = learningReaction(milestone || !dueQueue(data, ctx.ids).length ? 'review' : '', ctx.data.game)
+      if (accepted) petEvent = learningReaction(milestone || !courseDueQueue(ctx, data).length ? 'review' : '', ctx.data.game)
       delete ui.revealed
       if (!accepted) notice = 'Thẻ đã được cập nhật. Hãy chọn lại từ lịch ôn.'
       else if (milestone) notice = 'よくできました！ Bạn đã hoàn thành một cột mốc ôn tập.'

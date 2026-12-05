@@ -1,4 +1,5 @@
-import { dueQueue, localDayStart, recommendations, statusFor, schedule, cardKey } from './model.js'
+import { localDayStart, recommendations, statusFor, schedule, cardKey } from './model.js'
+import { courseDueQueue, preferredSuruId } from './suru-equivalents.js'
 import { Rating } from 'ts-fsrs'
 import { domainMap, unitItems, relatedWords } from './curriculum.js'
 import { analyse } from './reading.js'
@@ -87,9 +88,10 @@ export function shell(ctx, body) {
   </div><div id="toast" class="toast" role="status" lang="vi" hidden></div>`
 }
 
-function counts({ data, items, ids, byId }) {
+function counts(ctx) {
+  const { data, items, ids, byId } = ctx
   const cards = Object.values(data.cards).filter(card => ids.has(card.itemId))
-  const due = dueQueue(data, ids).map(([, card]) => card)
+  const due = courseDueQueue(ctx).map(([, card]) => card)
   const learned = new Set(cards.map(card => byId.get(card.itemId)?.replacedBy ?? card.itemId)).size
   return {
     due: due.length, recognition: due.filter(card => card.dimension === 'recognition').length,
@@ -184,7 +186,7 @@ export function learn(ctx) {
   } else if (stage === 3) {
     contents = practicePanel(ctx, 'lesson')
   } else {
-    const started = [...words, ...grammar].filter(item => ctx.data.cards[cardKey(item.id, 'recognition')]).length
+    const started = [...words, ...grammar].filter(item => learnedId(ctx, item.id, 'recognition')).length
     contents = `<p lang="vi">Đã thêm <strong>${started}</strong> trong số <strong>${words.length + grammar.length}</strong> mục của bài vào lịch ôn.</p>
       <p lang="vi">Xem các thẻ nhận biết và sản sinh đến hạn để tiếp tục.</p>${link('review', ui.openReview)}`
   }
@@ -200,7 +202,7 @@ export function library(ctx) {
   const keyword = norm(query.trim())
   const filtered = ctx.items.filter(item => (kind === 'all' || kind === item.kind) &&
     (!domain || item.domains.includes(domain)) && (!keyword ||
-      [item.jp, item.kana, item.han, item.vi, item.en, memorySpelling(item), ...(item.alternativeSpellings ?? []),
+      [item.jp, item.kana, item.han, item.vi, item.en, item.suruForm, item.suruKana, memorySpelling(item), ...(item.alternativeSpellings ?? []),
         ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword))))
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
@@ -217,7 +219,8 @@ export function library(ctx) {
 }
 
 function learnedId(ctx, itemId, dimension) {
-  return [itemId, ...(ctx.legacyIds.get(itemId) ?? [])]
+  const verbId = ctx.byId.get(itemId)?.suruId
+  return (verbId && preferredSuruId(ctx.data, itemId, verbId, dimension)) ?? [itemId, ...(ctx.legacyIds.get(itemId) ?? [])]
     .find(id => ctx.data.cards[cardKey(id, dimension)])
 }
 
@@ -252,6 +255,7 @@ export function detail(ctx, item) {
   const comparison = vocabularyComparison(item, ctx.items)
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
+  ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
   <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
@@ -265,10 +269,11 @@ export function detail(ctx, item) {
 }
 
 export function review(ctx) {
-  const list = dueQueue(ctx.data, ctx.ids)
+  const list = courseDueQueue(ctx)
   if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.') + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link('learn', ui.backToStudy, 'primary'))
   const [key, card] = list[0]
-  const item = ctx.byId.get(card.itemId)
+  const storedItem = ctx.byId.get(card.itemId)
+  const item = storedItem.suruRedirect ? ctx.byId.get(storedItem.replacedBy) : storedItem
   const revealed = ctx.ui.revealed === key
   const isRecognition = card.dimension === 'recognition'
   const next = schedule.repeat(card, new Date())
