@@ -1027,5 +1027,119 @@ export const reviewedN1Comparisons = [
     ['か細い', 'かほそい', 'Mảnh, nhỏ yếu', 'Tiếng nói nhỏ đến mức gần như khó nghe.', 'か細い声が聞こえる'],
     ['か弱い', 'かよわい', 'Yếu ớt, mong manh', 'Thể trạng hoặc sinh vật còn yếu.', 'か弱いひなを守る'],
   ]],
+  ['心もとない・頼りない', 'Bản thân thấy thiếu chỗ dựa hay đánh giá một người hoặc vật khó trông cậy?', [
+    ['心もとない', 'こころもとない', 'Không yên tâm, thấy chưa đủ chắc', 'Không chắc tiền hay thời gian còn lại đủ cho việc sắp tới.', '残りの時間だけでは心もとない'],
+    ['頼りない', 'たよりない', 'Khó trông cậy, thiếu vững vàng', 'Nghĩ đến lời giải thích thiếu chắc chắn hoặc người mình khó nhờ cậy.', '頼りない返事だった'],
+  ]],
+  ['意思・意志・意識', '意思 và 意志 cùng đọc いし. Một bên là điều mình muốn làm, một bên là quyết tâm. 意識 đọc いしき.', [
+    ['意思', 'いし', 'Ý muốn, ý định', 'Xác nhận người đó có muốn tham gia hay không.', '本人の意思を確認する'],
+    ['意志', 'いし', 'Ý chí, quyết tâm', '志 gợi chí. Giữ quyết tâm làm đến cùng.', '強い意志を持つ'],
+    ['意識', 'いしき', 'Ý thức, sự nhận biết', '識 gợi nhận biết. Chú ý đến an toàn trước khi hành động.', '安全を意識する'],
+  ]],
+  ['辞意・辞表・辞任・辞令', 'Cùng có 辞. Ý định nghỉ, đơn xin nghỉ, việc từ chức hay quyết định nhân sự?', [
+    ['辞意', 'じい', 'Ý định từ chức', '意 là ý định. Người giữ chức bày tỏ ý muốn thôi chức.', '辞意を表明する'],
+    ['辞表', 'じひょう', 'Đơn từ chức', 'Nhớ tờ đơn được nộp để xin thôi chức.', '辞表を提出する'],
+    ['辞任', 'じにん', 'Từ chức', '任 gợi nhiệm vụ. Người đó thôi chức đang đảm nhiệm.', '会長を辞任する'],
+    ['辞令', 'じれい', 'Văn bản quyết định nhân sự', '令 gợi mệnh lệnh. Cơ quan ban hành quyết định bổ nhiệm hoặc điều chuyển.', '異動の辞令を受ける'],
+  ]],
+  ['追加・添加', 'Cùng có 加. Bổ sung thêm một mục hoặc trộn thêm một chất vào hỗn hợp.', [
+    ['追加', 'ついか', 'Bổ sung, thêm', 'Thêm một món vào đơn hoặc một mục vào danh sách.', '資料を一枚追加する'],
+    ['添加', 'てんか', 'Thêm một chất vào hỗn hợp', 'Ví dụ đưa hương liệu vào thực phẩm.', '食品に香料を添加する'],
+  ]],
+  ['規約・規律', 'Quy tắc được lập thành văn hay kỷ luật cần giữ khi hành động?', [
+    ['規約', 'きやく', 'Quy ước, điều khoản', 'Nhớ bản điều khoản phải đọc trước khi sử dụng dịch vụ.', '利用規約を読む'],
+    ['規律', 'きりつ', 'Kỷ luật, trật tự', 'Nhớ một tập thể giữ kỷ luật trong sinh hoạt.', '規律を守る'],
+  ]],
+  ['気質・気風', '質 gợi tính chất bên trong. 風 gợi nếp, tác phong của một tập thể.', [
+    ['気質', 'きしつ', 'Khí chất, tính cách vốn có', 'Nói về khuynh hướng tính cách của một người hoặc nhóm.', '穏やかな気質'],
+    ['気風', 'きふう', 'Nếp, tác phong chung', 'Nói về không khí và nếp ứng xử của một tổ chức hoặc vùng.', '自由な気風の学校'],
+  ]],
+  ['気力・根気', 'Sức để bắt đầu và tiếp tục việc khó, hay sự kiên nhẫn làm lâu dài?', [
+    ['気力', 'きりょく', 'Nghị lực, sức tinh thần', 'Sau khi kiệt sức, mình chẳng còn tinh thần làm việc.', '気力を失う'],
+    ['根気', 'こんき', 'Kiên nhẫn, bền chí', 'Chịu làm từng bước dù việc kéo dài.', '根気よく練習する'],
+  ]],
+  ['議論・協議・決議', 'Trao đổi lập luận, bàn giữa các bên, rồi thông qua quyết định.', [
+    ['議論', 'ぎろん', 'Thảo luận, tranh luận', 'Nêu và xem xét những lập luận khác nhau.', '対策について議論する', ['flow', 'Nêu ý kiến', 'Trao đổi lập luận']],
+    ['協議', 'きょうぎ', 'Bàn bạc giữa các bên', 'Các bên cùng bàn để tìm cách xử lý hoặc đạt thỏa thuận.', '関係者と対応を協議する', ['flow', 'Các bên cùng bàn', 'Tìm cách xử lý']],
+    ['決議', 'けつぎ', 'Nghị quyết, quyết định tập thể', 'Tập thể chính thức thông qua một quyết định.', '総会で方針を決議する', ['flow', 'Đưa ra biểu quyết', 'Thông qua']],
+  ]],
+  ['視界・視線・視野', 'Vật nằm trong vùng đang thấy, hướng mắt đang nhìn, hay phạm vi có thể quan sát và suy nghĩ?', [
+    ['視界', 'しかい', 'Vùng đang nhìn thấy', 'Sương làm vùng có thể nhìn rõ bị thu hẹp.', '霧で視界が悪い'],
+    ['視線', 'しせん', 'Hướng nhìn, ánh mắt', '線 gợi đường từ mắt đến vật được nhìn.', '視線を窓に向ける'],
+    ['視野', 'しや', 'Phạm vi nhìn, tầm hiểu biết', '野 gợi phạm vi rộng, cả nghĩa đen và nghĩa bóng.', '経験を積んで視野が広がる'],
+  ]],
+  ['不信・不審', 'Cùng đọc ふしん. 信 gợi lòng tin bị mất. 審 gợi nghi có điều bất thường.', [
+    ['不信', 'ふしん', 'Mất lòng tin, không tin cậy', 'Đã mất lòng tin vì nhiều lần thất vọng.', '政治への不信が広がる'],
+    ['不審', 'ふしん', 'Đáng nghi, thấy có gì bất thường', 'Thấy một vật hoặc hành vi khác thường nên nghi ngờ.', '不審な荷物が見つかる'],
+  ]],
+  ['補講・補習', 'Bù buổi giảng bị thiếu hay học thêm để củng cố kiến thức?', [
+    ['補講', 'ほこう', 'Buổi giảng bù', 'Một buổi giảng được tổ chức thay cho buổi đã nghỉ.', '休講分の補講を行う'],
+    ['補習', 'ほしゅう', 'Học phụ đạo, học bổ sung', 'Ôn lại phần chưa nắm để theo kịp.', '放課後に補習を受ける'],
+  ]],
+  ['不定・未定', '不定 gợi chưa cố định hoặc hay thay đổi. 未定 gợi chưa chốt.', [
+    ['不定', 'ふてい', 'Bất định, không cố định', 'Thời gian hoạt động có thể thay đổi, không theo lịch cứng.', '休業日は不定だ'],
+    ['未定', 'みてい', 'Chưa quyết định', 'Đang cân nhắc vài ngày, chưa chọn ngày chính thức.', '開催日は未定だ'],
+  ]],
+  ['無事・無難', 'Đã qua an toàn, hay chọn cách ít rủi ro?', [
+    ['無事', 'ぶじ', 'Bình an, suôn sẻ', 'Kể rằng chuyến đi đã kết thúc an toàn.', '無事に帰宅した'],
+    ['無難', 'ぶなん', 'An toàn, ít rủi ro, chấp nhận được', 'Chọn phương án ít gây vấn đề.', '無難な案を選ぶ'],
+  ]],
+  ['理屈・理論・論理', 'Lý lẽ cho một việc, lý thuyết có hệ thống, hay mạch suy luận?', [
+    ['理屈', 'りくつ', 'Lý lẽ, cách lý giải', 'Có thể dùng khi lý lẽ nghe rắc rối hoặc xa thực tế.', '理屈は分かる'],
+    ['理論', 'りろん', 'Lý thuyết có hệ thống', 'Một hệ thống giải thích hiện tượng.', '新しい理論を提唱する'],
+    ['論理', 'ろんり', 'Logic, mạch suy luận', 'Xem lý do và kết luận có nối với nhau không.', '論理が飛躍している'],
+  ]],
+  ['理想・理念', 'Hình dung đích muốn đạt hay nguyên tắc định hướng hành động?', [
+    ['理想', 'りそう', 'Lý tưởng, trạng thái mong muốn', 'Hình dung xã hội mình muốn xây dựng.', '理想の社会を目指す'],
+    ['理念', 'りねん', 'Tư tưởng, nguyên tắc chỉ đạo', 'Giá trị doanh nghiệp dùng để định hướng quyết định.', '経営理念を掲げる'],
+  ]],
+  ['異状・異変・異例', 'Tình trạng bất thường, có biến chuyển bất thường, hay trường hợp hiếm tiền lệ?', [
+    ['異状', 'いじょう', 'Tình trạng khác thường', 'Kiểm tra thiết bị và thấy có gì không ổn.', '装置に異状がないか点検する'],
+    ['異変', 'いへん', 'Biến chuyển bất thường', 'Một sự thay đổi lạ đột ngột xuất hiện.', '体に異変を感じる'],
+    ['異例', 'いれい', 'Hiếm có, khác lệ thường', 'Cách làm hiếm thấy từ trước đến nay.', '異例の対応を取る'],
+  ]],
+  ['帰京・帰省', 'Cùng có 帰. 京 ở đây gợi Tokyo, 省 trong 帰省 gợi về thăm quê hoặc nhà cha mẹ.', [
+    ['帰京', 'ききょう', 'Trở về Tokyo', 'Quay lại Tokyo sau một chuyến công tác hoặc nghỉ lễ.', '出張から帰京する'],
+    ['帰省', 'きせい', 'Về quê, về thăm nhà cha mẹ', 'Dịp nghỉ trở về nhà gia đình.', 'お盆に帰省する'],
+  ]],
+  ['遺骨・遺体・遺族', '骨 là hài cốt, 体 là thi thể, 族 là thân nhân còn sống.', [
+    ['遺骨', 'いこつ', 'Hài cốt, tro cốt', 'Phần hài cốt hoặc tro cốt của người đã mất.', '遺骨を納める'],
+    ['遺体', 'いたい', 'Thi thể', 'Thân thể của người đã mất.', '遺体が見つかる'],
+    ['遺族', 'いぞく', 'Thân nhân của người đã mất', 'Những người trong gia đình còn sống.', '遺族に連絡する'],
+  ]],
+  ['下記・上記', 'Cùng có 記. 下 trỏ đoạn bên dưới. 上 trỏ đoạn ở trên.', [
+    ['下記', 'かき', 'Ghi dưới đây', 'Chỉ địa chỉ hoặc thông tin sắp xuất hiện bên dưới.', '下記の住所まで送る'],
+    ['上記', 'じょうき', 'Đã ghi ở trên', 'Trỏ lại các điều đã nêu ở phần trước.', '上記の条件を満たす'],
+  ]],
+  ['自伝・伝記・手記', 'Tự kể đời mình, kể cuộc đời một người, hay ghi lại trải nghiệm đã sống qua?', [
+    ['自伝', 'じでん', 'Tự truyện', '自 gợi tự mình. Tác giả kể cuộc đời của chính mình.', '自伝を書く'],
+    ['伝記', 'でんき', 'Tiểu sử, truyện về một cuộc đời', 'Kể lại cuộc đời và sự nghiệp của một nhân vật.', '科学者の伝記を読む'],
+    ['手記', 'しゅき', 'Ghi chép trải nghiệm của chính người viết', 'Ghi lại điều mình trực tiếp trải qua hoặc chứng kiến.', '体験を手記にまとめる'],
+  ]],
+  ['資金・資産・資本', 'Tiền cần để làm việc, tài sản đang sở hữu, hay vốn làm nền cho hoạt động?', [
+    ['資金', 'しきん', 'Nguồn tiền, kinh phí', 'Tiền cần huy động để triển khai dự án.', '事業の資金を調達する'],
+    ['資産', 'しさん', 'Tài sản', 'Tổng hợp các thứ có giá trị mình đang sở hữu hoặc kiểm soát.', '会社の資産を管理する'],
+    ['資本', 'しほん', 'Vốn, tư bản', 'Nguồn lực làm nền để tiến hành hoạt động sản xuất kinh doanh.', '資本を投下する'],
+  ]],
+  ['資格・死角', 'Cùng đọc しかく. 格 gợi tư cách. 角 gợi góc bị khuất.', [
+    ['資格', 'しかく', 'Tư cách, chứng chỉ', 'Điều kiện hoặc chứng chỉ cho phép làm một việc.', '資格を取得する'],
+    ['死角', 'しかく', 'Điểm mù, vùng khuất', 'Góc có vật cản nên mắt hay gương không nhìn tới.', 'ミラーの死角に入る'],
+  ]],
+  ['時給・時効', 'じきゅう là tiền công theo giờ. じこう là thời hiệu pháp lý.', [
+    ['時給', 'じきゅう', 'Lương theo giờ', '給 gợi trả tiền công. Số tiền nhận cho một giờ làm.', '時給千円で働く'],
+    ['時効', 'じこう', 'Thời hiệu', '効 gợi hiệu lực. Thời gian trôi qua làm phát sinh hệ quả theo luật.', '時効が成立する'],
+  ]],
+  ['自粛・自制', 'Tự hạn chế một hoạt động vì hoàn cảnh hay tự kìm cảm xúc và hành vi?', [
+    ['自粛', 'じしゅく', 'Tự hạn chế, tự kiêng', 'Không tổ chức hoặc giảm hoạt động vì tình hình chung.', 'イベントの開催を自粛する'],
+    ['自制', 'じせい', 'Tự kiềm chế', 'Kiềm cảm xúc hoặc sự bốc đồng của mình.', '感情を自制する'],
+  ]],
+  ['受理・受容', 'Cơ quan chính thức tiếp nhận hồ sơ, hay một người chấp nhận ý kiến hoặc giá trị?', [
+    ['受理', 'じゅり', 'Thụ lý, chính thức tiếp nhận', 'Hồ sơ được nhận để xử lý theo thủ tục. Kết quả xét duyệt đến sau.', '申請書が受理された'],
+    ['受容', 'じゅよう', 'Tiếp nhận, chấp nhận', '容 gợi dung chứa. Chấp nhận giá trị hoặc quan điểm khác mình.', '異なる価値観を受容する'],
+  ]],
+  ['所在・所存', '在 gợi nơi đang ở. 存 gợi ý nghĩ đang có trong lòng.', [
+    ['所在', 'しょざい', 'Nơi chốn, chỗ tồn tại', 'Xác định một vật hoặc người đang ở đâu.', '資料の所在を確認する'],
+    ['所存', 'しょぞん', 'Ý định, suy nghĩ của mình', 'Cách khiêm nhường và trang trọng để nói mình định làm gì.', '改善に努める所存です'],
+  ]],
 
 ]

@@ -369,6 +369,10 @@ const semanticPictures = {
   bridge: '<path class="memory-water" d="M62 53h38m-35 7h34"/><path class="memory-hill" d="M10 42h47v19H10zm94 0h46v19h-46z"/><path class="memory-lead" d="M48 44q32-38 63 0M51 31h57"/>',
   graduation: '<path class="memory-viewfinder" d="M42 10h75l-10 47H52z"/><path class="memory-water" d="M46 29h67l-6 28H52z"/><path class="memory-barrier" d="M89 29h22"/><path class="memory-lead" d="M97 17h16m-16 24h13m-13 10h11"/>',
   shortfall: '<rect class="memory-viewfinder" x="15" y="24" width="130" height="21" rx="5"/><path class="memory-hill" d="M18 26h99v17H18z"/><path class="memory-barrier" d="M117 20v29"/><path class="memory-alternative" d="M143 18v34"/>',
+  horizon: '<path class="memory-water" d="M9 24h142"/><path class="memory-lead" d="M30 61 80 24l49 37"/><path class="memory-alternative" d="M80 31v31"/>',
+  excess: '<path class="memory-alternative" d="M15 34h130"/><rect class="memory-hill" x="54" y="34" width="51" height="24" rx="3"/><path class="memory-barrier" d="M54 28V15h51v13m11-11v17"/>',
+  'dashed-line': '<path class="memory-alternative" d="M12 34h136"/>',
+  'lower-limit': '<path class="memory-alternative" d="M12 37h40"/><path class="memory-lead" d="M53 37h95m-7-6 7 6-7 6"/><path class="memory-barrier" d="M52 25v23"/>',
 }
 
 function semanticVisual({ type, label, glyph, stages } = {}) {
