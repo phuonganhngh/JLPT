@@ -2417,5 +2417,153 @@ export const reviewedN1Comparisons = [
     ["問題を捌く", "もんだいをさばく", "Xử lý vấn đề", "Trong cách dùng 捌く, thường nhấn xử lý gọn khi có nhiều việc phải giải quyết.", "大量の案件を手際よく捌く"],
     ["罪を裁く", "つみをさばく", "Xét xử tội phạm", "裁 gợi tòa án phán xét hành vi và trách nhiệm.", "法に基づいて罪を裁く"],
   ]],
+  ["体を慣らす・土地をならす", "Cùng ならす. 慣 gợi làm cho quen. Với 土地, ならす mang nghĩa san phẳng, thường viết 平す hoặc kana.", [
+    ["体を慣らす", "からだをならす", "Làm cho cơ thể quen dần", "Với を, người tập cho cơ thể quen một điều kiện mới.", "暑さに体を慣らす"],
+    ["土地をならす", "とちをならす", "San phẳng mặt đất", "Xử lý địa hình lồi lõm để mặt bằng đều hơn.", "建物を建てる前に土地をならす"],
+  ]],
+  ["好機を逃す・好機を逸する", "Cùng là bỏ lỡ cơ hội tốt. 逃す thông dụng hơn. 逸する thường gặp trong văn phong trang trọng.", [
+    ["好機を逃す", "こうきをのがす", "Bỏ lỡ cơ hội tốt", "Một cơ hội đến nhưng không nắm được.", "絶好の機会を逃した"],
+    ["好機を逸する", "こうきをいっする", "Để vuột mất thời cơ", "Thường dùng khi đánh giá việc đã không hành động đúng lúc.", "判断が遅れて好機を逸した"],
+  ]],
+  ["心を癒す・傷が癒える", "Cùng 癒. を đánh dấu điều được xoa dịu. が đánh dấu vết thương tự lành.", [
+    ["心を癒す", "こころをいやす", "Xoa dịu tinh thần", "Một người, việc hoặc trải nghiệm giúp cảm thấy nhẹ nhõm.", "音楽が心を癒す"],
+    ["傷が癒える", "きずがいえる", "Vết thương lành", "Vết thương tự hồi phục theo thời gian.", "傷が癒えるまで休む"],
+  ]],
+  ["気を紛らす・気が紛れる", "Cùng 紛. を gợi chủ động chuyển sự chú ý. が gợi cảm giác tự dịu bớt.", [
+    ["気を紛らす", "きをまぎらす", "Tìm việc khác để khuây khỏa", "Chủ động nghe nhạc, đi dạo hay làm việc khác cho bớt lo.", "散歩して気を紛らす"],
+    ["気が紛れる", "きがまぎれる", "Cảm thấy khuây khỏa", "Tập trung vào kết quả tinh thần dịu bớt khi để ý sang việc khác.", "友達と話すと気が紛れる"],
+  ]],
+  ["恥を忍ぶ・故郷を偲ぶ", "Cùng しのぶ. 忍 là chịu đựng. 偲 là nhớ về người hoặc nơi đã xa.", [
+    ["恥を忍ぶ", "はじをしのぶ", "Gạt ngượng, chịu điều xấu hổ", "Vẫn làm điều cần thiết dù thấy ngại hoặc mất mặt.", "恥を忍んで助けを求める"],
+    ["故郷を偲ぶ", "こきょうをしのぶ", "Nhớ quê hương", "Hồi tưởng về nơi mình từng gắn bó.", "故郷を偲んで手紙を書く"],
+  ]],
+  ["罰金を科する・特訓を課する", "Cùng かする. 科 gợi áp hình phạt. 課 gợi giao nghĩa vụ hoặc bài tập.", [
+    ["罰金を科する", "ばっきんをかする", "Phạt tiền", "Cơ quan có thẩm quyền áp hình phạt bằng tiền.", "違反者に罰金を科する"],
+    ["特訓を課する", "とっくんをかする", "Giao một đợt luyện tập đặc biệt", "Người phụ trách yêu cầu người học hoặc đội thực hiện bài tập.", "選手に特訓を課する"],
+  ]],
+  ["不安が高じる・措置を講じる", "Cùng こうじる. 高 gợi tình trạng tăng lên. 講 gợi nghĩ ra và áp dụng cách xử lý.", [
+    ["不安が高じる", "ふあんがこうじる", "Lo lắng tăng dần", "が đặt cảm xúc hoặc tình trạng đang tăng làm chủ thể.", "情報が少なく不安が高じる"],
+    ["措置を講じる", "そちをこうじる", "Thực hiện biện pháp", "Chủ động đưa ra cách xử lý trước một vấn đề.", "必要な措置を講じる"],
+  ]],
+  ["穏やか・なごやか・のどか", "Chọn theo thứ đang yên: tính tình hoặc tình hình, không khí giữa mọi người, hay cảnh vật.", [
+    ["穏やか", "おだやか", "Điềm tĩnh, êm dịu", "Tả người điềm đạm, tình hình ổn định hoặc biển êm.", "穏やかな人柄"],
+    ["なごやか", "なごやか", "Hòa nhã, vui vẻ ấm áp", "Không khí của nhóm người trò chuyện thân thiện, ít căng thẳng.", "なごやかな雰囲気"],
+    ["のどか", "のどか", "Thanh bình, thư thái", "Thường tả nơi chốn hoặc thời gian yên ả, có cảm giác thong thả.", "のどかな田園風景"],
+  ]],
+  ["のどが潤う・のどを潤す", "Cùng 潤. が nói cổ họng trở nên dễ chịu nhờ đủ ẩm. を nói ai đó làm ẩm cổ họng.", [
+    ["のどが潤う", "のどがうるおう", "Cổ họng được làm ẩm, đỡ khô", "Dùng が vì cổ họng thay đổi trạng thái.", "水を飲むとのどが潤う"],
+    ["のどを潤す", "のどをうるおす", "Uống cho đỡ khô cổ", "Dùng を vì người uống chủ động làm dịu cổ họng.", "一杯の水でのどを潤す"],
+  ]],
+  ["難関に挑む・試合に臨む", "Cùng に. 挑む chú ý thử thách phải vượt qua. 臨む chú ý bước vào sự kiện hoặc tình huống.", [
+    ["難関に挑む", "なんかんにいどむ", "Đương đầu với thử thách khó", "挑む gợi dám thử việc khó và cố vượt qua.", "新たな難関に挑む"],
+    ["試合に臨む", "しあいにのぞむ", "Bước vào trận đấu", "Dùng với sự kiện mình chuẩn bị đối mặt, thường nói thêm thái độ hoặc sự chuẩn bị.", "万全の態勢で試合に臨む"],
+  ]],
+  ["将来を危ぶむ・将来を案じる", "Cả hai là lo về tương lai. 危ぶむ hàm ý có dấu hiệu kết quả xấu. 案じる nhấn tâm trạng lo nghĩ.", [
+    ["将来を危ぶむ", "しょうらいをあやぶむ", "Lo triển vọng tương lai không ổn", "危 gợi nguy cơ. Nhìn một tình thế rồi e rằng sẽ không đi tốt.", "資金不足で事業の将来を危ぶむ"],
+    ["将来を案じる", "しょうらいをあんじる", "Lo nghĩ về tương lai", "Thường diễn tả lòng lo cho ai hay việc gì sẽ diễn biến thế nào.", "親が子どもの将来を案じる"],
+  ]],
+  ["気が緩む・気が弛む", "Cùng đọc きがゆるむ và cùng chỉ sự mất tập trung vì đã bớt căng. 緩む là cách viết thường thấy trong văn bản hiện đại.", [
+    ["気が緩む", "きがゆるむ", "Lơi lỏng, mất tập trung", "Thường dùng khi đã gần xong và bắt đầu thiếu cảnh giác.", "慣れてきて気が緩む"],
+    ["気が弛む", "きがゆるむ", "Lơi lỏng, mất tập trung", "弛 gợi từ căng chuyển sang chùng. Đây là cách viết khác của cùng cụm.", "気がゆるんでミスをした"],
+  ]],
+  ["師を尊ぶ・個性を貴ぶ", "Cùng とうとぶ. 尊 thường gợi kính trọng. 貴 thường gợi quý trọng giá trị. Hai cách viết có phần giao nhau.", [
+    ["師を尊ぶ", "しをとうとぶ", "Kính trọng thầy", "尊 gợi tôn kính người mình học hỏi hoặc ngưỡng mộ.", "師を尊ぶ心"],
+    ["個性を貴ぶ", "こせいをとうとぶ", "Quý trọng cá tính", "貴 gợi xem nét riêng của mỗi người là có giá trị.", "一人ひとりの個性を貴ぶ"],
+  ]],
+  ["リンゴが傷む・死者を悼む", "Cùng いたむ. 傷 gợi thực phẩm hỏng. 悼 biểu thị nỗi tiếc thương.", [
+    ["リンゴが傷む", "リンゴがいたむ", "Táo bị dập hoặc hỏng", "傷む dùng cho thực phẩm mất độ tươi hoặc vật bị hư hại.", "暑い場所に置くとリンゴが傷む"],
+    ["死者を悼む", "ししゃをいたむ", "Tiếc thương người đã mất", "悼 nhấn bày tỏ đau buồn khi có người qua đời.", "亡くなった友人を悼む"],
+  ]],
+  ["利子を生む・傷口が膿む", "Cùng うむ. 生 tạo ra thứ mới. 膿 là vết thương có mủ.", [
+    ["利子を生む", "りしをうむ", "Sinh lãi", "生 gợi tạo ra. Khoản vốn được giữ hoặc sử dụng tạo thêm tiền lãi.", "預金が利子を生む"],
+    ["傷口が膿む", "きずぐちがうむ", "Vết thương mưng mủ", "膿 là mủ. が đánh dấu vết thương phát sinh tình trạng này.", "傷口が膿んで痛む"],
+  ]],
+  ["悪事を企む・計画をもくろむ", "Cả hai là dự tính. 企む thường gợi mưu đồ che giấu. もくろむ có thể nói kế hoạch có chủ đích.", [
+    ["悪事を企む", "あくじをたくらむ", "Bày mưu làm chuyện xấu", "Nhấn chủ ý xấu, thường được tính trong bí mật.", "裏で悪事を企む"],
+    ["計画をもくろむ", "けいかくをもくろむ", "Dự tính, nhắm làm một việc", "Nhấn chủ tâm sắp đặt để đạt mục tiêu nào đó.", "海外進出をもくろむ"],
+  ]],
+  ["迷いを断つ・連絡を絶つ", "Cùng たつ. 断 gợi chặt đứt do dự. 絶 gợi làm mất hẳn sự nối tiếp.", [
+    ["迷いを断つ", "まよいをたつ", "Dứt do dự", "Chủ động chấm dứt phân vân để bước tới quyết định.", "迷いを断って決断する"],
+    ["連絡を絶つ", "れんらくをたつ", "Cắt đứt liên lạc", "Không còn duy trì việc trao đổi với phía kia.", "しばらく連絡を絶つ"],
+  ]],
+  ["実戦に即する・法に則する", "Cùng そくする. 即 là bám sát điều kiện thực tế. 則 là chiếu theo quy tắc.", [
+    ["実戦に即する", "じっせんにそくする", "Sát với tình huống thực tế", "Dùng khi cách làm phù hợp hoàn cảnh sẽ gặp khi thực hiện thật.", "実戦に即した練習"],
+    ["法に則する", "ほうにそくする", "Tuân theo pháp luật", "Dùng trong văn phong trang trọng để nói việc phù hợp quy định.", "法に則した手続き"],
+  ]],
+  ["危機に瀕する・危機を脱する", "Cùng 危機. に瀕する là ở bên bờ nguy cơ. を脱する là đi ra khỏi tình thế đó.", [
+    ["危機に瀕する", "ききにひんする", "Đứng bên bờ khủng hoảng", "瀕 gợi sát ngưỡng tình thế rất nguy hiểm.", "企業が経営危機に瀕する"],
+    ["危機を脱する", "ききをだっする", "Thoát khỏi khủng hoảng", "脱 gợi thoát ra. Tình thế đã chuyển qua giai đoạn nguy hiểm.", "資金を確保して危機を脱する"],
+  ]],
+  ["機先を制する・敵に先んじる", "Cả hai có yếu tố làm trước. 制する nhấn giành thế chủ động. 先んじる nhấn tới hoặc hành động trước bên kia.", [
+    ["機先を制する", "きせんをせいする", "Ra tay trước để nắm thế chủ động", "Hành động sớm để chiếm lợi thế trước lúc đối phương kịp hành động.", "早めの対応で機先を制する"],
+    ["敵に先んじる", "てきにさきんじる", "Đi trước đối phương", "に đánh dấu bên được đem ra so thứ tự hay tốc độ.", "敵に先んじて到着する"],
+  ]],
+  ["個性を重んじる・相手を軽んじる", "重 gợi coi trọng giá trị. 軽 gợi xem nhẹ.", [
+    ["個性を重んじる", "こせいをおもんじる", "Coi trọng cá tính", "Đặt giá trị cao vào nét riêng của mỗi người.", "個性を重んじる教育"],
+    ["相手を軽んじる", "あいてをかろんじる", "Xem nhẹ đối phương", "Đánh giá thấp người kia hoặc không coi trọng họ.", "相手を軽んじる態度"],
+  ]],
+  ["おおまか・こまやか・きめ細やか", "Chú ý mức chi tiết: nắm phần lớn, xử lý tinh tế, hay chăm tới từng phần nhỏ.", [
+    ["おおまか", "おおまか", "Đại thể, ở mức khái quát", "Đủ thấy các phần chính, chưa đi vào số liệu hay bước chi tiết.", "おおまかな予定"],
+    ["こまやか", "こまやか", "Tinh tế, tỉ mỉ", "Có thể nói chi tiết được thể hiện tinh tế hoặc sự chăm sóc chu đáo.", "こまやかな心遣い"],
+    ["きめ細やか", "きめこまやか", "Kỹ lưỡng, chu đáo tới từng chi tiết", "Thường khen cách hỗ trợ bao quát nhu cầu nhỏ của từng người.", "きめ細やかな対応"],
+  ]],
+  ["鮮やか・華やか・きらびやか", "Màu rõ rực, không khí lộng lẫy, hay ánh sáng và đồ trang trí lấp lánh?", [
+    ["鮮やか", "あざやか", "Tươi rực, rõ nét", "Thường nhấn màu hiện rõ và nổi bật. Cũng dùng khen thao tác khéo, đẹp.", "鮮やかな色"],
+    ["華やか", "はなやか", "Rực rỡ, lộng lẫy", "Nhấn không khí nổi bật hoặc có vẻ sang trọng, như một buổi lễ.", "華やかな式典"],
+    ["きらびやか", "きらびやか", "Lấp lánh, tráng lệ", "Nhấn ánh sáng hay vật trang trí lấp lánh, tạo vẻ xa hoa.", "きらびやかな装飾"],
+  ]],
+  ["しなやか・なめらか・緩やか", "Nhớ ba phép thử: uốn mà mềm, lướt mà trơn, di chuyển qua chỗ thay đổi chậm hoặc dốc nhẹ.", [
+    ["しなやか", "しなやか", "Mềm dẻo mà linh hoạt", "Tả vật, động tác hay cơ thể có thể uốn chuyển tự nhiên.", "しなやかな動き"],
+    ["なめらか", "なめらか", "Mượt, trơn tru", "Tả bề mặt ít gồ ghề hoặc lời nói đi liền mạch.", "なめらかな手触り"],
+    ["緩やか", "ゆるやか", "Thoai thoải, từ từ", "Tả dốc ít nghiêng, đường cong nhẹ hoặc tốc độ biến đổi chậm.", "緩やかな坂"],
+  ]],
+  ["朗らか・にこやか", "Cùng gợi vui. 朗らか nhìn tính tình cởi mở. にこやか nhìn nét mặt hay thái độ đang tươi cười.", [
+    ["朗らか", "ほがらか", "Vui vẻ, cởi mở", "Dùng để tả tính tình hoặc sự vui tươi toát ra trong cách nói.", "朗らかな性格"],
+    ["にこやか", "にこやか", "Tươi cười", "Dùng khi thấy một người mỉm cười hoặc tiếp chuyện với nét mặt tươi.", "にこやかに迎える"],
+  ]],
+  ["かすか・ほのか", "Cùng chỉ mức nhẹ. かすか nhấn gần như không nhận ra. ほのか nhấn chút hương, ánh sáng hay cảm giác dịu.", [
+    ["かすか", "かすか", "Rất khẽ, mờ đến khó nhận ra", "Thường nói một tiếng nhỏ, dấu vết hoặc tín hiệu khó nhận thấy.", "かすかな足音"],
+    ["ほのか", "ほのか", "Thoang thoảng, phảng phất", "Thường nói mùi, ánh sáng hoặc cảm xúc nhẹ vừa cảm nhận.", "ほのかな香り"],
+  ]],
+  ["うかつ・軽はずみ・不注意", "Phân biệt sơ suất khi phán đoán, hành động bộc phát và việc thiếu chú ý.", [
+    ["うかつ", "うかつ", "Sơ suất, thiếu cẩn trọng", "Nói mình đã thiếu suy nghĩ, khiến mắc lỗi hay lộ điều không nên nói.", "うかつに口を滑らせる"],
+    ["軽はずみ", "かるはずみ", "Khinh suất, hấp tấp", "Nhấn nói hoặc hành động quá nhanh khi chưa nghĩ hậu quả.", "軽はずみな発言"],
+    ["不注意", "ふちゅうい", "Thiếu chú ý", "Dùng khi sự thiếu tập trung hoặc cẩn thận dẫn tới sai sót.", "不注意で書類をなくす"],
+  ]],
+  ["ぞんざい・ずさん・投げやり", "ぞんざい nói cách đối xử hay cầm đồ thô, ずさん nói việc tổ chức thiếu chặt, 投げやり nói thái độ buông xuôi.", [
+    ["ぞんざい", "ぞんざい", "Thô, cẩu thả khi đối xử", "Tả cách nói hoặc cách cầm thứ gì đó thiếu trân trọng.", "物をぞんざいに扱う"],
+    ["ずさん", "ずさん", "Cẩu thả, thiếu kiểm soát", "Dùng với kế hoạch hay quản lý thiếu kỹ lưỡng và có nhiều sơ hở.", "ずさんな管理"],
+    ["投げやり", "なげやり", "Buông xuôi, làm qua loa", "Thường nói mất ý muốn làm cho tốt vì thất vọng hoặc bực bội.", "投げやりな態度"],
+  ]],
+  ["ありがち・ありきたり・ざら", "Hay xảy ra, quá quen nên thiếu mới lạ, hay thường gặp đến mức chẳng có gì hiếm?", [
+    ["ありがち", "ありがち", "Dễ xảy ra, hay gặp", "Chỉ điều có xu hướng xảy ra thường, nhất là một lỗi điển hình.", "初心者にありがちなミス"],
+    ["ありきたり", "ありきたり", "Tầm thường, sáo mòn", "Thường chê ý tưởng hay lối diễn đạt quá quen, thiếu nét mới.", "ありきたりな表現"],
+    ["ざら", "ざら", "Rất thường gặp", "Dùng khẩu ngữ để nói những trường hợp tương tự không hề hiếm.", "そんな例はざらにある"],
+  ]],
+  ["風変わり・変てこ", "Cùng nói khác thường. 風変わり có thể mô tả nét riêng. 変てこ thiên khẩu ngữ và gợi kỳ cục.", [
+    ["風変わり", "ふうがわり", "Khác thường, có vẻ lạ", "Dùng tả người, thói quen hay thiết kế có nét khác số đông.", "風変わりな服装"],
+    ["変てこ", "へんてこ", "Kỳ cục", "Cách nói thân mật khi hình dáng hay hành động trông kỳ quặc.", "変てこな形"],
+  ]],
+  ["古びた・古ぼけた", "Cùng tả vật cũ. 古びた chú ý dáng vẻ cũ theo thời gian. 古ぼけた còn gợi bạc màu hoặc tiều tụy.", [
+    ["古びた", "ふるびた", "Cũ kỹ", "Dùng cho vật hoặc ngôi nhà mang dấu thời gian.", "古びた木の家"],
+    ["古ぼけた", "ふるぼけた", "Cũ bạc, cũ rích", "Thường tả vật trông bạc, mòn hoặc mất vẻ ban đầu.", "古ぼけた写真"],
+  ]],
+  ["不満・不服", "Cùng là không hài lòng. 不満 nêu cảm giác thiếu thỏa đáng, 不服 nhấn không chấp nhận một quyết định.", [
+    ["不満", "ふまん", "Bất mãn, không hài lòng", "Cảm thấy điều được cung cấp hoặc tình trạng hiện tại chưa như mong đợi.", "サービスに不満を持つ"],
+    ["不服", "ふふく", "Bất phục, không chấp nhận", "Thường dùng khi không đồng ý với phán quyết hay cách xử lý cụ thể.", "処分を不服として申し立てる"],
+  ]],
+  ["不能・不可能", "Cùng nói làm không được. 不能 thường gắn với chức năng hay trạng thái bị mất khả năng. 不可能 đánh giá việc đó không khả thi.", [
+    ["不能", "ふのう", "Không có khả năng thực hiện", "Thường thấy trong cụm như 使用不能 hoặc 回復不能.", "機器が使用不能になる"],
+    ["不可能", "ふかのう", "Không thể làm được, bất khả thi", "Đánh giá việc đó không làm được trong điều kiện đã nêu.", "一日で完成させるのは不可能だ"],
+  ]],
+  ["不合理・不自然・不適当", "Cùng 不. Kiểm tra phép thử khác nhau: thiếu lý lẽ, trái với biểu hiện tự nhiên, hay không thích hợp với tình huống.", [
+    ["不合理", "ふごうり", "Bất hợp lý", "Lập luận, cách tổ chức hoặc điều kiện thiếu lý do hợp lý.", "不合理な規則"],
+    ["不自然", "ふしぜん", "Gượng, không tự nhiên", "Dùng khi biểu hiện nghe hoặc nhìn gượng, trái cách thông thường.", "不自然な言い回し"],
+    ["不適当", "ふてきとう", "Không thích hợp", "Đánh giá việc hay cách làm không phù hợp với hoàn cảnh hoặc mục đích.", "場面に不適当な表現"],
+  ]],
+  ["不得意・不慣れ", "Cùng 不. 得意 là điểm mạnh. 慣れ là thói quen qua kinh nghiệm.", [
+    ["不得意", "ふとくい", "Không giỏi, ngoài sở trường", "Nói mình kém ở lĩnh vực hoặc việc đó.", "計算が不得意だ"],
+    ["不慣れ", "ふなれ", "Chưa quen, thiếu kinh nghiệm", "Mới gặp môi trường hoặc công việc nên thao tác còn chậm.", "不慣れな作業"],
+  ]],
 
 ]

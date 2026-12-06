@@ -47,6 +47,47 @@ function waterMeasure(type, label, reference) {
 }
 
 const diagrams = {
+  'closed-door': () => figure('closed-door', 'Cánh cửa khép, lời chưa chia sẻ ở phía trong', svg('0 0 250 76', `
+    <path d="M77 66V11h58v55" fill="#568a78" fill-opacity=".23" stroke="#568a78" stroke-width="3"/>
+    <circle cx="123" cy="40" r="3" fill="#aa8650"/>
+    <path d="M148 43h67" stroke="currentColor" stroke-dasharray="4 4" opacity=".5"/>
+    <text x="214" y="32" fill="currentColor" font-size="12" text-anchor="end">Cửa khép</text>
+  `)),
+  'clip-a-sprout': () => figure('clip-a-sprout', 'Chồi mới bị cắt ở thân, gần mặt đất', svg('0 0 250 78', `
+    <path d="M20 68h158" stroke="#aa8650" stroke-width="2"/>
+    <path d="M99 66V46m0-10V20q-16-11-29-3 6 16 29 14 16-18 35-10-4 13-35 15" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M87 41h65" stroke="#a24a40" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="158" y="45" fill="currentColor" font-size="12">Ngắt chồi</text>
+  `)),
+  'hidden-below': () => figure('hidden-below', 'Mặt nước có vẻ yên, một khối đá nằm khuất bên dưới', svg('0 0 250 78', `
+    <path d="M16 23h216v48H16Z" fill="#659bbd" opacity=".28"/>
+    <path d="M16 23q18-7 36 0t36 0 36 0 36 0 36 0 36 0" fill="none" stroke="#365b71" stroke-width="2"/>
+    <path d="M61 68l19-28 29-5 24 33Z" fill="#aa8650" opacity=".72"/>
+    <text x="144" y="55" fill="currentColor" font-size="12">Đá ẩn dưới nước</text>
+  `)),
+  'bubble-vanishes': () => figure('bubble-vanishes', 'Bọt xuất hiện rồi vỡ và biến mất', svg('0 0 250 78', `
+    <circle cx="49" cy="32" r="16" fill="#659bbd" fill-opacity=".25" stroke="#365b71" stroke-width="2"/>
+    <path d="M75 32h36m-7-6 7 6-7 6" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M154 31l-17-9m21 4-2-15m10 15 15-12m-15 23 17 6m-23-3-2 15m-12-20-14 6" stroke="#aa8650" stroke-width="2"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="49" y="69">Bọt nổi</text><text x="159" y="69">Vỡ tan</text></g>
+  `)),
+  'draw-a-line': () => figure('draw-a-line', 'Một đường kẻ giữa hai nhóm làm ranh giới rõ ràng', svg('0 0 250 76', `
+    <g fill="#568a78" opacity=".7"><circle cx="50" cy="24" r="7"/><circle cx="75" cy="47" r="7"/><circle cx="37" cy="53" r="7"/></g>
+    <g fill="#aa8650" opacity=".75"><circle cx="164" cy="22" r="7"/><circle cx="204" cy="42" r="7"/><circle cx="173" cy="59" r="7"/></g>
+    <path d="M117 9v58" stroke="currentColor" stroke-width="2.5"/>
+  `)),
+  'turns-to-loss': () => figure('turns-to-loss', 'Đường kết quả đi qua mốc không, từ lãi sang lỗ', svg('0 0 250 82', `
+    <path d="M14 39h196" fill="none" stroke="currentColor" opacity=".55" stroke-dasharray="4 4"/>
+    <path d="M30 19q62-8 98 20t63 24m-4-7 4 7-8 3" fill="none" stroke="#a24a40" stroke-width="3"/>
+    <g fill="currentColor" font-size="12"><text x="219" y="43">0</text><text x="29" y="12">Lãi</text><text x="196" y="69">Lỗ</text></g>
+  `)),
+  'sparse-seats': () => figure('sparse-seats', 'Một hàng ghế có vài người ngồi và nhiều ghế trống xen giữa', svg('0 0 250 75', `
+    <g stroke="#568a78" fill="none" stroke-width="2">
+      <rect x="13" y="23" width="22" height="22" rx="4"/><rect x="43" y="23" width="22" height="22" rx="4"/><rect x="73" y="23" width="22" height="22" rx="4"/><rect x="103" y="23" width="22" height="22" rx="4"/><rect x="133" y="23" width="22" height="22" rx="4"/><rect x="163" y="23" width="22" height="22" rx="4"/><rect x="193" y="23" width="22" height="22" rx="4"/>
+    </g>
+    <g fill="#aa8650"><circle cx="24" cy="34" r="7"/><circle cx="114" cy="34" r="7"/><circle cx="204" cy="34" r="7"/></g>
+    <text x="114" y="66" text-anchor="middle" font-size="12" fill="currentColor">Chỉ có vài chỗ có người</text>
+  `)),
   'fits-in-bag': () => figure('fits-in-bag', 'Cuốn sách nằm trong túi và khóa túi đóng lại được', svg('0 0 250 75', `
     <path d="M51 24h148l-10 43H61Z" fill="#568a78" fill-opacity=".2" stroke="#568a78" stroke-width="2"/>
     <rect x="101" y="32" width="48" height="28" rx="3" fill="#aa8650" fill-opacity=".45" stroke="#aa8650"/>
@@ -621,6 +662,8 @@ const diagrams = {
 }
 
 const semanticPictures = {
+  'barren-ground': '<path class="memory-hill" d="M12 26h136v34H12z"/><path class="memory-barrier" d="M47 26l12 10-9 9 10 15m-1-24 12 2m43-12-7 14 14 20m-14-20-13 7"/>',
+  'no-progress': '<path class="memory-lead" d="M106 36c0 25-62 26-62 0s62-25 62 0m-7-6 7 6 7-6"/><path class="memory-alternative" d="M118 36h30"/><path class="memory-barrier" d="M139 27v18"/>',
   'worn-rock': '<path class="memory-viewfinder" d="M16 51l6-23 17-9 19 12v20Z"/><path class="memory-lead" d="M68 38h28m-6-5 6 5-6 5"/><path class="memory-hill" d="M111 52l10-15 9 15zm19 0 7-8 9 8zm-4-16 8-10 7 10Z"/>',
   'fading-mark': '<g fill="#568a78"><circle cx="32" cy="35" r="13"/><circle cx="80" cy="35" r="13" opacity=".55"/><circle cx="128" cy="35" r="13" opacity=".23"/></g>',
   'thaw-food': '<path class="memory-viewfinder" d="M33 16h42v34H33z"/><path class="memory-lead" d="M86 33h31m-6-5 6 5-6 5"/><path class="memory-water" d="M130 24q12 14 12 22a12 12 0 1 1-24 0q0-8 12-22Z"/>',
