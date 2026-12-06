@@ -83,6 +83,52 @@ function switchDiagram(on) {
 }
 
 const diagrams = {
+  'hairline-crack': () => figure('hairline-crack', 'Một đường rạn nằm trên chiếc cốc chưa vỡ rời', svg('0 0 250 80', `
+    <path d="M66 15h100l-8 53H74Zm100 9h16q14 0 14 12t-14 12h-21" fill="#568a78" fill-opacity=".16" stroke="#568a78" stroke-width="2"/>
+    <path d="m118 15-6 17 10 7-9 10 7 12m2-22 11-4" fill="none" stroke="#a24a40" stroke-width="2.5"/>
+  `)),
+  'plus-half': () => figure('plus-half', 'Thanh mức gốc một trăm cộng thêm năm mươi thành một trăm năm mươi', svg('0 0 250 76', `
+    <rect x="18" y="24" width="138" height="23" rx="4" fill="#568a78" opacity=".55"/>
+    <rect x="156" y="24" width="69" height="23" rx="4" fill="#aa8650" opacity=".55"/>
+    <g fill="currentColor" font-size="13" text-anchor="middle"><text x="87" y="40">100</text><text x="190" y="40">+ 50</text><text x="125" y="67">Thành 150</text></g>
+  `)),
+  'five-minute-steps': () => figure('five-minute-steps', 'Ba thời điểm liên tiếp, cách nhau đúng năm phút', svg('0 0 250 76', `
+    <path d="M28 39h194m-7-5 7 5-7 5m-176-9v8m85-8v8m78-8v8" fill="none" stroke="#568a78" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle" font-size="12"><text x="39" y="61">9:00</text><text x="124" y="61">9:05</text><text x="202" y="61">9:10</text><text x="82" y="22">5 phút</text><text x="163" y="22">5 phút</text></g>
+  `)),
+  'just-two': () => figure('just-two', 'Chỉ hai người nằm trong vòng giới hạn', svg('0 0 250 74', `
+    <ellipse cx="125" cy="32" rx="68" ry="25" fill="#568a78" fill-opacity=".16" stroke="#568a78" stroke-width="2"/>
+    <g fill="#aa8650"><circle cx="105" cy="32" r="10"/><circle cx="145" cy="32" r="10"/></g>
+    <text x="125" y="72" text-anchor="middle" fill="currentColor" font-size="12">Chỉ hai người</text>
+  `)),
+  'below-needed': () => figure('below-needed', 'Thanh đang có còn thiếu một đoạn để đến vạch cần', svg('0 0 250 77', `
+    <rect x="20" y="23" width="202" height="24" rx="5" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M23 26h117v18H23Z" fill="#568a78" opacity=".55"/>
+    <path d="M151 35h58m-52-5-6 5 6 5m46-10 6 5-6 5" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle" font-size="12"><text x="82" y="69">Đang có</text><text x="180" y="69">Còn thiếu</text></g>
+  `)),
+  'drowsy-eyes': () => figure('drowsy-eyes', 'Mắt mở, khép xuống rồi hé lại trong lúc lơ mơ', svg('0 0 250 77', `
+    <path d="M19 34q20-20 40 0-20 21-40 0Zm83 0q20 9 40 0m43 0q20-9 40 0-20 10-40 0Z" fill="none" stroke="#568a78" stroke-width="2.5"/>
+    <g fill="#aa8650"><circle cx="39" cy="34" r="5"/><circle cx="205" cy="34" r="3"/></g>
+    <text x="122" y="64" text-anchor="middle" fill="currentColor" font-size="12">Chợp mắt lơ mơ</text>
+  `)),
+  'snake-extra-legs': () => figure('snake-extra-legs', 'Hình con rắn uốn lượn có hai nét chân được vẽ thêm', svg('0 0 250 77', `
+    <path d="M14 47q25-33 55-7t51-2q22-26 52-4" fill="none" stroke="#568a78" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="172" cy="34" r="6" fill="#568a78"/>
+    <path d="M79 48l-7 14h13m23-16-3 16h13" fill="none" stroke="#a24a40" stroke-width="2.5"/>
+    <text x="179" y="68" text-anchor="middle" font-size="12" fill="currentColor">Nét vẽ thêm</text>
+  `)),
+  'glimpse-through-gap': () => figure('glimpse-through-gap', 'Hai tấm ván che phần lớn, chỉ lộ một khe để nhìn qua', svg('0 0 250 78', `
+    <path d="M15 54q54-38 96 0t123-4" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M13 10h93v56H13zm131 0h93v56h-93Z" fill="#aa8650" fill-opacity=".85" stroke="#aa8650" stroke-width="2"/>
+    <path d="M125 18v14m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/>
+    <text x="125" y="76" text-anchor="middle" font-size="12" fill="currentColor">Nhìn qua khe</text>
+  `)),
+  'pay-for-someone': () => figure('pay-for-someone', 'A trả cho cửa hàng trước. Sau đó B hoàn lại số tiền cho A.', svg('0 0 250 88', `
+    <g fill="#568a78" opacity=".23"><circle cx="30" cy="32" r="16"/><circle cx="90" cy="69" r="16"/><rect x="169" y="17" width="72" height="30" rx="6"/></g>
+    <path d="M49 32h113m-7-5 7 5-7 5M71 69H30V51m-5 6 5-6 5 6" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="30" y="36">A</text><text x="90" y="73">B</text><text x="205" y="36">Cửa hàng</text><text x="106" y="22">Trả trước</text><text x="164" y="73">B hoàn tiền cho A</text></g>
+  `)),
   'countdown-timer': () => figure('countdown-timer', 'Đồng hồ hẹn giờ đếm ngược từ ba phút về không', svg('0 0 260 76', `
     <g fill="#568a78" fill-opacity=".17" stroke="#568a78"><rect x="13" y="18" width="60" height="29" rx="5"/><rect x="100" y="18" width="60" height="29" rx="5"/><rect x="187" y="18" width="60" height="29" rx="5"/></g>
     <path d="M75 33h22m-5-5 5 5-5 5m70-5h22m-5-5 5 5-5 5" fill="none" stroke="#aa8650" stroke-width="2"/>

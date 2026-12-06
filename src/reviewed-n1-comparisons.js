@@ -3223,5 +3223,147 @@ export const reviewedN1Comparisons = [
     ["ジェスチャー", "ジェスチャー", "Cử chỉ, điệu bộ", "Dùng tay hoặc cơ thể để diễn đạt khi lời nói chưa đủ hoặc không dùng được.", "ジェスチャーで道を説明する"],
     ["しぐさ", "しぐさ", "Cử chỉ, động tác nhỏ", "Thường nhận ra một thói quen hoặc cảm xúc qua động tác tự nhiên.", "子どものしぐさがかわいい"],
   ]],
+  ["〜時間強・一メートル弱", "強 nhỉnh hơn số vừa nêu. 弱 còn thiếu một chút so với số vừa nêu.", [
+    ["〜時間強", "〜じかんきょう", "Nhỉnh hơn số giờ nêu", "Đặt sau số đo để nói vừa vượt mốc.", "作業に二時間強かかった"],
+    ["一メートル弱", "いちメートルじゃく", "Chưa tới một mét", "Đặt sau số đo để nói thấp hơn một chút.", "幅は一メートル弱だ"],
+  ]],
+  ["〜件・〜項・〜条", "件 đếm việc hay vụ. 項 chia các mục nhỏ. 条 chia điều luật.", [
+    ["〜件", "〜けん", "Vụ, trường hợp", "Dùng khi đếm yêu cầu, giao dịch hoặc vụ việc.", "問い合わせが三件あった"],
+    ["〜項", "〜こう", "Mục, khoản nhỏ", "Dùng khi trỏ phần nhỏ trong quy định hoặc tài liệu.", "第一条第二項を確認する"],
+    ["〜条", "〜じょう", "Điều trong luật hoặc quy định", "Dùng cho đơn vị điều có đánh số.", "規則の第三条"],
+  ]],
+  ["あやふや・うやむや", "あやふや nhấn thông tin thiếu chắc. うやむや nhấn việc vẫn bỏ lửng, chưa được làm rõ.", [
+    ["あやふや", "あやふや", "Mập mờ vì chưa chắc", "Tả ký ức, câu trả lời hoặc chứng cứ thiếu rõ ràng.", "記憶があやふやだ"],
+    ["うやむや", "うやむや", "Bỏ lửng, để mập mờ", "Tả vụ việc chưa được xử lý rõ ràng, hoặc cố cho qua.", "問題をうやむやにする"],
+  ]],
+  ["ちぐはぐ・ばらばら・まちまち", "Không ăn khớp, rời ra từng phần, hay mỗi người mỗi kiểu?", [
+    ["ちぐはぐ", "ちぐはぐ", "Lệch nhau, không ăn khớp", "Hai phần lẽ ra đi chung lại không hợp.", "話と行動がちぐはぐだ"],
+    ["ばらばら", "ばらばら", "Rời rạc, không còn thành nhóm", "Nhiều thứ phân tán hoặc mất liên kết.", "部品がばらばらになった"],
+    ["まちまち", "まちまち", "Mỗi cái một kiểu", "Đem nhiều người, lựa chọn hoặc kết quả ra so thì chúng khác nhau.", "参加者の意見はまちまちだ"],
+  ]],
+  ["はらはら・ひやひや・わくわく", "Nín thở theo dõi vì lo, thót tim vì sợ xảy ra điều xấu, hay háo hức vì mong đợi?", [
+    ["はらはら", "はらはら", "Hồi hộp, thấp thỏm vì lo", "Thường nhìn một việc đang diễn ra và lo cho kết quả.", "試合の終盤ははらはらした"],
+    ["ひやひや", "ひやひや", "Thót tim, nơm nớp", "Gợi cảm giác lạnh người khi thấy nguy cơ xảy ra.", "車がぶつかりそうでひやひやした"],
+    ["わくわく", "わくわく", "Háo hức, phấn khích", "Chờ một việc mình trông đợi với tâm trạng vui.", "旅行が楽しみでわくわくする"],
+  ]],
+  ["打ち明ける・打ち解ける", "打ち明ける là nói ra điều đang giữ kín. 打ち解ける là trở nên gần gũi hơn khi dè dặt tan đi.", [
+    ["打ち明ける", "うちあける", "Thổ lộ, nói thật lòng", "Thường có nội dung được kể đi với を và người nghe đi với に.", "友人に悩みを打ち明ける"],
+    ["打ち解ける", "うちとける", "Trở nên thân thiết, cởi mở", "Thường nói người xa lạ dần nói chuyện tự nhiên với nhau.", "新しい同僚と打ち解ける"],
+  ]],
+  ["太陽系・太陽光", "Cùng 太陽. 系 là hệ gồm các thiên thể quanh Mặt Trời. 光 là ánh sáng từ Mặt Trời.", [
+    ["太陽系", "たいようけい", "Hệ Mặt Trời", "Gồm Mặt Trời và các vật thể chuyển động quanh nó.", "太陽系の惑星"],
+    ["太陽光", "たいようこう", "Ánh sáng Mặt Trời", "Dùng khi nói ánh sáng chiếu vào hoặc năng lượng có thể sử dụng.", "太陽光で発電する"],
+  ]],
+  ["〜畳・〜坪", "Cả hai có thể nói diện tích. 畳 đếm theo chiếu tatami, 坪 thường dùng cho đất hay nhà.", [
+    ["〜畳", "〜じょう", "Đơn vị diện tích theo chiếu tatami", "Thường dùng để diễn tả độ rộng phòng. Cỡ tấm tatami thay đổi tùy vùng và quy ước.", "六畳の部屋"],
+    ["〜坪", "〜つぼ", "Đơn vị diện tích, khoảng 3,3 m² mỗi 坪", "Hay gặp khi đo diện tích lô đất hoặc nhà.", "三十坪の土地"],
+  ]],
+  ["連休明け・帰りがけ", "Cùng gợi một mốc thời gian, nhưng 明け là sau khi quãng nghỉ kết thúc. がけ là trong lúc đang trên đường về.", [
+    ["連休明け", "れんきゅうあけ", "Ngay sau kỳ nghỉ dài", "明け chỉ lúc vừa hết kỳ nghỉ.", "連休明けに営業を再開する"],
+    ["帰りがけ", "かえりがけ", "Khi đang trên đường về", "Dùng để nói làm thêm một việc nhân lúc trở về.", "帰りがけに店に寄る"],
+  ]],
+  ["五割増し・五分刻み", "割増し cho biết lượng được cộng. 刻み cho biết mỗi nấc cách nhau bao nhiêu.", [
+    ["五割増し", "ごわりまし", "Tăng thêm 50%", "Thêm một nửa giá hay lượng ban đầu. Ví dụ 100 thành 150.", "料金が五割増しになる"],
+    ["五分刻み", "ごふんきざみ", "Theo từng nấc năm phút", "Chia thời gian thành các khoảng cách đều nhau.", "五分刻みで予約を取る"],
+  ]],
+  ["義父・継父", "義父 nói quan hệ cha do hôn nhân hoặc nhận nuôi tùy câu. 継父 chỉ cha kế.", [
+    ["義父", "ぎふ", "Cha vợ/chồng, cha nuôi hoặc cha kế", "Xem quan hệ được nhắc trong câu. 義父 có thể là cha của người phối ngẫu.", "義父に結婚の報告をする"],
+    ["継父", "けいふ", "Cha kế", "Người kết hôn với mẹ sau đó và trở thành cha kế.", "母の再婚相手が継父になった"],
+  ]],
+  ["準決勝・決勝", "準決勝 là vòng ngay trước trận tranh ngôi vô địch. 決勝 là trận quyết định người thắng cuối.", [
+    ["準決勝", "じゅんけっしょう", "Bán kết", "Thắng vòng này để vào chung kết.", "準決勝を突破する"],
+    ["決勝", "けっしょう", "Chung kết", "Vòng quyết định người hoặc đội vô địch.", "決勝に進む"],
+  ]],
+  ["こじれる・込み入る", "Quan hệ hay vấn đề trở nên khó tháo gỡ, hay nội dung nhiều chi tiết đến mức khó theo?", [
+    ["こじれる", "こじれる", "Trở nên rắc rối, xấu đi", "Hay dùng với quan hệ, cuộc trao đổi hoặc tình hình đã khó nay càng khó.", "交渉がこじれる"],
+    ["込み入る", "こみいる", "Trở nên phức tạp, nhiều lớp", "Hay dùng trong 込み入った話 khi nhiều chi tiết đan vào nhau.", "込み入った事情を説明する"],
+  ]],
+  ["綻ぶ・ほどける・ほぐれる", "Đường may bung, nút tự tuột, hay thứ căng hoặc vón trở nên lỏng?", [
+    ["綻ぶ", "ほころぶ", "Bung đường may; hé nở", "Dùng khi đường chỉ bị hở; cũng nói hoa hoặc nét mặt bắt đầu nở.", "袖の縫い目がほころぶ"],
+    ["ほどける", "ほどける", "Tuột nút; được giải tỏa", "Dùng khi nút hoặc dây buộc bung; nghĩa bóng có thể nói cảm xúc được tháo gỡ.", "靴ひもがほどける"],
+    ["ほぐれる", "ほぐれる", "Lỏng ra, dịu bớt", "Dùng khi cơ thể, khối vật hoặc sự căng thẳng bớt chặt.", "緊張がほぐれる"],
+  ]],
+  ["挫ける・へこたれる", "Cùng có thể nói nản. 挫ける tập trung vào ý chí xuống. へこたれる gợi bị quật ngã tinh thần vì khó.", [
+    ["挫ける", "くじける", "Nhụt chí, nản lòng", "Dùng khi sự thất bại khiến quyết tâm yếu đi.", "一度の失敗で挫けない"],
+    ["へこたれる", "へこたれる", "Nản, không chịu nổi trở ngại", "Thường gặp khẩu ngữ về việc không chùn dù liên tiếp gặp khó khăn.", "何度失敗してもへこたれない"],
+  ]],
+  ["くつろぐ・リラックス", "Cùng chỉ thư giãn. くつろぐ gợi thảnh thơi ở nơi thoải mái. リラックス gợi cơ thể hay tâm thế bớt căng.", [
+    ["くつろぐ", "くつろぐ", "Thư thái, nghỉ ngơi thoải mái", "Dùng khi ngồi nghỉ hoặc ở nơi mình có thể thoải mái sinh hoạt.", "ソファでくつろぐ"],
+    ["リラックス", "リラックス", "Thư giãn, thả lỏng", "Dùng khi làm dịu căng thẳng cả tinh thần lẫn cơ thể.", "深呼吸してリラックスする"],
+  ]],
+  ["つかえる・つぐむ", "Khi nói, つかえる là vì vấp nên lời ngừng. つぐむ là ngậm miệng, giữ im lặng.", [
+    ["つかえる", "つかえる", "Bị nghẹn, vấp", "Nói lời đang ra thì vướng, nói không trôi.", "言葉につかえる"],
+    ["つぐむ", "つぐむ", "Ngậm miệng, im lặng", "Thường đi với 口を. Dùng khi không nói tiếp hoặc cố giữ kín.", "質問されて口をつぐむ"],
+  ]],
+  ["手こずる・手間取る", "手こずる nhấn việc khó xử lý. 手間取る nhấn mất nhiều thời gian hơn dự tính.", [
+    ["手こずる", "てこずる", "Vất vả để đối phó hay xử lý", "Nhấn độ khó do vấn đề, dụng cụ hoặc đối thủ.", "故障の原因を探すのに手こずる"],
+    ["手間取る", "てまどる", "Mất công và thời gian hơn dự kiến", "Nhấn chậm ở một bước, làm cho các bước sau cũng trễ.", "書類の確認に手間取る"],
+  ]],
+  ["戸惑う・面くらう", "Cùng lúng túng. 戸惑う dùng khi chưa biết xử lý thế nào. 面くらう nhấn phản ứng sững người đột ngột vì bất ngờ.", [
+    ["戸惑う", "とまどう", "Bối rối, chưa biết làm sao", "Chưa quen cách mới hoặc chưa biết phản ứng thế nào.", "新しい仕組みに戸惑う"],
+    ["面くらう", "めんくらう", "Sững sờ, bất ngờ đến lúng túng", "Thường do câu hỏi hoặc hành động đến quá bất ngờ. Cũng viết 面食らう.", "急な質問に面くらう"],
+  ]],
+  ["囚われる・固執", "囚われる nhấn bị suy nghĩ trói buộc. 固執 nhấn chủ động bám giữ điều đã chọn.", [
+    ["囚われる", "とらわれる", "Bị chi phối, bị trói buộc", "Dùng khi khó thoát khỏi một ý niệm cố định hoặc cách nghĩ.", "先入観に囚われる"],
+    ["固執", "こしつ", "Khăng khăng bám giữ", "Không dễ đổi ý vì quyết giữ cách làm hay lập trường của mình.", "従来の方法に固執する"],
+  ]],
+  ["こりごり・うんざり", "こりごり là đã chừa vì trải nghiệm xấu. うんざり là hiện thấy ngán vì quá nhiều hoặc lặp dai.", [
+    ["こりごり", "こりごり", "Chán đến chừa", "Gợi đã từng trải và không muốn lặp lại.", "あんな失敗はもうこりごりだ"],
+    ["うんざり", "うんざり", "Ngán ngẩm", "Cảm thấy chịu hết nổi vì việc cứ kéo dài hoặc lặp lại.", "同じ話ばかりでうんざりする"],
+  ]],
+  ["著しい・めざましい・華々しい", "Chênh lệch rõ rệt, tiến bộ đáng kinh ngạc, hay thành tích rực rỡ nổi bật?", [
+    ["著しい", "いちじるしい", "Rõ rệt, đáng kể", "Nhấn mức tăng giảm hay khác biệt rất rõ, có thể tốt hoặc xấu.", "著しい変化が見られる"],
+    ["めざましい", "めざましい", "Đáng kinh ngạc, nổi bật", "Thường khen mức tiến bộ hoặc phát triển nổi bật.", "めざましい進歩を遂げる"],
+    ["華々しい", "はなばなしい", "Rực rỡ, nổi bật, vẻ vang", "Thường tả thành công, hoạt động hoặc màn ra mắt gây chú ý.", "華々しい活躍"],
+  ]],
+  ["なれなれしい・よそよそしい・そっけない", "Quá thân khi chưa đủ gần, cố giữ khoảng cách, hay đáp lời lạnh và ngắn?", [
+    ["なれなれしい", "なれなれしい", "Suồng sã, thân mật quá mức", "Đối xử như người quen thân dù quan hệ chưa đến mức đó.", "なれなれしい口調"],
+    ["よそよそしい", "よそよそしい", "Xa cách, lạnh nhạt", "Gợi giữ khoảng cách, đôi khi với người vốn gần gũi.", "友人がよそよそしい"],
+    ["そっけない", "そっけない", "Lạnh nhạt, hờ hững", "Tả phản ứng ít ấm áp, như câu đáp ngắn và thiếu quan tâm.", "そっけない返事"],
+  ]],
+  ["もっともらしい・まことしやか", "もっともらしい là nghe có lý. まことしやか là kể như thể có thật.", [
+    ["もっともらしい", "もっともらしい", "Nghe có vẻ hợp lý", "Dùng khi lời giải thích có vẻ thuyết phục, có thể kèm ý hoài nghi.", "もっともらしい言い訳"],
+    ["まことしやか", "まことしやか", "Có vẻ như thật", "Dùng khi thông tin được kể như sự thật dù độ xác thực còn nghi ngờ.", "うわさがまことしやかに広まる"],
+  ]],
+  ["あっけない・たやすい", "あっけない chú ý kết quả chóng vánh và hụt hẫng. たやすい chú ý mức độ dễ thực hiện.", [
+    ["あっけない", "あっけない", "Chóng vánh, hụt hẫng", "Sự việc xong quá nhanh, thiếu diễn biến người ta đã trông đợi.", "試合はあっけなく終わった"],
+    ["たやすい", "たやすい", "Dễ dàng", "Dùng khi không cần nhiều công sức, hoặc trong たやすくない khi việc thực ra khó.", "計画を変えるのはたやすくない"],
+  ]],
+  ["しんどい・だるい", "Cùng nói mệt. しんどい có thể vì việc quá vất vả. だるい gợi cơ thể nặng, thiếu sức.", [
+    ["しんどい", "しんどい", "Mệt, vất vả", "Dùng cho việc làm tốn sức, tình huống chịu đựng khó hoặc trạng thái mệt.", "長時間立つのはしんどい"],
+    ["だるい", "だるい", "Uể oải, nặng người", "Thường nói cơ thể chậm và không muốn cử động.", "寝不足で体がだるい"],
+  ]],
+  ["おろおろ・そわそわ", "おろおろ là mất phương hướng trước tình huống. そわそわ là đứng ngồi không yên khi chờ.", [
+    ["おろおろ", "おろおろ", "Luống cuống, hoảng hốt", "Chưa biết làm gì khi việc bất ngờ xảy ra.", "どうしてよいか分からずおろおろする"],
+    ["そわそわ", "そわそわ", "Bồn chồn, đứng ngồi không yên", "Có thể lo hoặc mong chờ, nên khó ngồi yên.", "発表が気になってそわそわする"],
+  ]],
+  ["いやいや・しぶしぶ", "Cả hai đều miễn cưỡng. いやいや nhấn làm trong sự không thích. しぶしぶ nhấn cuối cùng vẫn chịu sau do dự hoặc phản đối.", [
+    ["いやいや", "いやいや", "Miễn cưỡng, không muốn làm", "Thể hiện tâm thế không thích trong khi làm việc đó.", "子どもがいやいや宿題をする"],
+    ["しぶしぶ", "しぶしぶ", "Miễn cưỡng chịu, chịu làm", "Thường có lúc do dự rồi cuối cùng đồng ý.", "しぶしぶ承諾する"],
+  ]],
+  ["おのずと・おのずから", "Cả hai đều là tự nhiên mà xảy ra. おのずと thường nói kết quả tự xuất hiện; おのずから có sắc thái văn viết trong nhiều ngữ cảnh.", [
+    ["おのずと", "おのずと", "Tự nhiên mà, tự khắc", "Hay dùng khi qua một quá trình thì kết quả tự thấy rõ.", "続けていればおのずと答えが見えてくる"],
+    ["おのずから", "おのずから", "Tự nhiên, tự nó", "Chỉ kết quả nảy sinh theo diễn biến tự nhiên.", "道はおのずから開ける"],
+  ]],
+  ["皮肉・毒舌", "皮肉 xoay lời để mỉa. 毒舌 nói thẳng cay độc, thường tả cách nói của một người.", [
+    ["皮肉", "ひにく", "Mỉa mai, châm biếm", "Có thể khen bề mặt mà ngụ ý phê phán. Cũng dùng cho nghịch lý của tình thế.", "皮肉を言う"],
+    ["毒舌", "どくぜつ", "Lời lẽ cay độc", "Nhấn lời nói sắc độc hoặc thói quen nhận xét cay nghiệt.", "毒舌で知られる"],
+  ]],
+  ["報復・仕返し", "Cùng là trả đũa. 報復 hay gặp trong tin tức, tranh chấp lớn. 仕返し thường nói chuyện đời thường.", [
+    ["報復", "ほうふく", "Trả đũa, báo thù", "Dùng cho hành động đáp trả tổn hại, có thể giữa các tổ chức hay quốc gia.", "報復措置を取る"],
+    ["仕返し", "しかえし", "Trả đũa, trả miếng", "Dùng khi ai đó làm lại điều xấu để đáp trả điều đã bị làm.", "仕返しをしない"],
+  ]],
+  ["ずれ・食い違う", "ずれ là chỗ lệch có thể đo hoặc nhận thấy. 食い違う nói hai nội dung không khớp nhau.", [
+    ["ずれ", "ずれ", "Độ lệch, sự chênh", "Sự khác nhau giữa vị trí, thời điểm hay cách hiểu lẽ ra khớp.", "予定にずれが生じる"],
+    ["食い違う", "くいちがう", "Không ăn khớp", "Dùng khi lời nói, ý kiến hay lời khai không thống nhất.", "説明が食い違う"],
+  ]],
+  ["気負う・気取る", "気負う gồng mình vì quyết tâm hoặc sức ép. 気取る làm ra vẻ để người khác nhìn mình theo một cách.", [
+    ["気負う", "きおう", "Gồng mình, quá đặt nặng quyết tâm", "Tập trung vào áp lực mình tự đặt khi muốn làm thật tốt.", "気負わずに試合に臨む"],
+    ["気取る", "きどる", "Làm dáng, làm ra vẻ", "Tập trung vào cách ăn nói hay cư xử tạo vẻ sành hoặc trang trọng.", "気取った話し方"],
+  ]],
+  ["取り組む・のめり込む", "取り組む chủ động bắt tay vào việc. のめり込む bị cuốn sâu vào, đến mức khó dứt.", [
+    ["取り組む", "とりくむ", "Bắt tay vào, dành sức giải quyết", "Tập trung vào việc hoặc vấn đề cần làm.", "課題に取り組む"],
+    ["のめり込む", "のめりこむ", "Say mê, bị cuốn sâu", "Dành quá nhiều chú ý hoặc thời gian vì bị cuốn hút.", "ゲームにのめり込む"],
+  ]],
 
 ]
