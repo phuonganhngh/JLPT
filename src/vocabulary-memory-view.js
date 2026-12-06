@@ -70,6 +70,45 @@ function rainfall(heavy) {
 }
 
 const diagrams = {
+  'prevent-before': () => figure('prevent-before', 'Bước kiểm tra được đặt trước mốc sự cố có thể xảy ra', svg('0 0 250 80', `
+    <path d="M21 41h208m-7-5 7 5-7 5" stroke="currentColor" opacity=".55" fill="none" stroke-width="2"/>
+    <path d="M80 22v38" stroke="#568a78" stroke-width="4"/>
+    <path d="M183 22v38" stroke="#aa8650" stroke-width="2" stroke-dasharray="4 3"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="80" y="16">Kiểm tra trước</text><text x="183" y="74">Mốc có thể xảy ra sự cố</text></g>
+  `)),
+  'back-to-back': () => figure('back-to-back', 'Các cuộc gọi nối ngay nhau trên cùng dòng thời gian', svg('0 0 250 73', `
+    <g fill="#568a78" fill-opacity=".22" stroke="#568a78">
+      <rect x="13" y="21" width="54" height="24" rx="4"/><rect x="68" y="21" width="54" height="24" rx="4"/><rect x="123" y="21" width="54" height="24" rx="4"/><rect x="178" y="21" width="54" height="24" rx="4"/>
+    </g>
+    <g fill="currentColor" text-anchor="middle" font-size="12"><text x="40" y="37">Gọi</text><text x="95" y="37">Gọi</text><text x="150" y="37">Gọi</text><text x="205" y="37">Gọi</text><text x="122" y="67">Cuộc sau nối cuộc trước</text></g>
+  `)),
+  'empty-room': () => figure('empty-room', 'Nhìn qua cửa thấy phòng trống đến tận tường phía sau', svg('0 0 250 80', `
+    <path d="M26 8h197v64H26Z" fill="#568a78" fill-opacity=".13" stroke="#568a78" stroke-width="2"/>
+    <path d="M61 18h129v37H61Zm0 37L26 72m164-17 33 17M61 18l-35-10m164 10 33-10" fill="none" stroke="#568a78" opacity=".65"/>
+    <text x="125" y="43" text-anchor="middle" font-size="13" fill="currentColor">Căn phòng trống</text>
+  `)),
+  'lone-house': () => figure('lone-house', 'Một ngôi nhà nhỏ đứng riêng giữa đồi trống', svg('0 0 250 75', `
+    <path d="M12 62q113-43 224 0" fill="none" stroke="#568a78" opacity=".6" stroke-width="2"/>
+    <path d="m113 34 13-12 13 12v15h-26Zm10 15V39h6v10" fill="#aa8650" fill-opacity=".48" stroke="#aa8650" stroke-width="1.5"/>
+    <text x="125" y="71" text-anchor="middle" font-size="12" fill="currentColor">Một căn nhà đứng riêng</text>
+  `)),
+  'sudden-step-down': () => figure('sudden-step-down', 'Đường đang ổn định đột ngột tụt xuống mức thấp hơn', svg('0 0 250 73', `
+    <path d="M18 8v54h210" fill="none" stroke="currentColor" opacity=".4"/>
+    <path d="M27 20h81l19 32h99" fill="none" stroke="#a24a40" stroke-width="3.5"/>
+    <text x="154" y="32" font-size="12" fill="currentColor">Tụt mạnh</text>
+  `)),
+  'row-of-notices': () => figure('row-of-notices', 'Một dãy cửa hàng cùng dán thông báo giống nhau', svg('0 0 250 74', `
+    <g fill="#568a78" fill-opacity=".19" stroke="#568a78"><path d="M16 19h45v36H16Zm57 0h45v36H73Zm57 0h45v36h-45Zm57 0h45v36h-45Z"/></g>
+    <path d="M11 19h55M68 19h55m2 0h55m2 0h55" stroke="#568a78" stroke-width="2.5"/>
+    <path d="M29 29h18v12H29Zm57 0h18v12H86Zm57 0h18v12h-18Zm57 0h18v12h-18Z" fill="#aa8650" opacity=".75"/>
+    <text x="124" y="70" fill="currentColor" font-size="12" text-anchor="middle">Cả dãy cùng treo thông báo</text>
+  `)),
+  'whole-fruit': () => figure('whole-fruit', 'Cả quả táo được giữ nguyên, trước khi chia thành phần', svg('0 0 250 71', `
+    <path d="M66 23q12-10 22 0 11 14-1 35-9 7-18 0-9 6-17-1-14-19-8-32 9-10 22-2Z" fill="#aa8650" fill-opacity=".4" stroke="#aa8650" stroke-width="2"/>
+    <path d="M66 24l2-14m0 4q10-11 17-2" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M94 37h36" stroke="currentColor" opacity=".55"/>
+    <text x="136" y="41" fill="currentColor" font-size="13">Nguyên cả quả</text>
+  `)),
   'unit-price': () => figure('unit-price', 'Hai mức giá được quy về cùng một lượng một trăm gam', svg('0 0 250 84', `
     <rect x="12" y="12" width="87" height="23" rx="4" fill="#aa8650" fill-opacity=".3"/>
     <rect x="12" y="49" width="87" height="23" rx="4" fill="#568a78" fill-opacity=".24"/>

@@ -2776,5 +2776,178 @@ export const reviewedN1Comparisons = [
     ["ごっそり", "ごっそり", "Sạch gần hết, cả mảng", "Hay dùng khi một khối lớn bị lấy đi trong một lần.", "棚の商品がごっそりなくなる"],
     ["どっさり", "どっさり", "Cả đống, một lượng lớn", "Hay dùng cho số lượng đồ nhiều, chẳng hạn rất nhiều quà.", "土産をどっさり買う"],
   ]],
+  ["早急に・早々に・早々と", "Gấp vì có việc cần xử lý, làm sớm, hay đã hành động sớm hơn điều người ta tưởng?", [
+    ["早急に", "そうきゅうに", "Khẩn trương, nhanh chóng", "Nhấn việc cần xử lý gấp. 早急 cũng đọc さっきゅう.", "早急に対応する"],
+    ["早々に", "そうそうに", "Sớm, ngay trong thời gian đầu", "Dùng khi muốn làm việc gì sớm hoặc ngay sau mốc nào đó.", "年明け早々に連絡する"],
+    ["早々と", "はやばやと", "Một cách sớm sủa, sớm hơn thường lệ", "Người nói nhận thấy hành động diễn ra khá sớm.", "早々と家を出る"],
+  ]],
+  ["不意に・にわかに・とっさに", "Bị bất ngờ, tình trạng thay đổi nhanh, hay phản ứng ngay lúc đó?", [
+    ["不意に", "ふいに", "Bất ngờ, không báo trước", "Tập trung vào sự việc đến lúc người trải nghiệm chưa chuẩn bị.", "不意に名前を呼ばれた"],
+    ["にわかに", "にわかに", "Đột nhiên, trong thời gian ngắn", "Thường miêu tả tình trạng nhanh chóng đổi khác.", "空がにわかに暗くなった"],
+    ["とっさに", "とっさに", "Ngay tức khắc theo phản xạ", "Tập trung vào hành động người ta kịp làm trong khoảnh khắc.", "とっさに身をよけた"],
+  ]],
+  ["むやみに・みだりに・やみくもに", "Làm quá tay hoặc thiếu lý do, làm tùy tiện khi có giới hạn, hay cứ làm khi chưa có phương hướng?", [
+    ["むやみに", "むやみに", "Bừa bãi, quá mức", "Dùng khi làm không cân nhắc lý do hoặc mức cần thiết.", "むやみに心配しない"],
+    ["みだりに", "みだりに", "Tùy tiện, không có lý do chính đáng", "Hay gặp trong cảnh báo trang trọng hoặc quy định.", "みだりに立ち入らないこと"],
+    ["やみくもに", "やみくもに", "Làm mò, thiếu phương hướng", "Hành động dù chưa có kế hoạch hay chưa biết hướng đúng.", "やみくもに探し回る"],
+  ]],
+  ["にこりと・にやりと", "Cùng là một nụ cười thoáng qua. にこり thường thân thiện. にやり thường gợi đắc ý hoặc có ý riêng.", [
+    ["にこりと", "にこりと", "Mỉm cười", "Tả nét mặt dịu và vui thay đổi trong chốc lát.", "客ににこりと笑う"],
+    ["にやりと", "にやりと", "Cười nhếch mép, cười đắc ý", "Gợi một nụ cười kèm sự hài lòng hay dụng ý khó đoán.", "作戦が成功してにやりと笑う"],
+  ]],
+  ["概して・総じて・おおむね", "Cả ba dùng cho bức tranh chung. 概して nêu khuynh hướng, 総じて gom các phần để đánh giá chung, おおむね đánh giá phần lớn.", [
+    ["概して", "がいして", "Nhìn chung, xét theo khuynh hướng", "Tổng quát hóa từ nhiều trường hợp.", "この地域の冬は概して温暖だ"],
+    ["総じて", "そうじて", "Xét chung toàn bộ", "Gom nhiều phần lại rồi đưa nhận xét chung.", "結果は総じて良好だった"],
+    ["おおむね", "おおむね", "Nhìn chung, phần lớn", "Đánh giá phần chính, chấp nhận có ngoại lệ hay chi tiết chưa hoàn tất. Có thể viết 概ね.", "計画はおおむね予定どおりだ"],
+  ]],
+  ["かろうじて・辛くも・危うく", "Vừa đủ để đạt, khó nhọc mới thoát, hay suýt rơi vào điều không mong muốn?", [
+    ["かろうじて", "かろうじて", "Vừa vặn, suýt soát", "Vượt qua sát điều kiện tối thiểu.", "かろうじて合格した"],
+    ["辛くも", "からくも", "Chật vật mới làm được", "Sắc thái văn viết, thường thấy trong tin tức hoặc tường thuật.", "辛くも勝利を収めた"],
+    ["危うく", "あやうく", "Suýt nữa", "Thường gặp với ～ところだった khi sự việc xấu suýt xảy ra.", "危うく電車に乗り遅れるところだった"],
+  ]],
+  ["ほっそり・すんなり", "Cả hai có thể tả dáng thon. すんなり còn nói việc đi qua dễ dàng, không vướng.", [
+    ["ほっそり", "ほっそり", "Thon, mảnh", "Thường tả dáng người hoặc bộ phận có đường nét thanh mảnh.", "ほっそりした指"],
+    ["すんなり", "すんなり", "Thuận lợi, dễ dàng; thon thẳng", "Trong nói về công việc, nhấn quá trình trôi qua ít vướng mắc.", "交渉がすんなり進む"],
+  ]],
+  ["丹念に・念入りに", "Cùng nói làm kỹ. 丹念に gợi đi qua từng phần chăm chút. 念入りに nhấn chuẩn bị hoặc kiểm tra thật kỹ.", [
+    ["丹念に", "たんねんに", "Tỉ mỉ, chăm chút", "Dùng khi làm từng phần cẩn thận và có công sức.", "一枚一枚丹念に磨く"],
+    ["念入りに", "ねんいりに", "Kỹ lưỡng, cẩn thận", "Thường dùng khi chuẩn bị, làm sạch hoặc kiểm tra để tránh sót.", "出発前に念入りに点検する"],
+  ]],
+  ["仮に・仮にも", "仮に đặt giả thiết. 仮にも thường lấy vị trí hay thân phận làm điều tối thiểu để nói trách nhiệm.", [
+    ["仮に", "かりに", "Giả sử", "Dùng mở tình huống để xét điều gì sẽ xảy ra nếu có điều kiện ấy.", "仮に失敗してもやり直せる"],
+    ["仮にも", "かりにも", "Dù thế nào cũng đã là; khi đã mang danh", "Thường hàm ý tiêu chuẩn cần đáp ứng vì đang giữ tư cách nào đó.", "仮にも責任者なら説明すべきだ"],
+  ]],
+  ["実に・真に・まことに", "Cả ba có thể dịch là thật sự. 実に nhấn cảm nhận hoặc mức độ. 真に hỏi có thực chất. まことに hay dùng trong lời trang trọng.", [
+    ["実に", "じつに", "Quả thật, thật là", "Nhấn đánh giá hoặc mức độ gây ấn tượng.", "実に見事な演奏だった"],
+    ["真に", "しんに", "Thực sự, đích thực", "Hướng vào bản chất bên trong, như điều gì thực sự quan trọng.", "真に必要なものを選ぶ"],
+    ["まことに", "まことに", "Thật lòng, hết sức", "Dùng trong lời cảm ơn, xin lỗi hoặc thông báo trang trọng.", "まことにありがとうございます"],
+  ]],
+  ["こまめに・まめに", "Cả hai nói làm đều và chịu khó. こまめに gợi làm những lượt nhỏ thường xuyên. まめに gợi thói quen chăm làm.", [
+    ["こまめに", "こまめに", "Thường xuyên từng chút", "Thực hiện nhiều lượt ngắn để giữ tình trạng ổn định, như uống nước rải đều.", "こまめに水分を取る"],
+    ["まめに", "まめに", "Siêng năng, đều đặn", "Nhấn sự chăm chỉ giữ thói quen liên hệ hoặc làm việc.", "家族にまめに連絡する"],
+  ]],
+  ["おまけに・なおかつ", "Cùng thêm ý. おまけに thêm một chi tiết cùng chiều, thường khẩu ngữ. なおかつ nối các đặc điểm hoặc điều kiện đều cần có.", [
+    ["おまけに", "おまけに", "Thêm vào đó, lại còn", "Người nói kể thêm một chi tiết làm ấn tượng mạnh hơn.", "道に迷い、おまけに雨が降ってきた"],
+    ["なおかつ", "なおかつ", "Hơn nữa, đồng thời", "Nói hai điều cùng đúng hoặc cần được đáp ứng cùng lúc.", "軽く、なおかつ丈夫な素材"],
+  ]],
+  ["混沌と・雑然と", "混沌 nhấn tình thế khó phân rõ trật tự. 雑然 nhấn đồ vật hay chi tiết bày lộn xộn.", [
+    ["混沌と", "こんとんと", "Hỗn độn, còn mù mờ", "Nhiều yếu tố rối vào nhau, khó thấy diễn biến hoặc trật tự chung.", "状況は混沌としている"],
+    ["雑然と", "ざつぜんと", "Bừa bộn, lộn xộn", "Có thể thấy nhiều đồ vật không được sắp đặt.", "机の上に書類が雑然と積まれている"],
+  ]],
+  ["敢然と・毅然と", "Dám bước ra đối diện, hay giữ thái độ vững trước sức ép?", [
+    ["敢然と", "かんぜんと", "Can đảm, quả quyết hành động", "Nhấn việc dám bắt đầu hay đối mặt với trở ngại.", "困難に敢然と立ち向かう"],
+    ["毅然と", "きぜんと", "Kiên quyết, không nao núng", "Nhấn thái độ, phong thái không bị lung lay.", "毅然とした態度を取る"],
+  ]],
+  ["日増しに・刻々と", "Đo sự thay đổi theo từng ngày hay từng khoảnh khắc sát nhau?", [
+    ["日増しに", "ひましに", "Ngày càng, từng ngày", "Mức thay đổi có thể thấy rõ khi so hôm nay với các ngày trước.", "日増しに暖かくなる"],
+    ["刻々と", "こくこくと", "Từng phút từng giây", "Diễn biến biến đổi liên tục trong thời gian đang quan sát.", "状況が刻々と変わる"],
+  ]],
+  ["淡々と・黙々と", "Cả hai có thể tả cách làm ít phô bày. 淡々と nhấn ít biểu lộ cảm xúc. 黙々と nhấn lặng lẽ, chuyên tâm.", [
+    ["淡々と", "たんたんと", "Bình thản, đều giọng", "Nói hoặc làm điềm tĩnh, không nhấn nhiều vào cảm xúc.", "経緯を淡々と説明する"],
+    ["黙々と", "もくもくと", "Lẳng lặng, chuyên tâm", "Giữ im lặng và tập trung vào việc đang làm.", "黙々と作業を続ける"],
+  ]],
+  ["ぎょっと・どきりと・ひやりと", "Giật mình, tim nảy lên, hay lạnh người vì suýt gặp chuyện xấu?", [
+    ["ぎょっと", "ぎょっと", "Giật mình hoảng hốt", "Phản ứng mạnh trước điều vừa bất ngờ nhìn thấy hoặc nghe thấy.", "突然の音にぎょっとする"],
+    ["どきりと", "どきりと", "Tim nảy lên một nhịp", "Cảm giác sửng sốt, hồi hộp hoặc lo vì vừa có điều chạm tới mình.", "名前を呼ばれてどきりとした"],
+    ["ひやりと", "ひやりと", "Lạnh người, thoáng lạnh", "Trong nghĩa bóng, cảm giác lạnh người khi thấy có thể xảy ra nguy hiểm.", "車が近づいてきてひやりとした"],
+  ]],
+  ["がらりと・がらんと", "Cùng bắt đầu bằng がら. りと gợi sự thay đổi hẳn. んと gợi khoảng trống rộng.", [
+    ["がらりと", "がらりと", "Thay đổi hẳn", "Dùng khi sự việc chuyển sang hẳn một tình trạng khác.", "町の雰囲気ががらりと変わる"],
+    ["がらんと", "がらんと", "Trống trải", "Nhìn một không gian rộng hầu như chẳng có người hay đồ vật.", "引っ越しの後、部屋ががらんとしている"],
+  ]],
+  ["ひらりと・ふわりと", "ひらりと gợi động tác nhanh nhẹ hoặc vật mỏng lật. ふわりと gợi vật nhẹ bồng lên hoặc hạ mềm.", [
+    ["ひらりと", "ひらりと", "Nhanh nhẹ, phất qua", "Dùng khi tà áo, lá hoặc một động tác nhẹ nhanh thoáng qua.", "花びらがひらりと落ちた"],
+    ["ふわりと", "ふわりと", "Nhẹ bồng, mềm mại", "Nhấn cảm giác bồng bềnh trong không khí hoặc cất lên nhẹ.", "風船がふわりと浮いた"],
+  ]],
+  ["がくんと・ぐんと", "がくんと gợi tụt đột ngột. ぐんと gợi mức độ thay đổi mạnh, thường là tăng.", [
+    ["がくんと", "がくんと", "Tụt mạnh, khựng xuống", "Dùng khi số lượng hay mức độ lao xuống rõ rệt.", "気温ががくんと下がった"],
+    ["ぐんと", "ぐんと", "Tăng mạnh, rõ hẳn", "Dùng khi kết quả hoặc sự thay đổi lớn hơn hẳn trước.", "成績がぐんと伸びた"],
+  ]],
+  ["ぽっかり・ぽつんと", "ぽっかり gợi một lỗ hở rõ hoặc hình trôi nổi. ぽつんと gợi một vật lẻ giữa khoảng rộng.", [
+    ["ぽっかり", "ぽっかり", "Há rộng, hở một khoảng", "Dùng với lỗ hoặc khoảng trống hiện rõ, như nền có hố lớn.", "地面に穴がぽっかり開いた"],
+    ["ぽつんと", "ぽつんと", "Lẻ loi, đứng một mình", "Chỉ một người hay vật đứng riêng, xung quanh ít hoặc không có gì.", "丘に一軒の家がぽつんと立つ"],
+  ]],
+  ["まざまざと・うっすらと", "まざまざと thấy rõ đến mức như hiện trước mắt. うっすらと thấy một lớp mỏng hoặc dấu mờ.", [
+    ["まざまざと", "まざまざと", "Rõ mồn một", "Dùng khi cảnh hoặc ký ức hiện ra rõ ràng, sống động.", "当時の光景をまざまざと思い出す"],
+    ["うっすらと", "うっすらと", "Mờ nhẹ, thành một lớp mỏng", "Dùng cho lớp mỏng nhìn thấy hoặc ký ức không rõ nét.", "山に雪がうっすらと積もる"],
+  ]],
+  ["ことによると・ともすると・どうやら", "Có thể xảy ra, dễ có xu hướng, hay xem dấu hiệu rồi suy ra?", [
+    ["ことによると", "ことによると", "Có lẽ, cũng có khả năng", "Dùng khi một khả năng còn bỏ ngỏ tùy tình hình.", "ことによると予定が変わるかもしれない"],
+    ["ともすると", "ともすると", "Có xu hướng dễ", "Dùng khi một tình thế dễ dẫn đến một hành vi hoặc kết quả, thường có điều không hay.", "忙しいとともすると確認を忘れがちだ"],
+    ["どうやら", "どうやら", "Xem ra, có vẻ", "Dựa vào dấu hiệu thấy được để đoán điều đang xảy ra.", "道が濡れている。どうやら雨が降ったらしい"],
+  ]],
+  ["敢えて・強いて・思い切って", "Biết có lý do để tránh mà vẫn chọn làm, cố nêu một lựa chọn khi buộc phải nêu, hay dứt khoát bước qua do dự?", [
+    ["敢えて", "あえて", "Vẫn chủ động chọn làm", "Biết khó, dễ trái ý hoặc có rủi ro mà vẫn chọn làm.", "あえて反対意見を述べる"],
+    ["強いて", "しいて", "Nếu buộc phải, cố mà chọn", "Dùng trong 強いて言えば khi miễn cưỡng nêu một đáp án.", "強いて言えば、色が少し暗い"],
+    ["思い切って", "おもいきって", "Mạnh dạn, quyết định dứt khoát", "Qua một lúc ngại ngần rồi quyết tâm thử một việc.", "思い切って応募してみる"],
+  ]],
+  ["かつて・かねて", "Cùng hướng về trước đây. かつて kể một thời từng có. かねて nói việc đã tính hoặc trạng thái đã có từ trước.", [
+    ["かつて", "かつて", "Trước kia, từng", "Đặt sự việc vào một thời điểm trong quá khứ.", "ここにはかつて駅があった"],
+    ["かねて", "かねて", "Từ trước, đã lâu", "Hay gặp trong かねてから khi ý định đã có từ trước.", "かねてから関心があった"],
+  ]],
+  ["前もって・あらかじめ", "Cả hai đều chuẩn bị hoặc báo trước. 前もって gắn với trước một mốc. あらかじめ thường dùng trong thông báo hay hướng dẫn.", [
+    ["前もって", "まえもって", "Trước, từ trước", "Thường nói chuyện cần làm trước khi hẹn hoặc trước ngày diễn ra.", "都合が悪ければ前もって知らせてください"],
+    ["あらかじめ", "あらかじめ", "Trước, sẵn từ trước", "Thường đặt ở bước chuẩn bị đã định, như yêu cầu điền sẵn.", "申込書にあらかじめ記入してください"],
+  ]],
+  ["差し当たって・とりあえず・ひとまず", "Chọn việc trước mắt, làm bước đầu cho có hướng xử lý, hay tạm chốt một chặng rồi làm tiếp?", [
+    ["差し当たって", "さしあたって", "Trước mắt", "Đặt câu vào nhu cầu cần xử lý ngay ở giai đoạn này.", "差し当たって必要な物をそろえる"],
+    ["とりあえず", "とりあえず", "Trước tiên, tạm làm bước đầu", "Chọn việc làm được ngay trong lúc chưa có quyết định đầy đủ.", "とりあえず日程だけ決める"],
+    ["ひとまず", "ひとまず", "Tạm thời, tạm chốt một chặng", "Thường nói trước hết dừng hoặc kết thúc một bước để tính tiếp.", "この話はひとまずここまでにする"],
+  ]],
+  ["思いがけず・図らずも", "Cùng có kết quả ngoài dự kiến. 思いがけず nhấn bất ngờ. 図らずも nhấn kết quả không do chủ ý.", [
+    ["思いがけず", "おもいがけず", "Không ngờ, bất ngờ", "Dùng khi việc xảy ra ngoài điều mình hình dung.", "思いがけず旧友に会った"],
+    ["図らずも", "はからずも", "Không chủ ý mà thành ra", "Thường mang sắc thái văn viết. Hành động cho ra kết quả mình không định gây ra.", "図らずも本音を漏らした"],
+  ]],
+  ["知らず知らず・いつしか", "知らず知らず nhấn mình không nhận ra trong lúc thay đổi. いつしか nhấn có lúc nào đó đã đổi.", [
+    ["知らず知らず", "しらずしらず", "Vô tình, không hay biết", "Thay đổi diễn ra mà người trong cuộc không nhận ra.", "知らず知らずのうちに声が大きくなる"],
+    ["いつしか", "いつしか", "Từ lúc nào không hay", "Nhìn lại mới nhận ra trạng thái đã khác, không biết mốc chính xác.", "いつしか外が暗くなっていた"],
+  ]],
+  ["間断なく・絶えまなく・止めどなく", "Không có khoảng ngắt, tiếp diễn đều lâu, hay tuôn ra khó kìm?", [
+    ["間断なく", "かんだんなく", "Không ngắt quãng", "Hành động hay tín hiệu nối nhau, không có đoạn nghỉ.", "問い合わせが間断なく入る"],
+    ["絶えまなく", "たえまなく", "Không ngừng, liên tục", "Hoạt động hoặc chuyển động duy trì theo thời gian.", "波が絶えまなく打ち寄せる"],
+    ["止めどなく", "とめどなく", "Không ngừng được, trào mãi", "Tả thứ tuôn ra như nước mắt, hoặc lời nói kéo dài khó dừng.", "涙が止めどなく流れる"],
+  ]],
+  ["首尾よく・難なく", "Cả hai đi tới kết quả. 首尾よく nhấn việc diễn ra êm từ đầu tới cuối. 難なく nhấn vượt qua việc dễ.", [
+    ["首尾よく", "しゅびよく", "Trót lọt, suôn sẻ đến cuối", "Các bước thuận lợi và kết thúc đúng ý định.", "準備が首尾よく進んだ"],
+    ["難なく", "なんなく", "Dễ dàng, không gặp khó khăn", "Làm được một việc dù người khác có thể thấy đó là thử thách.", "難なく問題を解いた"],
+  ]],
+  ["ことごとく・もれなく", "Cùng có sắc thái toàn bộ. ことごとく nói kết quả xảy ra với tất cả. もれなく nói bao hết, không sót.", [
+    ["ことごとく", "ことごとく", "Tất cả, lần nào cũng vậy", "Thường nhấn mọi trường hợp đều cho cùng kết quả.", "予想がことごとく外れた"],
+    ["もれなく", "もれなく", "Đầy đủ, không bỏ sót", "Dùng khi bảo đảm mỗi người hoặc mục đều được tính tới.", "応募者にもれなく記念品を贈る"],
+  ]],
+  ["今や・もはや・いまさら", "Đến nay đã có tình thế mới, đã tới mức khó quay lại, hay bây giờ làm thì quá muộn?", [
+    ["今や", "いまや", "Giờ đây đã", "Đặt hiện tại đối chiếu một cách rõ với trước đây.", "今や世界中で知られている"],
+    ["もはや", "もはや", "Đã đến mức hiện tại, không còn như trước", "Dùng cho tình thế đã thay đổi, thường đi với phủ định để nhấn không còn khả năng cũ.", "もはや延期はできない"],
+    ["いまさら", "いまさら", "Đến giờ này còn, bây giờ đã muộn", "Thường tỏ ý làm việc đó bây giờ là khó thay đổi kết quả hoặc không còn hợp lúc.", "いまさら言っても遅い"],
+  ]],
+  ["いくらか・いささか", "Cùng chỉ mức nhỏ. いくらか nói số lượng hay mức độ ít. いささか thiên về văn phong trang trọng.", [
+    ["いくらか", "いくらか", "Một ít, ít nhiều", "Dùng để nói giảm, tăng hay có một phần không xác định.", "痛みがいくらか和らいだ"],
+    ["いささか", "いささか", "Đôi chút, hơi", "Cách nói trang trọng hoặc có ý giảm nhẹ một nhận xét.", "いささか疑問が残る"],
+  ]],
+  ["それにしても・それどころか・そればかりか", "Tiếp lời để bình luận, đảo lại theo hướng mạnh hơn, hay nối thêm một mức nữa?", [
+    ["それにしても", "それにしても", "Dù vậy, đã thế mà", "Tiếp nhận ý trước rồi nêu nhận xét thường có sự ngạc nhiên.", "忙しいとは聞いた。それにしても連絡が遅い"],
+    ["それどころか", "それどころか", "Đâu chỉ thế, trái lại", "Phủ định mức hay hướng vừa nêu rồi đưa tình hình khác mạnh hơn.", "謝らなかった。それどころか怒り出した"],
+    ["そればかりか", "そればかりか", "Không những vậy, mà còn", "Nối thêm một đặc điểm thường cùng hướng với ý đứng trước.", "安い。そればかりか使いやすい"],
+  ]],
+  ["どうにか・何とか", "Cùng nghĩa xoay xở. どうにか thiên về vất vả mới đạt. 何とか cũng hay dùng khi muốn tìm cách.", [
+    ["どうにか", "どうにか", "Bằng cách nào đó, xoay xở được", "Thường đặt với kết quả vượt qua khó khăn.", "どうにか間に合った"],
+    ["何とか", "なんとか", "Tìm cách, xoay xở", "Có thể nêu ý định cố tìm biện pháp, hoặc kết quả đã xoay xở xong.", "何とかして解決したい"],
+  ]],
+  ["何ら・何らか", "何ら thường đi với phủ định. 何らか nói có một thứ nào đó nhưng chưa xác định.", [
+    ["何ら", "なんら", "Chút nào, bất cứ gì", "Dùng với phủ định để nhấn hoàn toàn không, như 何ら問題はない.", "何ら影響はない"],
+    ["何らか", "なんらか", "Một loại nào đó", "Dùng 何らかの＋danh từ khi chưa biết hoặc chưa nêu rõ loại gì.", "何らかの対策が必要だ"],
+  ]],
+  ["いまいち・いまひとつ", "Cùng nói còn thiếu một chút so với mong đợi. いまいち thường thân mật. いまひとつ dùng để đánh giá mềm hơn.", [
+    ["いまいち", "いまいち", "Chưa được lắm", "Cách nói khẩu ngữ khi kết quả hay cảm giác chưa đạt mong muốn.", "新しい機能はいまいちだ"],
+    ["いまひとつ", "いまひとつ", "Còn thiếu một chút", "Có thể nói chưa thật rõ, thuyết phục hoặc đạt mức mong đợi.", "説明がいまひとつ分からない"],
+  ]],
+  ["ひたすら・もっぱら", "ひたすら nhấn chuyên tâm theo một việc. もっぱら nhấn phần lớn hoạt động tập trung vào một việc.", [
+    ["ひたすら", "ひたすら", "Một mực, chuyên tâm", "Làm liên tục và dồn sự chú ý vào đó.", "ひたすら練習を続ける"],
+    ["もっぱら", "もっぱら", "Chủ yếu, hầu như chỉ", "Dùng khi nhìn cách sử dụng thời gian hay mức phổ biến của một việc.", "休日はもっぱら家で過ごす"],
+  ]],
+  ["まるごと・まるっきり", "まるごと giữ cả nguyên thứ. まるっきり nhấn mức độ hoàn toàn.", [
+    ["まるごと", "まるごと", "Nguyên cả, toàn bộ", "Dùng cho vật hoặc phần nguyên khối, chẳng hạn cả quả.", "トマトをまるごと使う"],
+    ["まるっきり", "まるっきり", "Hoàn toàn, tuyệt nhiên", "Dùng khẩu ngữ để nhấn mức độ, thường với phủ định hoặc sự khác biệt.", "説明がまるっきり分からない"],
+  ]],
 
 ]
