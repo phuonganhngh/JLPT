@@ -2132,5 +2132,160 @@ export const reviewedN1Comparisons = [
     ["画面", "がめん", "Màn hình, khung hình", "Phần hiển thị của thiết bị hoặc bố cục đang nhìn thấy.", "画面を切り替える"],
     ["絵画", "かいが", "Tranh, hội họa", "Tác phẩm vẽ hoặc loại hình nghệ thuật vẽ.", "絵画を鑑賞する"],
   ]],
+  ["特性・特製", "Cùng đọc とくせい. 性 gợi đặc tính vốn có. 製 gợi làm riêng.", [
+    ["特性", "とくせい", "Đặc tính, tính chất tiêu biểu", "Mô tả cách một vật hoặc hệ thống hoạt động trong điều kiện nhất định.", "材料の特性を調べる"],
+    ["特製", "とくせい", "Làm đặc biệt, chế riêng", "Món đồ hoặc món ăn được chuẩn bị theo công thức riêng.", "店の特製ソース"],
+  ]],
+  ["特有・独特", "特有 gắn một đặc điểm với đối tượng nhất định. 独特 nhấn đặc điểm khác lạ và có nét riêng.", [
+    ["特有", "とくゆう", "Đặc trưng riêng của", "Thường dùng N に特有 để nói nét gắn riêng với đối tượng đó.", "この地域に特有の植物"],
+    ["独特", "どくとく", "Độc đáo, có nét riêng", "Thường dùng 独特な／独特の để tả giọng điệu, cách làm hay hương vị khác lạ.", "独特の風味"],
+  ]],
+  ["回復・修復", "回復 đưa sức khỏe hoặc tình trạng trở lại. 修復 sửa phần đã hỏng để khôi phục.", [
+    ["回復", "かいふく", "Phục hồi, hồi phục", "Trở lại trạng thái tốt hơn sau lúc suy giảm.", "体力が回復する"],
+    ["修復", "しゅうふく", "Sửa chữa, khôi phục", "修 gợi sửa. Dùng cho thứ đã hư hại, như tài liệu, thiết bị hoặc di tích.", "壊れたデータを修復する"],
+  ]],
+  ["録音・録画・収録", "音 là âm, 画 là hình. 収録 nhìn phần đã ghi hoặc đã đưa vào một bộ nội dung.", [
+    ["録音", "ろくおん", "Thu âm", "Ghi giọng nói hay âm thanh bằng thiết bị.", "会話を録音する"],
+    ["録画", "ろくが", "Ghi hình", "Ghi lại hình động, chẳng hạn chương trình đang phát.", "番組を録画する"],
+    ["収録", "しゅうろく", "Thu ghi hoặc đưa vào tuyển tập", "Dùng khi ghi hình/âm cho chương trình hoặc đưa nội dung vào sách, đĩa.", "短編を作品集に収録する"],
+  ]],
+  ["学歴・職歴", "Cùng 歴 là lịch sử đã trải qua. 学 nhìn trường lớp, 職 nhìn công việc.", [
+    ["学歴", "がくれき", "Quá trình học tập", "Các trường, bậc học hay bằng cấp đã qua.", "履歴書に学歴を書く"],
+    ["職歴", "しょくれき", "Quá trình làm việc", "Các công việc và nơi từng làm.", "職歴を詳しく書く"],
+  ]],
+  ["本番が迫る・決断を迫る", "Cùng 迫る（せまる）. が đi với việc đang đến gần. を đi với điều mà một người bị thúc phải làm.", [
+    ["本番が迫る", "ほんばんがせまる", "Buổi hoặc kỳ chính thức đang đến gần", "本番 là sự kiện sắp diễn ra. Khoảng thời gian đến mốc đó đang ngắn lại.", "本番が迫っている"],
+    ["決断を迫る", "けつだんをせまる", "Thúc phải ra quyết định", "Người hoặc hoàn cảnh tạo sức ép để có quyết định ngay.", "相手に決断を迫る"],
+  ]],
+  ["不安が募る・参加者を募る", "Cùng 募る（つのる）. が cho thấy cảm xúc tự tăng. を cho thấy có người đứng ra kêu gọi.", [
+    ["不安が募る", "ふあんがつのる", "Nỗi lo ngày một tăng", "Nỗi lo tăng dần, chẳng hạn chờ mãi không có tin.", "連絡がなくて不安が募る"],
+    ["参加者を募る", "さんかしゃをつのる", "Kêu gọi người tham gia", "Người tổ chức ra lời mời để có thêm người tham gia.", "イベントの参加者を募る"],
+  ]],
+  ["力量・迫力", "Năng lực làm được việc, hay sức tác động khiến người khác thấy choáng ngợp?", [
+    ["力量", "りきりょう", "Thực lực, khả năng đảm đương", "量 gợi mức khả năng. Dùng khi đánh giá một người có đủ sức đảm nhận việc khó.", "力量が試される"],
+    ["迫力", "はくりょく", "Sức tác động mạnh, sự hùng hồn", "迫 gợi áp tới gần. Màn biểu diễn hay hình ảnh tạo ấn tượng mạnh.", "迫力のある演奏"],
+  ]],
+  ["敵意・敵視", "Cùng 敵. 意 là thái độ thù địch. 視 là nhìn người khác như kẻ thù.", [
+    ["敵意", "てきい", "Ác ý, sự thù địch", "Chỉ tình cảm hay thái độ chống đối dành cho người khác.", "敵意を抱く"],
+    ["敵視", "てきし", "Coi là kẻ thù", "Dùng khi đối xử với một người hoặc nhóm như đối thủ thù địch.", "相手を敵視する"],
+  ]],
+  ["風格・品格", "Cả hai có thể dịch là phong thái. 風格 nhấn vẻ uy nghi hoặc dấu ấn riêng. 品格 nhấn phẩm cách hoặc nét trang nhã.", [
+    ["風格", "ふうかく", "Phong thái đĩnh đạc, uy nghi", "Cảm giác về tầm vóc và sự từng trải toát ra từ một người hoặc vật.", "老舗の風格"],
+    ["品格", "ひんかく", "Phẩm cách, vẻ trang nhã", "Nhấn nét đàng hoàng, có phẩm cách trong hành vi, lời nói hoặc hình thức.", "品格のある振る舞い"],
+  ]],
+  ["極端・極度・至極", "Cùng nói mức cao, nhưng dùng cho lệch về một đầu, độ nghiêm trọng hoặc nhấn mức độ trong lời đánh giá.", [
+    ["極端", "きょくたん", "Cực đoan, quá lệch", "端 gợi đầu mút. Chọn một phía tới mức xa mức thường thấy.", "極端な意見"],
+    ["極度", "きょくど", "Cực độ, mức rất cao", "度 gợi mức độ, thường đi với căng thẳng hay mệt mỏi.", "極度の緊張"],
+    ["至極", "しごく", "Hết sức, vô cùng", "Sắc thái trang trọng, thường nhấn một nhận xét trong những cụm như 当然至極.", "至極当然"],
+  ]],
+  ["告示・告知・広告", "Thông báo chính thức theo thủ tục, báo cho người cần biết, hay giới thiệu để thu hút khách?", [
+    ["告示", "こくじ", "Công bố chính thức", "Thường gặp khi cơ quan thực hiện công bố theo một thủ tục.", "選挙の日程を告示する"],
+    ["告知", "こくち", "Thông báo cho biết", "知 gợi cho người liên quan biết thông tin, chẳng hạn lịch sự kiện.", "イベントの開催を告知する"],
+    ["広告", "こうこく", "Quảng cáo", "広 gợi phổ biến rộng, thường nhằm thu hút người xem hoặc khách hàng.", "広告を出す"],
+  ]],
+  ["告発・密告", "告発 đưa việc sai phạm ra để tố cáo. 密告 bí mật báo cho một người hoặc cơ quan.", [
+    ["告発", "こくはつ", "Tố cáo", "Đưa sai phạm ra cho công chúng hay cơ quan chức năng xem xét.", "不正を告発する"],
+    ["密告", "みっこく", "Bí mật tố giác", "Mật báo mà giữ kín người báo hoặc việc báo, thường có sắc thái tiêu cực.", "警察に密告する"],
+  ]],
+  ["国営・国有", "Cùng 国. 営 là nhà nước vận hành. 有 là nhà nước sở hữu.", [
+    ["国営", "こくえい", "Do nhà nước vận hành", "Chú ý ai điều hành hoạt động.", "国営企業"],
+    ["国有", "こくゆう", "Thuộc sở hữu nhà nước", "Chú ý ai có quyền sở hữu tài sản.", "国有地"],
+  ]],
+  ["国産・特産", "Cùng 産. 国 nhìn nguồn gốc trong nước. 特 nhìn sản phẩm nổi bật của một vùng.", [
+    ["国産", "こくさん", "Sản xuất trong nước", "Gặp khi phân biệt hàng sản xuất trong nước với hàng nhập khẩu.", "国産の小麦"],
+    ["特産", "とくさん", "Đặc sản địa phương", "Sản phẩm đặc trưng được làm hoặc trồng ở một vùng.", "地域の特産品"],
+  ]],
+  ["職員・職人・職種", "Cùng 職. 員 là nhân viên, 人 ở đây gợi người thợ lành nghề, 種 là loại công việc.", [
+    ["職員", "しょくいん", "Nhân viên, cán bộ", "Người làm việc cho cơ quan hoặc tổ chức như trường học hay tòa thị chính.", "市役所の職員"],
+    ["職人", "しょくにん", "Thợ lành nghề, nghệ nhân", "Người thành thạo kỹ năng của nghề thủ công hay nghề chuyên môn thực hành.", "熟練の職人"],
+    ["職種", "しょくしゅ", "Loại nghề, nhóm công việc", "種 gợi loại. Dùng khi phân loại công việc trong tin tuyển dụng.", "希望する職種"],
+  ]],
+  ["即日・即断・即答", "Cùng 即 là ngay. 日 hỏi ngày nào, 断 là quyết định, 答 là trả lời.", [
+    ["即日", "そくじつ", "Ngay trong ngày", "Thực hiện trong chính ngày vừa nêu.", "即日発送"],
+    ["即断", "そくだん", "Quyết định ngay", "断 gợi quyết. Chốt việc mà không để sang lúc khác.", "その場で即断する"],
+    ["即答", "そくとう", "Trả lời ngay", "答 gợi câu đáp. Nghe xong và trả lời liền.", "質問に即答する"],
+  ]],
+  ["即売・直売", "即 nói thời điểm bán ngay. 直 nói đường bán thẳng tới người mua.", [
+    ["即売", "そくばい", "Bán ngay tại chỗ", "Món đang trưng bày có thể mua ngay, như tại hội chợ.", "展示即売会"],
+    ["直売", "ちょくばい", "Bán trực tiếp", "Người sản xuất bán thẳng cho khách, qua ít khâu trung gian.", "農家が野菜を直売する"],
+  ]],
+  ["着眼・着目", "Cùng chỉ chú ý, với 着眼 thường nhấn điểm nhìn để hình thành ý tưởng và 着目 nhấn điểm cụ thể được xem xét.", [
+    ["着眼", "ちゃくがん", "Nhìn ra điểm đáng chú ý", "Thường gặp trong 着眼点, góc hoặc điểm khiến người ta nảy ra cách xem vấn đề.", "着眼点が面白い"],
+    ["着目", "ちゃくもく", "Tập trung chú ý vào một điểm", "Chọn một chi tiết hay yếu tố để tập trung phân tích.", "データの変化に着目する"],
+  ]],
+  ["粘着・密着", "Cùng 着 gợi bám. 粘 nhấn tính dính, 密 nhấn tiếp xúc sát.", [
+    ["粘着", "ねんちゃく", "Bám dính", "Dùng cho bề mặt có tính dính như băng keo.", "粘着テープ"],
+    ["密着", "みっちゃく", "Dính sát, theo sát", "Thường dùng khi vật ôm sát bề mặt hoặc người ghi hình theo sát một đối tượng.", "肌に密着する"],
+  ]],
+  ["着用・着服", "Cùng 着 nhưng chọn theo cụm. 着用 dùng cho đồ mặc hay mang; 着服 thường dùng cho tiền bị biển thủ.", [
+    ["着用", "ちゃくよう", "Mặc, đeo, đội", "Dùng cho quần áo và đồ mang trên người như mũ bảo hộ.", "ヘルメットを着用する"],
+    ["着服", "ちゃくふく", "Biển thủ", "Trong tin tức thường đi với tiền hay tài sản được giao quản lý.", "会社の金を着服する"],
+  ]],
+  ["宿直・日直", "宿 gợi ở lại qua đêm. 日 gợi phiên trực ban ngày.", [
+    ["宿直", "しゅくちょく", "Trực đêm tại cơ quan", "Ở lại nơi làm việc để làm nhiệm vụ trực ngoài giờ, qua đêm.", "今夜は宿直だ"],
+    ["日直", "にっちょく", "Trực ban ngày", "Ở trường, cũng chỉ người trực thay phiên trong ngày.", "今日の日直"],
+  ]],
+  ["垂直・直立", "垂直 nói quan hệ góc hoặc phương. 直立 nói tư thế một vật hay người đứng lên.", [
+    ["垂直", "すいちょく", "Vuông góc, thẳng đứng", "Kiểm tra vật này tạo góc vuông với đường hay mặt kia.", "地面に垂直な線"],
+    ["直立", "ちょくりつ", "Đứng thẳng", "立 gợi đứng. Dùng khi người hoặc vật ở tư thế đứng thẳng.", "背筋を伸ばして直立する"],
+  ]],
+  ["直進・直送", "Cùng 直. 進 là tiến thẳng. 送 là gửi thẳng.", [
+    ["直進", "ちょくしん", "Đi thẳng", "Dùng khi chỉ đường, xe hoặc người tiếp tục đi theo hướng hiện tại.", "交差点を直進する"],
+    ["直送", "ちょくそう", "Gửi thẳng", "Dùng khi gửi hàng từ nguồn tới nơi nhận trực tiếp.", "産地から直送する"],
+  ]],
+  ["独断・独善的", "Cùng 独. 断 nói cách ra quyết định một mình. 善 nói thái độ tự cho mình đúng.", [
+    ["独断", "どくだん", "Tự ý quyết định", "Dùng khi quyết mà không tham khảo ý người liên quan.", "独断で決める"],
+    ["独善的", "どくぜんてき", "Tự cho mình đúng", "Cho rằng cách nghĩ của mình đúng dù chưa nhìn nhận quan điểm của người khác.", "独善的な考え方"],
+  ]],
+  ["白紙・白書", "Hai chữ đầu giống nhau. 紙 là tờ giấy trắng; 書 là sách báo cáo.", [
+    ["白紙", "はくし", "Giấy trắng, trạng thái chưa có quyết định", "白紙に戻す nghĩa là đưa về lúc chưa có phương án đã chốt.", "計画を白紙に戻す"],
+    ["白書", "はくしょ", "Sách trắng, báo cáo tổng quan chính thức", "Thường gặp trong tên báo cáo cơ quan công, như báo cáo về môi trường.", "環境白書"],
+  ]],
+  ["画一・均一・唯一", "Áp một khuôn, đồng đều giữa nhiều chỗ, hay chỉ có đúng một?", [
+    ["画一", "かくいつ", "Đồng loạt, rập khuôn", "Thường mang sắc thái một kiểu được áp cho mọi trường hợp.", "画一的な対応"],
+    ["均一", "きんいつ", "Đồng đều", "均 gợi cân bằng. Độ dày hoặc nhiệt độ giống nhau ở các vị trí.", "厚さを均一にする"],
+    ["唯一", "ゆいいつ", "Duy nhất", "唯 gợi chỉ có. Có đúng một lựa chọn trong tập đang nói tới.", "唯一の方法"],
+  ]],
+  ["逸品・秀逸", "Một món tuyệt phẩm, hay lời đánh giá rằng một ý tưởng hoặc bài làm xuất sắc?", [
+    ["逸品", "いっぴん", "Tuyệt phẩm", "Danh từ gọi một món đồ, món ăn hoặc tác phẩm rất xuất sắc.", "職人が作った逸品"],
+    ["秀逸", "しゅういつ", "Xuất sắc, vượt trội", "Thường dùng để đánh giá tác phẩm hoặc cách làm nổi bật.", "秀逸な構成"],
+  ]],
+  ["実話・逸話", "実 nhấn câu chuyện có thật. 逸 nhấn mẩu chuyện đáng nhớ về một người hay sự kiện.", [
+    ["実話", "じつわ", "Chuyện có thật", "Dùng khi câu chuyện dựa trên việc thực sự xảy ra.", "実話をもとにした映画"],
+    ["逸話", "いつわ", "Giai thoại", "Mẩu chuyện đặc sắc, chẳng hạn hé lộ một khía cạnh của nhân vật.", "作家にまつわる逸話"],
+  ]],
+  ["演説・解説", "演説 là phát biểu trước người nghe. 解説 là làm cho nội dung dễ hiểu.", [
+    ["演説", "えんぜつ", "Diễn thuyết, bài phát biểu", "Thường phát biểu trước công chúng về quan điểm hay chủ trương.", "候補者の演説"],
+    ["解説", "かいせつ", "Giải thích, bình giải", "Trình bày chi tiết để người khác hiểu kết quả hoặc bối cảnh.", "試験問題を解説する"],
+  ]],
+  ["結末・結論", "Cùng 結. 末 là đoạn cuối câu chuyện. 論 là kết luận của suy luận hoặc thảo luận.", [
+    ["結末", "けつまつ", "Kết cục", "Sự việc hoặc câu chuyện cuối cùng diễn biến ra sao.", "物語の結末"],
+    ["結論", "けつろん", "Kết luận", "Nhận định đi đến sau khi suy nghĩ hoặc thảo luận.", "議論の結論を出す"],
+  ]],
+  ["立証・立脚", "証 gợi chứng cứ làm sáng tỏ điều gì. 脚 gợi chân đứng trên cơ sở nào.", [
+    ["立証", "りっしょう", "Chứng minh bằng chứng cứ", "Đưa bằng chứng ra để chứng tỏ điều nêu là đúng.", "事実を立証する"],
+    ["立脚", "りっきゃく", "Dựa trên, đứng trên lập trường", "Dùng ～に立脚する để nói nền tảng của quan điểm hay lập luận.", "事実に立脚した議論"],
+  ]],
+  ["混雑・複雑・乱雑", "Cùng 雑. 混 là quá đông, 複 là nhiều lớp khó hiểu, 乱 là bừa bộn.", [
+    ["混雑", "こんざつ", "Đông đúc, chen chúc", "Người hay xe tập trung quá đông trong một không gian.", "駅が混雑する"],
+    ["複雑", "ふくざつ", "Phức tạp, nhiều phần đan nhau", "Nhiều yếu tố chồng nhau, khiến khó hiểu hoặc khó xử lý.", "仕組みが複雑だ"],
+    ["乱雑", "らんざつ", "Bừa bộn, lộn xộn", "Nhiều đồ vật xếp thiếu thứ tự hoặc trình bày cẩu thả.", "書類が乱雑に置かれている"],
+  ]],
+  ["入力・出力", "Cùng 力 trong hệ thống xử lý. 入 đưa dữ liệu vào. 出 đưa kết quả ra.", [
+    ["入力", "にゅうりょく", "Nhập dữ liệu", "Đưa thông tin vào thiết bị hoặc hệ thống.", "氏名を入力する"],
+    ["出力", "しゅつりょく", "Xuất dữ liệu; công suất đầu ra", "Đưa kết quả xử lý ra màn hình, tệp hay máy in. Cũng dùng cho công suất thiết bị.", "結果をファイルに出力する"],
+  ]],
+  ["水深を測る・便宜を図る", "Cùng đọc はかる. 測 là đo thành con số. 図 là thu xếp để đạt một việc.", [
+    ["水深を測る", "すいしんをはかる", "Đo độ sâu của nước", "Xác định khoảng cách từ mặt nước xuống đáy bằng dụng cụ đo.", "池の水深を測る"],
+    ["便宜を図る", "べんぎをはかる", "Tạo điều kiện, thu xếp cho thuận tiện", "Sắp xếp để việc của người liên quan được thuận lợi.", "利用者の便宜を図る"],
+  ]],
+  ["考え方を改める・態度が改まる", "Cùng 改. を đi với thứ ai đó chủ động sửa. が đi với điều thay đổi.", [
+    ["考え方を改める", "かんがえかたをあらためる", "Thay đổi cách nghĩ", "Ai đó xem lại rồi sửa cách suy nghĩ của mình.", "経験を通して考え方を改める"],
+    ["態度が改まる", "たいどがあらたまる", "Thái độ thay đổi", "Tập trung vào sự thay đổi thấy được ở thái độ.", "注意を受けて態度が改まった"],
+  ]],
+  ["試験に受かる・落第", "Đối chiếu kết quả thi hoặc lên lớp. 受かる là thi đỗ. 落第 là thi trượt hoặc không được lên lớp.", [
+    ["試験に受かる", "しけんにうかる", "Thi đỗ", "Dùng に với kỳ thi đã đỗ.", "入学試験に受かる"],
+    ["落第", "らくだい", "Thi trượt, bị lưu ban", "落 gợi rớt khỏi mức cần đạt, cũng dùng khi học sinh phải học lại lớp.", "試験で落第する"],
+  ]],
 
 ]

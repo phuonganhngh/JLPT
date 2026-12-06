@@ -47,6 +47,44 @@ function waterMeasure(type, label, reference) {
 }
 
 const diagrams = {
+  'intonation-contour': () => figure('intonation-contour', 'Đường cao độ của giọng lúc lên, lúc xuống', svg('0 0 250 75', `
+    <path d="M13 57H237" stroke="currentColor" opacity=".34"/>
+    <path d="M20 43q29 1 48-16t35 6q17 19 36 6t35-17q16-1 34 14l22 11" fill="none" stroke="#568a78" stroke-width="3"/>
+    <circle cx="174" cy="22" r="4" fill="#aa8650"/><circle cx="230" cy="47" r="4" fill="#aa8650"/>
+    <text x="175" y="14" fill="currentColor" font-size="12" text-anchor="middle">Giọng lên</text><text x="229" y="71" fill="currentColor" font-size="12" text-anchor="end">Giọng xuống</text>
+  `)),
+  'lattice-grid': () => figure('lattice-grid', 'Các thanh ngang dọc cắt nhau và tạo nhiều ô lưới', svg('0 0 250 75', `
+    <rect x="70" y="8" width="112" height="59" rx="3" fill="#568a78" fill-opacity=".14" stroke="#568a78" stroke-width="2"/>
+    <path d="M98 8v59m28-59v59m28-59v59M70 28h112M70 47h112" stroke="#aa8650" stroke-width="3"/>
+    <rect x="127" y="29" width="26" height="17" fill="#568a78" opacity=".37"/>
+  `)),
+  'height-drop': () => figure('height-drop', 'Mũi tên đo phần chênh cao giữa mặt nước trên và dưới', svg('0 0 250 79', `
+    <path d="M20 20h97v43h104" fill="none" stroke="#659bbd" stroke-width="4"/>
+    <path d="M117 22h91m0 41h-87" stroke="currentColor" opacity=".4" stroke-dasharray="3 4"/>
+    <path d="M174 24v37m-5-32 5-5 5 5m-10 27 5 5 5-5" fill="none" stroke="#aa8650" stroke-width="2.5"/>
+    <text x="183" y="46" fill="currentColor" font-size="12">Độ chênh</text>
+  `)),
+  'light-block': () => figure('light-block', 'Tấm chắn nằm giữa nguồn sáng và vùng bóng phía sau', svg('0 0 250 82', `
+    <circle cx="35" cy="34" r="11" fill="#aa8650"/>
+    <path d="M49 34h63m-63-5 63-15M49 39l63 15" stroke="#aa8650" stroke-width="2.5"/>
+    <path d="M124 16l90-8v52l-90-8Z" fill="currentColor" opacity=".16"/>
+    <path d="M118 12v44" stroke="#568a78" stroke-width="8"/>
+    <g fill="currentColor" text-anchor="middle" font-size="12"><text x="45" y="75">Đèn</text><text x="117" y="75">Tấm chắn</text><text x="187" y="75">Vùng bóng</text></g>
+  `)),
+  'mountain-chain': () => figure('mountain-chain', 'Ba đỉnh núi nối tiếp trên cùng một đường chân trời', svg('0 0 250 73', `
+    <path d="M10 61l41-42 32 28 39-39 37 39 35-32 45 46Z" fill="#568a78" fill-opacity=".22" stroke="#568a78" stroke-width="2"/>
+    <g fill="#aa8650"><circle cx="51" cy="19" r="4"/><circle cx="122" cy="8" r="4"/><circle cx="194" cy="15" r="4"/></g>
+  `)),
+  'turn-a-page': () => figure('turn-a-page', 'Góc trang bên phải được nhấc lên để lật sang trái', svg('0 0 250 79', `
+    <path d="M125 30q-37-17-89-4v41q53-12 89 2 36-14 89-2V26q-52-13-89 4Z" fill="#568a78" fill-opacity=".17" stroke="#568a78" stroke-width="2"/>
+    <path d="M125 30v38m4-37q41-22 73-21l-10 40-63 15" fill="#aa8650" fill-opacity=".22" stroke="#aa8650" stroke-width="2"/>
+    <path d="M195 19Q148-8 96 20m5-8-5 8 10 0" fill="none" stroke="currentColor" stroke-width="2"/>
+  `)),
+  'gap-narrows': () => figure('gap-narrows', 'Trên cùng thang đo, chênh lệch giảm từ năm điểm còn hai điểm', svg('0 0 250 82', `
+    <g fill="none" stroke="#568a78" stroke-width="6" stroke-linecap="round"><path d="M68 25h150"/><path d="M68 60h150"/></g>
+    <g fill="none" stroke="#aa8650" stroke-width="2"><path d="M118 15v20m0-10h100m0-10v20"/><path d="M178 50v20m0-10h40m0-10v20"/></g>
+    <g fill="currentColor" font-size="12"><text x="9" y="29">Trước</text><text x="9" y="64">Sau</text><text x="168" y="12" text-anchor="middle">5 điểm</text><text x="198" y="79" text-anchor="middle">2 điểm</text></g>
+  `)),
   'ticket-allocation': () => figure('ticket-allocation', 'Mười vé được phân thành sáu vé cho nhóm A và bốn vé cho nhóm B', svg('0 0 250 80', `
     <g fill="#568a78" fill-opacity=".17" stroke="#568a78"><rect x="8" y="26" width="61" height="28" rx="5"/><rect x="144" y="5" width="98" height="28" rx="5"/><rect x="144" y="47" width="98" height="28" rx="5"/></g>
     <path d="M69 40h41V19h34m-6-4 6 4-6 4m-28 17v21h34m-6-4 6 4-6 4" fill="none" stroke="#aa8650" stroke-width="2"/>
