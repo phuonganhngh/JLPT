@@ -1931,5 +1931,206 @@ export const reviewedN1Comparisons = [
     ["総数", "そうすう", "Tổng số lượng", "Tất cả đối tượng được đếm cộng lại.", "応募者の総数"],
     ["総勢", "そうぜい", "Tổng số người của một đoàn", "Tả quy mô nhóm người cùng đi hoặc cùng tham dự.", "総勢五十人が参加した"],
   ]],
+  ["総括・統括", "総括 gom lại để nhìn và đánh giá toàn bộ. 統括 gom về một đầu mối để điều hành.", [
+    ["総括", "そうかつ", "Tổng kết, đánh giá chung", "Tập hợp các kết quả và nêu kết luận về cả hoạt động.", "一年の活動を総括する"],
+    ["統括", "とうかつ", "Điều phối, quản lý chung", "Chịu trách nhiệm điều hành nhiều bộ phận hoặc lĩnh vực cùng lúc.", "複数の部署を統括する"],
+  ]],
+  ["増設・増築", "Cả hai cùng thêm. 設 gợi lắp thêm thiết bị hoặc chỗ phục vụ. 築 gợi xây thêm phần của công trình.", [
+    ["増設", "ぞうせつ", "Lắp thêm, bổ sung thiết bị", "Có thể bổ sung máy, đường dây hoặc điểm sạc.", "充電設備を増設する"],
+    ["増築", "ぞうちく", "Xây thêm vào công trình đang có", "Xây nối một căn phòng hoặc mở rộng phần nhà.", "校舎を増築する"],
+  ]],
+  ["通告・通達・通報", "告 là báo chính thức. 達 là truyền chỉ thị đến đơn vị. 報 là báo sự việc cho nơi tiếp nhận.", [
+    ["通告", "つうこく", "Thông báo chính thức", "Báo một quyết định cho bên liên quan, thường theo thủ tục.", "契約解除を通告する"],
+    ["通達", "つうたつ", "Thông báo chỉ thị", "Dùng khi cơ quan có thẩm quyền truyền chỉ dẫn xuống các đơn vị.", "関係機関に通達を出す"],
+    ["通報", "つうほう", "Báo tin, trình báo", "Người phát hiện việc cần xử lý báo tin cho cảnh sát hoặc cơ quan tiếp nhận.", "警察に通報する"],
+  ]],
+  ["投稿・登校", "Cùng とうこう. 稿 là bản thảo hoặc nội dung đăng. 校 là trường.", [
+    ["投稿", "とうこう", "Đăng bài, gửi bài", "Đăng ảnh hay nội dung lên mạng, hoặc gửi bài cho nơi xuất bản.", "写真を投稿する"],
+    ["登校", "とうこう", "Đến trường", "Dùng cho học sinh đến trường trong ngày học.", "徒歩で登校する"],
+  ]],
+  ["受動・能動", "受 gợi nhận tác động. 能 gợi tự mình thực hiện hành động.", [
+    ["受動", "じゅどう", "Thụ động", "Chủ thể nhận tác động hoặc chỉ phản ứng lại việc người khác làm.", "受動的な姿勢"],
+    ["能動", "のうどう", "Chủ động", "Chủ thể tự khởi xướng hành động.", "能動的に学ぶ"],
+  ]],
+  ["風速・風力", "速 là gió thổi nhanh đến mức nào. 力 là sức gió hoặc năng lượng lấy từ gió.", [
+    ["風速", "ふうそく", "Tốc độ gió", "Thường đo bằng mét mỗi giây.", "最大風速を観測する"],
+    ["風力", "ふうりょく", "Sức gió, năng lượng gió", "Dùng khi nói sức gió có thể làm tua-bin quay hoặc phát điện.", "風力発電"],
+  ]],
+  ["入賞・入選", "賞 gợi có giải hoặc đứng hạng. 選 gợi tác phẩm được chọn.", [
+    ["入賞", "にゅうしょう", "Đạt giải hoặc thứ hạng có thưởng", "Kết quả đạt một hạng hoặc một giải trong cuộc thi.", "大会で入賞する"],
+    ["入選", "にゅうせん", "Được tuyển chọn", "Bài hay tác phẩm qua phần tuyển chọn để trưng bày hoặc công bố.", "作品が入選する"],
+  ]],
+  ["修学・就学", "Cùng しゅうがく. 修 gợi việc học và rèn kiến thức. 就 gợi bắt đầu hoặc theo học ở trường.", [
+    ["修学", "しゅうがく", "Học tập, trau dồi", "Thường gặp trong các từ ghép như 修学旅行.", "修学旅行に行く"],
+    ["就学", "しゅうがく", "Đến trường, theo học", "Dùng khi nói về tuổi vào trường hoặc hỗ trợ để trẻ đi học.", "就学前の子ども"],
+  ]],
+  ["上映・上演", "映 gợi chiếu hình lên màn ảnh. 演 gợi biểu diễn trước người xem.", [
+    ["上映", "じょうえい", "Chiếu phim hoặc hình ảnh", "Dùng khi công chiếu một bộ phim cho khán giả.", "映画を上映する"],
+    ["上演", "じょうえん", "Trình diễn trên sân khấu", "Dùng với kịch, múa hoặc các tiết mục biểu diễn.", "舞台で劇を上演する"],
+  ]],
+  ["増員・増産・増収", "Cùng 増. Thứ tăng lên là số người, lượng sản xuất hay số tiền thu vào?", [
+    ["増員", "ぞういん", "Tăng nhân lực", "員 gợi thành viên. Bổ sung người cho bộ phận thiếu nhân lực.", "スタッフを増員する"],
+    ["増産", "ぞうさん", "Tăng sản lượng", "産 gợi sản xuất. Làm ra nhiều hàng hơn trước.", "需要に応じて増産する"],
+    ["増収", "ぞうしゅう", "Tăng doanh thu hoặc khoản thu", "収 gợi thu vào. Trong tài chính doanh nghiệp thường nói doanh thu tăng.", "増収を見込む"],
+  ]],
+  ["増額・減額", "Cùng 額 là khoản tiền. 増 đưa số tiền lên, 減 đưa xuống.", [
+    ["増額", "ぞうがく", "Tăng số tiền", "Tăng khoản ngân sách, trợ cấp hoặc mức chi đã định.", "予算を増額する"],
+    ["減額", "げんがく", "Giảm số tiền", "Hạ số tiền phải trả hoặc số tiền được cấp so với trước.", "請求額を減額する"],
+  ]],
+  ["激増・急増", "Cùng 増. 激 nhấn mức tăng dữ dội. 急 nhấn tốc độ tăng nhanh, đột ngột.", [
+    ["激増", "げきぞう", "Tăng vọt", "Thường dùng khi mức tăng rất lớn, gây ấn tượng mạnh.", "利用者が激増する"],
+    ["急増", "きゅうぞう", "Tăng nhanh, tăng đột ngột", "Nhấn số lượng đi lên nhanh trong một thời gian ngắn.", "短期間で注文が急増する"],
+  ]],
+  ["系統・血統", "系 gợi các nhánh trong cùng một hệ. 血 gợi huyết thống theo dòng sinh.", [
+    ["系統", "けいとう", "Hệ thống, dòng hoặc nhóm có liên hệ", "Dùng rộng cho một hệ, nhóm phân loại hoặc mạng lưới có quan hệ.", "送電系統"],
+    ["血統", "けっとう", "Huyết thống, dòng giống", "Nhìn dòng cha mẹ, tổ tiên của một người hoặc động vật.", "血統書"],
+  ]],
+  ["登山・登頂", "山 gợi cả hoạt động leo núi. 頂 gợi mốc đã tới đỉnh.", [
+    ["登山", "とざん", "Leo núi", "Chỉ hoạt động lên núi nói chung.", "週末に登山に行く"],
+    ["登頂", "とうちょう", "Lên đến đỉnh núi", "Nhấn kết quả là đã tới đỉnh, hoặc mục tiêu lên đến đỉnh.", "富士山の登頂に成功する"],
+  ]],
+  ["当初・当面・当座", "Cả ba chỉ thời gian. 当初 nhìn về lúc đầu, 当面 nhìn việc trước mắt, 当座 nhấn cách xoay xở tạm thời.", [
+    ["当初", "とうしょ", "Ban đầu", "Lúc vừa bắt đầu một kế hoạch hay sự việc.", "当初の予定"],
+    ["当面", "とうめん", "Trước mắt, trong thời gian gần", "Nhấn giai đoạn hiện tại cần ưu tiên hoặc phải đối mặt.", "当面の課題"],
+    ["当座", "とうざ", "Trước mắt, tạm thời", "Hay gặp khi nói đủ dùng tạm trong lúc chờ giải pháp lâu dài.", "当座の生活費"],
+  ]],
+  ["当人・当事者・当方", "Người được nhắc đến, bên có liên quan trực tiếp, hay phía mình trong trao đổi?", [
+    ["当人", "とうにん", "Chính người đang được nhắc tới", "Nhấn đích thân người đó, như ý định của chính họ.", "当人の意向を聞く"],
+    ["当事者", "とうじしゃ", "Đương sự, bên liên quan trực tiếp", "Chỉ bên trực tiếp liên quan đến vụ việc, giao dịch hoặc tranh chấp.", "当事者同士で話し合う"],
+    ["当方", "とうほう", "Phía mình, bên chúng tôi", "Cách nói trang trọng về phía người gửi trong thư từ hoặc trao đổi.", "当方から連絡する"],
+  ]],
+  ["急患・急性", "Cùng 急. 患 nói về bệnh nhân cần khám gấp. 性 nói diễn tiến bệnh cấp tính.", [
+    ["急患", "きゅうかん", "Bệnh nhân cần cấp cứu hoặc khám gấp", "Chỉ người được cơ sở y tế tiếp nhận khẩn cấp.", "急患を受け入れる"],
+    ["急性", "きゅうせい", "Cấp tính", "Miêu tả bệnh hay tình trạng phát khởi nhanh.", "急性の症状"],
+  ]],
+  ["急募・急務・至急", "Tuyển gấp, nhiệm vụ cấp bách, hay thực hiện ngay?", [
+    ["急募", "きゅうぼ", "Tuyển gấp", "募 gợi tuyển hoặc mời. Hay gặp trong thông báo cần người sớm.", "スタッフ急募"],
+    ["急務", "きゅうむ", "Nhiệm vụ cấp bách", "務 gợi việc phải làm. Nói điều cần ưu tiên giải quyết.", "対策の強化が急務だ"],
+    ["至急", "しきゅう", "Khẩn cấp, ngay", "Đặt trước hành động để yêu cầu làm ngay.", "至急ご連絡ください"],
+  ]],
+  ["集荷・入荷", "集荷 nhìn từ người đi thu gom hàng. 入荷 nhìn từ nơi nhận hàng vào kho hay cửa hàng.", [
+    ["集荷", "しゅうか", "Thu gom, nhận hàng để vận chuyển", "Đơn vị vận chuyển đến lấy các kiện hàng.", "宅配便の集荷を頼む"],
+    ["入荷", "にゅうか", "Hàng về, nhập kho", "入 gợi đi vào. Lô hàng đã về tới nơi bán hoặc kho.", "商品が入荷する"],
+  ]],
+  ["集計・集積・集約", "Cùng 集. 計 là gom số để tính. 積 là tích nhiều thứ. 約 là gom về ít đầu mối.", [
+    ["集計", "しゅうけい", "Tổng hợp số liệu, cộng kết quả", "Thu các con số rồi tính kết quả chung.", "アンケート結果を集計する"],
+    ["集積", "しゅうせき", "Tích tụ, tập trung dần", "Tích nhiều hàng hóa, dữ liệu hoặc ngành nghề vào cùng một nơi.", "データの集積"],
+    ["集約", "しゅうやく", "Gom lại, quy về một mối", "Tập trung nhiều ý kiến, chức năng hoặc nguồn lực về ít đầu mối hơn.", "意見を集約する"],
+  ]],
+  ["休日・定休・無休", "Ngày nghỉ nói chung, ngày nghỉ theo lịch cố định, hay kinh doanh cả những ngày thường nghỉ?", [
+    ["休日", "きゅうじつ", "Ngày nghỉ", "Dùng rộng cho ngày không làm việc hoặc không đi học.", "休日に散歩する"],
+    ["定休", "ていきゅう", "Ngày nghỉ định kỳ", "定 gợi đã ấn định, chẳng hạn tiệm đóng cửa mỗi thứ Tư.", "毎週水曜日は定休日です"],
+    ["無休", "むきゅう", "Không có ngày nghỉ", "無 gợi không có. Thường thấy trên biển báo cửa hàng mở quanh năm.", "年中無休"],
+  ]],
+  ["救急・救命", "救急 nhấn xử lý khẩn cấp. 救命 nhấn cứu sự sống.", [
+    ["救急", "きゅうきゅう", "Cấp cứu", "Dùng cho hệ thống và dịch vụ tiếp nhận khẩn cấp.", "救急車を呼ぶ"],
+    ["救命", "きゅうめい", "Cứu mạng", "命 là mạng sống. Nhấn mục đích giữ người gặp nạn sống sót.", "救命活動を行う"],
+  ]],
+  ["給食・給水・給油", "Cùng 給 là cấp. 食 là bữa ăn, 水 là nước, 油 là nhiên liệu.", [
+    ["給食", "きゅうしょく", "Bữa ăn được cung cấp", "Hay nói bữa ăn do trường học cung cấp.", "学校給食"],
+    ["給水", "きゅうすい", "Cấp nước", "Đưa nước tới nơi cần, chẳng hạn sau khi đường ống bị gián đoạn.", "給水を再開する"],
+    ["給油", "きゅうゆ", "Tiếp nhiên liệu", "Đổ nhiên liệu vào xe hoặc thiết bị.", "ガソリンスタンドで給油する"],
+  ]],
+  ["供給・支給", "供給 đưa thứ cần thiết vào nguồn cung. 支給 cấp tiền, vật tư hoặc quyền lợi tới người được nhận.", [
+    ["供給", "きょうきゅう", "Cung cấp, cung ứng", "Thường dùng ở quy mô nguồn cung như điện, nước hoặc hàng hóa.", "電力を供給する"],
+    ["支給", "しきゅう", "Cấp phát, chi trả", "Cơ quan hoặc công ty cấp cho cá nhân, chẳng hạn chi phí đi lại.", "交通費を支給する"],
+  ]],
+  ["編集・監修", "編集 tổ chức và chỉnh nội dung. 監修 giám sát chất lượng chuyên môn.", [
+    ["編集", "へんしゅう", "Biên tập", "Sắp xếp, cắt, bổ sung hoặc chỉnh bản thảo, video hay tài liệu.", "動画を編集する"],
+    ["監修", "かんしゅう", "Giám sát chuyên môn", "Tên một chuyên gia đứng phần kiểm tra, bảo đảm nội dung đúng chuyên môn.", "専門家が教材を監修する"],
+  ]],
+  ["重度・重病", "Cùng 重. 度 là mức độ. 病 là bản thân căn bệnh.", [
+    ["重度", "じゅうど", "Mức độ nặng", "Đánh giá tình trạng theo thang mức độ, như suy giảm thính lực nặng.", "重度の難聴"],
+    ["重病", "じゅうびょう", "Bệnh nặng", "Chỉ một người mắc bệnh nghiêm trọng.", "重病を患う"],
+  ]],
+  ["充足・拡充", "Cùng 充. 足 là đã đủ cho yêu cầu. 拡 là mở rộng cho đầy đủ hơn.", [
+    ["充足", "じゅうそく", "Đáp ứng đủ, cảm thấy đầy đủ", "Nhu cầu hoặc điều kiện đang được đáp ứng.", "需要を充足する"],
+    ["拡充", "かくじゅう", "Mở rộng và tăng cường", "Tăng quy mô hoặc nội dung của một hệ thống hay dịch vụ.", "支援制度を拡充する"],
+  ]],
+  ["上流・中流・下流", "Dùng dòng nước làm mốc. 上 gần nguồn, 中 ở giữa, 下 theo hướng nước ra xa nguồn.", [
+    ["上流", "じょうりゅう", "Thượng lưu", "Tính theo hướng nước, phần gần nguồn sông hơn.", "川の上流"],
+    ["中流", "ちゅうりゅう", "Trung lưu đoạn sông", "Phần giữa sông, nối thượng lưu với hạ lưu.", "川の中流域"],
+    ["下流", "かりゅう", "Hạ lưu", "Phần sông về phía cửa sông, theo hướng dòng chảy.", "川の下流へ流れる"],
+  ]],
+  ["流出・合流", "Cùng 流. 出 gợi thoát ra ngoài, 合 gợi nhập vào một dòng hoặc nhóm khác.", [
+    ["流出", "りゅうしゅつ", "Chảy ra, rò ra ngoài", "Nhấn thứ đã thoát khỏi nơi chứa, chẳng hạn dầu hoặc dữ liệu.", "個人情報が流出する"],
+    ["合流", "ごうりゅう", "Nhập dòng, nhập cùng nhóm", "Hai dòng nước nhập lại. Cũng dùng khi gặp và đi tiếp cùng một nhóm người.", "駅で友人と合流する"],
+  ]],
+  ["教科・教材", "科 là môn học. 材 là tài liệu hoặc vật dùng để học môn đó.", [
+    ["教科", "きょうか", "Môn học", "Một lĩnh vực được dạy trong chương trình, như toán hoặc tiếng Nhật.", "好きな教科を選ぶ"],
+    ["教材", "きょうざい", "Học liệu, tài liệu giảng dạy", "Sách, bài tập hoặc vật liệu dùng để dạy và học.", "授業の教材を作る"],
+  ]],
+  ["教卓・教壇", "卓 là cái bàn. 壇 là bục hoặc vị trí đứng dạy.", [
+    ["教卓", "きょうたく", "Bàn giáo viên", "Nơi đặt sách hay giấy tờ ở phía trước lớp.", "教卓に教材を置く"],
+    ["教壇", "きょうだん", "Bục giảng", "教壇に立つ còn có nghĩa đứng lớp, đảm nhiệm việc dạy.", "初めて教壇に立つ"],
+  ]],
+  ["強行・強要", "Cùng 強. 行 tự tiến hành dù gặp trở ngại. 要 ép người khác làm điều mình yêu cầu.", [
+    ["強行", "きょうこう", "Cứ tiến hành, tiến hành bất chấp", "Tiến hành việc đã định dù có phản đối hoặc điều kiện không thuận lợi.", "反対を押し切って計画を強行する"],
+    ["強要", "きょうよう", "Cưỡng ép, bắt buộc", "Ép một người làm việc họ không muốn làm.", "契約を強要する"],
+  ]],
+  ["共用・共有", "用 gợi cùng sử dụng. 有 gợi cùng sở hữu hoặc cho cùng truy cập nội dung.", [
+    ["共用", "きょうよう", "Dùng chung", "Dùng với một cơ sở hoặc đồ vật có nhiều người cùng sử dụng.", "共用のキッチン"],
+    ["共有", "きょうゆう", "Chia sẻ, cùng sở hữu", "Có thể là cùng sở hữu tài sản hoặc cho nhiều người cùng nhận thông tin.", "情報を共有する"],
+  ]],
+  ["共同・協働", "Cùng きょうどう. 共 nhấn làm chung. 協 nhấn phối hợp công việc giữa các bên.", [
+    ["共同", "きょうどう", "Chung, cùng thực hiện", "Dùng rộng cho việc nhiều bên cùng thực hiện hoặc cùng có, như nghiên cứu chung.", "大学との共同研究"],
+    ["協働", "きょうどう", "Hợp tác làm việc", "働 gợi làm việc. Nhấn các bên phối hợp thế mạnh hay vai trò để đạt mục tiêu chung.", "住民と行政が協働する"],
+  ]],
+  ["業界・業者・業務", "Cùng 業. 界 chỉ giới hoặc ngành. 者 chỉ người hay đơn vị. 務 chỉ công việc.", [
+    ["業界", "ぎょうかい", "Ngành, giới kinh doanh", "Tập hợp các đơn vị cùng lĩnh vực, như ngành kho vận.", "物流業界"],
+    ["業者", "ぎょうしゃ", "Đơn vị cung cấp, nhà kinh doanh", "Chỉ người hoặc doanh nghiệp làm dịch vụ, cung cấp sản phẩm.", "修理業者に依頼する"],
+    ["業務", "ぎょうむ", "Nghiệp vụ, công việc được giao", "Chỉ công việc thực tế phải xử lý trong tổ chức.", "業務を効率化する"],
+  ]],
+  ["休業・廃業・失業", "Tạm ngừng kinh doanh, chấm dứt hẳn hoạt động hay mất việc làm?", [
+    ["休業", "きゅうぎょう", "Tạm nghỉ hoạt động", "休 gợi nghỉ một thời gian. Có thể mở lại sau kỳ nghỉ.", "店舗を一時休業する"],
+    ["廃業", "はいぎょう", "Đóng cửa, chấm dứt kinh doanh", "廃 gợi bỏ hẳn. Chủ cơ sở thôi hoạt động kinh doanh.", "店主が廃業する"],
+    ["失業", "しつぎょう", "Thất nghiệp", "失 gợi mất. Người lao động mất việc làm.", "失業給付を申請する"],
+  ]],
+  ["勝因・勝機・勝算・勝率", "Cùng 勝. Hỏi vì sao đã thắng, có thời cơ, liệu có cửa thắng hay tỷ lệ thắng là bao nhiêu?", [
+    ["勝因", "しょういん", "Nguyên nhân giành chiến thắng", "因 gợi nguyên nhân. Nhìn lại sau trận để giải thích vì sao thắng.", "勝因を分析する"],
+    ["勝機", "しょうき", "Thời cơ giành chiến thắng", "機 gợi cơ hội xuất hiện vào một thời điểm.", "勝機を逃さない"],
+    ["勝算", "しょうさん", "Triển vọng thắng, có tính toán", "算 gợi cân nhắc trước khi thi đấu. Đánh giá liệu có thể thắng.", "勝算がある"],
+    ["勝率", "しょうりつ", "Tỷ lệ thắng", "率 gợi con số. Có thể tính số trận thắng chia tổng số trận.", "勝率を計算する"],
+  ]],
+  ["至上・史上", "Cùng しじょう. 至 nhấn tối cao. 史 đặt sự việc trong lịch sử.", [
+    ["至上", "しじょう", "Tối thượng, cao nhất", "Dùng với giá trị hay nhiệm vụ được đặt lên trên hết.", "至上命令"],
+    ["史上", "しじょう", "Trong lịch sử, từ trước tới nay", "史 gợi lịch sử. So kỷ lục với những gì đã được ghi lại.", "史上最高の記録"],
+  ]],
+  ["控訴・上告", "Cùng là các bước kháng cáo trong hệ thống xét xử Nhật. Kiểm tra bản án đang ở cấp nào.", [
+    ["控訴", "こうそ", "Kháng cáo bản án sơ thẩm", "Chuyển vụ việc lên cấp xét xử tiếp theo.", "一審判決に対して控訴する"],
+    ["上告", "じょうこく", "Kháng cáo lên cấp xét xử cuối", "Thường đưa phán quyết cấp thứ hai lên tòa ở cấp cuối, với căn cứ pháp lý nhất định.", "二審判決を不服として上告する"],
+  ]],
+  ["前述・上述", "Cùng 述 là đã nêu. 前 trỏ phần trước, 上 trỏ phần phía trên trong văn bản.", [
+    ["前述", "ぜんじゅつ", "Đã nêu trước đó", "Dùng cho điều đã trình bày trước trong văn bản hoặc mạch trình bày.", "前述の理由"],
+    ["上述", "じょうじゅつ", "Đã nêu ở trên", "Thường dùng để trỏ người đọc tới phần phía trên của văn bản.", "上述のとおり"],
+  ]],
+  ["傾聴・試聴", "Cùng 聴. 傾 gợi nghiêng tai lắng nghe. 試 gợi nghe thử trước khi quyết định.", [
+    ["傾聴", "けいちょう", "Lắng nghe chăm chú", "Tập trung nghe người đang nói và tiếp nhận điều họ muốn bày tỏ.", "相手の話を傾聴する"],
+    ["試聴", "しちょう", "Nghe thử", "Nghe mẫu một bản nhạc hoặc thiết bị trước khi chọn mua.", "新曲を試聴する"],
+  ]],
+  ["調整・調節・調達", "Cùng 調. 整 gợi sắp cho khớp. 節 gợi chỉnh mức độ. 達 gợi thu xếp nguồn để có đủ.", [
+    ["調整", "ちょうせい", "Điều chỉnh cho phù hợp", "Sắp xếp các lịch, ý kiến hoặc bộ phận để ăn khớp nhau.", "日程を調整する"],
+    ["調節", "ちょうせつ", "Điều chỉnh mức độ", "Chỉnh nhiệt độ, âm lượng hoặc lưu lượng theo nhu cầu.", "室温を調節する"],
+    ["調達", "ちょうたつ", "Thu xếp nguồn, huy động", "Tìm và có được thứ cần dùng như vốn, nguyên liệu hoặc thiết bị.", "資金を調達する"],
+  ]],
+  ["域内・区域・流域", "域 gợi vùng. Nhìn việc xảy ra trong vùng, địa bàn có ranh giới hay vùng nước đổ về sông.", [
+    ["域内", "いきない", "Trong khu vực", "Chú ý đối tượng nằm bên trong ranh giới vùng đã nói tới.", "域内の取引"],
+    ["区域", "くいき", "Khu vực được phân định", "区 gợi kẻ ranh giới. Dùng cho nơi được xác định bằng quy định hoặc bản đồ.", "立入禁止区域"],
+    ["流域", "りゅういき", "Lưu vực", "Đất mà nước chảy về một dòng sông và các phụ lưu của nó.", "河川の流域"],
+  ]],
+  ["適正・適当", "Cùng 適. 正 nhấn đúng mức hoặc chuẩn. 当 có thể là phù hợp hoặc qua loa tùy cách dùng.", [
+    ["適正", "てきせい", "Thích đáng, đúng mức", "Hợp tiêu chí hoặc được đưa về mức phù hợp, như giá và quy mô.", "適正な価格"],
+    ["適当", "てきとう", "Thích hợp; tùy tiện, qua loa", "適当な例 là ví dụ phù hợp. 適当に答える có thể là trả lời qua loa.", "適当な例を挙げる"],
+  ]],
+  ["確実・正確・的確", "Chắc sẽ thực hiện được, số liệu đúng, hay phản ứng đúng trọng tâm?", [
+    ["確実", "かくじつ", "Chắc chắn, đáng tin", "実 gợi sự thật và khả năng thực hiện chắc chắn.", "確実に届ける"],
+    ["正確", "せいかく", "Chính xác", "Giá trị đo hoặc thông tin trùng với thực tế, ít sai lệch.", "正確な時刻"],
+    ["的確", "てきかく", "Đúng trọng tâm, xác đáng", "的 gợi đích. Cách nhận định hay trả lời trúng điều cần nói.", "的確な指示"],
+  ]],
+  ["画像・画面・絵画", "像 là hình ảnh được biểu diễn. 面 là bề mặt hiển thị. 絵 là tranh.", [
+    ["画像", "がぞう", "Hình ảnh", "Nội dung hình như tệp ảnh hoặc hình được máy xử lý.", "画像を保存する"],
+    ["画面", "がめん", "Màn hình, khung hình", "Phần hiển thị của thiết bị hoặc bố cục đang nhìn thấy.", "画面を切り替える"],
+    ["絵画", "かいが", "Tranh, hội họa", "Tác phẩm vẽ hoặc loại hình nghệ thuật vẽ.", "絵画を鑑賞する"],
+  ]],
 
 ]

@@ -47,6 +47,43 @@ function waterMeasure(type, label, reference) {
 }
 
 const diagrams = {
+  'ticket-allocation': () => figure('ticket-allocation', 'Mười vé được phân thành sáu vé cho nhóm A và bốn vé cho nhóm B', svg('0 0 250 80', `
+    <g fill="#568a78" fill-opacity=".17" stroke="#568a78"><rect x="8" y="26" width="61" height="28" rx="5"/><rect x="144" y="5" width="98" height="28" rx="5"/><rect x="144" y="47" width="98" height="28" rx="5"/></g>
+    <path d="M69 40h41V19h34m-6-4 6 4-6 4m-28 17v21h34m-6-4 6 4-6 4" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <g text-anchor="middle" fill="currentColor" font-size="12"><text x="38" y="44">10 vé</text><text x="193" y="23">Nhóm A: 6 vé</text><text x="193" y="65">Nhóm B: 4 vé</text></g>
+  `)),
+  'connection-break': () => figure('connection-break', 'Một chỗ đứt giữa hai đầu làm tín hiệu không đi qua được', svg('0 0 250 70', `
+    <circle cx="22" cy="29" r="8" fill="#568a78"/><circle cx="228" cy="29" r="8" fill="#568a78"/>
+    <path d="M31 29h65m58 0h65" stroke="#568a78" stroke-width="3"/>
+    <path d="m112 21 26 16m0-16-26 16" stroke="#a24a40" stroke-width="3"/>
+    <text x="125" y="64" text-anchor="middle" fill="currentColor" font-size="13">Mất kết nối</text>
+  `)),
+  'center-of-gravity': () => figure('center-of-gravity', 'Thanh nằm ngang khi điểm tựa ở đúng dưới trọng tâm', svg('0 0 250 79', `
+    <path d="M45 34h160" stroke="#568a78" stroke-width="7" stroke-linecap="round"/>
+    <path d="M125 38l-27 25h54Z" fill="#aa8650" opacity=".66"/>
+    <circle cx="125" cy="34" r="6" fill="#a24a40"/>
+    <path d="M125 28V19" stroke="#a24a40" stroke-width="1.5"/>
+    <text x="125" y="14" text-anchor="middle" font-size="13" fill="currentColor">Trọng tâm</text>
+  `)),
+  'river-join': () => figure('river-join', 'Hai nhánh sông từ bên trái nhập lại thành một dòng', svg('0 0 250 80', `
+    <path d="M17 13c63 0 66 26 106 26m-106 27c63 0 66-27 106-27h112" fill="none" stroke="#659bbd" stroke-width="7" stroke-linecap="round"/>
+    <path d="M158 39h40m-8-6 8 6-8 6" fill="none" stroke="#365b71" stroke-width="2"/>
+    <circle cx="123" cy="39" r="5" fill="#365b71"/>
+    <text x="125" y="71" font-size="13" text-anchor="middle" fill="currentColor">Điểm nhập dòng</text>
+  `)),
+  'suitable-temperature': () => figure('suitable-temperature', 'Khoảng nhiệt độ thích hợp nằm giữa hai vùng quá lạnh và quá nóng', svg('0 0 250 75', `
+    <rect x="13" y="24" width="72" height="16" rx="5" fill="#659bbd" opacity=".48"/>
+    <rect x="87" y="22" width="76" height="20" rx="5" fill="#568a78"/>
+    <rect x="165" y="24" width="72" height="16" rx="5" fill="#c16b60" opacity=".55"/>
+    <g text-anchor="middle" fill="currentColor" font-size="12"><text x="49" y="61">Quá lạnh</text><text x="125" y="61">Vừa mức</text><text x="200" y="61">Quá nóng</text></g>
+  `)),
+  'miniature-map': () => figure('miniature-map', 'Các đường chính giữ nguyên hình khi thu từ khung lớn vào khung nhỏ', svg('0 0 250 77', `
+    <rect x="17" y="5" width="94" height="63" rx="5" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M7 45l26-24 21 12 23-18M35 22V8m19 25v18" transform="translate(21 7)" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <path d="M122 37h33m-7-6 7 6-7 6" fill="none" stroke="currentColor" stroke-width="2"/>
+    <rect x="168" y="18" width="62" height="43" rx="5" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M7 45l26-24 21 12 23-18M35 22V8m19 25v18" transform="translate(171 20) scale(.65)" fill="none" stroke="#aa8650" stroke-width="3"/>
+  `)),
   trapezoid: () => figure('trapezoid', 'Hình thang có đáy trên và đáy dưới song song', svg('0 0 250 83', `
     <path d="M83 21h84l34 45H49Z" fill="#568a78" fill-opacity=".16" stroke="#568a78" stroke-width="2"/>
     <path d="M83 21h84M49 66h152" stroke="#aa8650" stroke-width="4"/>
@@ -496,6 +533,8 @@ const diagrams = {
 }
 
 const semanticPictures = {
+  'worn-rock': '<path class="memory-viewfinder" d="M16 51l6-23 17-9 19 12v20Z"/><path class="memory-lead" d="M68 38h28m-6-5 6 5-6 5"/><path class="memory-hill" d="M111 52l10-15 9 15zm19 0 7-8 9 8zm-4-16 8-10 7 10Z"/>',
+  'fading-mark': '<g fill="#568a78"><circle cx="32" cy="35" r="13"/><circle cx="80" cy="35" r="13" opacity=".55"/><circle cx="128" cy="35" r="13" opacity=".23"/></g>',
   'thaw-food': '<path class="memory-viewfinder" d="M33 16h42v34H33z"/><path class="memory-lead" d="M86 33h31m-6-5 6 5-6 5"/><path class="memory-water" d="M130 24q12 14 12 22a12 12 0 1 1-24 0q0-8 12-22Z"/>',
   'unpack-file': '<rect class="memory-viewfinder" x="19" y="16" width="38" height="39" rx="4"/><path class="memory-alternative" d="M37 19v34"/><path class="memory-lead" d="M64 35h29m-6-5 6 5-6 5"/><path class="memory-hill" d="M100 10h43v12h-43zm0 21h43v12h-43zm0 21h43v12h-43z"/>',
   sprout: '<path class="memory-barrier" d="M18 52h124"/><path class="memory-lead" d="M82 53V21q-16-18-37-10 5 21 37 22 16-21 36-14-6 18-36 21"/>',
