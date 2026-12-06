@@ -7,13 +7,13 @@ import { vocabularyComparison } from './vocabulary-comparisons.js'
 import { renderVocabularyComparison } from './vocabulary-comparison-view.js'
 import { usage } from './journeys.js'
 import { detailSupplements } from './vocabulary-detail-content.js'
-import { attachVocabularyPractice, translationTasks, renderVocabularyPractice } from './vocabulary-detail-practice.js'
+import { attachVocabularyPractice, translationTasks, practiceTasks, renderVocabularyPractice } from './vocabulary-detail-practice.js'
 import { ui, domainsJa, dimensionsJa } from './ui-ja.js'
 
 const tabs = [
   ['meaning', '意味'], ['usage', '使い方'], ['examples', '例文'], ['related', '関連語彙'], ['practice', '練習'],
 ]
-const unavailable = '<p class="vocab-unavailable" lang="ja">学習内容を準備中です。</p>'
+const unavailable = '<p class="vocab-unavailable" lang="ja">未収録の学習内容です。</p>'
 const supplementLabel = ''
 const missing = ''
 const unique = (records, key) => [...new Map(records.map(record => [key(record), record])).values()]
@@ -77,8 +77,8 @@ function exampleSources(example) {
 }
 
 function sourceExamples(item, memory, wordUsage, supplement) {
-  const original = item.examples ?? []
-  const additions = unique([wordUsage?.example, memory?.example, supplement?.example, ...(supplement?.examples ?? [])].filter(example => example?.[0]), example => example[0])
+  const original = (item.examples ?? []).filter(example => example?.jp)
+  const additions = unique([wordUsage?.example, memory?.example, supplement?.example, ...(supplement?.examples ?? []), ...(memory?.examples ?? [])].filter(example => example?.[0]), example => example[0])
     .filter(([jp]) => !original.some(example => example.jp === jp)).map(([jp, vi]) => ({ jp, vi }))
   return { original, additions }
 }
@@ -90,20 +90,24 @@ function examplesPanel(item, { original, additions }) {
       ${example.senseLabel ? `<small lang="vi">${escape(example.senseLabel)}</small>` : ''}
       </li>`).join('')}</ol>
   </section>` : ''
-  return examples('', [...original, ...additions]) || unavailable
+  return (examples('', original) + (additions.length ? '<small lang="ja">補足例文</small>' + examples('', additions) : '')) || '<p class="vocab-unavailable" lang="ja">例文は未収録です。</p>'
 }
 
 function usagePanel(item, memory, wordUsage, supplement) {
   const rows = [
-    ...(supplement?.usage ?? []),
+    ...(wordUsage?.collocations ?? []).map(phrase => Array.isArray(phrase) ? phrase : [phrase, '']),
     ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2]]] : []),
-    ...(wordUsage?.collocations ?? []).map(phrase => [phrase, '']),
+    ...(item.collocations ?? []).map(phrase => Array.isArray(phrase) ? phrase : [typeof phrase === 'string' ? phrase : phrase?.jp, phrase?.vi ?? '']),
+    ...(supplement?.usage ?? []),
   ]
-  const entries = unique(rows.filter(([phrase, meaning]) => phrase && meaning), ([phrase]) => phrase).filter(([phrase, meaning]) =>
-    phrase && meaning && !/^(?:N|名詞|[〜～])\s*を/u.test(phrase))
+  const merged = new Map()
+  for (const [phrase, meaning] of rows) {
+    if (phrase && (!merged.has(phrase) || meaning)) merged.set(phrase, meaning || '')
+  }
+  const entries = [...merged]
   return `${entries.length ? `<table class="vocab-table" aria-label="使い方">
-      <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning)}</td></tr>`).join('')}</tbody></table>`
-      : unavailable}
+      <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning || 'Chưa có bản dịch')}</td></tr>`).join('')}</tbody></table>`
+      : '<p class="vocab-unavailable" lang="ja">用例・連語は未収録です。</p>'}
     ${item.note || supplement?.usageNote ? `<p class="vocab-usage-note" lang="vi">${escape(item.note || supplement.usageNote)}</p>` : ''}`
 }
 
@@ -195,7 +199,9 @@ export function attachVocabularyDetail(dialog, item, items, record) {
     if (!cache.has(key)) {
       const content = document.createElement('div')
       if (key === 'practice') {
-        const tasks = translationTasks(item, [...examples.original, ...examples.additions], supplement)
+        const exampleList = [...examples.original, ...examples.additions]
+        const hasTranslation = exampleList.some(row => row.jp && row.vi) || supplement?.usage?.some(([jp, vi]) => jp && vi && !/[〜～]/u.test(jp))
+        const tasks = hasTranslation ? translationTasks(item, exampleList, supplement) : practiceTasks(item, items, comparison, exampleList)
         content.innerHTML = tasks.length ? renderVocabularyPractice(tasks) : unavailable
         if (tasks.length) attachVocabularyPractice(content.querySelector('form'), tasks, record)
       } else content.innerHTML = sections[key]()
