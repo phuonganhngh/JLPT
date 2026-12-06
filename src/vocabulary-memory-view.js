@@ -47,6 +47,56 @@ function waterMeasure(type, label, reference) {
 }
 
 const diagrams = {
+  'fits-in-bag': () => figure('fits-in-bag', 'Cuốn sách nằm trong túi và khóa túi đóng lại được', svg('0 0 250 75', `
+    <path d="M51 24h148l-10 43H61Z" fill="#568a78" fill-opacity=".2" stroke="#568a78" stroke-width="2"/>
+    <rect x="101" y="32" width="48" height="28" rx="3" fill="#aa8650" fill-opacity=".45" stroke="#aa8650"/>
+    <path d="M52 24h144m-22 0v10h10V24" fill="none" stroke="#568a78" stroke-width="3"/>
+    <text x="126" y="15" fill="currentColor" font-size="13" text-anchor="middle">Nằm gọn, khóa được túi</text>
+  `)),
+  'tangled-threads': () => figure('tangled-threads', 'Hai sợi chỉ quấn thành nút rối ở giữa', svg('0 0 250 73', `
+    <path d="M13 55c32 0 100-48 119-39 31 14-33 62-42 31-7-27 98-27 146 0" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M13 21c58 0 68 55 111 37 24-10 27-44 2-44-21 0-23 37 17 34 40-3 58-28 93-28" fill="none" stroke="#aa8650" stroke-width="3"/>
+  `)),
+  'strength-depleted': () => figure('strength-depleted', 'Thanh sức lực trước đó đầy, sau đó trở về vạch không', svg('0 0 250 78', `
+    <g fill="none" stroke="#568a78" stroke-width="2"><rect x="23" y="20" width="78" height="28" rx="4"/><rect x="149" y="20" width="78" height="28" rx="4"/></g>
+    <rect x="27" y="24" width="70" height="20" rx="2" fill="#568a78"/>
+    <path d="M109 34h31m-8-5 8 5-8 5" fill="none" stroke="currentColor" stroke-width="2"/>
+    <text x="62" y="70" fill="currentColor" font-size="12" text-anchor="middle">Còn sức</text><text x="188" y="70" fill="currentColor" font-size="12" text-anchor="middle">Sức cạn</text>
+  `)),
+  'knot-loosens': () => figure('knot-loosens', 'Dây chuyển từ có nút thắt sang hai đầu tách khỏi nhau', svg('0 0 250 72', `
+    <path d="M14 37h26q26-30 40-7T55 45q-16-9 23-10h23" fill="none" stroke="#568a78" stroke-width="3"/>
+    <path d="M110 36h30m-8-5 8 5-8 5" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M151 46q16-19 28-13m9-1q21 14 47-9" fill="none" stroke="#568a78" stroke-width="3"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="56" y="66">Còn nút</text><text x="194" y="66">Tuột nút</text></g>
+  `)),
+  'show-through-paper': () => figure('show-through-paper', 'Một phần hình được nhìn thấy mờ qua tờ giấy mỏng', svg('0 0 250 78', `
+    <circle cx="108" cy="38" r="22" fill="#568a78"/>
+    <rect x="108" y="9" width="81" height="58" rx="4" fill="#f1e4cc" fill-opacity=".78" stroke="#aa8650" stroke-width="2"/>
+    <path d="M128 39h64" fill="none" stroke="currentColor" opacity=".45"/>
+    <text x="197" y="42" fill="currentColor" font-size="12">Giấy</text>
+  `)),
+  'water-beads': () => figure('water-beads', 'Giọt nổi trên bề mặt và lăn theo chiều dốc', svg('0 0 250 75', `
+    <path d="M12 34l225 29" stroke="#aa8650" stroke-width="5"/>
+    <path d="M53 16q12 11 12 16a12 8 0 1 1-24 0q0-5 12-16Zm97 14q12 11 12 16a12 8 0 1 1-24 0q0-5 12-16Z" fill="#659bbd" stroke="#365b71"/>
+    <path d="M73 27l55 7m-8-6 8 6-9 3" fill="none" stroke="#365b71" stroke-width="2"/>
+  `)),
+  'time-slot': () => figure('time-slot', 'Một khối ba mươi phút được tách khỏi lịch để dành cho tư vấn', svg('0 0 250 80', `
+    <rect x="19" y="13" width="212" height="26" rx="4" fill="#568a78" fill-opacity=".17" stroke="#568a78"/>
+    <path d="M62 13v26m43-26v26m43-26v26m43-26v26" stroke="#568a78" opacity=".55"/>
+    <rect x="106" y="14" width="41" height="24" fill="#aa8650" fill-opacity=".55"/>
+    <path d="M127 40v16m-5-5 5 5 5-5" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <text x="127" y="73" fill="currentColor" font-size="13" text-anchor="middle">Dành 30 phút để tư vấn</text>
+  `)),
+  'idea-flash': () => figure('idea-flash', 'Một ý mới bất chợt xuất hiện như một chớp sáng', svg('0 0 250 75', `
+    <path d="M15 40h85m-62-8h50m-68 16h68" fill="none" stroke="#568a78" opacity=".4" stroke-width="2"/>
+    <path d="M124 7l-19 32h17l-10 27 36-40h-21l13-19Z" fill="#aa8650" opacity=".8"/>
+    <text x="157" y="40" fill="currentColor" font-size="13">Ý nghĩ lóe lên</text>
+  `)),
+  'faint-sound': () => figure('faint-sound', 'Những vạch nhỏ là tiếng tích tắc cần tập trung để nghe', svg('0 0 250 78', `
+    <path d="M14 36h33l4-6 4 12 4-6h43l4-6 4 12 4-6h43l4-6 4 12 4-6h67" fill="none" stroke="#568a78" stroke-width="2"/>
+    <g fill="none" stroke="#aa8650" opacity=".65"><circle cx="55" cy="36" r="13"/><circle cx="110" cy="36" r="13"/><circle cx="165" cy="36" r="13"/></g>
+    <text x="125" y="68" fill="currentColor" font-size="13" text-anchor="middle">Tích · tắc · tích</text>
+  `)),
   'intonation-contour': () => figure('intonation-contour', 'Đường cao độ của giọng lúc lên, lúc xuống', svg('0 0 250 75', `
     <path d="M13 57H237" stroke="currentColor" opacity=".34"/>
     <path d="M20 43q29 1 48-16t35 6q17 19 36 6t35-17q16-1 34 14l22 11" fill="none" stroke="#568a78" stroke-width="3"/>

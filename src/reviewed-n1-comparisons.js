@@ -2287,5 +2287,135 @@ export const reviewedN1Comparisons = [
     ["試験に受かる", "しけんにうかる", "Thi đỗ", "Dùng に với kỳ thi đã đỗ.", "入学試験に受かる"],
     ["落第", "らくだい", "Thi trượt, bị lưu ban", "落 gợi rớt khỏi mức cần đạt, cũng dùng khi học sinh phải học lại lớp.", "試験で落第する"],
   ]],
+  ["方針が定まる・方針を定める", "Cùng 定. Với が, hướng đi đã rõ. Với を, có người chốt hướng đi.", [
+    ["方針が定まる", "ほうしんがさだまる", "Đường hướng được xác định", "Tập trung vào trạng thái. Sau thảo luận, phương hướng đã rõ.", "話し合いの末、方針が定まった"],
+    ["方針を定める", "ほうしんをさだめる", "Xác định đường hướng", "Tập trung vào người hoặc tổ chức chủ động đề ra hướng đi.", "会社が今後の方針を定める"],
+  ]],
+  ["足を痛める・野菜を炒める", "Cùng いためる. 痛 là đau, 炒 gợi nấu trên lửa.", [
+    ["足を痛める", "あしをいためる", "Bị thương ở chân, làm chân bị đau", "Dùng cho chấn thương ở chân, chẳng hạn trong lúc chạy.", "走って足を痛めた"],
+    ["野菜を炒める", "やさいをいためる", "Xào rau", "炒 gợi đảo rau trong chảo nóng.", "フライパンで野菜を炒める"],
+  ]],
+  ["我が身を省みる・歴史を顧みる", "Cùng かえりみる. 省 tập trung tự xét mình. 顧 là nhìn lại điều đã qua.", [
+    ["我が身を省みる", "わがみをかえりみる", "Tự nhìn lại bản thân", "Xem lại lời nói hay việc mình làm để nhận ra điều cần sửa.", "失敗を機に我が身を省みる"],
+    ["歴史を顧みる", "れきしをかえりみる", "Nhìn lại lịch sử", "Quay lại chuyện đã qua để hiểu bối cảnh hoặc rút bài học.", "歴史を顧みて教訓を得る"],
+  ]],
+  ["声が嗄れる・川が涸れる", "Cùng かれる. 嗄 là giọng khàn, 涸 gợi nước cạn.", [
+    ["声が嗄れる", "こえがかれる", "Khàn giọng", "Sau khi nói nhiều hoặc bị cảm, giọng trở nên khàn.", "応援しすぎて声が嗄れた"],
+    ["川が涸れる", "かわがかれる", "Sông cạn nước", "涸 có bộ nước. Lòng sông mất nước sau một thời gian khô hạn.", "雨が降らず川が涸れた"],
+  ]],
+  ["窮地に陥る・窮地に陥れる", "陥る là chính chủ thể lâm vào cảnh khó. 陥れる là đẩy người khác vào cảnh đó.", [
+    ["窮地に陥る", "きゅうちにおちいる", "Lâm vào cảnh khó khăn", "Chủ thể gặp khó và rơi vào tình thế khó thoát.", "資金不足で会社が窮地に陥る"],
+    ["窮地に陥れる", "きゅうちにおちいれる", "Đẩy ai vào cảnh khó khăn", "Đối tượng bị đẩy vào cảnh khó đứng trước を.", "その判断が会社を窮地に陥れた"],
+  ]],
+  ["市長に宛てる・賞金をマンション購入に充てる", "Cùng あてる. 宛 chỉ người nhận. 充 chỉ lấy nguồn lực dành cho mục đích.", [
+    ["市長に宛てる", "しちょうにあてる", "Đề gửi thị trưởng", "宛 gợi ghi người nhận trên thư.", "市長に宛てた手紙"],
+    ["賞金をマンション購入に充てる", "しょうきんをマンションこうにゅうにあてる", "Dùng tiền thưởng để mua căn hộ", "充 gợi lấy tiền đang có cho một khoản chi xác định.", "賞金をマンション購入に充てた"],
+  ]],
+  ["二つに裂ける・二つに裂く", "裂ける nói vật tự rách. 裂く nói ai hoặc cái gì làm vật rách.", [
+    ["二つに裂ける", "ふたつにさける", "Rách làm hai", "Nêu vật bị rách bằng が.", "紙が二つに裂ける"],
+    ["二つに裂く", "ふたつにさく", "Xé làm hai", "Nêu thứ bị xé bằng を.", "紙を二つに裂く"],
+  ]],
+  ["時間を稼ぐ・時間を割く", "稼ぐ kiếm thêm thời gian. 割く dành một phần thời gian đang có.", [
+    ["時間を稼ぐ", "じかんをかせぐ", "Câu giờ, tranh thủ thêm thời gian", "Thêm thời gian trước khi phải quyết định hay làm việc chính.", "質問をして時間を稼ぐ"],
+    ["時間を割く", "じかんをさく", "Dành thời gian", "Trích một phần thời gian của mình để làm việc cần thiết.", "相談に時間を割く"],
+  ]],
+  ["かばんに収まる・国が治まる・税金を納める・学問を修める", "Cùng họ âm おさ-. Nhìn vật vừa chỗ chứa, đất nước yên ổn, khoản phải nộp hay kiến thức đã học.", [
+    ["かばんに収まる", "かばんにおさまる", "Nằm vừa trong túi", "収 gợi vào đúng chỗ chứa. Vật nằm trong túi mà túi vẫn đóng được.", "荷物がかばんに収まる"],
+    ["国が治まる", "くにがおさまる", "Đất nước yên ổn", "治 gợi trị yên. Cụm diễn tả tình hình trong nước đã ổn định.", "争いが終わり、国が治まった"],
+    ["税金を納める", "ぜいきんをおさめる", "Nộp thuế", "納 gợi giao thứ phải nộp cho bên thu nhận.", "期限までに税金を納める"],
+    ["学問を修める", "がくもんをおさめる", "Trau dồi, học đến mức nắm được một ngành", "修 gợi tu học. Cụm nhìn vào quá trình học và rèn kiến thức.", "大学で学問を修める"],
+  ]],
+  ["真っ赤に染まる・髪を染める・インクが染みる", "Cùng chữ 染. そまる nói vật đổi màu, そめる nói làm vật đổi màu, しみる nói chất lỏng thấm vào.", [
+    ["真っ赤に染まる", "まっかにそまる", "Chuyển sang đỏ rực", "色＋に＋染まる cho biết màu hiện ra trên vật hoặc cảnh.", "空が真っ赤に染まる"],
+    ["髪を染める", "かみをそめる", "Nhuộm tóc", "Với を, ai đó chủ động nhuộm vật để nó đổi màu.", "髪を茶色に染める"],
+    ["インクが染みる", "インクがしみる", "Mực thấm vào", "Chú ý mực ngấm vào vật liệu chứ không chỉ đổi màu bên ngoài.", "インクが紙に染みる"],
+  ]],
+  ["学問を究める・技を極める", "Cùng きわめる. 究 gợi nghiên cứu tới tận cùng. 極 gợi đạt trình độ rất cao.", [
+    ["学問を究める", "がくもんをきわめる", "Nghiên cứu sâu tới tận cùng", "究 là đào sâu để hiểu bản chất của một lĩnh vực.", "生涯をかけて学問を究める"],
+    ["技を極める", "わざをきわめる", "Luyện đến mức tinh thông", "極 gợi đỉnh cao. Luyện một kỹ năng tới trình độ thuần thục.", "長年の修業で技を極める"],
+  ]],
+  ["失敗に懲りる・悪人を懲らしめる", "Cùng 懲. に懲りる là tự rút bài học từ trải nghiệm xấu. を懲らしめる là khiến ai khác chừa.", [
+    ["失敗に懲りる", "しっぱいにこりる", "Chừa vì đã thất bại", "Trải nghiệm không tốt khiến mình không muốn lặp lại cách làm cũ.", "前回の失敗に懲りた"],
+    ["悪人を懲らしめる", "あくにんをこらしめる", "Trừng trị kẻ xấu để họ chừa", "Có người tác động lên đối tượng đứng trước を.", "物語の主人公が悪人を懲らしめる"],
+  ]],
+  ["人が老いる・顔が老ける", "老いる nhìn quá trình tuổi tác tăng lên. 老ける nhấn vẻ ngoài trông già đi.", [
+    ["人が老いる", "ひとがおいる", "Con người già đi", "Dùng khi nói quá trình lão hóa và tuổi tác.", "人は誰でも老いる"],
+    ["顔が老ける", "かおがふける", "Gương mặt trông già đi", "Dùng khi nhìn biểu hiện tuổi tác trên gương mặt.", "以前より顔が老けて見える"],
+  ]],
+  ["花が萎びる・花が萎れる", "Cùng chữ 萎. しなびる gợi khô quắt dần. しおれる gợi mất độ căng và rũ xuống.", [
+    ["花が萎びる", "はながしなびる", "Hoa khô quắt", "Dùng khi mất nước nên teo, khô lại. Cũng thường dùng cho rau quả.", "花が乾いてしなびる"],
+    ["花が萎れる", "はながしおれる", "Hoa héo rũ", "Hình dung cánh hoặc cành rũ xuống vì mất nước.", "水不足で花がしおれる"],
+  ]],
+  ["春が訪れる・大学を訪れる", "Cùng おとずれる. が đi với mùa hoặc thời điểm đến. を đi với nơi một người ghé thăm.", [
+    ["春が訪れる", "はるがおとずれる", "Mùa xuân đến", "Mùa xuân tự đến trong mạch thời gian, nên dùng はるが.", "この町にも春が訪れた"],
+    ["大学を訪れる", "だいがくをおとずれる", "Đến thăm trường đại học", "Một người ghé địa điểm, nên nơi được thăm đi với を.", "卒業後に母校の大学を訪れる"],
+  ]],
+  ["先例に鑑みる・前例を踏まえる・先例に倣う", "Cùng lấy việc đã xảy ra làm điểm tựa. Xem xét để cân nhắc, dùng làm cơ sở, hay làm theo cách từng làm?", [
+    ["先例に鑑みる", "せんれいにかんがみる", "Xét theo tiền lệ", "Cách nói trang trọng. Nhìn tiền lệ để cân nhắc việc hiện tại.", "先例に鑑みて対応を決める"],
+    ["前例を踏まえる", "ぜんれいをふまえる", "Dựa trên tiền lệ", "踏まえる gợi dùng điều đã biết làm nền cho quyết định mới.", "前例を踏まえて手続きを見直す"],
+    ["先例に倣う", "せんれいにならう", "Làm theo tiền lệ", "倣う gợi bắt chước cách đã có.", "先例に倣って式を進める"],
+  ]],
+  ["耳を傾ける・耳を澄ます", "Cả hai đều chú ý nghe. 傾ける thiên về nghe để hiểu người nói. 澄ます thiên về tập trung bắt âm nhỏ.", [
+    ["耳を傾ける", "みみをかたむける", "Lắng nghe, để tâm nghe", "Thường hướng sự chú ý tới lời người khác hoặc ý kiến của một nhóm.", "住民の声に耳を傾ける"],
+    ["耳を澄ます", "みみをすます", "Dỏng tai nghe kỹ", "Chú ý để bắt được tiếng nhỏ hoặc xa mà bình thường khó nghe.", "耳を澄ますと虫の声が聞こえる"],
+  ]],
+  ["目を背ける・親の教えに背く", "Cùng 背. 目を背ける quay ánh nhìn đi; 教えに背く hành động trái lời dạy.", [
+    ["目を背ける", "めをそむける", "Quay mắt đi, ngoảnh mặt", "Quay ánh mắt sang chỗ khác, cũng dùng khi né nhìn nhận thực tế.", "現実から目を背ける"],
+    ["親の教えに背く", "おやのおしえにそむく", "Làm trái lời dạy của cha mẹ", "に đánh dấu lời dạy hay quy tắc mà hành động đi ngược lại.", "親の教えに背く行い"],
+  ]],
+  ["花を供える・力が備わる", "Cùng họ âm そな-. 供 là đặt hoa lên để dâng. 備 là năng lực hiện diện sẵn hoặc đã được hình thành.", [
+    ["花を供える", "はなをそなえる", "Dâng hoa, đặt hoa tưởng niệm", "を đi với thứ được dâng, thường trước mộ hoặc bàn thờ.", "墓に花を供える"],
+    ["力が備わる", "ちからがそなわる", "Có sẵn hoặc dần có năng lực", "が đi với năng lực đang có hoặc được hình thành ở một người.", "経験を積んで判断する力が備わる"],
+  ]],
+  ["渋滞を避ける・車を避ける", "Cùng 避ける. さける hay dùng khi tránh một tình huống. よける hay dùng khi né một vật cản cụ thể.", [
+    ["渋滞を避ける", "じゅうたいをさける", "Tránh ùn tắc", "Đổi giờ hoặc chọn đường khác để khỏi rơi vào tình trạng kẹt xe.", "混む時間を外して渋滞を避ける"],
+    ["車を避ける", "くるまをよける", "Né xe", "Di chuyển sang bên để tránh chiếc xe đang ở ngay đó.", "近づいてきた車をよける"],
+  ]],
+  ["頭が禿げる・切手が剥げる", "Cùng はげる. 禿 là tóc rụng để lộ da đầu. 剥 là lớp bề mặt bong ra.", [
+    ["頭が禿げる", "あたまがはげる", "Đầu hói", "Dùng khi tóc rụng khiến một phần đầu bị hói.", "年を取って頭がはげる"],
+    ["切手が剥げる", "きってがはげる", "Tem bong ra", "Lớp dán tự bong. Trong câu thường ngày cũng hay nói 切手がはがれる.", "湿気で切手がはげる"],
+  ]],
+  ["責任を負う・責任を担う", "負う nhấn trách nhiệm đặt lên vai. 担う nhấn gánh vác vai trò hoặc nhiệm vụ.", [
+    ["責任を負う", "せきにんをおう", "Chịu trách nhiệm", "Thường nói ai có nghĩa vụ giải trình hay chịu hậu quả của một việc.", "判断に責任を負う"],
+    ["責任を担う", "せきにんをになう", "Đảm nhận, gánh vác trách nhiệm", "Thường nói vai trò quan trọng được giao hoặc được chia giữa các bên.", "運営の責任を担う"],
+  ]],
+  ["不安を和らげる・空気が和らぐ", "Cùng 和. を xác định điều ai đó làm dịu; が xác định thứ tự trở nên dịu hơn.", [
+    ["不安を和らげる", "ふあんをやわらげる", "Làm dịu nỗi lo", "Nêu biện pháp hay người làm giảm lo lắng, chẳng hạn giải thích trước.", "丁寧な説明で不安を和らげる"],
+    ["空気が和らぐ", "くうきがやわらぐ", "Bầu không khí dịu lại", "Tập trung vào sự chuyển biến của tình hình trong phòng.", "冗談で場の空気が和らぐ"],
+  ]],
+  ["死者を弔う・死者を葬る", "Cả hai dùng trong bối cảnh tang lễ. 弔 nhìn việc tưởng niệm. 葬 nhìn việc an táng.", [
+    ["死者を弔う", "ししゃをとむらう", "Tưởng niệm người đã mất", "Dùng cho việc cầu nguyện, bày tỏ tiếc thương hoặc cử hành nghi lễ.", "亡くなった人を静かに弔う"],
+    ["死者を葬る", "ししゃをほうむる", "An táng người đã mất", "Nhấn đưa người đã mất đến nơi an nghỉ theo nghi thức.", "故郷に死者を葬る"],
+  ]],
+  ["家計を賄う・家計を支える・家族を養う", "賄う chú ý khoản chi được trang trải. 支える chú ý nguồn lực giữ gia đình ổn định. 養う chú ý người được nuôi.", [
+    ["家計を賄う", "かけいをまかなう", "Trang trải chi tiêu gia đình", "Dùng tiền hoặc nguồn lực để đủ cho các khoản chi.", "少ない収入で家計を賄う"],
+    ["家計を支える", "かけいをささえる", "Gánh vác kinh tế gia đình", "Tiền công, trợ cấp hay việc làm góp phần giữ gia đình ổn định.", "共働きで家計を支える"],
+    ["家族を養う", "かぞくをやしなう", "Nuôi gia đình", "Nhìn trực tiếp người được chăm lo về sinh kế.", "働いて家族を養う"],
+  ]],
+  ["技を授ける・命を授かる", "Cùng 授. 授ける nhìn từ người trao. 授かる nhìn từ người nhận.", [
+    ["技を授ける", "わざをさずける", "Truyền kỹ năng, truyền nghề", "Người thạo truyền cách làm cho người học.", "師匠が弟子に技を授ける"],
+    ["命を授かる", "いのちをさずかる", "Đón nhận sự sống", "授かる là được nhận. 新しい命を授かる có thể là cách nói về việc có con.", "新しい命を授かった"],
+  ]],
+  ["秘密が漏れる・秘密を暴く・秘密を明かす", "Bí mật tự lọt ra, bị người khác phanh phui, hay được người biết chủ động nói ra?", [
+    ["秘密が漏れる", "ひみつがもれる", "Bí mật bị lộ", "が đặt bí mật ở vị trí chủ thể. Câu nhấn thông tin đã thoát ra ngoài.", "会議の内容が外部に漏れた"],
+    ["秘密を暴く", "ひみつをあばく", "Phanh phui bí mật", "Tìm và đưa điều bị che giấu ra ánh sáng, thường khi người giữ muốn giấu.", "記者が秘密を暴いた"],
+    ["秘密を明かす", "ひみつをあかす", "Tiết lộ bí mật", "Người đang biết bí mật chủ động cho ai khác biết.", "友人に秘密を明かした"],
+  ]],
+  ["影響を受ける・影響を及ぼす", "Cùng 影響. 受ける nhìn phía chịu ảnh hưởng. 及ぼす nhìn phía gây ảnh hưởng.", [
+    ["影響を受ける", "えいきょうをうける", "Chịu ảnh hưởng", "Thường nêu nguồn tác động bằng の影響.", "工事の影響を受ける"],
+    ["影響を及ぼす", "えいきょうをおよぼす", "Gây ảnh hưởng", "Nêu đối tượng chịu tác động bằng に.", "工事が周辺の交通に影響を及ぼす"],
+  ]],
+  ["力が尽きる・全力を尽くす", "Cùng 尽. が cho thấy sức đã cạn. を cho thấy ai đó đem hết sức ra làm.", [
+    ["力が尽きる", "ちからがつきる", "Kiệt sức, sức đã cạn", "Câu chỉ kết quả sức không còn, thường sau một nỗ lực hoặc thời gian dài.", "歩き続けて力が尽きた"],
+    ["全力を尽くす", "ぜんりょくをつくす", "Dốc hết sức", "Tự đem hết sức ra để hoàn thành một mục tiêu.", "目標に向かって全力を尽くす"],
+  ]],
+  ["決断が覆る・定説を覆す", "Cùng 覆. が đi với điều bị lật lại. を đi với điều ai đó hoặc bằng chứng mới lật lại.", [
+    ["決断が覆る", "けつだんがくつがえる", "Quyết định bị đảo ngược", "Tập trung vào kết quả một quyết định trước đây bị thay đổi.", "再審議で決断が覆った"],
+    ["定説を覆す", "ていせつをくつがえす", "Lật lại quan điểm đã được chấp nhận", "Tập trung vào phát hiện hoặc lập luận làm cho quan điểm cũ không còn đứng vững.", "新しい発見が定説を覆した"],
+  ]],
+  ["問題を捌く・罪を裁く", "Cùng さばく. 捌 là xử lý cho trôi công việc. 裁 là xét xử theo pháp luật.", [
+    ["問題を捌く", "もんだいをさばく", "Xử lý vấn đề", "Trong cách dùng 捌く, thường nhấn xử lý gọn khi có nhiều việc phải giải quyết.", "大量の案件を手際よく捌く"],
+    ["罪を裁く", "つみをさばく", "Xét xử tội phạm", "裁 gợi tòa án phán xét hành vi và trách nhiệm.", "法に基づいて罪を裁く"],
+  ]],
 
 ]
