@@ -3073,5 +3073,155 @@ export const reviewedN1Comparisons = [
     ["リーダー", "リーダー", "Trưởng nhóm, người dẫn dắt", "Chỉ người đứng ra hướng dẫn và điều phối nhóm.", "チームのリーダー"],
     ["レーダー", "レーダー", "Ra-đa", "Dùng khi phát hiện vị trí bằng sóng, chẳng hạn mưa hay máy bay.", "気象レーダー"],
   ]],
+  ["スタンプ・スランプ", "Ta đóng スタンプ lên giấy. Người đang スランプ làm việc kém phong độ.", [
+    ["スタンプ", "スタンプ", "Con dấu, dấu đóng", "Đóng dấu để ghi nhận hoặc làm hình trên giấy.", "台紙にスタンプを押す"],
+    ["スランプ", "スランプ", "Giai đoạn sa sút phong độ", "Dùng khi tay nghề hay kết quả kém hẳn ngày thường trong một thời gian.", "スランプから抜け出す"],
+  ]],
+  ["メリット・デメリット", "Lợi ích được cộng, bất lợi phải tính đến trước khi quyết định.", [
+    ["メリット", "メリット", "Ưu điểm, lợi ích", "Điều giúp phương án có lợi hoặc đáng lựa chọn.", "導入するメリットがある"],
+    ["デメリット", "デメリット", "Nhược điểm, bất lợi", "Điều làm phương án kém thuận lợi, như chi phí hay công sức tăng.", "費用が高いのがデメリットだ"],
+  ]],
+  ["アンケート・アンコール", "アンケー hỏi ý kiến. アンコー yêu cầu nghệ sĩ biểu diễn thêm.", [
+    ["アンケート", "アンケート", "Bảng hỏi, cuộc khảo sát", "Dùng cho bảng câu hỏi thu ý kiến của người tham gia.", "アンケートに答える"],
+    ["アンコール", "アンコール", "Yêu cầu diễn thêm; tiết mục diễn thêm", "Khán giả gọi để nghệ sĩ biểu diễn thêm sau phần chính.", "観客がアンコールを求める"],
+  ]],
+  ["フィクション・ノンフィクション・ドキュメンタリー", "Tác phẩm hư cấu, tác phẩm dựng trên sự thật, hay tác phẩm tài liệu ghi lại sự thật?", [
+    ["フィクション", "フィクション", "Hư cấu", "Câu chuyện và chi tiết có thể do tác giả sáng tạo.", "この作品はフィクションです"],
+    ["ノンフィクション", "ノンフィクション", "Tác phẩm phi hư cấu", "Dựa trên người thật, sự việc thật hoặc tư liệu có thể kiểm.", "ノンフィクションを読む"],
+    ["ドキュメンタリー", "ドキュメンタリー", "Phim, chương trình tài liệu", "Thường dùng cho tác phẩm ghi lại con người, sự việc hoặc bối cảnh thực tế.", "自然を題材にしたドキュメンタリー"],
+  ]],
+  ["顔付き・体付き・目付き", "Cùng 付き. Nhìn vẻ mặt, dáng người hay ánh nhìn?", [
+    ["顔付き", "かおつき", "Vẻ mặt", "Diện mạo hoặc biểu hiện thấy trên toàn khuôn mặt.", "真剣な顔付き"],
+    ["体付き", "からだつき", "Vóc dáng", "Đường nét và tầm vóc của cơ thể.", "がっしりした体付き"],
+    ["目付き", "めつき", "Ánh mắt", "Cách đôi mắt nhìn, có thể tạo ấn tượng sắc hoặc hiền.", "鋭い目付き"],
+  ]],
+  ["仕上げ・仕上がり", "Công đoạn cuối được làm, hay kết quả nhìn thấy sau khi hoàn thành?", [
+    ["仕上げ", "しあげ", "Khâu hoàn thiện, công đoạn cuối", "Thực hiện bước cuối để vật hoặc việc đạt trạng thái hoàn chỉnh.", "仕上げに色を塗る"],
+    ["仕上がり", "しあがり", "Kết quả hoàn thiện", "Đánh giá sản phẩm trông hoặc hoạt động ra sao khi đã làm xong.", "仕上がりを確認する"],
+  ]],
+  ["身なり・身の上・身の回り", "身なり nói vẻ ngoài. 身の上 nói hoàn cảnh đời mình. 身の回り nói đồ vật hoặc việc quanh mình.", [
+    ["身なり", "みなり", "Trang phục, vẻ ăn mặc", "Nhìn cách ăn mặc và chải chuốt.", "身なりを整える"],
+    ["身の上", "みのうえ", "Hoàn cảnh đời người", "Nói chuyện đã qua hay hoàn cảnh cá nhân.", "身の上を語る"],
+    ["身の回り", "みのまわり", "Xung quanh mình, sinh hoạt cá nhân", "Dùng cho đồ đạc cá nhân hoặc việc chăm sóc hằng ngày.", "身の回りの物を片づける"],
+  ]],
+  ["ユーモア・ジョーク", "ユーモア là sự hài hước trong cách nhìn hay cách nói. ジョーク là một lời nói đùa cụ thể.", [
+    ["ユーモア", "ユーモア", "Óc hài hước, nét hài hước", "Dùng để khen người biết nói vui hoặc tác phẩm có chất hài.", "ユーモアのある文章"],
+    ["ジョーク", "ジョーク", "Lời nói đùa", "Dùng cho câu chuyện hay câu nói cụ thể để gây cười.", "軽いジョークを言う"],
+  ]],
+  ["タイマー・タイミング", "タイマー đếm thời gian. タイミング là lúc hành động phù hợp.", [
+    ["タイマー", "タイマー", "Thiết bị hẹn giờ", "Đặt khoảng thời gian để chuông báo khi hết.", "タイマーを三分にセットする"],
+    ["タイミング", "タイミング", "Thời điểm, thời cơ", "Chọn lúc thuận lợi hoặc đúng nhịp để hành động.", "話しかけるタイミングを見計らう"],
+  ]],
+  ["フォルダー・ファイル", "Trong máy tính, フォルダー gom nhiều mục vào một nơi. ファイル là tệp dữ liệu nằm bên trong.", [
+    ["フォルダー", "フォルダー", "Thư mục, bìa đựng", "Có thể tổ chức các tệp của một dự án trong cùng thư mục.", "新しいフォルダーを作る"],
+    ["ファイル", "ファイル", "Tệp; bìa hồ sơ", "Ở ngữ cảnh máy tính, chỉ từng tệp. Trong văn phòng, có thể là bìa kẹp giấy.", "ファイルを保存する"],
+  ]],
+  ["レッスン・リハーサル", "レッスン là buổi học kỹ năng. リハーサル là lần diễn thử trước buổi thật.", [
+    ["レッスン", "レッスン", "Buổi học, buổi tập có hướng dẫn", "Dùng khi học hoặc tập một kỹ năng với giáo viên.", "ピアノのレッスンを受ける"],
+    ["リハーサル", "リハーサル", "Diễn tập, tổng duyệt", "Chạy thử phần trình diễn trước giờ chính thức.", "本番前にリハーサルを行う"],
+  ]],
+  ["トリック・マジック", "トリック là thủ thuật cụ thể tạo đánh lừa. マジック là tiết mục hoặc nghệ thuật ảo thuật.", [
+    ["トリック", "トリック", "Mánh, thủ thuật", "Chỉ cách che giấu hay đánh lừa khiến người khác hiểu sai điều đang xảy ra.", "手品のトリックを見破る"],
+    ["マジック", "マジック", "Ảo thuật, màn ảo thuật", "Dùng khi nói màn biểu diễn tổng thể hoặc kỹ năng biểu diễn.", "マジックを披露する"],
+  ]],
+  ["トランク・ブランク・ブランド", "Đọc kỹ ト／ブ ở đầu và ク／ド ở cuối. Nghĩ đến khoang hành lý, quãng trống, nhãn hiệu.", [
+    ["トランク", "トランク", "Va-li cứng; cốp xe", "Trong câu nói về xe, thường là cốp để hành lý.", "車のトランクに荷物を積む"],
+    ["ブランク", "ブランク", "Khoảng trống, thời gian gián đoạn", "Thường nói thời gian nghỉ hoặc dừng một việc trước khi bắt đầu lại.", "仕事に五年のブランクがある"],
+    ["ブランド", "ブランド", "Thương hiệu", "Dùng cho tên hoặc hình ảnh nhận diện một dòng sản phẩm.", "地元のブランドを育てる"],
+  ]],
+  ["インフレ・デフレーション", "Dùng mặt bằng giá làm mốc. インフレ là giá nói chung tăng. デフレーション là giá nói chung giảm.", [
+    ["インフレ", "インフレ", "Lạm phát", "Mặt bằng giá chung tăng trong một thời gian.", "インフレで生活費が上がる"],
+    ["デフレーション", "デフレーション", "Giảm phát", "Mặt bằng giá chung giảm kéo dài. Có thể gọi ngắn là デフレ.", "デフレーションが続く"],
+  ]],
+  ["アナログ・デジタル", "アナログ gợi đại lượng biểu diễn liên tục. デジタル gợi biểu diễn bằng các mức hoặc ký hiệu rời.", [
+    ["アナログ", "アナログ", "Tương tự, dạng liên tục", "Ví dụ mặt đồng hồ cho thấy kim di chuyển dọc mặt số.", "アナログ時計を使う"],
+    ["デジタル", "デジタル", "Kỹ thuật số, dạng số", "Ví dụ mặt đồng hồ hiển thị giờ bằng các chữ số.", "デジタル時計を見る"],
+  ]],
+  ["シグナル・シンボル", "シグナル là dấu hiệu báo điều đang hoặc sẽ xảy ra. シンボル là hình tượng đại diện cho một ý.", [
+    ["シグナル", "シグナル", "Tín hiệu", "Dùng khi một sự thay đổi hoặc thiết bị báo thông tin để phản ứng.", "危険を知らせるシグナル"],
+    ["シンボル", "シンボル", "Biểu tượng", "Hình ảnh hoặc vật được xem như đại diện của một nơi hoặc giá trị.", "自由のシンボル"],
+  ]],
+  ["ディベート・ディスカッション", "ディベート có lập trường và lập luận qua lại. ディスカッション là cùng bàn để hiểu hoặc tìm hướng xử lý.", [
+    ["ディベート", "ディベート", "Tranh biện", "Có thể chia thành hai bên ủng hộ và phản đối để lập luận.", "賛成側と反対側に分かれてディベートする"],
+    ["ディスカッション", "ディスカッション", "Thảo luận", "Cùng trao đổi nhiều ý kiến về một chủ đề.", "解決策についてディスカッションする"],
+  ]],
+  ["トラブル・アクシデント", "トラブル chú ý vấn đề cần xử lý. アクシデント chú ý sự cố bất ngờ đã xảy ra.", [
+    ["トラブル", "トラブル", "Rắc rối, trục trặc", "Dùng cho chuyện không suôn sẻ, như lỗi thiết bị hay tranh chấp.", "システムのトラブルに対応する"],
+    ["アクシデント", "アクシデント", "Sự cố bất ngờ", "Nhấn tình huống ngoài dự tính làm gián đoạn sự việc.", "撮影中にアクシデントが起きた"],
+  ]],
+  ["プロセス・プロジェクト", "プロセス là các bước thực hiện. プロジェクト là công việc có mục tiêu cụ thể.", [
+    ["プロセス", "プロセス", "Quy trình, tiến trình", "Xem việc diễn ra theo các bước nào và theo thứ tự nào.", "申請のプロセスを見直す"],
+    ["プロジェクト", "プロジェクト", "Dự án", "Việc được tổ chức để đạt một mục tiêu, thường có nhóm và thời hạn.", "新しいプロジェクトを始める"],
+  ]],
+  ["シナリオ・ストーリー・エピソード", "Thứ chuẩn bị trước để diễn hoặc dự tính, mạch chuyện toàn bộ, hay một mẩu trong chuyện?", [
+    ["シナリオ", "シナリオ", "Kịch bản, kịch bản dự kiến", "Dùng cho kịch bản phim hoặc chuỗi tình huống được giả định khi lập kế hoạch.", "映画のシナリオを書く"],
+    ["ストーリー", "ストーリー", "Câu chuyện, mạch truyện", "Tập trung vào toàn bộ chuyện và cách các sự kiện nối nhau.", "物語のストーリーを説明する"],
+    ["エピソード", "エピソード", "Mẩu chuyện, tập phim", "Một việc nhỏ có thể kể riêng trong câu chuyện dài hơn.", "学生時代のエピソードを話す"],
+  ]],
+  ["キャンペーン・コマーシャル", "キャンペーン là nhiều hoạt động cùng mục tiêu. コマーシャル thường là một đoạn quảng cáo.", [
+    ["キャンペーン", "キャンペーン", "Chiến dịch", "Hoạt động tổ chức theo thời gian và mục tiêu chung, như khuyến mãi.", "新商品のキャンペーンを行う"],
+    ["コマーシャル", "コマーシャル", "Đoạn quảng cáo", "Dùng nhiều cho quảng cáo phát trên truyền hình hoặc video.", "テレビのコマーシャルを見る"],
+  ]],
+  ["キーボード・キーワード", "ボード là một bảng phím. ワード là một từ dùng để tìm hoặc nhận diện nội dung.", [
+    ["キーボード", "キーボード", "Bàn phím", "Dùng để gõ chữ, số, ký hiệu hoặc điều khiển.", "キーボードで文字を入力する"],
+    ["キーワード", "キーワード", "Từ khóa", "Dùng từ nổi bật để tìm tài liệu hoặc nêu chủ đề chính.", "キーワードで検索する"],
+  ]],
+  ["ガイダンス・ガイドライン・ガイドブック", "Buổi hướng dẫn, bộ nguyên tắc cần theo, hay sách để tra cứu?", [
+    ["ガイダンス", "ガイダンス", "Hướng dẫn, buổi phổ biến", "Dùng khi giải thích trước cách tham gia hoặc các yêu cầu cần biết.", "履修ガイダンスに出る"],
+    ["ガイドライン", "ガイドライン", "Nguyên tắc hướng dẫn", "Chỉ các quy tắc hay điểm cần tuân theo để xử lý thống nhất.", "安全ガイドラインに従う"],
+    ["ガイドブック", "ガイドブック", "Sách hướng dẫn", "Dùng cho tài liệu để xem thông tin, chẳng hạn sách du lịch.", "旅行のガイドブックを読む"],
+  ]],
+  ["セキュリティ・プライバシー", "セキュリティ bảo vệ hệ thống hoặc dữ liệu. プライバシー bảo vệ phần đời tư và quyền kiểm soát thông tin cá nhân.", [
+    ["セキュリティ", "セキュリティ", "An ninh, bảo mật", "Dùng cho biện pháp tránh truy cập trái phép hoặc giữ an toàn.", "システムのセキュリティを強化する"],
+    ["プライバシー", "プライバシー", "Đời tư, quyền riêng tư", "Dùng khi nói tôn trọng phần thông tin cá nhân người khác không muốn công khai.", "利用者のプライバシーを守る"],
+  ]],
+  ["コントラスト・コントロール", "コントラスト nói độ tương phản. コントロール nói hành động điều khiển.", [
+    ["コントラスト", "コントラスト", "Độ tương phản", "Mức khác biệt, chẳng hạn giữa vùng tối và sáng trong ảnh.", "明暗のコントラストが強い"],
+    ["コントロール", "コントロール", "Điều khiển, kiểm soát", "Giữ một thứ theo mức hoặc hướng mình muốn.", "温度をコントロールする"],
+  ]],
+  ["カウンセリング・コンサルタント", "カウンセリング là buổi hoặc quá trình tư vấn. コンサルタント là người đưa tư vấn chuyên môn.", [
+    ["カウンセリング", "カウンセリング", "Buổi tư vấn, tham vấn", "Có thể là buổi trao đổi hỗ trợ về tâm lý hoặc lựa chọn cá nhân.", "専門家のカウンセリングを受ける"],
+    ["コンサルタント", "コンサルタント", "Chuyên gia tư vấn", "Dùng cho người hỗ trợ bằng ý kiến chuyên môn, chẳng hạn về kinh doanh.", "経営コンサルタントに相談する"],
+  ]],
+  ["サービス・セルフサービス", "サービス là phần phục vụ được cung cấp. セルフサービス là khách tự thao tác một phần.", [
+    ["サービス", "サービス", "Dịch vụ, sự phục vụ", "Ở nhà hàng có thể nói mức phục vụ hoặc một món tặng thêm, tùy câu.", "サービスが行き届いている"],
+    ["セルフサービス", "セルフサービス", "Tự phục vụ", "Khách tự lấy đồ, tự rót nước hoặc tự thanh toán.", "飲み物はセルフサービスです"],
+  ]],
+  ["強み・弱み", "Cùng み biến tính chất thành điều có thể chỉ ra. 強 là điểm mạnh. 弱 là điểm yếu.", [
+    ["強み", "つよみ", "Điểm mạnh, lợi thế", "Điều giúp mình làm tốt hơn hoặc tạo lợi thế so với người khác.", "自社の強みを説明する"],
+    ["弱み", "よわみ", "Điểm yếu, mặt bất lợi", "Điều dễ khiến mình bất lợi. 弱みを握る còn là nắm được điểm yếu của ai.", "自分の弱みを見直す"],
+  ]],
+  ["うまみ・苦み", "Vị ngon đậm, hay vị đắng? Nghĩ đến nước dùng và cà phê.", [
+    ["うまみ", "うまみ", "Vị ngon, vị umami", "Trong món ăn có thể nói vị ngọt đạm hoặc độ ngon từ nguyên liệu. Cũng có nghĩa bóng là phần lợi.", "だしのうまみを引き出す"],
+    ["苦み", "にがみ", "Vị đắng", "Chú ý vị đắng trong thức ăn, cà phê hoặc thuốc.", "コーヒーの苦みを味わう"],
+  ]],
+  ["お手上げ・手遅れ", "Đã bó tay vì không biết cách xử lý, hay đã qua thời điểm còn xử lý kịp?", [
+    ["お手上げ", "おてあげ", "Bó tay, hết cách", "Giơ tay chịu thua khi đã thử nhiều cách.", "この故障にはもうお手上げだ"],
+    ["手遅れ", "ておくれ", "Quá muộn", "Việc cần làm đã chậm hơn mốc có thể ngăn hậu quả.", "手遅れになる前に連絡する"],
+  ]],
+  ["前売り・売り出し", "前売り bán trước thời điểm diễn ra. 売り出し bắt đầu đưa một món ra bán hoặc đợt mở bán.", [
+    ["前売り", "まえうり", "Bán trước", "Hay dùng cho vé mua trước ngày diễn ra.", "前売り券を買う"],
+    ["売り出し", "うりだし", "Mở bán, đợt bán hàng", "Nhấn việc sản phẩm bắt đầu được đưa ra thị trường hoặc đợt bán của cửa hàng.", "新商品の売り出し"],
+  ]],
+  ["すれ違い・待ち合わせ", "すれ違い là hai người đi qua hoặc lệch nhau. 待ち合わせ là hẹn cùng nơi và thời điểm để gặp.", [
+    ["すれ違い", "すれちがい", "Đi lướt qua nhau; lệch nhau", "Có thể tả đi ngang mà không gặp, hoặc hiểu/lịch hai bên không khớp.", "連絡のすれ違いがあった"],
+    ["待ち合わせ", "まちあわせ", "Hẹn gặp", "Hẹn địa điểm và giờ để gặp nhau.", "駅で待ち合わせをする"],
+  ]],
+  ["見晴らし・見張り", "Nghe phần cuối らし／り. 見晴らし nói tầm nhìn ra cảnh. 見張り là việc canh chừng.", [
+    ["見晴らし", "みはらし", "Tầm nhìn, quang cảnh nhìn ra", "Nói nơi nhìn xa được hoặc cảnh thoáng đãng.", "見晴らしのいい丘"],
+    ["見張り", "みはり", "Canh chừng; người canh", "Dùng khi có người theo dõi để phòng sự việc xảy ra.", "入口に見張りを立てる"],
+  ]],
+  ["ありのまま・ありさま", "ありのまま là giữ đúng như vậy khi kể hoặc chấp nhận. ありさま là tình cảnh nhìn thấy.", [
+    ["ありのまま", "ありのまま", "Nguyên như thực tế", "Trình bày đúng điều thấy, tránh tô thêm hay lược bớt.", "事実をありのままに話す"],
+    ["ありさま", "ありさま", "Tình cảnh, bộ dạng", "Dùng để tả trạng thái đang thấy, thường trong lời ngạc nhiên hay phê phán.", "部屋のありさまに驚いた"],
+  ]],
+  ["あらまし・いきさつ", "あらまし tóm bức tranh chung. いきさつ kể các bước khiến việc đi tới tình trạng hiện tại.", [
+    ["あらまし", "あらまし", "Đại ý, bản tóm lược", "Nêu các điểm chính để người khác nhanh chóng nắm vấn đề.", "計画のあらましを説明する"],
+    ["いきさつ", "いきさつ", "Đầu đuôi sự việc", "Tập trung vào diễn biến hoặc lý do dẫn tới kết quả đã thấy.", "こうなったいきさつを話す"],
+  ]],
+  ["ジェスチャー・しぐさ", "Cả hai là cử chỉ. ジェスチャー thiên về dùng động tác để truyền ý. しぐさ thiên về cử động nhìn thấy hằng ngày.", [
+    ["ジェスチャー", "ジェスチャー", "Cử chỉ, điệu bộ", "Dùng tay hoặc cơ thể để diễn đạt khi lời nói chưa đủ hoặc không dùng được.", "ジェスチャーで道を説明する"],
+    ["しぐさ", "しぐさ", "Cử chỉ, động tác nhỏ", "Thường nhận ra một thói quen hoặc cảm xúc qua động tác tự nhiên.", "子どものしぐさがかわいい"],
+  ]],
 
 ]

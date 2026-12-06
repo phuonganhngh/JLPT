@@ -83,6 +83,54 @@ function switchDiagram(on) {
 }
 
 const diagrams = {
+  'countdown-timer': () => figure('countdown-timer', 'Đồng hồ hẹn giờ đếm ngược từ ba phút về không', svg('0 0 260 76', `
+    <g fill="#568a78" fill-opacity=".17" stroke="#568a78"><rect x="13" y="18" width="60" height="29" rx="5"/><rect x="100" y="18" width="60" height="29" rx="5"/><rect x="187" y="18" width="60" height="29" rx="5"/></g>
+    <path d="M75 33h22m-5-5 5 5-5 5m70-5h22m-5-5 5 5-5 5" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <g fill="currentColor" font-size="13" text-anchor="middle"><text x="43" y="37">03:00</text><text x="130" y="37">01:00</text><text x="217" y="37">00:00</text><text x="217" y="68">Chuông báo</text></g>
+  `)),
+  'performance-slump': () => figure('performance-slump', 'Đường phong độ hạ dưới mức quen thuộc rồi hồi lại', svg('0 0 250 74', `
+    <path d="M13 23h225" stroke="#568a78" stroke-dasharray="4 4" opacity=".55"/>
+    <path d="M13 23h34q21 0 37 19t65 7q21 0 45-21t44-5" fill="none" stroke="#a24a40" stroke-width="3"/>
+    <text x="126" y="68" text-anchor="middle" fill="currentColor" font-size="12">Quãng sa sút</text>
+  `)),
+  'practice-gap': () => figure('practice-gap', 'Hai quãng làm việc cách nhau bởi một khoảng gián đoạn', svg('0 0 250 74', `
+    <rect x="13" y="23" width="68" height="22" rx="4" fill="#568a78" opacity=".58"/>
+    <rect x="168" y="23" width="68" height="22" rx="4" fill="#568a78" opacity=".58"/>
+    <path d="M83 34h83" stroke="#aa8650" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="124" y="68" text-anchor="middle" fill="currentColor" font-size="12">Khoảng gián đoạn</text>
+  `)),
+  'inflation-basket': () => figure('inflation-basket', 'Cùng một giỏ hàng tăng giá từ 3000 lên 3600 yên', svg('0 0 250 78', `
+    <g fill="#568a78" fill-opacity=".17" stroke="#568a78" stroke-width="2"><path d="M19 23h72l-9 25H28Z"/><path d="M159 23h72l-9 25h-54Z"/></g>
+    <path d="M104 35h42m-7-6 7 6-7 6M42 23l13-14 13 14m114 0 13-14 13 14" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle" font-size="13"><text x="55" y="69">3.000円</text><text x="195" y="69">3.600円</text></g>
+  `)),
+  'pass-threshold': () => figure('pass-threshold', 'Vạch 60 điểm chia phần dưới ngưỡng và phần đạt ngưỡng', svg('0 0 250 77', `
+    <rect x="25" y="26" width="100" height="18" rx="4" fill="#aa8650" opacity=".41"/><rect x="125" y="26" width="100" height="18" rx="4" fill="#568a78" opacity=".62"/>
+    <path d="M125 18v33" stroke="currentColor" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle" font-size="12"><text x="125" y="14">60 điểm</text><text x="72" y="66">Chưa đỗ</text><text x="175" y="66">Đỗ</text></g>
+  `)),
+  'detour-route': () => figure('detour-route', 'Hai đường đi cùng đích, một đường vòng qua đoạn nằm ngoài đường thẳng', svg('0 0 250 81', `
+    <path d="M24 41h202" stroke="#568a78" stroke-width="2" stroke-dasharray="4 4" opacity=".6"/>
+    <path d="M24 41q36-35 101-30t101 30m-11-3 11 3-4-10" fill="none" stroke="#aa8650" stroke-width="2.5"/>
+    <circle cx="24" cy="41" r="5" fill="#568a78"/><circle cx="226" cy="41" r="5" fill="#568a78"/>
+    <text x="125" y="70" text-anchor="middle" fill="currentColor" font-size="13">Đường vòng</text>
+  `)),
+  'one-sided-feeling': () => figure('one-sided-feeling', 'Mũi tên tình cảm chỉ đi từ người A đến người B', svg('0 0 250 72', `
+    <g fill="#568a78" fill-opacity=".23" stroke="#568a78"><circle cx="45" cy="34" r="19"/><circle cx="205" cy="34" r="19"/></g>
+    <path d="M67 34h115m-8-6 8 6-8 6" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <g fill="currentColor" text-anchor="middle" font-size="13"><text x="45" y="38">A</text><text x="205" y="38">B</text><text x="125" y="66">Tình cảm một chiều</text></g>
+  `)),
+  'matching-details': () => figure('matching-details', 'Hai mảnh câu chuyện có đường viền vừa khớp nhau', svg('0 0 250 74', `
+    <path d="M21 17h77v15h17q14 13 0 25H21Z" fill="#568a78" fill-opacity=".22" stroke="#568a78" stroke-width="2"/>
+    <path d="M131 17h98v40h-98q14-12 0-25Z" fill="#aa8650" fill-opacity=".28" stroke="#aa8650" stroke-width="2"/>
+    <path d="M116 15h22m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/>
+  `)),
+  'free-time-block': () => figure('free-time-block', 'Giữa hai việc đã đặt còn một khối thời gian chưa bị chiếm', svg('0 0 250 78', `
+    <rect x="13" y="21" width="224" height="25" rx="4" fill="none" stroke="#568a78" stroke-width="2"/>
+    <path d="M14 23h71v21H14Zm151 0h71v21h-71Z" fill="#568a78" opacity=".46"/>
+    <path d="M86 51v8h78v-8" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <text x="125" y="75" fill="currentColor" font-size="12" text-anchor="middle">Thời gian còn dư</text>
+  `)),
   'uneven-balance': () => figure('uneven-balance', 'Một cân có hai đĩa nghiêng lệch vì tải trọng hai bên khác nhau', svg('0 0 250 80', `
     <path d="M125 37l-21 35h42Z" fill="#568a78" fill-opacity=".25" stroke="#568a78" stroke-width="2"/>
     <path d="M52 23l146 28m-146-28v20m146 8v17" stroke="#568a78" stroke-width="2.5" fill="none"/>
