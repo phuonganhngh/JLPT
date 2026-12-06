@@ -2565,5 +2565,216 @@ export const reviewedN1Comparisons = [
     ["不得意", "ふとくい", "Không giỏi, ngoài sở trường", "Nói mình kém ở lĩnh vực hoặc việc đó.", "計算が不得意だ"],
     ["不慣れ", "ふなれ", "Chưa quen, thiếu kinh nghiệm", "Mới gặp môi trường hoặc công việc nên thao tác còn chậm.", "不慣れな作業"],
   ]],
+  ["無害・有害", "Cùng 害 là tác hại. 無 gợi không gây hại; 有 gợi có hại.", [
+    ["無害", "むがい", "Vô hại", "Dùng khi thứ đó không gây hại trong điều kiện đang nói tới.", "人体に無害な成分"],
+    ["有害", "ゆうがい", "Có hại", "Dùng khi thứ đó có thể gây tổn hại.", "環境に有害な物質"],
+  ]],
+  ["無能・有能", "Cùng 能 gợi năng lực. 無能 chê thiếu khả năng, 有能 khen làm việc có năng lực.", [
+    ["無能", "むのう", "Bất tài, thiếu năng lực", "Cách đánh giá mạnh và có sắc thái chê.", "無能だと決めつける"],
+    ["有能", "ゆうのう", "Có tài, có năng lực", "Thường khen người xử lý công việc tốt.", "有能な人材"],
+  ]],
+  ["多才・多彩", "Cùng たさい. 才 là tài năng của người. 彩 gợi màu sắc hoặc nội dung phong phú.", [
+    ["多才", "たさい", "Đa tài", "Một người có khả năng ở nhiều lĩnh vực.", "多才な作家"],
+    ["多彩", "たさい", "Phong phú, đa sắc", "Dùng cho hoạt động, cách biểu đạt hoặc thành phần có nhiều sắc thái.", "多彩なプログラム"],
+  ]],
+  ["割高・割安", "So giá với lượng, chất lượng hoặc mặt bằng giá tương đương. Cao hơn mức đó là 割高, thấp hơn là 割安.", [
+    ["割高", "わりだか", "Tương đối đắt", "Giá trên mỗi đơn vị cao hơn phương án đem ra so.", "小分けの商品は割高だ"],
+    ["割安", "わりやす", "Tương đối rẻ", "Giá có lợi khi tính theo lượng hoặc giá trị nhận được.", "まとめ買いのほうが割安だ"],
+  ]],
+  ["ざあざあ・しとしと", "Nghe mưa rào dày và to, rồi nghe mưa nhẹ đều đều.", [
+    ["ざあざあ", "ざあざあ", "Mưa rào rào", "Mưa nặng hạt, tiếng rơi dồn và rõ.", "雨がざあざあ降る"],
+    ["しとしと", "しとしと", "Mưa lất phất, rả rích", "Mưa nhẹ và đều, thường kéo dài.", "朝から雨がしとしと降る"],
+  ]],
+  ["きょろきょろ・じろじろ・ちらちら", "Tầm mắt đảo nhiều phía, nhìn chằm chằm hay liếc từng cái ngắn?", [
+    ["きょろきょろ", "きょろきょろ", "Đảo mắt nhìn quanh", "Hướng nhìn đổi qua lại nhiều phía để tìm hay quan sát.", "出口を探してきょろきょろする"],
+    ["じろじろ", "じろじろ", "Nhìn chằm chằm", "Nhìn kỹ một người hay vật lâu đến mức dễ làm người khác khó chịu.", "人の顔をじろじろ見る"],
+    ["ちらちら", "ちらちら", "Chốc chốc lại liếc", "Nhìn từng lần ngắn, mắt rời ra rồi lại nhìn.", "時計をちらちら見る"],
+  ]],
+  ["ぐらぐら・ゆらゆら・ふらふら", "Nhìn thứ đang chuyển động: ghế lung lay, vật đong đưa nhẹ hay người đi không vững?", [
+    ["ぐらぐら", "ぐらぐら", "Lung lay, chao đảo", "Tập trung vào nền hoặc vật không đứng vững.", "いすの脚がぐらぐらする"],
+    ["ゆらゆら", "ゆらゆら", "Đung đưa nhẹ", "Vật đung đưa qua lại từ từ, như cành cây trong gió.", "枝が風にゆらゆら揺れる"],
+    ["ふらふら", "ふらふら", "Loạng choạng, choáng váng", "Người mất thăng bằng vì mệt, say hoặc chóng mặt.", "疲れて足元がふらふらする"],
+  ]],
+  ["ぎりぎり・きっかり・きっちり", "ぎりぎり sát giới hạn. きっかり đúng mốc. きっちり nhấn thao tác khớp hoặc chỉn chu.", [
+    ["ぎりぎり", "ぎりぎり", "Sát nút", "Vừa kịp trước hạn hoặc vừa không vượt giới hạn.", "締め切りぎりぎりに提出する"],
+    ["きっかり", "きっかり", "Đúng vừa mốc", "Dùng cho giờ hay số lượng đúng bằng mốc ấy.", "九時きっかりに始まる"],
+    ["きっちり", "きっちり", "Khít, đúng, chỉn chu", "Dùng khi sắp xếp hay thực hiện đủ và chính xác.", "書類をきっちりそろえる"],
+  ]],
+  ["緊密・親密・濃密", "Chặt chẽ về phối hợp, thân thiết trong quan hệ, hay dày đặc về nội dung và trải nghiệm?", [
+    ["緊密", "きんみつ", "Chặt chẽ, gắn kết sát", "Thường nói liên hệ hoặc phối hợp giữa các bên ăn khớp chặt.", "緊密に連携する"],
+    ["親密", "しんみつ", "Thân mật, gần gũi", "親 gợi thân. Nói quan hệ cá nhân có mức gần gũi cao.", "親密な関係を築く"],
+    ["濃密", "のうみつ", "Dày đặc, đậm đặc", "濃 gợi đậm. Một khoảng thời gian có nhiều trải nghiệm hoặc nội dung.", "濃密な時間を過ごす"],
+  ]],
+  ["簡明・克明", "Cùng 明. 簡 nhấn dễ hiểu nhờ gọn. 克明 nhấn ghi khắc từng chi tiết.", [
+    ["簡明", "かんめい", "Ngắn gọn, rõ ràng", "Trình bày thoáng và dễ hiểu, giữ những ý cần thiết.", "簡明な説明"],
+    ["克明", "こくめい", "Tường tận, chi tiết", "Thường tả việc ghi lại đủ chi tiết để tái hiện rõ một sự việc.", "事件の経過を克明に記録する"],
+  ]],
+  ["過大・強大・絶大・多大", "Cùng 大. Lớn quá mức hợp lý, mạnh về thế lực, lớn đến nổi bật, hay nhiều về lượng?", [
+    ["過大", "かだい", "Quá lớn, quá mức", "過 gợi vượt quá mức phù hợp, chẳng hạn kỳ vọng đặt quá cao.", "過大な期待を抱く"],
+    ["強大", "きょうだい", "Hùng mạnh", "強 gợi sức mạnh. Thường nói thế lực hoặc tổ chức có sức mạnh lớn.", "強大な勢力"],
+    ["絶大", "ぜつだい", "Cực lớn, rất mạnh", "Thường nhấn mức độ rất lớn của sự tin tưởng, uy tín, ảnh hưởng hoặc ủng hộ.", "絶大な信頼を得る"],
+    ["多大", "ただい", "Rất nhiều, rất lớn về lượng", "Dùng khi quy mô tác động hoặc đóng góp lớn.", "多大な影響を与える"],
+  ]],
+  ["厳粛・厳正・神妙", "Nghi lễ trang nghiêm, cách xử lý nghiêm minh, hay thái độ nghiêm chỉnh và im lặng?", [
+    ["厳粛", "げんしゅく", "Trang nghiêm, trọng thể", "Tả không khí hay thái độ nghiêm trang trước việc quan trọng.", "厳粛な式典"],
+    ["厳正", "げんせい", "Nghiêm minh, công bằng", "正 gợi đúng đắn. Nhấn theo tiêu chí nghiêm túc và công bằng.", "厳正な審査を行う"],
+    ["神妙", "しんみょう", "Nghiêm chỉnh, ngoan ngoãn lắng nghe", "Thường tả một người trở nên yên lặng và nghiêm túc khi nghe hoặc bị nhắc nhở.", "神妙な顔で話を聞く"],
+  ]],
+  ["薄弱・病弱", "Cùng 弱. 薄弱 hay dùng cho cơ sở thiếu chắc. 病弱 nói một người thể trạng yếu.", [
+    ["薄弱", "はくじゃく", "Yếu, thiếu cơ sở vững", "Dùng với lập luận, chứng cứ hoặc ý chí thiếu sức nâng đỡ.", "根拠が薄弱だ"],
+    ["病弱", "びょうじゃく", "Hay ốm, thể trạng yếu", "病 gợi bệnh. Nói người dễ mắc bệnh từ lâu.", "幼いころから病弱だった"],
+  ]],
+  ["静寂・平静", "Yên tĩnh ở ngoài hay bình tĩnh trong lòng?", [
+    ["静寂", "せいじゃく", "Tĩnh lặng", "Miêu tả quang cảnh gần như không có tiếng động.", "夜の静寂"],
+    ["平静", "へいせい", "Bình tĩnh", "Miêu tả tâm trạng vững hoặc trạng thái bình thường sau biến động.", "平静を保つ"],
+  ]],
+  ["入念・周到", "Cả hai đều kỹ. 入念 soi từng bước; 周到 chuẩn bị bao quát để không sót việc.", [
+    ["入念", "にゅうねん", "Kỹ lưỡng, tỉ mỉ", "Chăm chút từng điểm cụ thể của một thao tác hoặc cuộc kiểm tra.", "書類を入念に確認する"],
+    ["周到", "しゅうとう", "Chu đáo, bao quát", "Chuẩn bị có tính đến cả những việc dễ bị bỏ sót.", "周到な準備をする"],
+  ]],
+  ["平凡・非凡", "Cùng 凡. 平凡 nằm ở mức thông thường. 非凡 vượt lên khỏi mức đó.", [
+    ["平凡", "へいぼん", "Bình thường, không nổi bật", "Dùng với cuộc sống hoặc việc làm như phần đông.", "平凡な日常"],
+    ["非凡", "ひぼん", "Phi thường, khác thường vì xuất sắc", "Thường khen có năng lực vượt xa mức thông thường.", "非凡な才能"],
+  ]],
+  ["険悪・陰険", "険悪 nói tình hình căng xấu. 陰険 nói cách cư xử ác ý ngấm ngầm.", [
+    ["険悪", "けんあく", "Căng thẳng, có chiều hướng xấu", "Dùng với quan hệ hoặc không khí đang trở nên đối đầu.", "二人の仲が険悪になる"],
+    ["陰険", "いんけん", "Nham hiểm, ác ý ngấm ngầm", "Tả người hay cách làm có ác ý mà thiếu thẳng thắn.", "陰険なやり方"],
+  ]],
+  ["内気・弱気・気弱", "Nét tính cách rụt rè, tâm thế mất tự tin trước việc, hay tính hay chùn trước người khác?", [
+    ["内気", "うちき", "Rụt rè, e dè", "Tính cách ít bộc lộ, thường ngại khi ở trước người lạ.", "内気な性格"],
+    ["弱気", "よわき", "Chùn lòng, thiếu tự tin", "Tình trạng mất tự tin trong một tình huống cụ thể.", "失敗して弱気になる"],
+    ["気弱", "きよわ", "Nhút nhát, dễ chùn", "Dùng tả người có tính hay lùi bước vì thiếu tự tin.", "気弱なところがある"],
+  ]],
+  ["気軽・手軽・身軽", "Cùng 軽. Nhẹ lòng để hỏi, nhẹ công để làm, hay nhẹ người để di chuyển?", [
+    ["気軽", "きがる", "Thoải mái, không ngại", "Ít gánh nặng tâm lý khi hỏi, ghé qua hay bắt chuyện.", "気軽に相談する"],
+    ["手軽", "てがる", "Tiện, dễ làm", "Ít thao tác, công sức hay thời gian để thực hiện.", "手軽に作れる料理"],
+    ["身軽", "みがる", "Nhẹ người, dễ xoay xở", "Ít hành lý hoặc ràng buộc, dễ đi lại và hành động.", "荷物を預けて身軽になる"],
+  ]],
+  ["手近・身近", "手近 là tay có thể với tới. 身近 là gần mình trong không gian hoặc đời sống.", [
+    ["手近", "てぢか", "Gần tầm tay", "Chọn thứ đang ở gần nhất để dùng ngay.", "手近な紙に書く"],
+    ["身近", "みぢか", "Gần gũi, quen thuộc", "Nói điều dễ gặp hoặc liên hệ tới sinh hoạt hằng ngày.", "身近な問題を考える"],
+  ]],
+  ["派手・地味", "Chọn theo mức nổi bật: bắt mắt, hay giản dị ít thu hút?", [
+    ["派手", "はで", "Sặc sỡ, nổi bật", "Thường tả màu, quần áo hoặc cách làm dễ được chú ý.", "派手な色の服"],
+    ["地味", "じみ", "Giản dị, ít nổi bật", "Thường tả màu sắc trầm hoặc việc làm ít phô trương.", "地味な色を選ぶ"],
+  ]],
+  ["粋・野暮", "粋 gợi ý nhị và có gu. 野暮 gợi thiếu ý tứ, làm mất cái hay của tình huống.", [
+    ["粋", "いき", "Thanh lịch, ý nhị", "Thường khen cách ăn mặc hay cử chỉ có gu và tinh tế.", "粋な計らい"],
+    ["野暮", "やぼ", "Thiếu tinh tế, kém ý tứ", "Dùng với câu hỏi hay hành động thiếu tế nhị, làm hỏng không khí.", "野暮なことを聞く"],
+  ]],
+  ["楽観的・悲観的", "Cùng 観 nhìn triển vọng. 楽 tin mọi chuyện sẽ ổn. 悲 dễ nghĩ tới kết quả xấu.", [
+    ["楽観的", "らくかんてき", "Lạc quan", "Kỳ vọng tình hình sẽ diễn biến tốt.", "将来を楽観的に見る"],
+    ["悲観的", "ひかんてき", "Bi quan", "Tập trung vào khả năng kết quả không tốt.", "結果について悲観的になる"],
+  ]],
+  ["主観的・客観的", "Cảm nhận từ góc nhìn của mình, hay quan sát có thể kiểm tra được từ bên ngoài?", [
+    ["主観的", "しゅかんてき", "Chủ quan", "Dựa vào ấn tượng, cảm xúc hoặc cách nhìn của người đánh giá.", "主観的な感想"],
+    ["客観的", "きゃっかんてき", "Khách quan", "Dựa trên dữ kiện có thể đối chiếu, tách khỏi cảm nhận cá nhân.", "客観的なデータで判断する"],
+  ]],
+  ["能動的・受動的", "Chủ thể tự bắt đầu hành động hay nhận tác động từ bên ngoài?", [
+    ["能動的", "のうどうてき", "Chủ động", "Tự tìm và bắt đầu việc cần làm.", "能動的に学ぶ"],
+    ["受動的", "じゅどうてき", "Thụ động", "Chủ yếu nhận tác động hoặc chờ việc được giao để phản ứng.", "受動的な態度"],
+  ]],
+  ["偶発的・必然的", "偶 gợi xảy ra do tình cờ. 必然 gợi kết quả có thể suy ra từ điều kiện đã có.", [
+    ["偶発的", "ぐうはつてき", "Ngẫu phát, do tình cờ", "Tình huống phát sinh bất ngờ do các yếu tố tình cờ gặp nhau.", "偶発的な出来事"],
+    ["必然的", "ひつぜんてき", "Tất yếu", "Giải thích việc xảy ra như kết quả khó tránh của những điều kiện đã nêu.", "必然的な結果"],
+  ]],
+  ["理想的・現実的", "理想 là điều mong muốn. 現実 là điều làm được với nguồn lực và giới hạn thực tế.", [
+    ["理想的", "りそうてき", "Lý tưởng, rất đúng mong muốn", "Phương án đáp ứng tốt nhất điều mình mong đợi.", "理想的な環境"],
+    ["現実的", "げんじつてき", "Thực tế, khả thi", "Tính đến thời gian, nguồn lực và trở ngại để thực hiện.", "現実的な計画を立てる"],
+  ]],
+  ["規則的・変則的", "規 giữ nhịp theo một quy luật. 変 đổi khỏi nhịp hay cách thường dùng.", [
+    ["規則的", "きそくてき", "Đều đặn, theo quy luật", "Hoạt động lặp theo nếp hoặc nhịp ổn định.", "規則的な生活"],
+    ["変則的", "へんそくてき", "Khác quy luật thường lệ", "Dùng khi lịch hoặc cách làm thay đổi khác với khuôn thông thường.", "変則的な勤務時間"],
+  ]],
+  ["直接的・間接的", "Đến thẳng người hoặc việc chịu tác động, hay đi qua một khâu trung gian?", [
+    ["直接的", "ちょくせつてき", "Trực tiếp", "Tác động hoặc lời nói chạm đến đối tượng ngay.", "直接的な影響を受ける"],
+    ["間接的", "かんせつてき", "Gián tiếp", "Tác động qua một người, sự việc hoặc bước trung gian.", "間接的に関わる"],
+  ]],
+  ["親孝行・親不孝", "Cùng 親. 孝 là quan tâm và đền đáp cha mẹ. 不孝 là cư xử trái điều đó.", [
+    ["親孝行", "おやこうこう", "Hiếu thảo, làm điều tốt cho cha mẹ", "Thường dùng khi dành công sức, thời gian hoặc sự chăm sóc cho cha mẹ.", "旅行を贈って親孝行する"],
+    ["親不孝", "おやふこう", "Bất hiếu, làm cha mẹ phiền lòng", "Tả hành vi gây lo lắng hoặc không làm tròn bổn phận theo cách nhìn người nói.", "親不孝なことをする"],
+  ]],
+  ["口下手・無口", "口下手 khó diễn đạt. 無口 chủ yếu là ít nói.", [
+    ["口下手", "くちべた", "Vụng ăn nói", "下手 gợi thiếu khéo léo, dù có điều muốn nói.", "口下手で説明が苦手だ"],
+    ["無口", "むくち", "Ít nói", "Nêu thói quen nói ít, thường dùng để mô tả tính cách.", "無口な人"],
+  ]],
+  ["案の定・てっきり", "案の定 nhìn kết quả và xác nhận đúng dự đoán. てっきり nhìn sự tin chắc trước khi biết kết quả.", [
+    ["案の定", "あんのじょう", "Quả nhiên, y như dự đoán", "Kết quả diễn ra đúng như người nói từng nghĩ.", "案の定、電車が遅れた"],
+    ["てっきり", "てっきり", "Cứ đinh ninh", "Người nói đã chắc mẩm như vậy, thường sau đó mới biết thực tế khác.", "てっきり休みだと思っていた"],
+  ]],
+  ["ぐずぐず・もたもた", "ぐずぐず trì hoãn chưa chịu bắt đầu. もたもた làm hoặc xoay xở chậm nên chưa kịp.", [
+    ["ぐずぐず", "ぐずぐず", "Chần chừ, trì hoãn", "Chưa quyết hoặc chưa làm dù thời gian đang trôi.", "ぐずぐずして出発が遅れた"],
+    ["もたもた", "もたもた", "Lóng ngóng, chậm chạp", "Đã thao tác nhưng lúng túng hoặc ì ạch nên mất thời gian.", "支度にもたもたする"],
+  ]],
+  ["ぐんぐん・すくすく・めきめき", "Đi lên nhanh, lớn khỏe đều, hay tiến bộ kỹ năng thấy rõ?", [
+    ["ぐんぐん", "ぐんぐん", "Tăng nhanh, tiến mạnh", "Thường miêu tả chiều cao, nhiệt độ hoặc tốc độ tăng rõ và nhanh.", "気温がぐんぐん上がる"],
+    ["すくすく", "すくすく", "Lớn lên khỏe mạnh", "Thường nói người, động vật hoặc cây đang phát triển tốt.", "子どもがすくすく育つ"],
+    ["めきめき", "めきめき", "Tiến bộ thấy rõ", "Nhấn sự tiến bộ nổi bật trong một khả năng.", "腕がめきめき上がる"],
+  ]],
+  ["こそこそ・こっそり・ひそひそ", "Hành động vụng trộm, làm kín đáo, hay hạ giọng nói với nhau?", [
+    ["こそこそ", "こそこそ", "Lén lút", "Gợi dáng làm vụng trộm, né để người khác không để ý.", "廊下をこそこそ歩く"],
+    ["こっそり", "こっそり", "Lặng lẽ, kín đáo", "Làm để người khác không biết, có thể vì muốn tạo bất ngờ.", "こっそり贈り物を用意する"],
+    ["ひそひそ", "ひそひそ", "Thì thầm", "Chú ý âm lượng giọng thấp khi trao đổi riêng.", "二人がひそひそ話す"],
+  ]],
+  ["こつこつ・じっくり・てきぱき", "Đều đặn từng chút, dành thời gian xem kỹ, hay xử lý việc nhanh gọn?", [
+    ["こつこつ", "こつこつ", "Đều đặn từng chút", "Lặp nỗ lực nhỏ trong thời gian dài để tích lũy.", "こつこつ貯金する"],
+    ["じっくり", "じっくり", "Chậm rãi và kỹ lưỡng", "Dành đủ thời gian để suy xét hoặc thử kỹ.", "じっくり考える"],
+    ["てきぱき", "てきぱき", "Nhanh nhẹn, gọn gàng", "Xử lý từng việc nhanh và có thứ tự.", "仕事をてきぱき片づける"],
+  ]],
+  ["さらさら・つるつる・しっとり", "Chọn theo cảm giác: rời nhẹ và khô, bề mặt nhẵn dễ trượt, hay ẩm mềm?", [
+    ["さらさら", "さらさら", "Tơi, mượt nhẹ", "Tả cát, bột rời hoặc tóc khô ráo mượt nhẹ.", "さらさらした砂"],
+    ["つるつる", "つるつる", "Nhẵn bóng, trơn trượt", "Tả bề mặt rất nhẵn, có thể làm chân trượt.", "床がつるつる滑る"],
+    ["しっとり", "しっとり", "Ẩm mềm, dịu", "Tả da hoặc bánh có độ ẩm dịu, cũng dùng bóng cho không khí trầm dịu.", "しっとりしたケーキ"],
+  ]],
+  ["すいすい・てくてく・とぼとぼ", "Di chuyển nhẹ và dễ, bước đều trên đường, hay bước thất thểu?", [
+    ["すいすい", "すいすい", "Thoăn thoắt, trôi chảy", "Đi hoặc làm dễ dàng, ít trở ngại.", "すいすい泳ぐ"],
+    ["てくてく", "てくてく", "Đi bộ đều bước", "Chú ý nhiều bước nối tiếp trên một quãng đường.", "駅までてくてく歩く"],
+    ["とぼとぼ", "とぼとぼ", "Đi thất thểu", "Bước chậm, thiếu khí thế vì mệt hoặc buồn.", "試合に負けてとぼとぼ帰る"],
+  ]],
+  ["ずるずる・だらだら・延々", "Kéo lê sang lúc sau, kéo dài thiếu nhịp, hay tiếp diễn rất lâu?", [
+    ["ずるずる", "ずるずる", "Kéo lê, để kéo dài", "Trong nghĩa bóng, việc chưa dứt nên kéo sang nhiều ngày.", "決定をずるずる先延ばしにする"],
+    ["だらだら", "だらだら", "Lê thê, uể oải", "Nhấn kéo dài thiếu tập trung hoặc nhịp độ.", "会議がだらだら続く"],
+    ["延々", "えんえん", "Liên miên, kéo dài mãi", "Nhấn thời lượng hoặc phạm vi liên tục rất dài.", "同じ話を延々と聞かされた"],
+  ]],
+  ["ぞろぞろ・ちらほら・びっしり", "Từng người nối đuôi, xuất hiện lác đác, hay phủ kín các chỗ?", [
+    ["ぞろぞろ", "ぞろぞろ", "Lũ lượt, nối đuôi nhau", "Người hay vật kéo đến theo dòng, cái này theo cái kia.", "人がぞろぞろ出てくる"],
+    ["ちらほら", "ちらほら", "Lác đác", "Chỉ thấy vài đối tượng tách nhau ở chỗ này chỗ kia.", "桜がちらほら咲き始めた"],
+    ["びっしり", "びっしり", "Dày kín", "Xếp hoặc viết kín đến gần như không còn chỗ trống.", "ノートに字がびっしり書いてある"],
+  ]],
+  ["びくびく・恐る恐る・こわごわ", "Sợ thường trực, hành động rụt rè vì sợ, hay làm thử với sự e sợ?", [
+    ["びくびく", "びくびく", "Nơm nớp sợ", "Tâm trạng dễ giật mình khi lo điều không hay xảy ra.", "叱られないかびくびくする"],
+    ["恐る恐る", "おそるおそる", "Rón rén, dè dặt vì sợ", "Làm một động tác thận trọng vì lo điều đợi mình phía trước.", "恐る恐る扉を開ける"],
+    ["こわごわ", "こわごわ", "Dè dặt, sợ sệt khi làm", "Tả thao tác thử rất cẩn thận vì cảm thấy sợ. Gần nghĩa 恐る恐る.", "こわごわ手を伸ばす"],
+  ]],
+  ["そこそこ・まずまず", "そこそこ nói ở mức vừa phải. まずまず thường là lời nhận xét kết quả tạm ổn.", [
+    ["そこそこ", "そこそこ", "Ở mức vừa phải", "Tả có được một mức nhất định, chưa phải rất cao.", "そこそこ売れている"],
+    ["まずまず", "まずまず", "Khá ổn, tạm hài lòng", "Đánh giá kết quả không xuất sắc nhưng chấp nhận được.", "出来はまずまずだ"],
+  ]],
+  ["はるばる・わざわざ", "はるばる nhấn quãng đường xa. わざわざ nhấn bỏ công làm riêng một việc.", [
+    ["はるばる", "はるばる", "Lặn lội từ xa", "Tả việc đi một quãng đường xa để đến đây.", "海外からはるばる来る"],
+    ["わざわざ", "わざわざ", "Cất công, chủ ý bỏ công", "Thường nhấn người kia đã dành công sức cho việc, dù không cần làm hoặc có cách đơn giản hơn.", "わざわざ届けてくれてありがとう"],
+  ]],
+  ["みすみす・みるみる", "みすみす nhìn thấy cơ hội mất mà không giữ được. みるみる thấy sự thay đổi diễn ra rất nhanh trước mắt.", [
+    ["みすみす", "みすみす", "Đành để xảy ra ngay trước mắt", "Thấy rõ điều đáng tiếc đang xảy ra mà không ngăn được hoặc không ngăn.", "みすみす好機を逃す"],
+    ["みるみる", "みるみる", "Thay đổi nhanh thấy rõ", "Chú ý biến đổi có thể nhận ra trong thời gian rất ngắn.", "雪がみるみる解けた"],
+  ]],
+  ["あっさり・こってり・さっぱり", "Trong vị ăn, あっさり là nhẹ, こってり là đậm béo, さっぱり là nhẹ và cho cảm giác thanh.", [
+    ["あっさり", "あっさり", "Nhẹ vị, thanh đạm", "Dùng cho món không có vị đậm hoặc nhiều dầu. Nghĩa khác có thể chỉ việc diễn ra dễ dàng.", "あっさりしたスープ"],
+    ["こってり", "こってり", "Đậm vị, béo ngậy", "Thường tả nước dùng hoặc sốt đậm, giàu dầu mỡ.", "こってりしたラーメン"],
+    ["さっぱり", "さっぱり", "Thanh, sảng khoái", "Thường nói vị ăn hoặc cảm giác nhẹ và tươi sau khi dùng.", "さっぱりした味"],
+  ]],
+  ["がっくり・ぐったり・げっそり", "Tinh thần sụp xuống, cơ thể rũ vì mệt, hay gầy sọp thấy rõ?", [
+    ["がっくり", "がっくり", "Thất vọng, rũ xuống", "Tả phản ứng hụt hẫng sau tin xấu hoặc kết quả trái mong muốn.", "結果を聞いてがっくりする"],
+    ["ぐったり", "ぐったり", "Mệt rũ, kiệt sức", "Tả tư thế và tình trạng không còn sức cử động bình thường.", "暑さでぐったりする"],
+    ["げっそり", "げっそり", "Gầy sọp, tiều tụy", "Nhấn vẻ gầy hoặc hốc hác thấy rõ. Cũng có nghĩa chán nản.", "病気でげっそり痩せた"],
+  ]],
+  ["ずっしり・どっしり", "Cùng gợi nặng. ずっしり nhấn sức nặng cảm thấy khi cầm. どっしり nhấn khối nặng đứng vững.", [
+    ["ずっしり", "ずっしり", "Nặng trĩu", "Tả cảm giác đồ vật đè xuống tay hoặc vai.", "ずっしり重い荷物"],
+    ["どっしり", "どっしり", "Nặng và vững chãi", "Tả thứ đứng chắc, hoặc người có dáng điềm tĩnh, vững vàng.", "どっしりした机"],
+  ]],
+  ["ごっそり・どっさり", "ごっそり nhấn gần như cả phần bị lấy đi. どっさり nhấn lượng lớn đang có hoặc được đem tới.", [
+    ["ごっそり", "ごっそり", "Sạch gần hết, cả mảng", "Hay dùng khi một khối lớn bị lấy đi trong một lần.", "棚の商品がごっそりなくなる"],
+    ["どっさり", "どっさり", "Cả đống, một lượng lớn", "Hay dùng cho số lượng đồ nhiều, chẳng hạn rất nhiều quà.", "土産をどっさり買う"],
+  ]],
 
 ]

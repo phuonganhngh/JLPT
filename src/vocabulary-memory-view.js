@@ -46,7 +46,64 @@ function waterMeasure(type, label, reference) {
   `))
 }
 
+function deliveryRoute(direct) {
+  const type = direct ? 'direct-route' : 'indirect-route'
+  const label = direct ? 'Nguồn tác động thẳng tới người nhận' : 'Tác động đến người nhận qua một khâu trung gian'
+  const middle = direct
+    ? '<path d="M63 36h119m-6-5 6 5-6 5"/>'
+    : '<path d="M63 36h34m-6-5 6 5-6 5m61-5h30m-6-5 6 5-6 5"/><circle cx="125" cy="36" r="14"/>'
+  return figure(type, label, svg('0 0 250 70', `
+    <g stroke="#568a78" stroke-width="2" fill="none"><circle cx="44" cy="36" r="14"/><circle cx="202" cy="36" r="14"/>${middle}</g>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="44" y="66">Nguồn</text>${direct ? '' : '<text x="125" y="66">Trung gian</text>'}<text x="202" y="66">Người nhận</text></g>
+  `))
+}
+
+function rainfall(heavy) {
+  const type = heavy ? 'heavy-rain' : 'light-rain'
+  const label = heavy ? 'Mưa to, các vệt nước rơi dày' : 'Mưa nhẹ, các vệt mưa nhỏ rơi đều'
+  const columns = heavy ? [37, 57, 77, 97, 117, 137, 157, 177, 197, 217] : [43, 83, 123, 163, 203]
+  const marks = columns.map(x => heavy ? `M${x} 20l-9 24m12-4-7 19` : `M${x} 33l-2 9`).join('')
+  return figure(type, label, svg('0 0 250 78', `
+    <path d="${marks}" fill="none" stroke="#659bbd" stroke-width="${heavy ? 3 : 2}" stroke-linecap="round"/>
+    <text x="125" y="75" text-anchor="middle" fill="currentColor" font-size="12">${heavy ? 'Mưa rào dồn dập' : 'Mưa nhẹ, rơi đều'}</text>
+  `))
+}
+
 const diagrams = {
+  'unit-price': () => figure('unit-price', 'Hai mức giá được quy về cùng một lượng một trăm gam', svg('0 0 250 84', `
+    <rect x="12" y="12" width="87" height="23" rx="4" fill="#aa8650" fill-opacity=".3"/>
+    <rect x="12" y="49" width="87" height="23" rx="4" fill="#568a78" fill-opacity=".24"/>
+    <path d="M107 23h26m-5-5 5 5-5 5m-21 32h26m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <g fill="currentColor" font-size="12">
+      <text x="18" y="27">100 g · 300円</text><text x="18" y="64">200 g · 500円</text>
+      <text x="141" y="27">300円 / 100 g</text><text x="141" y="64">250円 / 100 g</text>
+    </g>
+  `)),
+  'direct-route': () => deliveryRoute(true),
+  'indirect-route': () => deliveryRoute(false),
+  'last-minute': () => figure('last-minute', 'Mốc gửi 16 giờ 59 nằm sát hạn 17 giờ', svg('0 0 250 73', `
+    <path d="M12 42h226" stroke="#568a78" opacity=".55" stroke-width="2"/>
+    <path d="M173 31v23" stroke="#aa8650" stroke-width="3"/><path d="M194 23v36" stroke="#a24a40" stroke-width="3"/>
+    <g fill="currentColor" font-size="12"><text x="171" y="20" text-anchor="end">Gửi 16:59</text><text x="196" y="71" text-anchor="end">Hạn 17:00</text></g>
+  `)),
+  'daily-savings': () => figure('daily-savings', 'Mỗi ngày thêm một đồng, đến ngày thứ ba đã có ba đồng', svg('0 0 250 76', `
+    <g fill="#aa8650"><circle cx="45" cy="46" r="7"/><circle cx="125" cy="46" r="7"/><circle cx="125" cy="30" r="7"/><circle cx="205" cy="46" r="7"/><circle cx="205" cy="30" r="7"/><circle cx="205" cy="14" r="7"/></g>
+    <path d="M66 34h36m-6-5 6 5-6 5m50-5h36m-6-5 6 5-6 5" fill="none" stroke="#568a78" stroke-width="2"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="45" y="72">Ngày 1</text><text x="125" y="72">Ngày 2</text><text x="205" y="72">Ngày 3</text></g>
+  `)),
+  'heavy-rain': () => rainfall(true),
+  'light-rain': () => rainfall(false),
+  'broken-signal': () => figure('broken-signal', 'Tín hiệu âm thanh có ba đoạn, với khoảng hở giữa chúng', svg('0 0 250 72', `
+    <path d="M10 36h230" stroke="currentColor" stroke-dasharray="3 5" opacity=".4"/>
+    <path d="M16 36h8l5-14 6 28 6-14h13m29 0h8l5-14 6 28 6-14h18m31 0h8l5-14 6 28 6-14h35" fill="none" stroke="#568a78" stroke-width="2.5"/>
+    <text x="125" y="67" text-anchor="middle" font-size="12" fill="currentColor">Nghe được · mất tiếng · nghe lại</text>
+  `)),
+  'heavy-in-hand': () => figure('heavy-in-hand', 'Một vật nặng kéo tay cầm trĩu xuống', svg('0 0 250 73', `
+    <path d="M43 23h65l17 12h40" fill="none" stroke="#568a78" stroke-width="4" stroke-linecap="round"/>
+    <path d="M145 34v12m-11 0h23l9 19h-41Z" fill="#aa8650" fill-opacity=".5" stroke="#aa8650" stroke-width="2"/>
+    <path d="M190 28v30m-6-7 6 7 6-7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <text x="10" y="63" fill="currentColor" font-size="12">Tay bị kéo trĩu</text>
+  `)),
   'closed-door': () => figure('closed-door', 'Cánh cửa khép, lời chưa chia sẻ ở phía trong', svg('0 0 250 76', `
     <path d="M77 66V11h58v55" fill="#568a78" fill-opacity=".23" stroke="#568a78" stroke-width="3"/>
     <circle cx="123" cy="40" r="3" fill="#aa8650"/>
