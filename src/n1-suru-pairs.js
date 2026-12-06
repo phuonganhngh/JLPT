@@ -84,4 +84,7 @@ export const n1SuruPairs = [
   ['v-n1pdf-79524420145effe781c0', 'v-n1pdf-a3ff18c3ca3e0cb5f277'], // アドバイス
   ['v-n1pdf-c4316adaeb4e3f1a1787', 'v-n1pdf-cd6bce97ae03e463396a'], // リクエスト
   ['v-n1pdf-1228d11c2e1298657aee', 'v-n1pdf-d9f755ba48684fb7245e'], // コントロール
+  ['v-n1pdf-660ff58cd0902b63da9e', 'v-n1pdf-63c21bf11eb1a08cc52e'], // ロス
+  ['v-n1pdf-aeb7a40fb4494d71f9ed', 'v-n1pdf-46467cac034bbd8700b9'], // ジャンプ
+  ['v-n1pdf-c6dd4366d1d75ebaf811', 'v-n1pdf-274ade14b735f3ef0b4a'], // エラー
 ]

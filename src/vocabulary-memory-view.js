@@ -69,7 +69,41 @@ function rainfall(heavy) {
   `))
 }
 
+function switchDiagram(on) {
+  const type = on ? 'switch-on' : 'switch-off'
+  const label = on ? 'Nút gạt ở vị trí bật và bóng đèn sáng' : 'Nút gạt ở vị trí tắt và bóng đèn tắt'
+  return figure(type, label, svg('0 0 250 78', `
+    <rect x="35" y="25" width="75" height="28" rx="14" fill="#568a78" fill-opacity="${on ? '.31' : '.13'}" stroke="#568a78" stroke-width="2"/>
+    <circle cx="${on ? 95 : 50}" cy="39" r="10" fill="#568a78"/>
+    <path d="M112 39h45" stroke="#568a78" stroke-dasharray="${on ? '0' : '4 4'}" stroke-width="2"/>
+    <circle cx="182" cy="39" r="14" fill="#aa8650" fill-opacity="${on ? '.82' : '.0'}" stroke="#aa8650" stroke-width="2"/>
+    ${on ? '<path d="M182 20v-7m0 46v7m19-27h7m-51 0h-7" stroke="#aa8650" stroke-width="2"/>' : ''}
+    <text x="72" y="74" text-anchor="middle" fill="currentColor" font-size="12">${on ? 'Bật' : 'Tắt'}</text>
+  `))
+}
+
 const diagrams = {
+  'uneven-balance': () => figure('uneven-balance', 'Một cân có hai đĩa nghiêng lệch vì tải trọng hai bên khác nhau', svg('0 0 250 80', `
+    <path d="M125 37l-21 35h42Z" fill="#568a78" fill-opacity=".25" stroke="#568a78" stroke-width="2"/>
+    <path d="M52 23l146 28m-146-28v20m146 8v17" stroke="#568a78" stroke-width="2.5" fill="none"/>
+    <path d="M25 43h54M173 69h50" stroke="#aa8650" stroke-width="3"/>
+    <g fill="#aa8650"><circle cx="53" cy="36" r="6"/><circle cx="183" cy="62" r="6"/><circle cx="199" cy="62" r="6"/><circle cx="215" cy="62" r="6"/></g>
+  `)),
+  'switch-on': () => switchDiagram(true),
+  'switch-off': () => switchDiagram(false),
+  'sale-tag': () => figure('sale-tag', 'Giá cũ 3000 yên bị gạch và giá khuyến mãi còn 2000 yên', svg('0 0 250 79', `
+    <path d="M46 13h140l19 26-19 27H46Z" fill="#568a78" fill-opacity=".14" stroke="#568a78" stroke-width="2"/>
+    <circle cx="189" cy="40" r="4" fill="none" stroke="#568a78"/>
+    <text x="63" y="34" fill="currentColor" font-size="13">3.000円</text>
+    <path d="M59 29h53" stroke="#a24a40" stroke-width="2"/>
+    <text x="63" y="56" fill="currentColor" font-size="16" font-weight="700">2.000円</text>
+  `)),
+  bottleneck: () => figure('bottleneck', 'Nhiều món chờ trước điểm thắt chỉ đủ để qua từng món', svg('0 0 250 74', `
+    <path d="M13 14h65l47 15h102M13 61h65l47-15h102" fill="none" stroke="#568a78" stroke-width="2"/>
+    <g fill="#aa8650"><circle cx="35" cy="29" r="6"/><circle cx="35" cy="46" r="6"/><circle cx="61" cy="29" r="6"/><circle cx="61" cy="46" r="6"/><circle cx="87" cy="37" r="6"/><circle cx="132" cy="37" r="6"/></g>
+    <path d="M144 37h58m-8-5 8 5-8 5" stroke="#568a78" fill="none" stroke-width="2"/>
+    <text x="129" y="15" font-size="12" fill="currentColor">Chỗ thắt</text>
+  `)),
   'prevent-before': () => figure('prevent-before', 'Bước kiểm tra được đặt trước mốc sự cố có thể xảy ra', svg('0 0 250 80', `
     <path d="M21 41h208m-7-5 7 5-7 5" stroke="currentColor" opacity=".55" fill="none" stroke-width="2"/>
     <path d="M80 22v38" stroke="#568a78" stroke-width="4"/>
@@ -758,6 +792,7 @@ const diagrams = {
 }
 
 const semanticPictures = {
+  "product-return": '<rect class="memory-viewfinder" x="16" y="18" width="38" height="32" rx="3"/><rect class="memory-hill" x="106" y="19" width="37" height="31" rx="4"/><path class="memory-lead" d="M104 34H63m6-5-6 5 6 5"/><path class="memory-alternative" d="M30 25v17m90-18v19"/>',
   'barren-ground': '<path class="memory-hill" d="M12 26h136v34H12z"/><path class="memory-barrier" d="M47 26l12 10-9 9 10 15m-1-24 12 2m43-12-7 14 14 20m-14-20-13 7"/>',
   'no-progress': '<path class="memory-lead" d="M106 36c0 25-62 26-62 0s62-25 62 0m-7-6 7 6 7-6"/><path class="memory-alternative" d="M118 36h30"/><path class="memory-barrier" d="M139 27v18"/>',
   'worn-rock': '<path class="memory-viewfinder" d="M16 51l6-23 17-9 19 12v20Z"/><path class="memory-lead" d="M68 38h28m-6-5 6 5-6 5"/><path class="memory-hill" d="M111 52l10-15 9 15zm19 0 7-8 9 8zm-4-16 8-10 7 10Z"/>',

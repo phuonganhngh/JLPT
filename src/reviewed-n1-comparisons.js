@@ -2949,5 +2949,129 @@ export const reviewedN1Comparisons = [
     ["まるごと", "まるごと", "Nguyên cả, toàn bộ", "Dùng cho vật hoặc phần nguyên khối, chẳng hạn cả quả.", "トマトをまるごと使う"],
     ["まるっきり", "まるっきり", "Hoàn toàn, tuyệt nhiên", "Dùng khẩu ngữ để nhấn mức độ, thường với phủ định hoặc sự khác biệt.", "説明がまるっきり分からない"],
   ]],
+  ["オン・オフ", "オン là trạng thái bật. オフ là trạng thái tắt hoặc ngoài lúc hoạt động.", [
+    ["オン", "オン", "Bật, đang hoạt động", "Dùng khi khởi động chế độ hoặc thiết bị.", "通知をオンにする"],
+    ["オフ", "オフ", "Tắt, ngừng hoạt động", "Dùng cho nút tắt, thời gian nghỉ hoặc mức giảm giá như 20％オフ.", "音声をオフにする"],
+  ]],
+  ["アップ・ダウン", "Trong cách dùng lên xuống, nhìn mũi tên đi lên với アップ và đi xuống với ダウン.", [
+    ["アップ", "アップ", "Tăng lên, nâng lên", "Có thể dùng cho kỹ năng, lương hoặc chỉ số tăng.", "売上がアップした"],
+    ["ダウン", "ダウン", "Giảm xuống, ngừng hoạt động", "Có thể nói chỉ số đi xuống hoặc hệ thống bị ngừng.", "サーバーがダウンした"],
+  ]],
+  ["デマ・デモ", "Chữ cuối マ gợi tin sai lan truyền. モ gợi cuộc biểu tình; nghĩa demo giới thiệu dùng trong ngữ cảnh kỹ thuật.", [
+    ["デマ", "デマ", "Tin sai lệch, tin thất thiệt", "Tin không đúng lan qua lời nói hay mạng.", "デマを広めない"],
+    ["デモ", "デモ", "Biểu tình; buổi trình diễn thử", "Trong tin tức có デモ行進. Trong công nghệ có 製品デモ.", "駅前でデモが行われた"],
+  ]],
+  ["セーフ・セール", "Chữ cuối フ của セーフ là qua khỏi hoặc an toàn. ル của セール là đợt giảm giá.", [
+    ["セーフ", "セーフ", "An toàn, vừa kịp", "Dùng khi vừa qua ngưỡng cần thiết, hoặc phán định an toàn trong bóng chày.", "締め切りに間に合ってセーフだった"],
+    ["セール", "セール", "Đợt khuyến mãi, đợt giảm giá", "Tên hoạt động bán hàng với giá ưu đãi trong một thời gian.", "週末のセール"],
+  ]],
+  ["ディスク・デスク・リスク", "Đọc rõ âm đầu ディ／デ／リ. Nghĩ đến đĩa, bàn, và rủi ro.", [
+    ["ディスク", "ディスク", "Đĩa, vật dạng đĩa", "ディ là tổ hợp có chữ ィ nhỏ. Dùng cho đĩa dữ liệu hoặc vật thể tròn dạng đĩa.", "ディスクを挿入する"],
+    ["デスク", "デスク", "Bàn làm việc", "Đọc デ, không có ィ nhỏ. Dùng với bàn trong văn phòng hoặc phòng học.", "デスクに資料を置く"],
+    ["リスク", "リスク", "Rủi ro", "Đọc リ. Dùng khi đánh giá khả năng có kết quả bất lợi.", "リスクを減らす"],
+  ]],
+  ["ラベル・レベル", "Đổi âm đầu ラ thành レ là đổi từ nhãn sang mức độ.", [
+    ["ラベル", "ラベル", "Nhãn, mác", "Ghi tên, hạn hoặc thành phần trên vật.", "ボトルにラベルを貼る"],
+    ["レベル", "レベル", "Mức độ, trình độ", "Đặt năng lực hoặc tình trạng trên một thang mức.", "日本語のレベルを上げる"],
+  ]],
+  ["ライフ・ライブ", "Chữ cuối フ và ブ phân biệt đời sống với buổi biểu diễn trực tiếp.", [
+    ["ライフ", "ライフ", "Đời sống", "Thường ghép trong những từ nói cách sống hoặc giai đoạn đời người.", "ライフスタイルを見直す"],
+    ["ライブ", "ライブ", "Trực tiếp, buổi diễn trực tiếp", "Hay gặp khi đi xem ca nhạc hoặc phát trực tiếp.", "週末にライブを見に行く"],
+  ]],
+  ["フェア・ペア", "フェア（フェ）là công bằng hoặc một hội chợ. ペア（ペ）là một cặp.", [
+    ["フェア", "フェア", "Công bằng; hội chợ", "Trong フェアな判断 là công bằng. Khi đi với tên chủ đề sự kiện, có thể là hội chợ.", "フェアな条件で競う"],
+    ["ペア", "ペア", "Cặp, đôi", "Ghép hai người hoặc hai thứ cùng dùng.", "二人一組のペアを作る"],
+  ]],
+  ["クール・ドライ", "Cả hai có thể tả thái độ ít bộc lộ cảm xúc. クール dễ gợi vẻ bình tĩnh hoặc sành. ドライ nhấn ít tình cảm, thiên thực tế.", [
+    ["クール", "クール", "Điềm tĩnh, lạnh, sành điệu", "Trong lời khen có thể là bình tĩnh hoặc có vẻ ngầu.", "クールな表情"],
+    ["ドライ", "ドライ", "Khô; lạnh nhạt, thực tế", "Trong thái độ có thể nói ít để tình cảm chi phối.", "ドライな人間関係"],
+  ]],
+  ["シック・エレガント", "シック gợi sang nhã, tiết chế. エレガント gợi vẻ thanh lịch và duyên dáng.", [
+    ["シック", "シック", "Trang nhã, sang nhã", "Dễ gặp khi tả màu hoặc đồ phối có vẻ chững chạc, ít phô.", "シックな色合い"],
+    ["エレガント", "エレガント", "Thanh lịch, duyên dáng", "Có thể khen đường nét, cách di chuyển hoặc phong thái.", "エレガントな身のこなし"],
+  ]],
+  ["シビア・デリケート", "Quy định hoặc tiêu chí khắt khe, hay đề tài nhạy cảm cần xử lý cẩn thận?", [
+    ["シビア", "シビア", "Khắt khe, nghiêm ngặt", "Dùng với điều kiện khó đáp ứng hoặc cách đánh giá nghiêm.", "シビアな評価"],
+    ["デリケート", "デリケート", "Nhạy cảm, tinh tế", "Dùng khi lời nói hay vật liệu cần xử lý nhẹ nhàng và thận trọng.", "デリケートな問題"],
+  ]],
+  ["ノーマル・スペシャル", "Đối chiếu phiên bản thường với phiên bản dành riêng cho một dịp hoặc có thêm phần đặc biệt.", [
+    ["ノーマル", "ノーマル", "Loại thường, chế độ tiêu chuẩn", "Thường chỉ trạng thái hay mức mặc định.", "ノーマルモード"],
+    ["スペシャル", "スペシャル", "Đặc biệt", "Dùng cho thực đơn, chương trình hoặc phiên bản dành riêng.", "スペシャルメニュー"],
+  ]],
+  ["ローカル・グローバル", "ローカル giới hạn ở khu vực. グローバル xét trên phạm vi toàn cầu.", [
+    ["ローカル", "ローカル", "Địa phương, cục bộ", "Dùng cho tin, tuyến đường hay mạng trong phạm vi nhỏ.", "ローカルニュース"],
+    ["グローバル", "グローバル", "Toàn cầu", "Dùng khi hoạt động hay vấn đề trải ra nhiều nước, không bó trong một địa phương.", "グローバルな市場"],
+  ]],
+  ["ハード・ソフト", "Hai từ đổi nghĩa theo ngữ cảnh. Với vật liệu là cứng/mềm. Trong máy tính thường gợi thiết bị/phần mềm.", [
+    ["ハード", "ハード", "Cứng; phần cứng; khắc nghiệt", "Nói ハードな勤務 là công việc nặng, nói máy tính có thể chỉ thiết bị.", "ハードなスケジュール"],
+    ["ソフト", "ソフト", "Mềm; phần mềm", "Nói về tiếp xúc là mềm, trong máy tính thường là chương trình.", "会計ソフトを使う"],
+  ]],
+  ["アート・オート", "Âm đầu ア dài gợi nghệ thuật. オ dài gợi automatic, tự động.", [
+    ["アート", "アート", "Nghệ thuật", "Dùng trong thiết kế, tạo hình và hoạt động nghệ thuật.", "現代アート"],
+    ["オート", "オート", "Tự động", "Dùng trong tên chế độ hay tính năng tự thực hiện.", "オートモードに切り替える"],
+  ]],
+  ["シール・シーン", "Chữ cuối ル là tem dán. ン là cảnh của một tác phẩm hoặc tình huống.", [
+    ["シール", "シール", "Tem dán, nhãn dán", "Dùng khi dán tên hay ký hiệu lên một vật.", "名前のシールを貼る"],
+    ["シーン", "シーン", "Cảnh, phân đoạn", "Thường chỉ đoạn của phim hoặc một cảnh trong sinh hoạt.", "映画の印象的なシーン"],
+  ]],
+  ["ムード・モード", "Âm dài ムー gợi bầu không khí. モー gợi chế độ hoạt động.", [
+    ["ムード", "ムード", "Bầu không khí, tâm trạng", "Nói không khí chung của một nơi hay nhóm.", "落ち着いたムード"],
+    ["モード", "モード", "Chế độ, kiểu", "Có thể là chế độ của thiết bị hoặc trạng thái được đặt theo mục đích.", "省エネモードにする"],
+  ]],
+  ["ルート・ルール・ルーム", "Nghe âm cuối sau ルー. ト là đường đi, ル là quy tắc, ム là phòng.", [
+    ["ルート", "ルート", "Đường, lộ trình", "Dùng cho lối đi, tuyến giao hàng hay đường truyền.", "配送ルートを確認する"],
+    ["ルール", "ルール", "Quy tắc, luật", "Dùng khi phải theo đúng nội quy hoặc luật chơi.", "試合のルールを守る"],
+    ["ルーム", "ルーム", "Phòng, không gian riêng", "Hay gặp ở tên phòng theo chức năng.", "ミーティングルームを予約する"],
+  ]],
+  ["レース・レール", "Cùng レー. ス dùng cho cuộc đua hoặc vải ren. ル dùng cho đường ray.", [
+    ["レース", "レース", "Cuộc đua; ren", "Trong thể thao nói cuộc đua, trong may mặc có thể chỉ vật liệu ren.", "自転車のレースに出る"],
+    ["レール", "レール", "Đường ray, thanh dẫn", "Hai thanh dẫn để bánh xe hoặc bộ phận di chuyển theo hướng cố định.", "電車がレールの上を走る"],
+  ]],
+  ["ノブ・レバー", "Nắm và vặn một nút, hay kéo hoặc gạt một tay đòn?", [
+    ["ノブ", "ノブ", "Nút vặn, tay nắm", "Loại tay nắm dạng núm, thường xoay bằng cả bàn tay.", "ドアノブを回す"],
+    ["レバー", "レバー", "Tay gạt, đòn bẩy", "Dùng lực ở tay gạt để điều khiển chuyển động.", "レバーを引く"],
+  ]],
+  ["ポンプ・タンク", "ポンプ làm chất lỏng di chuyển. タンク chứa chất lỏng.", [
+    ["ポンプ", "ポンプ", "Máy bơm", "Dùng để đẩy nước, khí hay nhiên liệu.", "ポンプで水をくみ上げる"],
+    ["タンク", "タンク", "Bể, thùng chứa", "Dùng để chứa nước, nhiên liệu hoặc chất khác.", "タンクに水をためる"],
+  ]],
+  ["ブザー・チャイム", "ブザー gợi tiếng còi ù hoặc bíp báo hiệu. チャイム gợi tiếng chuông có âm rõ hoặc giai điệu.", [
+    ["ブザー", "ブザー", "Còi báo điện, tiếng bíp", "Thường báo hết giờ, báo động hoặc gọi chú ý.", "終了を知らせるブザーが鳴る"],
+    ["チャイム", "チャイム", "Chuông báo", "Gặp ở trường hoặc chuông cửa, nhiều khi nghe như đoạn nhạc ngắn.", "授業開始のチャイムが鳴る"],
+  ]],
+  ["バッグ・バックする", "バッグ kết thúc bằng グ, là túi. バック có ク, dùng với する để nói lùi.", [
+    ["バッグ", "バッグ", "Túi xách", "Dùng khi đựng đồ hoặc mang bên người.", "バッグに財布を入れる"],
+    ["バックする", "バックする", "Lùi lại", "Thường dùng với xe khi đi về phía sau.", "車をゆっくりバックさせる"],
+  ]],
+  ["ギフト・ゲスト", "ギフ là món quà; ゲス là người khách được mời.", [
+    ["ギフト", "ギフト", "Quà tặng", "Dùng với quà biếu hoặc sản phẩm đóng gói làm quà.", "ギフト用に包む"],
+    ["ゲスト", "ゲスト", "Khách, khách mời", "Dùng cho người được mời đến sự kiện hoặc chương trình.", "ゲストをステージに招く"],
+  ]],
+  ["ベスト・ラスト・リスト", "Cùng kết thúc スト. ベ là tốt nhất, ラ là đoạn cuối, リ là danh sách.", [
+    ["ベスト", "ベスト", "Tốt nhất, hết sức", "Hay gặp ベストを尽くす khi làm hết sức mình.", "試合でベストを尽くす"],
+    ["ラスト", "ラスト", "Cuối cùng, phần cuối", "Dùng khi nói lượt hay phần cuối.", "ラストシーン"],
+    ["リスト", "リスト", "Danh sách", "Dùng khi các tên, việc hoặc món đồ được liệt kê.", "参加者リストを作る"],
+  ]],
+  ["スコア・ストア・スペア", "スコア là điểm, ストア là cửa hàng, スペア là thứ dự phòng.", [
+    ["スコア", "スコア", "Điểm số", "Thường chỉ điểm trong trận hoặc bài kiểm tra.", "試合のスコアを記録する"],
+    ["ストア", "ストア", "Cửa hàng", "Dùng trong tên cửa hàng trực tuyến hoặc cửa hàng bán lẻ.", "オンラインストア"],
+    ["スペア", "スペア", "Đồ dự phòng", "Dùng cho vật có để thay khi cái chính hỏng hoặc thất lạc.", "スペアキーを作る"],
+  ]],
+  ["スケール・スペース", "スケール hỏi quy mô hoặc thang đo. スペース hỏi còn chỗ trống hay không.", [
+    ["スケール", "スケール", "Quy mô, thang đo", "Dùng để nói độ lớn của dự án hoặc mức trong phép đo.", "スケールの大きな計画"],
+    ["スペース", "スペース", "Không gian, chỗ trống", "Thường là phần chỗ để sử dụng, đỗ xe hoặc bố trí đồ.", "作業スペースを確保する"],
+  ]],
+  ["オーダー・オーナー", "Nghe ダ và ナ. オーダー là đơn đặt hoặc thao tác đặt. オーナー là người chủ.", [
+    ["オーダー", "オーダー", "Đơn đặt, việc đặt hàng", "Dùng khi gửi yêu cầu món ăn, sản phẩm hoặc thiết kế.", "料理をオーダーする"],
+    ["オーナー", "オーナー", "Chủ, chủ sở hữu", "Chỉ người đứng chủ cửa hàng, tài sản hay đội.", "店のオーナー"],
+  ]],
+  ["ヒーター・ヒーロー", "ヒーター có ター, làm ấm phòng. ヒーロー có ロー, là nhân vật anh hùng.", [
+    ["ヒーター", "ヒーター", "Máy sưởi", "Dùng để làm ấm phòng hoặc một bộ phận của thiết bị.", "ヒーターをつける"],
+    ["ヒーロー", "ヒーロー", "Anh hùng, nhân vật chính", "Thường dùng cho nhân vật được ngưỡng mộ hoặc vai chính trong truyện.", "物語のヒーロー"],
+  ]],
+  ["リーダー・レーダー", "リーダー bắt đầu bằng リ, là người dẫn dắt. レーダー bắt đầu bằng レ, là thiết bị phát hiện.", [
+    ["リーダー", "リーダー", "Trưởng nhóm, người dẫn dắt", "Chỉ người đứng ra hướng dẫn và điều phối nhóm.", "チームのリーダー"],
+    ["レーダー", "レーダー", "Ra-đa", "Dùng khi phát hiện vị trí bằng sóng, chẳng hạn mưa hay máy bay.", "気象レーダー"],
+  ]],
 
 ]
