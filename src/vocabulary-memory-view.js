@@ -83,6 +83,51 @@ function switchDiagram(on) {
 }
 
 const diagrams = {
+  'recovery-trend': () => figure('recovery-trend', 'Đường kết quả đã hạ xuống rồi quay đầu đi lên', svg('0 0 250 75', `
+    <path d="M15 11v53h219" fill="none" stroke="currentColor" opacity=".4"/>
+    <path d="M26 26h34l50 28h20l81-32m-10-2 10 2-5 9" fill="none" stroke="#568a78" stroke-width="3"/>
+    <circle cx="130" cy="54" r="4" fill="#aa8650"/>
+    <text x="183" y="57" text-anchor="middle" fill="currentColor" font-size="12">Hồi lại</text>
+  `)),
+  'first-train-time': () => figure('first-train-time', 'Mốc giờ tàu đầu tiên được khoanh trên trục thời gian buổi sáng', svg('0 0 250 76', `
+    <path d="M25 45h210m-7-5 7 5-7 5" fill="none" stroke="#568a78" stroke-width="2"/>
+    <circle cx="49" cy="45" r="9" fill="#aa8650" opacity=".75"/><circle cx="119" cy="45" r="4" fill="#568a78"/><circle cx="189" cy="45" r="4" fill="#568a78"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="49" y="25">Chuyến đầu</text><text x="49" y="70">05:10</text><text x="119" y="70">05:30</text><text x="189" y="70">05:50</text></g>
+  `)),
+  'break-even': () => figure('break-even', 'Thanh doanh thu dài bằng thanh chi phí, đủ bù chi', svg('0 0 250 83', `
+    <rect x="83" y="20" width="125" height="15" rx="3" fill="#568a78" opacity=".75"/>
+    <rect x="83" y="46" width="125" height="15" rx="3" fill="#aa8650" opacity=".64"/>
+    <path d="M208 16v50" stroke="currentColor" stroke-dasharray="4 4" opacity=".65"/>
+    <g fill="currentColor" font-size="12"><text x="14" y="32">Tiền thu</text><text x="14" y="58">Chi phí</text><text x="145" y="79" text-anchor="middle">Đủ bù chi</text></g>
+  `)),
+  footlights: () => figure('footlights', 'Một người đứng trong vùng đèn sân khấu nên được mọi người chú ý', svg('0 0 250 79', `
+    <path d="M12 64h225" stroke="#568a78" stroke-width="2"/>
+    <path d="M54 63l67-52 55 52Z" fill="#aa8650" opacity=".25"/>
+    <circle cx="122" cy="35" r="7" fill="#568a78"/><path d="M122 43v13m-10 7 10-7 10 7m-17-16h14" fill="none" stroke="#568a78" stroke-width="2.5"/>
+    <circle cx="54" cy="64" r="4" fill="#aa8650"/><circle cx="177" cy="64" r="4" fill="#aa8650"/>
+  `)),
+  'between-lines': () => figure('between-lines', 'Giữa hai dòng chữ có khoảng trống gợi phần ý người viết không nói thẳng', svg('0 0 250 76', `
+    <rect x="16" y="10" width="218" height="55" rx="5" fill="#568a78" fill-opacity=".14" stroke="#568a78"/>
+    <path d="M28 24h161M28 52h174" stroke="#568a78" stroke-width="2" opacity=".55"/>
+    <path d="M31 38h42m-6-5 6 5-6 5" stroke="#aa8650" stroke-width="2" fill="none"/>
+    <text x="82" y="42" fill="currentColor" font-size="13">Ý nằm giữa lời</text>
+  `)),
+  'practice-reps': () => figure('practice-reps', 'Qua nhiều lần thực hành, kinh nghiệm được tích lũy', svg('0 0 250 76', `
+    <path d="M16 57h55V43h56V31h54V19h54" fill="none" stroke="#568a78" stroke-width="3"/>
+    <g fill="#aa8650"><circle cx="43" cy="53" r="5"/><circle cx="99" cy="39" r="5"/><circle cx="154" cy="27" r="5"/><circle cx="209" cy="15" r="5"/></g>
+    <text x="126" y="74" text-anchor="middle" font-size="12" fill="currentColor">Thêm kinh nghiệm qua từng lần</text>
+  `)),
+  'setup-and-reveal': () => figure('setup-and-reveal', 'Chi tiết chiếc chìa khóa đầu truyện trở lại để mở cửa ở đoạn sau', svg('0 0 250 77', `
+    <circle cx="48" cy="29" r="8" fill="none" stroke="#aa8650" stroke-width="3"/>
+    <path d="M56 29h21v6m-7-6v5m21-4h61m-8-5 8 5-8 5" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <path d="M177 54V12h31v42M177 13l21 9v31l-21 1" fill="#568a78" fill-opacity=".21" stroke="#568a78" stroke-width="2"/>
+    <g fill="currentColor" font-size="12" text-anchor="middle"><text x="53" y="71">Gài chi tiết</text><text x="194" y="71">Hiểu tác dụng</text></g>
+  `)),
+  'ink-spreads': () => figure('ink-spreads', 'Một chấm mực sắc nét lan thành quầng nhòe trên giấy', svg('0 0 250 76', `
+    <g fill="#568a78" fill-opacity=".14" stroke="#568a78"><rect x="22" y="10" width="77" height="55" rx="4"/><rect x="151" y="10" width="77" height="55" rx="4"/></g>
+    <path d="M107 37h35m-6-6 6 6-6 6" fill="none" stroke="#aa8650" stroke-width="2"/>
+    <circle cx="61" cy="37" r="7" fill="#365b71"/><circle cx="190" cy="37" r="17" fill="#365b71" opacity=".19"/><circle cx="190" cy="37" r="12" fill="#365b71" opacity=".36"/><circle cx="190" cy="37" r="7" fill="#365b71"/>
+  `)),
   'hairline-crack': () => figure('hairline-crack', 'Một đường rạn nằm trên chiếc cốc chưa vỡ rời', svg('0 0 250 80', `
     <path d="M66 15h100l-8 53H74Zm100 9h16q14 0 14 12t-14 12h-21" fill="#568a78" fill-opacity=".16" stroke="#568a78" stroke-width="2"/>
     <path d="m118 15-6 17 10 7-9 10 7 12m2-22 11-4" fill="none" stroke="#a24a40" stroke-width="2.5"/>

@@ -3365,5 +3365,107 @@ export const reviewedN1Comparisons = [
     ["取り組む", "とりくむ", "Bắt tay vào, dành sức giải quyết", "Tập trung vào việc hoặc vấn đề cần làm.", "課題に取り組む"],
     ["のめり込む", "のめりこむ", "Say mê, bị cuốn sâu", "Dành quá nhiều chú ý hoặc thời gian vì bị cuốn hút.", "ゲームにのめり込む"],
   ]],
+  ["見合う・見合わせる", "仕事に見合う là tương xứng. 実施を見合わせる là tạm ngưng hoặc hoãn thực hiện.", [
+    ["見合う", "みあう", "Tương xứng", "Dùng に với mức, trách nhiệm hoặc giá trị làm căn cứ so.", "仕事に見合う報酬"],
+    ["見合わせる", "みあわせる", "Tạm hoãn, quyết định chưa làm", "Dùng を với việc dự định làm nhưng tạm gác vì điều kiện hiện tại.", "悪天候で出発を見合わせる"],
+  ]],
+  ["異議を唱える・異論を唱える・不服を唱える", "Phản đối việc đã nêu, đưa lập luận khác, hay bày tỏ không chấp nhận cách giải quyết?", [
+    ["異議を唱える", "いぎをとなえる", "Nêu ý kiến phản đối", "Thường phản đối quyết định hoặc cách tiến hành từ tư cách người có liên quan.", "決定に異議を唱える"],
+    ["異論を唱える", "いろんをとなえる", "Đưa ra quan điểm khác", "Đưa cách nhìn khác với ý đang được đồng tình.", "従来の説に異論を唱える"],
+    ["不服を唱える", "ふふくをとなえる", "Bày tỏ không chấp nhận", "Phản đối vì không chấp nhận phán quyết, quyết định hoặc cách đối xử.", "処分に不服を唱える"],
+  ]],
+  ["始発電車・終電", "始 là chuyến đầu ngày. 終 là chuyến cuối ngày.", [
+    ["始発電車", "しはつでんしゃ", "Chuyến tàu điện đầu tiên", "Dùng khi đi chuyến sớm nhất trên tuyến, hoặc nói chuyến bắt đầu từ ga đó tùy ngữ cảnh.", "始発電車に乗る"],
+    ["終電", "しゅうでん", "Chuyến tàu điện cuối cùng", "Dùng khi nói giờ cuối còn có tàu chạy trong ngày.", "終電に間に合う"],
+  ]],
+  ["対等な関係・優位に立つ・優勢になる", "Quan hệ ngang hàng, đứng ở vị thế có lợi, hay diễn biến đang nghiêng về một bên?", [
+    ["対等な関係", "たいとうなかんけい", "Quan hệ ngang hàng", "Hai bên có quyền hoặc vị thế tương đương.", "対等な関係を築く"],
+    ["優位に立つ", "ゆういにたつ", "Đứng ở vị thế có lợi", "Thường nhìn lợi thế tương đối khi so với bên khác.", "競争で優位に立つ"],
+    ["優勢になる", "ゆうせいになる", "Trở nên áp đảo hơn, chiếm ưu thế", "Diễn biến cuộc cạnh tranh hoặc trận đấu chuyển theo hướng có lợi cho một bên.", "後半に優勢になる"],
+  ]],
+  ["動機を探る・動向を探る", "Cùng 探る. 機 hỏi nguyên do đã thúc đẩy hành động. 向 hỏi tình hình đang đi về hướng nào.", [
+    ["動機を探る", "どうきをさぐる", "Tìm động cơ", "Tìm lý do hoặc sức thúc đẩy đằng sau việc một người đã làm.", "行動の動機を探る"],
+    ["動向を探る", "どうこうをさぐる", "Tìm hiểu xu hướng", "Theo dõi diễn biến để đoán hướng sẽ thay đổi.", "市場の動向を探る"],
+  ]],
+  ["敬意を表する・謝意を表する", "Cùng 表する là biểu lộ ở văn phong trang trọng. 敬 là kính trọng. 謝 là cảm ơn hoặc xin lỗi tùy tình huống.", [
+    ["敬意を表する", "けいいをひょうする", "Bày tỏ sự kính trọng", "Thường hướng sự kính trọng tới đóng góp, thái độ hoặc người mình khâm phục.", "先人の努力に敬意を表する"],
+    ["謝意を表する", "しゃいをひょうする", "Bày tỏ lòng biết ơn", "Thường cảm ơn việc đã được hỗ trợ hoặc hợp tác.", "関係者に謝意を表する"],
+  ]],
+  ["歓声を上げる・悲鳴をあげる", "Cùng あげる. Chọn lời reo vui hay tiếng thét từ sợ hãi/đau đớn.", [
+    ["歓声を上げる", "かんせいをあげる", "Reo hò", "Dùng khi khán giả hay người chứng kiến vui mừng hoặc phấn khích.", "観客が歓声を上げる"],
+    ["悲鳴をあげる", "ひめいをあげる", "Kêu thét", "Dùng khi ai đó sợ, hoảng, đau hoặc bị dồn đến mức quá sức.", "大きな音に驚いて悲鳴をあげる"],
+  ]],
+  ["攻撃をかわす・挨拶を交わす", "Cùng かわす. Trong thể thao, かわす là né một động tác. 交わす là trao qua lại giữa người với người.", [
+    ["攻撃をかわす", "こうげきをかわす", "Né đòn hoặc động tác tấn công", "Trong thi đấu, chỉ tránh được pha tấn công của đối phương.", "試合で相手の攻撃をかわす"],
+    ["挨拶を交わす", "あいさつをかわす", "Chào hỏi nhau", "交 gợi qua lại. Hai người nói lời chào với nhau.", "近所の人と挨拶を交わす"],
+  ]],
+  ["見限る・見損なう", "見限る nhấn bỏ kỳ vọng và không tiếp tục trông cậy. 見損なう nhấn thất vọng vì đã đánh giá ai cao hơn thực tế.", [
+    ["見限る", "みかぎる", "Từ bỏ kỳ vọng vào ai hoặc việc gì", "Cho rằng khó còn triển vọng rồi ngừng tin tưởng hoặc đầu tư.", "将来性がないと見限る"],
+    ["見損なう", "みそこなう", "Đánh giá nhầm; thất vọng về ai", "Trong cách dùng về người, hành động của họ khiến mình phải hạ cách đánh giá.", "約束を破るなんて見損なった"],
+  ]],
+  ["意地を張る・意向に沿う", "意地を張る giữ ý của mình dù bất đồng. 意向に沿う làm theo mong muốn hay chủ trương của người khác.", [
+    ["意地を張る", "いじをはる", "Cố chấp giữ ý mình", "張る gợi giữ cho căng. Dùng khi không chịu nhường hoặc nhận sai.", "意地を張らずに謝る"],
+    ["意向に沿う", "いこうにそう", "Làm theo ý hướng, mong muốn", "沿う gợi đi dọc theo. Dùng khi điều chỉnh cách làm để phù hợp ý của một bên.", "依頼者の意向に沿う"],
+  ]],
+  ["不振が続く・不調を訴える", "Thành tích không tốt kéo dài, hay một người báo rằng cơ thể có vấn đề?", [
+    ["不振が続く", "ふしんがつづく", "Tình trạng yếu kém kéo dài", "Thường nói kết quả kinh doanh, thi đấu hoặc học tập chưa cải thiện.", "販売の不振が続く"],
+    ["不調を訴える", "ふちょうをうったえる", "Than phiền hoặc báo mình thấy không khỏe", "Thường nói người bệnh trình bày triệu chứng hay tình trạng bất thường.", "選手が体の不調を訴える"],
+  ]],
+  ["原形をとどめる・原点に戻る", "原形 là hình dạng ban đầu được giữ lại. 原点 là điểm xuất phát được quay về.", [
+    ["原形をとどめる", "げんけいをとどめる", "Giữ hình dáng ban đầu", "形 gợi đường nét trước khi thay đổi.", "建物は改修後も原形をとどめている"],
+    ["原点に戻る", "げんてんにもどる", "Trở về điểm xuất phát", "点 gợi mốc. Thường dùng khi xem lại mục tiêu hoặc lý do ban đầu.", "迷ったときは原点に戻る"],
+  ]],
+  ["経緯を説明する・詳細を伝える", "Kể sự việc đi tới đó như thế nào, hay chuyển từng thông tin cụ thể?", [
+    ["経緯を説明する", "けいいをせつめいする", "Giải thích đầu đuôi, diễn biến", "Nối các mốc hoặc bước theo thứ tự để người nghe hiểu nguyên do.", "合意に至った経緯を説明する"],
+    ["詳細を伝える", "しょうさいをつたえる", "Thông báo chi tiết", "Tập trung vào dữ kiện cụ thể như giờ, địa điểm hoặc nội dung.", "会議の詳細を参加者に伝える"],
+  ]],
+  ["採算がとれる・成果があがる", "Thu đủ bù chi, hay công sức đã cho kết quả?", [
+    ["採算がとれる", "さいさんがとれる", "Có thể bù chi, có tính hiệu quả tài chính", "Thường xét thu được bao nhiêu so với chi phí đã bỏ ra.", "この価格なら採算がとれる"],
+    ["成果があがる", "せいかがあがる", "Đạt được kết quả", "Kết quả có thể đến từ học tập, nghiên cứu hoặc thay cách làm.", "練習方法を変えると成果があがる"],
+  ]],
+  ["生計を立てる・家業を継ぐ", "Có cách kiếm sống, hay tiếp nối công việc kinh doanh vốn có của gia đình?", [
+    ["生計を立てる", "せいけいをたてる", "Kiếm sống, lo sinh kế", "Dùng で với công việc tạo ra thu nhập để sinh sống.", "翻訳の仕事で生計を立てる"],
+    ["家業を継ぐ", "かぎょうをつぐ", "Nối nghiệp gia đình", "Tiếp nhận việc kinh doanh hoặc nghề đã có trong gia đình.", "親の家業を継ぐ"],
+  ]],
+  ["態勢をとる・所定の位置", "Chuẩn bị tư thế hoặc cách bố trí để hành động, hay đi đến đúng nơi đã quy định?", [
+    ["態勢をとる", "たいせいをとる", "Bố trí, vào thế sẵn sàng", "Dùng khi sắp xếp con người hoặc cách tổ chức để có thể ứng phó.", "すぐ対応できる態勢をとる"],
+    ["所定の位置", "しょていのいち", "Vị trí đã quy định", "Nơi được định sẵn cho đồ vật hoặc công việc.", "器具を所定の位置に戻す"],
+  ]],
+  ["資格がない・権限を持つ", "Có đủ tư cách hay điều kiện để làm, và có được giao quyền quyết định, là hai câu hỏi khác nhau.", [
+    ["資格がない", "しかくがない", "Chưa đủ tư cách hoặc điều kiện", "Có thể thiếu giấy phép, điều kiện dự thi hoặc tư cách phù hợp.", "応募する資格がない"],
+    ["権限を持つ", "けんげんをもつ", "Có thẩm quyền", "Có quyền được giao để phê duyệt hoặc quyết định một việc.", "決裁の権限を持つ"],
+  ]],
+  ["内緒にする・公然の秘密", "Cùng nói bí mật. 内緒にする là chủ động giữ kín. 公然の秘密 là điều gọi là bí mật nhưng ai cũng biết.", [
+    ["内緒にする", "ないしょにする", "Giữ kín, giữ bí mật", "Người biết quyết định chưa nói ra cho người khác.", "この話は内緒にしてください"],
+    ["公然の秘密", "こうぜんのひみつ", "Bí mật mà ai cũng biết", "Mọi người đều biết, dù chưa công bố chính thức hoặc chưa nói thẳng.", "業界では公然の秘密だ"],
+  ]],
+  ["行間を読む・胸中を察する", "Đọc điều không viết ra trong lời, hay đoán tâm tư của một người?", [
+    ["行間を読む", "ぎょうかんをよむ", "Đọc ra ý ngầm", "Lấy chi tiết và cách diễn đạt làm dấu hiệu cho ý không viết thẳng.", "手紙の行間を読む"],
+    ["胸中を察する", "きょうちゅうをさっする", "Hiểu hoặc đoán tâm tư", "Dựa vào hoàn cảnh và dấu hiệu để hiểu người kia đang nghĩ hoặc cảm thấy gì.", "相手の胸中を察する"],
+  ]],
+  ["知恵を絞る・レモンをしぼる", "Cùng しぼる. Với chanh là ép cho ra nước. Với trí khôn là vắt óc tìm cách.", [
+    ["知恵を絞る", "ちえをしぼる", "Vắt óc, nghĩ hết cách", "Gắng nghĩ một giải pháp cụ thể cho vấn đề.", "解決のために知恵を絞る"],
+    ["レモンをしぼる", "レモンをしぼる", "Vắt chanh", "Dùng lực để lấy nước từ quả.", "レモンをしぼって果汁を加える"],
+  ]],
+  ["濃淡をつける・明暗を分ける", "Tạo độ đậm và nhạt trong một thứ, hay làm cho kết quả hai bên rẽ khác hướng?", [
+    ["濃淡をつける", "のうたんをつける", "Tạo độ đậm nhạt", "Tạo phần nhạt và đậm để nhìn rõ khác biệt.", "色に濃淡をつける"],
+    ["明暗を分ける", "めいあんをわける", "Phân ra hai kết quả trái ngược", "Một yếu tố làm một bên thuận lợi và bên kia thất lợi.", "最後の一手が明暗を分けた"],
+  ]],
+  ["異彩を放つ・片鱗を見せる", "Một nét lạ nổi hẳn giữa đám đông, hay một dấu nhỏ cho thấy còn có khả năng lớn hơn?", [
+    ["異彩を放つ", "いさいをはなつ", "Nổi bật với màu sắc riêng", "Từ tập thể có một người hoặc tác phẩm nổi bật vì khác biệt.", "展覧会で異彩を放つ作品"],
+    ["片鱗を見せる", "へんりんをみせる", "Bộc lộ một phần nhỏ", "Một dấu hiệu nhỏ cho thấy phẩm chất hoặc tài năng bên trong.", "才能の片鱗を見せる"],
+  ]],
+  ["軍配を上げる・采配を振る", "Tuyên bên nào thắng hoặc nhỉnh hơn, hay đứng ra điều phối người và việc?", [
+    ["軍配を上げる", "ぐんばいをあげる", "Công nhận một bên thắng", "Gặp ở thể thao hoặc khi đánh giá bên nào tốt hơn.", "審査員は若手の案に軍配を上げた"],
+    ["采配を振る", "さいはいをふる", "Điều hành, chỉ huy", "Gặp khi người phụ trách phân công và điều phối hoạt động.", "監督が采配を振る"],
+  ]],
+  ["文句を言う・難癖をつける", "Phàn nàn trực tiếp về điều không vừa ý, hay cố kiếm cớ bới móc?", [
+    ["文句を言う", "もんくをいう", "Than phiền, phàn nàn", "Nói ra điều mình không hài lòng.", "対応が遅いと文句を言う"],
+    ["難癖をつける", "なんくせをつける", "Bới móc, cố tìm cớ chê", "Hàm ý cố chỉ ra lỗi dù lý do thiếu thỏa đáng.", "些細な点に難癖をつける"],
+  ]],
+  ["疑念を抱く・偏見を持つ", "Nảy sinh nghi ngờ về một điều, hay đã có định kiến từ trước khi biết đủ?", [
+    ["疑念を抱く", "ぎねんをいだく", "Nảy sinh nghi ngờ", "Cảm thấy lời giải thích hoặc việc đang thấy có chỗ khó tin.", "説明に疑念を抱く"],
+    ["偏見を持つ", "へんけんをもつ", "Có định kiến", "Có cách nhìn thiên lệch về một người hay nhóm trước khi hiểu đầy đủ.", "人に対して偏見を持つ"],
+  ]],
 
 ]
