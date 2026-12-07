@@ -31,9 +31,20 @@ const adventures = [
 {"title":"月が消えたら","vi":"Nếu Mặt Trăng biến mất","world":"科学シミュレーション","episodes":[{"title":"海の変化","passage":"もし月が消えたら、海の潮の満ち引きは今より小さくなると考えられる。太陽も潮の満ち引きに影響するため、完全になくなるわけではない。","translation":"Nếu Mặt Trăng biến mất, thủy triều được dự đoán sẽ yếu hơn hiện nay. Vì Mặt Trời cũng ảnh hưởng đến thủy triều nên hiện tượng này không biến mất hoàn toàn.","question":"潮の満ち引きはどうなると考えられるか。","options":["完全になくなる。","今より小さくなる。","必ず大きくなる。"],"answer":1,"explanation":"太陽の影響も残る。","words":"月・海・太陽（補助語彙）","bridge":"もし～たら（復習）"}]},
 {"title":"世界の不思議な習慣","vi":"Những phong tục kỳ thú","world":"文化・伝説","episodes":[{"title":"あいさつの違い","passage":"友人が帰国した後、外国のあいさつについて話してくれた。国や地域によって、目上の人へのあいさつの仕方も違うそうだ。","translation":"Sau khi về nước, bạn kể về cách chào hỏi ở nước ngoài. Tùy quốc gia và vùng miền, cách chào người bề trên cũng khác nhau.","question":"何が国や地域によって違うか。","options":["生年月日。","給料。","あいさつの仕方。"],"answer":2,"explanation":"目上の人へのあいさつの仕方。","words":"友人・帰国・目上","bridge":"～によって（補助表現）"}]}
 ]
-const adventureKey = 'kitsune-n3-adventure-v1'
+const adventureKey = 'kitsune-n3-adventure-v2'
+const legacyAdventureKey = 'kitsune-n3-adventure-v1'
+const seriesIds = ['school','mars','ancient-city','yokai','future','time-travel','island','midnight-call','moon','customs']
+function episodeId(i,j) { return seriesIds[i]+'-'+(j+1) }
 function adventureProgress() {
-  try { return JSON.parse(localStorage.getItem(adventureKey) || '{}') || {} } catch { return {} }
+  try {
+    const current = JSON.parse(localStorage.getItem(adventureKey) || '{}') || {}
+    const legacy = JSON.parse(localStorage.getItem(legacyAdventureKey) || '{}') || {}
+    for (const [key,done] of Object.entries(legacy)) {
+      const [i,j] = key.split('-').map(Number)
+      if (done && adventures[i]?.episodes[j]) current[episodeId(i,j)] = true
+    }
+    return current
+  } catch { return {} }
 }
 const knownTargets = {"先輩":"v-n3-mimi-006","後輩":"v-n3-mimi-007","相手":"v-n3-mimi-009","友人":"v-n3-mimi-011","生年月日":"v-n3-mimi-013","故郷":"v-n3-mimi-017","年上":"v-n3-mimi-004","知り合い":"v-n3-mimi-010","生活":"v-n3-mimi-027","帰省":"v-n3-mimi-035","帰国":"v-n3-mimi-034","目上":"v-n3-mimi-005","～ふりをする":"g-n3-riki-098","～出す":"g-n3-riki-108","～始める":"g-n3-riki-101","～てはじめて":"g-n3-riki-102","～だらけ":"g-n3-riki-111","～がち":"g-n3-riki-110","～上げる":"g-n3-riki-106"}
 function targetButtons(ep, items) {
@@ -48,12 +59,12 @@ function adventureView(items = []) {
     <h2 id="n3-adventure-heading">未知の世界へ · N3 Adventure</h2>
     <p lang="vi">N4 → N3 · 15–20 phút/ngày. Bài đọc sáng tác bổ sung; không phải trích nguyên văn giáo trình. Các điểm học tập được mở rộng dần theo catalog N3.</p>
     <h3>今日のミッション</h3><p lang="vi">Ôn 3 phút → Từ vựng 4 phút → Ngữ pháp 3 phút → Đọc và thử thách 5 phút.</p>
-    ${adventures.map((series,i)=>`<details style="margin-block:12px"><summary><strong>${escape(series.title)}</strong> · ${escape(series.world)} · ${series.episodes.length ? series.episodes.filter((_,j)=>progress[i+'-'+j]).length+'/'+series.episodes.length : '準備中'}</summary><p lang="vi">${escape(series.vi)}</p>
-      ${series.episodes.map((ep,j)=>`<article data-n3-episode="${i}-${j}"><h3>${escape(ep.title)}</h3><p>${escape(ep.passage)}</p>
+    ${adventures.map((series,i)=>`<details style="margin-block:12px"><summary><strong>${escape(series.title)}</strong> · ${escape(series.world)} · ${series.episodes.length ? series.episodes.filter((_,j)=>progress[episodeId(i,j)]).length+'/'+series.episodes.length : '準備中'}</summary><p lang="vi">${escape(series.vi)}</p>
+      ${series.episodes.map((ep,j)=>`<article data-n3-episode="${i}-${j}" data-episode-id="${episodeId(i,j)}"><h3>${escape(ep.title)}</h3><p>${escape(ep.passage)}</p>
         <details><summary>ベトナム語訳</summary><p lang="vi">${escape(ep.translation)}</p></details>
         <p><strong>${escape(ep.question)}</strong></p>
         <fieldset style="border:0;padding:0"><legend>答えを選ぶ</legend>${ep.options.map((opt,k)=>`<label style="display:block;margin-block:8px"><input type="radio" name="n3-${i}-${j}" value="${k}"> ${escape(opt)}</label>`).join('')}</fieldset>
-        <button type="button" class="button secondary" data-n3-check>答えを確認</button><p role="status" data-n3-feedback lang="vi">${progress[i+'-'+j]?'完了 · Đã hoàn thành':''}</p>
+        <button type="button" class="button secondary" data-n3-check>答えを確認</button><p role="status" data-n3-feedback lang="vi">${progress[episodeId(i,j)]?'完了 · Đã hoàn thành':''}</p>
         <details><summary>学習ポイント・N4–N3 Bridge</summary><p lang="vi">${escape(ep.words)}</p><p lang="vi">${escape(ep.bridge)}</p><div class="actions">${targetButtons(ep,items)}</div></details>
       </article>`).join('')}
     </details>`).join('')}
@@ -69,7 +80,7 @@ function mountAdventure(root) {
       if (!selected) { feedback.textContent='答えを選んでください。'; return }
       if (Number(selected.value) !== ep.answer) { feedback.textContent='もう一度考えてみよう。 Hãy thử lại.'; return }
       feedback.textContent='正解！ '+ep.explanation
-      try { localStorage.setItem(adventureKey,JSON.stringify({...adventureProgress(),[article.dataset.n3Episode]:true})) } catch { feedback.textContent+=' (Không lưu được tiến độ.)' }
+      try { localStorage.setItem(adventureKey,JSON.stringify({...adventureProgress(),[episodeId(i,j)]:true})) } catch { feedback.textContent+=' (Không lưu được tiến độ.)' }
     })
   }
 }
