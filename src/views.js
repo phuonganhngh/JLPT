@@ -129,7 +129,7 @@ export function today(ctx) {
           <h3>${ui.review}</h3><strong class="task-number">${fmt(numbers.due)}</strong><p>${ui.due}${numbers.overdue ? ` · ${ui.overdue} ${fmt(numbers.overdue)}枚` : ''}</p>
           <small>${ui.recognition} ${fmt(numbers.recognition)} · ${ui.production} ${fmt(numbers.production)}</small>${link('review', `${ui.openReview} ${icon('arrow')}`, 'secondary')}</section>
         <section class="panel task-card task-learn"><span class="mini-icon lilac">${icon('learn')}</span>
-          <h3>${ui.currentUnit}</h3><strong>${unitAvailable ? unitTitlesJa[unit.id] : `${ctx.level}${ui.course}`}</strong>
+          <h3>${ui.currentUnit}</h3><strong>${unitAvailable ? (unitTitlesJa[unit.id] ?? escape(unit.title)) : `${ctx.level}${ui.course}`}</strong>
           <p${unitAvailable ? '' : ' lang="vi"'}>${unitAvailable ? (complete ? ui.done : `${ui.stage} ${progress + 1}/${unit.stages.length}`) : 'Mở giáo trình để bắt đầu học.'}</p>
           ${unitAvailable ? link('learn', `${complete ? ui.chooseUnit : progress ? ui.resume : ui.start} ${icon('arrow')}`, 'primary') : ctx.level === 'N2' ? link('reading/n2', 'N2 読解', 'primary') : courseAction}</section>
         <section class="panel task-card task-goals"><span class="mini-icon amber">${icon('spark')}</span>
@@ -166,13 +166,13 @@ function lessonChooser(ctx) {
     const saved = ctx.data.units[lesson.id] ?? 0
     const status = saved === lesson.stages.length ? ui.done : saved ? `${ui.stage} ${saved + 1}/${lesson.stages.length}` : ui.unstarted
     return `<button class="panel lesson-choice" type="button" data-action="select-lesson" data-id="${lesson.id}" aria-pressed="${lesson.id === ctx.lesson.id}">
-      <span>${unitTitlesJa[lesson.id]}</span><small>${status}</small></button>`
+      <span>${(unitTitlesJa[lesson.id] ?? escape(lesson.title))}</span><small>${status}</small></button>`
   }).join('')}</div>`
 }
 
 export function learn(ctx) {
   const unit = ctx.lesson
-  if (!unit) return heading(ui.learn, 'Bài học theo chủ đề') + blank(ui.noUnits, 'Bài học N1 cần gói giáo trình N1.', link('settings', ui.importCourse))
+  if (!unit) return heading(ui.learn, 'Bài học theo chủ đề') + blank(ui.noUnits, ctx.level === 'N3' ? 'Mở khóa học liệu N3 để bắt đầu.' : 'Bài học N1 cần gói giáo trình N1.', ctx.level === 'N3' ? link('library', 'N3 学習教材') : link('settings', ui.importCourse))
   const { words, grammar } = unitItems(ctx.items, unit)
   const saved = ctx.data.units[unit.id] ?? 0
   const stage = ctx.ui.stage ?? Math.min(saved, 4)
@@ -191,7 +191,7 @@ export function learn(ctx) {
     contents = `<p lang="vi">Đã thêm <strong>${started}</strong> trong số <strong>${words.length + grammar.length}</strong> mục của bài vào lịch ôn.</p>
       <p lang="vi">Xem các thẻ nhận biết và sản sinh đến hạn để tiếp tục.</p>${link('review', ui.openReview)}`
   }
-  return heading(unitTitlesJa[unit.id], unit.description) + lessonChooser(ctx) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>${ui.stages}</h2>
+  return heading((unitTitlesJa[unit.id] ?? escape(unit.title)), unit.description) + lessonChooser(ctx) + `<div class="lesson-layout"><aside class="panel lesson-steps"><h2>${ui.stages}</h2>
     ${unitStagesJa.map((title, index) => `<button type="button" data-action="stage" data-value="${index}" class="${stage === index ? 'selected' : ''}"><span>${saved > index ? icon('check') : index + 1}</span>${title}</button>`).join('')}</aside>
     <section class="panel content-panel"><div class="chapter-label">${ui.stage} ${stage + 1} / ${unitStagesJa.length}</div>${stage ? `<h2>${unitStagesJa[stage]}</h2>` : ''}${contents}
     <div class="actions${stage === unitStagesJa.length - 1 ? ' unit-pet-anchor' : ''}">${stage ? action('stage', ui.back, 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? ui.finishUnit : `${ui.next} ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
@@ -354,7 +354,7 @@ export function practiceView(ctx) {
     </section>
     <section class="practice-units" aria-labelledby="practice-units-title">
       <h2 id="practice-units-title" lang="ja">${ui.integratedPractice}</h2>
-      ${ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h3>${unitTitlesJa[ctx.lesson.id]}</h3>${practicePanel(ctx, 'practice')}</section>` :
+      ${ctx.lesson ? lessonChooser(ctx) + `<section class="panel content-panel"><h3>${(unitTitlesJa[ctx.lesson.id] ?? escape(ctx.lesson.title))}</h3>${practicePanel(ctx, 'practice')}</section>` :
         (ctx.level === 'N1' ? blank(ui.noPractice, 'Nhập giáo trình N1 để luyện theo bài học.', link('settings', ui.importCourse)) :
           blank(ui.noPractice, `Bài luyện theo giáo trình ${ctx.level} sẽ xuất hiện khi có tài liệu.`))}
     </section>
