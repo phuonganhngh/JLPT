@@ -26,7 +26,10 @@ const adventures = [
   {title:'妖怪の秘密',vi:'Bí mật Yōkai',world:'文化・伝説',episodes:[{"title":"年上の案内人","passage":"年上の知り合いが森を案内してくれた。石の像は眠っているふりをしていた。","translation":"Một người quen lớn tuổi dẫn đường trong rừng. Tượng đá giả vờ ngủ.","question":"石の像は何をしていたか。","options":["走っていた。","眠っているふりをしていた。","歌っていた。"],"answer":1,"explanation":"ふりをする: giả vờ.","words":"年上・知り合い","bridge":"～ふりをする"}]},
   {title:'100年後の世界',vi:'Thế giới sau 100 năm',world:'空想・異世界',episodes:[{"title":"未来の生活","passage":"未来の生活では、ロボットが家事を始めると、人は自由な時間を楽しめる。だが、運動不足になりがちだ。","translation":"Trong cuộc sống tương lai, khi robot bắt đầu làm việc nhà, con người có thể tận hưởng thời gian rảnh. Nhưng dễ thiếu vận động.","question":"どんな問題があるか。","options":["運動不足。","給料がない。","学校がない。"],"answer":0,"explanation":"～がち: thường có xu hướng.","words":"生活","bridge":"～がち"}]},
   {title:'時間旅行者の日記',vi:'Nhật ký người du hành thời gian',world:'空想・異世界',episodes:[{"title":"帰省の日","passage":"帰省した日、古い時計が動き出した。時計を持ったまま外に出ると、昔の故郷が見えた。","translation":"Ngày về quê, chiếc đồng hồ cũ bắt đầu chạy. Khi ra ngoài vẫn cầm đồng hồ, người du hành thấy quê hương ngày xưa.","question":"何を持ったまま外に出たか。","options":["地図。","時計。","手紙。"],"answer":1,"explanation":"時計を持ったまま。","words":"帰省・故郷","bridge":"～たまま・～出す"}]},
-  {title:'無人島からの脱出',vi:'Thoát khỏi đảo hoang',world:'冒険・探検',episodes:[{"title":"仲間との約束","passage":"友人と島に着いた。船が壊れたので、二人は木を集め始めた。日が暮れる前に小さな船を作り上げた。","translation":"Hai người bạn đến đảo. Vì thuyền hỏng, họ bắt đầu gom gỗ. Trước khi trời tối họ hoàn thành một chiếc thuyền nhỏ.","question":"日が暮れる前に何をしたか。","options":["帰国した。","休憩した。","船を作り上げた。"],"answer":2,"explanation":"作り上げる: làm hoàn thành.","words":"友人","bridge":"～始める・～上げる"}]}
+  {title:'無人島からの脱出',vi:'Thoát khỏi đảo hoang',world:'冒険・探検',episodes:[{"title":"仲間との約束","passage":"友人と島に着いた。船が壊れたので、二人は木を集め始めた。日が暮れる前に小さな船を作り上げた。","translation":"Hai người bạn đến đảo. Vì thuyền hỏng, họ bắt đầu gom gỗ. Trước khi trời tối họ hoàn thành một chiếc thuyền nhỏ.","question":"日が暮れる前に何をしたか。","options":["帰国した。","休憩した。","船を作り上げた。"],"answer":2,"explanation":"作り上げる: làm hoàn thành.","words":"友人","bridge":"～始める・～上げる"}]},
+{"title":"夜中の電話","vi":"Cuộc gọi lúc nửa đêm","world":"怪談・ホラー","episodes":[{"title":"知らない声","passage":"夜中に電話が鳴り出した。相手は友人のふりをしていたが、私の名前を知らなかった。私は電話を切った。","translation":"Nửa đêm điện thoại reo. Người bên kia giả làm bạn tôi nhưng không biết tên tôi. Tôi cúp máy.","question":"なぜ相手を疑ったか。","options":["名前を知らなかったから。","電話が壊れたから。","友人が来たから。"],"answer":0,"explanation":"相手は私の名前を知らなかった。","words":"相手・友人","bridge":"～出す・～ふりをする"}]},
+{"title":"月が消えたら","vi":"Nếu Mặt Trăng biến mất","world":"科学シミュレーション","episodes":[{"title":"海の変化","passage":"もし月が消えたら、海の潮の満ち引きは今より小さくなると考えられる。太陽も潮の満ち引きに影響するため、完全になくなるわけではない。","translation":"Nếu Mặt Trăng biến mất, thủy triều được dự đoán sẽ yếu hơn hiện nay. Vì Mặt Trời cũng ảnh hưởng đến thủy triều nên hiện tượng này không biến mất hoàn toàn.","question":"潮の満ち引きはどうなると考えられるか。","options":["完全になくなる。","今より小さくなる。","必ず大きくなる。"],"answer":1,"explanation":"太陽の影響も残る。","words":"月・海・太陽（補助語彙）","bridge":"もし～たら（復習）"}]},
+{"title":"世界の不思議な習慣","vi":"Những phong tục kỳ thú","world":"文化・伝説","episodes":[{"title":"あいさつの違い","passage":"友人が帰国した後、外国のあいさつについて話してくれた。国や地域によって、目上の人へのあいさつの仕方も違うそうだ。","translation":"Sau khi về nước, bạn kể về cách chào hỏi ở nước ngoài. Tùy quốc gia và vùng miền, cách chào người bề trên cũng khác nhau.","question":"何が国や地域によって違うか。","options":["生年月日。","給料。","あいさつの仕方。"],"answer":2,"explanation":"目上の人へのあいさつの仕方。","words":"友人・帰国・目上","bridge":"～によって（補助表現）"}]}
 ]
 const adventureKey = 'kitsune-n3-adventure-v1'
 function adventureProgress() {
@@ -71,7 +74,12 @@ const activities = [
   {id:'escape-lock', title:'脱出ゲーム', prompt:'鍵の番号は「青→赤→白」。青は2、赤は5、白は8。番号を入力しよう。', answer:'258', hint:'色の順番に数字を並べる。'},
   {id:'grammar-diary', title:'冒険日記', prompt:'友人は窓を開けた（　）、部屋を出た。閉めていない状態を表す言葉をひらがなで入力。', answer:'まま', hint:'状態を変えずに行動する。'},
   {id:'future-news', title:'未来ニュース', prompt:'未来のニュースを書こう。生活・友人・～がち のうち二つを使って一文を書く。', writing:true, sample:'未来の生活では、友人と直接会う機会が少なくなりがちだ。'},
-  {id:'what-if', title:'もしもシリーズ', prompt:'もし100年前に行けたら、何をしたいですか。日本語で一文を書く。', writing:true, sample:'もし100年前に行けたら、故郷の昔の生活を見てみたい。'}
+  {id:'what-if', title:'もしもシリーズ', prompt:'もし100年前に行けたら、何をしたいですか。日本語で一文を書く。', writing:true, sample:'もし100年前に行けたら、故郷の昔の生活を見てみたい。'},
+{"id":"mystery-file","title":"怪談ファイル","prompt":"記録：部屋には誰もいなかった。窓は開いたままだった。閉まっていなかったものは？","answer":"窓","hint":"開いたままのものを探そう。"},
+{"id":"world-mystery","title":"世界の謎","prompt":"古い地図に町の名前が二つある。理由を一つ考えて、日本語で仮説を書こう。","writing":true,"sample":"昔は二つの町があったのかもしれない。"},
+{"id":"yokai-guide","title":"妖怪図鑑","prompt":"架空の妖怪を一つ考え、名前と特徴を日本語で書こう。","writing":true,"sample":"鏡の妖怪：人間のふりをする妖怪。"},
+{"id":"fact-hypothesis","title":"真実か嘘か","prompt":"「月が消えると潮の満ち引きは完全になくなる。」正しいなら○、誤りなら×を入力。","answer":"×","hint":"太陽も潮の満ち引きに影響する。"},
+{"id":"story-sequence","title":"連続ストーリー","prompt":"学校の七不思議：音楽室→肖像画→電話→階段→（　）。次の場所を漢字で入力。","answer":"鏡","hint":"第5話の題名を確認しよう。"}
 ]
 function activityView() {
   return `<section class="panel content-panel"><h2>冒険チャレンジ</h2>
@@ -98,7 +106,7 @@ function mountActivities(root) {
       if(a.writing) {
         feedback.textContent='自己チェック：例文と比べて、意味と文法を確認しよう。'
         try { localStorage.setItem(activityKey,JSON.stringify({...JSON.parse(localStorage.getItem(activityKey)||'{}'),[a.id]:answer})) } catch { feedback.textContent+=' 保存できませんでした。' }
-      } else feedback.textContent=answer===a.answer?'正解！':'もう一度考えてみよう。'
+      } else feedback.textContent=answer===a.answer.normalize('NFKC')?'正解！':'もう一度考えてみよう。'
     })
   }
   const mass=root.querySelector('[data-n3-mass]')
