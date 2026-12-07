@@ -55,7 +55,7 @@ async function decryptWithPassword(envelope, password) {
   }
 }
 
-export async function unlockCourse(envelope, accessKey) {
+export async function unlockCourseBytes(envelope, accessKey) {
   const code = accessKey.trim()
   if (!code) throw new Error('Hãy nhập mã mở giáo trình.')
   if (envelope.version !== 1 || typeof envelope.iv !== 'string' || typeof envelope.ciphertext !== 'string') {
@@ -66,5 +66,9 @@ export async function unlockCourse(envelope, accessKey) {
     if (!envelope.password) throw new Error('Mã mở giáo trình không đúng.')
     plaintext = await decryptWithPassword(envelope, code)
   }
-  return JSON.parse(new TextDecoder().decode(plaintext))
+  return plaintext
+}
+
+export async function unlockCourse(envelope, accessKey) {
+  return JSON.parse(new TextDecoder().decode(await unlockCourseBytes(envelope, accessKey)))
 }

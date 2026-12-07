@@ -13,6 +13,7 @@ import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
+import { n3Materials } from './n3-materials.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
 const icons = {
@@ -114,7 +115,8 @@ export function today(ctx) {
   const unitAvailable = Boolean(unit)
   const complete = unit && progress === unit.stages.length
   const locked = ctx.level === 'N1' && ctx.needsUnlock
-  const courseAction = locked ? link('unlock', ui.n1Unlock, 'primary') : link('settings', ui.importCourse, 'primary')
+  const courseAction = ctx.level === 'N3' ? link('library', 'N3 PDF教材', 'primary')
+    : locked ? link('unlock', ui.n1Unlock, 'primary') : link('settings', ui.importCourse, 'primary')
   return `<div class="welcome">
       <p class="date-heading">${escape(new Intl.DateTimeFormat('ja-JP', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))}</p>
       <h1>${game.focus ? ui.today : ui.todayWithFox}</h1></div>
@@ -205,6 +207,7 @@ export function library(ctx) {
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
+    (ctx.level === 'N3' ? n3Materials() : '') +
     (!ctx.items.length ? blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse)) :
     `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}

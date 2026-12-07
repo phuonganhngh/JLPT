@@ -21,6 +21,7 @@ import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
+import { mountN3Materials } from './n3-materials.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
 import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
@@ -49,6 +50,7 @@ let ui = {}
 let toastTimer
 let busy = false
 let petRoute
+let unmountN3Materials
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
 
 function route() {
@@ -90,7 +92,9 @@ const sync = lockedCourse ? createSyncPanel(root, {
 function render(petEvent) {
   if (dokkaiLocation(location.hash)) level = 'N2'
   const ctx = context()
+  unmountN3Materials?.()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  unmountN3Materials = ctx.level === 'N3' && ctx.route === 'library' ? mountN3Materials(root) : undefined
   const dokkai = root.querySelector('[data-dokkai]')
   if (dokkai) void mountDokkai(dokkai, ctx.hash)
   if (sync) {
