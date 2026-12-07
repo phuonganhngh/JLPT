@@ -2,6 +2,28 @@ import { openDB } from 'idb'
 import { emptyState } from './model.js'
 import { emptyGame, reconcileGame, restoreGame } from './kitsune.js'
 
+
+// Editorial semantic corrections to installed N3 data; IDs and source references stay intact.
+const n3Vietnamese = {
+  'v-n3-mimi-006': ['先輩', 'Tiền bối, người đi trước'],
+  'v-n3-mimi-007': ['後輩', 'Hậu bối, người vào sau'],
+  'v-n3-mimi-011': ['友人', 'Bạn bè, người bạn (trang trọng hơn 友達; không nhất thiết là bạn thân)'],
+}
+function correctVietnamese(data) {
+  let changed = false
+  for (const pack of Object.values(data.packs ?? {})) {
+    if (pack.level !== 'N3') continue
+    for (const item of pack.items) {
+      const correction = n3Vietnamese[item.id]
+      if (correction && item.jp === correction[0] && item.vi !== correction[1]) {
+        item.vi = correction[1]
+        changed = true
+      }
+    }
+  }
+  return changed
+}
+
 const workspaceName = import.meta.env?.MODE === 'hosted-sync-preview' ? 'kotoba-jlpt-sync-preview' : 'kotoba-jlpt'
 const open = () => openDB(workspaceName, 1, {
   upgrade(db) {
@@ -14,7 +36,7 @@ export async function load() {
   try {
     const tx = db.transaction('workspace')
     const [record, game] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
-    if (!game) return await update(() => {})
+    if (!game || (record && correctVietnamese(record))) return await update(() => {})
     return { ...(record ?? emptyState()), game: restoreGame(game) }
   } finally {
     db.close()
@@ -28,6 +50,7 @@ export async function update(change) {
     const [record, storedGame] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
     const data = { ...(record ?? emptyState()), game: storedGame ? restoreGame(storedGame) : emptyGame() }
     const next = change(data) ?? data
+    correctVietnamese(next)
     const { game, ...learning } = next
     const nextGame = reconcileGame(learning, game)
     await Promise.all([tx.store.put(learning, 'main'), tx.store.put(nextGame, 'kitsune'), advanceRevision(tx.store)])
