@@ -50,7 +50,23 @@ export const lessonUnits = [
   ...additionalLessons.map(lesson => ({ ...lesson, stages: unit.stages })),
 ]
 
+const n3Themes = [["school","怪談・ホラー",["先輩","後輩","相手","友人"],98,"友人は眠っている（　）。",["ふりをした","だらけだ","がちだ"],"Người bạn giả vờ ngủ.","My friend pretended to sleep.","友人は眠っているふりをした。"],["adventure","冒険・探検",["故郷","出身","観光","帰省"],102,"故郷に帰って（　）、町の変化に気づいた。",["初めて","だらけ","きり"],"Chỉ sau khi về quê tôi mới nhận ra sự thay đổi của thị trấn.","Only after returning home did I notice the changes.","故郷に帰って初めて、町の変化に気づいた。"],["science","科学シミュレーション",["成長","生活","休憩","年"],101,"植物が成長し（　）。",["始めた","だらけだ","ふりだ"],"Cây bắt đầu phát triển.","The plant began to grow.","植物が成長し始めた。"],["culture","文化・伝説",["年上","目上","知り合い","誕生"],100,"日本の文化は（　）、世界の文化も学びたい。",["もちろん","だらけ","がち"],"Tôi muốn học cả văn hóa Nhật và văn hóa thế giới.","I want to learn both Japanese and world cultures.","日本の文化はもちろん、世界の文化も学びたい。"],["fantasy","空想・異世界",["生活","成人","生年月日","帰国"],111,"未来の町はロボット（　）だった。",["だらけ","ふり","はじめ"],"Thành phố tương lai đầy robot.","The future city was full of robots.","未来の町はロボットだらけだった。"]]
+function n3Units(items) {
+  return n3Themes.flatMap(([key,title,terms,number,prompt,options,promptVi,promptEn,example])=>{
+    const words=terms.filter(term=>items.some(item=>item.kind==='vocabulary'&&item.jp===term))
+    const grammar=items.find(item=>item.id==='g-n3-riki-'+String(number).padStart(3,'0'))
+    if(!words.length||!grammar) return []
+    return [{id:'n3-'+key,title,description:'Học từ vựng và ngữ pháp N3 theo chủ đề khám phá.',words,patterns:[grammar.jp],stages:unit.stages,
+      drill:{instruction:'Chọn mẫu phù hợp.',prompt,options,answer:0,target:grammar.jp,explanation:grammar.vi},
+      practice:{promptVi,promptEn,example,targets:[...words,grammar.jp]},
+      journey:{id:'n3-'+key,title,layout:'groups',links:[],summary:[example,promptEn,promptVi],nodes:words.map((term,i)=>{
+        const item=items.find(x=>x.kind==='vocabulary'&&x.jp===term)
+        return {id:'n3-'+key+'-'+i,role:'',jp:term,kana:item.kana||'',en:item.en||'',vi:item.vi,words:[term]}
+      })}}]
+  })
+}
 export function availableUnits(items, level) {
+  if (level === 'N3') return n3Units(items)
   if (level !== 'N1') return []
   return lessonUnits.filter(lesson => {
     const { words, grammar } = unitItems(items, lesson)
