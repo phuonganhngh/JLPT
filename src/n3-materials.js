@@ -11,15 +11,22 @@ const materials = [
 const adventures = [
   { title:'学校の七不思議', vi:'Bảy bí ẩn trường học', world:'怪談・ホラー', episodes:[
     {title:'誰もいない音楽室', passage:'夜の学校には誰もいないはずだった。しかし、音楽室からピアノの音が聞こえてきた。先生がドアを開けると、音は突然止まった。', translation:'Đáng lẽ không có ai ở trường vào ban đêm. Tuy nhiên, tiếng đàn piano vang lên từ phòng âm nhạc. Khi giáo viên mở cửa, âm thanh đột nhiên dừng lại.', question:'先生がドアを開けたとき、何が起こったか。', options:['音が大きくなった。','音が止まった。','誰かが部屋に入った。'], answer:1, explanation:'突然止まった: đột nhiên dừng lại.', words:'突然（とつぜん）: đột nhiên・音（おと）: âm thanh・～はずだ: theo lý thì', bridge:'N4 ～と思う → N3 ～はずだ: suy đoán có căn cứ.'}
+,
+{"title":"動く肖像画","passage":"先輩と後輩は音楽室を出た。廊下の肖像画の目が動き出した。二人は気づかないふりをした。","translation":"Đàn anh và đàn em rời phòng nhạc. Mắt bức chân dung ngoài hành lang bắt đầu chuyển động. Hai người giả vờ không nhận ra.","question":"二人はどうしたか。","options":["絵を外した。","気づかないふりをした。","家に帰った。"],"answer":1,"explanation":"ふりをする: giả vờ.","words":"先輩・後輩","bridge":"～ふりをする"},
+{"title":"夜中の電話","passage":"電話が鳴り出した。相手は名前を言わないまま、鏡を探してほしいと言った。","translation":"Điện thoại bất chợt reo. Người bên kia không nói tên mà nhờ tìm chiếc gương.","question":"相手は何を頼んだか。","options":["鏡を探すこと。","名前を書くこと。","電話を切ること。"],"answer":0,"explanation":"頼まれたのは鏡を探すこと。","words":"相手","bridge":"～たまま・～出す"},
+{"title":"消えた階段","passage":"二人は階段を上り始めた。しかし、途中で階段が消えた。先輩は壁の小さな地図を見つけた。","translation":"Hai người bắt đầu lên cầu thang. Nhưng giữa chừng cầu thang biến mất. Đàn anh tìm thấy bản đồ nhỏ trên tường.","question":"先輩は何を見つけたか。","options":["電話。","鏡。","地図。"],"answer":2,"explanation":"壁に地図があった。","words":"先輩","bridge":"～始める"},
+{"title":"鏡の中の世界","passage":"地図を見て初めて、鏡の場所が分かった。鏡には友人の姿が映っていたが、友人はそこにいなかった。","translation":"Chỉ sau khi xem bản đồ họ mới biết vị trí gương. Trong gương hiện bóng người bạn, nhưng bạn ấy không ở đó.","question":"いつ鏡の場所が分かったか。","options":["地図を見る前。","地図を見た後。","友人に会った後。"],"answer":1,"explanation":"～て初めて: chỉ sau khi làm mới biết.","words":"友人","bridge":"～てはじめて"},
+{"title":"秘密の教室","passage":"鏡の裏には鍵があった。鍵で開けた教室は古い紙だらけだった。一枚の紙に生年月日が書いてあった。","translation":"Sau gương có chìa khóa. Phòng học mở bằng chìa khóa đầy giấy cũ. Một tờ ghi ngày tháng năm sinh.","question":"紙には何が書いてあったか。","options":["生年月日。","給料。","出身。"],"answer":0,"explanation":"生年月日: ngày tháng năm sinh.","words":"生年月日","bridge":"～だらけ"},
+{"title":"最後の謎","passage":"その生年月日は先輩のものだった。実は友人が二人を驚かせるために仕掛けを作っていた。三人は笑い出した。","translation":"Ngày sinh ấy là của đàn anh. Thực ra người bạn đã tạo các trò bí ẩn để làm hai người bất ngờ. Cả ba bật cười.","question":"仕掛けを作ったのは誰か。","options":["先生。","後輩。","友人。"],"answer":2,"explanation":"友人が仕掛けを作った。","words":"先輩・友人","bridge":"～出す"}
   ]},
   {title:'火星での30日間',vi:'30 ngày trên sao Hỏa',world:'科学シミュレーション',episodes:[
     {title:'月の重力：出発前の実験',passage:'月の重力は地球の約6分の1です。同じ力でジャンプすると、地球より高く跳べます。火星へ行く前に、重力について勉強しましょう。',translation:'Trọng lực Mặt Trăng bằng khoảng 1/6 Trái Đất. Nếu nhảy với cùng lực trong điều kiện tương đương, có thể nhảy cao hơn. Trước khi đi sao Hỏa, hãy học về trọng lực.',question:'月ではどうなるか。',options:['地球より高く跳べる。','体が重くなる。','全く動けなくなる。'],answer:0,explanation:'地球より高く跳べる: có thể nhảy cao hơn trên Trái Đất.',words:'重力（じゅうりょく）: trọng lực・約（やく）: khoảng・実験（じっけん）: thí nghiệm',bridge:'N4 ～より・～前に: ôn cấu trúc so sánh và trình tự.'}
   ]},
-  {title:'消えた古代都市',vi:'Thành phố cổ biến mất',world:'冒険・探検',episodes:[]},
-  {title:'妖怪の秘密',vi:'Bí mật Yōkai',world:'文化・伝説',episodes:[]},
-  {title:'100年後の世界',vi:'Thế giới sau 100 năm',world:'空想・異世界',episodes:[]},
-  {title:'時間旅行者の日記',vi:'Nhật ký người du hành thời gian',world:'空想・異世界',episodes:[]},
-  {title:'無人島からの脱出',vi:'Thoát khỏi đảo hoang',world:'冒険・探検',episodes:[]}
+  {title:'消えた古代都市',vi:'Thành phố cổ biến mất',world:'冒険・探検',episodes:[{"title":"故郷の地図","passage":"友人は故郷の古い地図を持ってきた。地図を見て初めて、町の下に別の町があると気づいた。","translation":"Bạn mang bản đồ cũ của quê hương. Chỉ khi xem bản đồ mới nhận ra dưới thị trấn có một thị trấn khác.","question":"地図から何が分かったか。","options":["町の下に別の町がある。","友人が帰国した。","地図が新しい。"],"answer":0,"explanation":"町の下に別の町がある。","words":"友人・故郷","bridge":"～てはじめて"}]},
+  {title:'妖怪の秘密',vi:'Bí mật Yōkai',world:'文化・伝説',episodes:[{"title":"年上の案内人","passage":"年上の知り合いが森を案内してくれた。石の像は眠っているふりをしていた。","translation":"Một người quen lớn tuổi dẫn đường trong rừng. Tượng đá giả vờ ngủ.","question":"石の像は何をしていたか。","options":["走っていた。","眠っているふりをしていた。","歌っていた。"],"answer":1,"explanation":"ふりをする: giả vờ.","words":"年上・知り合い","bridge":"～ふりをする"}]},
+  {title:'100年後の世界',vi:'Thế giới sau 100 năm',world:'空想・異世界',episodes:[{"title":"未来の生活","passage":"未来の生活では、ロボットが家事を始めると、人は自由な時間を楽しめる。だが、運動不足になりがちだ。","translation":"Trong cuộc sống tương lai, khi robot bắt đầu làm việc nhà, con người có thể tận hưởng thời gian rảnh. Nhưng dễ thiếu vận động.","question":"どんな問題があるか。","options":["運動不足。","給料がない。","学校がない。"],"answer":0,"explanation":"～がち: thường có xu hướng.","words":"生活","bridge":"～がち"}]},
+  {title:'時間旅行者の日記',vi:'Nhật ký người du hành thời gian',world:'空想・異世界',episodes:[{"title":"帰省の日","passage":"帰省した日、古い時計が動き出した。時計を持ったまま外に出ると、昔の故郷が見えた。","translation":"Ngày về quê, chiếc đồng hồ cũ bắt đầu chạy. Khi ra ngoài vẫn cầm đồng hồ, người du hành thấy quê hương ngày xưa.","question":"何を持ったまま外に出たか。","options":["地図。","時計。","手紙。"],"answer":1,"explanation":"時計を持ったまま。","words":"帰省・故郷","bridge":"～たまま・～出す"}]},
+  {title:'無人島からの脱出',vi:'Thoát khỏi đảo hoang',world:'冒険・探検',episodes:[{"title":"仲間との約束","passage":"友人と島に着いた。船が壊れたので、二人は木を集め始めた。日が暮れる前に小さな船を作り上げた。","translation":"Hai người bạn đến đảo. Vì thuyền hỏng, họ bắt đầu gom gỗ. Trước khi trời tối họ hoàn thành một chiếc thuyền nhỏ.","question":"日が暮れる前に何をしたか。","options":["帰国した。","休憩した。","船を作り上げた。"],"answer":2,"explanation":"作り上げる: làm hoàn thành.","words":"友人","bridge":"～始める・～上げる"}]}
 ]
 const adventureKey = 'kitsune-n3-adventure-v1'
 function adventureProgress() {
@@ -29,7 +36,7 @@ function adventureView() {
   const progress = adventureProgress()
   return `<section class="panel content-panel" aria-labelledby="n3-adventure-heading">
     <h2 id="n3-adventure-heading">未知の世界へ · N3 Adventure</h2>
-    <p lang="vi">N4 → N3 · 15–20 phút/ngày. Bài mẫu độc lập, chưa đối chiếu từng trang giáo trình.</p>
+    <p lang="vi">N4 → N3 · 15–20 phút/ngày. Bài đọc sáng tác bổ sung; không phải trích nguyên văn giáo trình. Các điểm học tập được mở rộng dần theo catalog N3.</p>
     <h3>今日のミッション</h3><p lang="vi">Ôn 3 phút → Từ vựng 4 phút → Ngữ pháp 3 phút → Đọc và thử thách 5 phút.</p>
     ${adventures.map((series,i)=>`<details style="margin-block:12px"><summary><strong>${escape(series.title)}</strong> · ${escape(series.world)} · ${series.episodes.length ? series.episodes.filter((_,j)=>progress[i+'-'+j]).length+'/'+series.episodes.length : '準備中'}</summary><p lang="vi">${escape(series.vi)}</p>
       ${series.episodes.map((ep,j)=>`<article data-n3-episode="${i}-${j}"><h3>${escape(ep.title)}</h3><p>${escape(ep.passage)}</p>
