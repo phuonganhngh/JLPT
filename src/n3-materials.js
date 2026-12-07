@@ -64,6 +64,50 @@ function mountAdventure(root) {
   }
 }
 
+
+// Original supplementary activities, independent of protected textbook content.
+const activityKey = 'kitsune-n3-activities-v1'
+const activities = [
+  {id:'escape-lock', title:'脱出ゲーム', prompt:'鍵の番号は「青→赤→白」。青は2、赤は5、白は8。番号を入力しよう。', answer:'258', hint:'色の順番に数字を並べる。'},
+  {id:'grammar-diary', title:'冒険日記', prompt:'友人は窓を開けた（　）、部屋を出た。閉めていない状態を表す言葉をひらがなで入力。', answer:'まま', hint:'状態を変えずに行動する。'},
+  {id:'future-news', title:'未来ニュース', prompt:'未来のニュースを書こう。生活・友人・～がち のうち二つを使って一文を書く。', writing:true, sample:'未来の生活では、友人と直接会う機会が少なくなりがちだ。'},
+  {id:'what-if', title:'もしもシリーズ', prompt:'もし100年前に行けたら、何をしたいですか。日本語で一文を書く。', writing:true, sample:'もし100年前に行けたら、故郷の昔の生活を見てみたい。'}
+]
+function activityView() {
+  return `<section class="panel content-panel"><h2>冒険チャレンジ</h2>
+    ${activities.map(a=>`<details><summary>${escape(a.title)}</summary><p>${escape(a.prompt)}</p>
+      <form data-n3-activity="${a.id}"><label>回答 <input name="answer" required maxlength="300" autocomplete="off"></label>
+      <button class="button secondary" type="submit">${a.writing?'例文と比べる':'答えを確認'}</button></form>
+      <p role="status" data-activity-feedback></p>
+      <details><summary>${a.writing?'例文':'ヒント'}</summary><p>${escape(a.sample||a.hint)}</p></details></details>`).join('')}
+    <details><summary>科学シミュレーション</summary><p>地球での体重計の値を入力して、月での重さの目安を調べよう。</p>
+      <label>地球での値（kg相当） <input data-n3-mass type="number" min="0" max="500" step="0.1" value="60"></label>
+      <p role="status" data-n3-moon>月：約10.0 kg相当</p><p lang="vi">Khối lượng không đổi; trọng lượng trên Mặt Trăng khoảng 1/6 Trái Đất.</p></details>
+  </section>`
+}
+function mountActivities(root) {
+  for (const form of root.querySelectorAll('[data-n3-activity]')) {
+    const a = activities.find(x=>x.id===form.dataset.n3Activity)
+    const feedback = form.parentElement.querySelector('[data-activity-feedback]')
+    const input = form.elements.answer
+    try { if(a.writing) input.value=JSON.parse(localStorage.getItem(activityKey)||'{}')[a.id]||'' } catch {}
+    form.addEventListener('submit',event=>{
+      event.preventDefault()
+      const answer=input.value.trim().normalize('NFKC')
+      if(!answer) return
+      if(a.writing) {
+        feedback.textContent='自己チェック：例文と比べて、意味と文法を確認しよう。'
+        try { localStorage.setItem(activityKey,JSON.stringify({...JSON.parse(localStorage.getItem(activityKey)||'{}'),[a.id]:answer})) } catch { feedback.textContent+=' 保存できませんでした。' }
+      } else feedback.textContent=answer===a.answer?'正解！':'もう一度考えてみよう。'
+    })
+  }
+  const mass=root.querySelector('[data-n3-mass]')
+  if(mass) mass.addEventListener('input',()=>{
+    const n=mass.valueAsNumber
+    root.querySelector('[data-n3-moon]').textContent=Number.isFinite(n)&&n>=0&&n<=500?'月：約'+(n/6).toFixed(1)+' kg相当':'0〜500の数値を入力してください。'
+  })
+}
+
 export function n3Materials(installed) {
   const course = `<section class="panel content-panel n3-materials" aria-labelledby="n3-curriculum-heading">
     <h2 id="n3-curriculum-heading">N3 学習教材</h2>
@@ -73,7 +117,7 @@ export function n3Materials(installed) {
         <button class="button primary" type="submit">${installed ? '教材を更新' : '教材を読み込む'}</button></div>
     </form>
   </section>`
-  return course + adventureView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
+  return course + adventureView() + activityView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
     <h2 id="n3-materials-heading">N3 PDF教材</h2>
     <p lang="vi">Dùng mật khẩu riêng của N3 để mở tài liệu.</p>
     ${materials.map(({ id, title, category }) => `<form data-n3-material="${id}">
@@ -88,6 +132,7 @@ export function n3Materials(installed) {
 
 export function mountN3Materials(root) {
   mountAdventure(root)
+  mountActivities(root)
   const urls = new Set()
   for (const form of root.querySelectorAll('[data-n3-material]')) {
     form.addEventListener('submit', async event => {
