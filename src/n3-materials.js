@@ -2,6 +2,8 @@ import { unlockCourseBytes } from './hosted-course.js'
 import { escape } from './markup.js'
 
 const materials = [
+  { id: 'mimikara-1-100', title: 'Mimikara Oboeru từ vựng N3 · Trang 1–100', category: '語彙' },
+  { id: 'mimikara-101-270', title: 'Mimikara Oboeru từ vựng N3 · Trang 101–270', category: '語彙' },
   { id: 'riki-bunpou', title: 'Riki Online – Ebook Bunpou N3', category: '文法' },
 ]
 

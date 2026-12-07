@@ -154,6 +154,7 @@ button:disabled { cursor: default; }
 .chapter-label { color: var(--green); font-size: 11px; font-weight: 750; letter-spacing: .12em; margin-bottom: 10px; }
 .actions, .tags { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 16px; }
 .n3-materials { margin-block-end: 16px; }
+.n3-materials form + form { margin-block-start: 16px; padding-block-start: 16px; border-block-start: 1px solid var(--border); }
 .n3-materials .actions { margin-block-start: 8px; }
 .n3-materials input { max-width: 100%; width: min(100%, 16rem); }
 .n3-materials [hidden], .n3-materials [role="status"]:empty { display: none; }
