@@ -1,4 +1,5 @@
 const hostedN1Id = 'tettei-new-n1'
+export const hostedN3Id = 'kitsune-n3'
 export const hostedN1Revision = 3
 
 export function needsHostedCourseUpdate(packs) {

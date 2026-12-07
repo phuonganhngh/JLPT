@@ -57,8 +57,16 @@ function mountAdventure(root) {
   }
 }
 
-export function n3Materials() {
-  return adventureView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
+export function n3Materials(installed) {
+  const course = `<section class="panel content-panel n3-materials" aria-labelledby="n3-curriculum-heading">
+    <h2 id="n3-curriculum-heading">N3 学習教材</h2>
+    <p lang="vi">Gói hiện có gồm ngữ pháp Riki và các mục Mimikara đã đối chiếu.</p>
+    <form data-form="unlock-n3">
+      <div class="actions"><input type="password" name="access" aria-label="N3学習教材のパスワード" placeholder="N3のパスワード" autocomplete="current-password" required>
+        <button class="button primary" type="submit">${installed ? '教材を更新' : '教材を読み込む'}</button></div>
+    </form>
+  </section>`
+  return course + adventureView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
     <h2 id="n3-materials-heading">N3 PDF教材</h2>
     <p lang="vi">Dùng mật khẩu riêng của N3 để mở tài liệu.</p>
     ${materials.map(({ id, title, category }) => `<form data-n3-material="${id}">

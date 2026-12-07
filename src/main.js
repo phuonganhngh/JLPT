@@ -20,7 +20,7 @@ import { emptyState, validatePack, validateBackup, enroll, grade, practice, save
 import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
-import { installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
+import { hostedN3Id, installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
 import { mountN3Materials } from './n3-materials.js'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
 import { companionDialog, learningPet } from './kitsune-views.js'
@@ -463,6 +463,16 @@ root.addEventListener('submit', event => {
       await openHostedCourse(values.get('access'))
       location.hash = '#today'
       return
+    } else if (type === 'unlock-n3' && level === 'N3') {
+      const response = await fetch(`${import.meta.env.BASE_URL}n3-materials/v2/curriculum.json`, { cache: 'no-cache' })
+      if (!response.ok) throw new Error('Chưa tải được giáo trình N3. Hãy thử lại.')
+      const pack = validatePack(await unlockCourse(await response.json(), values.get('access')))
+      if (pack.level !== 'N3' || pack.datasetId !== hostedN3Id
+          || !Number.isInteger(pack.contentRevision) || pack.contentRevision < 1) {
+        throw new Error('Gói giáo trình N3 không đúng định dạng.')
+      }
+      await save(next => installHostedPack(next.packs, pack))
+      notice = 'Đã đọc giáo trình N3.'
     } else if (type === 'search') {
       Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
     } else if (type === 'study-note') {
