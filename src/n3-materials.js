@@ -135,25 +135,14 @@ function mountActivities(root) {
 }
 
 export function n3Materials(installed, items = []) {
-  const course = `<section class="panel content-panel n3-materials" aria-labelledby="n3-curriculum-heading">
+  const course = `<section class="panel content-panel unlock-panel" aria-labelledby="n3-curriculum-heading">
     <h2 id="n3-curriculum-heading">N3 学習教材</h2>
-    <p lang="vi">Gói hiện có gồm ngữ pháp Riki và các mục Mimikara đã đối chiếu.</p>
-    <form data-form="unlock-n3">
-      <div class="actions"><input type="password" name="access" aria-label="N3学習教材のパスワード" placeholder="N3のパスワード" autocomplete="current-password" required>
-        <button class="button primary" type="submit">${installed ? '教材を更新' : '教材を読み込む'}</button></div>
+    <form class="stack" data-form="unlock-n3">
+      <label>パスワード <input type="password" name="access" placeholder="パスワード" required autocomplete="off" spellcheck="false"></label>
+      <button class="button primary" type="submit">${installed ? '教材を更新' : 'ロックを解除'}</button>
     </form>
   </section>`
-  return course + adventureView(items) + activityView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
-    <h2 id="n3-materials-heading">N3 PDF教材</h2>
-    <p lang="vi">Dùng mật khẩu riêng của N3 để mở tài liệu.</p>
-    ${materials.map(({ id, title, category }) => `<form data-n3-material="${id}">
-      <h3><span class="pill green">${category}</span> <span lang="vi">${escape(title)}</span></h3>
-      <div class="actions"><input type="password" name="access" aria-label="N3のパスワード" placeholder="N3のパスワード" required>
-        <button class="button secondary" type="submit">ロックを解除</button></div>
-      <p role="status" lang="vi"></p>
-      <a class="button primary" target="_blank" rel="noopener" hidden>PDFを開く</a>
-    </form>`).join('')}
-  </section>`
+  return course + adventureView(items) + activityView()
 }
 
 export function mountN3Materials(root) {
