@@ -35,7 +35,7 @@ function node(step, icon, shared = '') {
   return `<details class="journey-node" data-node="${step.id}">
     <summary>
       <span class="journey-node-heading">
-        <span class="journey-node-role">${mapRolesJa[step.role]}</span>
+        <span class="journey-node-role">${(mapRolesJa[step.role] ?? '')}</span>
         <strong lang="ja">${phrase}</strong>
         <span class="journey-kana" lang="ja">${escape(step.kana)}</span>
       </span>
@@ -78,9 +78,9 @@ export function vocabularyJourney(ctx) {
     <header class="journey-header">
       <div><h2 id="journey-title">${ui.map}</h2><p lang="vi">Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
       <div class="journey-picker"><span id="journey-type-label">${ui.mapType}</span>
-        ${maps.length === 1 ? `<span class="pill green">${mapTypesJa[active.id]}</span>` : `<details><summary id="journey-type" aria-labelledby="journey-type-label journey-type-value"><span id="journey-type-value">${mapTypesJa[active.id]}</span><span class="journey-picker-chevron" aria-hidden="true"></span></summary>
+        ${maps.length === 1 ? `<span class="pill green">${(mapTypesJa[active.id] ?? escape(active.title))}</span>` : `<details><summary id="journey-type" aria-labelledby="journey-type-label journey-type-value"><span id="journey-type-value">${(mapTypesJa[active.id] ?? escape(active.title))}</span><span class="journey-picker-chevron" aria-hidden="true"></span></summary>
           <ul class="journey-options" aria-label="${ui.mapType}">
-            ${maps.map(map => `<li><button type="button" data-action="journey-kind" data-value="${map.id}" aria-pressed="${map === active}">${mapTypesJa[map.id]}</button></li>`).join('')}
+            ${maps.map(map => `<li><button type="button" data-action="journey-kind" data-value="${map.id}" aria-pressed="${map === active}">${(mapTypesJa[map.id] ?? escape(map.title))}</button></li>`).join('')}
           </ul>
         </details>`}
       </div>
