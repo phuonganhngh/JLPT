@@ -35,7 +35,14 @@ const adventureKey = 'kitsune-n3-adventure-v1'
 function adventureProgress() {
   try { return JSON.parse(localStorage.getItem(adventureKey) || '{}') || {} } catch { return {} }
 }
-function adventureView() {
+const knownTargets = {"先輩":"v-n3-mimi-006","後輩":"v-n3-mimi-007","相手":"v-n3-mimi-009","友人":"v-n3-mimi-011","生年月日":"v-n3-mimi-013","故郷":"v-n3-mimi-017","年上":"v-n3-mimi-004","知り合い":"v-n3-mimi-010","生活":"v-n3-mimi-027","帰省":"v-n3-mimi-035","帰国":"v-n3-mimi-034","目上":"v-n3-mimi-005","～ふりをする":"g-n3-riki-098","～出す":"g-n3-riki-108","～始める":"g-n3-riki-101","～てはじめて":"g-n3-riki-102","～だらけ":"g-n3-riki-111","～がち":"g-n3-riki-110","～上げる":"g-n3-riki-106"}
+function targetButtons(ep, items) {
+  const byId = new Map(items.map(item=>[item.id,item]))
+  const labels = (ep.words+'・'+ep.bridge).split('・').map(x=>x.trim())
+  const targets = [...new Set(labels.map(label=>knownTargets[label]).filter(Boolean))]
+  return targets.map(id=>byId.get(id)).filter(item=>item&&!item.replacedBy).map(item=>`<button type="button" class="button secondary" data-action="item" data-id="${escape(item.id)}">${escape(item.jp)}</button>`).join('')
+}
+function adventureView(items = []) {
   const progress = adventureProgress()
   return `<section class="panel content-panel" aria-labelledby="n3-adventure-heading">
     <h2 id="n3-adventure-heading">未知の世界へ · N3 Adventure</h2>
@@ -47,7 +54,7 @@ function adventureView() {
         <p><strong>${escape(ep.question)}</strong></p>
         <fieldset style="border:0;padding:0"><legend>答えを選ぶ</legend>${ep.options.map((opt,k)=>`<label style="display:block;margin-block:8px"><input type="radio" name="n3-${i}-${j}" value="${k}"> ${escape(opt)}</label>`).join('')}</fieldset>
         <button type="button" class="button secondary" data-n3-check>答えを確認</button><p role="status" data-n3-feedback lang="vi">${progress[i+'-'+j]?'完了 · Đã hoàn thành':''}</p>
-        <details><summary>学習ポイント・N4–N3 Bridge</summary><p lang="vi">${escape(ep.words)}</p><p lang="vi">${escape(ep.bridge)}</p></details>
+        <details><summary>学習ポイント・N4–N3 Bridge</summary><p lang="vi">${escape(ep.words)}</p><p lang="vi">${escape(ep.bridge)}</p><div class="actions">${targetButtons(ep,items)}</div></details>
       </article>`).join('')}
     </details>`).join('')}
   </section>`
@@ -116,7 +123,7 @@ function mountActivities(root) {
   })
 }
 
-export function n3Materials(installed) {
+export function n3Materials(installed, items = []) {
   const course = `<section class="panel content-panel n3-materials" aria-labelledby="n3-curriculum-heading">
     <h2 id="n3-curriculum-heading">N3 学習教材</h2>
     <p lang="vi">Gói hiện có gồm ngữ pháp Riki và các mục Mimikara đã đối chiếu.</p>
@@ -125,7 +132,7 @@ export function n3Materials(installed) {
         <button class="button primary" type="submit">${installed ? '教材を更新' : '教材を読み込む'}</button></div>
     </form>
   </section>`
-  return course + adventureView() + activityView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
+  return course + adventureView(items) + activityView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
     <h2 id="n3-materials-heading">N3 PDF教材</h2>
     <p lang="vi">Dùng mật khẩu riêng của N3 để mở tài liệu.</p>
     ${materials.map(({ id, title, category }) => `<form data-n3-material="${id}">
