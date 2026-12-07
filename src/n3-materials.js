@@ -60,10 +60,10 @@ function mountAdventure(root) {
 export function n3Materials() {
   return adventureView() + `<section class="panel content-panel n3-materials" aria-labelledby="n3-materials-heading">
     <h2 id="n3-materials-heading">N3 PDF教材</h2>
+    <p lang="vi">Dùng mật khẩu riêng của N3 để mở tài liệu.</p>
     ${materials.map(({ id, title, category }) => `<form data-n3-material="${id}">
       <h3><span class="pill green">${category}</span> <span lang="vi">${escape(title)}</span></h3>
-      <p lang="vi">Dùng mã hoặc mật khẩu mở giáo trình Kitsune.</p>
-      <div class="actions"><input type="password" name="access" aria-label="教材のパスワード" placeholder="教材のパスワード" required>
+      <div class="actions"><input type="password" name="access" aria-label="N3のパスワード" placeholder="N3のパスワード" required>
         <button class="button secondary" type="submit">ロックを解除</button></div>
       <p role="status" lang="vi"></p>
       <a class="button primary" target="_blank" rel="noopener" hidden>PDFを開く</a>
@@ -85,7 +85,7 @@ export function mountN3Materials(root) {
       button.disabled = true
       status.textContent = 'Đang mở tài liệu…'
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}n3-materials/${form.dataset.n3Material}.json`)
+        const response = await fetch(`${import.meta.env.BASE_URL}n3-materials/v2/${form.dataset.n3Material}.json`)
         if (!response.ok) throw new Error('Chưa tải được tài liệu. Hãy thử lại.')
         const pdf = await unlockCourseBytes(await response.json(), access.value)
         if (!form.isConnected) return
