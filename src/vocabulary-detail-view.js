@@ -88,6 +88,7 @@ function examplesPanel(item, { original, additions }) {
     <ol>${list.map(example => `<li><strong lang="ja">${exampleHighlight(example.jp, item)}</strong>
       <span lang="vi">${escape(example.vi)}</span>
       ${example.senseLabel ? `<small lang="vi">${escape(example.senseLabel)}</small>` : ''}
+      ${item.id.startsWith('v-n3-mimi-') ? exampleSources(example).map(source => `<small lang="vi">${escape(source)}</small>`).join('') : ''}
       </li>`).join('')}</ol>
   </section>` : ''
   return (examples('', original) + (additions.length ? '<small lang="ja">補足例文</small>' + examples('', additions) : '')) || '<p class="vocab-unavailable" lang="ja">例文は未収録です。</p>'
@@ -149,6 +150,23 @@ function relatedTable(entries) {
     }).join('')}</tbody></table>`
 }
 
+const sourceRelationLabels = new Map([
+  ['関', '関連語'], ['類', '類義語'], ['対', '反対語'], ['連', '連語'], ['合', '複合語'], ['動', '動詞'],
+])
+
+function sourceRelatedPanel(item, peers) {
+  if (!item.id.startsWith('v-n3-mimi-') || !Array.isArray(item.relatedVocabulary)) return ''
+  const rows = item.relatedVocabulary.filter(entry => typeof entry?.jp === 'string' && entry.jp.trim())
+  if (!rows.length) return ''
+  return `<section class="vocab-related-group"><h3>教材の関連語彙</h3><table class="vocab-table vocab-related-table" aria-label="教材の関連語彙">
+    <tbody>${rows.map(({ kind, jp, kana, vi }) => {
+      const matching = peers.find(entry => entry.jp === jp && entry.kana === kana)
+      return `<tr><th scope="row" lang="ja">${matching ? openWord(matching) : escape(jp)}
+        ${typeof kana === 'string' && kana !== jp ? `<small>${escape(kana)}</small>` : ''}
+        <small>${sourceRelationLabels.get(kind) ?? '関連語'}</small></th><td lang="vi">${escape(vi)}</td></tr>`
+    }).join('')}</tbody></table></section>`
+}
+
 function relatedPanel(item, items, comparison) {
   const peers = unique(items.filter(entry => entry.kind === 'vocabulary' && entry.id !== item.id && !entry.replacedBy), entry => entry.jp + '\u0000' + entry.kana)
     .filter(entry => entry.jp !== item.jp)
@@ -168,7 +186,7 @@ function relatedPanel(item, items, comparison) {
       example: entry.examples?.[0]?.jp,
     })),
   } : undefined
-  return [authored,
+  return [sourceRelatedPanel(item, peers), authored,
     soundGroup ? `<section class="vocab-related-group"><h3>同音異義語</h3>${renderVocabularyComparison(soundGroup, item.id, han, 'vocabulary-homophones-heading')}</section>` : '',
     shared.length ? `<section class="vocab-related-group">${comparison?.kind === 'shared' ? '' : '<h3>共通漢字</h3>'}${vocabularyMap(item, shared)}${relatedTable(shared)}</section>` : '',
   ].join('') || unavailable
