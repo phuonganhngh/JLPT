@@ -1329,6 +1329,23 @@ const entries = [
     null, null, 'Một chấm mực có quầng lan quanh mép. 染みる nói mực thấm vào vật liệu. にじむ chú ý nét bị nhòe ra.',
     '紙がぬれてインクがにじんだ。', 'Giấy bị ướt nên mực nhòe ra.', 'ink-spreads'],
 
+  ['頭の中がこんがらかる', ['あたま', 'の', 'なか', 'が', 'こんがらかる'], 'Đầu óc rối bời, không xâu chuỗi được suy nghĩ.',
+    null, null, 'Ba ý tưởng như ba sợi dây vướng vào nhau. Kéo một đầu mà chưa lần ra được ý nào trước.',
+    '説明を聞いているうちに頭の中がこんがらかった。', 'Càng nghe giải thích, đầu óc tôi càng rối.',
+    'tangled-thoughts'],
+  ['言葉をにごす', ['ことば', 'を', 'にごす'], 'Cố ý nói lấp lửng để tránh nêu rõ.',
+    null, null, '濁す（にごす）là làm đục. Một câu trả lời lấp lửng che mất điều ta muốn biết, như nước đục che đáy ly.',
+    '理由を聞いたら、彼は言葉をにごした。', 'Khi được hỏi lý do, anh ấy trả lời lấp lửng.',
+    'clouded-answer'],
+  ['緊張がほぐれる', ['きんちょう', 'が', 'ほぐれる'], 'Bớt căng thẳng, dần thả lỏng.',
+    null, null, 'ほぐれる gợi một nút thắt tự lỏng ra. Lúc đầu vai cứng lại, rồi dần thả lỏng.',
+    '雑談をしているうちに緊張がほぐれた。', 'Nói chuyện phiếm một lúc, tôi bớt căng thẳng.',
+    'loosening-knot'],
+  ['伸び悩む', ['のび', 'なやむ'], 'Tăng trưởng chững lại, khó tiến thêm.',
+    null, null, 'Đường doanh số đã từng đi lên, giờ gần như nằm ngang. Vẫn muốn tăng mà mức tăng cứ thấp.',
+    '新商品の売上が伸び悩んでいる。', 'Doanh số sản phẩm mới đang chững lại.',
+    'growth-plateau'],
+
 ]
 
 export const reviewedN1Memory = new Map(entries.map(([word, reading, meaning, parts, sequence, cue, jp, vi, diagram, adaptive]) => [

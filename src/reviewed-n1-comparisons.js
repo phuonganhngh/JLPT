@@ -3467,5 +3467,66 @@ export const reviewedN1Comparisons = [
     ["疑念を抱く", "ぎねんをいだく", "Nảy sinh nghi ngờ", "Cảm thấy lời giải thích hoặc việc đang thấy có chỗ khó tin.", "説明に疑念を抱く"],
     ["偏見を持つ", "へんけんをもつ", "Có định kiến", "Có cách nhìn thiên lệch về một người hay nhóm trước khi hiểu đầy đủ.", "人に対して偏見を持つ"],
   ]],
+  ["子供をせかす・親にせがむ", "Ai đó giục người khác nhanh lên, hay nài xin thứ mình muốn?", [
+    ["子供をせかす", "こどもをせかす", "Giục trẻ nhanh lên", "Người nói muốn đứa trẻ làm nhanh hơn.", "遅れるよと子供をせかす"],
+    ["親にせがむ", "おやにせがむ", "Nài nỉ cha mẹ", "Người xin liên tục đòi thứ mình muốn. Cha mẹ là người được xin, đánh dấu bằng に.", "おもちゃを買ってと親にせがむ"],
+  ]],
+  ["命令にそむく・顔をそむける", "Cùng có そむ. Đi ngược mệnh lệnh dùng に. Quay bộ phận cơ thể đi dùng を.", [
+    ["命令にそむく", "めいれいにそむく", "Trái lệnh", "Hành động đi ngược điều người trên yêu cầu.", "上司の命令にそむく"],
+    ["顔をそむける", "かおをそむける", "Quay mặt đi", "Mặt là thứ mình chủ động quay sang hướng khác.", "まぶしくて顔をそむける"],
+  ]],
+  ["言葉がつかえる・口をつぐむ・口ごもる", "Lời bị vướng, người chủ động im, hay lời thoát ra lúng búng?", [
+    ["言葉がつかえる", "ことばがつかえる", "Lời vướng lại", "Muốn nói tiếp nhưng lời khựng, khó thoát ra trôi chảy.", "緊張して言葉がつかえる"],
+    ["口をつぐむ", "くちをつぐむ", "Ngậm miệng, im bặt", "Chủ thể khép miệng và không nói nữa.", "理由を聞かれると口をつぐむ"],
+    ["口ごもる", "くちごもる", "Nói ấp úng", "Vẫn có ý đáp nhưng lời nghe ngập ngừng và thiếu rõ ràng.", "返事に困って口ごもる"],
+  ]],
+  ["手放す・手渡す", "Nhìn vật rời tay mình. Chỉ thấy buông quyền nắm giữ, hay thấy tay người kia đón lấy?", [
+    ["手放す", "てばなす", "Buông, bán hoặc nhượng đi", "Rời vật từng nắm giữ, dùng cả khi bán tài sản.", "長年乗った車を手放す"],
+    ["手渡す", "てわたす", "Đưa tận tay", "Trao trực tiếp cho người nhận.", "書類を担当者に手渡す"],
+  ]],
+  ["上回る・下回る", "Chọn một mốc rồi nhìn kết quả nằm ở phía trên hay phía dưới.", [
+    ["上回る", "うわまわる", "Vượt mốc", "Kết quả ở trên mốc. Chú ý cách đọc うわ.", "売上が目標を上回る"],
+    ["下回る", "したまわる", "Thấp hơn mốc", "Kết quả ở dưới mốc. Chú ý cách đọc した.", "売上が目標を下回る"],
+  ]],
+  ["受け入れる・受け付ける・受け止める・受け継ぐ", "Ai đó tiếp nhận một đề nghị, nhận hồ sơ ở đầu mối, đối diện điều đã nghe, hay tiếp nối thứ được truyền lại?", [
+    ["受け入れる", "うけいれる", "Chấp nhận, tiếp nhận", "Đồng ý nhận đề xuất, người hoặc điều kiện.", "相手の提案を受け入れる"],
+    ["受け付ける", "うけつける", "Tiếp nhận tại đầu mối", "Nhận đơn, hồ sơ hoặc yêu cầu để xử lý.", "窓口で申請を受け付ける"],
+    ["受け止める", "うけとめる", "Đón lấy, nghiêm túc tiếp nhận", "Đối diện điều vừa xảy đến, chẳng hạn ý kiến phê phán.", "批判を真摯に受け止める"],
+    ["受け継ぐ", "うけつぐ", "Tiếp nhận và kế thừa", "Nhận từ người đi trước rồi tiếp tục gìn giữ hoặc thực hiện.", "伝統を受け継ぐ"],
+  ]],
+  ["立ち去る・立ち寄る", "Cùng có 立ち. Mũi tên rời đi ở 去る và tạt vào ở 寄る.", [
+    ["立ち去る", "たちさる", "Rời khỏi", "Người đang ở đó bỏ đi khỏi chỗ ấy.", "その場から立ち去る"],
+    ["立ち寄る", "たちよる", "Ghé qua", "Trên đường đi, người đó ghé vào một nơi.", "帰りに本屋に立ち寄る"],
+  ]],
+  ["取り締まる・取り調べる", "Cùng liên quan công việc của cảnh sát. Thực thi quy định hay hỏi để làm rõ vụ việc?", [
+    ["取り締まる", "とりしまる", "Kiểm soát và xử lý vi phạm", "Ngăn chặn hoặc xử lý hành vi trái quy định.", "違法駐車を取り締まる"],
+    ["取り調べる", "とりしらべる", "Thẩm vấn, điều tra", "Hỏi người liên quan để thu thập và xác minh tình tiết.", "容疑者を取り調べる"],
+  ]],
+  ["引き締まる・引き締める", "Có lực làm cho dây, cơ hoặc không khí căng lên. Hỏi câu đang nói về trạng thái hay người tạo ra thay đổi.", [
+    ["引き締まる", "ひきしまる", "Trở nên săn chắc, nghiêm lại", "Chủ thể tự chuyển sang trạng thái săn chắc hoặc nghiêm túc.", "運動で体が引き締まる"],
+    ["引き締める", "ひきしめる", "Siết chặt, làm nghiêm lại", "Chủ thể làm cho một vật hoặc tinh thần trở nên vững, chặt hơn.", "気を引き締めて仕事に取り組む"],
+  ]],
+  ["踏み切る・踏み止まる", "Một bước vượt vạch để quyết định làm, hay ghìm bước và trụ lại?", [
+    ["踏み切る", "ふみきる", "Quyết định dứt khoát làm", "Thực hiện bước quyết định sau khi cân nhắc.", "新制度の導入に踏み切る"],
+    ["踏み止まる", "ふみとどまる", "Ghìm lại, trụ lại", "Đang định bước đi hoặc rút lui thì vẫn trụ ở vị trí cũ.", "衝動買いをしそうになって踏み止まる"],
+  ]],
+  ["見え透く・見抜く・見破る", "Điều giả đã lộ liễu, hay có người nhìn ra bản chất hoặc vạch trần trò giả?", [
+    ["見え透く", "みえすく", "Lộ liễu, dễ bị nhận ra", "Lời nói dối hoặc ý đồ là thứ đã lộ. Thường gặp dạng 見え透いた.", "見え透いたうそをつく"],
+    ["見抜く", "みぬく", "Nhìn thấu", "Người quan sát thấy động cơ hay bản chất đằng sau biểu hiện.", "相手の本心を見抜く"],
+    ["見破る", "みやぶる", "Phát hiện trò giả hoặc mánh khóe", "Người quan sát phá được lớp ngụy trang hoặc thủ thuật.", "手品の仕掛けを見破る"],
+  ]],
+  ["ふらふらする・くらくらする", "Nhìn người lảo đảo từ bên ngoài, hay cảm thấy đầu quay cuồng từ bên trong?", [
+    ["ふらふらする", "ふらふらする", "Lảo đảo, đứng không vững", "Tập trung vào dáng người và bước đi thiếu vững vàng.", "足元がふらふらする"],
+    ["くらくらする", "くらくらする", "Choáng, đầu quay cuồng", "Tập trung vào cảm giác chóng mặt của người nói.", "立ち上がると頭がくらくらする"],
+  ]],
+  ["おどおどする・おろおろする・そわそわする", "Tự thu mình vì sợ, cuống lên vì không biết xử lý, hay đứng ngồi không yên trong lúc chờ?", [
+    ["おどおどする", "おどおどする", "Rụt rè, sợ sệt", "Thiếu tự tin khi đứng trước người khác.", "面接でおどおどする"],
+    ["おろおろする", "おろおろする", "Cuống quýt, luống cuống", "Việc xảy đến và người đó không biết phải làm gì.", "子供が急に泣き出しておろおろする"],
+    ["そわそわする", "そわそわする", "Bồn chồn, thấp thỏm", "Đứng ngồi không yên, thường khi đang mong hoặc đợi điều gì.", "発表の順番を待ちながらそわそわする"],
+  ]],
+  ["はらはらする・わくわくする", "Cùng hồi hộp. はらはら thường lo diễn biến xấu. わくわく háo hức vì đang mong chuyện vui.", [
+    ["はらはらする", "はらはらする", "Hồi hộp vì lo", "Theo dõi tình huống chưa biết kết quả và sợ điều không hay.", "危ない綱渡りを見てはらはらする"],
+    ["わくわくする", "わくわくする", "Háo hức", "Mong chờ điều khiến mình vui hoặc thích thú.", "旅行を前にわくわくする"],
+  ]],
 
 ]

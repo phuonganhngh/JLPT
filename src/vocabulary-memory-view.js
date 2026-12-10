@@ -928,6 +928,29 @@ const diagrams = {
     <circle cx="149" cy="35" r="4" fill="#925f45"/>
     <text x="157" y="30" font-size="13" lang="ja">焦点</text>
   `)),
+  'tangled-thoughts': () => figure('tangled-thoughts', 'Những đường suy nghĩ chồng chéo thành một búi rối', svg('0 0 240 70', `
+    <path class="memory-lead" d="M23 36h34c28 0 65-32 91-14s-45 48-63 27 17-41 50-32 39 28 79 26"/>
+    <path class="memory-barrier" d="M23 51c52 1 56-38 92-38 56 0 14 57-17 40S98 20 146 41s44 13 68 12"/>
+    <path class="memory-alternative" d="M23 17c32 0 44 2 65 18s48 17 69-3 36-15 57-15"/>
+  `)),
+  'clouded-answer': () => figure('clouded-answer', 'Điều cần biết thấy rõ trong nước trong, rồi bị che khuất trong nước đục', svg('0 0 240 70', `
+    <path class="memory-viewfinder" d="M31 12h56l-5 49H36zm123 0h56l-5 49h-46z"/>
+    <path class="memory-water" d="M34 30h50l-3 29H39z"/>
+    <text x="59" y="53" text-anchor="middle" font-size="20" fill="currentColor">?</text>
+    <path class="memory-hill" d="M157 30h50l-3 29h-44z"/>
+    <path class="memory-barrier" d="M162 38h37m-34 6h32m-29 7h27"/>
+    <path class="memory-lead" d="M103 36h34m-7-6 7 6-7 6"/>
+  `)),
+  'loosening-knot': () => figure('loosening-knot', 'Nút thắt chặt ở bên trái và sợi dây chùng ở bên phải', svg('0 0 240 70', `
+    <path class="memory-lead" d="M12 41h23c33 0 41-26 24-25-23 2-13 30 28 25h14m38-1c19-19 39 20 59 0s21-13 30-13"/>
+    <path class="memory-alternative" d="M105 41h26m-6-6 6 6-6 6"/>
+  `)),
+  'growth-plateau': () => figure('growth-plateau', 'Đường doanh số đi lên rồi chững lại gần như nằm ngang', svg('0 0 240 70', `
+    <path class="memory-alternative" d="M24 9v49h193"/>
+    <path class="memory-lead" d="m29 54 36-11 30-18 25-9 32 1 28-2 33 1"/>
+    <circle class="memory-hill" cx="211" cy="16" r="4"/>
+  `)),
+
 }
 
 const semanticPictures = {
