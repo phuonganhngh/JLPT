@@ -951,6 +951,29 @@ const diagrams = {
     <circle class="memory-hill" cx="211" cy="16" r="4"/>
   `)),
 
+  'parallel-positions': () => figure('parallel-positions', 'Hai đường song song biểu thị hai lập trường chưa gặp nhau', svg('0 0 240 70', `
+    <path class="memory-lead" d="M18 22h200m-7-6 7 6-7 6"/>
+    <path class="memory-barrier" d="M18 48h200m-7-6 7 6-7 6"/>
+  `)),
+  'head-droops': () => figure('head-droops', 'Đầu từ tư thế thẳng chuyển sang cúi gục về phía trước', svg('0 0 240 70', `
+    <circle class="memory-hill" cx="59" cy="21" r="10"/>
+    <circle class="memory-hill" cx="166" cy="31" r="10"/>
+    <path class="memory-lead" d="M59 31v26m-14-9h28m81-9-8 10c-4 4-4 10-4 11m-11-9h27"/>
+    <path class="memory-alternative" d="M91 29h37m-7-6 7 6-7 6"/>
+  `)),
+  'watching-range': () => figure('watching-range', 'Đứa trẻ ở trong vùng người trông có thể nhìn thấy', svg('0 0 240 70', `
+    <path class="memory-hill" d="M51 36 203 10v52Z"/>
+    <path class="memory-lead" d="M17 36q17-19 34 0-17 19-34 0Z"/>
+    <circle class="memory-water" cx="34" cy="36" r="4"/>
+    <circle class="memory-barrier" cx="153" cy="29" r="4"/>
+    <path class="memory-barrier" d="M153 34v9m-5-5h10m-5 5-4 6m4-6 4 6"/>
+  `)),
+  'budget-overrun': () => figure('budget-overrun', 'Thanh chi tiêu vượt qua vạch giới hạn ngân sách', svg('0 0 240 70', `
+    <rect class="memory-hill" x="21" y="25" width="147" height="18" rx="2"/>
+    <path class="memory-barrier" d="M168 15v38m5-19h41m-6-5 6 5-6 5"/>
+    <text x="164" y="66" text-anchor="end" font-size="11">Ngân sách</text>
+  `)),
+
 }
 
 const semanticPictures = {

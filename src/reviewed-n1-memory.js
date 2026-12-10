@@ -1346,6 +1346,23 @@ const entries = [
     '新商品の売上が伸び悩んでいる。', 'Doanh số sản phẩm mới đang chững lại.',
     'growth-plateau'],
 
+  ['平行線', ['へいこう', 'せん'], 'Đường song song. Trong đàm phán, hai bên giữ nguyên lập trường nên chưa tìm được điểm chung.',
+    null, null, 'Hai đường đi mãi mà không gặp nhau. Hai bên vẫn nói chuyện, nhưng lập trường chưa chạm nhau.',
+    '双方の主張は平行線をたどった。', 'Lập trường hai bên vẫn không gặp nhau.', 'parallel-positions'],
+  ['うなだれる', ['うなだれる'], 'Cúi gục đầu vì buồn, thất vọng hoặc kiệt sức.',
+    null, null, 'Nhớ tư thế đầu hạ xuống trước ngực khi nghe tin xấu.',
+    '試合に負けてうなだれた。', 'Thua trận, anh ấy cúi gục đầu.', 'head-droops'],
+  ['目が届く', ['め', 'が', 'とどく'], 'Có thể trông nom, để mắt tới.',
+    null, null, '届く là tới được. Giữ trẻ ở trong tầm mình còn nhìn và trông được.',
+    '子供を目が届く場所で遊ばせる。', 'Cho trẻ chơi ở nơi có thể để mắt tới.', 'watching-range'],
+  ['足が出る', ['あし', 'が', 'でる'], 'Chi vượt số tiền đã dự tính hoặc được cấp.',
+    null, null, 'Nhớ cái chân thò ra ngoài rìa. Trên thanh chi tiêu, phần thò ra khỏi vạch là khoản vượt ngân sách.',
+    '予算を立てていたが、交通費だけで足が出た。', 'Chỉ riêng tiền đi lại đã vượt ngân sách.', 'budget-overrun'],
+  ['気が置けない', ['き', 'が', 'おけない'], 'Thân đến mức có thể thoải mái, ít phải giữ ý.',
+    null, null, 'Nhớ nguyên cụm 気が置けない友人. Đó là người bạn mình có thể nói chuyện tự nhiên, kể cả khi câu chữ chưa trau chuốt.',
+    '気が置けない友人と旅行した。', 'Tôi đi du lịch với người bạn thân mà tôi có thể thoải mái là chính mình.', null,
+    { methods: ['collocation'], collocation: ['気が置けない友人', 'きがおけないゆうじん', 'Người bạn thân để mình thoải mái, không phải giữ kẽ.'] }],
+
 ]
 
 export const reviewedN1Memory = new Map(entries.map(([word, reading, meaning, parts, sequence, cue, jp, vi, diagram, adaptive]) => [

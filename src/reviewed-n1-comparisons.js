@@ -3528,5 +3528,71 @@ export const reviewedN1Comparisons = [
     ["はらはらする", "はらはらする", "Hồi hộp vì lo", "Theo dõi tình huống chưa biết kết quả và sợ điều không hay.", "危ない綱渡りを見てはらはらする"],
     ["わくわくする", "わくわくする", "Háo hức", "Mong chờ điều khiến mình vui hoặc thích thú.", "旅行を前にわくわくする"],
   ]],
+  ["糸口・手口", "Cùng xuất hiện khi điều tra. 糸口 mở đường tìm lời giải, 手口 là cách kẻ gây án đã làm.", [
+    ["糸口", "いとぐち", "Manh mối, đầu mối", "Nắm được một đầu sợi chỉ thì có thể lần tiếp.", "解決の糸口をつかむ"],
+    ["手口", "てぐち", "Cách thức, thủ đoạn", "Nhìn vào cách một hành vi đã được thực hiện, thường là hành vi phạm pháp.", "詐欺の手口を調べる"],
+  ]],
+  ["人手・人出", "Cùng đọc ひとで. 人手 là người làm việc, 人出 là lượng người đi ra một nơi.", [
+    ["人手", "ひとで", "Nhân lực", "Tay người giúp làm việc. Dùng khi thiếu hoặc cần người làm.", "人手が足りない"],
+    ["人出", "ひとで", "Lượng người đến hoặc ra ngoài", "出 gợi người đi ra. Dùng để nói nơi nào đó thu hút bao nhiêu người.", "祭りは大変な人出だった"],
+  ]],
+  ["人込み・人波・人通り", "Chọn hình tương ứng: một đám chen, một dòng đang trôi, hay người qua lại trên một tuyến phố.", [
+    ["人込み", "ひとごみ", "Chỗ đông người chen chúc", "込み gợi nhiều người dồn sát vào cùng một chỗ.", "人込みを避ける"],
+    ["人波", "ひとなみ", "Dòng người như sóng", "波 gợi một khối người chuyển động qua trước mắt.", "人波に押される"],
+    ["人通り", "ひとどおり", "Lượng người qua lại", "通り gợi người đi qua một đoạn đường, đông hay vắng đều nói được.", "夜は人通りが少ない"],
+  ]],
+  ["横目・脇目", "Đang nhìn một việc bằng đuôi mắt hay giữ mình khỏi ngoái sang bên?", [
+    ["横目", "よこめ", "Cái liếc sang bên", "Trong ～を横目に, người nói vừa thấy việc bên cạnh vừa tiếp tục việc mình làm.", "行列を横目に通り過ぎる"],
+    ["脇目", "わきめ", "Cái nhìn sang chỗ khác", "脇目も振らず diễn tả mải làm tới mức chẳng ngoái sang bên.", "脇目も振らずに走る"],
+  ]],
+  ["成り立ち・成り行き", "成り立ち nhìn ngược về lúc hình thành. 成り行き nhìn theo diễn biến đang tiếp tục.", [
+    ["成り立ち", "なりたち", "Sự hình thành, cấu tạo", "Hỏi một vật, hệ thống hay tập quán hình thành thế nào.", "町の成り立ちを学ぶ"],
+    ["成り行き", "なりゆき", "Diễn biến theo đà", "Hỏi chuyện đang đi về đâu, thường chưa biết kết quả.", "交渉の成り行きを見守る"],
+  ]],
+  ["幕開け・幕切れ", "Cùng một tấm màn sân khấu. 開け là bắt đầu, 切れ là kết thúc.", [
+    ["幕開け", "まくあけ", "Mở màn, khởi đầu", "Bước đầu của một sự kiện hoặc thời kỳ.", "新時代の幕開け"],
+    ["幕切れ", "まくぎれ", "Hạ màn, đoạn kết", "Cách một sự việc diễn ra ở hồi cuối.", "意外な幕切れを迎える"],
+  ]],
+  ["見せかけ・見た目", "Cùng nói điều trông thấy. 見せかけ hàm ý vẻ ngoài không phản ánh thực chất.", [
+    ["見せかけ", "みせかけ", "Vẻ bề ngoài có tính đánh lừa", "Thứ được dựng ra hoặc chỉ được tỏ ra bên ngoài.", "見せかけの親切"],
+    ["見た目", "みため", "Vẻ ngoài nhìn thấy", "Miêu tả vẻ ngoài một cách trung tính, chưa phán đoán thật giả.", "見た目は小さいが容量は大きい"],
+  ]],
+  ["察知・探知", "Đọc dấu hiệu để nhận ra điều sắp xảy đến, hay dò tìm để phát hiện thứ cần tìm?", [
+    ["察知", "さっち", "Sớm nhận ra từ dấu hiệu", "Từ không khí, biểu hiện hoặc manh mối mà nhận ra nguy cơ.", "異変を察知する"],
+    ["探知", "たんち", "Dò và phát hiện", "探 gợi tìm, thường có hoạt động hoặc thiết bị dò.", "レーダーで物体を探知する"],
+  ]],
+  ["隣接・近接", "隣接 thường nói hai vùng sát cạnh. 近接 nhấn khoảng cách gần và có thể vẫn có khoảng hở.", [
+    ["隣接", "りんせつ", "Liền kề, ở ngay cạnh", "Như hai tỉnh nối nhau ở đường ranh.", "両県は隣接している"],
+    ["近接", "きんせつ", "Ở gần, áp sát", "Như hai vật thể ở gần nhau dù còn cách một đoạn.", "二つの物体が近接する"],
+  ]],
+  ["にじむ・染み込む・溶け込む", "Nhìn mực lan ra quanh nét hay ngấm sâu vào vật liệu. Với 溶け込む, thứ ấy hòa vào phần xung quanh.", [
+    ["にじむ", "にじむ", "Lan nhòe, rịn ra", "Nhìn vào nét mất viền hoặc chất lỏng hiện ra từ từ.", "インクがにじむ"],
+    ["染み込む", "しみこむ", "Thấm sâu vào", "Nhìn chất lỏng đi vào bên trong thứ hút nước.", "雨水が土に染み込む"],
+    ["溶け込む", "とけこむ", "Hòa vào, hòa nhập", "Hòa chung đến mức khó tách ra thành phần riêng.", "新しい職場に溶け込む"],
+  ]],
+  ["言い放つ・言い渡す", "Cùng có 言い. Một câu được bật ra mạnh; một phán quyết được chính thức báo cho người nhận.", [
+    ["言い放つ", "いいはなつ", "Buông lời mạnh, nói thẳng", "Phát ra lời dứt khoát hoặc gay gắt, không cần người nói có thẩm quyền.", "もう来るなと言い放つ"],
+    ["言い渡す", "いいわたす", "Tuyên, chính thức báo", "Người có thẩm quyền truyền quyết định cho đối tượng liên quan.", "裁判官が判決を言い渡す"],
+  ]],
+  ["思い詰める・突き詰める", "Một người cứ nghĩ về nỗi lo cho đến bế tắc, hay theo một câu hỏi cho tới cùng để tìm nguyên nhân?", [
+    ["思い詰める", "おもいつめる", "Lo nghĩ đến bế tắc", "Suy nghĩ dồn vào một việc đến mức không còn thấy lối khác.", "一人で思い詰める"],
+    ["突き詰める", "つきつめる", "Xét đến cùng, đào sâu", "Theo lập luận hoặc manh mối đến tận gốc.", "原因を突き詰める"],
+  ]],
+  ["出回る・行き渡る", "Hàng đã xuất hiện trên thị trường, hay thứ cần phân phát đã tới hết người nhận?", [
+    ["出回る", "でまわる", "Lưu hành, được bày bán rộng", "Nhìn thứ đã xuất hiện nhiều trên thị trường hoặc trong xã hội.", "新製品が市場に出回る"],
+    ["行き渡る", "ゆきわたる", "Đến đủ các nơi hoặc người", "Nhìn độ bao phủ, không bỏ sót phần nào trong nhóm cần nhận.", "資料が全員に行き渡る"],
+  ]],
+  ["耳に挟む・口を挟む", "Cùng có 挟む. Tai là nơi vô tình tiếp nhận, miệng là nơi chủ động chen lời.", [
+    ["耳に挟む", "みみにはさむ", "Tình cờ nghe được", "Một tin lọt vào tai khi mình không chủ động hỏi.", "そのうわさを耳に挟む"],
+    ["口を挟む", "くちをはさむ", "Chen lời", "Người nói đưa ý mình vào lúc người khác đang nói.", "人の話に口を挟む"],
+  ]],
+  ["手を焼く・手に負えない", "Việc khiến mình vất vả xử lý, hay đã vượt hẳn khả năng xử lý của mình?", [
+    ["手を焼く", "てをやく", "Vất vả đối phó", "Đang phải xoay xở nhiều vì một người hoặc vấn đề khó.", "やんちゃな子供に手を焼く"],
+    ["手に負えない", "てにおえない", "Vượt quá khả năng đối phó", "Vấn đề lớn đến mức bản thân không xử lý nổi.", "一人では手に負えない"],
+  ]],
+  ["目安・目当て", "Mốc để ước lượng và thứ mình nhắm tới phục vụ hai việc khác nhau.", [
+    ["目安", "めやす", "Mốc tham khảo, mức ước lượng", "Dùng số liệu tham khảo để tính hoặc cân nhắc.", "所要時間は一時間が目安だ"],
+    ["目当て", "めあて", "Thứ nhắm tới, đích muốn tìm", "Thứ vì nó mà mình đi hoặc làm việc gì.", "限定商品を目当てに並ぶ"],
+  ]],
 
 ]
