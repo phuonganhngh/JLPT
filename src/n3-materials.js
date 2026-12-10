@@ -53,21 +53,33 @@ function targetButtons(ep, items) {
   const targets = [...new Set(labels.map(label=>knownTargets[label]).filter(Boolean))]
   return targets.map(id=>byId.get(id)).filter(item=>item&&!item.replacedBy).map(item=>`<button type="button" class="button secondary" data-action="item" data-id="${escape(item.id)}">${escape(item.jp)}</button>`).join('')
 }
+const worldArt = {
+ '怪談・ホラー':['#101c36','#617b9c','<circle cx="255" cy="37" r="25" fill="#e1e8d9"/><path d="M40 150V65L160 18 280 65V150Z" fill="#202b40"/><path d="M70 150V77H250V150" fill="#34445c"/><g fill="#d6ae6b"><rect x="88" y="89" width="18" height="30"/><rect x="130" y="89" width="18" height="30"/><rect x="172" y="89" width="18" height="30"/><rect x="214" y="89" width="18" height="30"/></g><path d="M145 160V115H175V160" fill="#111827"/>'],
+ '冒険・探検':['#183c37','#d6b477','<path d="M0 145L80 48 140 125 220 35 320 145V180H0Z" fill="#426c55"/><path d="M100 150H230L165 58Z" fill="#c6a66c"/><path d="M115 130H215M130 110H200M145 90H185" stroke="#806c47" stroke-width="5"/><path d="M0 180L70 120 120 180M250 180L290 100 320 180" fill="#173b30"/>'],
+ '科学シミュレーション':['#101c39','#486b91','<circle cx="225" cy="65" r="45" fill="#bd7859"/><ellipse cx="225" cy="65" rx="64" ry="15" fill="none" stroke="#d4a489" transform="rotate(-20 225 65)"/><path d="M0 155Q160 100 320 155V180H0" fill="#46536a"/><path d="M65 140V85L83 52 101 85V140Z" fill="#e5e7df"/><circle cx="83" cy="94" r="9" fill="#5686a5"/><path d="M70 140L60 160M96 140L106 160" stroke="#e5e7df" stroke-width="6"/>'],
+ '文化・伝説':['#233d39','#8fae82','<circle cx="250" cy="38" r="28" fill="#e6d6a3"/><path d="M0 160L50 40 95 160M220 160L270 30 320 160" fill="#294d40"/><path d="M85 60H235M100 78H220M115 60V155M205 60V155" stroke="#b65d46" stroke-width="12"/><path d="M145 160L158 125 170 140 185 125 194 160Z" fill="#eee8d5"/><path d="M170 160Q230 105 218 160" fill="#eee8d5"/>'],
+ '空想・異世界':['#252044','#785e9d','<g fill="#34365c"><path d="M0 180V75H40V180M45 180V45H85V180M235 180V65H270V180M280 180V30H320V180"/></g><ellipse cx="160" cy="91" rx="62" ry="76" fill="#b9a2e0" opacity=".35"/><ellipse cx="160" cy="91" rx="48" ry="65" fill="#384c82" stroke="#e8c2a2" stroke-width="5"/><path d="M160 35V145M115 90H205" stroke="#9ec6df" opacity=".6"/><circle cx="160" cy="122" r="9" fill="#191e35"/><path d="M147 180V145Q160 130 173 145V180" fill="#191e35"/>']
+}
+function worldPicture(world) {
+ const [a,b,scene]=worldArt[world]
+ return `<svg aria-hidden="true" viewBox="0 0 320 180" style="display:block;width:100%;border-radius:12px;background:linear-gradient(145deg,${a},${b})">${scene}</svg>`
+}
+
 function adventureView(items = []) {
   const progress = adventureProgress()
   return `<section class="panel content-panel" aria-labelledby="n3-adventure-heading">
     <h2 id="n3-adventure-heading">未知の世界へ · N3 Adventure</h2>
     <p lang="vi">N4 → N3 · 15–20 phút/ngày. Bài đọc sáng tác bổ sung; không phải trích nguyên văn giáo trình. Các điểm học tập được mở rộng dần theo catalog N3.</p>
     <h3>今日のミッション</h3><p lang="vi">Ôn 3 phút → Từ vựng 4 phút → Ngữ pháp 3 phút → Đọc và thử thách 5 phút.</p>
-    ${adventures.map((series,i)=>`<details style="margin-block:12px"><summary><strong>${escape(series.title)}</strong> · ${escape(series.world)} · ${series.episodes.length ? series.episodes.filter((_,j)=>progress[episodeId(i,j)]).length+'/'+series.episodes.length : '準備中'}</summary><p lang="vi">${escape(series.vi)}</p>
-      ${series.episodes.map((ep,j)=>`<article data-n3-episode="${i}-${j}" data-episode-id="${episodeId(i,j)}"><h3>${escape(ep.title)}</h3><p>${escape(ep.passage)}</p>
+    ${Object.keys(worldArt).map(world=>`<section style="margin-block:20px"><div style="max-width:420px">${worldPicture(world)}</div><h3>${escape(world)}</h3>${adventures.map((series,i)=>series.world!==world?'':`<details style="margin-block:12px"><summary><strong>${escape(series.title)}</strong> · ${escape(series.world)} · ${series.episodes.length ? series.episodes.filter((_,j)=>progress[episodeId(i,j)]).length+'/'+series.episodes.length : '準備中'}</summary><p lang="vi">${escape(series.vi)}</p>
+      ${series.episodes.map((ep,j)=>`<article style="padding:12px;margin-block:12px;border:1px solid #8884;border-radius:12px" data-n3-episode="${i}-${j}" data-episode-id="${episodeId(i,j)}"><h3>${j+1}. ${escape(ep.title)}</h3><p>${escape(ep.passage)}</p>
         <details><summary>ベトナム語訳</summary><p lang="vi">${escape(ep.translation)}</p></details>
         <p><strong>${escape(ep.question)}</strong></p>
         <fieldset style="border:0;padding:0"><legend>答えを選ぶ</legend>${ep.options.map((opt,k)=>`<label style="display:block;margin-block:8px"><input type="radio" name="n3-${i}-${j}" value="${k}"> ${escape(opt)}</label>`).join('')}</fieldset>
         <button type="button" class="button secondary" data-n3-check>答えを確認</button><p role="status" data-n3-feedback lang="vi">${progress[episodeId(i,j)]?'完了 · Đã hoàn thành':''}</p>
         <details><summary>学習ポイント・N4–N3 Bridge</summary><p lang="vi">${escape(ep.words)}</p><p lang="vi">${escape(ep.bridge)}</p><div class="actions">${targetButtons(ep,items)}</div></details>
       </article>`).join('')}
-    </details>`).join('')}
+    </details>`).join('')}</section>`).join('')}
   </section>`
 }
 function mountAdventure(root) {
