@@ -108,3 +108,9 @@
 .fc-mnemonic-three { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); }
 .fc-mnemonic-example { display: grid; gap: .15rem; font-size: .72rem; line-height: 1.4; overflow-wrap: anywhere; }
 .fc-mnemonic-example > [lang="vi"] { color: var(--muted); font-size: .67rem; }
+
+.fc-acquisition { max-width: 360px; }
+.fc-acquisition svg { display: block; width: 100%; height: auto; max-width: 360px; }
+.fc-acquisition-examples { display: grid; gap: .16rem; font-size: .7rem; line-height: 1.4; }
+.fc-acquisition-examples > span { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; }
+.fc-acquisition-examples [lang="en"] { color: var(--muted); }

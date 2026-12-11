@@ -76,6 +76,26 @@ function strategyMnemonic(card) {
      ).join('')}</span>${decision ? '<span class="fc-mnemonic-example"><span lang="ja">予算を考慮して、新しい施策を検討する。</span><span lang="vi">Tính đến ngân sách để xem xét biện pháp mới.</span></span>' : ''}</span>`
 }
 
+const acquisitionMnemonicIds = new Set([
+  'japanese-marketing-interview-v2-04-01', 'japanese-marketing-interview-v2-05-09',
+  'japanese-marketing-interview-v2-08-02', 'japanese-marketing-interview-v2-08-10',
+  'japanese-marketing-interview-v2-09-02', 'japanese-marketing-interview-v2-09-19',
+])
+
+function acquisitionMnemonic(card) {
+  if (!acquisitionMnemonicIds.has(card.id)) return ''
+  return `<span class="fc-mnemonic fc-acquisition"><span class="fc-mnemonic-title">覚え方</span>
+    <svg viewBox="0 0 360 140" width="100%" role="img" aria-label="獲得 Acquire / Obtain — Giành được; 顧客獲得 Thu hút khách hàng; 需要獲得 Nắm bắt nhu cầu; 資格獲得 Đạt được chứng chỉ; 利益獲得 Thu được lợi nhuận">
+      <g stroke="#a6a39a" stroke-width="1" fill="none"><path d="M122 26 L139 70 L122 114 M238 26 L221 70 L238 114"/></g>
+      <g fill="#e7edf5" stroke="#c9d4e2"><rect x="2" y="5" width="120" height="42" rx="7"/><rect x="2" y="93" width="120" height="42" rx="7"/><rect x="238" y="5" width="120" height="42" rx="7"/><rect x="238" y="93" width="120" height="42" rx="7"/></g>
+      <g text-anchor="middle" fill="#334f78" font-size="12" font-weight="600"><text x="62" y="22">顧客獲得</text><text x="62" y="110">資格獲得</text><text x="298" y="22">需要獲得</text><text x="298" y="110">利益獲得</text></g>
+      <g text-anchor="middle" fill="#334f78" font-size="10"><text x="62" y="37">Thu hút khách hàng</text><text x="62" y="125">Đạt được chứng chỉ</text><text x="298" y="37">Nắm bắt nhu cầu</text><text x="298" y="125">Thu được lợi nhuận</text></g>
+      <rect x="139" y="42" width="82" height="56" rx="8" fill="#e7edde" stroke="#b8c9ab"/>
+      <g text-anchor="middle" fill="#426445"><text x="180" y="59" font-size="15" font-weight="700">獲得</text><text x="180" y="74" font-size="9.5">Acquire / Obtain</text><text x="180" y="88" font-size="11">Giành được</text></g>
+    </svg>
+    <span class="fc-acquisition-examples"><span>顧客獲得 <span lang="en">Customer acquisition</span></span><span>需要の獲得 <span lang="en">Demand capture</span></span><span>再生回数を獲得する <span lang="en">Gain video views</span></span></span></span>`
+}
+
 function cardView(card, profile, mode, typing) {
   const session = profile.session
   const [front, back] = modes[mode]
@@ -94,7 +114,7 @@ function cardView(card, profile, mode, typing) {
       <span id="fc-card-content" class="fc-face-body">
         <strong class="fc-term" lang="${languages[face]}">${e(card[face])}</strong>
         ${flipped ? `<span class="fc-back-fields">${answerFields.map(([label,key,lang]) =>
-          `<span><small>${label}</small><span lang="${lang}">${e(card[key])}</span></span>`).join('')}</span>${strategyMnemonic(card)}`
+          `<span><small>${label}</small><span lang="${lang}">${e(card[key])}</span></span>`).join('')}</span>${strategyMnemonic(card)}${acquisitionMnemonic(card)}`
           : session.hint ? `<span class="fc-hint">ヒント · <span lang="${languages[back]}">${e([...card[back]][0])}…</span></span>` : ''}
       </span>
       <span class="fc-face-action">${icon('<path d="M3 8h16m-4-4 4 4-4 4m6 4H5m4-4-4 4 4 4"/>')}
