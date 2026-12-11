@@ -1,3 +1,4 @@
+import { horrorVocabulary, horrorGrammar } from './n3-learning-content.js'
 import art from './n3-art.json' with { type: 'json' }
 import { activities, episodes, glosses, resolveN3Target, series, worlds } from './n3-adventure-content.js'
 import { canComplete, freshAdventureRecord, mergeAdventureRecords, stages, taskPassed, validDraft } from './n3-adventure-state.js'
@@ -96,10 +97,13 @@ function seriesView(ctx, group) {
 function targetList(ctx, item, review = false) {
   const rows = [...new Set(item.targets)].map(label => {
     const linked = resolveN3Target(label, ctx.byId)
-    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p lang="vi">Chưa có liên kết đến mục học trong catalog N3.</p></details></li>`
+    const horror = item.series === 'school' || item.series === 'midnight-call'
+    const note = horror ? horrorVocabulary.get(label) ?? horrorGrammar.get(label) : undefined
+    const study = note ? `<details><summary>使い方・覚え方 / Cách dùng và ghi nhớ</summary>${note.kana ? `<p lang="ja">${e(note.kana)}</p>` : ''}${note.connection ? `<p>${e(note.connection)}</p>` : ''}<p lang="vi">${e(note.cue ?? note.tip)}</p>${note.usage ? note.usage.map(([jp, vi]) => `<p>${e(jp)} — ${e(vi)}</p>`).join('') : ''}${note.example ? `<p lang="ja">${e(note.example[0])}</p><p lang="vi">${e(note.example[1])}</p>` : note.examples.map(([a,b,c,vi]) => `<p lang="ja">${e(a+b+c)}</p><p lang="vi">${e(vi)}</p>`).join('')}</details>` : ''
+    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p lang="vi">Chưa có liên kết đến mục học trong catalog N3.</p></details>${study}</li>`
     const enrolled = ['recognition', 'production'].filter(dimension =>
       ctx.data.cards[cardKey(linked.id, dimension)] || linked.suruId && ctx.data.cards[cardKey(linked.suruId, dimension)]).length
-    return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>
+    return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>${study}
     ${review ? (enrolled === 2 ? '<small class="pill green">復習に登録済み</small>' : `<button type="button" class="button secondary" data-action="enroll-adventure" data-id="${e(linked.id)}">復習に追加</button>`) : ''}</li>`
   })
   return `<ul class="n3-targets">${rows.join('')}</ul>`
