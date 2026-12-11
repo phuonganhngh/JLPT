@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { journeysFor } from '../src/journeys.js'
-import { journeyIcons } from '../src/journey-icons.js'
+import { journeyIconFrame, journeyIcons } from '../src/journey-icons.js'
 
 const catalog = ['収益', '減少', '経費', '削減', '業績', '分析', '宣伝', '規模', '顧客', '浪費']
   .map((jp, index) => ({ id: 'existing-n1-id-' + index, jp, kind: 'vocabulary' }))
@@ -31,6 +31,8 @@ test('every map differentiates nodes and shared phrases keep the same icon', () 
     assert.equal(new Set(selected.map(icon => JSON.stringify(icon))).size, map.nodes.length)
     map.nodes.forEach(({ id }, index) => {
       if (icons.has(id)) assert.deepEqual(selected[index], icons.get(id))
+      const [left, top, width, height] = journeyIconFrame(id, selected[index])
+      assert.ok(left >= 0 && top >= 0 && left + width <= 1000 && top + height <= 500)
       icons.set(id, selected[index])
     })
   }
@@ -59,5 +61,6 @@ test('unmapped concepts prefer their assigned theme and have stable, valid fallb
     assert.equal(icon.sheet, sheet)
     assert.ok(icon.column >= 0 && icon.column < 10 && icon.row >= 0 && icon.row < 5)
     assert.deepEqual(journeyIcons(nodes), [icon])
+    assert.equal(journeyIconFrame(nodes[0].id, icon), undefined)
   }
 })

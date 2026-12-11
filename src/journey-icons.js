@@ -33,6 +33,39 @@ const motifs = {
   shops: ['places', 7, 3],              // Local storefront.
 }
 
+// The new PNG figures sometimes extend past their nominal grid cell.
+// Rectangles use a 1000 × 500 coordinate space to match the sheets' 2:1 aspect.
+const motifFrames = {
+  decline: [2, 19, 111, 87],
+  analyse: [122, 19, 92, 91],
+  review: [340, 132, 89, 84],
+  cut: [451, 12, 97, 96],
+  ads: [108, 331, 99, 67],
+  performance: [670, 138, 95, 76],
+  expenses: [552, 231, 69, 91],
+  marketing: [410, 218, 95, 95],
+  earningsWord: [667, 18, 84, 91],
+  expensesWord: [521, 332, 68, 82],
+  spend: [640, 245, 74, 78],
+  waste: [911, 339, 76, 70],
+  'customer-response': [108, 114, 101, 99],
+  'switch-media': [613, 420, 94, 76],
+  'improve-promotion': [516, 329, 90, 77],
+  transfer: [319, 116, 94, 93],
+  prepare: [134, 125, 91, 90],
+  development: [128, 317, 89, 82],
+  outing: [808, 222, 91, 96],
+  'local-places': [408, 320, 96, 77],
+  shops: [722, 330, 89, 72],
+}
+
+export function journeyIconFrame(id, icon) {
+  const motif = motifs[id]
+  if (!Object.hasOwn(motifFrames, id) || !motif || motif[0] !== icon.sheet
+      || motif[1] !== icon.column || motif[2] !== icon.row) return undefined
+  return motifFrames[id]
+}
+
 const fallbackCategory = {
   'journey-decline': 'finance',
   'journey-analysis': 'study',

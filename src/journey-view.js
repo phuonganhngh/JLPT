@@ -1,6 +1,6 @@
 import { journeysFor, usage } from './journeys.js'
 import { escape } from './markup.js'
-import { journeyIcons } from './journey-icons.js'
+import { journeyIconFrame, journeyIcons } from './journey-icons.js'
 import { illustration } from './kitsune-views.js'
 import { ui, mapTypesJa, mapRolesJa, mapConnectionsJa } from './ui-ja.js'
 
@@ -9,11 +9,18 @@ const sheets = import.meta.glob('./assets/journey-icons/*.png', { eager: true, q
 // The existing N3 curriculum maps keep their own original sprite artwork.
 const n3Sheets = import.meta.glob('./assets/n3-journey-icons/*.webp', { eager: true, query: '?url', import: 'default' })
 
-function nodeIcon(icon, level) {
+function nodeIcon(icon, level, id) {
   if (!icon) return ''
   const src = level === 'N1'
     ? sheets[`./assets/journey-icons/${icon.sheet}.png`]
     : n3Sheets[`./assets/n3-journey-icons/${icon.sheet}.webp`]
+  const frame = level === 'N1' ? journeyIconFrame(id, icon) : undefined
+  if (frame) {
+    const [left, top, width, height] = frame
+    return `<span class="journey-node-art journey-node-art-framed" aria-hidden="true"><svg viewBox="${left} ${top} ${width} ${height}" focusable="false"
+      style="width:${Math.min(width / height, 1) * 100}%;height:${Math.min(height / width, 1) * 100}%">
+      <image href="${src}" width="1000" height="500" /></svg></span>`
+  }
   return `<span class="journey-node-art" aria-hidden="true" style="--icon-sheet:url('${src}');--icon-x:${icon.column * (100 / 9)}%;--icon-y:${icon.row * 25}%"></span>`
 }
 
@@ -44,7 +51,7 @@ function node(step, icon, level, shared = '') {
         <strong lang="ja">${phrase}</strong>
         <span class="journey-kana" lang="ja">${escape(step.kana)}</span>
       </span>
-      ${nodeIcon(icon, level)}
+      ${nodeIcon(icon, level, step.id)}
       <span class="journey-node-gloss"><span lang="en">${escape(step.en)}</span><span lang="vi">${escape(step.vi)}</span></span>
       <span class="journey-chevron" aria-hidden="true"></span>
     </summary>
