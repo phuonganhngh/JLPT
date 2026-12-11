@@ -25,7 +25,7 @@ function definitions(entry) {
     : entry.kitsuneEnglish ? `<p lang="en">${e(entry.kitsuneEnglish)}</p>` : ''}`
 }
 
-const pos = entry => entry.pos || [...new Set(entry.senses.map(sense=>sense.pos).filter(Boolean))].join(' · ')
+const pos = entry => (entry.pos || [...new Set(entry.senses.map(sense=>sense.pos).filter(Boolean))].join(' · ')).replace(/\s*\([^()]*\)/g, '').replace(/\s+/g, ' ').trim()
 function detailLinks(entry) {
   return dictionaryLevels.flatMap(level => {
     const refs = entry.refs.filter(ref => ref.level === level)
