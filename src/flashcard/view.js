@@ -59,12 +59,21 @@ const strategyMnemonicSteps = [
   ['実行', 'Thực thi', 'execution'],
 ]
 
+const decisionMnemonicIds = new Set(['japanese-marketing-interview-v2-05-07', 'japanese-marketing-interview-v2-06-03'])
+const decisionMnemonicSteps = [
+  ['考慮', 'Tính đến yếu tố', 'planning'],
+  ['検討', 'Xem xét phương án', 'measure'],
+  ['決定', 'Quyết định', 'execution'],
+]
+
 function strategyMnemonic(card) {
-  if (!strategyMnemonicIds.has(card.id)) return ''
+  const decision = decisionMnemonicIds.has(card.id)
+  if (!decision && !strategyMnemonicIds.has(card.id)) return ''
+  const steps = decision ? decisionMnemonicSteps : strategyMnemonicSteps
   return `<span class="fc-mnemonic" lang="ja"><span class="fc-mnemonic-title">覚え方</span>
-    <span class="fc-mnemonic-flow">${strategyMnemonicSteps.map(([jp, vi, kind], index) =>
+    <span class="fc-mnemonic-flow${decision ? ' fc-mnemonic-three' : ''}">${steps.map(([jp, vi, kind], index) =>
       `${index ? '<span class="fc-mnemonic-arrow" aria-hidden="true">→</span>' : ''}<span class="fc-mnemonic-step fc-mnemonic-${kind}${jp === card.japanese ? ' fc-mnemonic-current' : ''}"><strong>${jp}</strong><span lang="vi">${vi}</span></span>`
-    ).join('')}</span></span>`
+     ).join('')}</span>${decision ? '<span class="fc-mnemonic-example"><span lang="ja">予算を考慮して、新しい施策を検討する。</span><span lang="vi">Tính đến ngân sách để xem xét biện pháp mới.</span></span>' : ''}</span>`
 }
 
 function cardView(card, profile, mode, typing) {
