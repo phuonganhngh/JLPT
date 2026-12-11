@@ -172,7 +172,11 @@ export function mergeDictionaryResults(local, external) {
       kitsuneEnglish:entry.en,senses:[],homograph:entry.ref.level + ':' + entry.ref.id })
     groups.set(key, variants)
   }
+  const seenExternal = new Set()
   for (const entry of external) {
+    const signature = JSON.stringify([identity(entry), entry.senses.map(sense => [sense.pos, sense.en.map(meaningKey).sort()]).map(JSON.stringify).sort()])
+    if (seenExternal.has(signature)) continue
+    seenExternal.add(signature)
     const key = identity(entry)
     const variants = groups.get(key)
     if (!variants) {
