@@ -63,8 +63,10 @@
 .n3-stage { display: grid; gap: .75rem; min-inline-size: 0; }
 .n3-task, .n3-passage { padding: clamp(17px, 3vw, 26px); min-inline-size: 0; }
 .n3-task fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
-.n3-task legend { font-weight: 700; white-space: normal; margin-bottom: .6rem; }
-.n3-choice { display: flex; align-items: center; gap: .65rem; padding: .35rem .5rem; min-height: 44px; border-radius: .5rem; border: 1px solid #8e847636; margin-block: .25rem; }
+.n3-task legend { font-weight: 700; white-space: normal; margin-bottom: 12px; }
+.n3-choice { display: flex; align-items: center; gap: .65rem; padding: .35rem .5rem; min-height: 44px; border-radius: .5rem; border: 1px solid #8e847636; margin-block: 8px; }
+.n3-task .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.n3-task .actions > * { margin: 0; }
 .n3-adventure :is(.n3-choice,.n3-targets) input { inline-size: auto; }
 .n3-passage div[lang="ja"] { white-space: pre-wrap; line-height: 2.15; font-size: clamp(16px, 1.5vw, 19px); overflow-wrap: anywhere; margin: 16px 0; color: var(--text); }
 .n3-passage div[lang="ja"] p { color: inherit; line-height: inherit; margin: 0; }
