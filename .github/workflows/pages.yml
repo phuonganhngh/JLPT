@@ -33,7 +33,7 @@ jobs:
           {
             echo 'files<<CHECKSUMS'
             sha256sum index.html n3/assets/ep-{future-world,time-travel,world-customs,yokai}-960.webp
-            sha256sum assets/{finance,food,home,media,nature,people,places,study,tools,wellness}-*.png
+            sha256sum assets/{business-supplement,finance,food,home,media,nature,people,places,study,tools,wellness}-*.png
             sha256sum assets/{index,view}-*.{js,css} dictionary/{manifest.json,00.gz,course-references.json.gz,editorial-vi.json.gz,wordnet-vi.json.gz,credits.html}
             echo CHECKSUMS
           } >> "$GITHUB_OUTPUT"
