@@ -78,6 +78,7 @@
 .n3-targets li { display: flex; gap: .4rem; align-items: center; }
 .n3-targets details { background: #8881; border-radius: .45rem; padding: .4rem .55rem; }
 .n3-targets small { display: inline-block; }
+.n3-targets button[data-action="item"], .n3-targets summary { font-size: 16px; }
 .n3-task output { display: block; padding: .8rem; margin-block: .25rem; border-radius: .5rem; background: #18243a; color: #ffc982; font-weight: 700; text-align: center; }
 .n3-lock .key-0 { border-top: 3px solid #406bb3; }
 .n3-lock .key-1 { border-top: 3px solid #c15355; }
