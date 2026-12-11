@@ -1,0 +1,285 @@
+// Original N3 adventure study notes; not textbook transcriptions.
+export const horrorVocabulary = new Map([
+  [
+    "突然",
+    {
+      "kana": "とつぜん",
+      "vi": "Đột nhiên",
+      "cue": "突 là đột, 然 là nhiên: sự việc bất ngờ xảy ra.",
+      "example": [
+        "突然音が止まった。",
+        "Âm thanh đột nhiên dừng lại."
+      ],
+      "usage": [
+        [
+          "突然の電話",
+          "Cuộc gọi bất ngờ"
+        ]
+      ]
+    }
+  ],
+  [
+    "音",
+    {
+      "kana": "おと",
+      "vi": "Âm thanh",
+      "cue": "Nhớ 音が聞こえる: âm thanh lọt vào tai.",
+      "example": [
+        "廊下から音が聞こえた。",
+        "Tôi nghe tiếng động từ hành lang."
+      ],
+      "usage": [
+        [
+          "音がする",
+          "Có tiếng động"
+        ]
+      ]
+    }
+  ],
+  [
+    "先輩",
+    {
+      "kana": "せんぱい",
+      "vi": "Tiền bối",
+      "cue": "先 là trước: người gia nhập trước.",
+      "example": [
+        "先輩に相談した。",
+        "Tôi hỏi ý kiến tiền bối."
+      ],
+      "usage": [
+        [
+          "学校の先輩",
+          "Tiền bối ở trường"
+        ]
+      ]
+    }
+  ],
+  [
+    "後輩",
+    {
+      "kana": "こうはい",
+      "vi": "Hậu bối",
+      "cue": "後 là sau: người gia nhập sau.",
+      "example": [
+        "後輩と一緒に帰った。",
+        "Tôi về cùng hậu bối."
+      ],
+      "usage": [
+        [
+          "後輩を助ける",
+          "Giúp hậu bối"
+        ]
+      ]
+    }
+  ],
+  [
+    "相手",
+    {
+      "kana": "あいて",
+      "vi": "Đối phương",
+      "cue": "Hình dung người ở đầu bên kia cuộc gọi.",
+      "example": [
+        "電話の相手は誰だろう。",
+        "Người ở đầu dây bên kia là ai nhỉ?"
+      ],
+      "usage": [
+        [
+          "相手の名前",
+          "Tên đối phương"
+        ]
+      ]
+    }
+  ],
+  [
+    "友人",
+    {
+      "kana": "ゆうじん",
+      "vi": "Bạn bè",
+      "cue": "友 là bạn, 人 là người; không nhất thiết là bạn thân.",
+      "example": [
+        "友人から電話が来た。",
+        "Tôi nhận cuộc gọi từ một người bạn."
+      ],
+      "usage": [
+        [
+          "友人に会う",
+          "Gặp bạn"
+        ]
+      ]
+    }
+  ],
+  [
+    "生年月日",
+    {
+      "kana": "せいねんがっぴ",
+      "vi": "Ngày tháng năm sinh",
+      "cue": "生 + 年 + 月 + 日: sinh + năm + tháng + ngày.",
+      "example": [
+        "紙に生年月日を書いた。",
+        "Tôi viết ngày tháng năm sinh lên giấy."
+      ],
+      "usage": [
+        [
+          "生年月日を確認する",
+          "Xác nhận ngày tháng năm sinh"
+        ]
+      ]
+    }
+  ]
+])
+export const horrorGrammar = new Map([
+  [
+    "～はずだ",
+    {
+      "connection": "Thể thường + はずだ; Nの／ナ形容詞な + はずだ",
+      "tip": "Có căn cứ để kỳ vọng; khác かもしれない chỉ khả năng.",
+      "examples": [
+        [
+          "誰もいない",
+          "はずだ",
+          "。",
+          "Đáng lẽ không có ai."
+        ]
+      ],
+      "question": "電気を消したから、部屋は暗い（　）。",
+      "choices": [
+        "はずだ",
+        "ふりをする"
+      ],
+      "answer": 0,
+      "explanation": "Có căn cứ là đã tắt đèn."
+    }
+  ],
+  [
+    "～ふりをする",
+    {
+      "connection": "V thể thường + ふりをする; Nのふりをする",
+      "tip": "Bề ngoài khác sự thật.",
+      "examples": [
+        [
+          "寝ている",
+          "ふりをした",
+          "。",
+          "Tôi giả vờ ngủ."
+        ]
+      ],
+      "question": "起きていたが、寝ている（　）。",
+      "choices": [
+        "ふりをした",
+        "はずだ"
+      ],
+      "answer": 0,
+      "explanation": "Thực tế đang thức nhưng giả vờ ngủ."
+    }
+  ],
+  [
+    "～出す",
+    {
+      "connection": "V bỏ ます + 出す",
+      "tip": "Nhấn mạnh sự khởi phát, thường đột ngột; 始める trung tính hơn.",
+      "examples": [
+        [
+          "急に笑い",
+          "出した",
+          "。",
+          "Đột nhiên bật cười."
+        ]
+      ],
+      "question": "静かだった子が急に泣き（　）。",
+      "choices": [
+        "出した",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "泣き出す là bật khóc."
+    }
+  ],
+  [
+    "～たまま",
+    {
+      "connection": "Vた／Vない + まま",
+      "tip": "Trạng thái giữ nguyên khi hành động khác xảy ra.",
+      "examples": [
+        [
+          "窓を開けた",
+          "まま",
+          "出かけた。",
+          "Ra ngoài mà vẫn để cửa sổ mở."
+        ]
+      ],
+      "question": "靴を履いた（　）、部屋に入った。",
+      "choices": [
+        "まま",
+        "ふり"
+      ],
+      "answer": 0,
+      "explanation": "Giày vẫn đang được mang."
+    }
+  ],
+  [
+    "～始める",
+    {
+      "connection": "V bỏ ます + 始める",
+      "tip": "Bắt đầu hành động, không nhất thiết đột ngột.",
+      "examples": [
+        [
+          "本を読み",
+          "始めた",
+          "。",
+          "Tôi bắt đầu đọc sách."
+        ]
+      ],
+      "question": "毎日少しずつ本を読み（　）。",
+      "choices": [
+        "始めた",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "読み始める là bắt đầu đọc."
+    }
+  ],
+  [
+    "～て初めて",
+    {
+      "connection": "Vて + 初めて",
+      "tip": "Chỉ sau trải nghiệm đó mới nhận ra hoặc có kết quả.",
+      "examples": [
+        [
+          "地図を見",
+          "て初めて",
+          "場所が分かった。",
+          "Chỉ sau khi xem bản đồ mới biết vị trí."
+        ]
+      ],
+      "question": "実際に行って（　）、広さが分かった。",
+      "choices": [
+        "初めて",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "Trải nghiệm thực tế dẫn đến nhận thức."
+    }
+  ],
+  [
+    "～だらけ",
+    {
+      "connection": "N + だらけ",
+      "tip": "Đầy thứ gì, thường không mong muốn; いっぱい trung tính hơn.",
+      "examples": [
+        [
+          "部屋はほこり",
+          "だらけ",
+          "だった。",
+          "Phòng đầy bụi."
+        ]
+      ],
+      "question": "転んで服が泥（　）になった。",
+      "choices": [
+        "だらけ",
+        "はず"
+      ],
+      "answer": 0,
+      "explanation": "泥だらけ là đầy bùn."
+    }
+  ]
+])
