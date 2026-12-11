@@ -65,3 +65,45 @@
   .vocab-detail .dialog-body { overflow: auto; }
   .vocab-panel { overflow: visible; }
 }
+
+/* N3 only: retain the shared design language, with more readable study text. */
+.vocab-detail.n3-detail { width: min(740px, calc(100vw - 24px)); }
+.n3-detail .vocab-header { padding: 20px 24px 14px; }
+.n3-detail .vocab-title-row h2 { font-size: clamp(1.65rem, 6vw, 2rem); line-height: 1.3; }
+.n3-detail .vocab-reading { font-size: 1rem; line-height: 1.5; }
+.n3-detail .vocab-gloss p { margin: 6px 0; font-size: 1.125rem; line-height: 1.5; }
+.n3-detail .vocab-english { font-size: .875rem; line-height: 1.5; }
+.n3-detail .vocab-meta, .n3-detail .vocab-status { font-size: .875rem; line-height: 1.5; margin-top: 8px; }
+.n3-detail .vocab-status > div { padding: 6px 9px; }
+.n3-detail .vocab-tabs { gap: 4px; padding: 4px 12px 8px; }
+.n3-detail .vocab-tabs button { font-size: clamp(.75rem, 3.2vw, .9375rem); min-height: 44px; }
+.n3-detail .vocab-tabs button:focus-visible { outline: 2px solid var(--green-dark); outline-offset: -2px; }
+.n3-detail .vocab-panel { padding: 16px 24px 20px; font-size: 1rem; line-height: 1.65; }
+.n3-detail .vocab-panel h3 { font-size: 1.125rem; margin-bottom: 10px; }
+.n3-detail .vocab-table { font-size: .9375rem; }
+.n3-detail .vocab-table th, .n3-detail .vocab-table td { padding: 10px 8px; }
+.n3-detail .vocab-examples ol { gap: 10px; }
+.n3-detail .vocab-examples li { padding: 10px 12px; }
+.n3-detail .vocab-examples strong { font-size: 1.125rem; line-height: 1.8; }
+.n3-detail .vocab-examples span, .n3-detail .vocab-usage-note { font-size: .9375rem; line-height: 1.65; }
+.n3-detail .vocab-practice { gap: 12px; font-size: .9375rem; line-height: 1.6; }
+.n3-detail .vocab-practice-question { gap: 10px; }
+.n3-detail .vocab-practice-question > strong { font-size: 1.375rem; line-height: 1.5; }
+.n3-detail .vocab-practice fieldset { gap: 8px; padding: 8px; }
+.n3-detail .vocab-practice fieldset label { align-items: center; gap: 8px; padding: 10px; min-height: 44px; font-size: 1.0625rem; border: 1px solid var(--border); border-radius: 7px; cursor: pointer; }
+.n3-detail .vocab-practice fieldset label:has(input:checked) { background: var(--green-light); border-color: var(--green-dark); }
+.n3-detail .vocab-practice-actions { gap: 8px; }
+.n3-detail .vocab-practice-actions button, .n3-detail .vocab-footer .button { min-height: 44px; font-size: .9375rem; padding: 8px 12px; }
+.n3-detail .vocab-footer { padding: 10px 24px 14px; }
+.n3-grammar-detail { width: min(740px, calc(100vw - 24px)); max-height: 92dvh; }
+.n3-grammar-detail .dialog-body { padding: 24px; font-size: 1rem; line-height: 1.65; }
+.n3-grammar-detail h2 { font-size: clamp(1.65rem, 6vw, 2rem); line-height: 1.35; }
+.n3-grammar-detail h3 { font-size: 1.125rem; margin-block: 16px 8px; }
+.n3-grammar-detail .example { margin-block: 10px; }
+.n3-grammar-detail .example strong { font-size: 1.125rem; line-height: 1.8; }
+.n3-grammar-detail button { min-height: 44px; }
+@media (max-width: 480px) {
+  .n3-detail .vocab-header, .n3-detail .vocab-panel, .n3-detail .vocab-footer, .n3-grammar-detail .dialog-body { padding-inline: 14px; }
+  .n3-detail .vocab-tabs { padding-inline: 5px; }
+  .n3-detail .vocab-practice fieldset { grid-template-columns: 1fr; }
+}
