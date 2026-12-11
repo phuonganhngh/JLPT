@@ -103,7 +103,7 @@ function targetList(ctx, item, review = false) {
     if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p lang="vi">Chưa có liên kết đến mục học trong catalog N3.</p></details>${study}</li>`
     const enrolled = ['recognition', 'production'].filter(dimension =>
       ctx.data.cards[cardKey(linked.id, dimension)] || linked.suruId && ctx.data.cards[cardKey(linked.suruId, dimension)]).length
-    return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>${study}
+    return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>
     ${review ? (enrolled === 2 ? '<small class="pill green">復習に登録済み</small>' : `<button type="button" class="button secondary" data-action="enroll-adventure" data-id="${e(linked.id)}">復習に追加</button>`) : ''}</li>`
   })
   return `<ul class="n3-targets">${rows.join('')}</ul>`
