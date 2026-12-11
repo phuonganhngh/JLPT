@@ -66,6 +66,28 @@ export function journeyIconFrame(id, icon) {
   return motifFrames[id]
 }
 
+// The supplementary sheet groups the 13 illustrations in rows of five, five,
+// and three. These frames display the artwork above its printed captions.
+const supplementFrames = {
+  expenses: [3, 7, 176, 168],
+  marketing: [183, 7, 215, 166],
+  ads: [405, 21, 204, 157],
+  spend: [614, 10, 224, 162],
+  waste: [842, 11, 229, 164],
+  'customer-response': [2, 204, 201, 143],
+  'switch-media': [207, 204, 195, 143],
+  'improve-promotion': [415, 204, 210, 143],
+  transfer: [635, 211, 211, 136],
+  prepare: [858, 206, 222, 142],
+  development: [15, 385, 255, 133],
+  'local-places': [296, 389, 237, 127],
+  shops: [543, 387, 266, 131],
+}
+
+export function journeySupplementFrame(id) {
+  return Object.hasOwn(supplementFrames, id) ? supplementFrames[id] : undefined
+}
+
 const fallbackCategory = {
   'journey-decline': 'finance',
   'journey-analysis': 'study',

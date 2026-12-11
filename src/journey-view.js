@@ -1,6 +1,6 @@
 import { journeysFor, usage } from './journeys.js'
 import { escape } from './markup.js'
-import { journeyIconFrame, journeyIcons } from './journey-icons.js'
+import { journeyIconFrame, journeyIcons, journeySupplementFrame } from './journey-icons.js'
 import { illustration } from './kitsune-views.js'
 import { ui, mapTypesJa, mapRolesJa, mapConnectionsJa } from './ui-ja.js'
 
@@ -11,15 +11,17 @@ const n3Sheets = import.meta.glob('./assets/n3-journey-icons/*.webp', { eager: t
 
 function nodeIcon(icon, level, id) {
   if (!icon) return ''
+  const supplement = level === 'N1' ? journeySupplementFrame(id) : undefined
   const src = level === 'N1'
-    ? sheets[`./assets/journey-icons/${icon.sheet}.png`]
+    ? sheets[`./assets/journey-icons/${supplement ? 'business-supplement' : icon.sheet}.png`]
     : n3Sheets[`./assets/n3-journey-icons/${icon.sheet}.webp`]
-  const frame = level === 'N1' ? journeyIconFrame(id, icon) : undefined
+  const frame = supplement ?? (level === 'N1' ? journeyIconFrame(id, icon) : undefined)
   if (frame) {
     const [left, top, width, height] = frame
+    const sheetWidth = supplement ? 1080 : 1000
     return `<span class="journey-node-art journey-node-art-framed" aria-hidden="true"><svg viewBox="${left} ${top} ${width} ${height}" focusable="false"
       style="width:${Math.min(width / height, 1) * 100}%;height:${Math.min(height / width, 1) * 100}%">
-      <image href="${src}" width="1000" height="500" /></svg></span>`
+      <image href="${src}" width="${sheetWidth}" height="${sheetWidth / 2}" /></svg></span>`
   }
   return `<span class="journey-node-art" aria-hidden="true" style="--icon-sheet:url('${src}');--icon-x:${icon.column * (100 / 9)}%;--icon-y:${icon.row * 25}%"></span>`
 }

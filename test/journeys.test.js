@@ -64,3 +64,16 @@ test('unmapped concepts prefer their assigned theme and have stable, valid fallb
     assert.equal(journeyIconFrame(nodes[0].id, icon), undefined)
   }
 })
+
+test('the supplemental sheet has distinct frames for exactly the 13 audited concepts', async () => {
+  const { journeySupplementFrame } = await import('../src/journey-icons.js')
+  const ids = ['expenses', 'marketing', 'ads', 'spend', 'waste', 'customer-response', 'switch-media',
+    'improve-promotion', 'transfer', 'prepare', 'development', 'local-places', 'shops']
+  const frames = ids.map(id => journeySupplementFrame(id))
+  assert.equal(new Set(frames.map(String)).size, 13)
+  for (const [left, top, width, height] of frames) {
+    assert.ok(left >= 0 && top >= 0 && width > 0 && height > 0 && left + width <= 1080 && top + height <= 540)
+  }
+  assert.equal(journeySupplementFrame('analyse'), undefined)
+  assert.equal(journeySupplementFrame('toString'), undefined)
+})
