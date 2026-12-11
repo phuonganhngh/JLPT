@@ -1,3 +1,4 @@
+import { n3VocabularyStudy } from './n3-learning-content.js'
 import { escape } from './markup.js'
 import { analyse } from './reading.js'
 import { vocabularyHanViet } from './vocabulary-han-viet.js'
@@ -24,7 +25,7 @@ const openWord = item => `<button type="button" class="vocab-related-link" data-
 const short = text => (text ?? '').split(/[,;\n]/u, 1)[0]
 
 export function vocabularyDetailDialog(item, statuses, reviewAction) {
-  const supplement = detailSupplements.get(item.jp)
+  const supplement = n3VocabularyStudy(item) ?? detailSupplements.get(item.jp)
   const pos = item.pos || item.sources?.find(source => source.pos)?.pos
   const readingHan = vocabularyHanViet(item).map(({ reading }) => reading || '').filter(Boolean).join(' ').toLocaleUpperCase('vi')
   const english = item.en || usage[item.jp]?.en
@@ -177,6 +178,8 @@ function relatedPanel(item, items, comparison) {
   const homophones = item.kana ? peers.filter(entry => entry.kana === item.kana && !curatedIds.has(entry.id)).slice(0, 4) : []
   const sameSound = comparison?.cards.every(card => card.kana === item.kana)
   const category = sameSound ? '同音異義語' : comparison?.kind === 'glyph' ? '類似漢字' : comparison?.kind === 'reading' ? '読み方・使い分け' : comparison?.kind === 'shared' ? '共通漢字' : '類義語・反対語'
+  const study = n3VocabularyStudy(item)
+  const semantic = study ? peers.filter(entry => study.related.includes(entry.jp)) : []
   const authored = comparison ? `<section class="vocab-related-group"><h3>${category}</h3>${renderVocabularyComparison(comparison, item.id, han)}</section>` : ''
   const soundGroup = homophones.length ? {
     title: item.kana,
@@ -186,7 +189,7 @@ function relatedPanel(item, items, comparison) {
       example: entry.examples?.[0]?.jp,
     })),
   } : undefined
-  return [sourceRelatedPanel(item, peers), authored,
+  return [semantic.length ? `<section class="vocab-related-group"><h3>関連語彙</h3>${vocabularyMap(item, semantic)}${relatedTable(semantic)}</section>` : '', sourceRelatedPanel(item, peers), authored,
     soundGroup ? `<section class="vocab-related-group"><h3>同音異義語</h3>${renderVocabularyComparison(soundGroup, item.id, han, 'vocabulary-homophones-heading')}</section>` : '',
     shared.length ? `<section class="vocab-related-group">${comparison?.kind === 'shared' ? '' : '<h3>共通漢字</h3>'}${vocabularyMap(item, shared)}${relatedTable(shared)}</section>` : '',
   ].join('') || unavailable
@@ -195,11 +198,11 @@ function relatedPanel(item, items, comparison) {
 export function attachVocabularyDetail(dialog, item, items, record) {
   const buttons = [...dialog.querySelectorAll('[data-vocab-tab]')]
   const host = dialog.querySelector('#vocab-panel')
-  const memory = vocabularyMemory(item)
+  const memory = n3VocabularyStudy(item)?.memory ?? vocabularyMemory(item)
   const spelling = memorySpelling(item) ?? item.jp
   const comparison = vocabularyComparison(item, items)
   const wordUsage = usage[item.jp]
-  const supplement = detailSupplements.get(item.jp)
+  const supplement = n3VocabularyStudy(item) ?? detailSupplements.get(item.jp)
   const examples = sourceExamples(item, memory, wordUsage, supplement)
   const sections = {
     meaning: () => meaningPanel(item, memory, spelling),
