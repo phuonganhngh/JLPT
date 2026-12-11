@@ -34,7 +34,7 @@ test('every map differentiates nodes and shared phrases keep the same icon', () 
       icons.set(id, selected[index])
     })
   }
-  assert.deepEqual(icons.get('analyse'), { sheet: 'finance', column: 1, row: 2 })
+  assert.deepEqual(icons.get('analyse'), { sheet: 'finance', column: 1, row: 0 })
   assert.notEqual(icons.get('analyse').column, icons.get('review').column)
 })
 
@@ -43,4 +43,21 @@ test('future maps can assign all 500 icons once even when the initial choices co
   const icons = journeyIcons(nodes)
   assert.equal(new Set(icons.slice(0, 500).map(icon => JSON.stringify(icon))).size, 500)
   assert.equal(icons[500], null)
+})
+
+test('unmapped concepts prefer their assigned theme and have stable, valid fallback coordinates', () => {
+  const themes = {
+    'journey-decline': 'finance', 'journey-analysis': 'study', 'journey-action': 'tools',
+    'journey-decision': 'tools', 'journey-compare': 'study', 'journey-family': 'study',
+    'topic-0': 'finance', 'topic-1': 'media', 'topic-2': 'media', 'topic-3': 'people',
+    'topic-4': 'study', 'topic-5': 'wellness', 'topic-6': 'finance', 'topic-7': 'wellness',
+    'topic-8': 'places', 'item-garden': 'nature',
+  }
+  for (const [art, sheet] of Object.entries(themes)) {
+    const nodes = [{ id: 'future-unmapped', jp: '未指定', art }]
+    const [icon] = journeyIcons(nodes)
+    assert.equal(icon.sheet, sheet)
+    assert.ok(icon.column >= 0 && icon.column < 10 && icon.row >= 0 && icon.row < 5)
+    assert.deepEqual(journeyIcons(nodes), [icon])
+  }
 })

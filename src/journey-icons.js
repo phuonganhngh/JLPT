@@ -7,29 +7,30 @@ const columns = 10
 const editions = 5
 const perCategory = columns * editions
 
-// Pin the motifs for subject-specific vocabulary already used in the curriculum.
+// Pin the visible subject of each cell in the supplied 10-by-5 sheets.
+// Coordinates are zero-based: [sheet, column, row].
 const motifs = {
-  decline: ['finance', 0, 1],
-  analyse: ['finance', 1, 2],
-  review: ['finance', 2, 0],
-  cut: ['finance', 3, 3],
-  ads: ['media', 1, 1],
-  performance: ['finance', 4, 2],
-  expenses: ['finance', 5, 0],
-  marketing: ['media', 2, 4],
-  earningsWord: ['finance', 6, 0],
-  expensesWord: ['finance', 7, 1],
-  spend: ['study', 1, 1],
-  waste: ['finance', 9, 3],
-  'customer-response': ['media', 0, 3],
-  'switch-media': ['media', 3, 1],
-  'improve-promotion': ['media', 5, 2],
-  transfer: ['people', 4, 3],
-  prepare: ['people', 7, 0],
-  development: ['people', 8, 2],
-  outing: ['places', 2, 4],
-  'local-places': ['places', 0, 2],
-  shops: ['places', 1, 0],
+  decline: ['finance', 0, 0],          // Falling revenue and worried worker.
+  analyse: ['finance', 1, 0],          // Magnifier over a performance chart.
+  review: ['finance', 3, 1],           // Reviewing a written financial record.
+  cut: ['finance', 4, 0],              // Scissors cutting a yen bill.
+  ads: ['media', 1, 3],                // Comparing two advertising variants.
+  performance: ['finance', 6, 1],      // Performance dashboard and upward trend.
+  expenses: ['finance', 5, 2],         // Budget and expense control.
+  marketing: ['media', 4, 2],          // Audience and customer feedback.
+  earningsWord: ['finance', 6, 0],     // Rising revenue and coins.
+  expensesWord: ['finance', 5, 3],     // Receipt denominated in yen.
+  spend: ['finance', 6, 2],            // Documents and coins for expenditure.
+  waste: ['finance', 9, 3],            // Money circulating, pending a more specific motif.
+  'customer-response': ['media', 1, 1], // Customer reaction symbols and comments.
+  'switch-media': ['media', 6, 4],      // Video and images on a media panel.
+  'improve-promotion': ['media', 5, 3], // Megaphone in a digital promotion panel.
+  transfer: ['people', 3, 1],           // Departments in an organizational chart.
+  prepare: ['study', 1, 1],             // Preparing with a checklist.
+  development: ['people', 1, 3],       // A team training session.
+  outing: ['places', 8, 2],             // Walking outdoors with a backpack.
+  'local-places': ['places', 4, 3],     // Neighborhood buildings.
+  shops: ['places', 7, 3],              // Local storefront.
 }
 
 const fallbackCategory = {

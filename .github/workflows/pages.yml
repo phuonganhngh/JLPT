@@ -33,6 +33,7 @@ jobs:
           {
             echo 'files<<CHECKSUMS'
             sha256sum index.html n3/assets/ep-{future-world,time-travel,world-customs,yokai}-960.webp
+            sha256sum assets/{finance,food,home,media,nature,people,places,study,tools,wellness}-*.png
             echo CHECKSUMS
           } >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
@@ -55,7 +56,7 @@ jobs:
         id: deploy
         with:
           artifact_name: github-pages
-      - name: Verify published HTML and N3 episode artwork
+      - name: Verify published HTML, N1 sprites, and N3 episode artwork
         env:
           PAGES_URL: ${{ steps.deploy.outputs.page_url }}
           CHECKSUMS: ${{ needs.build.outputs.checksums }}
