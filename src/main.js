@@ -39,6 +39,7 @@ const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
+  flashcard: () => '<section class="flashcard" data-flashcard><p data-fc-status role="status">読み込み中…</p></section>',
   kanji: netKanjiView,
   today: ctx => ctx.level === 'N3' ? adventureView(ctx) : views.today(ctx), adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review,
@@ -97,6 +98,10 @@ function render(petEvent) {
   const ctx = context()
   unmountAdventure?.()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  const flashcardHost = root.querySelector('[data-flashcard]')
+  if (flashcardHost) void import('./flashcard/view.js').then(({ mountFlashcard }) => {
+    if (flashcardHost.isConnected) mountFlashcard(flashcardHost)
+  }, () => { flashcardHost.textContent = 'フラッシュカードを読み込めませんでした。' })
   unmountAdventure = mountAdventure(root, ctx, {
     save: (kind, id, record) => save(next => { next.adventure = storeAdventureRecord(next.adventure, kind, id, record) }),
     redraw: () => render(),

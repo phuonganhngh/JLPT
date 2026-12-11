@@ -35,6 +35,7 @@ const icons = {
   chevron: '<path d="m9 6 6 6-6 6"/>',
   check: '<path d="m5 12 4 4L19 6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  flashcard: '<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M7 4h10M8 13h8"/>',
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5"/>',
   spark: '<path d="M12 2c0 6 4 10 10 10-6 0-10 4-10 10 0-6-4-10-10-10 6 0 10-4 10-10Z"/>',
   upload: '<path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"/>',
@@ -45,7 +46,7 @@ export const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="n
 const nav = [
   ['today', ui.today], ['learn', ui.learn], ['practice', ui.practice], ['library', ui.library], ['progress', ui.progress],
 ]
-const more = [['reading', ui.reading], ['settings', ui.settings]]
+const more = [['reading', ui.reading], ['settings', ui.settings], ['flashcard', 'フラッシュカード']]
 const routeLabel = {
   kanji: 'Nét Kanji', adventure: '未知の世界へ',
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
@@ -82,7 +83,7 @@ export function shell(ctx, body) {
     </aside>
     <div class="workspace">
       <header class="topbar"><div class="breadcrumb"><a href="#today">${ui.studySpace}</a><span>${icon('chevron')}</span><strong>${routeLabel[ctx.route]}</strong></div>
-      <div class="mobile-brand"><a class="brand" href="#today"><span class="brand-icon" aria-hidden="true">${illustration('fox-baby', { immediate: true })}</span><strong>${ui.brand}</strong></a><a href="#settings" aria-label="${ui.settings}">${icon('settings')}</a></div>
+      <div class="mobile-brand"><a class="brand" href="#today"><span class="brand-icon" aria-hidden="true">${illustration('fox-baby', { immediate: true })}</span><strong>${ui.brand}</strong></a><a class="mobile-flashcard" href="#flashcard" ${ctx.route === 'flashcard' ? 'aria-current="page"' : ''}>フラッシュカード</a><a href="#settings" aria-label="${ui.settings}">${icon('settings')}</a></div>
       <div class="topbar-actions"><button class="focus-switch" type="button" data-action="focus" aria-pressed="${focus}" aria-label="${ui.focus}" title="${ui.focus}">${icon('focus')} <span>${ui.focus}</span></button><div class="levels" aria-label="${ui.jlptLevel}">${['N1', 'N2', 'N3'].map(level => `<button type="button" data-action="level" data-value="${level}" aria-pressed="${ctx.route !== 'kanji' && ctx.level === level}" class="${ctx.route !== 'kanji' && ctx.level === level ? 'selected' : ''}">${level}</button>`).join('')}<button type="button" data-action="kanji" aria-pressed="${ctx.route === 'kanji'}" class="${ctx.route === 'kanji' ? 'selected' : ''}">Nét Kanji</button></div></div></header>
       <main id="main">${body}</main>
     </div>

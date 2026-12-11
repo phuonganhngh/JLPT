@@ -112,3 +112,20 @@ export async function writeSyncState(revision, meta, progress) {
     db.close()
   }
 }
+
+export async function flashcardState(change) {
+  const db = await open()
+  try {
+    const key = 'flashcard-v1'
+    const tx = db.transaction('workspace', change ? 'readwrite' : 'readonly')
+    const state = await tx.store.get(key) ?? { decks: {}, study: {}, active: '' }
+    if (change) {
+      change(state)
+      await tx.store.put(state, key)
+    }
+    await tx.done
+    return state
+  } finally {
+    db.close()
+  }
+}
