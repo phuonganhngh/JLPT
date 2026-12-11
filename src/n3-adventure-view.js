@@ -96,7 +96,7 @@ function seriesView(ctx, group) {
 function targetList(ctx, item, review = false) {
   const rows = [...new Set(item.targets)].map(label => {
     const linked = resolveN3Target(label, ctx.byId)
-    if (!linked) return `<li><details><summary>${e(label)} <small>補助語彙</small></summary><span lang="vi">${e(glosses[label])}</span></details></li>`
+    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p lang="vi">Chưa có liên kết đến mục học trong catalog N3.</p></details></li>`
     const enrolled = ['recognition', 'production'].filter(dimension =>
       ctx.data.cards[cardKey(linked.id, dimension)] || linked.suruId && ctx.data.cards[cardKey(linked.suruId, dimension)]).length
     return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>
