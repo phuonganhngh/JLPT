@@ -59,20 +59,39 @@ export function dictionaryShard(key) {
   return ((hash >>> 0) % 256).toString(16).padStart(2, '0')
 }
 
+async function dictionaryJson(url, fetcher) {
+  const response = await fetcher(url)
+  if (!response.ok) throw new Error('Dictionary data unavailable')
+  if (!url.endsWith('.gz')) return response.json()
+  const bytes = await response.arrayBuffer()
+  if (new Uint8Array(bytes)[0] !== 31) return JSON.parse(new TextDecoder().decode(bytes))
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+}
+
+export function createDictionarySupplement(base, fetcher = globalThis.fetch) {
+  const files = new Map()
+  const get = (name, parse) => {
+    if (!files.has(name)) files.set(name, dictionaryJson(base + name + '.json.gz', fetcher).then(parse)
+      .catch(error => { files.delete(name); throw error }))
+    return files.get(name)
+  }
+  return async () => {
+    const [catalogs, editorial, wordnet] = await Promise.all([
+      get('course-references', rows => Object.fromEntries(dictionaryLevels.map(level => [level,
+        rows[level].map(([id, jp, kana, pos, alternativeSpellings]) => ({ id, jp, kana, pos, alternativeSpellings, kind: 'vocabulary' }))]))),
+      get('editorial-vi', rows => new Map(rows.map(([jp, kana, vi]) => [identity({ jp, kana }), vi]))),
+      get('wordnet-vi', rows => rows),
+    ])
+    return { catalogs, editorial, wordnet }
+  }
+}
+
 export function createJMdict(base, fetcher = globalThis.fetch) {
   const cache = new Map()
   let manifest
-  async function json(name) {
-    const response = await fetcher(base + name)
-    if (!response.ok) throw new Error('Dictionary data unavailable')
-    if (!name.endsWith('.gz')) return response.json()
-    const bytes = await response.arrayBuffer()
-    if (new Uint8Array(bytes, 0, Math.min(bytes.byteLength,2))[0] !== 31) return JSON.parse(new TextDecoder().decode(bytes))
-    return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
-  }
   function shard(name) {
     if (!cache.has(name)) {
-      const entry = json(name + '.gz').catch(error => { cache.delete(name); throw error })
+      const entry = dictionaryJson(base + name + '.gz', fetcher).catch(error => { cache.delete(name); throw error })
       cache.set(name, entry)
       if (cache.size > 12) cache.delete(cache.keys().next().value)
     }
@@ -82,7 +101,7 @@ export function createJMdict(base, fetcher = globalThis.fetch) {
     return entry
   }
   return async key => {
-    manifest ??= json('manifest.json').catch(error => { manifest = undefined; throw error })
+    manifest ??= dictionaryJson(base + 'manifest.json', fetcher).catch(error => { manifest = undefined; throw error })
     const [[index, entries], metadata] = await Promise.all([shard(dictionaryShard(key)), manifest])
     return (Object.hasOwn(index, key) ? index[key] : []).map(id => entries[id])
       .sort((a,b) => Number(b[1]) - Number(a[1])).flatMap(row => jmResults(row,key,metadata.tags)).slice(0, 40)
@@ -135,14 +154,14 @@ function partClass(pos) {
 }
 
 const identity = entry => JSON.stringify([dictionaryKey(entry.jp),dictionaryKey(entry.kana)])
-const meaningKey = meaning => String(meaning).normalize('NFKC').toLowerCase().replace(/[\s.,;:!?。]+/g, '')
+const meaningKey = meaning => String(meaning ?? '').normalize('NFKC').toLowerCase().replace(/[\s.,;:!?。]+/g, '')
 
 export function mergeDictionaryResults(local, external) {
   const groups = new Map()
   for (const entry of local) {
     const key = identity(entry)
     const variants = groups.get(key) ?? []
-    const compatible = variants.find(group => meaningKey(group.vi[0]) === meaningKey(entry.vi)
+    const compatible = variants.find(group => entry.vi && meaningKey(group.vi[0]) === meaningKey(entry.vi)
       || entry.en && group.kitsuneEnglish && meaningKey(entry.en) === meaningKey(group.kitsuneEnglish))
     if (compatible) {
       compatible.refs.push(entry.ref)
@@ -178,14 +197,32 @@ export function mergeDictionaryResults(local, external) {
   return [...groups.values()].flat().slice(0, 12)
 }
 
-export async function lookupDictionary(text, catalogs, lookup) {
+export async function lookupDictionary(text, catalogs, lookup, loadSupplement) {
   const query = dictionarySelection(text)
   if (!query) return { type: 'ignored', entries: [] }
   let unavailable = false
+  const supplement = await loadSupplement?.().catch(() => { unavailable = true })
   const find = async term => {
     const key = dictionaryKey(term)
     const external = await lookup(key).catch(() => { unavailable = true; return [] })
-    return mergeDictionaryResults(installedMatches(key,catalogs), external)
+    const installed = installedMatches(key, catalogs)
+    if (!supplement) return mergeDictionaryResults(installed, external)
+    const publicEntries = installedMatches(key, supplement.catalogs)
+    const combined = new Map(publicEntries.map(entry => [entry.ref.id, entry]))
+    for (const entry of installed) combined.set(entry.ref.id, entry)
+    const editorialFor = entry => supplement.editorial.get(identity(entry))
+    const courseEntries = [...combined.values()].map(entry => ({
+      ...entry, vi: entry.vi || editorialFor(entry) || '',
+    }))
+    const dictionaryEntries = external.map(entry => ({
+      ...entry, vi: editorialFor(entry) ? [editorialFor(entry)] : [],
+      senses: entry.senses.map(sense => ({
+        ...sense, vi: Object.hasOwn(supplement.wordnet, entry.jp) ? supplement.wordnet[entry.jp][sense.id] : undefined,
+      })),
+    }))
+    return mergeDictionaryResults(courseEntries, dictionaryEntries).map(entry => ({
+      ...entry, vi: entry.vi.length ? entry.vi : [...new Set(entry.senses.flatMap(sense => sense.vi ?? []))],
+    }))
   }
   const exact = await find(query)
   if (exact.length) return { type:'exact',entries:exact,unavailable }

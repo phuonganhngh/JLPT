@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { test } from 'node:test'
-import { lookupDictionary, dictionarySelection, deinflect, createJMdict, mergeDictionaryResults } from '../src/shared-dictionary.js'
+import { lookupDictionary, dictionarySelection, deinflect, createDictionarySupplement, createJMdict, mergeDictionaryResults } from '../src/shared-dictionary.js'
 import { saveDictionaryCard, dueDictionaryCards, gradeDictionaryCard, emptyDictionaryDeck } from '../src/dictionary-deck.js'
 import { dictionaryDetailLink, dictionaryRoute } from '../src/dictionary-ui.js'
 
@@ -74,4 +74,36 @@ test('missing JMdict data does not hide installed vocabulary or fabricate a Viet
   const result=await lookupDictionary('先輩',data,async()=>{throw Error('offline')})
   assert.ok(result.unavailable)
   assert.deepEqual(result.entries[0].vi,['người đi trước'])
+})
+
+
+test('public reference and Vietnamese data work with locked packs and retain the exact guarded ID', async () => {
+  const fetcher = async url => new Response(await readFile(new URL('../public/dictionary/' + url.split('/').at(-1), import.meta.url)))
+  const supplemental = createDictionarySupplement('https://fixtures.invalid/',fetcher)
+  const supplement = await supplemental()
+  assert.equal(supplement.catalogs.N1.length,7702)
+  assert.equal(supplement.catalogs.N3.length,313)
+  for (const [query, level] of [['経費','N1'], ['先輩','N3']]) {
+    const result = await lookupDictionary(query, {}, jmdict, supplemental)
+    const entry = result.entries.find(entry => entry.refs.some(ref => ref.level === level))
+    assert.ok(entry?.vi.length && entry.senses.length, query)
+    const route = dictionaryRoute(dictionaryDetailLink(level,entry))
+    assert.equal(route.level,level)
+    assert.ok(route.id)
+    assert.equal(route.jp, query)
+  }
+  const onlyWordnet = await lookupDictionary('猫',{},jmdict,supplemental)
+  assert.ok(onlyWordnet.entries.some(entry => entry.vi.includes('mèo') && !entry.refs.length))
+  const installed = await lookupDictionary('先輩',data,jmdict,supplemental)
+  assert.ok(installed.entries.some(entry=>entry.vi.includes('người đi trước')))
+})
+
+test('shared editorial meanings combine locked references for a real term while ambiguous senses stay separate', async () => {
+  const supplement = createDictionarySupplement('https://fixtures.invalid/',async url =>
+    new Response(await readFile(new URL('../public/dictionary/' + url.split('/').at(-1),import.meta.url))))
+  const result = await lookupDictionary('上司',{},jmdict,supplement)
+  const item = result.entries.find(entry => entry.vi.includes('cấp trên ở nơi làm việc'))
+  assert.deepEqual(new Set(item.refs.map(ref=>ref.level)),new Set(['N1','N3']))
+  const raw = await lookupDictionary('生',{},jmdict,supplement)
+  assert.ok(new Set(raw.entries.map(entry=>entry.kana)).size > 1)
 })

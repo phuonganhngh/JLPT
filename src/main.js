@@ -34,7 +34,7 @@ import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
 
 import { attachDictionary, dictionaryDeckView, dictionaryRoute } from './dictionary-ui.js'
-import { createJMdict, dictionaryKey } from './shared-dictionary.js'
+import { createDictionarySupplement, createJMdict, dictionaryKey } from './shared-dictionary.js'
 import { dictionaryDeck } from './storage.js'
 import { saveDictionaryCard, gradeDictionaryCard, dueDictionaryCards } from './dictionary-deck.js'
 import { n3Materials } from './n3-materials.js'
@@ -78,6 +78,7 @@ const popup = attachDictionary(root, {
     return { route: route(), level, catalogs: dictionaryCatalogs, unlocked: dictionaryUnlocked }
   },
   dictionary: createJMdict(import.meta.env.BASE_URL + 'dictionary/'),
+  supplement: createDictionarySupplement(import.meta.env.BASE_URL + 'dictionary/'),
   save: async (target, entry) => {
     if (!dictionaryUnlocked(target)) return false
     let created

@@ -13,13 +13,14 @@ export function saveDictionaryCard(deck, entry, now = new Date()) {
   const senses = senseIds(entry)
   const existing = Object.values(deck.entries).find(saved => {
     if (termKey(saved.entry) !== key) return false
-    if (entry.homograph === saved.entry.homograph) return true
+    if (entry.homograph === saved.entry.homograph || entry.refs.some(ref =>
+      saved.entry.refs.some(previous => ref.level === previous.level && ref.id === previous.id))) return true
     if (entry.vi.length && saved.entry.vi.length) return entry.vi.some(vi => saved.entry.vi.includes(vi))
     return saved.entry.senses.some(sense => senses.has(sense.id))
   })
   if (existing) {
     // A later lookup with a loaded catalog can enrich the same private card.
-    if (entry.vi.length && !existing.entry.vi.length) existing.entry = entry
+    if (entry.vi.length && !existing.entry.vi.length || entry.refs.length > existing.entry.refs.length) existing.entry = entry
     return { id: existing.id, created: false }
   }
   const id = JSON.stringify([key,entry.homograph])

@@ -26,19 +26,25 @@ function definitions(entry) {
 }
 
 const pos = entry => entry.pos || [...new Set(entry.senses.map(sense=>sense.pos).filter(Boolean))].join(' · ')
-function detailLinks(entry, unlocked) {
+function detailLinks(entry) {
   return dictionaryLevels.flatMap(level => {
-    const exact = entry.refs.some(ref => ref.level === level)
-    if (!exact && unlocked(level)) return []
-    return [`<a href="${e(dictionaryDetailLink(level,entry))}">${level} ${exact ? '詳細' : 'で探す'}</a>`]
+    const refs = entry.refs.filter(ref => ref.level === level)
+    return refs.map((ref, i) => {
+      const href = dictionaryDetailLink(level, { ...entry, refs: [ref] })
+      return `<a href="${e(href)}">${level} 詳細${refs.length > 1 ? ' ' + (i + 1) : ''}</a>`
+    })
   }).join('')
 }
 
-export function attachDictionary(root, { context, dictionary, save }) {
+export function attachDictionary(root, { context, dictionary, supplement, save }) {
   const popup = document.createElement('aside')
   popup.className = 'dictionary-popup'
   popup.hidden = true
   popup.setAttribute('aria-label','辞書')
+  const announcement = document.createElement('div')
+  announcement.className = 'dictionary-announcement'
+  announcement.setAttribute('role','status')
+  document.body.appendChild(announcement)
   document.body.appendChild(popup)
   let attempt = 0
   let timer
@@ -46,10 +52,13 @@ export function attachDictionary(root, { context, dictionary, save }) {
   let selectionContext
   let serial = ''
   let payingAttention = false
+  let keyboardEntered = false
   let host = document.body
   const clear = () => {
     if (popup.contains(document.activeElement)) document.activeElement.blur()
     popup.hidden = true
+    announcement.textContent = ''
+    keyboardEntered = false
     serial = ''
     ++attempt
   }
@@ -87,15 +96,16 @@ export function attachDictionary(root, { context, dictionary, save }) {
     host = anchor.closest('#item-dialog[open]') ?? document.body
     const id = ++attempt
     paint('<p role="status">検索中…</p>',range)
-    const result = await lookupDictionary(query,ctx.catalogs,dictionary)
+    const result = await lookupDictionary(query,ctx.catalogs,dictionary,supplement)
     if (id !== attempt) return
     entries = result.entries
+    announcement.textContent = entries.length ? '辞書 ' + entries.length + '件。Tabキーで移動できます。' : ''
     if (!entries.length) return paint(`<p role="status">${result.unavailable ? '辞書を読み込めません。もう一度選択してください。' : '見つかりませんでした。'}</p>`,range)
     paint(entries.map((entry,index)=>`<section class="dictionary-result">
       <header><strong lang="ja">${e(entry.jp)}</strong>
       <button type="button" data-dictionary-save="${index}" aria-label="${e(entry.jp)}を単語帳に追加" title="単語帳に追加">＋</button></header>
       <p class="dictionary-reading" lang="ja">${e(entry.kana)} ${pos(entry) ? `<small>${e(pos(entry))}</small>` : ''}</p>
-      ${definitions(entry)}<div class="dictionary-links">${detailLinks(entry,ctx.unlocked)}</div></section>`).join('')
+      ${definitions(entry)}<div class="dictionary-links">${detailLinks(entry)}</div></section>`).join('')
       + '<p data-dictionary-status role="status"></p>', range)
   }
   function queue() {
@@ -112,9 +122,14 @@ export function attachDictionary(root, { context, dictionary, save }) {
     if (!popup.hidden && !popup.contains(event.target)) clear()
   })
   document.addEventListener('keydown', event => {
-    if (!popup.hidden && popup.isConnected && event.key === 'Escape') {
+    if (popup.hidden || !popup.isConnected) return
+    if (event.key === 'Escape') {
       event.preventDefault()
       clear()
+    } else if (event.key === 'Tab' && !keyboardEntered && !event.shiftKey && !popup.contains(document.activeElement)) {
+      event.preventDefault()
+      keyboardEntered = true
+      popup.querySelector('[data-dictionary-close]')?.focus()
     }
   })
   popup.addEventListener('click', async event => {
@@ -176,7 +191,7 @@ export function dictionaryDeckView(ctx, session) {
       <h2 lang="ja">${e(entry.jp)}</h2>
       ${revealed ? `<div class="dictionary-card-back"><p lang="ja">${e(entry.kana)}</p><p>${e(pos(entry))}</p>${definitions(entry)}
        <button type="button" class="button secondary" data-action="dictionary-speak" data-value="${e(entry.kana || entry.jp)}">発音</button>
-       <div class="dictionary-links">${detailLinks(entry,ctx.dictionaryUnlocked)}</div>
+       <div class="dictionary-links">${detailLinks(entry)}</div>
        <p>期限 ${formatDate(card.due)}</p><div class="rating-grid">${Object.entries(labels).map(([rating,label])=>
         `<button class="button secondary" type="button" data-action="dictionary-grade" data-id="${e(key)}" data-value="${rating}" data-reps="${card.reps}">${label}<small>${formatDate(forecast[Rating[rating]].card.due)}</small></button>`).join('')}</div></div>`
       : `<button class="button primary" type="button" data-action="dictionary-reveal" data-id="${e(key)}">答えを見る</button>`}
