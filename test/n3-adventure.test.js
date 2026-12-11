@@ -126,12 +126,12 @@ test('Adventure completion and re-enrollment leave review events, XP and existin
   assert.equal(growth(before, date).xp, 0)
 })
 
-test('available optimized assets are valid WebP versions with unique sizes', async () => {
+test('all 43 expected optimized assets have valid WebP versions with unique sizes', async () => {
   const manifest = JSON.parse(await readFile(new URL('../src/n3-art.json', import.meta.url)))
   const expected = [...worlds.map(world => world.art), ...series.map(group => group.cover), ...episodes.map(ep => ep.assetKey),
     ...Array.from({ length: 12 }, (_, i) => Object.keys(manifest).find(key => key.startsWith(String(i + 1).padStart(2, '0') + '-')))]
   assert.equal(new Set(expected).size, 43)
-  assert.ok(Object.keys(manifest).every(key => expected.includes(key)))
+  assert.deepEqual(new Set(Object.keys(manifest)), new Set(expected))
   for (const [key, versions] of Object.entries(manifest)) {
     assert.equal(new Set(versions.map(([width]) => width)).size, versions.length)
     for (const [width, height] of versions) {

@@ -54,14 +54,16 @@
 | `11-field-journal` | 5 | 11-field-journal.png |
 | `12-decoder-wheel` | 5 | 12-decoder-wheel.png |
 
-### Cổng phát hành ảnh
+### Bốn cảnh Batch 4 bổ sung
 
-Cần đủ 43 ảnh độc lập. Bốn cảnh sau đã được nhận dạng từ ảnh hiển thị trong hội thoại và đang chờ tệp gốc trong workspace.
+`NEW.zip` bổ sung bốn ảnh gốc ngang, nâng manifest lên đủ 43 ảnh độc lập.
 
-- `ep-future-world` — 未来の生活 — robot phục vụ bữa tối.
-- `ep-world-customs` — あいさつの違い — học sinh chào nhau trong sân trường.
-- `ep-time-travel` — 帰省の日 — sân ga làng quê.
-- `ep-yokai` — 年上の案内人 — người dẫn đường lớn tuổi cạnh tượng cáo.
+| Khoá | Tập | Tệp gốc |
+| --- | --- | --- |
+| `ep-future-world` | 未来の生活 | 夕暮れの未来食卓と小さなロボット-4.png |
+| `ep-world-customs` | あいさつの違い | 文化交流、桜舞う学園広場-2.png |
+| `ep-time-travel` | 帰省の日 | 夕暮れの駅と旅立ちの少年-3.png |
+| `ep-yokai` | 年上の案内人 | 夕暮れの森、狐像と神社の道-1.png |
 
 ## Dữ liệu học tập
 
@@ -71,4 +73,4 @@ Adventure lưu bản nháp và mốc hoàn thành dưới `adventure` trong work
 - Catalog N3 hiện tại phân giải 21 trong 36 điểm học tập khác nhau. 15 mục còn lại mở chú giải bổ sung. Mục 作り上げる dùng ～上げる và không liên kết với thẻ ～上がる.
 - Kiểm tra tất cả 16 tập và 10 thử thách qua giao diện Chromium. Các kích thước 360, 768 và 1440 px được dùng cho điều hướng, bố cục và Review.
 - Kiểm tra di chuyển tiến độ cũ, nạp lại catalog, mở chi tiết, đăng ký ôn, chấm thẻ và khôi phục bản nháp. Bản sao lưu tiến độ tải xuống không chứa catalog đã giải mã.
-- Bản triển khai chưa đủ điều kiện phát hành khi manifest thiếu bất kỳ ảnh nào trong bốn ảnh kể trên.
+- Bài kiểm thử manifest yêu cầu đủ 43 ảnh gốc đã đối chiếu và xác nhận các tệp WebP trong build.
