@@ -1,3 +1,4 @@
+import { n3GrammarStudy } from './n3-learning-content.js'
 // Companion notes for existing Grammar N1.xlsx / NEW cards.
 const groups = [
   {
@@ -83,5 +84,6 @@ const byCard = new Map(groups.flatMap(group =>
   Object.entries(group.cards).map(([id, aliases]) => [id, { ...group, aliases }])))
 
 export function grammarMemory(item, level) {
+  if (level === 'N3') return n3GrammarStudy(item)
   if (level === 'N1' && item?.kind === 'grammar') return byCard.get(item.id)
 }
