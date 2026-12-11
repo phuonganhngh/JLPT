@@ -85,7 +85,7 @@ export function vocabularyJourney(ctx) {
   if (!active) return `<h2>${ui.map}</h2><p lang="vi">Giáo trình hiện tại chưa có đủ từ vựng để hiển thị hành trình này.</p>`
   const [jp, en, vi] = active.summary
   const layout = active.layout
-  const icons = ctx.data.game.focus ? [] : journeyIcons(active.nodes)
+  const icons = ctx.level === 'N3' || ctx.data.game.focus ? [] : journeyIcons(active.nodes)
   return `<section class="vocabulary-journey" aria-labelledby="journey-title" data-journey="${active.id}">
     <header class="journey-header">
       <div><h2 id="journey-title">${ui.map}</h2><p lang="vi">Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
