@@ -29,7 +29,7 @@ test('the supplied deck retains 91 unique stable IDs in the nine original groups
     cards.forEach((card, i) => assert.equal(card.id, [builtin.id, String(offset + 1).padStart(2,'0'), String(i + 1).padStart(2,'0')].join('-')))
   }
   assert.deepEqual(['考慮','検討'].map(jp => builtin.cards.find(card => card.japanese === jp).english),
-    ['Take into account','Evaluate / Consider an option'])
+    ['Consider','Evaluate / Consider an option'])
   assert.throws(() => validateFlashcardDeck({ ...builtin, cards: [builtin.cards[0], builtin.cards[0]] }), /ID/)
 })
 
