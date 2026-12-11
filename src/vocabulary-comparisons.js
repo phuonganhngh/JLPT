@@ -143,6 +143,17 @@ const groups = [
     ]],
 ]
 
+const n3Groups = [
+  ['年上・目上', 'Nhìn chữ đầu để phân biệt tuổi với vai vế. Người hơn tuổi có thể không giữ vai vế cao hơn.', [
+    ['年上', 'としうえ', 'Hơn tuổi', '年 gợi 年齢, tuổi. So tuổi của hai người.', '三歳年上の友人'],
+    ['目上', 'めうえ', 'Có vai vế cao hơn', 'Xem vai vế trong hoàn cảnh giao tiếp, chẳng hạn cấp trên ở nơi làm việc.', '目上の人にあいさつする'],
+  ], 'reading', ['v-n3-mimi-004', 'v-n3-mimi-005']],
+  ['先輩・後輩', '先 là trước, 後 là sau. Hãy nhìn thời điểm gia nhập cùng nhóm, như trường học hay công ty.', [
+    ['先輩', 'せんぱい', 'Người vào trước', 'Có thể là người vào công ty sớm hơn, dù họ nhỏ tuổi hơn.', '会社の先輩に相談する'],
+    ['後輩', 'こうはい', 'Người vào sau', 'Người mới vào hơn trong cùng một môi trường học hoặc làm việc.', '部活の後輩を手伝う'],
+  ], 'reading', ['v-n3-mimi-006', 'v-n3-mimi-007']],
+]
+
 const aliases = new Map([['手がかり', '手掛かり']])
 const comparisonKey = (word, kana) => JSON.stringify([aliases.get(word) ?? word, kana])
 const groupByReading = new Map([...groups, ...reviewedN1Comparisons].flatMap(group =>
@@ -151,13 +162,14 @@ const groupByReading = new Map([...groups, ...reviewedN1Comparisons].flatMap(gro
 export function vocabularyComparison(item, entries) {
   if (item.kind !== 'vocabulary') return
   const key = comparisonKey(item.jp, item.kana)
-  const group = groupByReading.get(key)
+  const group = n3Groups.find(group => group[4].includes(item.id)) ?? groupByReading.get(key)
   if (!group) return
-  const [title, cue, authored, kind] = group
-  const cards = authored.flatMap(([word, kana, meaning, distinction, example, diagram]) => {
+  const [title, cue, authored, kind, ids] = group
+  const cards = authored.flatMap(([word, kana, meaning, distinction, example, diagram], index) => {
     const memberKey = comparisonKey(word, kana)
-    const entry = memberKey === key ? item : entries.find(candidate =>
-      candidate.kind === 'vocabulary' && comparisonKey(candidate.jp, candidate.kana) === memberKey)
+    const entry = (memberKey === key ? [item] : entries).find(candidate =>
+      candidate.kind === 'vocabulary' && comparisonKey(candidate.jp, candidate.kana) === memberKey
+      && (!ids || candidate.id === ids[index]))
     return entry ? [{ entry, word, kana, meaning, distinction, example, diagram }] : []
   })
   if (cards.length > 1) return { title, cue, cards, ...(kind && { kind }) }

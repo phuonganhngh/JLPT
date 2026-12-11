@@ -16,12 +16,14 @@ import './journey.css'
 import './pet.css'
 import './analysis.css'
 import { load, readSyncState, update, writeSyncState } from './storage.js'
-import { emptyState, validatePack, validateBackup, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
+import { emptyState, validatePack, validateBackup, cardKey, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
 import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
 import { hostedN3Id, installHostedPack, needsHostedCourseUpdate, unlockCourse } from './hosted-course.js'
-import { mountN3Materials } from './n3-materials.js'
+import { adventureView, mountAdventure } from './n3-adventure-view.js'
+import { combineAdventure, storeAdventureRecord } from './n3-adventure-state.js'
+import './n3-adventure.css'
 import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.js'
 import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
@@ -38,7 +40,7 @@ const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
   kanji: netKanjiView,
-  today: views.today, learn: views.learn, practice: views.practiceView, library: views.library,
+  today: ctx => ctx.level === 'N3' ? adventureView(ctx) : views.today(ctx), adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review,
   reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
@@ -50,7 +52,7 @@ let ui = {}
 let toastTimer
 let busy = false
 let petRoute
-let unmountN3Materials
+let unmountAdventure
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
 
 function route() {
@@ -91,10 +93,14 @@ const sync = lockedCourse ? createSyncPanel(root, {
 
 function render(petEvent) {
   if (dokkaiLocation(location.hash)) level = 'N2'
+  if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
   const ctx = context()
-  unmountN3Materials?.()
+  unmountAdventure?.()
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
-  unmountN3Materials = ctx.level === 'N3' && ctx.route === 'library' ? mountN3Materials(root) : undefined
+  unmountAdventure = mountAdventure(root, ctx, {
+    save: (kind, id, record) => save(next => { next.adventure = storeAdventureRecord(next.adventure, kind, id, record) }),
+    redraw: () => render(),
+  })
   const dokkai = root.querySelector('[data-dokkai]')
   if (dokkai) void mountDokkai(dokkai, ctx.hash)
   if (sync) {
@@ -268,7 +274,9 @@ async function dispatch(button) {
       return
     case 'level':
       if (!levels.includes(value)) return
-      if (ctx.route === 'kanji') history.replaceState(history.state, '', '#today')
+      if (ctx.route === 'kanji' || value !== 'N3' && (ctx.route === 'adventure' || ctx.hash.startsWith('#review/n3'))) {
+        history.replaceState(history.state, '', '#today')
+      }
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
       level = value
       ui = {}
@@ -309,6 +317,21 @@ async function dispatch(button) {
       if (!item || item.replacedBy) return
       await save(next => enroll(next, id, undefined, item.suruId))
       notice = 'Đã thêm hai thẻ vào lịch ôn.'
+      break
+    }
+    case 'enroll-adventure': {
+      const item = ctx.byId.get(id)
+      if (level !== 'N3' || !item || item.replacedBy || !ctx.hash.startsWith('#adventure/summary/')) return
+      let added = 0
+      await save(next => {
+        const dimensions = ['recognition', 'production']
+        const count = () => dimensions.filter(dimension =>
+          next.cards[cardKey(id, dimension)] || item.suruId && next.cards[cardKey(item.suruId, dimension)]).length
+        const before = count()
+        enroll(next, id, undefined, item.suruId)
+        added = count() - before
+      })
+      notice = added ? `Đã thêm ${added} thẻ vào lịch ôn.` : 'Mục này đã có trong lịch ôn.'
       break
     }
     case 'enroll-stage': {
@@ -407,11 +430,16 @@ async function dispatch(button) {
     case 'dismiss':
       await save(next => { next.dismissed[id] = true })
       break
-    case 'backup':
+    case 'backup': {
+      const snapshot = await load()
+      const progressOnly = value === 'progress'
       download(`kotoba-backup-${new Date().toISOString().slice(0,10)}.json`, {
-        format: 'kotoba-backup', version: 1, created: new Date().toISOString(), data: await load(),
+        format: 'kotoba-backup', version: 1, created: new Date().toISOString(),
+        ...(progressOnly ? { progressOnly: true } : {}),
+        data: progressOnly ? { ...snapshot, packs: {} } : snapshot,
       })
       return
+    }
     default:
       return
   }
@@ -464,15 +492,26 @@ root.addEventListener('submit', event => {
       location.hash = '#today'
       return
     } else if (type === 'unlock-n3' && level === 'N3') {
-      const response = await fetch(`${import.meta.env.BASE_URL}n3-materials/v2/curriculum.json`, { cache: 'no-cache' })
-      if (!response.ok) throw new Error('Chưa tải được giáo trình N3. Hãy thử lại.')
-      const pack = validatePack(await unlockCourse(await response.json(), values.get('access')))
-      if (pack.level !== 'N3' || pack.datasetId !== hostedN3Id
-          || !Number.isInteger(pack.contentRevision) || pack.contentRevision < 1) {
-        throw new Error('Gói giáo trình N3 không đúng định dạng.')
+      const button = form.querySelector('[type="submit"]')
+      const status = form.querySelector('[role="status"]')
+      button.disabled = true
+      status.textContent = '教材を読み込んでいます。'
+      try {
+        const response = await fetch(`${import.meta.env.BASE_URL}n3-materials/v2/curriculum.json`, { cache: 'no-cache' })
+        if (!response.ok) throw new Error('Chưa tải được giáo trình. Hãy thử lại.')
+        const pack = validatePack(await unlockCourse(await response.json(), values.get('access')))
+        if (pack.level !== 'N3' || pack.datasetId !== hostedN3Id
+            || !Number.isInteger(pack.contentRevision) || pack.contentRevision < 1) {
+          throw new Error('Gói giáo trình N3 không đúng định dạng.')
+        }
+        await save(next => installHostedPack(next.packs, pack))
+        notice = 'Đã đọc giáo trình N3.'
+      } catch (error) {
+        status.textContent = '教材を開けませんでした。'
+        throw error
+      } finally {
+        button.disabled = false
       }
-      await save(next => installHostedPack(next.packs, pack))
-      notice = 'Đã đọc giáo trình N3.'
     } else if (type === 'search') {
       Object.assign(ui, { query: values.get('query'), domain: values.get('domain'), kind: values.get('kind'), page: 0 })
     } else if (type === 'study-note') {
@@ -596,7 +635,12 @@ root.addEventListener('change', event => {
         field.value = ''
         return
       }
-      await save(next => ({ ...recovered, game: recovered.game ?? next.game }))
+      await save(next => ({
+        ...recovered,
+        packs: payload.progressOnly === true ? next.packs : recovered.packs,
+        adventure: combineAdventure(next.adventure, recovered.adventure),
+        game: recovered.game ?? next.game,
+      }))
       ui = {}
       render()
       toast('Đã khôi phục bản sao lưu.')

@@ -14,7 +14,8 @@ export function progressOnly({ packs, ...progress }) {
 }
 
 export function hasProgress(progress) {
-  return (progress.notes?.length || 0) > 0 || progress.events.length > 0 || progress.articles.length > 0 || progress.examples.length > 0 ||
+  return (progress.adventure && ['episodes', 'activities'].some(kind => Object.keys(progress.adventure[kind]).length > 0)) ||
+    (progress.notes?.length || 0) > 0 || progress.events.length > 0 || progress.articles.length > 0 || progress.examples.length > 0 ||
     Object.keys(progress.cards).length > 0 || Object.keys(progress.units).length > 0 ||
     Object.keys(progress.dismissed).length > 0 || Boolean(progress.activeLesson) ||
     ['name', 'pose', 'season', 'wear', 'furniture', 'focus', 'credit', 'collection'].some(key => {

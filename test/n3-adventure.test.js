@@ -1,0 +1,178 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { readFile } from 'node:fs/promises'
+import { activities, episodes, glosses, resolveN3Target, series, worlds } from '../src/n3-adventure-content.js'
+import { canComplete, combineAdventure, freshAdventureRecord, loadLegacyAdventure, lunarPrediction, migrateAdventure,
+  storeAdventureRecord, taskPassed, validAdventure } from '../src/n3-adventure-state.js'
+import { emptyState, enroll, validateBackup } from '../src/model.js'
+import { growth, reconcileGame } from '../src/kitsune.js'
+import { hasProgress, progressOnly } from '../src/sync-state.js'
+
+test('the LXD retains stable episode and activity IDs and the published story questions', () => {
+  assert.equal(worlds.length, 5)
+  assert.equal(series.length, 10)
+  assert.equal(episodes.length, 16)
+  assert.equal(activities.length, 10)
+  assert.equal(new Set([...episodes, ...activities].map(item => item.id)).size, 26)
+  assert.deepEqual(series[0].episodes.map(ep => ep.id), Array.from({ length: 7 }, (_, i) => 'school-' + (i + 1)))
+  assert.deepEqual(worlds.flatMap(world => world.series).sort(), series.map(group => group.id).sort())
+  for (const ep of episodes) {
+    assert.ok(ep.options[ep.answer])
+    assert.ok(ep.passage && ep.translation && ep.explanation && ep.writing.sample)
+    assert.ok(ep.targets.every(label => glosses[label]))
+  }
+  assert.equal(episodes.find(ep => ep.id === 'island-1').options[2], '目印を作り上げた。')
+  assert.match(episodes.find(ep => ep.id === 'mars-1').passage, /同じ速さ/)
+})
+
+test('target resolution verifies ID, kind and exact textbook headword before following a valid alias', () => {
+  const alias = { id: 'n3-existing-representative', jp: '先輩', kind: 'vocabulary' }
+  const senior = { id: 'v-n3-mimi-006', jp: '先輩', kind: 'vocabulary', replacedBy: alias.id }
+  const nominal = { id: 'g-n3-riki-111', jp: 'N+だらけ', kind: 'grammar' }
+  const wrong = { id: 'g-n3-riki-106', jp: 'V ます＋上がる', kind: 'grammar' }
+  const data = new Map([alias, senior, nominal, wrong].map(item => [item.id, item]))
+  assert.equal(resolveN3Target('先輩', data), alias)
+  assert.equal(resolveN3Target('～だらけ', data), nominal)
+  assert.equal(resolveN3Target('～上げる', data), undefined)
+  assert.equal(resolveN3Target('突然', data), undefined)
+  data.set(nominal.id, { ...nominal, kind: 'vocabulary' })
+  data.delete(alias.id)
+  assert.equal(resolveN3Target('～だらけ', data), undefined)
+  assert.equal(resolveN3Target('先輩', data), undefined)
+})
+
+test('the legacy maps keep completions and writing across repeat migration and old backup restore', () => {
+  const data = new Map([
+    ['kitsune-n3-adventure-v1', '{"0-0":true,"0-6":true,"1-0":false,"0-8":true}'],
+    ['kitsune-n3-adventure-v2', '{"moon-1":true,"wrong-id":true,"school-7":true}'],
+    ['kitsune-n3-activities-v1', '{"future-news":"以前のニュース","grammar-diary":42}'],
+  ])
+  const migrated = loadLegacyAdventure(undefined, { getItem: key => data.get(key) })
+  assert.deepEqual(Object.keys(migrated.episodes).sort(), ['moon-1', 'school-1', 'school-7'])
+  assert.equal(migrated.episodes['school-7'].legacy, true)
+  assert.deepEqual(migrated.activities['future-news'].draft, ['以前のニュース'])
+  assert.equal(loadLegacyAdventure(migrated, { getItem: () => { throw Error('read twice') } }), migrated)
+  assert.ok(validAdventure(migrated))
+  assert.ok(hasProgress({ ...emptyState(), adventure: migrated }))
+  const restored = validateBackup({ format: 'kotoba-backup', version: 1, data: emptyState() })
+  assert.equal(combineAdventure(migrated, restored.adventure), migrated)
+  assert.deepEqual(progressOnly({ ...restored, adventure: migrated }).adventure, migrated)
+})
+
+test('new progress survives backup and newer drafts merge without erasing previous completion', () => {
+  const stored = { ...freshAdventureRecord(), completed: true, submitted: true, selfChecked: true, draft: ['文'],
+    completion: { writing: true, at: '2026-12-11T10:00:00Z' }, updatedAt: '2026-12-11T10:00:00Z' }
+  let adventure = storeAdventureRecord(undefined, 'episodes', 'school-1', stored)
+  const reset = { ...freshAdventureRecord(), draft: ['新しい文'], updatedAt: '2026-12-11T11:00:00Z' }
+  adventure = combineAdventure(adventure, storeAdventureRecord(undefined, 'episodes', 'school-1', reset))
+  const result = adventure.episodes['school-1']
+  assert.equal(result.completed, true)
+  assert.equal(result.completion.writing, true)
+  assert.deepEqual(result.draft, ['新しい文'])
+  const backup = JSON.parse(JSON.stringify({ format: 'kotoba-backup', version: 1, data: { ...emptyState(), adventure } }))
+  assert.deepEqual(validateBackup(backup).adventure, backup.data.adventure)
+  backup.data.adventure.episodes['invalid-id'] = result
+  assert.throws(() => validateBackup(backup), /Adventure/)
+})
+
+test('each objective accepts its intended result and each composition requires explicit self-check', () => {
+  for (const item of [...episodes, ...activities]) {
+    const record = freshAdventureRecord()
+    assert.ok(!canComplete(item, record), item.id)
+    if (item.answer !== undefined) record.answers.reading = item.answer
+    for (const [i, task] of item.tasks.entries()) {
+      assert.ok(!taskPassed(task, undefined), item.id)
+      const answer = task.type === 'branch' ? [1, 1] : task.type === 'lunar' ? [60, 10] : task.expected
+      assert.ok(taskPassed(task, answer), item.id)
+      record.answers[i] = answer
+    }
+    if (item.writing) {
+      record.draft = item.writing.fields.map(() => '任意の入力')
+      record.submitted = true
+      assert.ok(!canComplete(item, record), item.id)
+      record.selfChecked = true
+    }
+    assert.ok(canComplete(item, record), item.id)
+  }
+})
+
+test('lunar simulation enforces range and resolution and accepts rounding tolerance', () => {
+  const task = activities.find(item => item.id === 'lunar-gravity').tasks[0]
+  for (const invalid of [null, NaN, '', ' ', -1, 501, 1.01]) assert.equal(lunarPrediction(invalid), null)
+  assert.equal(lunarPrediction(0), 0)
+  assert.equal(lunarPrediction(60), 10)
+  assert.equal(lunarPrediction(500), 83.3)
+  assert.ok(taskPassed(task, [60, 9.9]))
+  assert.ok(taskPassed(task, [60, 10.1]))
+  assert.ok(!taskPassed(task, [60, 10.101]))
+  assert.ok(!taskPassed(task, [500.1, 83.3]))
+  assert.ok(!taskPassed(task, [0, -0.1]))
+})
+
+test('Adventure completion and re-enrollment leave review events, XP and existing cards alone', () => {
+  const data = emptyState()
+  const item = { id: 'v-n3-mimi-006', jp: '先輩', kind: 'vocabulary' }
+  data.packs.test = { items: [item] }
+  const date = new Date('2026-12-11T06:00:00Z')
+  enroll(data, item.id, date)
+  const cards = structuredClone(data.cards)
+  const events = structuredClone(data.events)
+  const before = reconcileGame(data, null, date)
+  data.adventure = storeAdventureRecord(migrateAdventure(), 'episodes', 'school-2', { ...freshAdventureRecord(), completed: true })
+  enroll(data, item.id, new Date('2026-12-13T09:00:00Z'))
+  assert.deepEqual(data.cards, cards)
+  assert.deepEqual(data.events, events)
+  assert.equal(growth(reconcileGame(data, before, date), date).xp, growth(before, date).xp)
+  assert.equal(growth(before, date).xp, 0)
+})
+
+test('available optimized assets are valid WebP versions with unique sizes', async () => {
+  const manifest = JSON.parse(await readFile(new URL('../src/n3-art.json', import.meta.url)))
+  const expected = [...worlds.map(world => world.art), ...series.map(group => group.cover), ...episodes.map(ep => ep.assetKey),
+    ...Array.from({ length: 12 }, (_, i) => Object.keys(manifest).find(key => key.startsWith(String(i + 1).padStart(2, '0') + '-')))]
+  assert.equal(new Set(expected).size, 43)
+  assert.ok(Object.keys(manifest).every(key => expected.includes(key)))
+  for (const [key, versions] of Object.entries(manifest)) {
+    assert.equal(new Set(versions.map(([width]) => width)).size, versions.length)
+    for (const [width, height] of versions) {
+      assert.ok(width > 0 && height > 0)
+      const image = await readFile(new URL(`../public/n3/assets/${key}-${width}.webp`, import.meta.url))
+      assert.equal(image.toString('ascii', 0, 4), 'RIFF')
+      assert.equal(image.toString('ascii', 8, 12), 'WEBP')
+    }
+  }
+})
+
+test('replaying Adventure does not increase the existing per-card JST review credit', () => {
+  const data = emptyState()
+  const item = { id: 'v-n3-mimi-006', jp: '先輩', kind: 'vocabulary' }
+  data.packs.test = { items: [item] }
+  const at = '2026-12-11T14:59:00Z'
+  const nextDay = '2026-12-11T15:00:00Z'
+  const review = { type: 'review', itemId: item.id, dimension: 'recognition', rating: 'Good', at }
+  data.events.push(review, { ...review, rating: 'Again' }, { ...review, at: nextDay })
+  const now = new Date(nextDay)
+  const before = reconcileGame(data, null, now)
+  assert.equal(growth(before, now).xp, 6)
+  assert.equal(growth(before, now).reviewsToday, 1)
+  for (let i = 0; i < 3; i++) {
+    data.adventure = storeAdventureRecord(data.adventure, 'episodes', 'school-2', {
+      ...freshAdventureRecord(), completed: true, updatedAt: nextDay,
+    })
+  }
+  assert.deepEqual(reconcileGame(data, before, now).credit, before.credit)
+})
+
+test('Adventure contrast links use the installed N3 item IDs in shared detail components', async () => {
+  const { vocabularyComparison } = await import('../src/vocabulary-comparisons.js')
+  const { n3GrammarContrast } = await import('../src/n3-adventure-content.js')
+  const peers = [
+    { id: 'v-n3-mimi-004', jp: '年上', kana: 'としうえ', kind: 'vocabulary' },
+    { id: 'v-n3-mimi-005', jp: '目上', kana: 'めうえ', kind: 'vocabulary' },
+  ]
+  assert.deepEqual(vocabularyComparison(peers[0], peers).cards.map(card => card.entry.id), peers.map(item => item.id))
+  assert.equal(vocabularyComparison(peers[0], [{ ...peers[1], id: 'other-level' }]), undefined)
+  const start = { id: 'g-n3-riki-101', jp: 'V ます＋はじめる', kind: 'grammar' }
+  const sudden = { id: 'g-n3-riki-108', jp: 'V ます＋出す', kind: 'grammar' }
+  assert.equal(n3GrammarContrast(start, new Map([[start.id, start], [sudden.id, sudden]])).other, sudden)
+})

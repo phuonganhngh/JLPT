@@ -1,5 +1,6 @@
 import { openDB } from 'idb'
 import { emptyState } from './model.js'
+import { combineAdventure, loadLegacyAdventure } from './n3-adventure-state.js'
 import { emptyGame, reconcileGame, restoreGame } from './kitsune.js'
 
 
@@ -36,7 +37,11 @@ export async function load() {
   try {
     const tx = db.transaction('workspace')
     const [record, game] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
-    if (!game || (record && correctVietnamese(record))) return await update(() => {})
+    const adventure = loadLegacyAdventure(record?.adventure, globalThis.localStorage)
+    const migrate = !record?.adventure && (Object.keys(adventure.episodes).length || Object.keys(adventure.activities).length)
+    if (!game || (record && correctVietnamese(record)) || migrate) return await update(data => {
+      if (migrate) data.adventure = combineAdventure(data.adventure, adventure)
+    })
     return { ...(record ?? emptyState()), game: restoreGame(game) }
   } finally {
     db.close()
@@ -92,7 +97,8 @@ export async function writeSyncState(revision, meta, progress) {
     if (progress) {
       const current = (await tx.store.get('main')) ?? emptyState()
       const { game, ...learning } = progress
-      await tx.store.put({ ...learning, packs: current.packs }, 'main')
+      const adventure = combineAdventure(current.adventure, learning.adventure)
+      await tx.store.put({ ...learning, ...(adventure ? { adventure } : {}), packs: current.packs }, 'main')
       await tx.store.put(restoreGame(game), 'kitsune')
     }
     await tx.store.put(meta, 'sync-meta')

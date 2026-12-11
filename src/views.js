@@ -14,6 +14,7 @@ import { grammarMemory } from './grammar-memory.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
+import { n3GrammarContrast } from './n3-adventure-content.js'
 import { hostedN3Id } from './hosted-course.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
@@ -45,7 +46,7 @@ const nav = [
 ]
 const more = [['reading', ui.reading], ['settings', ui.settings]]
 const routeLabel = {
-  kanji: 'Nét Kanji',
+  kanji: 'Nét Kanji', adventure: '未知の世界へ',
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
   'listening-analysis': ui.listeningAnalysis, 'reading-analysis': ui.readingAnalysis,
 }
@@ -64,7 +65,7 @@ const label = (name, value, lang = 'ja') =>
 const fileInput = (id, accept, title) => `<label class="file-label file-picker"><input type="file" id="${id}" accept="${accept}"><span class="button secondary">${title}</span></label>`
 
 function navLink([name, title], route) {
-  const selected = name === route || (name === 'today' && route === 'review')
+  const selected = name === route || (name === 'today' && ['review', 'adventure'].includes(route))
   return `<a href="#${name}" class="nav-link${selected ? ' active' : ''}" ${selected ? 'aria-current="page"' : ''}>${icon(name)}<span>${title}</span></a>`
 }
 
@@ -208,7 +209,7 @@ export function library(ctx) {
   const pages = Math.max(1, Math.ceil(filtered.length / 18))
   const visiblePage = Math.min(page, pages - 1)
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
-    (ctx.level === 'N3' ? n3Materials(Boolean(ctx.data.packs[hostedN3Id]), ctx.items) : '') +
+    (ctx.level === 'N3' ? n3Materials(Boolean(ctx.data.packs[hostedN3Id])) : '') +
     (!ctx.items.length ? (ctx.level === 'N3' ? '' : blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse))) :
     `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${ctx.level === 'N3' ? ctx.lessons.map(lesson => `<a class="panel topic-item" href="#learn"><span class="mini-icon green">${icon('learn')}</span><span>${escape(lesson.title)}</span></a>`).join('') : domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}
@@ -260,6 +261,7 @@ export function detail(ctx, item) {
   const connection = grammar && item.jp.match(/^(N|V|A) /)?.[1]
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   const memory = grammarMemory(item, ctx.level)
+  const contrast = ctx.level === 'N3' ? n3GrammarContrast(item, ctx.byId) : undefined
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
@@ -268,6 +270,8 @@ export function detail(ctx, item) {
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${memory ? grammarMemorySection(memory, item.id) : ''}
+  ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
+    ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}
   ${group.length ? `<h3>${ui.relatedUnitWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}
   ${learnedId(ctx, item.id, 'recognition') ? link('review', ui.openReview) : action('enroll', `${ui.addReview} ${icon('arrow')}`, 'primary', `data-id="${escape(item.id)}"`)}
   </div></dialog>`
@@ -275,14 +279,19 @@ export function detail(ctx, item) {
 
 export function review(ctx) {
   const list = courseDueQueue(ctx)
-  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.') + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link('learn', ui.backToStudy, 'primary'))
+  const fromAdventure = ctx.level === 'N3' && /^#review\/n3(?:\/|$)/.test(ctx.hash)
+  const fromSummary = fromAdventure && ctx.hash.match(/^#review\/n3\/summary\/([a-z0-9-]+)$/)
+  const back = fromAdventure
+    ? link(fromSummary ? 'adventure/summary/' + fromSummary[1] : 'adventure', fromSummary ? '学習結果に戻る' : '冒険に戻る')
+    : link('today', `${icon('back')} ${ui.today}`)
+  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.', back) + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link(fromAdventure ? 'library' : 'learn', fromAdventure ? ui.library : ui.backToStudy, 'primary'))
   const [key, card] = list[0]
   const storedItem = ctx.byId.get(card.itemId)
   const item = storedItem.suruRedirect ? ctx.byId.get(storedItem.replacedBy) : storedItem
   const revealed = ctx.ui.revealed === key
   const isRecognition = card.dimension === 'recognition'
   const next = schedule.repeat(card, new Date())
-  return heading(ui.review, `${ui.dueCards} ${fmt(list.length)}枚 · ${ctx.level}`, link('today', `${icon('back')} ${ui.today}`), 'ja') +
+  return heading(ui.review, `${ui.dueCards} ${fmt(list.length)}枚 · ${ctx.level}`, back, 'ja') +
     `<section class="panel content-panel review-card">
     <div class="tags">${pill(dimensionsJa[card.dimension], 'green')}${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar)}</div>
     <h2 lang="${isRecognition ? 'ja' : 'vi'}">${escape(isRecognition ? item.jp : item.vi)}</h2><p lang="vi">${isRecognition ? 'Nhớ cách đọc và nghĩa.' : 'Tự nhớ lại từ hoặc mẫu tiếng Nhật.'}</p>
@@ -455,7 +464,12 @@ function articleView(ctx, article) {
 }
 
 export function settings(ctx) {
-  return heading(ui.settings) + (ctx.needsUnlock ? link('unlock', ui.n1Unlock) : ctx.needsCourseUpdate ? courseUpdateNotice() : '')
+  const course = ctx.needsUnlock ? link('unlock', ui.n1Unlock) : ctx.needsCourseUpdate ? courseUpdateNotice() : ''
+  const backup = ctx.level === 'N3' ? `<section class="panel content-panel"><h2>${ui.backupAndRestore}</h2>
+    <p lang="vi">Tệp gồm tiến độ, lịch ôn, Nhà Kitsune và bản nháp Adventure. Giáo trình đã cài được giữ trên thiết bị.</p>
+    <div class="actions">${action('backup', ui.downloadBackup, 'secondary', 'data-value="progress"')}
+    ${fileInput('backup-file', 'application/json,.json', ui.backupFile)}</div></section>` : ''
+  return heading(ui.settings) + course + backup
 }
 
 export function courseUpdateNotice() {
