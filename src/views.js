@@ -228,7 +228,7 @@ function learnedId(ctx, itemId, dimension) {
     .find(id => ctx.data.cards[cardKey(id, dimension)])
 }
 
-function grammarMemorySection(memory, itemId) {
+function grammarMemorySection(memory, itemId, isN3) {
   return `<section class="grammar-memory" aria-labelledby="grammar-memory-heading">
   <h3 id="grammar-memory-heading">${ui.grammarMemory}</h3>
   <p lang="vi">${escape(memory.tip)}</p>
@@ -236,13 +236,19 @@ function grammarMemorySection(memory, itemId) {
   <h3>${ui.grammarContrast}</h3>
   ${memory.examples.map(([before, pattern, after, meaning]) =>
     `<p class="example"><span lang="ja">${escape(before)}<strong>${escape(pattern)}</strong>${escape(after)}</span><span lang="vi">${escape(meaning)}</span></p>`).join('')}
-  <h3 id="grammar-mini-heading">${ui.grammarMiniQuestion}</h3>
+  <h3 id="grammar-mini-heading">${isN3 ? '認識 / Nhận diện' : ui.grammarMiniQuestion}</h3>
   <p id="grammar-mini-prompt" lang="ja">${escape(memory.question)}</p>
   <div class="grammar-mini-choices" role="group" aria-labelledby="grammar-mini-heading grammar-mini-prompt">
     ${memory.choices.map((choice, index) => action('grammar-mini-choice', jp(choice), 'secondary',
       `data-id="${escape(itemId)}" data-value="${index}" aria-pressed="false"`)).join('')}
   </div>
   <div class="grammar-mini-feedback" role="status" aria-atomic="true"></div>
+  ${isN3 ? `<form class="stack" data-form="n3-grammar-production" data-id="${escape(itemId)}">
+    <h3>産出 / Vận dụng</h3><p lang="vi">Điền phần còn thiếu bằng tiếng Nhật.</p>
+    <label><span lang="ja">${escape(memory.question)}</span><input name="answer" lang="ja" required maxlength="80"></label>
+    <button type="submit" class="button secondary">答え合わせ / Kiểm tra</button>
+    <p role="status" lang="vi"></p>
+  </form>` : ''}
   </section>`
 }
 
@@ -264,13 +270,13 @@ export function detail(ctx, item) {
   const memory = grammarMemory(item, ctx.level)
   const contrast = ctx.level === 'N3' ? n3GrammarContrast(item, ctx.byId) : undefined
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
-  <h2 lang="ja">${escape(item.jp)}</h2>${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
+  <h2 lang="ja">${escape(item.jp)}</h2>${item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''}${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
   <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
-  ${memory ? grammarMemorySection(memory, item.id) : ''}
+  ${memory ? grammarMemorySection(memory, item.id, ctx.level === 'N3') : ''}
   ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
     ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}
   ${group.length ? `<h3>${ui.relatedUnitWords}</h3><div class="tags">${group.map(word => action('item', jp(word.jp), 'secondary compact', `data-id="${escape(word.id)}"`)).join('')}</div>` : ''}

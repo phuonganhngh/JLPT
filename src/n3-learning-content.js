@@ -5,7 +5,7 @@ export const horrorVocabulary = new Map([
     {
       "kana": "とつぜん",
       "vi": "Đột nhiên",
-      "cue": "突 là đột, 然 là nhiên: sự việc bất ngờ xảy ra.",
+      "cue": "Đang im lặng → tiếng chuông bật lên ngay → 突然. Từ này gợi cú chuyển bất ngờ.",
       "example": [
         "突然音が止まった。",
         "Âm thanh đột nhiên dừng lại."
@@ -40,8 +40,8 @@ export const horrorVocabulary = new Map([
     "先輩",
     {
       "kana": "せんぱい",
-      "vi": "Tiền bối",
-      "cue": "先 là trước: người gia nhập trước.",
+      "vi": "Người học hoặc gia nhập trước mình",
+      "cue": "Cùng trường, 先輩 vào trước và 後輩 vào sau. 年上 chỉ cho biết ai hơn tuổi.",
       "example": [
         "先輩に相談した。",
         "Tôi hỏi ý kiến tiền bối."
@@ -58,8 +58,8 @@ export const horrorVocabulary = new Map([
     "後輩",
     {
       "kana": "こうはい",
-      "vi": "Hậu bối",
-      "cue": "後 là sau: người gia nhập sau.",
+      "vi": "Người học hoặc gia nhập sau mình",
+      "cue": "Nhớ 後 là sau. Người gia nhập sau vẫn là 後輩 dù có thể lớn tuổi hơn mình.",
       "example": [
         "後輩と一緒に帰った。",
         "Tôi về cùng hậu bối."
@@ -285,13 +285,13 @@ export const horrorGrammar = new Map([
 ])
 
 const vocabularyMetadata = {
-  '突然': ['suddenly','副詞',['急に','いきなり','不意に']],
-  '音': ['sound','名詞',['声','物音','音楽']],
+  '突然': ['suddenly','副詞',['音','鳴る']],
+  '音': ['sound','名詞',['突然','鳴る','叫ぶ']],
   '先輩': ['senior','名詞',['後輩','年上','目上']],
-  '後輩': ['junior','名詞',['先輩','年下','同級生']],
+  '後輩': ['junior','名詞',['先輩','年上','目上']],
   '相手': ['other party','名詞',['友人','知り合い','仲間']],
   '友人': ['friend','名詞',['知り合い','仲間','親友']],
-  '生年月日': ['date of birth','名詞',['誕生日','年齢','出身']],
+  '生年月日': ['date of birth','名詞',['誕生','出身']],
 }
 export function n3VocabularyStudy(item) {
   if (!item?.id?.startsWith('v-n3-') || item.kind !== 'vocabulary') return
@@ -299,7 +299,16 @@ export function n3VocabularyStudy(item) {
   const metadata = vocabularyMetadata[item.jp]
   if (!note || !metadata || item.kana !== note.kana) return
   const [en, pos, related] = metadata
-  return { ...note, en, pos, related, memory: { reading: [note.kana], method: 'collocation', cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
+  return { ...note, en, pos, related, contrast: vocabularyContrast[item.jp], memory: { reading: [note.kana], method: 'collocation', cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
+}
+const vocabularyContrast = {
+  '突然': '突然 diễn tả sự việc xảy ra bất ngờ. Trong 突然音がした, 音 là tiếng động xuất hiện.',
+  '音': '音 dùng cho âm thanh nói chung. 声 chỉ tiếng nói, tiếng kêu hoặc giọng của người và động vật.',
+  '先輩': '先輩 và 後輩 dựa vào thứ tự gia nhập. 年上 dựa vào tuổi, còn 目上 dựa vào vai vế.',
+  '後輩': '後輩 vào sau, 先輩 vào trước. Hai từ dùng khi những người đó cùng trường, công ty hoặc nhóm.',
+  '相手': '相手 là người ở phía bên kia một cuộc trao đổi. 友人 là người có quan hệ bạn bè.',
+  '友人': '友人 là bạn, với sắc thái trang trọng hơn 友達. 知り合い là người quen.',
+  '生年月日': '生年月日 gồm cả năm sinh. 誕生日 thường dùng khi nói đến ngày sinh nhật.',
 }
 const grammarForms = new Map([
   ['～たまま','Ｖたまま'], ['～出す','V ます＋出す'], ['～始める','V ます＋はじめる'],
@@ -312,4 +321,20 @@ export function n3GrammarStudy(item) {
   if (matches.length !== 1) return
   const [label, note] = matches[0]
   return { ...note, aliases: [label], note: note.connection }
+}
+
+// These original items use the normal course schema. Add them only after the hosted N3 pack is installed.
+const originals = [
+  { id: 'v-n3-original-totsuzen', kind: 'vocabulary', jp: '突然', kana: 'とつぜん', en: 'suddenly', pos: '副詞', vi: 'đột ngột, bất ngờ' },
+  { id: 'v-n3-original-oto', kind: 'vocabulary', jp: '音', kana: 'おと', en: 'sound', pos: '名詞', vi: 'âm thanh, tiếng động' },
+  { id: 'g-n3-original-hazu-da', kind: 'grammar', jp: '～はずだ', en: 'should; be expected to', vi: 'theo căn cứ hiện có thì đáng lẽ, lẽ ra phải như vậy' },
+].map(item => ({ ...item, sources: [{ location: 'Kitsune · オリジナル学習資料' }] }))
+
+export function installN3HorrorOriginals(pack) {
+  if (pack?.datasetId !== 'kitsune-n3' || pack.level !== 'N3') return false
+  const existing = new Set(pack.items.map(item => item.kind + ':' + normalize(item.jp)))
+  const missing = originals.filter(item => !existing.has(item.kind + ':' + normalize(item.jp))
+    && !pack.items.some(entry => entry.id === item.id))
+  if (missing.length) pack.items = [...pack.items, ...missing]
+  return Boolean(missing.length)
 }

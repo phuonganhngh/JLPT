@@ -301,6 +301,7 @@ async function dispatch(button) {
       explanation.lang = 'vi'
       explanation.textContent = memory.explanation
       feedback.replaceChildren(result, explanation)
+      if (level === 'N3') await save(next => practice(next, [id], 'grammar-detail', { correct, dimension: 'recognition' }, 'multiple-choice'))
       return
     }
     case 'match': {
@@ -490,6 +491,16 @@ root.addEventListener('submit', event => {
     } else if (type === 'unlock' && lockedCourse) {
       await openHostedCourse(values.get('access'))
       location.hash = '#today'
+      return
+    } else if (type === 'n3-grammar-production' && level === 'N3') {
+      const item = context().byId.get(form.dataset.id)
+      const memory = grammarMemory(item, level)
+      if (!memory || !item) return
+      const normalize = text => text.normalize('NFKC').trim().replace(/[。．]$/u, '')
+      const answer = memory.choices[memory.answer]
+      const correct = normalize(String(values.get('answer') ?? '')) === normalize(answer)
+      form.querySelector('[role="status"]').textContent = (correct ? 'Đúng. ' : 'Đáp án mẫu ' + answer + '. ') + memory.explanation
+      await save(next => practice(next, [item.id], 'grammar-detail', { correct, dimension: 'production' }, 'typed'))
       return
     } else if (type === 'unlock-n3' && level === 'N3') {
       const button = form.querySelector('[type="submit"]')

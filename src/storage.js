@@ -1,3 +1,5 @@
+import { installN3HorrorOriginals } from './n3-learning-content.js'
+import { hostedN3Id } from './hosted-course.js'
 import { openDB } from 'idb'
 import { emptyState } from './model.js'
 import { combineAdventure, loadLegacyAdventure } from './n3-adventure-state.js'
@@ -39,7 +41,7 @@ export async function load() {
     const [record, game] = await Promise.all([tx.store.get('main'), tx.store.get('kitsune')])
     const adventure = loadLegacyAdventure(record?.adventure, globalThis.localStorage)
     const migrate = !record?.adventure && (Object.keys(adventure.episodes).length || Object.keys(adventure.activities).length)
-    if (!game || (record && correctVietnamese(record)) || migrate) return await update(data => {
+    if (!game || (record && (correctVietnamese(record) || installN3HorrorOriginals(record.packs?.[hostedN3Id]))) || migrate) return await update(data => {
       if (migrate) data.adventure = combineAdventure(data.adventure, adventure)
     })
     return { ...(record ?? emptyState()), game: restoreGame(game) }
@@ -56,6 +58,7 @@ export async function update(change) {
     const data = { ...(record ?? emptyState()), game: storedGame ? restoreGame(storedGame) : emptyGame() }
     const next = change(data) ?? data
     correctVietnamese(next)
+    installN3HorrorOriginals(next.packs[hostedN3Id])
     const { game, ...learning } = next
     const nextGame = reconcileGame(learning, game)
     await Promise.all([tx.store.put(learning, 'main'), tx.store.put(nextGame, 'kitsune'), advanceRevision(tx.store)])

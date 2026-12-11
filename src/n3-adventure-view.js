@@ -1,4 +1,3 @@
-import { horrorVocabulary, horrorGrammar } from './n3-learning-content.js'
 import art from './n3-art.json' with { type: 'json' }
 import { activities, episodes, glosses, resolveN3Target, series, worlds } from './n3-adventure-content.js'
 import { canComplete, freshAdventureRecord, mergeAdventureRecords, stages, taskPassed, validDraft } from './n3-adventure-state.js'
@@ -24,6 +23,8 @@ const bySeries = new Map(series.map(item => [item.id, item]))
 const byWorld = new Map(worlds.map(item => [item.id, item]))
 const worldOf = group => worlds.find(world => world.series.includes(group.id))
 const pending = new Map()
+const bilingual = (item, ja, vi) => ['school', 'midnight-call'].includes(item.series)
+  ? ja + ' / ' + vi : ja
 const storageKey = (kind, id) => kind + '/' + id
 const recordOf = (ctx, kind, id) => mergeAdventureRecords(ctx.data.adventure?.[kind]?.[id], pending.get(storageKey(kind, id)))
 const complete = (ctx, item) => Boolean(recordOf(ctx, 'episodes', item.id)?.completed)
@@ -97,10 +98,8 @@ function seriesView(ctx, group) {
 function targetList(ctx, item, review = false) {
   const rows = [...new Set(item.targets)].map(label => {
     const linked = resolveN3Target(label, ctx.byId)
-    const horror = item.series === 'school' || item.series === 'midnight-call'
-    const note = horror ? horrorVocabulary.get(label) ?? horrorGrammar.get(label) : undefined
-    const study = note ? `<details><summary>使い方・覚え方 / Cách dùng và ghi nhớ</summary>${note.kana ? `<p lang="ja">${e(note.kana)}</p>` : ''}${note.connection ? `<p>${e(note.connection)}</p>` : ''}<p lang="vi">${e(note.cue ?? note.tip)}</p>${note.usage ? note.usage.map(([jp, vi]) => `<p>${e(jp)} — ${e(vi)}</p>`).join('') : ''}${note.example ? `<p lang="ja">${e(note.example[0])}</p><p lang="vi">${e(note.example[1])}</p>` : note.examples.map(([a,b,c,vi]) => `<p lang="ja">${e(a+b+c)}</p><p lang="vi">${e(vi)}</p>`).join('')}</details>` : ''
-    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p lang="vi">Chưa có liên kết đến mục học trong catalog N3.</p></details>${study}</li>`
+    const status = bilingual(item, '教材を開くと学習できます。', 'Mở học liệu N3 để vào mục học.')
+    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p>${status}</p></details></li>`
     const enrolled = ['recognition', 'production'].filter(dimension =>
       ctx.data.cards[cardKey(linked.id, dimension)] || linked.suruId && ctx.data.cards[cardKey(linked.suruId, dimension)]).length
     return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>
@@ -128,33 +127,35 @@ function storyText(ctx, episode) {
 
 function comprehension(ep, record) {
   return taskView({
+    bilingual: ['school', 'midnight-call'].includes(ep.series),
     type: 'choice', prompt: ep.question, options: ep.options, expected: ep.answer,
     hint: '本文をもう一度読んで、関連する文を探そう。', feedback: ep.understandingFeedback,
   }, 'reading', record.attempts?.reading ?? record.answers.reading, record.answers.reading === ep.answer)
 }
 
 function challenge(item, record) {
-  return item.tasks.map((task, index) => taskView(task, index, record.attempts?.[index] ?? record.answers[index], taskPassed(task, record.answers[index]))).join('')
+  return item.tasks.map((task, index) => taskView({ ...task, bilingual: ['school', 'midnight-call'].includes(item.series) }, index, record.attempts?.[index] ?? record.answers[index], taskPassed(task, record.answers[index]))).join('')
 }
 
-function writing(task, record, builder) {
+function writing(task, record, builder, episode) {
   if (!task) return ''
   const draft = record.draft ?? []
+  const label = (ja, vi) => episode ? bilingual(episode, ja, vi) : ja
   return `<form data-n3-writing class="n3-task n3-writing">
-    <fieldset><legend>実践</legend><p lang="vi">${e(task.prompt)}</p>
+    <fieldset><legend>${label('実践', 'Thực hành')}</legend><p lang="vi">${e(task.prompt)}</p>
     ${task.fields.map((label, i) => `<label>${e(label)}<textarea maxlength="2000" rows="${task.fields.length === 1 ? 3 : 2}" data-n3-draft="${i}">${e(draft[i] ?? '')}</textarea></label>`).join('')}
-    <button type="submit" class="button primary">例文と比べる</button>
+    <button type="submit" class="button primary">${label('例文と比べる', 'So với câu mẫu')}</button>
     <div data-n3-example ${record.submitted ? '' : 'hidden'} aria-live="polite">
     ${builder && record.submitted ? `<p data-n3-combined><strong>図鑑カード</strong>　${e(draft[0])} · ${e(draft[1])}に住み、${e(draft[2])}。</p>` : ''}
     <p><strong>例文</strong>　${e(task.sample)}</p><p lang="vi">${e(task.cue)}</p>
     <ul lang="vi"><li>Câu diễn đạt đúng ý mình muốn nói.</li><li>Mẫu hoặc cấu trúc đúng với nhiệm vụ.</li><li>Câu rõ ràng, tự nhiên trong ngữ cảnh.</li></ul>
-    <label class="n3-choice"><input type="checkbox" data-n3-self-check ${record.selfChecked ? 'checked' : ''}> 自己チェックを完了した</label></div>
+    <label class="n3-choice"><input type="checkbox" data-n3-self-check ${record.selfChecked ? 'checked' : ''}> ${label('自己チェックを完了した', 'Đã tự kiểm tra')}</label></div>
     </fieldset><p role="status" data-n3-writing-status lang="vi"></p></form>`
 }
 
-function stepBar(record) {
+function stepBar(record, ep) {
   return `<nav class="n3-steps" aria-label="学習の段階">${stages.map((stage, index) =>
-    `<button type="button" data-n3-stage="${index}" ${index === record.stage ? 'aria-current="step"' : ''}>${index + 1}. ${stage}</button>`).join('')}</nav>`
+    `<button type="button" data-n3-stage="${index}" ${index === record.stage ? 'aria-current="step"' : ''}>${index + 1}. ${bilingual(ep, stage, ['Đọc', 'Hiểu', 'Thử thách', 'Thực hành'][index])}</button>`).join('')}</nav>`
 }
 
 function episodeView(ctx, ep, record) {
@@ -164,23 +165,24 @@ function episodeView(ctx, ep, record) {
   const previous = group.episodes[index - 1]
   const next = group.episodes[index + 1]
   const back = path('series', group.id)
+  const label = (ja, vi) => bilingual(ep, ja, vi)
   const body = [
     () => `<article class="n3-passage"><h2>読む <span class="pill">補足ストーリー</span></h2>
       <div lang="ja">${storyText(ctx, ep)}</div><p role="status" id="n3-inline-gloss" lang="vi" hidden></p>
-      <details data-n3-translation ${record.translated ? 'open' : ''}><summary>訳を見る</summary><p lang="vi">${e(ep.translation)}</p></details>
-      <h3>学習ポイント</h3>${targetList(ctx, ep)}</article>`,
-    () => comprehension(ep, record), () => challenge(ep, record), () => writing(ep.writing, record),
+      <details data-n3-translation ${record.translated ? 'open' : ''}><summary>${label('訳を見る', 'Xem bản dịch')}</summary><p lang="vi">${e(ep.translation)}</p></details>
+      <h3>${label('学習ポイント', 'Mục cần học')}</h3>${targetList(ctx, ep)}</article>`,
+    () => comprehension(ep, record), () => challenge(ep, record), () => writing(ep.writing, record, false, ep),
   ]
   return `${header(ep.title, [rootCrumb, [path('world', world.id), world.title], [back, group.title], [null, ep.title]],
-    `${previous ? link(path('episode', previous.id), '前へ') : ''}${next ? link(path('episode', next.id), '次へ') : ''}
-    <button class="button secondary" type="button" data-action="focus" aria-pressed="${Boolean(ctx.data.game.focus)}">集中モード</button>`)}
-    <figure class="n3-scene">${artwork(ep.assetKey, '(max-width: 700px) 95vw, 850px', true)}</figure>${stepBar(record)}
+    `${previous ? link(path('episode', previous.id), label('前へ', 'Tập trước')) : ''}${next ? link(path('episode', next.id), label('次へ', 'Tập sau')) : ''}
+    <button class="button secondary" type="button" data-action="focus" aria-pressed="${Boolean(ctx.data.game.focus)}">${label('集中モード', 'Tập trung')}</button>`)}
+    <figure class="n3-scene">${artwork(ep.assetKey, '(max-width: 700px) 95vw, 850px', true)}</figure>${stepBar(record, ep)}
     <div class="n3-stage" data-n3-stage-region>${body[record.stage]()}</div>
-    <div class="actions n3-footer-actions">${link(back, '保存して戻る')}
-    ${record.stage > 0 ? `<button type="button" class="button secondary" data-n3-stage="${record.stage - 1}">前の段階</button>` : ''}
-    ${record.stage < stages.length - 1 ? `<button type="button" class="button primary" data-n3-stage="${record.stage + 1}">次の段階</button>` :
-    '<button type="button" class="button primary" data-n3-complete>まとめへ</button>'}
-    ${record.completed ? link(path('summary', ep.id), '記録を見る') : ''}</div>
+    <div class="actions n3-footer-actions">${link(back, label('保存して戻る', 'Lưu và quay lại'))}
+    ${record.stage > 0 ? `<button type="button" class="button secondary" data-n3-stage="${record.stage - 1}">${label('前の段階', 'Bước trước')}</button>` : ''}
+    ${record.stage < stages.length - 1 ? `<button type="button" class="button primary" data-n3-stage="${record.stage + 1}">${label('次の段階', 'Bước tiếp')}</button>` :
+    `<button type="button" class="button primary" data-n3-complete>${label('まとめへ', 'Xem tổng kết')}</button>`}
+    ${record.completed ? link(path('summary', ep.id), label('記録を見る', 'Xem kết quả')) : ''}</div>
     <p role="status" data-n3-status lang="vi"></p>`
 }
 

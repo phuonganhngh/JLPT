@@ -36,7 +36,7 @@ export function vocabularyDetailDialog(item, statuses, reviewAction) {
         <form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
       <div class="vocab-gloss"><p lang="vi" aria-label="ベトナム語">${escape(item.vi) || missing}</p>
         <div class="vocab-english"><span lang="en">${escape(english || supplement?.en) || missing}</span>
-          ${!english && supplement?.en ? supplementLabel : ''}</div></div>
+          ${item.id.startsWith('v-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : !english && supplement?.en ? supplementLabel : ''}</div></div>
       <dl class="vocab-meta">
         ${readingHan ? meta('', escape(readingHan), 'vi') : ''}
         ${pos || supplement?.pos ? meta('', escape(pos || supplement?.pos), 'ja') : ''}
@@ -189,7 +189,7 @@ function relatedPanel(item, items, comparison) {
       example: entry.examples?.[0]?.jp,
     })),
   } : undefined
-  return [semantic.length ? `<section class="vocab-related-group"><h3>関連語彙</h3>${vocabularyMap(item, semantic)}${relatedTable(semantic)}</section>` : '', sourceRelatedPanel(item, peers), authored,
+  return [study?.contrast ? `<section class="vocab-related-group"><h3>使い分け</h3><p lang="vi">${escape(study.contrast)}</p></section>` : '', semantic.length ? `<section class="vocab-related-group"><h3>関連語彙</h3>${vocabularyMap(item, semantic)}${relatedTable(semantic)}</section>` : '', sourceRelatedPanel(item, peers), authored,
     soundGroup ? `<section class="vocab-related-group"><h3>同音異義語</h3>${renderVocabularyComparison(soundGroup, item.id, han, 'vocabulary-homophones-heading')}</section>` : '',
     shared.length ? `<section class="vocab-related-group">${comparison?.kind === 'shared' ? '' : '<h3>共通漢字</h3>'}${vocabularyMap(item, shared)}${relatedTable(shared)}</section>` : '',
   ].join('') || unavailable
@@ -222,7 +222,9 @@ export function attachVocabularyDetail(dialog, item, items, record) {
       if (key === 'practice') {
         const exampleList = [...examples.original, ...examples.additions]
         const hasTranslation = exampleList.some(row => row.jp && row.vi) || supplement?.usage?.some(([jp, vi]) => jp && vi && !/[〜～]/u.test(jp))
-        const tasks = hasTranslation ? translationTasks(item, exampleList, supplement) : practiceTasks(item, items, comparison, exampleList)
+        const tasks = n3VocabularyStudy(item)
+          ? practiceTasks(item, items, comparison, exampleList)
+          : hasTranslation ? translationTasks(item, exampleList, supplement) : practiceTasks(item, items, comparison, exampleList)
         content.innerHTML = tasks.length ? renderVocabularyPractice(tasks) : unavailable
         if (tasks.length) attachVocabularyPractice(content.querySelector('form'), tasks, record)
       } else content.innerHTML = sections[key]()

@@ -50,6 +50,7 @@ function comparisonCards(task) {
 
 export function taskView(task, index, answer, result) {
   const { type, prompt, options } = task
+  const label = (ja, vi) => task.bilingual ? ja + ' / ' + vi : ja
   let control
   if (type === 'order') control = reorder(options, answer)
   else if (type === 'lock') control = lock(task, answer, result)
@@ -63,8 +64,8 @@ export function taskView(task, index, answer, result) {
   const consequence = type === 'branch' && result ? task.consequences[answer?.[0]] : ''
   return `<form class="n3-task n3-task-${type}" data-n3-task="${index}" novalidate>
     <fieldset><legend>${e(prompt)}</legend>${control}</fieldset>
-    <div class="actions"><button type="submit" class="button primary">確認</button><button class="button secondary" type="button" data-n3-hint>ヒント</button>
-    <button class="button secondary" type="button" data-n3-reveal>解説を見る</button></div>
+    <div class="actions"><button type="submit" class="button primary">${label('確認', 'Kiểm tra')}</button><button class="button secondary" type="button" data-n3-hint>${label('ヒント', 'Gợi ý')}</button>
+    <button class="button secondary" type="button" data-n3-reveal>${label('解説を見る', 'Xem giải thích')}</button></div>
     <p data-n3-feedback role="status" lang="vi">${result ? '〇 ' + e(task.feedback) : ''}${consequence ? ` <span lang="ja">${e(consequence)}</span>` : ''}</p>
   </form>`
 }

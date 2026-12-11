@@ -176,3 +176,34 @@ test('Adventure contrast links use the installed N3 item IDs in shared detail co
   const sudden = { id: 'g-n3-riki-108', jp: 'V ます＋出す', kind: 'grammar' }
   assert.equal(n3GrammarContrast(start, new Map([[start.id, start], [sudden.id, sudden]])).other, sudden)
 })
+
+test('horror learning points use the original 11 IDs and three validated author-created entries', async () => {
+  const { installN3HorrorOriginals, n3VocabularyStudy, n3GrammarStudy } = await import('../src/n3-learning-content.js')
+  const { validatePack } = await import('../src/model.js')
+  const fixtures = [
+    ['v-n3-mimi-006', '先輩', 'せんぱい'], ['v-n3-mimi-007', '後輩', 'こうはい'], ['v-n3-mimi-009', '相手', 'あいて'],
+    ['v-n3-mimi-011', '友人', 'ゆうじん'], ['v-n3-mimi-013', '生年月日', 'せいねんがっぴ'],
+    ['g-n3-riki-098', '～ふりをする'], ['g-n3-riki-108', 'V ます＋出す'], ['g-n3-riki-095', 'Ｖたまま'],
+    ['g-n3-riki-101', 'V ます＋はじめる'], ['g-n3-riki-102', 'V てはじめて'], ['g-n3-riki-111', 'N+だらけ'],
+  ].map(([id,jp,kana]) => ({ id,jp,kana,kind:id.startsWith('v-') ? 'vocabulary' : 'grammar',vi:'Nghĩa sách',sources:[{location:'fixture'}] }))
+  const pack = { format:'kotoba-curriculum',version:1,datasetId:'kitsune-n3',level:'N3',items:fixtures }
+  assert.equal(installN3HorrorOriginals(pack),true)
+  assert.equal(installN3HorrorOriginals(pack),false)
+  assert.equal(validatePack(pack).items.length,14)
+  assert.deepEqual(pack.items.slice(0,11),fixtures)
+  const episodesInScope = episodes.filter(ep => ['school','midnight-call'].includes(ep.series))
+  assert.equal(episodesInScope.length,8)
+  const byId = new Map(pack.items.map(item => [item.id,item]))
+  const distinct = new Set()
+  for (const label of episodesInScope.flatMap(ep => ep.targets)) {
+    const item = resolveN3Target(label,byId)
+    assert.ok(item,label)
+    distinct.add(item.id)
+    assert.ok(n3VocabularyStudy(item) || n3GrammarStudy(item), label)
+  }
+  assert.equal(distinct.size,14)
+  const existing = { ...pack, items:[...fixtures, { ...pack.items[11], id:'v-n3-future-totsuzen' }] }
+  assert.ok(installN3HorrorOriginals(existing))
+  assert.equal(existing.items.filter(item => item.jp === '突然').length,1)
+  assert.equal(installN3HorrorOriginals({ ...pack, datasetId:'n1', level:'N1' }),false)
+})
