@@ -66,13 +66,17 @@
 .pet-items img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
 .pet-items svg { width: 28px; height: 28px; pointer-events: none; }
 @media (max-width: 860px) {
-  .pet-items { display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: flex-end; gap: 4px; }
+  .pet-items {
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+    width: 100%; max-width: 100%; min-width: 0; gap: 3px; justify-content: stretch;
+  }
   .pet-item-group { display: contents; }
   .pet-items button {
-    flex: 0 1 44px; min-width: 0; width: 44px; height: auto;
-    aspect-ratio: 1; padding: 3px; border-radius: 8px;
+    min-width: 0; min-height: 0; width: 100%; max-width: 100%; height: auto;
+    aspect-ratio: 1; padding: clamp(1px, .5vw, 3px); border-radius: 8px;
+    grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr);
   }
-  .pet-items svg { width: 100%; height: 100%; max-width: 28px; max-height: 28px; }
+  .pet-items svg, .pet-items img { width: 100%; height: 100%; min-width: 0; min-height: 0; max-width: 28px; max-height: 28px; }
 }
 .pet-effect i {
   position: absolute; left: 24%; top: 29%; width: 9%; aspect-ratio: 1;

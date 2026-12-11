@@ -11,7 +11,7 @@
 .focus-switch[aria-pressed="true"] { color: var(--green-dark); border-color: #a1b597; background: var(--green-light); }
 .focus-mode .brand-icon { display: none; }
 
-.today-layout { display: grid; gap: 18px; }
+.today-layout { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; gap: 18px; }
 .welcome [lang="ja"] { color: #9b6f68; letter-spacing: .12em; font-size: 14px; }
 .fox-world {
   position: relative; isolation: isolate; display: flex; align-items: center; overflow: hidden; min-height: 352px;
@@ -126,7 +126,8 @@
 @keyframes petals { to { transform: translate(-30px, 510px) rotate(255deg); } }
 
 @media (max-width: 1000px) {
-  .today-tasks { grid-template-columns: 1fr 1fr; }
+  .today-tasks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .today-tasks > * { min-width: 0; overflow-wrap: anywhere; }
   .task-goals { grid-column: 1 / -1; }
   .daily-goals { display: flex; flex-wrap: wrap; gap: 9px 15px; }
   .topic-shelf { grid-template-columns: repeat(5,minmax(0,1fr)); }
