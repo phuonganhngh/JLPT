@@ -270,7 +270,7 @@ export function detail(ctx, item) {
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   const memory = grammarMemory(item, ctx.level)
   const contrast = ctx.level === 'N3' ? n3GrammarContrast(item, ctx.byId) : undefined
-  return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
+  return `<dialog id="item-dialog"${ctx.level === 'N3' && item.id.startsWith('g-n3-') ? ' class="n3-detail n3-grammar-detail"' : ''}><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <h2 lang="ja">${escape(item.jp)}</h2>${item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''}${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
   ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
   ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
