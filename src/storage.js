@@ -109,3 +109,22 @@ export async function writeSyncState(revision, meta, progress) {
     db.close()
   }
 }
+
+// Local-only deck keys live beside the workspace, outside course backup, sync and XP.
+export async function dictionaryDeck(level, change) {
+  if (!['N1','N3'].includes(level)) throw new Error('Invalid dictionary level')
+  const db = await open()
+  try {
+    const tx = db.transaction('workspace', change ? 'readwrite' : 'readonly')
+    const key = 'dictionary-deck-v1:' + level
+    const deck = await tx.store.get(key) ?? { entries: {}, cards: {}, events: [] }
+    if (change) {
+      change(deck)
+      await tx.store.put(deck,key)
+    }
+    await tx.done
+    return deck
+  } finally {
+    db.close()
+  }
+}
