@@ -1,17 +1,13 @@
 .n3-adventure {
   display: grid;
-  gap: clamp(.8rem, 2.5vw, 1.55rem);
-  max-inline-size: 1040px;
+  gap: 16px;
+  min-inline-size: 0;
   margin-inline: auto;
 }
-.n3-adventure h1, .n3-adventure h2, .n3-adventure h3 { margin: 0; line-height: 1.2; }
-.n3-adventure h1 { font-size: clamp(1.75rem, 4vw, 2.8rem); }
-.n3-adventure h2 { font-size: clamp(1.05rem, 2vw, 1.4rem); }
-.n3-adventure h3 { font-size: 1rem; }
-.n3-adventure p { margin: .4rem 0; }
-.n3-adventure .actions { margin-block: .4rem; gap: .5rem; }
+.n3-adventure h1, .n3-adventure h2, .n3-adventure h3 { overflow-wrap: anywhere; }
+.n3-adventure .n3-card h3, .n3-adventure .n3-series-card h2 { margin-bottom: 9px; }
+.n3-adventure .n3-card p { margin-bottom: 9px; }
 .n3-adventure :is(button,select,input,textarea,a):focus-visible { outline: 2px solid var(--n3-accent,#486d64); outline-offset: 3px; }
-.n3-adventure :is(button,select,a.button) { min-block-size: 44px; }
 .n3-crumb, .n3-heading, .n3-steps { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
 .n3-crumb { font-size: .84rem; }
 .n3-heading { justify-content: space-between; align-items: start; }
@@ -38,10 +34,11 @@
 .n3-world-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .n3-series-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .n3-card, .n3-series-head, .n3-world-intro, .n3-episodes a, .n3-task, .n3-passage {
-  background: var(--panel, #fcfaf5);
-  border: 1px solid #8e84764d;
-  color: inherit;
-  border-radius: .8rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 18px;
+  box-shadow: 0 3px 9px #7964560c;
 }
 .n3-card { display: block; overflow: hidden; text-decoration: none; border-block-end: 3px solid var(--n3-accent, #567062); }
 .n3-card:hover, .n3-episodes a:hover { border-color: var(--n3-accent,#567062); }
@@ -61,16 +58,19 @@
 .n3-episodes :is(.n3-art,.n3-art-unavailable) { border-radius: .45rem; }
 .n3-episodes strong { display: block; margin-bottom: .3rem; }
 .n3-scene { margin: 0; border-radius: .8rem; overflow: hidden; max-inline-size: 850px; background: #192641; color: #fcf6ec; }
-.n3-steps button { flex: 1; border-radius: .55rem; border: 1px solid #8e847674; color: inherit; background: transparent; padding: .4rem; }
-.n3-steps button[aria-current] { color: white; background: #3f6458; }
+.n3-steps button { flex: 1 1 auto; border-radius: 8px; border: 1px solid var(--border); color: var(--muted); background: var(--card); padding: 8px; font-size: 13px; }
+.n3-steps button[aria-current] { color: var(--green-dark); background: var(--green-light); font-weight: 750; }
 .n3-stage { display: grid; gap: .75rem; min-inline-size: 0; }
-.n3-task, .n3-passage { padding: clamp(.7rem,2.5vw,1.2rem); min-inline-size: 0; }
+.n3-task, .n3-passage { padding: clamp(17px, 3vw, 26px); min-inline-size: 0; }
 .n3-task fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
 .n3-task legend { font-weight: 700; white-space: normal; margin-bottom: .6rem; }
 .n3-choice { display: flex; align-items: center; gap: .65rem; padding: .35rem .5rem; min-height: 44px; border-radius: .5rem; border: 1px solid #8e847636; margin-block: .25rem; }
 .n3-adventure :is(.n3-choice,.n3-targets) input { inline-size: auto; }
-.n3-passage div[lang="ja"] { line-height: 1.9; font-size: clamp(1rem,2.1vw,1.2rem); }
-.n3-inline-term { border: 0; padding: 0 .08em; background: none; color: inherit; text-decoration: underline dotted; text-underline-offset: .15em; font: inherit; }
+.n3-passage div[lang="ja"] { white-space: pre-wrap; line-height: 2.15; font-size: clamp(16px, 1.5vw, 19px); overflow-wrap: anywhere; margin: 16px 0; color: var(--text); }
+.n3-passage div[lang="ja"] p { color: inherit; line-height: inherit; margin: 0; }
+.n3-inline-term { font: inherit; border: 0; padding: 0 2px; margin: 0; color: #194b37; border-radius: 3px; background: #e0f2e5; }
+.n3-passage details { margin-block: 16px; }
+.n3-passage details p { margin-top: 9px; }
 .n3-adventure .n3-inline-term { min-block-size: 0; }
 .n3-targets { display: flex; flex-wrap: wrap; list-style: none; padding: 0; margin: .5rem 0; gap: .4rem; }
 .n3-targets li { display: flex; gap: .4rem; align-items: center; }
@@ -105,7 +105,7 @@
   .n3-series-grid, .n3-fields { grid-template-columns: minmax(0, 1fr); }
   .n3-episodes a { grid-template-columns: 86px minmax(0,1fr); }
   .n3-steps { gap: .25rem; }
-  .n3-steps button { font-size: .8rem; padding: .2rem; }
+  .n3-steps button { flex-basis: 45%; }
   .n3-classification label { grid-template-columns: minmax(0, 1fr); }
 }
 
