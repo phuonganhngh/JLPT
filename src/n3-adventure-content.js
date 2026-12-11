@@ -46,9 +46,9 @@ function canonical(label) {
 
 export function resolveN3Target(label, byId) {
   const id = knownTargets[label]
-  if (!id) return undefined
-  const source = byId.get(id)
-  const kind = id.startsWith('g-') ? 'grammar' : 'vocabulary'
+  const kind = id ? (id.startsWith('g-') ? 'grammar' : 'vocabulary') : (/^[～〜]|もし～/u.test(label) ? 'grammar' : 'vocabulary')
+  const matches = id ? [] : [...byId.values()].filter(item => item.id.startsWith(kind === 'grammar' ? 'g-n3-' : 'v-n3-') && item.kind === kind && canonical(item.jp) === canonical(sourceForms[label] ?? label))
+  const source = id ? byId.get(id) : matches.length === 1 ? matches[0] : undefined
   if (source?.kind !== kind || canonical(source.jp) !== canonical(sourceForms[label] ?? label)) return undefined
   if (!source.replacedBy) return source
   const target = byId.get(source.replacedBy)
