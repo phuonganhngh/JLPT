@@ -29,7 +29,7 @@ export function vocabularyDetailDialog(item, statuses, reviewAction) {
   const pos = item.pos || item.sources?.find(source => source.pos)?.pos
   const readingHan = vocabularyHanViet(item).map(({ reading }) => reading || '').filter(Boolean).join(' ').toLocaleUpperCase('vi')
   const english = item.en || usage[item.jp]?.en
-  return `<dialog id="item-dialog" class="vocab-detail" aria-labelledby="vocab-title"><div class="dialog-body">
+  return `<dialog id="item-dialog" class="vocab-detail${item.id.startsWith('v-n3-') ? ' n3-detail' : ''}" aria-labelledby="vocab-title"><div class="dialog-body">
     <header class="vocab-header">
       <div class="vocab-title-row"><div><h2 id="vocab-title" lang="ja">${escape(item.jp)}</h2>
         <p class="vocab-reading" lang="ja" aria-label="読み方 ${escape(item.kana)}">${escape(item.kana) || missing}</p></div>
