@@ -1,14 +1,26 @@
 import { journeysFor, usage } from './journeys.js'
 import { escape } from './markup.js'
-import { journeyIcons } from './journey-icons.js'
+import { journeyIconFrame, journeyIcons } from './journey-icons.js'
 import { illustration } from './kitsune-views.js'
 import { ui, mapTypesJa, mapRolesJa, mapConnectionsJa } from './ui-ja.js'
 
-const sheets = import.meta.glob('./assets/journey-icons/*.webp', { eager: true, query: '?url', import: 'default' })
+const sheets = import.meta.glob('./assets/journey-icons/*.png', { eager: true, query: '?url', import: 'default' })
 
-function nodeIcon(icon) {
+// The existing N3 curriculum maps keep their own original sprite artwork.
+const n3Sheets = import.meta.glob('./assets/n3-journey-icons/*.webp', { eager: true, query: '?url', import: 'default' })
+
+function nodeIcon(icon, level, id) {
   if (!icon) return ''
-  const src = sheets[`./assets/journey-icons/${icon.sheet}.webp`]
+  const src = level === 'N1'
+    ? sheets[`./assets/journey-icons/${icon.sheet}.png`]
+    : n3Sheets[`./assets/n3-journey-icons/${icon.sheet}.webp`]
+  const frame = level === 'N1' ? journeyIconFrame(id, icon) : undefined
+  if (frame) {
+    const [left, top, width, height] = frame
+    return `<span class="journey-node-art journey-node-art-framed" aria-hidden="true"><svg viewBox="${left} ${top} ${width} ${height}" focusable="false"
+      style="width:${Math.min(width / height, 1) * 100}%;height:${Math.min(height / width, 1) * 100}%">
+      <image href="${src}" width="1000" height="500" /></svg></span>`
+  }
   return `<span class="journey-node-art" aria-hidden="true" style="--icon-sheet:url('${src}');--icon-x:${icon.column * (100 / 9)}%;--icon-y:${icon.row * 25}%"></span>`
 }
 
@@ -28,7 +40,7 @@ function word(item) {
   </article>`
 }
 
-function node(step, icon, shared = '') {
+function node(step, icon, level, shared = '') {
   const phrase = shared && step.jp.includes(shared)
     ? escape(step.jp).replace(shared, `<mark>${shared}</mark>`)
     : escape(step.jp)
@@ -39,7 +51,7 @@ function node(step, icon, shared = '') {
         <strong lang="ja">${phrase}</strong>
         <span class="journey-kana" lang="ja">${escape(step.kana)}</span>
       </span>
-      ${nodeIcon(icon)}
+      ${nodeIcon(icon, level, step.id)}
       <span class="journey-node-gloss"><span lang="en">${escape(step.en)}</span><span lang="vi">${escape(step.vi)}</span></span>
       <span class="journey-chevron" aria-hidden="true"></span>
     </summary>
@@ -49,20 +61,20 @@ function node(step, icon, shared = '') {
   </details>`
 }
 
-function flow(map, icons) {
+function flow(map, icons, level) {
   const steps = map.nodes.map((step, index) => `
     ${index ? `<div class="journey-connector"><span>${mapConnectionsJa[map.links[index - 1]] ?? `<span lang="vi">${escape(map.links[index - 1])}</span>`}</span></div>` : ''}
-    ${node(step, icons[index])}`)
+    ${node(step, icons[index], level)}`)
   return `<div class="journey-flow ${map.layout === 'compare' ? 'journey-compare' : ''}" style="--nodes:${map.nodes.length}">${steps.join('')}</div>`
 }
 
-function branch(map, icons) {
+function branch(map, icons, level) {
   const family = map.layout === 'family'
   return `<div class="journey-branch${family ? ' journey-family' : ''}">
-    <div class="journey-branch-root">${node(map.nodes[0], icons[0])}</div>
+    <div class="journey-branch-root">${node(map.nodes[0], icons[0], level)}</div>
     <div class="journey-branches">
       ${map.nodes.slice(1).map((step, index) =>
-        `<div class="journey-branch-arm"><span class="journey-branch-condition" lang="vi">${escape(map.links[index])}</span>${node(step, icons[index + 1], family ? '費' : '')}</div>`).join('')}
+        `<div class="journey-branch-arm"><span class="journey-branch-condition" lang="vi">${escape(map.links[index])}</span>${node(step, icons[index + 1], level, family ? '費' : '')}</div>`).join('')}
     </div>
   </div>`
 }
@@ -73,7 +85,7 @@ export function vocabularyJourney(ctx) {
   if (!active) return `<h2>${ui.map}</h2><p lang="vi">Giáo trình hiện tại chưa có đủ từ vựng để hiển thị hành trình này.</p>`
   const [jp, en, vi] = active.summary
   const layout = active.layout
-  const icons = ctx.data.game.focus ? [] : journeyIcons(active.nodes)
+  const icons = ctx.level === 'N3' || ctx.data.game.focus ? [] : journeyIcons(active.nodes)
   return `<section class="vocabulary-journey" aria-labelledby="journey-title" data-journey="${active.id}">
     <header class="journey-header">
       <div><h2 id="journey-title">${ui.map}</h2><p lang="vi">Mở từng nút để xem từ và ví dụ trong ngữ cảnh.</p></div>
@@ -86,8 +98,8 @@ export function vocabularyJourney(ctx) {
       </div>
     </header>
     ${layout === 'groups'
-      ? `<div class="journey-groups">${active.nodes.map((step, index) => node(step, icons[index])).join('')}</div>`
-      : layout === 'branch' || layout === 'family' ? branch(active, icons) : flow(active, icons)}
+      ? `<div class="journey-groups">${active.nodes.map((step, index) => node(step, icons[index], ctx.level)).join('')}</div>`
+      : layout === 'branch' || layout === 'family' ? branch(active, icons, ctx.level) : flow(active, icons, ctx.level)}
     <section class="journey-summary" aria-label="${ui.mapSummary}">
       ${ctx.data.game.focus ? '' : illustration('fox-little', { style: 'journey-companion' })}
       <div><h4>${ui.mapSummary}</h4><p lang="ja">${escape(jp)}</p><p lang="en">${escape(en)}</p><p lang="vi">${escape(vi)}</p></div>

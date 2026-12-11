@@ -928,6 +928,52 @@ const diagrams = {
     <circle cx="149" cy="35" r="4" fill="#925f45"/>
     <text x="157" y="30" font-size="13" lang="ja">焦点</text>
   `)),
+  'tangled-thoughts': () => figure('tangled-thoughts', 'Những đường suy nghĩ chồng chéo thành một búi rối', svg('0 0 240 70', `
+    <path class="memory-lead" d="M23 36h34c28 0 65-32 91-14s-45 48-63 27 17-41 50-32 39 28 79 26"/>
+    <path class="memory-barrier" d="M23 51c52 1 56-38 92-38 56 0 14 57-17 40S98 20 146 41s44 13 68 12"/>
+    <path class="memory-alternative" d="M23 17c32 0 44 2 65 18s48 17 69-3 36-15 57-15"/>
+  `)),
+  'clouded-answer': () => figure('clouded-answer', 'Điều cần biết thấy rõ trong nước trong, rồi bị che khuất trong nước đục', svg('0 0 240 70', `
+    <path class="memory-viewfinder" d="M31 12h56l-5 49H36zm123 0h56l-5 49h-46z"/>
+    <path class="memory-water" d="M34 30h50l-3 29H39z"/>
+    <text x="59" y="53" text-anchor="middle" font-size="20" fill="currentColor">?</text>
+    <path class="memory-hill" d="M157 30h50l-3 29h-44z"/>
+    <path class="memory-barrier" d="M162 38h37m-34 6h32m-29 7h27"/>
+    <path class="memory-lead" d="M103 36h34m-7-6 7 6-7 6"/>
+  `)),
+  'loosening-knot': () => figure('loosening-knot', 'Nút thắt chặt ở bên trái và sợi dây chùng ở bên phải', svg('0 0 240 70', `
+    <path class="memory-lead" d="M12 41h23c33 0 41-26 24-25-23 2-13 30 28 25h14m38-1c19-19 39 20 59 0s21-13 30-13"/>
+    <path class="memory-alternative" d="M105 41h26m-6-6 6 6-6 6"/>
+  `)),
+  'growth-plateau': () => figure('growth-plateau', 'Đường doanh số đi lên rồi chững lại gần như nằm ngang', svg('0 0 240 70', `
+    <path class="memory-alternative" d="M24 9v49h193"/>
+    <path class="memory-lead" d="m29 54 36-11 30-18 25-9 32 1 28-2 33 1"/>
+    <circle class="memory-hill" cx="211" cy="16" r="4"/>
+  `)),
+
+  'parallel-positions': () => figure('parallel-positions', 'Hai đường song song biểu thị hai lập trường chưa gặp nhau', svg('0 0 240 70', `
+    <path class="memory-lead" d="M18 22h200m-7-6 7 6-7 6"/>
+    <path class="memory-barrier" d="M18 48h200m-7-6 7 6-7 6"/>
+  `)),
+  'head-droops': () => figure('head-droops', 'Đầu từ tư thế thẳng chuyển sang cúi gục về phía trước', svg('0 0 240 70', `
+    <circle class="memory-hill" cx="59" cy="21" r="10"/>
+    <circle class="memory-hill" cx="166" cy="31" r="10"/>
+    <path class="memory-lead" d="M59 31v26m-14-9h28m81-9-8 10c-4 4-4 10-4 11m-11-9h27"/>
+    <path class="memory-alternative" d="M91 29h37m-7-6 7 6-7 6"/>
+  `)),
+  'watching-range': () => figure('watching-range', 'Đứa trẻ ở trong vùng người trông có thể nhìn thấy', svg('0 0 240 70', `
+    <path class="memory-hill" d="M51 36 203 10v52Z"/>
+    <path class="memory-lead" d="M17 36q17-19 34 0-17 19-34 0Z"/>
+    <circle class="memory-water" cx="34" cy="36" r="4"/>
+    <circle class="memory-barrier" cx="153" cy="29" r="4"/>
+    <path class="memory-barrier" d="M153 34v9m-5-5h10m-5 5-4 6m4-6 4 6"/>
+  `)),
+  'budget-overrun': () => figure('budget-overrun', 'Thanh chi tiêu vượt qua vạch giới hạn ngân sách', svg('0 0 240 70', `
+    <rect class="memory-hill" x="21" y="25" width="147" height="18" rx="2"/>
+    <path class="memory-barrier" d="M168 15v38m5-19h41m-6-5 6 5-6 5"/>
+    <text x="164" y="66" text-anchor="end" font-size="11">Ngân sách</text>
+  `)),
+
 }
 
 const semanticPictures = {

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "school",
+    "title": "学校の七不思議",
+    "vi": "Bảy bí ẩn trường học",
+    "world": "怪談・ホラー",
+    "cover": "series-school-mysteries",
+    "episodes": [
+      {
+        "id": "school-1",
+        "title": "誰もいない音楽室",
+        "question": "先生がドアを開けたとき、何が起こったか。",
+        "options": [
+          "音が大きくなった。",
+          "音が止まった。",
+          "誰かが部屋に入った。"
+        ],
+        "answer": 1,
+        "explanation": "突然止まった: đột nhiên dừng lại.",
+        "assetKey": "ep-school-01",
+        "passage": "夜の学校には誰もいないはずだった。先輩と後輩は忘れ物を取りに来た。音楽室からピアノの音が聞こえてきたので、先生を呼んだ。先生がドアを開けると、音は突然止まった。部屋には誰もいなかった。二人は廊下に出た。",
+        "translation": "Đáng lẽ trường không có ai vào ban đêm. Tiền bối và hậu bối đến lấy đồ bỏ quên. Nghe tiếng piano từ phòng nhạc, họ gọi giáo viên. Khi giáo viên mở cửa, tiếng đàn đột ngột dừng. Trong phòng không có ai. Hai người ra hành lang."
+      },
+      {
+        "id": "school-2",
+        "title": "動く肖像画",
+        "question": "二人はどうしたか。",
+        "options": [
+          "絵を外した。",
+          "気づかないふりをした。",
+          "家に帰った。"
+        ],
+        "answer": 1,
+        "explanation": "ふりをする: giả vờ.",
+        "assetKey": "ep-school-02",
+        "passage": "先輩と後輩は音楽室を出た。廊下の肖像画の目が動き出した。後輩は驚いたが、二人は気づかないふりをした。絵の下には小さな紙があった。紙には電話の絵が描いてあった。",
+        "translation": "Tiền bối và hậu bối rời phòng nhạc. Mắt bức chân dung bắt đầu chuyển động. Hậu bối giật mình nhưng hai người giả vờ không nhận ra. Dưới tranh có tờ giấy nhỏ vẽ điện thoại."
+      },
+      {
+        "id": "school-3",
+        "title": "夜中の電話",
+        "question": "相手は何を頼んだか。",
+        "options": [
+          "鏡を探すこと。",
+          "名前を書くこと。",
+          "電話を切ること。"
+        ],
+        "answer": 0,
+        "explanation": "頼まれたのは鏡を探すこと。",
+        "assetKey": "ep-school-03",
+        "passage": "廊下の電話が突然鳴り出した。先輩が電話に出ると、相手は名前を言わないまま、鏡を探してほしいと言った。電話が切れた。二人は鏡を探すために階段へ向かった。",
+        "translation": "Điện thoại hành lang bất chợt reo. Khi tiền bối nghe máy, người bên kia không nói tên mà nhờ tìm gương. Cuộc gọi kết thúc. Hai người đi về cầu thang để tìm gương."
+      },
+      {
+        "id": "school-4",
+        "title": "消えた階段",
+        "question": "先輩は何を見つけたか。",
+        "options": [
+          "電話。",
+          "鏡。",
+          "地図。"
+        ],
+        "answer": 2,
+        "explanation": "壁に地図があった。",
+        "assetKey": "ep-school-04",
+        "passage": "二人は階段を上り始めた。しかし、途中で上の階段が見えなくなった。先輩は壁の小さな地図を見つけた。地図には別の廊下が描いてあった。二人は安全な道を選んだ。",
+        "translation": "Hai người bắt đầu lên cầu thang. Nhưng giữa chừng không còn nhìn thấy phần cầu thang phía trên. Tiền bối tìm thấy bản đồ nhỏ trên tường, vẽ một hành lang khác. Họ chọn đường an toàn."
+      },
+      {
+        "id": "school-5",
+        "title": "鏡の中の世界",
+        "question": "いつ鏡の場所が分かったか。",
+        "options": [
+          "地図を見る前。",
+          "地図を見た後。",
+          "友人に会った後。"
+        ],
+        "answer": 1,
+        "explanation": "～て初めて: chỉ sau khi làm mới biết.",
+        "assetKey": "ep-school-05",
+        "passage": "地図を見て初めて、鏡の場所が分かった。鏡には友人の姿が映っていたが、友人はそこにいなかった。鏡の横には矢印があった。二人は鏡の裏を調べることにした。",
+        "translation": "Chỉ sau khi xem bản đồ họ mới biết vị trí gương. Trong gương hiện bóng người bạn nhưng bạn ấy không có ở đó. Bên gương có mũi tên. Hai người quyết định kiểm tra phía sau."
+      },
+      {
+        "id": "school-6",
+        "title": "秘密の教室",
+        "question": "紙には何が書いてあったか。",
+        "options": [
+          "生年月日。",
+          "給料。",
+          "出身。"
+        ],
+        "answer": 0,
+        "explanation": "生年月日: ngày tháng năm sinh.",
+        "assetKey": "ep-school-06",
+        "passage": "鏡の裏には鍵があった。鍵で開けた教室は古い紙だらけだった。一枚の紙に生年月日が書いてあった。そこへ眼鏡をかけた友人が入ってきた。先輩は紙をもう一度見た。",
+        "translation": "Sau gương có chìa khóa. Phòng mở bằng chìa khóa đầy giấy cũ. Một tờ ghi ngày tháng năm sinh. Lúc đó người bạn đeo kính bước vào. Tiền bối nhìn lại tờ giấy."
+      },
+      {
+        "id": "school-7",
+        "title": "最後の謎",
+        "question": "仕掛けを作ったのは誰か。",
+        "options": [
+          "先生。",
+          "後輩。",
+          "友人。"
+        ],
+        "answer": 2,
+        "explanation": "友人が仕掛けを作った。",
+        "assetKey": "ep-school-07",
+        "passage": "その生年月日は先輩のものだった。友人は机の上の小さな箱を開けた。中には仕掛けに使った道具が入っていた。実は友人が二人を驚かせるために仕掛けを作っていたのだ。友人が説明すると、三人は笑い出した。",
+        "translation": "Ngày sinh ấy là của tiền bối. Người bạn mở hộp nhỏ trên bàn. Trong đó có dụng cụ dùng để tạo các trò bí ẩn. Thực ra người bạn đã sắp đặt để làm hai người bất ngờ. Khi bạn giải thích, cả ba bật cười."
+      }
+    ]
+  },
+  {
+    "id": "mars",
+    "title": "火星での30日間",
+    "vi": "30 ngày trên sao Hỏa",
+    "world": "科学シミュレーション",
+    "cover": "series-mars",
+    "episodes": [
+      {
+        "id": "mars-1",
+        "title": "月の重力：出発前の実験",
+        "question": "月ではどうなるか。",
+        "options": [
+          "地球より高く跳べる。",
+          "体が重くなる。",
+          "全く動けなくなる。"
+        ],
+        "answer": 0,
+        "explanation": "地球より高く跳べる: có thể nhảy cao hơn trên Trái Đất.",
+        "assetKey": "ep-mars",
+        "passage": "火星へ行く前に、月の重力について実験する。月の重力は地球の約6分の1だ。地球と月で同じ速さで上に跳ぶと、月のほうが高く跳べる。質量は変わらないが、重さは変わる。",
+        "translation": "Trước khi đi sao Hỏa, tiến hành thí nghiệm về trọng lực Mặt Trăng. Trọng lực Mặt Trăng khoảng 1/6 Trái Đất. Nếu bật lên với cùng vận tốc ban đầu, trên Mặt Trăng sẽ nhảy cao hơn. Khối lượng không đổi nhưng trọng lượng thay đổi."
+      }
+    ]
+  },
+  {
+    "id": "ancient-city",
+    "title": "消えた古代都市",
+    "vi": "Thành phố cổ biến mất",
+    "world": "冒険・探検",
+    "cover": "series-lost-city",
+    "episodes": [
+      {
+        "id": "ancient-city-1",
+        "title": "故郷の地図",
+        "question": "地図から何が分かったか。",
+        "options": [
+          "町の下に別の町がある。",
+          "友人が帰国した。",
+          "地図が新しい。"
+        ],
+        "answer": 0,
+        "explanation": "町の下に別の町がある。",
+        "assetKey": "ep-lost-city",
+        "passage": "友人は故郷の古い地図を持ってきた。今の地図と比べると、川の位置が違っていた。地図を見て初めて、町の下に別の町があると気づいた。二人は資料館で昔の記録を調べることにした。",
+        "translation": "Bạn mang bản đồ cũ của quê hương. So với bản đồ hiện tại, vị trí sông khác nhau. Chỉ khi xem bản đồ mới nhận ra có một thị trấn khác bên dưới. Họ quyết định tra hồ sơ cũ tại bảo tàng tư liệu."
+      }
+    ]
+  },
+  {
+    "id": "yokai",
+    "title": "妖怪の秘密",
+    "vi": "Bí mật Yōkai",
+    "world": "文化・伝説",
+    "cover": "series-yokai",
+    "episodes": [
+      {
+        "id": "yokai-1",
+        "title": "年上の案内人",
+        "question": "石の像は何をしていたか。",
+        "options": [
+          "走っていた。",
+          "眠っているふりをしていた。",
+          "歌っていた。"
+        ],
+        "answer": 1,
+        "explanation": "ふりをする: giả vờ.",
+        "assetKey": "ep-yokai",
+        "passage": "年上の知り合いが森を案内してくれた。神社の近くに狐の石の像があった。物語の中では、その像は眠っているふりをしていた。案内人は狐にまつわる伝説を話してくれた。",
+        "translation": "Một người quen lớn tuổi dẫn đường trong rừng. Gần đền có tượng cáo bằng đá. Trong câu chuyện, tượng giả vờ ngủ. Người dẫn đường kể truyền thuyết liên quan đến cáo."
+      }
+    ]
+  },
+  {
+    "id": "future",
+    "title": "100年後の世界",
+    "vi": "Thế giới sau 100 năm",
+    "world": "空想・異世界",
+    "cover": "series-future-world",
+    "episodes": [
+      {
+        "id": "future-1",
+        "title": "未来の生活",
+        "question": "どんな問題があるか。",
+        "options": [
+          "運動不足。",
+          "給料がない。",
+          "学校がない。"
+        ],
+        "answer": 0,
+        "explanation": "～がち: thường có xu hướng.",
+        "assetKey": "ep-future-world",
+        "passage": "未来の生活では、ロボットが家事をすると、人は自由な時間を楽しめる。しかし、家で過ごす時間が長くなると、運動不足になりがちだ。便利な生活でも、自分で体を動かすことが大切だ。",
+        "translation": "Trong cuộc sống tương lai, khi robot làm việc nhà, con người có thể tận hưởng thời gian rảnh. Tuy nhiên, nếu ở nhà lâu hơn thì dễ thiếu vận động. Dù sống tiện lợi, tự vận động vẫn quan trọng."
+      }
+    ]
+  },
+  {
+    "id": "time-travel",
+    "title": "時間旅行者の日記",
+    "vi": "Nhật ký người du hành thời gian",
+    "world": "空想・異世界",
+    "cover": "series-time-travel",
+    "episodes": [
+      {
+        "id": "time-travel-1",
+        "title": "帰省の日",
+        "question": "何を持ったまま外に出たか。",
+        "options": [
+          "地図。",
+          "時計。",
+          "手紙。"
+        ],
+        "answer": 1,
+        "explanation": "時計を持ったまま。",
+        "assetKey": "ep-time-travel",
+        "passage": "帰省した日、古い時計が突然動き出した。時計を持ったまま外に出ると、昔の故郷が見えた。駅の場所は同じだったが、建物は違っていた。私は見たことを日記に書いた。",
+        "translation": "Ngày về quê, chiếc đồng hồ cũ đột nhiên chạy. Ra ngoài vẫn cầm đồng hồ, tôi thấy quê hương ngày xưa. Vị trí ga vẫn vậy nhưng các tòa nhà khác. Tôi ghi điều nhìn thấy vào nhật ký."
+      }
+    ]
+  },
+  {
+    "id": "island",
+    "title": "無人島からの脱出",
+    "vi": "Thoát khỏi đảo hoang",
+    "world": "冒険・探検",
+    "cover": "series-desert-island",
+    "episodes": [
+      {
+        "id": "island-1",
+        "title": "仲間との約束",
+        "question": "日が暮れる前に何をしたか。",
+        "options": [
+          "帰国した。",
+          "休憩した。",
+          "目印を作り上げた。"
+        ],
+        "answer": 2,
+        "explanation": "Họ hoàn thành dấu hiệu để người cứu hộ nhìn thấy.",
+        "assetKey": "ep-desert-island",
+        "passage": "友人と島に着いた。船が壊れたので、二人は助けを待つことにした。水を確認してから、木を集め始めた。日が暮れる前に、救助の人に見せる大きな目印を作り上げた。",
+        "translation": "Hai người bạn đến đảo. Thuyền hỏng nên họ quyết định chờ cứu hộ. Sau khi kiểm tra nước, họ bắt đầu gom gỗ. Trước khi trời tối họ hoàn thành dấu hiệu lớn cho người cứu hộ nhìn thấy."
+      }
+    ]
+  },
+  {
+    "id": "midnight-call",
+    "title": "夜中の電話",
+    "vi": "Cuộc gọi lúc nửa đêm",
+    "world": "怪談・ホラー",
+    "cover": "series-midnight-call",
+    "episodes": [
+      {
+        "id": "midnight-call-1",
+        "title": "知らない声",
+        "question": "なぜ相手を疑ったか。",
+        "options": [
+          "名前を知らなかったから。",
+          "電話が壊れたから。",
+          "友人が来たから。"
+        ],
+        "answer": 0,
+        "explanation": "相手は私の名前を知らなかった。",
+        "assetKey": "ep-midnight-call",
+        "passage": "夜中に電話が鳴り出した。相手は友人のふりをしていたが、私の名前を知らなかった。住所を聞かれたので、私は答えずに電話を切った。次の日、本当の友人に確認した。",
+        "translation": "Nửa đêm điện thoại reo. Người bên kia giả làm bạn tôi nhưng không biết tên tôi. Vì bị hỏi địa chỉ, tôi không trả lời và cúp máy. Hôm sau tôi xác nhận với người bạn thật."
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "title": "月が消えたら",
+    "vi": "Nếu Mặt Trăng biến mất",
+    "world": "科学シミュレーション",
+    "cover": "series-missing-moon",
+    "episodes": [
+      {
+        "id": "moon-1",
+        "title": "海の変化",
+        "question": "潮の満ち引きはどうなると考えられるか。",
+        "options": [
+          "完全になくなる。",
+          "今より小さくなる。",
+          "必ず大きくなる。"
+        ],
+        "answer": 1,
+        "explanation": "太陽の影響も残る。",
+        "assetKey": "ep-missing-moon",
+        "passage": "もし月が消えたら、海の潮の満ち引きは今より小さくなると考えられる。太陽も潮の満ち引きに影響するため、完全になくなるわけではない。これは実際に起きた事件ではなく、仮説だ。",
+        "translation": "Nếu Mặt Trăng biến mất, thủy triều được dự đoán yếu hơn hiện nay. Vì Mặt Trời cũng ảnh hưởng nên thủy triều không biến mất hoàn toàn. Đây là giả thuyết, không phải sự kiện đã xảy ra."
+      }
+    ]
+  },
+  {
+    "id": "customs",
+    "title": "世界の不思議な習慣",
+    "vi": "Những phong tục kỳ thú",
+    "world": "文化・伝説",
+    "cover": "series-world-customs",
+    "episodes": [
+      {
+        "id": "customs-1",
+        "title": "あいさつの違い",
+        "question": "何が国や地域によって違うか。",
+        "options": [
+          "生年月日。",
+          "給料。",
+          "あいさつの仕方。"
+        ],
+        "answer": 2,
+        "explanation": "目上の人へのあいさつの仕方。",
+        "assetKey": "ep-world-customs",
+        "passage": "友人が帰国した後、外国のあいさつについて話してくれた。国や地域によって、目上の人へのあいさつの仕方も違うそうだ。同じ地域でも、相手や場面によって違うことがある。分からないときは相手に聞いてみよう。",
+        "translation": "Sau khi về nước, bạn kể về cách chào hỏi ở nước ngoài. Nghe nói tùy quốc gia và vùng miền, cách chào người bề trên cũng khác. Ngay trong một vùng, cách chào có thể khác tùy người và tình huống. Khi không biết, hãy hỏi đối phương."
+      }
+    ]
+  }
+]

@@ -1,4 +1,5 @@
 import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
+import { validAdventure } from './n3-adventure-state.js'
 
 export const dimensions = { recognition: 'Nhận biết', production: 'Sản sinh' }
 export const ratings = { Again: 'Quên', Hard: 'Khó', Good: 'Tốt', Easy: 'Dễ' }
@@ -54,6 +55,9 @@ export function validateBackup(backup) {
   if (![data.packs, data.cards, data.units, data.dismissed].every(isRecord)
       || ![data.events, data.articles, data.examples].every(Array.isArray)) {
     throw new Error('Bản sao lưu thiếu dữ liệu.')
+  }
+  if (data.adventure !== undefined && !validAdventure(data.adventure)) {
+    throw new Error('Bản sao lưu có tiến độ Adventure không hợp lệ.')
   }
   for (const [id, pack] of Object.entries(data.packs)) {
     if (validatePack(pack).datasetId !== id) throw new Error('Bản sao lưu có ID giáo trình không hợp lệ.')

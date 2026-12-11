@@ -7,29 +7,63 @@ const columns = 10
 const editions = 5
 const perCategory = columns * editions
 
-// Pin the motifs for subject-specific vocabulary already used in the curriculum.
+// Pin the visible subject of each cell in the supplied 10-by-5 sheets.
+// Coordinates are zero-based: [sheet, column, row].
 const motifs = {
-  decline: ['finance', 0, 1],
-  analyse: ['finance', 1, 2],
-  review: ['finance', 2, 0],
-  cut: ['finance', 3, 3],
-  ads: ['media', 1, 1],
-  performance: ['finance', 4, 2],
-  expenses: ['finance', 5, 0],
-  marketing: ['media', 2, 4],
-  earningsWord: ['finance', 6, 0],
-  expensesWord: ['finance', 7, 1],
-  spend: ['study', 1, 1],
-  waste: ['finance', 9, 3],
-  'customer-response': ['media', 0, 3],
-  'switch-media': ['media', 3, 1],
-  'improve-promotion': ['media', 5, 2],
-  transfer: ['people', 4, 3],
-  prepare: ['people', 7, 0],
-  development: ['people', 8, 2],
-  outing: ['places', 2, 4],
-  'local-places': ['places', 0, 2],
-  shops: ['places', 1, 0],
+  decline: ['finance', 0, 0],          // Falling revenue and worried worker.
+  analyse: ['finance', 1, 0],          // Magnifier over a performance chart.
+  review: ['finance', 3, 1],           // Reviewing a written financial record.
+  cut: ['finance', 4, 0],              // Scissors cutting a yen bill.
+  ads: ['media', 1, 3],                // Comparing two advertising variants.
+  performance: ['finance', 6, 1],      // Performance dashboard and upward trend.
+  expenses: ['finance', 5, 2],         // Budget and expense control.
+  marketing: ['media', 4, 2],          // Audience and customer feedback.
+  earningsWord: ['finance', 6, 0],     // Rising revenue and coins.
+  expensesWord: ['finance', 5, 3],     // Receipt denominated in yen.
+  spend: ['finance', 6, 2],            // Documents and coins for expenditure.
+  waste: ['finance', 9, 3],            // Money circulating, pending a more specific motif.
+  'customer-response': ['media', 1, 1], // Customer reaction symbols and comments.
+  'switch-media': ['media', 6, 4],      // Video and images on a media panel.
+  'improve-promotion': ['media', 5, 3], // Megaphone in a digital promotion panel.
+  transfer: ['people', 3, 1],           // Departments in an organizational chart.
+  prepare: ['study', 1, 1],             // Preparing with a checklist.
+  development: ['people', 1, 3],       // A team training session.
+  outing: ['places', 8, 2],             // Walking outdoors with a backpack.
+  'local-places': ['places', 4, 3],     // Neighborhood buildings.
+  shops: ['places', 7, 3],              // Local storefront.
+}
+
+// The new PNG figures sometimes extend past their nominal grid cell.
+// Rectangles use a 1000 × 500 coordinate space to match the sheets' 2:1 aspect.
+const motifFrames = {
+  decline: [2, 19, 111, 87],
+  analyse: [122, 19, 92, 91],
+  review: [340, 132, 89, 84],
+  cut: [451, 12, 97, 96],
+  ads: [108, 331, 99, 67],
+  performance: [670, 138, 95, 76],
+  expenses: [552, 231, 69, 91],
+  marketing: [410, 218, 95, 95],
+  earningsWord: [667, 18, 84, 91],
+  expensesWord: [521, 332, 68, 82],
+  spend: [640, 245, 74, 78],
+  waste: [911, 339, 76, 70],
+  'customer-response': [108, 114, 101, 99],
+  'switch-media': [613, 420, 94, 76],
+  'improve-promotion': [516, 329, 90, 77],
+  transfer: [319, 116, 94, 93],
+  prepare: [134, 125, 91, 90],
+  development: [128, 317, 89, 82],
+  outing: [808, 222, 91, 96],
+  'local-places': [408, 320, 96, 77],
+  shops: [722, 330, 89, 72],
+}
+
+export function journeyIconFrame(id, icon) {
+  const motif = motifs[id]
+  if (!Object.hasOwn(motifFrames, id) || !motif || motif[0] !== icon.sheet
+      || motif[1] !== icon.column || motif[2] !== icon.row) return undefined
+  return motifFrames[id]
 }
 
 const fallbackCategory = {
