@@ -11,35 +11,103 @@ const modeLabels = { 'en-jp': 'EN → JP', 'vi-jp': 'VN → JP', 'jp-en': 'JP �
 const formatTime = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'short', timeStyle: 'short' }).format(new Date(value))
 const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim().replace(/\s+/gu, ' ')
 const option = (key, label, selected) => `<option value="${e(key)}"${String(key) === String(selected) ? ' selected' : ''}>${e(label)}</option>`
-const button = (name, label, style = 'secondary') => `<button type="button" class="button ${style}" data-fc="${name}">${label}</button>`
+const button = (name, label, style = 'secondary', attributes = '') => `<button type="button" class="button ${style}" data-fc="${name}" ${attributes}>${label}</button>`
 const deckFor = state => state.decks[state.active] ?? builtin
 const modeFor = state => Object.hasOwn(modes, state.mode) ? state.mode : 'en-jp'
 const sessionSettings = { group: '', size: 10, shuffle: false, hard: false }
 
-function cardView(card, profile, mode) {
-  const session = profile.session
-  const [front, back] = modes[mode]
-  const previous = profile.cards[cardKey(card.id, 'recognition')]
-  const now = new Date()
-  const next = session.revealed ? schedule.repeat(previous ?? createEmptyCard(now), now) : null
-  const match = session.answer && [card[back], back === 'japanese' ? card.hiragana : ''].filter(Boolean)
-    .some(word => normalize(word) === normalize(session.answer))
-  const title = `<h3 lang="${languages[front]}">${e(card[front])}</h3>`
-  return `<article class="panel content-panel fc-card">${title}
-    ${session.revealed ? `<div class="fc-back"><p lang="${languages[back]}" class="fc-main-answer">${e(card[back])}</p>
-      ${session.answer ? `<p lang="vi">${match ? 'Khớp đáp án mẫu' : 'Đối chiếu câu trả lời với đáp án mẫu'} · <span lang="${languages[back]}">${e(session.answer)}</span></p>` : ''}
-      <dl>${[['日本語','japanese','ja'], ['読み方','hiragana','ja'], ['英語','english','en'], ['ベトナム語','vietnamese','vi'],
-        ['漢越音','hanViet','vi'], ['連語','collocation','ja']].filter(([, key]) => key !== front && key !== back && card[key] && card[key] !== '—')
-        .map(([label,key,lang]) => `<div><dt>${label}</dt><dd lang="${lang}">${e(card[key])}</dd></div>`).join('')}</dl>
-      <div class="rating-grid">${['Again','Hard','Good','Easy'].map(rating =>
-        button(rating, `<span lang="en">${rating}</span><small>${formatTime(next[Rating[rating]].card.due)}</small>`)).join('')}</div></div>`
-      : `<form data-fc-form="flip"><label>答え <input type="text" maxlength="500" name="answer" value="${e(session.answer)}" lang="${languages[back]}" autocomplete="off"></label>
-      <div class="actions"><button class="button primary" type="submit">答えを見る</button>${button('hint','ヒント')}</div>
-      ${session.hint ? `<p lang="${languages[back]}">ヒント · ${e([...card[back]][0])}…</p>` : ''}</form>`}
-    </article>`
+const ratingOptions = [
+  ['Again', '忘れた', '思い出せなかった、または答えを間違えた', '<path d="M3 10a9 9 0 1 1 1.8 7M3 4v6h6"/>'],
+  ['Hard', '難しい', '正解できたが、思い出すのに時間がかかった', '<path d="M12 18V5a3 3 0 0 0-6-.5 4 4 0 0 0-2 7 4 4 0 0 0 2 6.5 3 3 0 0 0 6 0Zm0 0a3 3 0 0 0 6 0 4 4 0 0 0 2-6.5 4 4 0 0 0-2-7 3 3 0 0 0-6 .5M7 9a3 3 0 0 1 3 3m7-3a3 3 0 0 0-3 3"/>'],
+  ['Good', '覚えた', '自力で思い出して正解できた', '<path d="m5 12 4 4L19 6"/>'],
+  ['Easy', '簡単', 'すぐに迷わず思い出せた', '<path d="m13 2-9 12h7l-1 8 9-12h-7l1-8Z"/>'],
+]
+const icon = path => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`
+const faceFocus = '[data-fc="face"]'
+const relative = new Intl.RelativeTimeFormat('ja', { numeric: 'always' })
+const dueIn = (due, now) => {
+  const minutes = Math.max(1, Math.ceil((+due - +now) / 60_000))
+  if (minutes < 60) return relative.format(minutes, 'minute')
+  if (minutes < 1440) return relative.format(Math.ceil(minutes / 60), 'hour')
+  return relative.format(Math.ceil(minutes / 1440), 'day')
 }
 
-function view(state, message) {
+function ratingView(card, profile) {
+  const now = new Date()
+  const previous = profile.cards[cardKey(card.id, 'recognition')] ?? createEmptyCard(now)
+  const forecast = schedule.repeat(previous, now)
+  return `<section class="fc-rating" aria-labelledby="fc-rating-title">
+    <h2 id="fc-rating-title">どのくらい覚えていますか？</h2>
+    <div class="fc-rating-grid">${ratingOptions.map(([rating, ja, description, drawing], index) => {
+      const due = forecast[Rating[rating]].card.due
+      return `<button type="button" class="fc-rate fc-rate-${rating.toLowerCase()}" data-fc="${rating}"
+        aria-keyshortcuts="${index + 1}" aria-description="${e(description)}" title="${e(description)}">
+        <span class="fc-rate-top">${icon(drawing)}<span lang="en">${rating}</span><kbd aria-hidden="true">${index + 1}</kbd></span>
+        <strong lang="ja">${ja}</strong>
+        <span class="fc-rate-due"><span>次回</span> <time datetime="${due.toISOString()}" title="${formatTime(due)}" lang="ja">${dueIn(due, now)}</time></span>
+      </button>`
+    }).join('')}</div>
+  </section>`
+}
+
+function cardView(card, profile, mode, typing) {
+  const session = profile.session
+  const [front, back] = modes[mode]
+  const flipped = session.revealed
+  const face = flipped ? back : front
+  const match = session.answer && [card[back], back === 'japanese' ? card.hiragana : ''].filter(Boolean)
+    .some(word => normalize(word) === normalize(session.answer))
+  const answerFields = [
+    ['日本語','japanese','ja'], ['読み方','hiragana','ja'], ['英語','english','en'], ['ベトナム語','vietnamese','vi'],
+    ['漢越音','hanViet','vi'], ['連語','collocation','ja'],
+  ].filter(([, key]) => key !== face && card[key] && card[key] !== '—')
+  return `<article class="fc-card">
+    <button type="button" class="fc-face ${flipped ? 'fc-face-back' : ''}" data-fc="face"
+      aria-label="${flipped ? '表に戻す' : '答えを見る'}" aria-describedby="fc-card-content">
+      <span class="fc-face-label">${flipped ? '裏面 · 答え' : '表面 · 問題'}</span>
+      <span id="fc-card-content" class="fc-face-body">
+        <strong class="fc-term" lang="${languages[face]}">${e(card[face])}</strong>
+        ${flipped ? `<span class="fc-back-fields">${answerFields.map(([label,key,lang]) =>
+          `<span><small>${label}</small><span lang="${lang}">${e(card[key])}</span></span>`).join('')}</span>`
+          : session.hint ? `<span class="fc-hint">ヒント · <span lang="${languages[back]}">${e([...card[back]][0])}…</span></span>` : ''}
+      </span>
+      <span class="fc-face-action">${icon('<path d="M3 8h16m-4-4 4 4-4 4m6 4H5m4-4-4 4 4 4"/>')}
+        ${flipped ? '表に戻す' : 'タップして答えを見る'}</span>
+    </button>
+    ${flipped ? ratingView(card, profile) : ''}
+    <div class="fc-learning-controls" aria-label="学習操作">
+      ${button('hint','ヒント', `secondary${session.hint ? ' fc-selected' : ''}`, `aria-pressed="${session.hint}"${flipped ? ' disabled' : ''}`)}
+      ${button('face',flipped ? '表に戻す' : 'カードをめくる')}
+      ${button('undo','取り消す', 'secondary', profile.undo ? '' : 'disabled')}
+      ${button('shuffle','シャッフル', 'secondary', session.ids.length - session.index < 3 ? 'disabled' : '')}
+      ${flipped ? '' : button('typing', typing ? '入力を閉じる' : '答えを入力', 'secondary', `aria-expanded="${typing}" aria-controls="fc-answer-input"`)}
+    </div>
+    ${flipped && session.answer ? `<p class="fc-answer-note" lang="ja">${match ? '解答例と一致' : '解答例と比べてみましょう'} · <span lang="${languages[back]}">${e(session.answer)}</span></p>` : ''}
+    ${!flipped ? `<div id="fc-answer-input" ${typing ? '' : 'hidden'}><form data-fc-form="flip" class="fc-input">
+      <label>答え <input type="text" maxlength="500" name="answer" value="${e(session.answer)}" lang="${languages[back]}" autocomplete="off"></label>
+      <button class="button secondary" type="submit">答えを見る</button>
+    </form></div>` : ''}
+  </article>`
+}
+
+function settingsView(deck, settings, active) {
+  return `<section id="fc-settings" class="panel content-panel fc-settings">
+    <form data-fc-form="start"><h2>セッション設定</h2><div class="fc-picker">
+      <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
+      <label>枚数 <select name="size">${sizes.map(size => option(size,size === 'all' ? 'すべて' : size,settings.size)).join('')}</select></label></div>
+      <div class="actions"><label><input type="checkbox" name="shuffle" ${settings.shuffle ? 'checked' : ''}> シャッフル</label>
+      <label><input type="checkbox" name="hard" ${settings.hard ? 'checked' : ''}> 苦手カードのみ</label>
+      <button type="submit" class="button primary">${active ? '新しいセッション' : '学習を始める'}</button></div>
+    </form>
+    <details><summary>インポート・エクスポート</summary>
+      <div class="actions">${button('export-deck','デッキを書き出す')}${button('export-study','デッキと進捗を書き出す')}</div>
+      <form data-fc-form="import"><label>JSON <input type="file" name="json" accept="application/json,.json" required></label>
+      <label><input type="checkbox" name="restore"> 同じデッキの進捗をバックアップで上書きする</label>
+      <button class="button secondary" type="submit">読み込む</button></form>
+    </details></section>`
+}
+
+function view(state, message, { settingsOpen, typing }) {
   const deck = deckFor(state)
   const mode = modeFor(state)
   const profile = direction(state, deck.id, mode)
@@ -48,31 +116,30 @@ function view(state, message) {
   const settings = session?.settings ?? sessionSettings
   const card = deck.cards.find(card => card.id === session?.ids[session.index])
   const nextDue = Object.values(profile.cards).map(card => +new Date(card.due)).filter(time => time > Date.now()).sort((a,b) => a-b)[0]
-  return `<div class="section-heading"><div><h1>フラッシュカード</h1><p>${e(deck.title)}</p></div></div>
-    <div class="fc-picker"><label>デッキ <select data-fc-choice="deck">${[builtin, ...Object.values(state.decks)].map(item => option(item.id,item.title,deck.id)).join('')}</select></label>
-    <label>学習方向 <select data-fc-choice="mode">${Object.entries(modeLabels).map(([id,label]) => option(id,label,mode)).join('')}</select></label></div>
-    <section class="panel content-panel fc-stats" aria-label="進捗">
-      <dl>${[['新規',summary.new],['学習中',summary.learning],['復習',summary.review],['定着',summary.completed],['期限到来',summary.due]]
-        .map(([label,n]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`).join('')}</dl>
-      <p>デッキの定着 ${summary.completed} / ${deck.cards.length} 枚</p>
-      ${summary.completed === deck.cards.length ? '<p>デッキの全カードが定着しました。</p>' : ''}
-      ${session ? `<p>今回 ${session.index} / ${session.ids.length} 枚${!card && session.ids.length ? ' · セッション完了' : ''}</p>` : ''}
-      ${session && !card && !session.ids.length ? '<p>条件に合う学習可能なカードがありません。</p>' : ''}
-      ${nextDue ? `<p>次の復習 ${formatTime(nextDue)}</p>` : ''}
+  const total = session?.ids.length ?? 0
+  const answered = session?.index ?? 0
+  return `<header class="fc-header">
+    <div class="fc-title"><h1>フラッシュカード</h1>
+      <select data-fc-choice="deck" aria-label="デッキ">${[builtin, ...Object.values(state.decks)].map(item => option(item.id,item.title,deck.id)).join('')}</select></div>
+    <div class="fc-header-actions"><span class="fc-topic" title="テーマ">${e(settings.group || '全テーマ')}</span>
+      <select data-fc-choice="mode" aria-label="学習方向">${Object.entries(modeLabels).map(([id,label]) => option(id,label,mode)).join('')}</select>
+      ${button('settings','設定', 'secondary', `aria-expanded="${settingsOpen}" aria-controls="fc-settings"`)}
+    </div></header>
+    <div ${settingsOpen ? '' : 'hidden'}>${settingsView(deck, settings, Boolean(card))}</div>
+    <dl class="fc-stats" aria-label="定着状況">${[['新規',summary.new],['学習中',summary.learning],['復習',summary.review],
+      ['定着',`${summary.completed}/${deck.cards.length}`],['期限到来',summary.due]]
+      .map(([label,n]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`).join('')}</dl>
+    <section class="fc-progress" aria-label="セッション進捗">
+      <p>今回 ${answered} / ${total} 枚${!card && total ? ' · セッション完了' : ''}</p>
+      <progress value="${answered}" max="${total || 1}" aria-label="セッション進捗"></progress>
     </section>
-    ${card ? cardView(card, profile, mode) : ''}
-    <div class="actions">${card ? button('shuffle','残りをシャッフル') : ''}${profile.undo ? button('undo','直前の評価を取り消す') : ''}</div>
-    <form data-fc-form="start" class="panel content-panel fc-controls"><h2>セッション設定</h2><div class="fc-picker">
-    <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
-    <label>枚数 <select name="size">${sizes.map(size => option(size,size === 'all' ? 'すべて' : size,settings.size)).join('')}</select></label></div>
-    <div class="actions"><label><input type="checkbox" name="shuffle" ${settings.shuffle ? 'checked' : ''}> シャッフル</label>
-    <label><input type="checkbox" name="hard" ${settings.hard ? 'checked' : ''}> 苦手カードのみ</label>
-    <button type="submit" class="button primary">${card ? '新しいセッション' : '学習を始める'}</button></div></form>
-    <details><summary>インポート・エクスポート</summary>
-    <div class="actions">${button('export-deck','デッキを書き出す')}${button('export-study','デッキと進捗を書き出す')}</div>
-    <form data-fc-form="import"><label>JSON <input type="file" name="json" accept="application/json,.json" required></label>
-    <label><input type="checkbox" name="restore"> 同じデッキの進捗をバックアップで上書きする</label>
-    <button class="button secondary" type="submit">読み込む</button></form></details>
+    ${card ? cardView(card, profile, mode, typing) : `<div class="panel fc-ready">
+      <p>${total ? 'セッションが完了しました。' : session ? '条件に合う学習可能なカードがありません。' : '学習するカードをめくりましょう。'}</p>
+      ${summary.completed === deck.cards.length ? '<p>デッキの全カードが定着しました。</p>' : ''}
+      ${nextDue ? `<p>次の復習 ${formatTime(nextDue)}</p>` : ''}
+      ${button('start','学習を始める','primary')}
+      ${profile.undo ? button('undo','取り消す') : ''}
+    </div>`}
     <p role="status" data-fc-status tabindex="-1">${e(message)}</p>`
 }
 
@@ -84,18 +151,27 @@ function download(value, filename) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
+let shortcuts
+
 export function mountFlashcard(host) {
   if (!host) return
+  shortcuts?.abort()
+  shortcuts = new AbortController()
   let state
   let queue = Promise.resolve()
-  let draft = Promise.resolve()
+  let ratingPending = false
+  const ui = { settingsOpen: false, typing: false }
+
   const show = (message = '', focus) => {
     if (!host.isConnected) return
-    host.innerHTML = view(state, message)
-    if (focus) host.querySelector(focus)?.focus({ preventScroll: true })
+    host.innerHTML = view(state, message, ui)
+    if (focus) (host.querySelector(focus) ?? host.querySelector('[data-fc="start"]'))?.focus({ preventScroll: true })
   }
   const failure = error => {
-    if (host.isConnected) host.querySelector('[data-fc-status]').textContent = error.message || '保存できませんでした。'
+    if (host.isConnected) {
+      const status = host.querySelector('[data-fc-status]')
+      if (status) status.textContent = error.message || '保存できませんでした。'
+    }
   }
   const change = (edit, message = '', focus, shouldPaint = true) => {
     queue = queue.then(async () => {
@@ -116,11 +192,41 @@ export function mountFlashcard(host) {
       || token.index !== profile.session?.index) throw new Error('最新のセッションを読み込み直してください。')
     edit(profile)
   }
+  const start = (token, settings) => {
+    void change(current => profileChange(current, token, profile => {
+      startSession(profile, token.deck, settings)
+      ui.settingsOpen = false
+    }), '', faceFocus)
+  }
+  const rate = rating => {
+    if (ratingPending) return
+    const token = target()
+    if (!direction(state, token.deck.id, token.mode).session?.revealed) return
+    ratingPending = true
+    const buttons = [...host.querySelectorAll('.fc-rate')]
+    for (const control of buttons) control.disabled = true
+    void change(current => profileChange(current, token, profile => {
+      if (!gradeFlashcard(profile, token, rating)) throw new Error('この評価は適用できません。')
+    }), '', faceFocus).finally(() => {
+      ratingPending = false
+      for (const control of buttons) control.disabled = false
+    })
+  }
+  document.addEventListener('keydown', event => {
+    if (!host.isConnected || !state || event.defaultPrevented || event.repeat || event.isComposing
+      || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || event.target.closest?.('input, textarea, select, [contenteditable], [role="textbox"]')
+      || document.querySelector('dialog[open]') || !/^[1-4]$/.test(event.key)
+      || !host.querySelector('.fc-rating')) return
+    event.preventDefault()
+    rate(ratingOptions[Number(event.key) - 1][0])
+  }, { signal: shortcuts.signal })
+
   host.addEventListener('input', event => {
     if (!state || event.target.name !== 'answer') return
     const value = event.target.value
     const token = target()
-    draft = change(current => profileChange(current, token, profile => { profile.session.answer = value }), '', '', false)
+    void change(current => profileChange(current, token, profile => { profile.session.answer = value }), '', '', false)
   })
   host.addEventListener('change', event => {
     if (!state || !event.target.dataset.fcChoice) return
@@ -141,12 +247,11 @@ export function mountFlashcard(host) {
       const group = fields.get('group')
       const size = fields.get('size') === 'all' ? 'all' : Number(fields.get('size'))
       if ((group && !token.deck.groups.includes(group)) || !sizes.includes(size)) return
-      void change(current => profileChange(current, token, profile => startSession(profile, token.deck,
-        { group, size, shuffle: fields.has('shuffle'), hard: fields.has('hard') })), '', '[name="answer"]')
+      start(token, { group, size, shuffle: fields.has('shuffle'), hard: fields.has('hard') })
     } else if (kind === 'flip') {
-      void draft.then(() => change(current => profileChange(current, token, profile =>
-        Object.assign(profile.session, { answer: String(fields.get('answer') ?? '').slice(0,500), revealed: true })),
-      '', '[data-fc="Good"]'))
+      void change(current => profileChange(current, token, profile => {
+        Object.assign(profile.session, { answer: String(fields.get('answer') ?? '').slice(0,500), revealed: true })
+      }), '', faceFocus)
     } else if (kind === 'import') {
       const file = fields.get('json')
       if (!file?.size || file.size > 10_000_000) { failure(new Error('10 MB以下のJSONを選んでください。')); return }
@@ -158,8 +263,29 @@ export function mountFlashcard(host) {
     }
   })
   host.addEventListener('click', event => {
-    const action = event.target.closest('[data-fc]')?.dataset.fc
+    const control = event.target.closest('[data-fc]')
+    const action = control?.dataset.fc
     if (!state || !action) return
+    if (action === 'settings') {
+      ui.settingsOpen = !ui.settingsOpen
+      control.setAttribute('aria-expanded', String(ui.settingsOpen))
+      host.querySelector('#fc-settings').parentElement.hidden = !ui.settingsOpen
+      return
+    }
+    if (action === 'typing') {
+      void queue.then(() => {
+        const toggle = host.querySelector('[data-fc="typing"]')
+        if (!toggle || !host.isConnected) return
+        ui.typing = !ui.typing
+        toggle.setAttribute('aria-expanded', String(ui.typing))
+        toggle.textContent = ui.typing ? '入力を閉じる' : '答えを入力'
+        const panel = host.querySelector('#fc-answer-input')
+        panel.hidden = !ui.typing
+        if (ui.typing) panel.querySelector('input').focus()
+      })
+      return
+    }
+    if (control.classList.contains('fc-rate')) { rate(action); return }
     const token = target()
     const { deck, mode } = token
     if (action === 'export-deck' || action === 'export-study') {
@@ -168,14 +294,26 @@ export function mountFlashcard(host) {
         deck.id + (full ? '-progress' : '') + '.json')
       return
     }
-    void change(current => profileChange(current, token, profile => {
+    const session = direction(state, deck.id, mode).session
+    if (action === 'start') { start(token, session?.settings ?? sessionSettings); return }
+    const updating = change(current => profileChange(current, token, profile => {
       if (action === 'undo') undoGrade(profile)
+      else if (action === 'face') profile.session.revealed = !profile.session.revealed
       else if (action === 'hint') profile.session.hint = !profile.session.hint
       else if (action === 'shuffle') {
         const { index, ids } = profile.session
         profile.session.ids = [...ids.slice(0,index+1), ...shuffleIds(ids.slice(index+1))]
-      } else if (!gradeFlashcard(profile, token, action)) throw new Error('この評価は適用できません。')
-    }), '', action === 'hint' ? '[data-fc="hint"]' : action === 'undo' ? '[data-fc="Good"]' : '[name="answer"]')
+      }
+    }), '', action === 'hint' ? '[data-fc="hint"]' : faceFocus, action !== 'shuffle')
+    if (action === 'shuffle') void updating.then(() => {
+      const status = host.querySelector('[data-fc-status]')
+      if (host.isConnected && status && !status.textContent) status.textContent = '残りのカードをシャッフルしました。'
+    })
   })
-  void flashcardState().then(loaded => { state = loaded; show() }, failure)
+  void flashcardState().then(loaded => {
+    state = loaded
+    const { deck, mode } = target()
+    ui.typing = Boolean(direction(state, deck.id, mode).session?.answer)
+    show()
+  }, failure)
 }
