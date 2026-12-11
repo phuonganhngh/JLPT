@@ -283,3 +283,33 @@ export const horrorGrammar = new Map([
     }
   ]
 ])
+
+const vocabularyMetadata = {
+  '突然': ['suddenly','副詞',['急に','いきなり','不意に']],
+  '音': ['sound','名詞',['声','物音','音楽']],
+  '先輩': ['senior','名詞',['後輩','年上','目上']],
+  '後輩': ['junior','名詞',['先輩','年下','同級生']],
+  '相手': ['other party','名詞',['友人','知り合い','仲間']],
+  '友人': ['friend','名詞',['知り合い','仲間','親友']],
+  '生年月日': ['date of birth','名詞',['誕生日','年齢','出身']],
+}
+export function n3VocabularyStudy(item) {
+  if (!item?.id?.startsWith('v-n3-') || item.kind !== 'vocabulary') return
+  const note = horrorVocabulary.get(item.jp)
+  const metadata = vocabularyMetadata[item.jp]
+  if (!note || !metadata || item.kana !== note.kana) return
+  const [en, pos, related] = metadata
+  return { ...note, en, pos, related, memory: { reading: [note.kana], method: 'collocation', cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
+}
+const grammarForms = new Map([
+  ['～たまま','Ｖたまま'], ['～出す','V ます＋出す'], ['～始める','V ます＋はじめる'],
+  ['～て初めて','V てはじめて'], ['～だらけ','N+だらけ'],
+])
+const normalize = value => value.normalize('NFKC').replace(/[~〜\s]/gu,'')
+export function n3GrammarStudy(item) {
+  if (!item?.id?.startsWith('g-n3-') || item.kind !== 'grammar') return
+  const matches = [...horrorGrammar].filter(([label]) => normalize(grammarForms.get(label) ?? label) === normalize(item.jp))
+  if (matches.length !== 1) return
+  const [label, note] = matches[0]
+  return { ...note, aliases: [label], note: note.connection }
+}
