@@ -50,6 +50,23 @@ function ratingView(card, profile) {
   </section>`
 }
 
+// The approved mnemonic is shared by the two standalone cards in the built-in deck.
+const strategyMnemonicIds = new Set(['japanese-marketing-interview-v2-01-06', 'japanese-marketing-interview-v2-01-07'])
+const strategyMnemonicSteps = [
+  ['目標', 'Mục tiêu', 'goal'],
+  ['立案', 'Lập kế hoạch', 'planning'],
+  ['施策', 'Biện pháp', 'measure'],
+  ['実行', 'Thực thi', 'execution'],
+]
+
+function strategyMnemonic(card) {
+  if (!strategyMnemonicIds.has(card.id)) return ''
+  return `<span class="fc-mnemonic" lang="ja"><span class="fc-mnemonic-title">覚え方</span>
+    <span class="fc-mnemonic-flow">${strategyMnemonicSteps.map(([jp, vi, kind], index) =>
+      `${index ? '<span class="fc-mnemonic-arrow" aria-hidden="true">→</span>' : ''}<span class="fc-mnemonic-step fc-mnemonic-${kind}${jp === card.japanese ? ' fc-mnemonic-current' : ''}"><strong>${jp}</strong><span lang="vi">${vi}</span></span>`
+    ).join('')}</span></span>`
+}
+
 function cardView(card, profile, mode, typing) {
   const session = profile.session
   const [front, back] = modes[mode]
@@ -68,7 +85,7 @@ function cardView(card, profile, mode, typing) {
       <span id="fc-card-content" class="fc-face-body">
         <strong class="fc-term" lang="${languages[face]}">${e(card[face])}</strong>
         ${flipped ? `<span class="fc-back-fields">${answerFields.map(([label,key,lang]) =>
-          `<span><small>${label}</small><span lang="${lang}">${e(card[key])}</span></span>`).join('')}</span>`
+          `<span><small>${label}</small><span lang="${lang}">${e(card[key])}</span></span>`).join('')}</span>${strategyMnemonic(card)}`
           : session.hint ? `<span class="fc-hint">ヒント · <span lang="${languages[back]}">${e([...card[back]][0])}…</span></span>` : ''}
       </span>
       <span class="fc-face-action">${icon('<path d="M3 8h16m-4-4 4 4-4 4m6 4H5m4-4-4 4 4 4"/>')}

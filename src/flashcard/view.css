@@ -92,3 +92,15 @@
   .fc-rate-top { font-size: .69rem; }
   .fc-learning-controls { gap: .25rem; }
 }
+
+/* Shared compact planning/measure mnemonic, visible only on the answer side. */
+.fc-mnemonic { display: grid; gap: .28rem; width: 100%; max-width: 25rem; min-width: 0; margin: .15rem auto 0; text-align: center; }
+.fc-mnemonic-title { color: var(--muted); font-size: .67rem; font-weight: 650; }
+.fc-mnemonic-flow { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: clamp(2px,.7vw,5px); align-items: center; }
+.fc-mnemonic-step { display: grid; align-content: center; justify-items: center; min-width: 0; min-height: 3.35rem; padding: .22rem .12rem; gap: .12rem; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 7px; }
+.fc-mnemonic-step strong { font-size: .82rem; line-height: 1.25; white-space: nowrap; }
+.fc-mnemonic-step > span { font-size: .65rem; line-height: 1.24; overflow-wrap: anywhere; }
+.fc-mnemonic-planning { background: #e7edf8; border-color: #d0dbea; color: #334f78; }
+.fc-mnemonic-measure { background: #e7edde; border-color: #d1ddc4; color: #365441; }
+.fc-mnemonic-current { border-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
+.fc-mnemonic-arrow { font-size: .72rem; color: var(--muted); }
