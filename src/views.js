@@ -48,7 +48,7 @@ const nav = [
 ]
 const more = [['reading', ui.reading], ['settings', ui.settings], ['flashcard', 'フラッシュカード']]
 const routeLabel = {
-  kanji: 'Nét Kanji', adventure: '未知の世界へ',
+  kanji: 'Nét Kanji', 'my-dictionary': 'マイ辞書', 'dictionary-detail': '語彙詳細', adventure: '未知の世界へ',
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
   'listening-analysis': ui.listeningAnalysis, 'reading-analysis': ui.readingAnalysis,
 }
@@ -287,19 +287,20 @@ export function detail(ctx, item) {
 
 export function review(ctx) {
   const list = courseDueQueue(ctx)
+  const dictionary = ctx.level === 'N2' ? '' : link('my-dictionary/' + ctx.level.toLowerCase(), 'マイ辞書')
   const fromAdventure = ctx.level === 'N3' && /^#review\/n3(?:\/|$)/.test(ctx.hash)
   const fromSummary = fromAdventure && ctx.hash.match(/^#review\/n3\/summary\/([a-z0-9-]+)$/)
   const back = fromAdventure
     ? link(fromSummary ? 'adventure/summary/' + fromSummary[1] : 'adventure', fromSummary ? '学習結果に戻る' : '冒険に戻る')
     : link('today', `${icon('back')} ${ui.today}`)
-  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.', back) + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link(fromAdventure ? 'library' : 'learn', fromAdventure ? ui.library : ui.backToStudy, 'primary'))
+  if (!list.length) return heading(ui.review, 'Thẻ nhận biết và sản sinh có lịch riêng.', back + dictionary) + blank(ui.noReviewDue, 'Bạn có thể tiếp tục bài học hoặc thêm mục từ thư viện.', link(fromAdventure ? 'library' : 'learn', fromAdventure ? ui.library : ui.backToStudy, 'primary'))
   const [key, card] = list[0]
   const storedItem = ctx.byId.get(card.itemId)
   const item = storedItem.suruRedirect ? ctx.byId.get(storedItem.replacedBy) : storedItem
   const revealed = ctx.ui.revealed === key
   const isRecognition = card.dimension === 'recognition'
   const next = schedule.repeat(card, new Date())
-  return heading(ui.review, `${ui.dueCards} ${fmt(list.length)}枚 · ${ctx.level}`, back, 'ja') +
+  return heading(ui.review, `${ui.dueCards} ${fmt(list.length)}枚 · ${ctx.level}`, back + dictionary, 'ja') +
     `<section class="panel content-panel review-card">
     <div class="tags">${pill(dimensionsJa[card.dimension], 'green')}${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar)}</div>
     <h2 lang="${isRecognition ? 'ja' : 'vi'}">${escape(isRecognition ? item.jp : item.vi)}</h2><p lang="vi">${isRecognition ? 'Nhớ cách đọc và nghĩa.' : 'Tự nhớ lại từ hoặc mẫu tiếng Nhật.'}</p>
@@ -482,6 +483,7 @@ export function settings(ctx) {
     <div class="actions">${action('backup', ui.downloadBackup, 'secondary', 'data-value="progress"')}
     ${fileInput('backup-file', 'application/json,.json', ui.backupFile)}</div></section>` : ''
   return heading(ui.settings) + course + backup
+    + `<p><a href="${import.meta.env?.BASE_URL ?? '/'}dictionary/credits.html">Credits / Licenses</a></p>`
 }
 
 export function courseUpdateNotice() {

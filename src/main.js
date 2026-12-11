@@ -15,7 +15,7 @@ import './kitsune.css'
 import './journey.css'
 import './pet.css'
 import './analysis.css'
-import { load, readSyncState, update, writeSyncState } from './storage.js'
+import { dictionaryDeck, load, readSyncState, update, writeSyncState } from './storage.js'
 import { emptyState, validatePack, validateBackup, cardKey, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
 import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
@@ -33,6 +33,12 @@ import * as views from './views.js'
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
 
+import { attachDictionary, dictionaryDeckView, dictionaryRoute } from './dictionary-ui.js'
+import { createDictionarySupplement, createJMdict, dictionaryKey } from './shared-dictionary.js'
+import { saveDictionaryCard, gradeDictionaryCard, dueDictionaryCards } from './dictionary-deck.js'
+import { n3Materials } from './n3-materials.js'
+import './dictionary.css'
+
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
 const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
@@ -43,6 +49,8 @@ const routes = {
   kanji: netKanjiView,
   today: ctx => ctx.level === 'N3' ? adventureView(ctx) : views.today(ctx), adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review,
+  'my-dictionary': ctx => dictionaryDeckView(ctx, dictionarySessions.get(ctx.level)),
+  'dictionary-detail': dictionaryDetailView,
   reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
@@ -55,6 +63,73 @@ let busy = false
 let petRoute
 let unmountAdventure
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
+
+const dictionarySessions = new Map()
+let dictionarySource
+let dictionaryCatalogs
+const dictionaryUnlocked = target => Boolean(data && Object.values(data.packs).some(pack => pack.level === target))
+const popup = attachDictionary(root, {
+  context: () => {
+    if (!data) return undefined
+    if (dictionarySource !== data.packs) {
+      dictionarySource = data.packs
+      dictionaryCatalogs = Object.fromEntries(['N1','N3'].map(target => [target, catalogs(data,target)]))
+    }
+    return { route: route(), level, catalogs: dictionaryCatalogs, unlocked: dictionaryUnlocked }
+  },
+  dictionary: createJMdict(import.meta.env.BASE_URL + 'dictionary/'),
+  supplement: createDictionarySupplement(import.meta.env.BASE_URL + 'dictionary/'),
+  save: async (target, entry) => {
+    if (!dictionaryUnlocked(target)) return false
+    let created
+    const deck = await dictionaryDeck(target, current => { created = saveDictionaryCard(current, entry).created })
+    const session = dictionarySessions.get(target)
+    if (session) session.deck = deck
+    return created
+  },
+})
+
+function dictionaryDetailItem(ctx, requested) {
+  if (!requested || !dictionaryUnlocked(requested.level)) return undefined
+  const term = dictionaryKey(requested.jp)
+  const kana = dictionaryKey(requested.kana)
+  const matches = ctx.items.filter(item => item.kind === 'vocabulary' && dictionaryKey(item.jp) === term
+    && (!kana || dictionaryKey(item.kana) === kana))
+  if (requested.id) return matches.find(item => item.id === requested.id)
+  return matches.length === 1 ? matches[0] : undefined
+}
+
+function dictionaryDetailView(ctx) {
+  const requested = dictionaryRoute(ctx.hash)
+  if (!requested) return '<p>辞書のリンクを確認してください。</p>'
+  if (!dictionaryUnlocked(requested.level)) {
+    if (requested.level === 'N3') return n3Materials(false)
+    if (lockedCourse) return views.unlock(ctx)
+    return '<p>先にN1教材を開いてください。</p><a href="#settings">設定</a>'
+  }
+  const item = dictionaryDetailItem(ctx,requested)
+  return item
+    ? `<h1>${uiLabels.library}</h1><button type="button" data-action="item" data-id="${item.id}" class="button primary">語彙を開く</button>`
+    : '<p>一致する項目を一つに特定できませんでした。</p><a href="#library">ライブラリ</a>'
+}
+
+function mountDictionaryRoute(ctx) {
+  if (ctx.route === 'dictionary-detail' && !ui.dictionaryDetailOpened) {
+    const item = dictionaryDetailItem(ctx,dictionaryRoute(ctx.hash))
+    if (item) {
+      ui.dictionaryDetailOpened = true
+      itemDialog(ctx,item.id)
+    }
+  }
+  if (ctx.route !== 'my-dictionary' || !dictionaryUnlocked(ctx.level)) return
+  const target = ctx.level
+  if (dictionarySessions.has(target)) return
+  const session = {}
+  dictionarySessions.set(target,session)
+  void dictionaryDeck(target).then(deck => { session.deck = deck }, () => { session.error = true })
+    .then(() => { if (route() === 'my-dictionary' && level === target) render() })
+}
+
 
 function route() {
   const name = location.hash.slice(1).split('/', 1)[0]
@@ -78,7 +153,7 @@ function context() {
   const lesson = lessons.find(entry => entry.id === data.activeLesson)
     ?? lessons.find(entry => data.units[entry.id] !== entry.stages.length) ?? lessons[0]
   const analysisId = location.hash.slice(1).split('/', 2)[1]
-  return { data, level, ui, items, byId, legacyIds, lessons, lesson, analysisId, ids: new Set(byId.keys()), route: route(), hash: location.hash, needsUnlock, needsCourseUpdate }
+  return { data, level, ui, items, byId, legacyIds, lessons, lesson, analysisId, dictionaryUnlocked, ids: new Set(byId.keys()), route: route(), hash: location.hash, needsUnlock, needsCourseUpdate }
 }
 
 const sync = lockedCourse ? createSyncPanel(root, {
@@ -93,6 +168,12 @@ const sync = lockedCourse ? createSyncPanel(root, {
 }) : null
 
 function render(petEvent) {
+  popup.clear()
+  const requested = route() === 'dictionary-detail' ? dictionaryRoute(location.hash) : undefined
+  const deckLevel = location.hash.match(/^#my-dictionary\/(n[13])$/)?.[1]
+  if (requested) level = requested.level
+  else if (route() === 'my-dictionary') level = deckLevel?.toUpperCase() ?? (level === 'N3' ? 'N3' : 'N1')
+  else if (location.hash === '#library/n3') level = 'N3'
   if (dokkaiLocation(location.hash)) level = 'N2'
   if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
   const ctx = context()
@@ -102,6 +183,7 @@ function render(petEvent) {
   if (flashcardHost) void import('./flashcard/view.js').then(({ mountFlashcard }) => {
     if (flashcardHost.isConnected) mountFlashcard(flashcardHost)
   }, () => { flashcardHost.textContent = 'フラッシュカードを読み込めませんでした。' })
+  mountDictionaryRoute(ctx)
   unmountAdventure = mountAdventure(root, ctx, {
     save: (kind, id, record) => save(next => { next.adventure = storeAdventureRecord(next.adventure, kind, id, record) }),
     redraw: () => render(),
@@ -284,8 +366,49 @@ async function dispatch(button) {
       }
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
       level = value
+      if (['my-dictionary','dictionary-detail'].includes(ctx.route)) {
+        location.hash = value === 'N2' ? '#today' : '#my-dictionary/' + value.toLowerCase()
+        return
+      }
+      if (ctx.hash === '#library/n3') history.replaceState(history.state,'','#library')
       ui = {}
       break
+    case 'dictionary-speak':
+      if ('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
+        const speech = new SpeechSynthesisUtterance(value)
+        speech.lang = 'ja-JP'
+        window.speechSynthesis.cancel()
+        window.speechSynthesis.speak(speech)
+      }
+      return
+    case 'dictionary-shuffle': {
+      const session = dictionarySessions.get(level)
+      if (!session?.deck || !dictionaryUnlocked(level)) return
+      session.order = dueDictionaryCards(session.deck).map(([key]) => key)
+      for (let last = session.order.length - 1; last > 0; last--) {
+        const index = Math.floor(Math.random() * (last + 1))
+        ;[session.order[last], session.order[index]] = [session.order[index], session.order[last]]
+      }
+      session.revealed = undefined
+      break
+    }
+    case 'dictionary-reveal': {
+      const session = dictionarySessions.get(level)
+      if (!session?.deck?.cards[id] || !dictionaryUnlocked(level)) return
+      session.revealed = id
+      break
+    }
+    case 'dictionary-grade': {
+      const session = dictionarySessions.get(level)
+      if (!session?.deck || session.revealed !== id || !dictionaryUnlocked(level)) return
+      let accepted = false
+      session.deck = await dictionaryDeck(level, deck => {
+        accepted = gradeDictionaryCard(deck,id,value,Number(reps))
+      })
+      session.revealed = undefined
+      if (accepted) session.answered = (session.answered ?? 0) + 1
+      break
+    }
     case 'item':
       itemDialog(ctx, id)
       return
@@ -495,7 +618,8 @@ root.addEventListener('submit', event => {
       return
     } else if (type === 'unlock' && lockedCourse) {
       await openHostedCourse(values.get('access'))
-      location.hash = '#today'
+      if (route() === 'dictionary-detail') render()
+      else location.hash = '#today'
       return
     } else if (type === 'n3-grammar-production' && level === 'N3') {
       const item = context().byId.get(form.dataset.id)
