@@ -26,6 +26,13 @@ const pending = new Map()
 const storageKey = (kind, id) => kind + '/' + id
 const recordOf = (ctx, kind, id) => mergeAdventureRecords(ctx.data.adventure?.[kind]?.[id], pending.get(storageKey(kind, id)))
 const complete = (ctx, item) => Boolean(recordOf(ctx, 'episodes', item.id)?.completed)
+export function adventureTotals(ctx) {
+  return {
+    episodes: episodes.filter(ep => complete(ctx, ep)).length + ' / ' + episodes.length,
+    activities: activities.filter(item => recordOf(ctx, 'activities', item.id)?.completed).length + ' / ' + activities.length,
+  }
+}
+
 const seriesCount = (ctx, group) => group.episodes.filter(ep => complete(ctx, ep)).length + '/' + group.episodes.length
 
 function breadcrumbs(entries) {
@@ -44,7 +51,7 @@ function activityLinks(ids) {
 }
 
 function home(ctx) {
-  const progress = episodes.filter(ep => complete(ctx, ep)).length
+  const progress = adventureTotals(ctx)
   const last = episodes.map(ep => [ep, recordOf(ctx, 'episodes', ep.id)])
     .filter(([, record]) => record && !record.completed).sort((a, b) => b[1].updatedAt.localeCompare(a[1].updatedAt))[0]?.[0]
   const suggested = last ?? episodes.find(ep => !complete(ctx, ep)) ?? episodes[0]
@@ -55,7 +62,7 @@ function home(ctx) {
     <div class="actions">${link(path('episode', suggested.id), last ? '冒険を続ける' : '冒険を始める', 'primary')}
     <button type="button" data-action="companion" class="button secondary">きつねの家</button></div></div>
     <div class="n3-stats"><div><small>${last ? '途中のエピソード' : 'おすすめ'}</small><strong>${e(suggested.title)}</strong></div>
-    <div><small>冒険の進捗</small><strong>${progress} / ${episodes.length} 話</strong></div>
+    <div><small>冒険の進捗</small><strong>${progress.episodes} 話</strong></div>
     ${installed ? `<div><small>今日の復習</small><strong>${courseDueQueue(ctx).length} 枚</strong>${link('#review/n3', '復習する')}</div>` : `<div>${link('#library', '教材を開く')}</div>`}</div></header>
     <section><h2>学習ワールド</h2><div class="n3-world-grid">${worlds.map(world => `<a class="n3-card n3-world-${world.id}" href="${path('world', world.id)}">
     ${artwork(world.art, '(max-width: 570px) 95vw, (max-width: 940px) 45vw, 30vw')}<div><h3>${e(world.title)}</h3><p lang="vi">${e(world.purpose)}</p></div></a>`).join('')}</div></section>

@@ -15,6 +15,7 @@ import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
 import { n3GrammarContrast } from './n3-adventure-content.js'
+import { adventureTotals } from './n3-adventure-view.js'
 import { hostedN3Id } from './hosted-course.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
@@ -380,7 +381,11 @@ export function progress(ctx) {
     const started = subset.filter(item => ctx.data.cards[cardKey(item.id, 'recognition')]).length
     return `<div class="domain-row"><strong>${domainsJa[domain]}</strong><div class="progress-bar"><span style="width:${subset.length ? started / subset.length * 100 : 0}%"></span></div><span>${started} / ${subset.length}</span></div>`
   })
+  const adventure = ctx.level === 'N3' ? adventureTotals(ctx) : undefined
   return heading(ui.progress, `Hoạt động và lịch ôn ${ctx.level}.`) +
+    (adventure ? `<section class="panel content-panel"><h2>冒険の進捗</h2>
+      ${label('エピソード', adventure.episodes + ' 話')}${label('チャレンジ', adventure.activities + ' 件')}
+      ${link('adventure', '未知の世界へ')}</section>` : '') +
     `<div class="stats">${stat(ui.started, numbers.learned, `Trên ${fmt(ctx.items.length)} mục giáo trình`, 'learn', 'green')}
     ${stat(ui.reviewAttempts, reviews.length, `${reviews.filter(event => event.rating === 'Again').length} lượt chưa nhớ`, 'refresh', 'lilac')}
     ${stat(ui.practiceAttempts, practiceEvents.length, 'Grammar Drill và tự viết', 'practice', 'amber')}</div>
