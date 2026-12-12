@@ -96,3 +96,27 @@ test('direction isolation and JSON backup round trip preserve the active attempt
   payload.study['en-jp'].session.ids = ['unknown-card']
   assert.throws(() => importFlashcards(payload, restored, builtin), /データ/)
 })
+
+test('learning ahead only admits short-term learning cards when the regular queue is empty', () => {
+  const { profile } = setup('en-jp', { size: 'all' })
+  for (let i = 0; i < builtin.cards.length; i++) assert.ok(gradeFlashcard(profile, ready(profile), 'Good', now))
+  startSession(profile, builtin, { ...settings, size: 'all' }, now)
+  assert.ok(profile.session.ids.length > 0)
+  assert.ok(gradeFlashcard(profile, ready(profile), 'Good', now))
+})
+
+test('custom practice preserves schedule and history and allows undo', () => {
+  const { profile } = setup()
+  assert.ok(gradeFlashcard(profile, ready(profile), 'Easy', now))
+  const before = structuredClone(profile.cards)
+  const history = structuredClone(profile.events)
+  startSession(profile, builtin, { ...settings, size: 1, custom: true, reschedule: false }, now)
+  assert.equal(profile.session.ids.length, 1)
+  assert.ok(gradeFlashcard(profile, ready(profile), 'Again', now))
+  assert.deepEqual(profile.cards, before)
+  assert.deepEqual(profile.events, history)
+  assert.ok(undoGrade(profile))
+  startSession(profile, builtin, { ...settings, size: 1, custom: true, reschedule: true }, now)
+  assert.ok(gradeFlashcard(profile, ready(profile), 'Hard', now))
+  assert.equal(profile.events.length, history.length + 1)
+})
