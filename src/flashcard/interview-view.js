@@ -67,7 +67,7 @@ function keywordMap(unit) {
   return `<div class="iv-map"><div class="iv-root">${e(unit.title)}</div><div class="iv-connector" aria-hidden="true">↓</div>
     ${unit.id==='04A'?`<div class="iv-branch">${node(nodes[0])}${node(nodes[1])}</div><div class="iv-connector" aria-hidden="true">↓</div>${node(nodes[2])}<div class="iv-connector" aria-hidden="true">↓</div>${node(nodes[3])}`:nodes.map((n,i)=>(i?'<div class="iv-connector" aria-hidden="true">↓</div>':'')+node(n)).join('')}</div>
     <div class="iv-detail" data-iv-detail-panel hidden></div>
-    <details class="iv-original"><summary>原文を確認する</summary>${unit.rows.map(r=>full(r)).join('')}</details>`
+`
 }
 // Browser-native Japanese speech; voice quality depends on the installed device voices.
 let speechJob = 0
