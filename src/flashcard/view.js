@@ -1,5 +1,5 @@
 import './view.css'
-import { interviewId, interviewTitle, renderInterview, editInterview, showInterviewDetail } from './interview-view.js'
+import { interviewId, interviewTitle, renderInterview, editInterview, showInterviewDetail, handleInterviewAudio, stopInterviewSpeech } from './interview-view.js'
 import { createEmptyCard, Rating } from 'ts-fsrs'
 import { cardKey, schedule } from '../model.js'
 import { escape as e } from '../markup.js'
@@ -226,6 +226,7 @@ let shortcuts
 
 export function mountFlashcard(host) {
   if (!host) return
+  stopInterviewSpeech()
   shortcuts?.abort()
   shortcuts = new AbortController()
   let state
@@ -312,12 +313,14 @@ export function mountFlashcard(host) {
   host.addEventListener('change', event => {
     if (!state) return
     if (state.active === interviewId && event.target.matches('[data-iv-unit], [data-iv-lang]')) {
+      stopInterviewSpeech()
       const field = event.target.matches('[data-iv-unit]') ? 'unit' : 'lang'
       const value = field === 'unit' ? event.target.value : event.target.checked ? 'en' : 'off'
       void change(current => editInterview(current,field,value))
       return
     }
     if (!event.target.dataset.fcChoice) return
+    if (event.target.dataset.fcChoice === 'deck') stopInterviewSpeech()
     const { value, dataset } = event.target
     void change(current => {
       if (dataset.fcChoice === 'deck' && (value === builtin.id || value === interviewId || Object.hasOwn(current.decks,value))) current.active = value
@@ -352,10 +355,12 @@ export function mountFlashcard(host) {
   })
   host.addEventListener('click', event => {
     if (state?.active === interviewId) {
+      const audio = event.target.closest('[data-iv-audio]')
+      if (audio) { handleInterviewAudio(audio); return }
       const iv = event.target.closest('[data-iv-field], [data-iv-detail]')
       if (!iv) return
       if (iv.hasAttribute('data-iv-detail')) showInterviewDetail(host,state,Number(iv.dataset.ivDetail),iv)
-      else void change(current => editInterview(current,iv.dataset.ivField,iv.dataset.ivValue))
+      else { stopInterviewSpeech(); void change(current => editInterview(current,iv.dataset.ivField,iv.dataset.ivValue)) }
       return
     }
     const control = event.target.closest('[data-fc]')
