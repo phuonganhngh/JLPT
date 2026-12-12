@@ -79,11 +79,11 @@ export async function readSyncState() {
   const db = await open()
   try {
     const tx = db.transaction('workspace')
-    const [learning, game, meta, revision] = await Promise.all(
-      ['main', 'kitsune', 'sync-meta', 'sync-revision'].map(key => tx.store.get(key)),
+    const [learning, game, meta, revision, flashcards, dictionaryN1, dictionaryN3] = await Promise.all(
+      ['main', 'kitsune', 'sync-meta', 'sync-revision', 'flashcard-v1', 'dictionary-deck-v1:N1', 'dictionary-deck-v1:N3'].map(key => tx.store.get(key)),
     )
     await tx.done
-    return { data: { ...(learning ?? emptyState()), game: restoreGame(game) }, meta, revision: revision ?? 0 }
+    return { data: { ...(learning ?? emptyState()), game: restoreGame(game), ...(flashcards ? { flashcards } : {}), ...(dictionaryN1 || dictionaryN3 ? { dictionaries: { ...(dictionaryN1 ? { N1: dictionaryN1 } : {}), ...(dictionaryN3 ? { N3: dictionaryN3 } : {}) } } : {}) }, meta, revision: revision ?? 0 }
   } finally {
     db.close()
   }
@@ -99,7 +99,9 @@ export async function writeSyncState(revision, meta, progress) {
     }
     if (progress) {
       const current = (await tx.store.get('main')) ?? emptyState()
-      const { game, ...learning } = progress
+      const { game, flashcards, dictionaries, ...learning } = progress
+      if (flashcards) await tx.store.put(flashcards, 'flashcard-v1')
+      for (const level of ['N1','N3']) if (dictionaries?.[level]) await tx.store.put(dictionaries[level], 'dictionary-deck-v1:' + level)
       const adventure = combineAdventure(current.adventure, learning.adventure)
       await tx.store.put({ ...learning, ...(adventure ? { adventure } : {}), packs: current.packs }, 'main')
       await tx.store.put(restoreGame(game), 'kitsune')
@@ -122,15 +124,17 @@ export async function flashcardState(change) {
     if (change) {
       change(state)
       await tx.store.put(state, key)
+      await advanceRevision(tx.store)
     }
     await tx.done
+    if (change) globalThis.dispatchEvent?.(new Event('kitsune-progress-changed'))
     return state
   } finally {
     db.close()
   }
 }
 
-// Local-only deck keys live beside the workspace, outside course backup, sync and XP.
+// Dictionary deck keys live beside the workspace, outside course backup and XP.
 export async function dictionaryDeck(level, change) {
   if (!['N1','N3'].includes(level)) throw new Error('Invalid dictionary level')
   const db = await open()
@@ -141,8 +145,10 @@ export async function dictionaryDeck(level, change) {
     if (change) {
       change(deck)
       await tx.store.put(deck,key)
+      await advanceRevision(tx.store)
     }
     await tx.done
+    if (change) globalThis.dispatchEvent?.(new Event('kitsune-progress-changed'))
     return deck
   } finally {
     db.close()
