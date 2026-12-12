@@ -114,3 +114,30 @@
 .fc-acquisition-examples { display: grid; gap: .16rem; font-size: .7rem; line-height: 1.4; }
 .fc-acquisition-examples > span { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; }
 .fc-acquisition-examples [lang="en"] { color: var(--muted); }
+
+/* Compact custom-study controls, scoped to the flashcard screen. */
+.flashcard .fc-ready { display:grid; gap:12px; padding:16px; }
+.flashcard .fc-ready > p { margin:0; }
+.fc-ready-title { font-size:16px; font-weight:700; color:var(--green-dark); }
+.fc-ready-note { font-size:12px; color:var(--muted); }
+.fc-normal-start { width:100%; min-height:44px; }
+.flashcard .fc-custom { border-top:1px solid var(--border); padding-top:12px; text-align:start; min-width:0; }
+.flashcard .fc-custom summary { display:flex; align-items:center; justify-content:space-between; cursor:pointer; font-size:15px; font-weight:700; list-style:none; }
+.fc-custom summary::-webkit-details-marker { display:none; }
+.fc-custom summary::after { content:''; width:7px; height:7px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(45deg); margin-right:4px; }
+.fc-custom[open] summary::after { transform:rotate(225deg); }
+.flashcard .fc-custom-form { display:grid; gap:12px; margin-top:12px; }
+.fc-custom-picker { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:8px; }
+.flashcard .fc-custom-picker label { display:grid; gap:4px; font-size:13px; min-width:0; text-align:start; }
+.flashcard .fc-custom-picker :is(select,input) { box-sizing:border-box; width:100%; min-width:0; min-height:44px; margin:0; padding:8px; font-size:16px; }
+.fc-custom-options { display:flex; flex-wrap:wrap; gap:8px 12px; }
+.flashcard .fc-custom-options label { display:flex; align-items:center; gap:6px; font-size:14px; }
+.flashcard .fc-custom-options input { width:17px; height:17px; margin:0; accent-color:var(--green-dark); }
+.flashcard .fc-custom-reschedule { display:flex; align-items:center; justify-content:space-between; gap:8px; border-top:1px solid var(--border); padding-top:12px; font-size:14px; }
+.fc-custom-reschedule small { display:block; font-size:12px; color:var(--muted); }
+.flashcard .fc-custom-reschedule input { appearance:none; flex:none; width:44px; height:26px; border:0; border-radius:20px; background:#bdbbb6; position:relative; padding:0; margin:0; cursor:pointer; }
+.fc-custom-reschedule input::after { content:''; position:absolute; width:20px; height:20px; border-radius:50%; background:white; top:3px; left:3px; }
+.fc-custom-reschedule input:checked { background:var(--green-dark); }
+.fc-custom-reschedule input:checked::after { left:21px; }
+.flashcard .fc-custom-start { width:100%; min-height:44px; border:1px solid var(--green-dark); color:var(--green-dark); background:transparent; font-size:14px; }
+.fc-custom-note { text-align:center; font-size:12px; color:var(--muted); }
