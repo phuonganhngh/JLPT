@@ -110,21 +110,9 @@ function targetList(ctx, item, review = false) {
   return `<ul class="n3-targets">${rows.join('')}</ul>`
 }
 
-function storyText(ctx, episode) {
-  const links = new Map(episode.targets.filter(label => !label.startsWith('～')).map(label => [label, resolveN3Target(label, ctx.byId)]))
-  const matchable = [...links.keys()].sort((a, b) => b.length - a.length)
-  if (!matchable.length) return `<p>${e(episode.passage)}</p>`
+function storyText(episode) {
   const paragraphs = episode.passage.match(/[^。！？]+[。！？]?/g) ?? [episode.passage]
-  const format = sentence => {
-    const text = sentence.split(new RegExp('(' + matchable.join('|') + ')'))
-    return text.map(segment => {
-      if (!links.has(segment)) return e(segment)
-      const item = links.get(segment)
-      return item ? `<button type="button" class="n3-inline-term" data-action="item" data-id="${e(item.id)}">${e(segment)}</button>`
-        : `<button type="button" class="n3-inline-term" data-n3-gloss="${e(segment)}" aria-controls="n3-inline-gloss">${e(segment)}</button>`
-    }).join('')
-  }
-  return paragraphs.map(sentence => `<p>${format(sentence)}</p>`).join('')
+  return paragraphs.map(sentence => `<p>${e(sentence)}</p>`).join('')
 }
 
 function comprehension(ep, record) {
@@ -170,7 +158,7 @@ function episodeView(ctx, ep, record) {
   const label = (ja, vi) => bilingual(ep, ja, vi)
   const body = [
     () => `<article class="n3-passage"><h2>${label('読む', 'Đọc')} <span class="pill">${label('補足ストーリー', 'Câu chuyện bổ sung')}</span></h2>
-      <div lang="ja">${storyText(ctx, ep)}</div><p role="status" id="n3-inline-gloss" lang="vi" hidden></p>
+      <div lang="ja">${storyText(ep)}</div>
       <details data-n3-translation ${record.translated ? 'open' : ''}><summary>${label('訳を見る', 'Xem bản dịch')}</summary><p lang="vi">${e(ep.translation)}</p></details>
       <h3>${label('学習ポイント', 'Mục cần học')}</h3>${targetList(ctx, ep)}</article>`,
     () => comprehension(ep, record), () => challenge(ep, record), () => writing(ep.writing, record, false, ep),
