@@ -152,12 +152,34 @@ export function handleInterviewAudio(control) {
  utterance.onerror=()=>{if(job===speechJob){status.textContent='再生できません。端末の日本語音声を確認してください。';activePlayer=null}}
  speechSynthesis.speak(utterance)
 }
-function speakingGuide(row) {
+// Shared phrase layout for full text and cloze practice.
+export function interviewLines(row) {
  const {phrase,emphasis}=guideData(row)
- let marked=e(phrase)
- if(emphasis&&marked.includes(e(emphasis)))marked=marked.replace(e(emphasis),'<strong class="iv-emphasis">'+e(emphasis)+'</strong>')
- marked=marked.replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
- return `<p lang="ja" class="iv-speaking-text">${marked}</p>`
+ const lines=[]
+ for(const match of phrase.matchAll(/([^／]+)(／{1,2}|$)/gu)){
+   const text=match[1], pause=match[2]
+   const split=text.match(/^(.{15,}?)(として.+)$/u)
+   if(split) lines.push({text:split[1],pause:'',emphasis},{text:split[2],pause,emphasis})
+   else lines.push({text,pause,emphasis})
+ }
+ return lines
+}
+function phraseMarkup(text,emphasis) {
+ const grammar = /(?:として|だけではなく|だけでなく|にとって|について|に向けて|により|に対する|ことが|ことも|と考えています|ております|ています|てきました|てまいりました)/gu
+ const safe = value => e(value).replace(grammar,m=>'<span class="iv-grammar">'+m+'</span>')
+ const at=emphasis?text.indexOf(emphasis):-1
+ if(at<0)return safe(text)
+ return safe(text.slice(0,at))+'<strong class="iv-emphasis">'+safe(emphasis)+'</strong>'+safe(text.slice(at+emphasis.length))
+}
+function speakingGuide(row,level=1) {
+ const lines=interviewLines(row)
+ const special=row.jp==='現在、北海道の登別グランドホテルで海外マーケティングマネージャーとして勤務しております。'
+ const specialMasks=['現在、','＿＿＿＿の＿＿＿＿で','＿＿＿＿','として＿＿＿＿。']
+ return `<div lang="ja" class="iv-speaking-text iv-phrase-lines">${lines.map((line,i)=>{
+   let text=level===1?phraseMarkup(line.text,line.emphasis):phraseMarkup(special&&lines.length===4?specialMasks[i]:mask(line.text),'').replace(/＿+/gu,m=>'<span class="iv-blank">'+m+'</span>')
+   const cue=level!==1?'':line.pause==='／／'?'<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>':line.pause==='／'?'<span class="iv-pause" aria-label="短い区切り"> /</span>':''
+   return '<div class="iv-phrase-line">'+text+cue+'</div>'
+ }).join('')}</div>`
 }
 // Individually authored answer diagrams; content remains independent of recall and FSRS.
 const mapTranslations = { '担当業務':'Công việc phụ trách','重点項目':'Trọng tâm','勤務先':'Nơi làm việc','役職':'Chức vụ','理解':'Hiểu biết','経験・実践力':'Kinh nghiệm và thực hành','現在':'Hiện tại','目標':'Mục tiêu','読み書き':'Đọc viết','会話':'Hội thoại','人事':'Nhân sự','マーケティング':'Marketing','地元の人':'Người địa phương','旅行者':'Du khách','地元':'Địa phương','海外のお客様':'Khách quốc tế','基本情報':'Thông tin cơ bản','旅行者のニーズ':'Nhu cầu du khách','広告費':'Chi phí quảng cáo','広告表示':'Lượt hiển thị','クリック率':'CTR','予約経路':'Kênh đặt phòng','意思決定への貢献':'Đóng góp vào quyết định' }
@@ -185,7 +207,7 @@ export function answerMap(unit,row) {
 function levelContent(row, level, english=true) {
   return `<section class="iv-inline-level">
     <h3><span class="iv-level-label">Lv.${level}</span> ${levels[level-1]}</h3>
-    ${level===1?speakingGuide(row):`<p lang="ja">${e(recallText(row,level))}</p>`}
+    ${speakingGuide(row,level)}
     ${level===1&&english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
   </section>`
 }
