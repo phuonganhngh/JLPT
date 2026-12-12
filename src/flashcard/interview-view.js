@@ -157,18 +157,13 @@ function speakingGuide(row) {
  let marked=e(phrase)
  if(emphasis&&marked.includes(e(emphasis)))marked=marked.replace(e(emphasis),'<strong class="iv-emphasis">'+e(emphasis)+'</strong>')
  marked=marked.replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
- return `<details class="iv-speaking"><summary>話し方ガイド</summary>
- <div class="iv-speaking-legend"><span>/ 短い区切り</span><span>↘ // 文末・休止</span><span class="iv-emphasis">強調</span></div>
- <p lang="ja" class="iv-speaking-text">${marked}</p>
- </details>`
+ return `<p lang="ja" class="iv-speaking-text">${marked}</p>`
 }
 function levelContent(row, level, english=true) {
   return `<section class="iv-inline-level">
     <h3><span class="iv-level-label">Lv.${level}</span> ${levels[level-1]}</h3>
-    <p lang="ja">${e(recallText(row,level))}</p>
-    ${level===1?speechPlayer(row)+speakingGuide(row):''}
-    ${english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
-    ${level===2?`<details class="iv-original"><summary>解答を見る</summary>${full(row,false)}</details>`:''}
+    ${level===1?speakingGuide(row):`<p lang="ja">${e(recallText(row,level))}</p>`}
+    ${level===1&&english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
   </section>`
 }
 function recall(unit,s) {
@@ -176,7 +171,7 @@ function recall(unit,s) {
   return `<div class="iv-levels" aria-label="暗記レベル">${levels.map((_,i)=>btn('level',i+1,'Lv.'+(i+1),s.level===i+1)).join('')}</div>
     <div class="iv-recall-meta"><span>${levels[s.level-1]}</span><span>${s.row+1} / ${unit.rows.length}</span></div>
     <div class="iv-recall-body">${levelContent(row,s.level,false)}</div>
-    <label class="iv-lang"><input type="checkbox" data-iv-lang ${s.lang==='en'?'checked':''}> English</label>${s.lang==='en'?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
+    ${s.level===1?`<label class="iv-lang"><input type="checkbox" data-iv-lang ${s.lang==='en'?'checked':''}> English</label>${s.lang==='en'?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}`:''}
     <div class="iv-nav">${btn('row',s.row-1,'前へ')}${btn('row',s.row+1,'次へ')}</div>`
 }
 export function renderInterview(state, deckOptions) {
