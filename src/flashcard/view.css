@@ -186,3 +186,13 @@
 .iv-level-label { font-weight:700; }
 .iv-detail .iv-inline-level { border-top:1px solid var(--border); padding-top:10px; }
 .iv-inline-level p { white-space:pre-wrap; }
+
+/* Optional speaking practice; no changes to cloze or FSRS. */
+.iv-speaking { border:1px solid var(--border); border-radius:8px; padding:9px 10px; min-width:0; }
+.iv-speaking summary { cursor:pointer; font-size:13px; font-weight:650; color:var(--green-dark); }
+.iv-speaking[open] { display:grid; gap:8px; }
+.iv-speaking-legend { display:flex; flex-wrap:wrap; gap:6px 12px; font-size:11px; color:var(--muted); }
+.iv-pause { color:#3980a5; font-weight:650; white-space:nowrap; }
+.iv-pause-long { color:#ad6338; }
+.iv-speaking small,.iv-speaking a { font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.iv-speaking a { color:var(--green-dark); }
