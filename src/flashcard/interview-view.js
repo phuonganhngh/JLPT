@@ -1,6 +1,7 @@
 import units from './interview-v4.json' with { type: 'json' }
 import { escape as e } from '../markup.js'
 import speaking from './interview-speaking.json' with { type: 'json' }
+import answerMaps from './interview-answer-maps.json' with { type: 'json' }
 
 export const interviewId = 'interview-answer-v4'
 export const interviewTitle = '面接 02 · 回答暗記'
@@ -158,6 +159,29 @@ function speakingGuide(row) {
  marked=marked.replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
  return `<p lang="ja" class="iv-speaking-text">${marked}</p>`
 }
+// Individually authored answer diagrams; content remains independent of recall and FSRS.
+const mapTranslations = { '担当業務':'Công việc phụ trách','重点項目':'Trọng tâm','勤務先':'Nơi làm việc','役職':'Chức vụ','理解':'Hiểu biết','経験・実践力':'Kinh nghiệm và thực hành','現在':'Hiện tại','目標':'Mục tiêu','読み書き':'Đọc viết','会話':'Hội thoại','人事':'Nhân sự','マーケティング':'Marketing','地元の人':'Người địa phương','旅行者':'Du khách','地元':'Địa phương','海外のお客様':'Khách quốc tế','基本情報':'Thông tin cơ bản','旅行者のニーズ':'Nhu cầu du khách','広告費':'Chi phí quảng cáo','広告表示':'Lượt hiển thị','クリック率':'CTR','予約経路':'Kênh đặt phòng','意思決定への貢献':'Đóng góp vào quyết định' }
+export function answerMap(unit,row) {
+  const data=answerMaps[unit.id]?.[row.keyword]
+  if(!data)return ''
+  const [root,groups,ending,layout]=data
+  const flow=layout==='flow'
+  const special=unit.id==='01'&&row.keyword==='主な業務'
+  const label=(jp,vi='')=>`<span lang="ja">${e(jp)}</span>${vi?`<small lang="vi">${e(vi)}</small>`:''}`
+  const end=ending?`<div class="iv-am-end">${label(ending)}</div>`:''
+  return `<figure class="iv-answer-map" aria-label="回答マップ">
+    <figcaption>回答マップ · ${e(row.keyword)}</figcaption>
+    <div class="iv-am-root">${label(root,row.vi)}</div>
+    <div class="iv-am-groups ${flow?'iv-am-flow':groups.length===3?'iv-am-three':'iv-am-branch'}${special?' iv-am-duties':''}">
+    ${groups.map(([title,...items],i)=>`<div class="iv-am-column">
+      <div class="iv-am-head">${label(title,mapTranslations[title])}</div>
+      ${items.length?`<div class="iv-am-leaves">${items.map(item=>`<div class="iv-am-leaf">${label(item)}</div>`).join('')}</div>`:''}
+      ${special&&i===1?end:''}
+    </div>`).join('')}
+    </div>
+    ${special?'':end}
+  </figure>`
+}
 function levelContent(row, level, english=true) {
   return `<section class="iv-inline-level">
     <h3><span class="iv-level-label">Lv.${level}</span> ${levels[level-1]}</h3>
@@ -186,6 +210,6 @@ export function showInterviewDetail(host,state,index,trigger) {
   panel.dataset.row=String(index)
   const anchor=node.closest('.iv-branch') ?? node
   anchor.after(panel)
-  panel.innerHTML=`<div class="iv-detail-title"><strong lang="ja">${e(row.keyword)}</strong><small lang="vi">${e(row.vi)}</small></div>${levelContent(row,1,true)}${levelContent(row,2,true)}`
+  panel.innerHTML=`<div class="iv-detail-title"><strong lang="ja">${e(row.keyword)}</strong><small lang="vi">${e(row.vi)}</small></div>${answerMap(unit,row)}${levelContent(row,1,true)}${levelContent(row,2,true)}`
   panel.hidden=false
 }
