@@ -44,7 +44,7 @@ function ratingView(card, profile) {
         aria-keyshortcuts="${index + 1}" aria-description="${e(description)}" title="${e(description)}">
         <span class="fc-rate-top">${icon(drawing)}<span lang="en">${rating}</span><kbd aria-hidden="true">${index + 1}</kbd></span>
         <strong lang="ja">${ja}</strong>
-        <span class="fc-rate-due"><span>次回</span> <time datetime="${due.toISOString()}" title="${formatTime(due)}" lang="ja">${dueIn(due, now)}</time></span>
+        ${profile.session?.settings?.custom && profile.session.settings.reschedule === false ? '<span class="fc-rate-due">練習のみ</span>' : `<span class="fc-rate-due"><span>次回</span> <time datetime="${due.toISOString()}" title="${formatTime(due)}" lang="ja">${dueIn(due, now)}</time></span>`}
       </button>`
     }).join('')}</div>
   </section>`
@@ -136,15 +136,29 @@ function cardView(card, profile, mode, typing) {
   </article>`
 }
 
+function customStudyForm(deck, settings) {
+  return `<details class="fc-settings"><summary>カスタム学習 · 追加学習</summary>
+    <form data-fc-form="custom"><div class="fc-picker">
+      <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
+      <label>枚数 <input type="number" name="size" min="1" max="${deck.cards.length}" value="${deck.cards.length}" required></label></div>
+      <div class="actions"><label><input type="checkbox" name="hard"> 苦手カードのみ</label>
+      <label><input type="checkbox" name="shuffle"> シャッフル</label>
+      <label><input type="checkbox" name="reschedule" checked> 復習スケジュールを更新</label>
+      <button type="submit" class="button primary">追加学習を始める</button></div>
+      <small>学習済みカードを対象に、復習期限の早い順に選びます。</small>
+    </form></details>`
+}
+
 function settingsView(deck, settings, active) {
   return `<section id="fc-settings" class="panel content-panel fc-settings">
     <form data-fc-form="start"><h2>セッション設定</h2><div class="fc-picker">
       <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
-      <label>枚数 <select name="size">${sizes.map(size => option(size,size === 'all' ? 'すべて' : size,settings.size)).join('')}</select></label></div>
+      <label>枚数 <select name="size">${sizes.map(size => option(size,size === 'all' ? 'すべて' : size,sizes.includes(settings.size) ? settings.size : 'all')).join('')}</select></label></div>
       <div class="actions"><label><input type="checkbox" name="shuffle" ${settings.shuffle ? 'checked' : ''}> シャッフル</label>
       <label><input type="checkbox" name="hard" ${settings.hard ? 'checked' : ''}> 苦手カードのみ</label>
       <button type="submit" class="button primary">${active ? '新しいセッション' : '学習を始める'}</button></div>
     </form>
+    ${customStudyForm(deck, settings)}
     <details><summary>インポート・エクスポート</summary>
       <div class="actions">${button('export-deck','デッキを書き出す')}${button('export-study','デッキと進捗を書き出す')}</div>
       <form data-fc-form="import"><label>JSON <input type="file" name="json" accept="application/json,.json" required></label>
@@ -184,6 +198,7 @@ function view(state, message, { settingsOpen, typing }) {
       ${summary.completed === deck.cards.length ? '<p>デッキの全カードが定着しました。</p>' : ''}
       ${nextDue ? `<p>次の復習 ${formatTime(nextDue)}</p>` : ''}
       ${button('start','学習を始める','primary')}
+      ${customStudyForm(deck, settings)}
       ${profile.undo ? button('undo','取り消す') : ''}
     </div>`}
     <p role="status" data-fc-status tabindex="-1">${e(message)}</p>`
@@ -289,11 +304,11 @@ export function mountFlashcard(host) {
     event.preventDefault()
     const fields = new FormData(form)
     const token = target()
-    if (kind === 'start') {
+    if (kind === 'start' || kind === 'custom') {
       const group = fields.get('group')
       const size = fields.get('size') === 'all' ? 'all' : Number(fields.get('size'))
-      if ((group && !token.deck.groups.includes(group)) || !sizes.includes(size)) return
-      start(token, { group, size, shuffle: fields.has('shuffle'), hard: fields.has('hard') })
+      if ((group && !token.deck.groups.includes(group)) || (kind === 'custom' ? !Number.isInteger(size) || size < 1 || size > token.deck.cards.length : !sizes.includes(size))) return
+      start(token, { group, size, shuffle: fields.has('shuffle'), hard: fields.has('hard'), ...(kind === 'custom' ? { custom: true, reschedule: fields.has('reschedule') } : {}) })
     } else if (kind === 'flip') {
       void change(current => profileChange(current, token, profile => {
         Object.assign(profile.session, { answer: String(fields.get('answer') ?? '').slice(0,500), revealed: true })
@@ -341,7 +356,7 @@ export function mountFlashcard(host) {
       return
     }
     const session = direction(state, deck.id, mode).session
-    if (action === 'start') { start(token, session?.settings ?? sessionSettings); return }
+    if (action === 'start') { const { group, size, shuffle, hard } = session?.settings ?? sessionSettings; start(token, { group, size, shuffle, hard }); return }
     const updating = change(current => profileChange(current, token, profile => {
       if (action === 'undo') undoGrade(profile)
       else if (action === 'face') profile.session.revealed = !profile.session.revealed
