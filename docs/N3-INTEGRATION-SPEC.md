@@ -186,14 +186,14 @@ Workflow [pages.yml](../.github/workflows/pages.yml) tự deploy khi push `main`
 
 ## 9. Điểm lưu triển khai học liệu theo nguồn
 
-Phần này cập nhật sau revision audit ở đầu tài liệu. Gói `kitsune-n3` revision 22 được nạp bằng mật khẩu N3 tại **ライブラリ → N3 学習教材**. Loader kiểm tra cấp, ID và revision trước khi cài bằng cơ chế chung. Lịch ôn tiếp tục khóa theo ID mục.
+Phần này cập nhật sau revision audit ở đầu tài liệu. Gói `kitsune-n3` revision 23 được nạp bằng mật khẩu N3 tại **ライブラリ → N3 学習教材**. Loader kiểm tra cấp, ID và revision trước khi cài bằng cơ chế chung. Lịch ôn tiếp tục khóa theo ID mục.
 
 | Nguồn | Đã trích xuất | Nội dung trong gói học |
 | --- | --- | --- |
 | Riki | 111 dòng trên 22 trang, gồm 5 đoạn tiếp bảng. Các ô nguyên văn được giữ cùng trang và số dòng. | 110 thẻ. Dòng 109 có mẫu và câu bị khuyết trong PDF, giữ ở `sourceReview.withheldGrammar`. Ví dụ đọc được nhưng phát hiện lỗi nguồn được giữ trong `sources[].bilingual`, bên ngoài mảng luyện `examples`. |
-| Mimikara phần 1 và 2 | OCR đủ 270/270 trang. Bảng đối soát theo 880 STT có văn bản trang, dòng ứng viên và trạng thái từng STT. | 739 thẻ chính đã đối chiếu ảnh scan (STT 1–739), còn 141 STT. Ví dụ, cụm và từ mở rộng được lưu qua `examples`, `collocations`, `relatedVocabulary` và `sources`. Từ mở rộng xuất hiện trong tab 関連語彙 của thẻ Mimikara; nếu chữ và kana khớp một thẻ trong catalog thì có thể mở thẻ đó. |
+| Mimikara phần 1 và 2 | OCR đủ 270/270 trang. Bảng đối soát theo 880 STT có văn bản trang, dòng ứng viên và trạng thái từng STT. | 768 thẻ chính đã đối chiếu ảnh scan (STT 1–768), còn 112 STT. Ví dụ, cụm và từ mở rộng được lưu qua `examples`, `collocations`, `relatedVocabulary` và `sources`. Từ mở rộng xuất hiện trong tab 関連語彙 của thẻ Mimikara; nếu chữ và kana khớp một thẻ trong catalog thì có thể mở thẻ đó. |
 
-Dữ liệu OCR chưa xác minh phải ở gói đối soát riêng. Số lần OCR đọc được một STT không tương đương số mục đã kiểm chứng. Dùng `v-n3-mimi-<STT>` và `g-n3-riki-<STT>` làm khóa nguồn cố định, đệm ba chữ số. Chỉ cộng số mục mở rộng thành thẻ độc lập khi đã đối chiếu đủ chữ, âm, nghĩa và quan hệ nguồn. Các lối viết cùng âm có thể lưu dưới `alternativeSpellings`. Nếu một STT gồm lối viết đọc khác nhau, giữ từng cặp chữ–kana ở `readingVariants` và chỉ dùng cách đọc của dạng chính để ôn thẻ chính. Điểm tiếp theo là STT 740, Unit 10, ở PDF phần 2 trang 121.
+Dữ liệu OCR chưa xác minh phải ở gói đối soát riêng. Số lần OCR đọc được một STT không tương đương số mục đã kiểm chứng. Dùng `v-n3-mimi-<STT>` và `g-n3-riki-<STT>` làm khóa nguồn cố định, đệm ba chữ số. Chỉ cộng số mục mở rộng thành thẻ độc lập khi đã đối chiếu đủ chữ, âm, nghĩa và quan hệ nguồn. Các lối viết cùng âm có thể lưu dưới `alternativeSpellings`. Nếu một STT gồm lối viết đọc khác nhau, giữ từng cặp chữ–kana ở `readingVariants` và chỉ dùng cách đọc của dạng chính để ôn thẻ chính. Điểm tiếp theo là STT 769, Unit 10, ở PDF phần 2 trang 132.
 
 ```bash
 python scripts/prepare_n3.py RIKI.pdf PRIVATE_OUTPUT --mimikara PART1.pdf PART2.pdf \
