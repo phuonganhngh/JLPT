@@ -166,6 +166,7 @@ const sync = lockedCourse ? createSyncPanel(root, {
     render()
   },
 }) : null
+window.addEventListener('kitsune-progress-changed', () => sync?.changed())
 
 function render(petEvent) {
   popup.clear()
