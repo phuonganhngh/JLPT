@@ -1,5 +1,6 @@
 import units from './interview-v4.json' with { type: 'json' }
 import { escape as e } from '../markup.js'
+import speaking from './interview-speaking.json' with { type: 'json' }
 
 export const interviewId = 'interview-answer-v4'
 export const interviewTitle = '面接 02 · 回答暗記'
@@ -69,10 +70,25 @@ function keywordMap(unit) {
     <div class="iv-detail" data-iv-detail-panel hidden></div>
     <details class="iv-original"><summary>原文を確認する</summary>${unit.rows.map(r=>full(r)).join('')}</details>`
 }
+function speakingGuide(row) {
+  const unit = units.find(u=>u.rows.includes(row))
+  const index = unit?.rows.indexOf(row) ?? -1
+  const phrase = speaking.units[unit?.id]?.[index]
+  if (!phrase || phrase.replaceAll('／','') !== row.jp) return ''
+  const marked = e(phrase).replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
+  return `<details class="iv-speaking"><summary>話し方ガイド</summary>
+    <div class="iv-speaking-legend"><span>/ 短い区切り</span><span>↘ // 文末・休止</span></div>
+    <p lang="ja" class="iv-speaking-text">${marked}</p>
+    <small lang="ja">句切り・文末の練習案（OJAD未照合）。↘は文末の目安で、単語の高低アクセントではありません。</small>
+    <a href="https://gavo.t.u-tokyo.ac.jp/ojad/phrasing" target="_blank" rel="noopener noreferrer">OJADで韻律を確認する</a>
+    <a href="${e(speaking.source)}" target="_blank" rel="noopener noreferrer">参考：スズキクンの使い方</a>
+  </details>`
+}
 function levelContent(row, level, english=true) {
   return `<section class="iv-inline-level">
     <h3><span class="iv-level-label">Lv.${level}</span> ${levels[level-1]}</h3>
     <p lang="ja">${e(recallText(row,level))}</p>
+    ${level===1?speakingGuide(row):''}
     ${english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
     ${level===2?`<details class="iv-original"><summary>解答を見る</summary>${full(row,false)}</details>`:''}
   </section>`
