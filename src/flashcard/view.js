@@ -1,4 +1,5 @@
 import './view.css'
+import { interviewId, interviewTitle, renderInterview, editInterview, showInterviewDetail } from './interview-view.js'
 import { createEmptyCard, Rating } from 'ts-fsrs'
 import { cardKey, schedule } from '../model.js'
 import { escape as e } from '../markup.js'
@@ -12,6 +13,7 @@ const formatTime = value => new Intl.DateTimeFormat('ja-JP', { dateStyle: 'short
 const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim().replace(/\s+/gu, ' ')
 const option = (key, label, selected) => `<option value="${e(key)}"${String(key) === String(selected) ? ' selected' : ''}>${e(label)}</option>`
 const button = (name, label, style = 'secondary', attributes = '') => `<button type="button" class="button ${style}" data-fc="${name}" ${attributes}>${label}</button>`
+const deckOptions = state => [option(builtin.id,'面接 01 · 語彙暗記',state.active || builtin.id),option(interviewId,interviewTitle,state.active),...Object.values(state.decks).map(item=>option(item.id,item.title,state.active))].join('')
 const deckFor = state => state.decks[state.active] ?? builtin
 const modeFor = state => Object.hasOwn(modes, state.mode) ? state.mode : 'en-jp'
 const sessionSettings = { group: '', size: 10, shuffle: false, hard: false }
@@ -170,6 +172,7 @@ function settingsView(deck, settings, active) {
 }
 
 function view(state, message, { settingsOpen, typing }) {
+  if (state.active === interviewId) return renderInterview(state, deckOptions(state))
   const deck = deckFor(state)
   const mode = modeFor(state)
   const profile = direction(state, deck.id, mode)
@@ -186,7 +189,7 @@ function view(state, message, { settingsOpen, typing }) {
   const answered = session?.index ?? 0
   return `<header class="fc-header">
     <div class="fc-title"><h1>フラッシュカード</h1>
-      <select data-fc-choice="deck" aria-label="デッキ">${[builtin, ...Object.values(state.decks)].map(item => option(item.id,item.title,deck.id)).join('')}</select></div>
+      <select data-fc-choice="deck" aria-label="デッキ">${deckOptions(state)}</select></div>
     <div class="fc-header-actions"><span class="fc-topic" title="テーマ">${e(settings.group || '全テーマ')}</span>
       <select data-fc-choice="mode" aria-label="学習方向">${Object.entries(modeLabels).map(([id,label]) => option(id,label,mode)).join('')}</select>
       ${button('settings','設定', 'secondary', `aria-expanded="${settingsOpen}" aria-controls="fc-settings"`)}
@@ -307,10 +310,17 @@ export function mountFlashcard(host) {
     void change(current => profileChange(current, token, profile => { profile.session.answer = value }), '', '', false)
   })
   host.addEventListener('change', event => {
-    if (!state || !event.target.dataset.fcChoice) return
+    if (!state) return
+    if (state.active === interviewId && event.target.matches('[data-iv-unit], [data-iv-lang]')) {
+      const field = event.target.matches('[data-iv-unit]') ? 'unit' : 'lang'
+      const value = field === 'unit' ? event.target.value : event.target.checked ? 'en' : 'off'
+      void change(current => editInterview(current,field,value))
+      return
+    }
+    if (!event.target.dataset.fcChoice) return
     const { value, dataset } = event.target
     void change(current => {
-      if (dataset.fcChoice === 'deck' && (value === builtin.id || Object.hasOwn(current.decks,value))) current.active = value
+      if (dataset.fcChoice === 'deck' && (value === builtin.id || value === interviewId || Object.hasOwn(current.decks,value))) current.active = value
       if (dataset.fcChoice === 'mode' && Object.hasOwn(modes,value)) current.mode = value
     }, '', `[data-fc-choice="${dataset.fcChoice}"]`)
   })
@@ -341,6 +351,13 @@ export function mountFlashcard(host) {
     }
   })
   host.addEventListener('click', event => {
+    if (state?.active === interviewId) {
+      const iv = event.target.closest('[data-iv-field], [data-iv-detail]')
+      if (!iv) return
+      if (iv.hasAttribute('data-iv-detail')) showInterviewDetail(host,state,Number(iv.dataset.ivDetail))
+      else void change(current => editInterview(current,iv.dataset.ivField,iv.dataset.ivValue))
+      return
+    }
     const control = event.target.closest('[data-fc]')
     const action = control?.dataset.fc
     if (!state || !action) return
