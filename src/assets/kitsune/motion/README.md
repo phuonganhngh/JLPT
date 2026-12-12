@@ -1,5 +1,7 @@
 # Khung chuyển động Kitsune
 
+[Kiểm kê chuyển động và đặc tả bộ thay thế](ASSET-SPEC.md).
+
 Mỗi giai đoạn có một atlas WebP nền trong suốt, 4 cột × 10 hàng, mỗi ô 256 × 256 px. Hình tạo dựa trên các ảnh gốc `../fox-baby.webp`, `../fox-little.webp`, `../fox-growing.webp`, `../fox-magical.webp` và `../fox-legendary.webp`. Các ảnh gốc, phòng, thức ăn, đồ chơi và hiệu ứng vẫn là tài nguyên riêng.
 
 | Tệp | Dáng tham chiếu |
