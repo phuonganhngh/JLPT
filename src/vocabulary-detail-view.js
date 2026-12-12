@@ -95,20 +95,31 @@ function examplesPanel(item, { original, additions }) {
   return (examples('', original) + (additions.length ? '<small lang="ja">補足例文</small>' + examples('', additions) : '')) || '<p class="vocab-unavailable" lang="ja">例文は未収録です。</p>'
 }
 
-function usagePanel(item, memory, wordUsage, supplement) {
+const verifiedUsageReadings = new Map([["生活が苦しい","せいかつがくるしい"],["生活が楽だ","せいかつがらくだ"],["生活を送る","せいかつをおくる"],["生活費","せいかつひ"],["学生生活","がくせいせいかつ"],["社会生活","しゃかいせいかつ"],["結婚生活","けっこんせいかつ"],["年金生活","ねんきんせいかつ"]])
+function usageReading(phrase, items, supplied) {
+  if (typeof supplied === 'string' && supplied.trim()) return supplied.trim()
+  if (verifiedUsageReadings.has(phrase)) return verifiedUsageReadings.get(phrase)
+  if (/^[{｛【（(]?楽しい[／/]苦しい[／/]豊かな/.test(phrase) && phrase.includes('生活を送る')) return phrase.replace('楽しい','たのしい').replace('苦しい','くるしい').replace('豊かな','ゆたかな').replace('生活を送る','せいかつをおくる')
+  const readings = new Set(items.filter(entry => entry.jp === phrase && entry.kana).map(entry => entry.kana))
+  return readings.size === 1 ? [...readings][0] : ''
+}
+
+function usagePanel(item, memory, wordUsage, supplement, items) {
   const rows = [
     ...(wordUsage?.collocations ?? []).map(phrase => Array.isArray(phrase) ? phrase : [phrase, '']),
-    ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2]]] : []),
-    ...(item.collocations ?? []).map(phrase => Array.isArray(phrase) ? phrase : [typeof phrase === 'string' ? phrase : phrase?.jp, phrase?.vi ?? '']),
+    ...(memory?.collocation ? [[memory.collocation[0], memory.collocation[2], memory.collocation[1]]] : []),
+    ...(item.collocations ?? []).map(phrase => Array.isArray(phrase) ? phrase : [typeof phrase === 'string' ? phrase : phrase?.jp, phrase?.vi ?? '', phrase?.kana]),
     ...(supplement?.usage ?? []),
   ]
   const merged = new Map()
-  for (const [phrase, meaning] of rows) {
-    if (phrase && (!merged.has(phrase) || meaning)) merged.set(phrase, meaning || '')
+  for (const [phrase, meaning, kana] of rows) {
+    if (!phrase) continue
+    const previous = merged.get(phrase)
+    merged.set(phrase, { meaning: meaning || previous?.meaning || '', kana: kana || previous?.kana || '' })
   }
   const entries = [...merged]
   return `${entries.length ? `<table class="vocab-table" aria-label="使い方">
-      <tbody>${entries.map(([phrase, meaning]) => `<tr><th scope="row" lang="ja">${escape(phrase)}</th><td lang="vi">${escape(meaning || 'Chưa có bản dịch')}</td></tr>`).join('')}</tbody></table>`
+      <tbody>${entries.map(([phrase, { meaning, kana }]) => { const reading = usageReading(phrase, items, kana); return `<tr><th scope="row" lang="ja">${escape(phrase)}${reading && reading !== phrase ? `<small lang="ja" style="display:block;font-weight:400;font-size:.85em;opacity:.85">${escape(reading)}</small>` : ''}</th><td lang="vi">${escape(meaning || 'Chưa có bản dịch')}</td></tr>` }).join('')}</tbody></table>`
       : '<p class="vocab-unavailable" lang="ja">用例・連語は未収録です。</p>'}
     ${item.note || supplement?.usageNote ? `<p class="vocab-usage-note" lang="vi">${escape(item.note || supplement.usageNote)}</p>` : ''}`
 }
@@ -206,7 +217,7 @@ export function attachVocabularyDetail(dialog, item, items, record) {
   const examples = sourceExamples(item, memory, wordUsage, supplement)
   const sections = {
     meaning: () => meaningPanel(item, memory, spelling),
-    usage: () => usagePanel(item, memory, wordUsage, supplement),
+    usage: () => usagePanel(item, memory, wordUsage, supplement, items),
     examples: () => examplesPanel(item, examples),
     related: () => relatedPanel(item, items, comparison),
   }
