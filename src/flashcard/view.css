@@ -239,3 +239,9 @@
 .iv-am-flow .iv-am-column::before { content:""; position:absolute; left:50%; bottom:100%; height:14px; border-left:1px solid #a8aaa4; }
 .iv-am-flow .iv-am-leaves { margin:0 8px; }
 @media(max-width:380px) { .iv-answer-map { padding:10px 6px; } .iv-am-groups { gap:6px; } .iv-am-head,.iv-am-root,.iv-am-end { font-size:11px; } .iv-am-leaf { font-size:10px; padding:5px 2px; } .iv-answer-map small { font-size:9px; } }
+
+/* Align interview text and cloze by meaning rather than viewport wrapping. */
+.iv-panel .iv-phrase-lines { display:grid; gap:2px; min-width:0; font-size:16px; line-height:1.65; text-align:start; }
+.iv-phrase-line { min-width:0; line-break:strict; overflow-wrap:normal; word-break:normal; }
+.iv-phrase-line .iv-grammar,.iv-phrase-line .iv-blank { display:inline-block; white-space:nowrap; }
+.iv-inline-level .iv-en { line-height:1.5; margin-top:2px; }
