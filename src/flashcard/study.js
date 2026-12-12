@@ -49,7 +49,7 @@ const learningAhead = (card, now) => card && [State.Learning, State.Relearning].
 const validSize = size => sizes.includes(size) || (Number.isInteger(size) && size >= 1 && size <= 5000)
 const hard = card => card && (card.lapses > 0 || card.difficulty >= 7 || card.state === State.Relearning)
 
-export function startSession(profile, deck, settings, now = new Date()) {
+export function sessionCandidates(profile, deck, settings, now = new Date()) {
   const lastRatings = new Map(profile.events.map(event => [event.itemId, event.rating]))
   const eligible = deck.cards.filter(card => {
     const scheduled = profile.cards[scheduleKey(card.id)]
@@ -65,6 +65,11 @@ export function startSession(profile, deck, settings, now = new Date()) {
   cards.sort((a, b) => Number(!seenDue(a)) - Number(!seenDue(b))
     || (+new Date(seenDue(a)?.due ?? now)) - (+new Date(seenDue(b)?.due ?? now)))
   const ids = cards.map(card => card.id)
+  return ids
+}
+
+export function startSession(profile, deck, settings, now = new Date()) {
+  const ids = sessionCandidates(profile, deck, settings, now)
   const ordered = settings.shuffle ? shuffleIds(ids) : ids
   profile.session = {
     id: crypto.randomUUID(), settings, ids: ordered.slice(0, settings.size === 'all' ? ordered.length : settings.size),
