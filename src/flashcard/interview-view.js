@@ -160,9 +160,6 @@ function speakingGuide(row) {
  return `<details class="iv-speaking"><summary>話し方ガイド</summary>
  <div class="iv-speaking-legend"><span>/ 短い区切り</span><span>↘ // 文末・休止</span><span class="iv-emphasis">強調</span></div>
  <p lang="ja" class="iv-speaking-text">${marked}</p>
- <small>面接向けの句切り・強調案（OJAD未照合）。声の高さは固定せず、文脈に合わせて自然に話しましょう。</small>
- <a href="https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing" target="_blank" rel="noopener noreferrer">OJADで韻律を確認する</a>
- <a href="${e(speaking.source)}" target="_blank" rel="noopener noreferrer">参考：スズキクンの使い方</a>
  </details>`
 }
 function levelContent(row, level, english=true) {
