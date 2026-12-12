@@ -24,32 +24,30 @@ export function editInterview(state, field, value) {
   if (field === 'row' && Number.isInteger(Number(value))) s.row = Math.max(0,Math.min(unit.rows.length-1,Number(value)))
   state.interview = s
 }
-// Use Japanese word boundaries, rather than cutting words at arbitrary character offsets.
-const segmenter = new Intl.Segmenter('ja', { granularity: 'word' })
-const particles = new Set(['は','が','を','に','で','の','と','も','へ','や','から','まで','だけ','など','ので','では','です','ます','た','て','ない','か','し','な','だ'])
-export function mask(text) {
-  if (text === '現在、北海道の登別グランドホテルで海外マーケティングマネージャーとして勤務しております。') {
-    return '現在、＿＿＿＿の＿＿＿＿で＿＿＿＿として＿＿＿＿。'
-  }
-  const tokens = [...segmenter.segment(text)]
-  // Hide lexical content while preserving particles, punctuation and the sentence framework.
-  const eligible = tokens.map((t,i)=>({ ...t,i })).filter(t=>t.isWordLike && !particles.has(t.segment) && /[\p{Script=Han}\p{Script=Katakana}A-Za-z0-9０-９]/u.test(t.segment))
-  const hidden = new Set()
-  for (let i=0;i<eligible.length;i++) {
-    if (eligible.length <= 4 || i%3 !== 2) hidden.add(eligible[i].i)
-  }
-  if (hidden.size < 2) {
-    for (const t of tokens.map((t,i)=>({...t,i}))) {
-      if (t.isWordLike && t.segment.length >= 2 && !particles.has(t.segment)) hidden.add(t.i)
-      if (hidden.size >= 2) break
-    }
-  }
-  let result='', previousHidden=false
-  for (let i=0;i<tokens.length;i++) {
-    const hide=hidden.has(i)
-    if (!hide) result+=tokens[i].segment
-    else if (!previousHidden) result+='＿＿＿＿'
-    previousHidden=hide
+// Lv.2 hides selected complete lexical phrases, not arbitrary token fragments.
+const clozePhrases = {
+ '01': [['海外マーケティングマネージャー'],['制作','デジタル','連携','向上','促進'],['約2年半','携わって'],['9年間'],['実践力'],['他部門と連携する'],['戦略立案'],['N2の取得'],['上達']],
+ '02': [['人のニーズや行動'],['従業員のニーズ'],['旅行者の行動'],['マーケティング施策']],
+ '03': [['TOKYO ECLECTIC','垣間見える'],['ブランド認知度向上']],
+ '04A': [['新たな需要'],['雪景色'],['きっかけ']],
+ '04B': [['非日常'],['新鮮な発見'],['再発見']],
+ '04C': [['リーチ'],['興味'],['リソース']],
+ '04D': [['差別化'],['伝統工芸'],['ストーリー']],
+ '04E': [['上位'],['公式サイト'],['情報に強い'],['交通手段'],['信頼できる情報']],
+ '05': [['リニューアル'],['既存の課題'],['旅行中の行動'],['再生回数'],['効果的に活用']],
+ '06A': [['施策の目的'],['予約を検討'],['変化']],
+ '06B': [['約10万回'],['1.05％'],['数字そのもの'],['広告予算の配分']],
+ '06C': [['OTA'],['意思決定'],['きっかけ'],['行動全体']],
+ '06D': [['ブランド認知度'],['ROAS'],['レベニューマネジメント']],
+ '07': [['地域ならではの文化'],['363室'],['客層'],['ホテルメトロポリタン東京羽田'],['口コミへの返信'],['信頼']]
+}
+export function mask(text, targets) {
+  const row = units.flatMap(unit => unit.rows).find(row => row.jp === text)
+  const unit = row && units.find(unit => unit.rows.includes(row))
+  const selected = targets ?? (unit ? clozePhrases[unit.id]?.[unit.rows.indexOf(row)] : []) ?? []
+  let result = text
+  for (const phrase of selected) {
+    if (phrase && result.includes(phrase)) result = result.replace(phrase, '＿＿＿＿')
   }
   return result
 }
@@ -173,10 +171,10 @@ function phraseMarkup(text,emphasis) {
 }
 function speakingGuide(row,level=1) {
  const lines=interviewLines(row)
- const special=row.jp==='現在、北海道の登別グランドホテルで海外マーケティングマネージャーとして勤務しております。'
- const specialMasks=['現在、','＿＿＿＿の＿＿＿＿で','＿＿＿＿','として＿＿＿＿。']
+ const {unit,index}=guideData(row)
+ const targets=clozePhrases[unit?.id]?.[index] ?? []
  return `<div lang="ja" class="iv-speaking-text iv-phrase-lines">${lines.map((line,i)=>{
-   let text=level===1?phraseMarkup(line.text,line.emphasis):phraseMarkup(special&&lines.length===4?specialMasks[i]:mask(line.text),'').replace(/＿+/gu,m=>'<span class="iv-blank">'+m+'</span>')
+   let text=level===1?phraseMarkup(line.text,line.emphasis):phraseMarkup(mask(line.text,targets),'').replace(/＿+/gu,m=>'<span class="iv-blank">'+m+'</span>')
    const cue=level!==1?'':line.pause==='／／'?'<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>':line.pause==='／'?'<span class="iv-pause" aria-label="短い区切り"> /</span>':''
    return '<div class="iv-phrase-line">'+text+cue+'</div>'
  }).join('')}</div>`
