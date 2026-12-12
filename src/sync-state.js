@@ -13,7 +13,37 @@ export function progressOnly({ packs, ...progress }) {
   return progress
 }
 
+const record = x => x && typeof x === 'object' && !Array.isArray(x)
+const same = (a,b) => JSON.stringify(a) === JSON.stringify(b)
+const extras = p => ({ flashcards:p.flashcards, dictionaries:p.dictionaries })
+const core = ({flashcards,dictionaries,...rest}) => rest
+// Only merge absent or identical records. Divergent histories remain a conflict.
+function joinRecords(a={},b={}) {
+  const result={...a}
+  for(const [k,v] of Object.entries(b)){
+    if(Object.hasOwn(result,k)&&!same(result[k],v))throw new Error('sync-conflict')
+    result[k]=v
+  }
+  return result
+}
+function meaningfulFlash(p) {
+  return Boolean(p && (Object.keys(p.decks??{}).length || Object.values(p.study??{}).some(d=>Object.values(d).some(s=>Object.keys(s.cards??{}).length||s.events?.length||s.session)) || p.interview))
+}
+function mergeExtras(a,b) {
+  const x=a.flashcards,y=b.flashcards
+  let flashcards
+  if(!meaningfulFlash(x))flashcards=y??x
+  else if(!meaningfulFlash(y))flashcards=x
+  else {
+    const study={...x.study}
+    for(const [id,profiles] of Object.entries(y.study??{}))study[id]=joinRecords(study[id],profiles)
+    flashcards={...y,...x,decks:joinRecords(x.decks,y.decks),study}
+  }
+  const dictionaries=joinRecords(a.dictionaries,b.dictionaries)
+  return {...(flashcards?{flashcards}:{}),...(Object.keys(dictionaries).length?{dictionaries}:{})}
+}
 export function hasProgress(progress) {
+  if(meaningfulFlash(progress.flashcards)||Object.values(progress.dictionaries??{}).some(d=>Object.keys(d.entries??{}).length||Object.keys(d.cards??{}).length||d.events?.length))return true
   return (progress.adventure && ['episodes', 'activities'].some(kind => Object.keys(progress.adventure[kind]).length > 0)) ||
     (progress.notes?.length || 0) > 0 || progress.events.length > 0 || progress.articles.length > 0 || progress.examples.length > 0 ||
     Object.keys(progress.cards).length > 0 || Object.keys(progress.units).length > 0 ||
@@ -76,12 +106,29 @@ export async function synchronize({ local, remote, key, target }) {
       return 'synced'
     }
 
+    // Upgrade legacy snapshots without discarding local flashcards or dictionaries.
+    if(packet && same(core(current),core(packet.progress)) && !same(extras(current),extras(packet.progress))){
+      let merged
+      try { merged={...core(current),...mergeExtras(current,packet.progress)} } catch { return 'conflict' }
+      const known=await fingerprint(packet.progress)
+      const mergedDigest=await fingerprint(merged)
+      if(meta?.id!==packet.id || digest!==mergedDigest){
+        if(!await local.write(stored.revision,{target,id:packet.id,digest:known},merged))continue
+        if(mergedDigest===known)return 'downloaded'
+        continue
+      }
+    }
     if (packet?.id !== (meta?.id ?? undefined)) {
       if (meta?.id && !packet) return 'conflict'
-      const dirty = meta?.id ? meta.digest !== digest : hasProgress(current)
+      const dirty = meta?.id ? meta.digest !== digest : hasProgress(core(current))
       if (dirty) return 'conflict'
       const known = await fingerprint(packet.progress)
-      if (await local.write(stored.revision, { target, id: packet.id, digest: known }, packet.progress)) return 'downloaded'
+      let incoming
+      try { incoming={...core(packet.progress),...mergeExtras(current,packet.progress)} } catch { return 'conflict' }
+      if (await local.write(stored.revision, { target, id: packet.id, digest: known }, incoming)) {
+        if(await fingerprint(incoming)===known)return 'downloaded'
+        continue
+      }
       continue
     }
     if (packet && meta?.digest === digest) return 'synced'
