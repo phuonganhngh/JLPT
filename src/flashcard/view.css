@@ -175,3 +175,14 @@
 .iv-static { margin:auto; cursor:default; }
 .iv-lang { display:flex; align-items:center; gap:8px; font-size:13px; }
 .iv-lang input { width:17px; height:17px; accent-color:var(--green-dark); }
+
+/* Expand the two approved learning levels directly below the selected keyword. */
+.iv-levels { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.iv-map .iv-detail { width:100%; box-sizing:border-box; margin:8px 0; text-align:start; }
+.iv-node[aria-expanded="true"] { border-color:var(--green-dark); background:var(--green-light); }
+.iv-detail-title { display:grid; gap:2px; }
+.iv-inline-level { display:grid; gap:8px; min-width:0; }
+.iv-inline-level h3 { font-size:13px; color:var(--green-dark); display:flex; align-items:center; gap:6px; }
+.iv-level-label { font-weight:700; }
+.iv-detail .iv-inline-level { border-top:1px solid var(--border); padding-top:10px; }
+.iv-inline-level p { white-space:pre-wrap; }
