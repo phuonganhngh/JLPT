@@ -354,7 +354,7 @@ export function mountFlashcard(host) {
     if (state?.active === interviewId) {
       const iv = event.target.closest('[data-iv-field], [data-iv-detail]')
       if (!iv) return
-      if (iv.hasAttribute('data-iv-detail')) showInterviewDetail(host,state,Number(iv.dataset.ivDetail))
+      if (iv.hasAttribute('data-iv-detail')) showInterviewDetail(host,state,Number(iv.dataset.ivDetail),iv)
       else void change(current => editInterview(current,iv.dataset.ivField,iv.dataset.ivValue))
       return
     }
