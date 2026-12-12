@@ -85,7 +85,7 @@ export function cardKey(itemId, dimension) {
 }
 
 function addEvent(data, event, at = new Date()) {
-  data.events.push({ ...event, at: at.toISOString() })
+  data.events.push({ ...event, id: crypto.randomUUID(), at: at.toISOString() })
 }
 
 export function enroll(data, id, now = new Date(), equivalentId) {

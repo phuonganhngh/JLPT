@@ -78,6 +78,24 @@ export function startSession(profile, deck, settings, now = new Date()) {
   profile.undo = null
 }
 
+export function resumeSyncedSession(profile, id, now = new Date()) {
+  const saved = profile.parked?.[id]
+  if (!saved) return false
+  const pending = saved.ids.slice(saved.index).filter(card => {
+    const plan = profile.cards[scheduleKey(card)]
+    return saved.settings.custom || due(plan, now) || learningAhead(plan, now)
+  })
+  if (profile.session?.index < profile.session?.ids.length) profile.parked[profile.session.id] = profile.session
+  delete profile.parked[id]
+  const sameCard = pending[0] === saved.ids[saved.index]
+  profile.session = {
+    ...saved, ids: [...saved.ids.slice(0, saved.index), ...pending],
+    ...(sameCard ? {} : { answer: '', revealed: false, hint: false }),
+  }
+  profile.undo = null
+  return true
+}
+
 export function gradeFlashcard(profile, token, rating, now = new Date()) {
   const session = profile.session
   if (!session || !session.revealed || session.id !== token.id || session.index !== token.index

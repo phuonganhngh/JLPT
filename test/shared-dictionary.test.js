@@ -66,7 +66,8 @@ test('dictionary deck isolates levels, prevents duplicates and grades via FSRS w
   assert.equal(gradeDictionaryCard(n1,key,'Easy',card.reps,now),false)
   assert.equal(dueDictionaryCards(n1,now).length,0)
   assert.equal(dueDictionaryCards(n3,now).length,1)
-  assert.deepEqual(n1.events,[])
+  assert.deepEqual(n1.events.map(({itemId, rating}) => [itemId, rating]), [[card.itemId, 'Good']])
+  assert.deepEqual(n3.events,[])
   assert.equal(dueDictionaryCards(JSON.parse(JSON.stringify(n1)),new Date('2027-01-01')).length,1)
 })
 

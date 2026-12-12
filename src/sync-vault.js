@@ -1,4 +1,4 @@
-const storageKey = import.meta.env.MODE === 'hosted-sync-preview' ? 'kitsune-sync-preview-vault-v1' : 'kitsune-sync-vault-v1'
+const storageKey = import.meta.env?.MODE === 'hosted-sync-preview' ? 'kitsune-sync-preview-vault-v1' : 'kitsune-sync-vault-v1'
 const encoder = new TextEncoder()
 const encode = value => btoa(String.fromCharCode(...new Uint8Array(value)))
 const decode = value => Uint8Array.from(atob(value), character => character.charCodeAt(0))
@@ -36,7 +36,7 @@ export async function enrollSyncVault(pending, settings) {
     },
   })
   const prf = credential?.getClientExtensionResults()?.prf
-  if (!pending && prf?.enabled && !prf.results?.first) return { id: credential.rawId, salt }
+  if (!pending && credential?.rawId && prf?.enabled !== false && !prf?.results?.first) return { id: credential.rawId, salt }
   const key = await vaultKey(credential)
   const iv = random(12)
   const ciphertext = await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: context() },

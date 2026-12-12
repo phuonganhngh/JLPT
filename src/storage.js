@@ -89,7 +89,7 @@ export async function readSyncState() {
   }
 }
 
-export async function writeSyncState(revision, meta, progress) {
+export async function writeSyncState(revision, meta, progress, recovery) {
   const db = await open()
   try {
     const tx = db.transaction('workspace', 'readwrite')
@@ -102,14 +102,27 @@ export async function writeSyncState(revision, meta, progress) {
       const { game, flashcards, dictionaries, ...learning } = progress
       if (flashcards) await tx.store.put(flashcards, 'flashcard-v1')
       for (const level of ['N1','N3']) if (dictionaries?.[level]) await tx.store.put(dictionaries[level], 'dictionary-deck-v1:' + level)
-      const adventure = combineAdventure(current.adventure, learning.adventure)
-      await tx.store.put({ ...learning, ...(adventure ? { adventure } : {}), packs: current.packs }, 'main')
-      await tx.store.put(restoreGame(game), 'kitsune')
+      const next = { ...learning, packs: current.packs }
+      await tx.store.put(next, 'main')
+      await tx.store.put(reconcileGame(next, game), 'kitsune')
+    }
+    if (recovery) {
+      const copies = (await tx.store.get('sync-recovery')) ?? []
+      await tx.store.put([recovery, ...copies].slice(0, 3), 'sync-recovery')
     }
     await tx.store.put(meta, 'sync-meta')
     await advanceRevision(tx.store)
     await tx.done
     return true
+  } finally {
+    db.close()
+  }
+}
+
+export async function readSyncRecovery() {
+  const db = await open()
+  try {
+    return (await db.get('workspace', 'sync-recovery')) ?? []
   } finally {
     db.close()
   }

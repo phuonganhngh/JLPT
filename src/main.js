@@ -15,7 +15,7 @@ import './kitsune.css'
 import './journey.css'
 import './pet.css'
 import './analysis.css'
-import { dictionaryDeck, load, readSyncState, update, writeSyncState } from './storage.js'
+import { dictionaryDeck, flashcardState, load, readSyncRecovery, readSyncState, update, writeSyncState } from './storage.js'
 import { emptyState, validatePack, validateBackup, cardKey, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
 import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
@@ -158,7 +158,17 @@ function context() {
 
 const sync = lockedCourse ? createSyncPanel(root, {
   preview: syncPreview,
-  local: { read: readSyncState, write: writeSyncState },
+  local: { read: readSyncState, write: writeSyncState, recovery: readSyncRecovery },
+  download,
+  async resumeParked({ deck, mode, item }) {
+    const { activeDirection, resumeSyncedSession } = await import('./flashcard/study.js')
+    await flashcardState(state => {
+      if (!resumeSyncedSession(activeDirection(state, deck, mode), item.id)) return
+      state.active = deck
+      state.mode = mode
+    })
+    location.hash = '#flashcard'
+  },
   available: () => Boolean(data) && !document.hidden,
   onDownload: async () => {
     data = await load()

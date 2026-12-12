@@ -21,9 +21,8 @@ export function createSyncSession({ local, notify, onDownload, online, available
     running = true
     notify('syncing')
     try {
-      const status = await synchronize({ local, ...current })
+      const status = await synchronize({ local, ...current, onApply: () => connection === current && onDownload() })
       if (connection !== current) return
-      if (status === 'downloaded') await onDownload()
       notify(status === 'downloaded' ? 'synced' : status)
       failures = 0
     } catch (error) {
@@ -35,10 +34,11 @@ export function createSyncSession({ local, notify, onDownload, online, available
         notify('lockedData')
       } else if (error.message === 'size') {
         notify('tooLarge')
-      } else if (!online()) {
+      } else if (error instanceof TypeError || !online()) {
         notify('offline')
+        if (online() && failures++ < 2) timer = setTimeout(run, 3000 * failures)
       } else {
-        notify('pending')
+        notify(error.message === 'invalid' || error.message === 'file' || error instanceof SyntaxError ? 'invalidData' : 'pending')
         if (failures++ < 2 && (error instanceof TypeError || error.status >= 500)) timer = setTimeout(run, 3000 * failures)
       }
     } finally {
