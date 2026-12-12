@@ -141,3 +141,37 @@
 .fc-custom-reschedule input:checked::after { left:21px; }
 .flashcard .fc-custom-start { width:100%; min-height:44px; border:1px solid var(--green-dark); color:var(--green-dark); background:transparent; font-size:14px; }
 .fc-custom-note { text-align:center; font-size:12px; color:var(--muted); }
+
+/* Interview answer study: isolated from flashcard ratings and scheduling. */
+.iv-panel { display:grid; gap:12px; padding:16px; min-width:0; }
+.iv-panel h2,.iv-panel h3,.iv-panel p { margin:0; }
+.iv-panel h2 { font-size:18px; }
+.iv-unit { display:grid; gap:4px; font-size:13px; }
+.iv-unit select { width:100%; min-height:44px; font-size:16px; }
+.iv-tabs,.iv-levels,.iv-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+.iv-levels { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.iv-panel .button { min-height:40px; padding:8px 4px; font-size:13px; }
+.iv-panel .iv-selected { background:var(--green-light); color:var(--green-dark); border-color:var(--green-dark); font-weight:700; }
+.iv-question { font-size:14px; color:var(--muted); }
+.iv-map { display:grid; justify-items:center; width:100%; max-width:360px; margin:auto; gap:0; }
+.iv-root,.iv-node { text-align:center; border:1px solid var(--border); border-radius:8px; padding:7px 9px; width:min(100%,260px); background:var(--card); color:var(--text); box-sizing:border-box; }
+.iv-root { background:var(--green-light); color:var(--green-dark); font-weight:700; font-size:14px; }
+.iv-node { display:grid; gap:2px; cursor:pointer; }
+.iv-node strong { font-size:13px; line-height:1.4; overflow-wrap:anywhere; }
+.iv-node small { font-size:11px; color:var(--muted); line-height:1.4; }
+.iv-connector { color:var(--muted); font-size:13px; line-height:18px; }
+.iv-branch { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.iv-branch .iv-node { width:100%; }
+.iv-detail,.iv-recall-body { padding:12px; border:1px solid var(--border); border-radius:9px; background:var(--card); }
+.iv-detail:not([hidden]) { display:grid; gap:8px; }
+.iv-detail small,.iv-recall-body small { color:var(--muted); font-size:12px; }
+.iv-panel p[lang="ja"] { font-size:16px; line-height:1.85; overflow-wrap:anywhere; }
+.iv-panel .iv-en { color:var(--muted); font-size:14px; line-height:1.6; }
+.iv-original { border-top:1px solid var(--border); padding-top:10px; }
+.iv-original summary { cursor:pointer; font-size:14px; color:var(--green-dark); font-weight:650; }
+.iv-original p { margin-top:10px; }
+.iv-recall-meta { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); }
+.iv-recall-body h3 { font-size:18px; line-height:1.6; }
+.iv-static { margin:auto; cursor:default; }
+.iv-lang { display:flex; align-items:center; gap:8px; font-size:13px; }
+.iv-lang input { width:17px; height:17px; accent-color:var(--green-dark); }
