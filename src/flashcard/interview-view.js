@@ -12,12 +12,11 @@ export function interviewSelection(state) {
   const selected = units.find(u => u.id === saved.unit) ?? units[0]
   const level = Number.isInteger(saved.level) && saved.level >= 1 && saved.level <= 2 ? saved.level : 1
   const row = Number.isInteger(saved.row) && saved.row >= 0 && saved.row < selected.rows.length ? saved.row : 0
-  return { ...defaults(), unit: selected.id, row, level, tab: saved.tab === 'recall' ? 'recall' : 'map', lang: saved.lang === 'off' ? 'off' : 'en' }
+  return { ...defaults(), unit: selected.id, row, level, tab: 'map', lang: saved.lang === 'off' ? 'off' : 'en' }
 }
 export function editInterview(state, field, value) {
   const s = interviewSelection(state)
   if (field === 'unit' && units.some(u => u.id === value)) Object.assign(s, { unit:value, row:0 })
-  if (field === 'tab' && ['map','recall'].includes(value)) s.tab = value
   if (field === 'level' && [1,2].includes(Number(value))) s.level = Number(value)
   if (field === 'lang' && ['en','off'].includes(value)) s.lang = value
   const unit = units.find(u => u.id === s.unit)
@@ -166,21 +165,12 @@ function levelContent(row, level, english=true) {
     ${level===1&&english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
   </section>`
 }
-function recall(unit,s) {
-  const row=unit.rows[s.row]
-  return `<div class="iv-levels" aria-label="暗記レベル">${levels.map((_,i)=>btn('level',i+1,'Lv.'+(i+1),s.level===i+1)).join('')}</div>
-    <div class="iv-recall-meta"><span>${levels[s.level-1]}</span><span>${s.row+1} / ${unit.rows.length}</span></div>
-    <div class="iv-recall-body">${levelContent(row,s.level,false)}</div>
-    ${s.level===1?`<label class="iv-lang"><input type="checkbox" data-iv-lang ${s.lang==='en'?'checked':''}> English</label>${s.lang==='en'?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}`:''}
-    <div class="iv-nav">${btn('row',s.row-1,'前へ')}${btn('row',s.row+1,'次へ')}</div>`
-}
 export function renderInterview(state, deckOptions) {
   const s=interviewSelection(state), unit=units.find(u=>u.id===s.unit)
   return `<header class="fc-header"><div class="fc-title"><h1>フラッシュカード</h1><select data-fc-choice="deck" aria-label="デッキ">${deckOptions}</select></div></header>
     <section class="panel iv-panel"><label class="iv-unit">学習ユニット<select data-iv-unit>${units.map(u=>`<option value="${u.id}" ${u.id===s.unit?'selected':''}>${u.id} · ${e(u.title)}</option>`).join('')}</select></label>
-    <div class="iv-tabs">${btn('tab','map','キーワードマップ',s.tab==='map')}${btn('tab','recall','段階的暗記',s.tab==='recall')}</div>
     <h2>${e(unit.id)} · ${e(unit.title)}</h2><p class="iv-question" lang="ja">${e(unit.question)}</p>
-    ${s.tab==='map'?keywordMap(unit):recall(unit,s)}</section><p role="status" data-fc-status></p>`
+    ${keywordMap(unit)}</section><p role="status" data-fc-status></p>`
 }
 export function showInterviewDetail(host,state,index,trigger) {
   const unit=units.find(u=>u.id===interviewSelection(state).unit)
