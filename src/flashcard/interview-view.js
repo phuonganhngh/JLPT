@@ -70,25 +70,106 @@ function keywordMap(unit) {
     <div class="iv-detail" data-iv-detail-panel hidden></div>
     <details class="iv-original"><summary>原文を確認する</summary>${unit.rows.map(r=>full(r)).join('')}</details>`
 }
+// Browser-native Japanese speech; voice quality depends on the installed device voices.
+let speechJob = 0
+let activePlayer = null
+export function stopInterviewSpeech() {
+  speechJob++
+  if (activePlayer) {
+    const status=activePlayer.querySelector('[data-iv-audio-status]')
+    if(status) status.textContent='停止'
+    activePlayer=null
+  }
+  globalThis.speechSynthesis?.cancel()
+}
+const focusPhrases = {
+ '01': ['海外マーケティングマネージャー','力を入れております','約2年半','9年間','マーケティングの実践力','他部門と連携','戦略立案から実行まで','N2の取得','上達には時間が必要'],
+ '02':['人のニーズや行動','従業員のニーズ','旅行者の行動','マーケティング施策'],
+ '03':['TOKYO ECLECTIC','ブランド認知度向上と販売促進'],
+ '04A':['新たな需要を生み出す','ここに行ってみたい','検索するきっかけを作る'],
+ '04B':['非日常','新鮮な発見','旅行者の視点で再発見'],
+ '04C':['多くの人にリーチ','フォローしていない人','大きなチャンス'],
+ '04D':['十分な差別化にならない','地域文化や伝統工芸','そのホテルにしかないストーリー'],
+ '04E':['上位に表示','公式サイトを訪問しなくても','情報に強いホテル','早朝便への対応','正確で信頼できる情報'],
+ '05':['英語版公式ウェブサイトのリニューアル','既存の課題を分析','海外のお客様のニーズ','近い再生回数を獲得','効果的に活用'],
+ '06A':['施策の目的','目的が異なります','お客様の行動'],
+ '06B':['約10万回','1.05％','数字そのものだけではありません','広告予算の配分'],
+ '06C':['最終的にOTAで予約','予約の意思決定','必ずしも同じではない','行動全体'],
+ '06D':['ブランド認知度の向上','直接管理していません','売上にどのように貢献'],
+ '07':['地域ならではの文化や体験','363室','さまざまな客層','競合ホテル','口コミへの返信は確認できませんでした','信頼を高める']
+}
+function guideData(row) {
+ const unit=units.find(u=>u.rows.includes(row)), index=unit?.rows.indexOf(row)??-1
+ let phrase=speaking.units[unit?.id]?.[index]
+ if(!phrase || phrase.replaceAll('／','')!==row.jp) phrase=row.jp
+ // Group the opening list into a single fluent phrase instead of pausing after every item.
+ if(unit?.id==='01' && index===1) phrase=phrase.replace('ウェブサイトの制作、／SNS運用、／デジタル広告、／','ウェブサイトの制作、SNS運用、デジタル広告、／').replace('新規顧客獲得の促進に力を入れております','新規顧客獲得の促進に／力を入れております')
+ const emphasis=focusPhrases[unit?.id]?.[index]
+ return {phrase,emphasis,unit,index}
+}
+function speechPlayer(row) {
+ const {unit,index,phrase}=guideData(row)
+ if(!unit)return ''
+ const chunks=phrase.split(/／+/u).filter(Boolean)
+ return `<div class="iv-player" data-iv-player data-unit="${e(unit.id)}" data-row="${index}">
+ <div class="iv-player-head"><strong>音声・シャドーイング</strong><label>速度 <select data-iv-rate aria-label="再生速度"><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label></div>
+ <div class="iv-player-actions"><button type="button" class="button primary" data-iv-audio="all">▶ 全文</button><button type="button" class="button secondary" data-iv-audio="part">▶ フレーズ</button><button type="button" class="button secondary" data-iv-audio="stop">停止</button></div>
+ <div class="iv-player-nav"><button type="button" class="button secondary" data-iv-audio="prev">前へ</button><span data-iv-chunk>1 / ${chunks.length}</span><button type="button" class="button secondary" data-iv-audio="next">次へ</button></div>
+ <p class="iv-chunk" data-iv-chunk-text lang="ja">${e(chunks[0]??row.jp)}</p>
+ <small data-iv-audio-status role="status">端末の日本語音声を使用します。</small>
+ </div>`
+}
+export function handleInterviewAudio(control) {
+ const player=control.closest('[data-iv-player]')
+ if(!player)return
+ const row=units.find(u=>u.id===player.dataset.unit)?.rows[Number(player.dataset.row)]
+ if(!row)return
+ const chunks=guideData(row).phrase.split(/／+/u).filter(Boolean)
+ let i=Number(player.dataset.chunk??0)
+ const action=control.dataset.ivAudio
+ if(action==='stop'){stopInterviewSpeech();return}
+ if(action==='prev'||action==='next'){
+   stopInterviewSpeech()
+   i=Math.max(0,Math.min(chunks.length-1,i+(action==='next'?1:-1)))
+   player.dataset.chunk=String(i)
+   player.querySelector('[data-iv-chunk]').textContent=(i+1)+' / '+chunks.length
+   player.querySelector('[data-iv-chunk-text]').textContent=chunks[i]
+   return
+ }
+ const status=player.querySelector('[data-iv-audio-status]')
+ if(!globalThis.speechSynthesis||!globalThis.SpeechSynthesisUtterance){status.textContent='この端末は音声再生に対応していません。';return}
+ stopInterviewSpeech()
+ activePlayer=player
+ const job=speechJob
+ const utterance=new SpeechSynthesisUtterance(action==='all'?row.jp:chunks[i])
+ utterance.lang='ja-JP'
+ utterance.rate=Number(player.querySelector('[data-iv-rate]').value)||1
+ const voices=speechSynthesis.getVoices().filter(v=>/^ja(?:[-_]|$)/i.test(v.lang))
+ const voice=voices.find(v=>v.localService&&/enhanced|premium|拡張|高品質/i.test(v.name))??voices.find(v=>v.localService)??voices[0]
+ if(voice)utterance.voice=voice
+ status.textContent='再生中…'
+ utterance.onend=()=>{if(job===speechJob){status.textContent='再生完了 · 声に出して練習しましょう';activePlayer=null}}
+ utterance.onerror=()=>{if(job===speechJob){status.textContent='再生できません。端末の日本語音声を確認してください。';activePlayer=null}}
+ speechSynthesis.speak(utterance)
+}
 function speakingGuide(row) {
-  const unit = units.find(u=>u.rows.includes(row))
-  const index = unit?.rows.indexOf(row) ?? -1
-  const phrase = speaking.units[unit?.id]?.[index]
-  if (!phrase || phrase.replaceAll('／','') !== row.jp) return ''
-  const marked = e(phrase).replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
-  return `<details class="iv-speaking"><summary>話し方ガイド</summary>
-    <div class="iv-speaking-legend"><span>/ 短い区切り</span><span>↘ // 文末・休止</span></div>
-    <p lang="ja" class="iv-speaking-text">${marked}</p>
-    <small lang="ja">句切り・文末の練習案（OJAD未照合）。↘は文末の目安で、単語の高低アクセントではありません。</small>
-    <a href="https://gavo.t.u-tokyo.ac.jp/ojad/phrasing" target="_blank" rel="noopener noreferrer">OJADで韻律を確認する</a>
-    <a href="${e(speaking.source)}" target="_blank" rel="noopener noreferrer">参考：スズキクンの使い方</a>
-  </details>`
+ const {phrase,emphasis}=guideData(row)
+ let marked=e(phrase)
+ if(emphasis&&marked.includes(e(emphasis)))marked=marked.replace(e(emphasis),'<strong class="iv-emphasis">'+e(emphasis)+'</strong>')
+ marked=marked.replace(/。／／/gu,'。<span class="iv-pause iv-pause-long" aria-label="文末"> ↘ //</span>').replace(/／/gu,'<span class="iv-pause" aria-label="短い区切り"> / </span>')
+ return `<details class="iv-speaking"><summary>話し方ガイド</summary>
+ <div class="iv-speaking-legend"><span>/ 短い区切り</span><span>↘ // 文末・休止</span><span class="iv-emphasis">強調</span></div>
+ <p lang="ja" class="iv-speaking-text">${marked}</p>
+ <small>面接向けの句切り・強調案（OJAD未照合）。声の高さは固定せず、文脈に合わせて自然に話しましょう。</small>
+ <a href="https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing" target="_blank" rel="noopener noreferrer">OJADで韻律を確認する</a>
+ <a href="${e(speaking.source)}" target="_blank" rel="noopener noreferrer">参考：スズキクンの使い方</a>
+ </details>`
 }
 function levelContent(row, level, english=true) {
   return `<section class="iv-inline-level">
     <h3><span class="iv-level-label">Lv.${level}</span> ${levels[level-1]}</h3>
     <p lang="ja">${e(recallText(row,level))}</p>
-    ${level===1?speakingGuide(row):''}
+    ${level===1?speechPlayer(row)+speakingGuide(row):''}
     ${english?`<p class="iv-en" lang="en">${e(row.en)}</p>`:''}
     ${level===2?`<details class="iv-original"><summary>解答を見る</summary>${full(row,false)}</details>`:''}
   </section>`
@@ -117,6 +198,7 @@ export function showInterviewDetail(host,state,index,trigger) {
   if (!node) return
   const wasOpen = node.getAttribute('aria-expanded')==='true' && !panel.hidden
   host.querySelectorAll('[data-iv-detail]').forEach(el=>el.setAttribute('aria-expanded','false'))
+  stopInterviewSpeech()
   if (wasOpen) {panel.hidden=true;return}
   node.setAttribute('aria-expanded','true')
   panel.dataset.row=String(index)
