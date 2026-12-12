@@ -4,7 +4,7 @@ import { cardKey, schedule } from '../model.js'
 import { escape as e } from '../markup.js'
 import { flashcardState } from '../storage.js'
 import builtin from './marketing-interview-v2.json' with { type: 'json' }
-import { activeDirection, deckSummary, direction, gradeFlashcard, importFlashcards, modes, shuffleIds, sizes, startSession, undoGrade } from './study.js'
+import { activeDirection, deckSummary, direction, gradeFlashcard, importFlashcards, modes, sessionCandidates, shuffleIds, sizes, startSession, undoGrade } from './study.js'
 
 const languages = { japanese: 'ja', english: 'en', vietnamese: 'vi' }
 const modeLabels = { 'en-jp': 'EN → JP', 'vi-jp': 'VN → JP', 'jp-en': 'JP → EN' }
@@ -137,15 +137,17 @@ function cardView(card, profile, mode, typing) {
 }
 
 function customStudyForm(deck, settings) {
-  return `<details class="fc-settings"><summary>カスタム学習 · 追加学習</summary>
-    <form data-fc-form="custom"><div class="fc-picker">
-      <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
-      <label>枚数 <input type="number" name="size" min="1" max="${deck.cards.length}" value="${deck.cards.length}" required></label></div>
-      <div class="actions"><label><input type="checkbox" name="hard"> 苦手カードのみ</label>
-      <label><input type="checkbox" name="shuffle"> シャッフル</label>
-      <label><input type="checkbox" name="reschedule" checked> 復習スケジュールを更新</label>
-      <button type="submit" class="button primary">追加学習を始める</button></div>
-      <small>学習済みカードを対象に、復習期限の早い順に選びます。</small>
+  return `<details class="fc-custom"><summary>カスタム学習</summary>
+    <form data-fc-form="custom" class="fc-custom-form">
+      <div class="fc-custom-picker">
+        <label>テーマ <select name="group">${option('','すべて',settings.group)}${deck.groups.map(group => option(group,group,settings.group)).join('')}</select></label>
+        <label>枚数 <input type="number" name="size" min="1" max="${deck.cards.length}" value="${deck.cards.length}" required></label>
+      </div>
+      <div class="fc-custom-options"><label><input type="checkbox" name="hard"> 苦手カードのみ</label>
+      <label><input type="checkbox" name="shuffle"> シャッフル</label></div>
+      <label class="fc-custom-reschedule"><span>復習スケジュールを更新<small>FSRSに学習結果を反映</small></span><input type="checkbox" role="switch" name="reschedule" checked></label>
+      <button type="submit" class="button secondary fc-custom-start">追加学習を始める（${deck.cards.length}枚）</button>
+      <small class="fc-custom-note">復習期限の早いカードを優先します。</small>
     </form></details>`
 }
 
@@ -175,7 +177,11 @@ function view(state, message, { settingsOpen, typing }) {
   const session = profile.session
   const settings = session?.settings ?? sessionSettings
   const card = deck.cards.find(card => card.id === session?.ids[session.index])
-  const nextDue = Object.values(profile.cards).map(card => +new Date(card.due)).filter(time => time > Date.now()).sort((a,b) => a-b)[0]
+  const now = new Date()
+  const normalSettings = { group: settings.group, size: settings.size, shuffle: settings.shuffle, hard: settings.hard }
+  const available = sessionCandidates(profile, deck, normalSettings, now).length
+  const count = Math.min(available, normalSettings.size === 'all' ? available : normalSettings.size)
+  const nextDue = Object.values(profile.cards).map(card => +new Date(card.due)).filter(time => time > +now).sort((a,b) => a-b)[0]
   const total = session?.ids.length ?? 0
   const answered = session?.index ?? 0
   return `<header class="fc-header">
@@ -194,10 +200,11 @@ function view(state, message, { settingsOpen, typing }) {
       <progress value="${answered}" max="${total || 1}" aria-label="セッション進捗"></progress>
     </section>
     ${card ? cardView(card, profile, mode, typing) : `<div class="panel fc-ready">
-      <p>${total ? 'セッションが完了しました。' : session ? '条件に合う学習可能なカードがありません。' : '学習するカードをめくりましょう。'}</p>
+      <p class="fc-ready-title">${count ? count + '枚のカードを学習できます' : '現在、条件に合う学習可能なカードはありません。'}</p>
+      ${!count && summary.due ? '<p class="fc-ready-note">期限到来のカードがあります。テーマ・苦手カードの設定を確認してください。</p>' : ''}
       ${summary.completed === deck.cards.length ? '<p>デッキの全カードが定着しました。</p>' : ''}
-      ${nextDue ? `<p>次の復習 ${formatTime(nextDue)}</p>` : ''}
-      ${button('start','学習を始める','primary')}
+      ${nextDue ? `<p class="fc-ready-note">次の復習予定 ${formatTime(nextDue)}</p>` : ''}
+      ${button('start', count ? `学習を始める（${count}枚）` : '学習を始める','primary fc-normal-start')}
       ${customStudyForm(deck, settings)}
       ${profile.undo ? button('undo','取り消す') : ''}
     </div>`}
@@ -284,7 +291,17 @@ export function mountFlashcard(host) {
   }, { signal: shortcuts.signal })
 
   host.addEventListener('input', event => {
-    if (!state || event.target.name !== 'answer') return
+    if (!state) return
+    const custom = event.target.closest('[data-fc-form="custom"]')
+    if (custom) {
+      const size = custom.elements.namedItem('size')
+      const submit = custom.querySelector('button[type="submit"]')
+      submit.textContent = '追加学習を始める（' + size.value + '枚）'
+      const hint = custom.querySelector('.fc-custom-reschedule small')
+      hint.textContent = custom.elements.namedItem('reschedule').checked ? 'FSRSに学習結果を反映' : '復習予定を変更しない'
+      return
+    }
+    if (event.target.name !== 'answer') return
     const value = event.target.value
     const token = target()
     void change(current => profileChange(current, token, profile => { profile.session.answer = value }), '', '', false)
