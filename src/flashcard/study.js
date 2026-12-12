@@ -43,13 +43,22 @@ export function shuffleIds(ids, random = Math.random) {
 }
 
 const due = (card, now) => !card || +new Date(card.due) <= +now
+export const learnAheadMinutes = 20
+const learningAhead = (card, now) => card && [State.Learning, State.Relearning].includes(card.state)
+  && +new Date(card.due) <= +now + learnAheadMinutes * 60000
+const validSize = size => sizes.includes(size) || (Number.isInteger(size) && size >= 1 && size <= 5000)
 const hard = card => card && (card.lapses > 0 || card.difficulty >= 7 || card.state === State.Relearning)
 
 export function startSession(profile, deck, settings, now = new Date()) {
   const lastRatings = new Map(profile.events.map(event => [event.itemId, event.rating]))
-  const cards = deck.cards.filter(card => {
+  const eligible = deck.cards.filter(card => {
     const scheduled = profile.cards[scheduleKey(card.id)]
-    return (!settings.group || card.group === settings.group) && due(scheduled, now)
+    return (!settings.group || card.group === settings.group) && (settings.custom ? Boolean(scheduled) : due(scheduled, now))
+      && (!settings.hard || hard(scheduled) || ['Again', 'Hard'].includes(lastRatings.get(card.id)))
+  })
+  const cards = eligible.length || settings.custom ? eligible : deck.cards.filter(card => {
+    const scheduled = profile.cards[scheduleKey(card.id)]
+    return (!settings.group || card.group === settings.group) && learningAhead(scheduled, now)
       && (!settings.hard || hard(scheduled) || ['Again', 'Hard'].includes(lastRatings.get(card.id)))
   })
   const seenDue = card => profile.cards[scheduleKey(card.id)]
@@ -70,7 +79,12 @@ export function gradeFlashcard(profile, token, rating, now = new Date()) {
     || session.ids[session.index] !== token.card || !Object.hasOwn(ratings, rating)) return false
   const key = scheduleKey(token.card)
   const previous = profile.cards[key]
-  if (!due(previous, now)) return false
+  if (!session.settings.custom && !due(previous, now) && !learningAhead(previous, now)) return false
+  if (session.settings.custom && session.settings.reschedule === false) {
+    profile.undo = { key, previous: previous ?? null, historyLength: profile.events.length, session: structuredClone(session), practice: true }
+    Object.assign(session, { index: session.index + 1, answer: '', revealed: false, hint: false })
+    return true
+  }
   const historyLength = profile.events.length
   if (!previous) {
     enroll(profile, token.card, now)
@@ -85,7 +99,7 @@ export function gradeFlashcard(profile, token, rating, now = new Date()) {
 
 export function undoGrade(profile) {
   const undo = profile.undo
-  if (!undo || undo.session.id !== profile.session?.id || profile.events.length !== undo.historyLength + 1) return false
+  if (!undo || undo.session.id !== profile.session?.id || profile.events.length !== undo.historyLength + (undo.practice ? 0 : 1)) return false
   if (undo.previous) profile.cards[undo.key] = undo.previous
   else delete profile.cards[undo.key]
   profile.events.length = undo.historyLength
@@ -119,7 +133,7 @@ function checkedProfile(profile, deck) {
     && Number.isInteger(session.index) && session.index >= 0 && session.index <= session.ids.length
     && text(session.answer, 500) && typeof session.hint === 'boolean' && typeof session.revealed === 'boolean'
     && (session.settings?.group === '' || deck.groups.includes(session.settings?.group))
-    && sizes.includes(session.settings.size) && ['hard', 'shuffle'].every(name => typeof session.settings[name] === 'boolean'))
+    && validSize(session.settings.size) && ['custom', 'reschedule'].every(name => session.settings[name] === undefined || typeof session.settings[name] === 'boolean') && ['hard', 'shuffle'].every(name => typeof session.settings[name] === 'boolean'))
   if (!profile?.cards || Array.isArray(profile.cards) || typeof profile.cards !== 'object'
     || Object.entries(profile.cards).some(([key, card]) => !validSchedule(key, card))
     || !Array.isArray(profile.events) || profile.events.length > 100000
@@ -129,7 +143,7 @@ function checkedProfile(profile, deck) {
   const undo = profile.undo
   if (undo !== null && (!undo?.session || !validSession(undo.session) || !Object.hasOwn(profile.cards, undo.key)
     || undo.key !== scheduleKey(undo.session.ids[undo.session.index]) || undo.session.id !== profile.session?.id
-    || undo.session.index + 1 !== profile.session.index || undo.historyLength + 1 !== profile.events.length
+    || undo.session.index + 1 !== profile.session.index || undo.historyLength + (undo.practice ? 0 : 1) !== profile.events.length
     || (undo.previous !== null && !validSchedule(undo.key, undo.previous)))) throw new Error('取り消しデータが正しくありません。')
   return profile
 }
