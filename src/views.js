@@ -41,15 +41,55 @@ const icons = {
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5"/>',
   spark: '<path d="M12 2c0 6 4 10 10 10-6 0-10 4-10 10 0-6-4-10-10-10 6 0 10-4 10-10Z"/>',
   upload: '<path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"/>',
+  leaf: '<path d="M5 19C-1 8 13 3 21 3c0 9-4 19-15 17m-2 1 11-11"/>',
+  network: '<circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m11 7-5 9m7-9 5 9M7 18h10"/>',
+  chat: '<path d="M20 15c2-3 1-8-2-10S8 2 5 6s-2 8 1 10l-1 4 4-2c4 1 8 0 11-3Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/>',
+  bulb: '<path d="M9 17c0-2-3-4-3-7a6 6 0 0 1 12 0c0 3-3 5-3 7m-6 0h6m-6 4h6"/>',
+  target: '<circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 9-10m0 0v4m0-4h-4"/>',
+  star: '<path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',
 }
 export const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] ?? ''}</svg>`
 
 
-const learningWorldCards = [["learn","テーマ学習","つなげる","Kết nối kiến thức","テーマ別語彙・語彙マップ|語彙・文法連携|文章・会話・ストーリー","forest"],["library","語彙・文法","深める","Hiểu sâu kiến thức","語彙一覧・文法一覧|文法ファミリー|覚え方・敬語","study"],["practice","問題演習","使いこなす","Vận dụng kiến thức","語彙問題・文法問題|読解・聴解・応用問題|解答・解説","work"],["flashcard","暗記カード","定着させる","Ghi nhớ lâu dài","単語カード・文法カード|マイカード|間隔反復","chest"]]
-const learningWorldArt = {"forest":"<path d=\"M0 105Q80 30 160 100T320 80V180H0Z\" fill=\"#9eaf8a\"/><path d=\"M145 180Q210 130 145 100T180 50\" fill=\"none\" stroke=\"#f4e4c5\" stroke-width=\"22\"/><g fill=\"#52694a\"><path d=\"M20 115L65 15 110 115Z\"/><path d=\"M220 110L265 10 310 110Z\"/></g>","study":"<rect x=\"20\" y=\"20\" width=\"280\" height=\"130\" rx=\"8\" fill=\"#ad8965\"/><g fill=\"#f3e7cc\"><rect x=\"30\" y=\"30\" width=\"260\" height=\"45\"/><rect x=\"30\" y=\"85\" width=\"260\" height=\"50\"/></g><g fill=\"#728665\"><rect x=\"45\" y=\"35\" width=\"20\" height=\"40\"/><rect x=\"70\" y=\"40\" width=\"24\" height=\"35\"/><rect x=\"230\" y=\"90\" width=\"20\" height=\"45\"/><rect x=\"255\" y=\"95\" width=\"20\" height=\"40\"/></g>","work":"<rect x=\"28\" y=\"15\" width=\"110\" height=\"90\" rx=\"4\" fill=\"#c3d2bb\" stroke=\"#9b805f\" stroke-width=\"7\"/><path d=\"M83 15V105M28 60H138\" stroke=\"#9b805f\" stroke-width=\"5\"/><rect x=\"0\" y=\"120\" width=\"320\" height=\"60\" fill=\"#b89976\"/><path d=\"M180 135L250 125 280 155 205 165Z\" fill=\"#fff8e7\"/><path d=\"M245 130L275 95\" stroke=\"#53694a\" stroke-width=\"7\"/>","chest":"<rect x=\"175\" y=\"75\" width=\"125\" height=\"75\" rx=\"8\" fill=\"#aa8056\"/><path d=\"M175 75Q175 35 237 35T300 75Z\" fill=\"#c69b65\"/><rect x=\"230\" y=\"69\" width=\"18\" height=\"30\" rx=\"4\" fill=\"#f2d48d\"/><g fill=\"#fff6df\" stroke=\"#8b9b7a\"><rect x=\"35\" y=\"110\" width=\"65\" height=\"40\" rx=\"5\" transform=\"rotate(-12 35 110)\"/><rect x=\"55\" y=\"100\" width=\"65\" height=\"40\" rx=\"5\"/></g>"}
+const learningWorldCards = [
+  {
+    route: 'learn', title: 'テーマ学習', action: 'つなげる', description: 'Kết nối kiến thức', icon: 'learn',
+    features: [['leaf', 'テーマ別語彙'], ['network', '語彙マップ'], ['layers', '語彙・文法連携'],
+      ['chat', '文章・会話'], ['reading', 'ストーリー']],
+  },
+  {
+    route: 'library', title: '語彙・文法', action: '深める', description: 'Hiểu sâu kiến thức', icon: 'library',
+    features: [['learn', '語彙一覧'], ['reading', '文法一覧'], ['network', '文法ファミリー'],
+      ['bulb', '覚え方'], ['spark', '敬語']],
+  },
+  {
+    route: 'practice', title: '問題演習', action: '使いこなす', description: 'Vận dụng kiến thức', icon: 'practice',
+    features: [['target', '語彙問題'], ['reading', '文法問題'], ['listening', '読解・聴解'],
+      ['settings', '応用問題'], ['learn', '解答・解説']],
+  },
+  {
+    route: 'flashcard', title: '暗記カード', action: '定着させる', description: 'Ghi nhớ lâu dài', icon: 'layers',
+    features: [['flashcard', '単語カード'], ['reading', '文法カード'], ['star', 'マイカード'], ['refresh', '間隔反復']],
+  },
+]
+
 export function home(ctx) {
-  return `<section class="kitsune-landing"><style>.kitsune-landing{max-width:960px;margin:auto}.kw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.kw-card{display:block;overflow:hidden;text-decoration:none;color:inherit}.kw-scene{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e7ebdd}.kw-scene svg{width:100%;height:100%;display:block}.kw-scene img{position:absolute;width:38%;height:75%;object-fit:contain;bottom:0;left:31%}.kw-copy{padding:12px}.kw-copy h2{font-size:clamp(15px,2.4vw,22px);margin:0 0 6px}.kw-copy p{margin:4px 0;font-size:13px}.kw-copy strong{color:#52694a}.kw-hero{text-align:center;padding:20px 8px}.kw-hero h1{font-size:clamp(22px,4vw,36px)}.kw-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.route-home .sidebar,.route-home .mobile-nav{display:none!important}.layout.route-home{display:block;grid-template-columns:none}.route-home .workspace{margin-left:0;width:100%;padding-bottom:0}.kitsune-landing .world-stage,.kitsune-landing .growth-meter,.kitsune-landing .world-xp,.kitsune-landing .world-gate{display:none}.kitsune-landing .pet-home{margin-bottom:20px}</style>${ctx.data.game.focus ? '' : foxWorld(ctx.data.game, growth(ctx.data.game), { hideProgress: true })}<h2>学習メソッド</h2><div class="kw-grid">${learningWorldCards.map(([route,title,verb,vi,features,scene])=>`<article class="panel kw-card"><div class="kw-scene"><svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#e7ebdd"/>${learningWorldArt[scene]}</svg>${illustration('fox-baby')}</div><div class="kw-copy"><h2>${title}</h2><strong>${verb}</strong><p lang="vi">${vi}</p><hr>${features.split('|').map(f=>`<p>${f}</p>`).join('')}</div></article>`).join('')}</div></section>`
+  return `<section class="kitsune-landing">
+    ${ctx.data.game.focus ? '' : foxWorld(ctx.data.game, growth(ctx.data.game), { hideProgress: true })}
+    <h2 class="kw-section-title" lang="ja">学習メソッド</h2>
+    <div class="kw-grid">${learningWorldCards.map(card => `
+      <article class="panel kw-card" aria-labelledby="kw-${card.route}-title">
+        <div class="kw-scene kw-scene-${card.route}" aria-hidden="true"></div>
+        <div class="kw-copy">
+          <h3 id="kw-${card.route}-title" lang="ja">${icon(card.icon)}${card.title}</h3>
+          <strong class="kw-action" lang="ja">${card.action}</strong>
+          <p lang="vi">${card.description}</p>
+          <ul class="kw-features" lang="ja">${card.features.map(([id, label]) =>
+            `<li>${icon(id)}<span>${label}</span></li>`).join('')}</ul>
+        </div>
+      </article>`).join('')}</div>
+  </section>`
 }
 
 const nav = [

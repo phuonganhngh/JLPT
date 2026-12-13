@@ -371,3 +371,36 @@ button.gf-node { cursor: pointer; }
 
 /* Keep example provenance in markup, but omit standalone source labels in the learning UI. */
 .gf-usage dd > small[lang="ja"] { display: none; }
+
+.route-home .sidebar, .route-home .mobile-nav { display: none; }
+.layout.route-home { display: block; grid-template-columns: none; }
+.route-home .workspace { margin-left: 0; width: 100%; padding-bottom: 0; }
+.kitsune-landing { max-width: 960px; margin-inline: auto; }
+.kitsune-landing .world-stage, .kitsune-landing .growth-meter,
+.kitsune-landing .world-xp, .kitsune-landing .world-gate { display: none; }
+.kitsune-landing .pet-home { margin-bottom: 20px; }
+.kw-section-title { margin: 0 0 12px; }
+.kw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 2.1vw, 20px); }
+.kw-card { display: flex; flex-direction: column; position: relative; min-width: 0; overflow: hidden; color: var(--text);
+  text-decoration: none; border-radius: clamp(14px, 2.8vw, 24px); background: var(--card); }
+.kw-scene { aspect-ratio: 3 / 2; background-color: var(--green-light);
+  background-image: url('./assets/home/learning-methods.webp'); background-size: 200% 200%; background-repeat: no-repeat; }
+.kw-scene-library { background-position: right top; }
+.kw-scene-practice { background-position: left bottom; }
+.kw-scene-flashcard { background-position: right bottom; }
+.kw-copy { --kw-inset: clamp(8px, 2.5vw, 22px); position: relative; flex: 1;
+  padding: 0 var(--kw-inset) var(--kw-inset); background: var(--card); }
+.kw-copy::before { content: ''; position: absolute; z-index: 0; left: 0; right: 0; bottom: calc(100% - 1px);
+  height: clamp(15px, 5.7vw, 47px); background: var(--card);
+  border-radius: 26% 67% 0 0 / 100% 95% 0 0; pointer-events: none; }
+.kw-copy h3 { display: flex; align-items: center; gap: clamp(4px, 1.15vw, 10px);
+  position: relative; margin: -.4em 0 4px; font-size: clamp(13px, 4vw, 24px); line-height: 1.35; }
+.kw-copy h3 svg { width: 1.24em; height: 1.24em; flex: none; color: var(--green); }
+.kw-action { display: block; color: var(--green-dark); font-size: clamp(13px, 3.7vw, 25px); line-height: 1.4; }
+.kw-copy p { margin: 0; color: var(--muted); font-size: clamp(11px, 3.15vw, 16px); }
+.kw-features { display: grid; gap: 3px; max-width: 100%; list-style: none;
+  margin: 6px 0 0; padding: 7px 0 0; border-top: 1px solid var(--border);
+  font-size: clamp(10px, 2.95vw, 15px); line-height: 1.5; }
+.kw-features li { display: flex; align-items: flex-start; gap: 5px; min-width: 0; }
+.kw-features li svg { width: 1.05em; height: 1.05em; margin-top: .22em; flex: none; color: var(--brown); }
+.kw-features li span { overflow-wrap: anywhere; }
