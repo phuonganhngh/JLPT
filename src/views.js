@@ -239,7 +239,7 @@ export function keigoMaster() {
 
 export function library(ctx) {
   const { query = '', domain = '', page = 0, familyMode = 'list' } = ctx.ui
-  const kind = ['grammar','topic'].includes(ctx.ui.kind) ? ctx.ui.kind : 'vocabulary'
+  const kind = ctx.ui.kind === 'grammar' ? 'grammar' : 'topic'
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
   const matches = item => (!domain || item.domains.includes(domain)) && (!keyword ||
@@ -261,7 +261,7 @@ export function library(ctx) {
   const unmatched = filtered.filter(item => !grammarFamilySources.some(family => family.forms.some(form => familyFormMatches(form,item))))
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
     (ctx.level === 'N3' ? n3Materials(Boolean(ctx.data.packs[hostedN3Id])) : '') +
-    tabs([['vocabulary','語彙'],['grammar','文法'],['topic','テーマ']],kind,'library-tab') +
+    tabs([['topic','テーマ'],['grammar','文法']],kind,'library-tab') +
     (kind === 'topic' ? `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${ctx.level === 'N3' ? ctx.lessons.map(lesson => `<a class="panel topic-item" href="#learn"><span class="mini-icon green">${icon('learn')}</span><span>${escape(lesson.title)}</span></a>`).join('') : domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>` : '') +
     `<form class="panel filters" data-form="search" aria-label="${ui.filters}"><label class="search">${icon('search')}<input type="search" name="query" aria-label="${ui.keyword}" placeholder="${ui.searchPlaceholder}" value="${escape(query)}"></label>
