@@ -241,19 +241,20 @@ function render(petEvent) {
   if (ctx.needsCourseUpdate && ctx.level === 'N1' && ['today', 'library'].includes(ctx.route)) {
     root.querySelector('main').insertAdjacentHTML('afterbegin', views.courseUpdateNotice())
   }
+  const showPetRoom = ctx.route === 'home' || ctx.route === 'today'
   if (ctx.route !== petRoute) {
-    if (ctx.route === 'today') petEvent ??= { name: 'greet', source: 'opening' }
+    if (showPetRoom) petEvent ??= { name: 'greet', source: 'opening' }
     if (ctx.lesson && ['learn', 'practice'].includes(ctx.route)) petEvent ??= { name: 'study', source: 'opening' }
     petRoute = ctx.route
   }
   const showStudyPet = ['learn', 'practice', 'review', 'reading'].includes(ctx.route)
-  if (ctx.data.game.focus || (!showStudyPet && ctx.route !== 'today')) return pet.mount(null)
+  if (ctx.data.game.focus || (!showStudyPet && !showPetRoom)) return pet.mount(null)
   const { stage } = growth(ctx.data.game)
   if (showStudyPet) {
     const anchor = root.querySelector('.drill-feedback, .unit-pet-anchor') ?? root.querySelector('.section-heading')
     anchor?.insertAdjacentHTML('afterend', learningPet(ctx.data.game, stage))
   }
-  pet.mount(root.querySelector('[data-pet-scene]'), { route: ctx.route, stage, pose: ctx.route === 'today' ? ctx.data.game.pose : 'sitting' }, petEvent)
+  pet.mount(root.querySelector('[data-pet-scene]'), { route: ctx.route, stage, room: showPetRoom, pose: showPetRoom ? ctx.data.game.pose : 'sitting' }, petEvent)
 }
 
 function learningReaction(name, previous) {

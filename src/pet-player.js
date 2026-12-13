@@ -189,7 +189,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const controls = scene.closest('[data-pet-home]')?.querySelectorAll('.pet-items button') ?? []
     for (const control of controls) control.toggleAttribute('data-active', control.dataset.petAction === activeControl)
     scene.style.setProperty('--pet-room-offset', `${roomOffset}%`)
-    if (config.route !== 'today') scene.hidden = move.name === 'idle'
+    if (!config.room) scene.hidden = move.name === 'idle'
     sprite(move.cue)
   }
 
@@ -209,7 +209,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
         paint()
       }
       timer = setTimeout(schedule, Math.max(10, deadline - time))
-    } else if (config.route === 'today' && config.pose === 'sitting' && state?.name !== 'rest' && !reduced()) {
+    } else if (config.room && config.pose === 'sitting' && state?.name !== 'rest' && !reduced()) {
       nextIdle = nextIdle > time ? nextIdle : time + idleDelay(random)
       timer = setTimeout(() => {
         nextIdle = 0
@@ -302,7 +302,7 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       touch(stroke.control)
       stroke = null
     }
-    if (!scene || config.route !== 'today' || reduced() || paused() || (state?.pose ?? config.pose) === 'sleeping') return
+    if (!scene || !config.room || reduced() || paused() || (state?.pose ?? config.pose) === 'sleeping') return
     if (!event.target.closest('.fox-world') || now() - lastLook < 380) return
     lastLook = now()
     const bounds = scene.getBoundingClientRect()
