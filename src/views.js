@@ -17,7 +17,7 @@ import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
 import { n3GrammarContrast } from './n3-adventure-content.js'
-import { adventureTotals } from './n3-adventure-view.js'
+import { adventureTotals, adventureWorlds } from './n3-adventure-view.js'
 import { hostedN3Id } from './hosted-course.js'
 import { ui, dimensionsJa, ratingsJa, statusesJa, domainsJa, unitStagesJa, unitTitlesJa } from './ui-ja.js'
 
@@ -165,43 +165,16 @@ export function today(ctx) {
   const numbers = counts(ctx)
   const game = ctx.data.game
   const summary = growth(game)
-  const unit = ctx.lesson
-  const progress = unit ? ctx.data.units[unit.id] ?? 0 : 0
-  const unitAvailable = Boolean(unit)
-  const complete = unit && progress === unit.stages.length
-  const locked = ctx.level === 'N1' && ctx.needsUnlock
-  const courseAction = ctx.level === 'N3' ? link('library', 'N3 学習教材', 'primary')
-    : locked ? link('unlock', ui.n1Unlock, 'primary') : link('settings', ui.importCourse, 'primary')
   return `<div class="welcome">
       <p class="date-heading">${escape(new Intl.DateTimeFormat('ja-JP', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))}</p>
       <h1>${game.focus ? ui.today : ui.todayWithFox}</h1></div>
     <div class="today-layout">
       ${game.focus ? '' : foxWorld(game, summary)}
-      <div class="section-line"><h2>${ui.tasks}</h2><span class="pill green">${ctx.level}</span></div>
-      <div class="today-tasks">
-        <section class="panel task-card task-review"><span class="mini-icon green">${icon('refresh')}</span>
-          <h3>${ui.review}</h3><strong class="task-number">${fmt(numbers.due)}</strong><p>${ui.due}${numbers.overdue ? ` · ${ui.overdue} ${fmt(numbers.overdue)}枚` : ''}</p>
-          <small>${ui.recognition} ${fmt(numbers.recognition)} · ${ui.production} ${fmt(numbers.production)}</small>${link('review', `${ui.openReview} ${icon('arrow')}`, 'secondary')}</section>
-        <section class="panel task-card task-learn"><span class="mini-icon lilac">${icon('learn')}</span>
-          <h3>${ui.currentUnit}</h3><strong>${unitAvailable ? (unitTitlesJa[unit.id] ?? escape(unit.title)) : `${ctx.level}${ui.course}`}</strong>
-          <p${unitAvailable ? '' : ' lang="vi"'}>${unitAvailable ? (complete ? ui.done : `${ui.stage} ${progress + 1}/${unit.stages.length}`) : 'Mở giáo trình để bắt đầu học.'}</p>
-          ${unitAvailable ? link('learn', `${complete ? ui.chooseUnit : progress ? ui.resume : ui.start} ${icon('arrow')}`, 'primary') : ctx.level === 'N2' ? link('reading/n2', 'N2 読解', 'primary') : courseAction}</section>
-        <section class="panel task-card task-goals"><span class="mini-icon amber">${icon('spark')}</span>
-          <h3>${ui.goal}</h3>
-          <ul class="daily-goals">${[[summary.reviewsToday >= 5, `${ui.fiveReviews} · ${Math.min(summary.reviewsToday, 5)}/5`], [summary.learnedToday, ui.oneExercise], [summary.readToday, ui.oneReading]].map(([done, text]) =>
-            `<li><span class="${done ? 'goal-done' : ''}" aria-label="${done ? ui.done : ui.pending}">${done ? icon('check') : ''}</span>${text}</li>`).join('')}</ul></section>
-      </div>
-      <div class="today-extra">
-        <section class="quick-section"><h2>${ui.independent}</h2><div class="quick-list">
-          ${quick('practice', 'practice', 'lilac', ui.practice, 'Luyện ngữ pháp và tự viết câu tiếng Nhật')}
-          ${quick('reading', 'reading', 'amber', ui.reading, 'Tìm từ và mẫu câu đã học trong bài đọc')}
-        </div></section>
-        ${game.focus ? '' : rewardsStrip(game)}
-        <section class="panel snapshot"><div class="snapshot-title"><h2>${ctx.level}${ui.course}</h2>${link('library', ui.openLibrary, 'text-button')}</div>
+      <section class="panel snapshot"><div class="snapshot-title"><h2>${ctx.level}${ui.course}</h2>${link('library', ui.openLibrary, 'text-button')}</div>
           <div class="snapshot-rows"><div><span>${ui.vocabulary}</span><strong>${fmt(numbers.vocab)}</strong></div><div><span>${ui.grammar}</span><strong>${fmt(numbers.grammar)}</strong></div></div>
           <div class="progress-bar"><span style="width:${ctx.items.length ? numbers.learned / ctx.items.length * 100 : 0}%"></span></div>
           <p>${ui.started} ${fmt(numbers.learned)} / ${fmt(ctx.items.length)}項目</p></section>
-      </div>
+      ${ctx.level === 'N3' ? adventureWorlds() : ''}
     </div>`
 }
 
