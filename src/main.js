@@ -51,7 +51,7 @@ const routes = {
   media: mediaView,
   flashcard: () => '<section class="flashcard" data-flashcard><p data-fc-status role="status">読み込み中…</p></section>',
   kanji: netKanjiView,
-  today: ctx => ctx.level === 'N3' ? adventureView(ctx) : views.today(ctx), adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
+  today: views.today, adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
   progress: views.progress, review: views.review,
   'my-dictionary': ctx => dictionaryDeckView(ctx, dictionarySessions.get(ctx.level)),
   'dictionary-detail': dictionaryDetailView,
