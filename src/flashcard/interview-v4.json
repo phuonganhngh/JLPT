@@ -438,5 +438,24 @@
         "en": "I believe responding to guest reviews is not only a way to communicate with existing guests but also an opportunity to build trust with potential guests who are considering a booking."
       }
     ]
+  },
+  {
+    "id": "08",
+    "title": "逆質問",
+    "question": "何かご質問はありますか。",
+    "rows": [
+      {
+        "keyword": "役割・業務分担",
+        "vi": "Phân chia vai trò và công việc",
+        "jp": "現在の広報担当とデジタルマーケティングマネージャーでは、どのように役割や業務を分担されていますか。",
+        "en": "How are roles and responsibilities currently divided between the PR representative and the Digital Marketing Manager?"
+      },
+      {
+        "keyword": "期待される成果",
+        "vi": "Kết quả kỳ vọng",
+        "jp": "今回のポジションに最も期待されている成果は何でしょうか。",
+        "en": "What are the most important outcomes expected from this position?"
+      }
+    ]
   }
 ]
