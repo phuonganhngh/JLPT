@@ -11,6 +11,7 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
+import { grammarFamilyDetail } from './grammar-family-detail.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
@@ -278,6 +279,7 @@ export function detail(ctx, item) {
   <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
   <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
+  ${grammarFamilyDetail(ctx, item)}
   ${memory ? grammarMemorySection(memory, item.id, ctx.level === 'N3') : ''}
   ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
     ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}

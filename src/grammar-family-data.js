@@ -1,0 +1,97 @@
+// Explanations and mnemonic wording compiled from the supplied lesson transcripts.
+// Catalog IDs are included only where the grammar and its sense were verified.
+export const grammarFamilySources = [
+  {
+    title: '限り', core: 'Giới hạn đối tượng, thời điểm hoặc phạm vi thông tin.',
+    source: '講義 7 · 00:00–19:01',
+    forms: [
+      { jp: 'に限る', ids: ['g-n3-riki-014'], tail: 'る', cue: 'る → ru', hook: 'Ru con là nhất.', vi: '… là tốt nhất', example: ['疲れた日は早く寝るに限る。', 'Ngày mệt mỏi thì đi ngủ sớm là nhất.'], note: 'Mẹo dùng cho nghĩa lựa chọn tốt nhất. Khi nói về người tham gia, 参加者は学生に限る có nghĩa là chỉ giới hạn ở sinh viên.' },
+      { jp: 'に限り', tail: 'り', cue: 'り → Ly', hook: 'Chỉ Ly mới được đối xử đặc biệt.', vi: 'Chỉ dành cho…' },
+      { jp: 'に限らず', tail: 'ず', cue: 'ず → Du', hook: 'Không chỉ Ly mà Du cũng được.', vi: 'Không chỉ giới hạn ở…' },
+      { jp: 'に限って', tail: 'って', cue: 'て → tiền', hook: 'Riêng chuyện tiền thì đen khác thường.', vi: 'Cứ đúng vào lúc…', example: ['忙しい時に限ってバスが来ない。', 'Cứ đúng lúc bận thì xe buýt lại không đến.'] },
+      { jp: 'に限ったことではない', vi: 'Không chỉ riêng trường hợp này', note: 'Thường kết thúc một nhận định. に限らず thường nối sang phần tiếp theo.' },
+      { jp: '限りだ', tail: 'だ', cue: 'だ → đã', hook: 'Thật là đã!', vi: 'Vô cùng…', note: 'Dùng để nhấn mạnh mức độ cảm xúc.' },
+      { jp: '限りで／を限りに', ids: ['g-d219c4261f7653c6d4af','g-75b469ee8686facd1a38'], cue: 'で → đến', hook: 'Đến hạn chót.', vi: 'Lấy đó làm mốc cuối', note: '今日限りで chỉ mốc kết thúc. 知る限りでは giới hạn điều nói theo những gì mình biết.' },
+      { jp: '限りは', tail: 'は', cue: 'は → quà', hook: 'Chừng nào còn quà thì còn qua.', vi: 'Chừng nào còn…' },
+      { jp: '限っては', vi: 'Riêng về trường hợp…' },
+      { jp: 'とは限らない', ids: ['g-n3-riki-038'], vi: 'Không hẳn là…' },
+      { jp: '限りがない', vi: 'Không có giới hạn' },
+      { jp: '限りでは', tail: 'では', vi: 'Theo phạm vi mình biết', note: 'Nhớ qua cụm 見る・聞く・調べる・知る ＋ 限りでは.', example: ['私が知る限りでは、変更はありません。', 'Theo những gì tôi biết, không có thay đổi.'] },
+    ],
+  },
+  {
+    title: 'だけ', core: 'Khoanh phạm vi hoặc nêu mức độ tối đa.',
+    source: '講義 9 · だけの10項目',
+    forms: [
+      { jp: 'だけ', vi: 'Chỉ…' },
+      { jp: 'できるだけ', vi: 'Hết mức có thể', note: 'Ở đây だけ biểu thị mức tối đa trong phạm vi có thể.' },
+      { jp: 'だけでなく', tail: 'でなく', vi: 'Không chỉ…' },
+      { jp: 'だけなら', tail: 'なら', vi: 'Nếu chỉ…' },
+      { jp: 'だけで', tail: 'で', vi: 'Chỉ cần / chỉ bằng…' },
+      { jp: 'だけに', ids: ['g-64da5743b239a1bc73da'], tail: 'に', vi: 'Chính vì… nên càng…', note: 'Nêu lý do làm cho kết quả hoặc cảm xúc càng rõ.' },
+      { jp: 'だけにする', tail: 'にする', vi: 'Chỉ chọn…' },
+      { jp: 'だけあって', ids: ['g-0276f53ccf93d68c03de'], tail: 'あって', vi: 'Quả là… có khác', note: 'Kết quả đúng như kỳ vọng từ năng lực hoặc hoàn cảnh đã nêu.' },
+      { jp: 'だけのことはある', tail: 'のことはある', vi: 'Quả xứng đáng…' },
+      { jp: 'だけましだ', tail: 'ましだ', vi: 'Vậy còn may', note: 'So với một khả năng tệ hơn.' },
+      { jp: 'だけいい', tail: 'いい', vi: 'Ít ra… vẫn tốt' },
+    ],
+  },
+  {
+    title: 'よう', core: 'Cách nối cho biết よう đóng vai trò gì.',
+    source: '講義 4 · 01:41, 08:13–10:45 / 講義 6 · 125–143行',
+    art: 'similarity',
+    forms: [
+      { jp: 'ように', idsOnly: true, ids: ['g-n3-riki-066'], aliases: ['Nのように'], vi: 'Giống như…', note: 'Với nghĩa so sánh, nối danh từ bằng の.', example: ['鳥のように飛ぶ。', 'Bay như chim.'] },
+      { jp: 'ようだ', idsOnly: true, ids: ['g-n3-riki-065'], vi: 'Giống như / cứ như…' },
+      { jp: 'ようとする', ids: ['g-n3-riki-053'], tail: 'とする', cue: 'と → tớ', hook: 'Tớ có ý định.', vi: 'Định làm / cố làm / sắp', note: 'Lấy thể ý hướng, chẳng hạn 食べよう, rồi thêm とする. Một sự việc sắp bắt đầu có thể dùng 始まろうとしている.' },
+      { jp: 'ようとしない', tail: 'としない', cue: 'と → tớ', hook: 'Tớ không có ý định.', vi: 'Không chịu / không định làm' },
+      { jp: 'ようとした', tail: 'とした', cue: 'と → tớ', hook: 'Tớ vừa định.', vi: 'Vừa định / đã cố làm' },
+      { jp: 'ようがない', vi: 'Không có cách nào…', note: 'Dùng thân ます của động từ.', example: ['説明しようがない。', 'Không có cách nào giải thích.'] },
+    ],
+  },
+  {
+    title: '敬語', core: 'Nhìn ai làm hành động và ai nhận hành động.',
+    source: '講義 1 · 09:16, 14:58 / 講義 3 · 00:01:27, 00:11:21',
+    art: 'pear',
+    forms: [
+      { jp: 'お～になる', vi: 'Tôn kính ngữ 〈な〉' },
+      { jp: 'お～する', vi: 'Khiêm nhường ngữ 〈し〉' },
+      { jp: 'てくださる', cue: 'が → くださり', hook: 'Nhớ がさ.', vi: 'Người kia làm cho mình', example: ['先生が教えてくださる。', 'Thầy/cô dạy cho mình.'] },
+      { jp: 'ていただく', ids: ['g-215e8c123b8b8f42a402'], cue: 'に → いただき', hook: 'Nhớ âm hàng い.', vi: 'Mình được người kia làm cho', example: ['先生に教えていただく。', 'Mình được thầy/cô dạy.'] },
+    ],
+  },
+  {
+    title: 'こそ', core: 'Làm nổi phần đứng ngay trước こそ.',
+    source: '講義 5 · 00:11:55, 00:16:17 / 講義 8 · 00:07:45',
+    art: 'hair',
+    forms: [
+      { jp: 'こそ', ids: ['g-n3-riki-055'], vi: 'Chính…' },
+      { jp: 'ばこそ', ids: ['g-4cc179f990fd4f15f648'], cue: 'ばこそ', hook: 'Ba con sói.', vi: 'Chính vì… mà…' },
+      { jp: 'こそすれ', vi: 'Có… chứ không…', example: ['白髪は増えこそすれ、減ることはない。', 'Tóc bạc chỉ có tăng chứ không giảm.'] },
+    ],
+  },
+  {
+    title: '呼応表現', core: 'Tìm mối quan hệ giữa tín hiệu phía trước và phần theo sau.',
+    source: '講義 2 · 02:09 / 講義 5 · 00:07:08 / 講義 8 · 00:09:27–00:10:26',
+    art: 'pairs',
+    forms: [
+      { jp: 'ても／でも', ids: ['g-n3-riki-030'], aliases: ['たとえ～ても'], vi: 'Cho dù…' },
+      { jp: 'としても', vi: 'Ngay cả giả sử…' },
+      { jp: 'ようと／ようが', ids: ['g-b8fce5e6750010eacb3e'], vi: 'Dẫu cho…' },
+      { jp: 'てはじめて', ids: ['g-n3-riki-102'], aliases: ['て初めて'], cue: 'て → tay', hook: 'Sau khi cầm tay em, anh mới biết thế nào là yêu.', vi: 'Sau khi… mới…' },
+      { jp: '手前', ids: ['g-20e1ced41a80df397ac5'], vi: 'Vì thể diện hoặc hoàn cảnh' },
+      { jp: 'ざるを得ない', vi: 'Buộc phải…' },
+    ],
+  },
+  {
+    title: 'べ', core: 'Tách lời khuyên, điều đáng lẽ nên làm và mục đích.',
+    source: '講義 8 · 00:03:09–00:03:52',
+    forms: [
+      { jp: 'べきだ', ids: ['g-n3-riki-049'], vi: 'Nên làm…' },
+      { jp: 'べきだった', tail: 'だった', vi: 'Lẽ ra nên làm…', note: 'Thường gợi việc đáng lẽ nên làm đã không được thực hiện. Đọc tình huống để xác định.' },
+      { jp: 'べきところを', ids: ['g-1a1daf6339736d8777a9'], vi: 'Lẽ ra nên… vậy mà…' },
+      { jp: 'べく', vi: 'Để…' },
+      { jp: 'んがため', vi: 'Nhằm…', note: 'Cùng diễn đạt mục đích với べく, với cách kết hợp riêng.' },
+    ],
+  },
+]
