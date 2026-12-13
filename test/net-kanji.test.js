@@ -8,7 +8,8 @@ test('Nét Kanji has a peer tab and keeps the three JLPT levels independent',asy
  assert.match(source,/!\['home','kanji','media'\]\.includes\(ctx\.route\) && ctx\.level === level/)
  const main=await readFile(new URL('../src/main.js',import.meta.url),'utf8')
  assert.match(main,/if \(ctx\.route === 'home' \|\| ctx\.route === 'media' \|\| ctx\.route === 'kanji'/)
- assert.match(source,/\.route-home \.sidebar,\.route-home \.mobile-nav\{display:none!important\}/)
+ const styles=await readFile(new URL('../src/style.css',import.meta.url),'utf8')
+ assert.match(styles,/\.route-home \.sidebar,\s*\.route-home \.mobile-nav\s*\{\s*display:\s*none\s*;\s*\}/)
  assert.match(netKanjiView(),/src="\.\/net-kanji\/index\.html(?:\?v=[a-f0-9]+)?"/)
 })
 test('private library links are consumed locally and removed from the address',()=>{
