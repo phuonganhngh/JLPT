@@ -366,6 +366,14 @@ async function dispatch(button) {
       await save(next => updateGame(next.game, { focus: !next.game.focus }))
       notice = data.game.focus ? 'Đã bật chế độ tập trung.' : 'Đã tắt chế độ tập trung.'
       break
+    case 'library-tab':
+      if (!['vocabulary','grammar','topic'].includes(value)) return
+      Object.assign(ui, {kind:value, query:'', domain:'', page:0, familyMode:'list'})
+      break
+    case 'library-mode':
+      if (!['list','family'].includes(value)) return
+      Object.assign(ui, {familyMode:value, page:0})
+      break
     case 'topic':
       if (!domainMap[Number(value)]) return
       ui.domain = ui.domain === domainMap[Number(value)][0] ? '' : domainMap[Number(value)][0]
