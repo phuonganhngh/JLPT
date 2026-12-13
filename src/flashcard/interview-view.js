@@ -5,8 +5,8 @@ import answerMaps from './interview-answer-maps.json' with { type: 'json' }
 
 export const interviewId = 'interview-answer-v4'
 export const interviewTitle = '面接 02 · 回答暗記'
-const units = sourceUnits.filter(u => u.id !== '04C')
-const unitNumber = u => ({ '04D': '04C', '04E': '04D' })[u.id] ?? u.id
+const units = sourceUnits.filter(u => !['04C','04D'].includes(u.id))
+const unitNumber = u => ({ '04E': '04C' })[u.id] ?? u.id
 export const interviewUnits = units
 const levels = ['全文', '穴埋め']
 const defaults = () => ({ unit: '01', tab: 'map', level: 1, row: 0, lang: 'en' })
