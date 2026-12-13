@@ -60,7 +60,14 @@ const routes = {
   ...(lockedCourse ? { unlock: views.unlock } : {}),
 }
 let data
-let level = 'N1'
+const levelStorageKey = 'kitsune-active-level'
+function restoredLevel() {
+  try {
+    const saved = sessionStorage.getItem(levelStorageKey)
+    return ['N1', 'N2', 'N3'].includes(saved) ? saved : 'N1'
+  } catch { return 'N1' }
+}
+let level = restoredLevel()
 let ui = {}
 let toastTimer
 let busy = false
@@ -191,6 +198,7 @@ function render(petEvent) {
   else if (location.hash === '#library/n3') level = 'N3'
   if (dokkaiLocation(location.hash)) level = 'N2'
   if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
+  try { sessionStorage.setItem(levelStorageKey, level) } catch { /* Storage may be unavailable. */ }
   const ctx = context()
   unmountAdventure?.()
   unmountMedia?.()
