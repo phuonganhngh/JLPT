@@ -1,10 +1,12 @@
-import units from './interview-v4.json' with { type: 'json' }
+import sourceUnits from './interview-v4.json' with { type: 'json' }
 import { escape as e } from '../markup.js'
 import speaking from './interview-speaking.json' with { type: 'json' }
 import answerMaps from './interview-answer-maps.json' with { type: 'json' }
 
 export const interviewId = 'interview-answer-v4'
 export const interviewTitle = '面接 02 · 回答暗記'
+const units = sourceUnits.filter(u => u.id !== '04C')
+const unitNumber = u => String(units.indexOf(u)+1).padStart(2,'0')
 export const interviewUnits = units
 const levels = ['全文', '穴埋め']
 const defaults = () => ({ unit: '01', tab: 'map', level: 1, row: 0, lang: 'en' })
@@ -277,8 +279,8 @@ function levelContent(row, level, english=true) {
 export function renderInterview(state, deckOptions) {
   const s=interviewSelection(state), unit=units.find(u=>u.id===s.unit)
   return `<header class="fc-header"><div class="fc-title"><h1>フラッシュカード</h1><select data-fc-choice="deck" aria-label="デッキ">${deckOptions}</select></div></header>
-    <section class="panel iv-panel"><label class="iv-unit">学習ユニット<select data-iv-unit>${units.map(u=>`<option value="${u.id}" ${u.id===s.unit?'selected':''}>${u.id} · ${e(u.title)}</option>`).join('')}</select></label>
-    <h2>${e(unit.id)} · ${e(unit.title)}</h2><p class="iv-question" lang="ja">${e(unit.question)}</p>
+    <section class="panel iv-panel"><label class="iv-unit">学習ユニット<select data-iv-unit>${units.map(u=>`<option value="${u.id}" ${u.id===s.unit?'selected':''}>${unitNumber(u)} · ${e(u.title)}</option>`).join('')}</select></label>
+    <h2>${unitNumber(unit)} · ${e(unit.title)}</h2><p class="iv-question" lang="ja">${e(unit.question)}</p>
     ${keywordMap(unit)}</section><p role="status" data-fc-status></p>`
 }
 export function showInterviewDetail(host,state,index,trigger) {
