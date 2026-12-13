@@ -403,7 +403,7 @@ async function dispatch(button) {
       return
     case 'level':
       if (!levels.includes(value)) return
-      if (ctx.route === 'media' || ctx.route === 'kanji' || value !== 'N3' && (ctx.route === 'adventure' || ctx.hash.startsWith('#review/n3'))) {
+      if (ctx.route === 'home' || ctx.route === 'media' || ctx.route === 'kanji' || value !== 'N3' && (ctx.route === 'adventure' || ctx.hash.startsWith('#review/n3'))) {
         history.replaceState(history.state, '', '#today')
       }
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
