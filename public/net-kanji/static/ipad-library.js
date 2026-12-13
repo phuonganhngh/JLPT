@@ -82,7 +82,9 @@ function validateEntry(e,books){
   if(!Array.isArray(e.rect)||e.rect.length!==4||e.rect.some(n=>!Number.isFinite(n)||n<0||n>1)||e.rect[2]-e.rect[0]<=.005||e.rect[3]-e.rect[1]<=.005)throw Error('Vùng trích không hợp lệ.');
 }
 async function search(q){if(!isHan(q))throw Error('Hãy nhập đúng một Hán tự.');const [catalog,books,entries,mentions]=await Promise.all([catalogReady,all('books'),all('entries'),all('mentions')]),byId=new Map(books.map(b=>[b.id,b]));
-  const found=entries.filter(e=>!e.deleted&&byId.has(e.book_id)&&(e.character+e.related).includes(q)).map(e=>({...e,title:byId.get(e.book_id).title,group:unique(e.character+e.related)})).sort((a,b)=>(a.review_status==='pending')-(b.review_status==='pending'));
+  const printedPages=new Map(catalog.book_pages.map(p=>[`${p.book_id}:${p.page}`,p]));
+  const sourceLocation=e=>{const p=printedPages.get(`${e.book_id}:${e.page}`);return {volume:p?.volume,printed_page:p?.printed_page};};
+  const found=entries.filter(e=>!e.deleted&&byId.has(e.book_id)&&(e.character+e.related).includes(q)).map(e=>({...e,...sourceLocation(e),title:byId.get(e.book_id).title,group:unique(e.character+e.related)})).sort((a,b)=>(a.review_status==='pending')-(b.review_status==='pending'));
   const groups=catalog.source_groups.filter(g=>byId.has(g.source_book_id)&&g.members.includes(q)).map(g=>{
     const pages=catalog.book_pages.filter(p=>byId.has(p.book_id)&&p.volume===g.volume&&p.printed_page>=g.first_page&&p.printed_page<=g.last_page).sort((a,b)=>a.printed_page-b.printed_page).map(p=>({...p,title:byId.get(p.book_id).title}));
     const present=new Set(pages.map(p=>p.printed_page));
@@ -92,7 +94,7 @@ async function search(q){if(!isHan(q))throw Error('Hãy nhập đúng một Hán
     const page=catalog.book_pages.find(p=>p.book_id===e.book_id&&p.page===e.page),book=catalog.books.find(b=>b.id===e.book_id);
     return {book_id:e.book_id,title:book.title,page:e.page,volume:page?.volume,printed_page:page?.printed_page};
   });
-  return{character:q,entries:found,source_groups:groups,unavailable_sources,mentions:mentions.filter(m=>m.character===q&&byId.has(m.book_id)).slice(0,100).map(m=>({...m,title:byId.get(m.book_id).title}))};
+  return{character:q,entries:found,source_groups:groups,unavailable_sources,mentions:mentions.filter(m=>m.character===q&&byId.has(m.book_id)).slice(0,100).map(m=>({...m,...sourceLocation(m),title:byId.get(m.book_id).title}))};
 }
 async function summary(){const [catalog,books,entries]=await Promise.all([catalogReady,all('books'),all('entries')]),ids=new Set(books.map(b=>b.id)),groups=catalog.source_groups.filter(g=>ids.has(g.source_book_id));
   return{groups:groups.length,books:books.length,excerpts:entries.filter(e=>!e.deleted).length,group_volumes:catalog.volumes.map(v=>({volume:v.volume,groups:groups.filter(g=>g.volume===v.volume).length})),coverage:catalog.volumes.map(v=>{
