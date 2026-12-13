@@ -1,8 +1,8 @@
+import { mealTiming, lickAmount } from './pet-motion.js'
 import { petSize, posePlacement } from './pet-alignment.js'
 import torso from './assets/kitsune/rig/body.webp?url'
 import headArt from './assets/kitsune/rig/head.webp?url'
 import closedEyes from './assets/kitsune/rig/blink.webp?url'
-import openMouth from './assets/kitsune/rig/nibble.webp?url'
 import loweredHead from './assets/kitsune/rig/feeding-head.webp?url'
 import emptyPlate from './assets/kitsune/rig/plate.webp?url'
 import foodArt from './assets/kitsune/item-taiyaki.webp?url'
@@ -51,14 +51,14 @@ const pose = (t, kind, d) => {
   const look = lookDirection * Math.sin(Math.PI * Math.min(1,d / 1550)) +
     (kind === 'look' || kind === 'tilt' ? Math.sin(2 * Math.PI * d / 1550) * .45 : 0)
   const food = kind === 'eat'
-  const feeding = food ? smooth(350, 1350, d) * (1 - smooth(2090, 2950, d)) : 0
-  const notice = food ? smooth(25, 300, d) * (1 - smooth(360, 710, d)) : 0
+  const feeding = food ? smooth(110, 600, d) * (1 - smooth(710, 1150, d)) : 0
+  const notice = food ? smooth(20, 140, d) * (1 - smooth(155, 360, d)) : 0
   const pet = kind === 'pet' ? Math.sin(Math.PI * Math.min(1, d / 1550)) : 0
   const gaze = kind === 'play' ? smooth(120, 690, d) * (1 - smooth(1330, 1950, d)) : 0
   const still = 1 - Math.max(feeding, gaze * .5)
   const chest = bone(rest, [174, 353], -.12 * feeding + .038 * bellyTouch,
     [-13 * feeding + 2 * bellyTouch, 34 * feeding + Math.sin(t / 740) * 2.0 * still + bellyTouch])
-  const head = bone(chest, [150, 259], -.23 * feeding - .06 * notice - .09 * pet - .10 * gaze + .065 * look,
+  const head = bone(chest, [150, 259], -.17 * feeding - .06 * notice - .09 * pet - .10 * gaze + .065 * look,
      [-15 * feeding - 3 * notice - 11 * gaze + 4 * look, 85 * feeding + 4 * pet + 15 * gaze])
   head[3] += feedDrop * feeding
   const earA = bone(head, [104, 129], (Math.sin(t / 490 + 1.3) * .026 + .16 * Math.pow(Math.max(0, Math.sin(t / 1350)), 12)) * still + .17 * leftEarTouch)
@@ -78,7 +78,7 @@ const pose = (t, kind, d) => {
   return { rig: [rest, chest, head, earA, earB, tail, tailTip, arm, paw], grip, feeding, pet }
 }
 
-const startingReach = apply(pose(0, 'eat', 1700).rig[2], feedingMouth)
+const startingReach = apply(pose(0, 'eat', mealTiming.contact).rig[2], feedingMouth)
 const foodTarget = [startingReach[0], dishGround - 27]
 feedDrop = foodTarget[1] - startingReach[1]
 
@@ -124,8 +124,8 @@ async function decodeImage(source) {
 }
 
 function loadTextures() {
-  const resources = [torso, headArt, closedEyes, openMouth, loweredHead, emptyPlate, foodArt, toyArt]
-  textures ??= Promise.all(resources.map(decodeImage)).then(images => images.slice(0, 5)).catch(error => {
+  const resources = [torso, headArt, closedEyes, loweredHead, emptyPlate, foodArt, toyArt]
+  textures ??= Promise.all(resources.map(decodeImage)).then(images => images.slice(0, 4)).catch(error => {
     textures = undefined
     throw error
   })
@@ -149,19 +149,22 @@ function createProgram(gl) {
   const fragment = compile(gl, gl.FRAGMENT_SHADER, `
     precision mediump float;
     varying vec2 pixel;
-    uniform sampler2D body, head, lids, lips, feedingHead;
-    uniform float blink, bite, upper, low;
+    uniform sampler2D body, head, lids, feedingHead;
+    uniform float blink, lick, upper, low;
     void main() {
       if (upper < 0.5) { gl_FragColor = texture2D(body, pixel); return; }
       vec4 a = texture2D(head, pixel);
       vec4 b = texture2D(lids, pixel);
-      vec4 c = texture2D(lips, pixel - vec2(0.0, 16.0 / 420.0));
       a.rgb = mix(a.rgb, b.rgb, b.a * blink);
-      a.rgb = mix(a.rgb, c.rgb, c.a * bite);
       vec4 d = texture2D(feedingHead, pixel);
-      d.rgb = mix(d.rgb, c.rgb, c.a * bite * .45);
       float alpha = mix(a.a, d.a, low);
       vec3 color = mix(a.rgb * a.a, d.rgb * d.a, low);
+      // A small rounded tongue at the lowered muzzle. One pulse per meal.
+      vec2 local = pixel * 420.0 - vec2(145.0, 229.0);
+      vec2 oval = (local - vec2(0.0, 3.5 * lick)) / vec2(4.0, 1.0 + 4.5 * lick);
+      float tongue = (1.0 - smoothstep(.73, 1.0, dot(oval, oval))) * lick * low;
+      color = mix(color, vec3(.80, .41, .43), tongue);
+      alpha = mix(alpha, 1.0, tongue);
       gl_FragColor = vec4(color / max(.00001, alpha), alpha);
     }`)
   gl.attachShader(program, vertex)
@@ -211,7 +214,7 @@ export async function createBabyRig(scene, onLoss) {
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, indexBuffer)
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, triangles, gl.STATIC_DRAW)
     gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer)
-    const samplers = ['body', 'head', 'lids', 'lips', 'feedingHead']
+    const samplers = ['body', 'head', 'lids', 'feedingHead']
     images.forEach((image, index) => {
       gl.activeTexture(gl.TEXTURE0 + index)
       gl.bindTexture(gl.TEXTURE_2D, hold('deleteTexture', gl.createTexture()))
@@ -222,7 +225,7 @@ export async function createBabyRig(scene, onLoss) {
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image)
       gl.uniform1i(gl.getUniformLocation(program, samplers[index]), index)
     })
-    const uniforms = Object.fromEntries(['blink', 'bite', 'upper', 'low'].map(name => [name, gl.getUniformLocation(program, name)]))
+    const uniforms = Object.fromEntries(['blink', 'lick', 'upper', 'low'].map(name => [name, gl.getUniformLocation(program, name)]))
     const prop = scene.querySelector('[data-pet-rig-prop]')
     const container = canvas.closest('.pet-body')
     let frame = 0, action, active = false, paused = false, clock = 0, last, lastPose, entered, startingPose
@@ -276,7 +279,7 @@ export async function createBabyRig(scene, onLoss) {
       if (last !== undefined) clock += timestamp - last
       last = timestamp
       const name = action.name === 'feed' ? 'eat' : action.name
-      const fullDuration = name === 'eat' ? 3160 : name === 'play' ? 2200 : 1550
+      const fullDuration = name === 'eat' ? mealTiming.duration : name === 'play' ? 2200 : 1550
       const elapsed = clock - entered
       const d = action.duration ? Math.min(fullDuration, elapsed / action.duration * fullDuration) : 0
       const sample = pose(clock, name, d)
@@ -289,16 +292,15 @@ export async function createBabyRig(scene, onLoss) {
       const cycle = clock % 4130
       const autoBlink = smooth(3190, 3260, cycle) * (1 - smooth(3320, 3420, cycle))
       const requestedBlink = name === 'blink' ? smooth(120, 220, d) * (1 - smooth(285, 415, d)) : 0
-      const mouth = name !== 'eat' || d < 1350 || d > 2210 ? 0 : d < 1480 ? 1 : .25 + .55 * Math.pow(Math.sin(d / 59), 2)
       gl.uniform1f(uniforms.blink, Math.max(autoBlink, requestedBlink))
-      gl.uniform1f(uniforms.bite, mouth)
+      gl.uniform1f(uniforms.lick, name === 'eat' ? lickAmount(d) : 0)
       gl.uniform1f(uniforms.low, smooth(.46, .95, sample.feeding))
       draw(sample.rig, false)
       draw(sample.rig, true)
 
       if (name === 'eat') {
-        place(d >= 1480 ? emptyPlate : foodArt, foodTarget[0] - dishCenterAhead, dishGround, dishSize, 0)
-        if (d >= 1350 && d < 1480 && distance(apply(sample.rig[2], feedingMouth), foodTarget) < 2) scene.dataset.petContact = 'mouth'
+        place(d >= mealTiming.contact ? emptyPlate : foodArt, foodTarget[0] - dishCenterAhead, dishGround, dishSize, 0)
+        if (d >= mealTiming.contact && d < mealTiming.contact + 50 && distance(apply(sample.rig[2], feedingMouth), foodTarget) < 2) scene.dataset.petContact = 'mouth'
       } else if (name === 'play') {
         const roll = d < 970 ? 0 : -25 * smooth(970, 1510, d)
         place(toyArt, toyTarget[0] - 23 + roll, ground, 47, roll * 1.2)

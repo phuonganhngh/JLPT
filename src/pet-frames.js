@@ -1,3 +1,5 @@
+import { mealTiming } from './pet-motion.js'
+
 const columns = 4
 const rows = 10
 const frames = import.meta.glob('./assets/kitsune/motion/*-atlas.webp', { eager: true, query: '?url', import: 'default' })
@@ -15,7 +17,7 @@ function poses(stage) {
   const raise = baby ? 39 : 15
   const alert = baby ? 34 : 0, happy = baby ? 35 : 15
   const play = baby ? 38 : 27
-  const meal = baby ? [36, 37, 36, 37] : [28, 29, 30, 31]
+  const [approach, lick] = baby ? [36, 37] : [28, 29]
   return {
     blink: [430, [0, 0, half, closed, half, 0, 0]],
     'ear-twitch': [700, [0, earA, earA, 0, earB, 0]],
@@ -35,7 +37,7 @@ function poses(stage) {
     run: [950, [16, 20, 21, 20, 21, 20, 21, 16]],
     jump: [1150, [0, 22, 23, 23, 24, 22, 0]],
     play: [2000, [0, 22, play, play, 22, play, play, 0]],
-    eat: [2050, [0, meal[0], meal[1], meal[2], meal[1], meal[2], meal[3], meal[3], 0]],
+    eat: [mealTiming.duration, [0, approach, lick, approach, 0]],
     study: [1800, [0, left, left, tiltA, left, 0]],
     celebrate: [1920, [0, alert, raise, raise, happy, raise, happy, 0]],
     'level-up': [2280, [0, 22, 23, 24, raise, raise, happy, raise, happy, 0]],

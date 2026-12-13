@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { availableIdleMove, idleDelay, nextPetMove } from '../src/pet-motion.js'
+import { availableIdleMove, idleDelay, lickAmount, mealTiming, nextPetMove } from '../src/pet-motion.js'
 
 test('learning reactions take priority over touch and automatic idles', () => {
   const greet = nextPetMove(null, 'greet', 'opening', 0)
@@ -40,4 +40,14 @@ test('touching a body part selects the corresponding reaction', () => {
     assert.equal(move.cue, cue)
     assert.equal(move.pose, 'sitting')
   }
+})
+
+test('feeding has one short lick at the plate switch and ignores a repeated tap', () => {
+  const move = nextPetMove(null, 'feed', 'touch', 100)
+  assert.equal(move.duration, mealTiming.duration)
+  const visible = Array.from({ length: move.duration }, (_, time) => lickAmount(time) > 0)
+  assert.equal(visible.filter((active, index) => active && !visible[index - 1]).length, 1)
+  assert.equal(lickAmount(mealTiming.contact), 1)
+  assert.equal(lickAmount(move.duration), 0)
+  assert.equal(nextPetMove(move, 'feed', 'touch', 120), move)
 })

@@ -1,9 +1,10 @@
-import { availableIdleMove, idleDelay, nextPetMove } from './pet-motion.js'
+import { availableIdleMove, idleDelay, mealTiming, nextPetMove } from './pet-motion.js'
 import { petJa } from './ui-ja.js'
 import { petArt, petPoseName } from './kitsune-views.js'
 import { poseStyle } from './pet-alignment.js'
 import { createPetRenderer } from './pet-renderer.js'
 import { petClip } from './pet-frames.js'
+import emptyPlate from './assets/kitsune/rig/plate.webp?url'
 
 const motionKey = 'kitsune-pet-reduced-motion'
 const defaultTiming = { now: () => performance.now(), random: Math.random }
@@ -107,7 +108,8 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
 
   function sprite(name) {
     const layer = scene.querySelector('[data-pet-sprite]')
-    if (rig && !reduced() && rigModule.rigCanPlay(state?.name ?? 'idle')) {
+    const spriteMeal = state?.name === 'feed' && !state.mealUsesRig
+    if (rig && !reduced() && !spriteMeal && rigModule.rigCanPlay(state?.name ?? 'idle')) {
       if (spriteKey !== null) renderer.stop(layer)
       spriteKey = null
       scene.querySelector('[data-pet-object]').hidden = true
@@ -132,7 +134,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       hold: !move.duration, mirror: move.mirror, duration: move.duration,
       onStart() {
         if (move !== state || !move.duration) return
-        move.ends = now() + move.duration
+        const start = now()
+        move.ends = start + move.duration
+        if (move.name === 'feed' && !move.mealEaten) move.mealAt = start + mealTiming.contact
         schedule()
       },
     })
@@ -170,7 +174,11 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const object = scene.querySelector('[data-pet-object]')
     const propInPose = move.name === 'play' && (reduced() || !petClip(config.stage, move.cue))
     object.hidden = !move.object || propInPose
-    if (!object.hidden) object.src = petArt(config.stage, 'object', move.object)
+    if (!object.hidden) {
+      const empty = move.name === 'feed' && move.mealEaten
+      const url = empty ? emptyPlate : petArt(config.stage, 'object', move.object)
+      if (object.getAttribute('src') !== url) object.src = url
+    }
     const words = scene.querySelector('[data-pet-words]')
     const message = petJa[move.name] ?? words.dataset.default
     if (words.textContent !== message) words.textContent = message
@@ -194,7 +202,13 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
       paint()
     }
     if (state?.ends) {
-      timer = setTimeout(schedule, Math.max(10, state.ends - time))
+      const mealPending = state.name === 'feed' && time < state.mealAt
+      const deadline = mealPending ? Math.min(state.mealAt, state.ends) : state.ends
+      if (state.name === 'feed' && !mealPending && !state.mealEaten) {
+        state.mealEaten = true
+        paint()
+      }
+      timer = setTimeout(schedule, Math.max(10, deadline - time))
     } else if (config.route === 'today' && config.pose === 'sitting' && state?.name !== 'rest' && !reduced()) {
       nextIdle = nextIdle > time ? nextIdle : time + idleDelay(random)
       timer = setTimeout(() => {
@@ -211,9 +225,9 @@ export function createPetPlayer(root, { now, random } = defaultTiming) {
     const time = now()
     const next = nextPetMove(state, name, source, time, object)
     if (next === state) return false
-    if (rig && !reduced() && name === 'feed') {
-      next.duration = 3200
-      next.ends = time + next.duration
+    if (name === 'feed') {
+      next.mealAt = time + mealTiming.contact
+      next.mealUsesRig = Boolean(rig && !reduced())
     }
     if (source !== 'idle') lastInteraction = time
     if (name === 'walk' || name === 'run') {

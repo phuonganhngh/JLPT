@@ -1,4 +1,11 @@
 // Presentation states are deliberately independent of learning records and game progression.
+export const mealTiming = { duration: 1320, contact: 660 }
+
+export function lickAmount(elapsed) {
+  const progress = Math.max(0, 1 - Math.abs(elapsed - mealTiming.contact) / 95)
+  return progress * progress * (3 - 2 * progress)
+}
+
 export const petMoves = {
   idle: { duration: 0 },
   greet: { pose: 'sitting', duration: 1600, effect: 'warm', cue: 'tail-wag' },
@@ -19,7 +26,7 @@ export const petMoves = {
   tail: { pose: 'sitting', duration: 1450, effect: 'warm', cue: 'tail-wag' },
   belly: { pose: 'sitting', duration: 1600, effect: 'warm', cue: 'roll-over' },
   play: { pose: 'playing', duration: 2300, effect: 'warm', object: 'toy', cue: 'play' },
-  feed: { pose: 'eating', duration: 2300, object: 'taiyaki', cue: 'eat' },
+  feed: { pose: 'eating', duration: mealTiming.duration, object: 'taiyaki', cue: 'eat' },
   turn: { pose: 'sitting', duration: 1400, cue: 'turn' },
   walk: { pose: 'sitting', duration: 1300, cue: 'walk' },
   run: { pose: 'sitting', duration: 1100, cue: 'run' },
