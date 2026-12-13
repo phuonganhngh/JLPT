@@ -12,6 +12,12 @@
   <link rel="apple-touch-icon" href="./icon.png">
   <script src="./vendor/fflate.js" defer></script>
   <script type="module" src="./static/ipad-app.js"></script>
+  <style>
+  .topbar .brand,.device-strip,.local-note,.results-top,#results > .welcome,#results > .note-card{display:none!important}
+  .topbar{justify-content:flex-end;padding-block:8px}
+  footer{display:none!important}
+  .kanjivg-credit{font-size:11px;color:inherit}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -40,7 +46,7 @@
         </div>
       </section>
     </div>
-    <footer>NÉT KANJI <span>Học từ nét tay. Nhớ qua hình ảnh.</span><a href="https://kanjivg.tagaini.net/" target="_blank" rel="noreferrer">Dữ liệu nét: KanjiVG · CC BY-SA 3.0</a></footer>
+    
   </main>
   <div id="status" role="status" hidden></div>
   <dialog id="library-dialog">
@@ -48,7 +54,7 @@
     <p>Đã có sẵn các PDF bạn gửi, đã bổ sung đủ các trang nội dung còn thiếu của Tập 1, cùng các nhóm chữ và vùng ảnh đã xử lý. Bạn có thể tra ngay; sách tự tải từ nguồn riêng tư khi xem. Chỉ cần chọn PDF bên dưới nếu muốn thêm sách khác.</p>
     <label class="upload-zone" for="pdf-file"><strong>＋ Chọn sách PDF</strong><span>Tối đa 512 MiB / tệp · Có thể thêm cả 3 tập</span><input type="file" id="pdf-file" accept="application/pdf,.pdf" multiple></label>
     <section class="backup-panel"><h3>Giữ sách và đánh dấu của bạn</h3><p id="storage-info" class="helper"></p><div class="backup-actions"><button id="save-offline" class="button secondary">Giữ cả bộ sách trên iPad</button><button id="export-backup" class="button primary">Sao lưu toàn bộ thư viện</button><label class="button secondary" for="restore-file">Khôi phục bản sao lưu<input type="file" id="restore-file" accept=".zip,application/zip" class="sr-only"></label><button id="keep-storage" class="text-button">Yêu cầu giữ dữ liệu trên iPad</button></div><a id="backup-link" class="button primary" hidden>Lưu bản sao vào Tệp ↓</a><p id="backup-status" role="status"></p><p id="offline-state" class="helper">Đang chuẩn bị bộ ứng dụng ngoại tuyến…</p></section><p id="upload-status" role="status"></p><div id="book-list"></div>
-    <p class="helper">PDF có lớp văn bản sẽ được lập chỉ mục theo ký tự. PDF scan cần đánh dấu vùng trích dẫn; bản này chưa tự OCR hoặc tự xác định nhóm chữ.</p>
+    <p class="kanjivg-credit"><a href="https://kanjivg.tagaini.net/" target="_blank" rel="noreferrer">Dữ liệu nét: KanjiVG · CC BY-SA 3.0</a></p><p class="helper">PDF có lớp văn bản sẽ được lập chỉ mục theo ký tự. PDF scan cần đánh dấu vùng trích dẫn; bản này chưa tự OCR hoặc tự xác định nhóm chữ.</p>
   </dialog>
   <dialog id="editor-dialog">
     <div class="dialog-heading"><div><div class="eyebrow">ĐÁNH DẤU TỪ TRANG GỐC</div><h2 id="editor-title">Trích dẫn sách</h2></div><button class="icon-button close-dialog" aria-label="Đóng">×</button></div>
