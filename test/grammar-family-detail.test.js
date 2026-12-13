@@ -42,6 +42,9 @@ test('every map member has a complete usage block and keeps any textbook example
     assert.doesNotMatch(detail, /undefined/)
   }
   assert.match(details[0], /教材の原文です。/)
-  assert.match(details[0], /例文 <small>教材<\/small>/)
-  assert.match(details[2], /例文 <small>補足<\/small>/)
+  assert.equal(details[0].split('教材の原文です。').length - 1, 1)
+  assert.match(details[0], /② Giới hạn đối tượng/)
+  assert.match(details[0], /Ví dụ gốc trong giáo trình\./)
+  assert.match(details[0], /<small lang="ja">教材<\/small>/)
+  assert.match(details[2], /<small lang="ja">補足<\/small>/)
 })
