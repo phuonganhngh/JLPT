@@ -445,6 +445,46 @@ async function dispatch(button) {
     case 'item':
       itemDialog(ctx, id)
       return
+    case 'grammar-family-filter': {
+      const family = button.closest('[data-grammar-family]')
+      for (const filter of family.querySelectorAll('[data-action="grammar-family-filter"]')) {
+        filter.setAttribute('aria-pressed', String(filter === button))
+      }
+      for (const panel of family.querySelectorAll('[data-family-scope]')) {
+        panel.hidden = panel.dataset.familyScope !== value
+      }
+      return
+    }
+    case 'grammar-family-node': {
+      const family = button.closest('[data-grammar-family]')
+      for (const node of family.querySelectorAll('[data-action="grammar-family-node"]')) {
+        node.setAttribute('aria-pressed', String(node.dataset.value === value))
+      }
+      const hooks = [...family.querySelectorAll('[data-family-hook]')]
+      const pickedHook = hooks.find(hook => hook.dataset.familyHook === value)
+      const visibleHooks = [...(pickedHook ? [pickedHook] : []), ...hooks.filter(hook => hook !== pickedHook)].slice(0, 3)
+      for (const hook of hooks) hook.hidden = !visibleHooks.includes(hook)
+      for (const detail of family.querySelectorAll('[data-family-node]')) {
+        detail.hidden = detail.dataset.familyNode !== value
+      }
+      return
+    }
+    case 'grammar-family-link': {
+      if (!levels.includes(value) || !dictionaryUnlocked(value)) return
+      if (value === level) {
+        if (ctx.byId.get(id)?.kind === 'grammar') itemDialog(ctx, id)
+        return
+      }
+      const target = Object.values(data.packs).some(pack => pack.level === value
+        && pack.items.some(item => item.id === id && item.kind === 'grammar' && !item.replacedBy))
+      if (!target) return
+      level = value
+      ui = {}
+      history.replaceState(history.state, '', '#library')
+      render()
+      itemDialog(context(), id)
+      return
+    }
     case 'grammar-mini-choice': {
       const memory = grammarMemory(ctx.byId.get(id), ctx.level)
       const section = button.closest('.grammar-memory')
