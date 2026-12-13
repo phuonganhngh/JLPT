@@ -221,10 +221,10 @@ export function keigoMaster() {
   <p>先生が本を貸してくださる。<br>先生に本を貸していただく。</p><p lang="vi">Cùng một hành động, khác góc nhìn: người cho và người nhận.</p></section>
   <section><h3>お・ご — Quy tắc tiền tố</h3><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><div><h3>お</h3>和語 — Từ thuần Nhật<p>お名前・お話・お手紙</p></div><div><h3>ご</h3>漢語 — Từ gốc Hán<p>ご説明・ご連絡・ご案内</p></div></div><hr><strong>例外 — Ngoại lệ</strong><p>お掃除・お洗濯・お邪魔</p></section>
   <section><h3>いただく — Phân biệt cấu trúc</h3>
-  <div style="display:grid;gap:8px">
-  <div class="panel" style="padding:10px"><strong>～させていただく</strong><p>Xin phép được…</p><small>Người nói thực hiện hành động.</small><p>説明させていただきます。<br>Xin phép được giải thích.</p></div>
-  <div class="panel" style="padding:10px"><strong>～ていただく</strong><p>Được ai đó làm gì cho mình.</p><small>Người khác thực hiện hành động.</small><p>説明していただきます。<br>Được người khác giải thích cho.</p></div>
-  <div class="panel" style="padding:10px"><strong>お／ご～いただく</strong><p>Được ai đó làm gì cho mình.</p><p>ご説明いただきます。<br>Được quý vị giải thích cho.</p></div></div></section>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 220px),1fr));gap:8px">
+  <div class="panel" style="padding:10px"><strong>～させていただく</strong><p>Cho phép tôi được...</p></div>
+  <div class="panel" style="padding:10px"><strong>ていただく</strong><p>Nhận được việc từ ai</p></div>
+  <div class="panel" style="padding:10px"><strong>お / ご～いただく</strong><p>Nhận được việc từ ai</p></div></div></section>
   </div></details>`
 }
 
