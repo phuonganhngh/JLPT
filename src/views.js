@@ -228,7 +228,7 @@ export function keigoMaster() {
   </div></details>`
 }
 
-function library(ctx) {
+export function library(ctx) {
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
