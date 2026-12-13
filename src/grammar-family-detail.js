@@ -113,15 +113,16 @@ function selectedDetail(form, activeLevel, item) {
   const linked = form.links.find(link => link.level === activeLevel) ?? form.links[0]
   const textbook = (form.selected ? item.examples : linked?.examples)?.find(example => example.jp && example.vi)
   const example = textbook ? [textbook.jp, textbook.vi] : form.example ?? [jp, vi]
+  const additional = form.selected ? (item.examples ?? []).filter(e => e.jp && e.vi && (e.jp !== example[0] || e.vi !== example[1])) : []
   const actions = form.links.filter(link => link.level !== activeLevel || link.id !== item.id)
   return `<section data-family-node="${form.index}" ${form.selected ? '' : 'hidden'}>
     <h4 class="gf-selection-header"><b lang="ja">${heading(form)}</b>
       <span lang="ja">意味・使い方</span></h4>
-    <p class="gf-meaning" lang="vi">${escape(meaning)}</p>
+    <p class="gf-meaning" lang="vi">${form.jp === 'に限る' ? '① ' : ''}${escape(meaning)}</p>
     <dl class="gf-usage"><dt lang="ja">接続</dt><dd lang="ja">${escape(connection)}</dd>
-      <dt lang="ja">例文 <small>${textbook ? '教材' : '補足'}</small></dt>
-      <dd><span lang="ja">${escape(example[0])}</span><small lang="vi">${escape(example[1])}</small></dd></dl>
-    ${form.note ? `<p class="gf-caption" lang="vi">${escape(form.note)}</p>` : ''}
+      <dt lang="ja">例文</dt>
+      <dd><span lang="ja">${escape(example[0])}</span><small lang="vi">${escape(example[1])}</small><small lang="ja">${textbook ? '教材' : '補足'}</small></dd>${additional.map(e => `<dt lang="ja">例文</dt><dd><span lang="ja">${escape(e.jp)}</span><small lang="vi">${escape(e.vi)}</small></dd>`).join('')}</dl>
+    ${form.jp === 'に限る' ? `<p class="gf-meaning" lang="vi">② Giới hạn đối tượng</p><dl class="gf-usage"><dt lang="ja">接続</dt><dd lang="ja">N ＋ に限る</dd><dt lang="ja">例文</dt><dd><span lang="ja">参加者は学生に限る。</span><small lang="vi">Người tham gia chỉ giới hạn ở sinh viên.</small></dd></dl><p class="gf-caption" lang="vi">Mẹo “Ru con là nhất” chỉ áp dụng cho nghĩa ①.</p>` : form.note ? `<p class="gf-caption" lang="vi">${escape(form.note)}</p>` : ''}
     ${actions.length ? `<div class="gf-links">${actions.map(link =>
       `<button type="button" class="button secondary compact" data-action="grammar-family-link"
         data-value="${link.level}" data-id="${escape(link.id)}">${link.level} · ${escape(link.jp)}</button>`).join('')}</div>` : ''}
