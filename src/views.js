@@ -299,7 +299,7 @@ export function detail(ctx, item) {
       <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
       <div class="review-status">${statusLabels.map(([name, value]) => label(name, value)).join('')}</div>`}
 
-  ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
+  ${!family && item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${memory ? grammarMemorySection(memory, item.id, ctx.level === 'N3') : ''}
   ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
     ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}
