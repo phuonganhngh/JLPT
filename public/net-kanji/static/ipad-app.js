@@ -100,9 +100,8 @@ async function search(character) {
   try {
     const result = await api(`/api/search?q=${encodeURIComponent(character)}`); if (version !== searchVersion) return;
     container.replaceChildren();
-    const heading = make('div', 'search-heading'), info = make('div');
-    info.append(make('h2', '', 'Dấu vết trong sách'), make('p', '', `${result.entries.length} vùng ảnh · ${result.source_groups.length} nhóm từ sách · ${result.mentions.length === 100 ? '100+': result.mentions.length} trang có ký tự trong lớp văn bản`));
-    heading.append(make('div', 'hero-character', character), info); container.append(heading);
+    const heading = make('div', 'search-heading');
+    heading.append(make('div', 'hero-character', character)); container.append(heading);
     if (!result.entries.length && !result.source_groups.length) {
       const known=result.unavailable_sources||[],empty = make('div', 'panel empty');
       if(known.length){
