@@ -56,8 +56,8 @@ export const grammarFamilySources = [
     forms: [
       { jp: 'お～になる', vi: 'Tôn kính ngữ 〈な〉' },
       { jp: 'お～する', vi: 'Khiêm nhường ngữ 〈し〉' },
-      { jp: 'てくださる', cue: 'が → くださり', hook: 'Nhớ がさ.', vi: 'Người kia làm cho mình', example: ['先生が教えてくださる。', 'Thầy/cô dạy cho mình.'] },
-      { jp: 'ていただく', ids: ['g-215e8c123b8b8f42a402'], cue: 'に → いただき', hook: 'Nhớ âm hàng い.', vi: 'Mình được người kia làm cho', example: ['先生に教えていただく。', 'Mình được thầy/cô dạy.'] },
+      { jp: 'てくださる', tail: 'くださる', cue: 'が → くださり', hook: 'Nhớ がさ.', vi: 'Người kia làm cho mình', example: ['先生が教えてくださる。', 'Thầy/cô dạy cho mình.'] },
+      { jp: 'ていただく', tail: 'いただく', ids: ['g-215e8c123b8b8f42a402'], cue: 'に → いただき', hook: 'Nhớ âm hàng い.', vi: 'Mình được người kia làm cho', example: ['先生に教えていただく。', 'Mình được thầy/cô dạy.'] },
     ],
   },
   {
@@ -66,7 +66,7 @@ export const grammarFamilySources = [
     art: 'hair',
     forms: [
       { jp: 'こそ', ids: ['g-n3-riki-055'], vi: 'Chính…' },
-      { jp: 'ばこそ', ids: ['g-4cc179f990fd4f15f648'], cue: 'ばこそ', hook: 'Ba con sói.', vi: 'Chính vì… mà…' },
+      { jp: 'ばこそ', tail: 'こそ', ids: ['g-4cc179f990fd4f15f648'], cue: 'ばこそ', hook: 'Ba con sói.', vi: 'Chính vì… mà…' },
       { jp: 'こそすれ', vi: 'Có… chứ không…', example: ['白髪は増えこそすれ、減ることはない。', 'Tóc bạc chỉ có tăng chứ không giảm.'] },
     ],
   },
@@ -78,7 +78,7 @@ export const grammarFamilySources = [
       { jp: 'ても／でも', ids: ['g-n3-riki-030'], aliases: ['たとえ～ても'], vi: 'Cho dù…' },
       { jp: 'としても', vi: 'Ngay cả giả sử…' },
       { jp: 'ようと／ようが', ids: ['g-b8fce5e6750010eacb3e'], vi: 'Dẫu cho…' },
-      { jp: 'てはじめて', ids: ['g-n3-riki-102'], aliases: ['て初めて'], cue: 'て → tay', hook: 'Sau khi cầm tay em, anh mới biết thế nào là yêu.', vi: 'Sau khi… mới…' },
+      { jp: 'てはじめて', tail: 'て', highlightAt: 0, ids: ['g-n3-riki-102'], aliases: ['て初めて'], cue: 'て → tay', hook: 'Sau khi cầm tay em, anh mới biết thế nào là yêu.', vi: 'Sau khi… mới…' },
       { jp: '手前', ids: ['g-20e1ced41a80df397ac5'], vi: 'Vì thể diện hoặc hoàn cảnh' },
       { jp: 'ざるを得ない', vi: 'Buộc phải…' },
     ],

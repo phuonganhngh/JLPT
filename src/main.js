@@ -434,15 +434,17 @@ async function dispatch(button) {
       return
     }
     case 'grammar-family-node': {
-      const panel = button.closest('[data-family-scope]')
-      for (const node of panel.querySelectorAll('[data-action="grammar-family-node"]')) {
+      const family = button.closest('[data-grammar-family]')
+      for (const node of family.querySelectorAll('[data-action="grammar-family-node"]')) {
         node.setAttribute('aria-pressed', String(node.dataset.value === value))
       }
-      const cards = panel.querySelectorAll('[data-family-node]')
-      for (const card of cards) card.hidden = card.dataset.familyNode !== value
-      const selected = Array.from(cards).find(card => !card.hidden && card.firstElementChild)
-      selected?.focus({ preventScroll: true })
-      selected?.scrollIntoView({ block: 'nearest' })
+      const hooks = [...family.querySelectorAll('[data-family-hook]')]
+      const pickedHook = hooks.find(hook => hook.dataset.familyHook === value)
+      const visibleHooks = [...(pickedHook ? [pickedHook] : []), ...hooks.filter(hook => hook !== pickedHook)].slice(0, 3)
+      for (const hook of hooks) hook.hidden = !visibleHooks.includes(hook)
+      for (const detail of family.querySelectorAll('[data-family-node]')) {
+        detail.hidden = detail.dataset.familyNode !== value
+      }
       return
     }
     case 'grammar-family-link': {

@@ -11,7 +11,7 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
-import { grammarFamilyDetail } from './grammar-family-detail.js'
+import { grammarFamilyDetail, grammarFamilyMeaning } from './grammar-family-detail.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
@@ -273,11 +273,12 @@ export function detail(ctx, item) {
   const memory = grammarMemory(item, ctx.level)
   const contrast = ctx.level === 'N3' ? n3GrammarContrast(item, ctx.byId) : undefined
   const family = grammarFamilyDetail(ctx, item)
+  const familyMeaning = family ? grammarFamilyMeaning(item) : undefined
   const statusLabels = Object.entries(dimensionsJa).map(([dimension, title]) =>
     [title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)]])
   const original = item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''
   const english = item.en || wordUsage?.en
-  const metadata = `${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
+  const metadata = `${familyMeaning && familyMeaning !== item.vi ? label(ui.vietnamese, item.vi, 'vi') : ''}${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
     ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
     ${english ? label(ui.english, english, 'en') : ''}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}
     ${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
@@ -286,7 +287,7 @@ export function detail(ctx, item) {
   const title = `<h2 lang="ja">${escape(item.jp)}</h2>`
   return `<dialog id="item-dialog"${family ? ' class="grammar-family-dialog"' : ''}><div class="dialog-body">
   ${family ? `<header class="gf-item-header"><div>${pill(ui.grammar, 'green')}${title}${original}</div>${close}</header>
-    <p class="gf-item-gloss" lang="vi">${escape(item.vi)}</p>
+    <p class="gf-item-gloss" lang="vi">${escape(familyMeaning ?? item.vi)}</p>
     <div class="gf-item-status" lang="ja">${statusLabels.map(([name, value]) => `<span><b>${name}</b> ${value}</span>`).join('')}</div>
     ${family}${metadata.trim() ? `<details class="gf-metadata"><summary lang="ja">教材の詳細</summary>${metadata}</details>` : ''}`
     : `<div class="dialog-top">${pill(ui.grammar, 'green')}${close}</div>${title}${original}
