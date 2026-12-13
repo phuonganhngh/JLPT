@@ -6,7 +6,7 @@ const levels = ['N3', 'N2', 'N1']
 const normalize = value => value.normalize('NFKC').trim()
   .replace(/^[～〜~…]+|[～〜~…]+$/gu, '').replace(/\s/g, '')
 
-function matches(form, item) {
+export function matches(form, item) {
   if (item.kind !== 'grammar') return false
   if (form.ids?.includes(item.id)) return true
   // A catalog title can have several senses. Only explicit aliases are allowed
@@ -159,3 +159,5 @@ const diagrams = {
     <div class="gf-example"><b lang="ja">逆接・譲歩</b><span lang="ja">雨が降っても → 雨だとしても → 雨が降ろうと</span>
     <small lang="vi">Cho dù trời mưa → Ngay cả giả sử trời mưa → Dẫu cho trời có mưa.</small></div></figure>`,
 }
+
+export { matches as familyFormMatches }
