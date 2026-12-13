@@ -28,29 +28,25 @@ export function grammarFamilyDetail(ctx, item) {
       }
     }
   }
-  const selected = forms.find(form => form.selected)
   return `<section class="gf-detail" data-grammar-family>
-    <h3 lang="ja">文法ファミリー · ${escape(family.title)} <span class="gf-caption">講義補足</span></h3>
-    <p lang="vi">${escape(family.core)}</p>
-    ${explanation(selected)}
-    <details class="gf-disclosure">
-      <summary lang="ja">文法マップ</summary>
+    <header class="gf-heading">
+      <div><h3 lang="ja">文法マップ <span>· ${escape(family.title)}</span></h3>
+      <p lang="vi">${escape(family.core)}</p></div>
       <div class="gf-filters" role="group" aria-label="収録レベル">
         ${[['all','全体'], ...levels.map(level => [level,level])].map(([scope, label]) =>
-          `<button type="button" class="button secondary compact" data-action="grammar-family-filter"
-            data-value="${scope}" aria-pressed="${scope === 'all'}">${label}</button>`).join('')}
+          `<button type="button" data-action="grammar-family-filter" data-value="${scope}"
+            aria-pressed="${scope === 'all'}">${label}</button>`).join('')}
       </div>
-      <p class="gf-caption" lang="vi">N1/N2/N3 lọc theo giáo trình đã mở. 講義補足 là mẫu minh họa từ bài giảng chưa có thẻ trong phạm vi đang xem.</p>
-      ${['all', ...levels].map(scope => {
-        const members = scope === 'all' ? forms : forms.filter(form => form.links.some(link => link.level === scope))
-        return `<div data-family-scope="${scope}" ${scope === 'all' ? '' : 'hidden'}>
-          ${members.length ? familyMap(family, members, scope, ctx.level, item.id) :
-            '<p lang="vi">Chưa có thẻ thuộc họ này trong giáo trình đã mở ở cấp này.</p>'}
-        </div>`
-      }).join('')}
-      ${family.art ? diagrams[family.art] : ''}
-    </details>
-    <small class="gf-caption" lang="ja">${escape(family.source)}</small>
+    </header>
+    ${['all', ...levels].map(scope => {
+      const members = scope === 'all' ? forms : forms.filter(form => form.links.some(link => link.level === scope))
+      return `<div data-family-scope="${scope}" ${scope === 'all' ? '' : 'hidden'}>
+        ${members.length ? familyMap(family, members, scope, ctx.level, item.id) :
+          '<p class="gf-caption" lang="vi">Chưa có thẻ thuộc họ này trong giáo trình đã mở ở cấp này.</p>'}
+      </div>`
+    }).join('')}
+    ${family.art ? diagrams[family.art] : ''}
+    <small class="gf-caption" lang="ja">講義補足 · ${escape(family.source)}</small>
   </section>`
 }
 
@@ -60,39 +56,44 @@ function heading(form) {
   return `${escape(form.jp.slice(0,index))}<mark>${escape(form.tail)}</mark>${escape(form.jp.slice(index + form.tail.length))}`
 }
 
-function explanation(form) {
-  return `<div class="gf-explanation">
-    <b lang="ja">${heading(form)}</b><small lang="vi">${escape(form.vi)}</small>
-    ${form.hook ? `<div class="gf-hook"><small lang="ja">覚え方</small> <strong>${escape(form.cue)}</strong>
-      <span lang="vi">${escape(form.hook)}</span></div>` : ''}
-    ${form.note ? `<p lang="vi">${escape(form.note)}</p>` : ''}
-    ${form.example ? `<div class="gf-example"><span lang="ja">${escape(form.example[0])}</span>
-      <small lang="vi">${escape(form.example[1])}</small></div>` : ''}
-  </div>`
-}
-
 function familyMap(family, forms, scope, activeLevel, activeId) {
-  const columns = [forms.slice(0, Math.ceil(forms.length / 2)), forms.slice(Math.ceil(forms.length / 2))]
-  const edge = (column, start, center) => column.map((_, index) =>
-    `<path d="M ${start} ${100 * (index + 0.5) / column.length} L ${center} 50"/>`).join('')
+  const selected = forms.find(form => form.selected) ?? forms[0]
+  const prioritized = [selected, ...forms.filter(form => form !== selected)]
+  const visible = prioritized.slice(0, 5)
+  const compare = [selected, ...forms.filter(form => form !== selected && form.hook)].slice(0, 3)
+  const columns = [visible.slice(0, Math.ceil(visible.length / 2)), visible.slice(Math.ceil(visible.length / 2))]
   const linksForScope = form => scope === 'all' ? form.links : form.links.filter(link => link.level === scope)
-  const column = entries => `<div class="gf-map-nodes">${entries.map(form => {
-    const tags = levels.filter(level => linksForScope(form).some(link => link.level === level))
-    return `<button type="button" class="gf-node ${form.selected ? 'gf-current' : ''}" data-action="grammar-family-node"
-      data-value="${forms.indexOf(form)}"><b lang="ja">${heading(form)}</b><span lang="vi">${escape(form.vi)}</span>
-      <small lang="ja">${tags.join(' · ') || '講義補足'}</small></button>`
-  }).join('')}</div>`
+  const node = (form, className, body) => `<button type="button" class="${className}" data-action="grammar-family-node"
+    data-value="${forms.indexOf(form)}" aria-pressed="${form === selected}">${body}</button>`
+  const column = entries => `<div class="gf-map-nodes">${entries.map(form =>
+    node(form, 'gf-node', `<b lang="ja">${heading(form)}</b><span lang="vi">${escape(form.vi)}</span>`)).join('')}</div>`
+  const edge = (nodes, start, center) => nodes.map((_, index) =>
+    `<path d="M ${start} ${100 * (index + .5) / nodes.length} L ${center} 50"/>`).join('')
   return `<div class="gf-map">
-    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${edge(columns[0], 36, 45)}${edge(columns[1], 64, 55)}</svg>
-    ${column(columns[0])}<div class="gf-node gf-hub"><b lang="ja">${family.title}</b></div>${column(columns[1])}</div>
-    <div class="gf-cards">${forms.map((form, index) => `<div tabindex="-1" data-family-node="${index}">
-      ${explanation(form)}<div class="gf-links">
-        ${linksForScope(form).map(link => link.level === activeLevel && link.id === activeId
-          ? '<span lang="ja">表示中の項目</span>'
-          : `<button type="button" class="button secondary compact" data-action="grammar-family-link"
-            data-value="${link.level}" data-id="${escape(link.id)}">${link.level} · ${escape(link.jp)}</button>`).join('')}
-        ${linksForScope(form).length ? '' : '<small lang="ja">講義補足</small>'}
-      </div></div>`).join('')}</div>`
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${edge(columns[0], 33, 39)}${edge(columns[1], 67, 61)}</svg>
+    ${column(columns[0])}<div class="gf-node gf-hub"><b lang="ja">${family.title}</b></div>${column(columns[1])}
+  </div>
+  ${prioritized.length > visible.length ? `<details class="gf-other"><summary lang="ja">ほかの形 (${prioritized.length - visible.length})</summary>
+    <div class="gf-other-nodes">${prioritized.slice(visible.length).map(form => node(form, 'gf-node', `<b lang="ja">${heading(form)}</b>`)).join('')}</div></details>` : ''}
+  ${compare.some(form => form.hook) ? `<h4 class="gf-memory-title" lang="ja">覚え方</h4><div class="gf-compare">${compare.map(form =>
+    node(form, 'gf-note-card', `<b lang="ja">${heading(form)}</b>
+      ${form.hook ? `<strong class="gf-cue">${escape(form.cue)}</strong><span lang="vi">${escape(form.hook)}</span>` : ''}
+      <small lang="vi">${escape(form.vi)}</small>`)).join('')}</div>` : ''}
+  <div class="gf-selection">${forms.map((form, index) => {
+    const inCompare = compare.some(entry => entry.hook) && compare.includes(form)
+    const links = linksForScope(form)
+    const actions = links.filter(link => link.level !== activeLevel || link.id !== activeId)
+    const content = `${inCompare ? '' : `<div class="gf-selection-header"><b lang="ja">${heading(form)}</b><span lang="vi">${escape(form.vi)}</span></div>`}
+      ${form.hook && !inCompare ? `<div class="gf-mnemonic"><strong>${escape(form.cue)}</strong> <span lang="vi">${escape(form.hook)}</span></div>` : ''}
+      ${form.note ? `<p lang="vi">${escape(form.note)}</p>` : ''}
+      ${form.example ? `<div class="gf-example"><b lang="ja">${escape(form.example[0])}</b><small lang="vi">${escape(form.example[1])}</small></div>` : ''}
+      ${actions.length ? `<div class="gf-links">${actions.map(link =>
+        `<button type="button" class="button secondary compact" data-action="grammar-family-link"
+          data-value="${link.level}" data-id="${escape(link.id)}">${link.level} · ${escape(link.jp)}</button>`).join('')}</div>` : ''}
+      ${links.length ? '' : '<small class="gf-caption" lang="ja">講義補足</small>'}`
+    return `<div tabindex="-1" data-family-node="${index}" ${form === selected ? '' : 'hidden'}>${content.trim()}</div>`
+  }).join('')}</div>`
+
 }
 
 const face = color => `<svg viewBox="0 0 50 54" aria-hidden="true"><ellipse cx="25" cy="29" rx="19" ry="22" fill="#efbd97"/>

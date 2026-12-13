@@ -272,14 +272,33 @@ export function detail(ctx, item) {
   const wordUsage = Object.hasOwn(usage, item.jp) ? usage[item.jp] : undefined
   const memory = grammarMemory(item, ctx.level)
   const contrast = ctx.level === 'N3' ? n3GrammarContrast(item, ctx.byId) : undefined
-  return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top">${pill(item.kind === 'vocabulary' ? ui.vocabulary : ui.grammar, 'green')}<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
-  <h2 lang="ja">${escape(item.jp)}</h2>${item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''}${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
-  ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
-  ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, item.en || wordUsage?.en || 'Chưa có bản dịch kiểm chứng', item.en || wordUsage?.en ? 'en' : 'vi')}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
-  <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
-  <div class="review-status">${Object.entries(dimensionsJa).map(([dimension, title]) => label(title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)])).join('')}</div>
+  const family = grammarFamilyDetail(ctx, item)
+  const statusLabels = Object.entries(dimensionsJa).map(([dimension, title]) =>
+    [title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)]])
+  const original = item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''
+  const english = item.en || wordUsage?.en
+  const metadata = `${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
+    ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
+    ${english ? label(ui.english, english, 'en') : ''}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}
+    ${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
+    ${item.domains.length ? `<div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>` : ''}`
+  const close = `<form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form>`
+  const title = `<h2 lang="ja">${escape(item.jp)}</h2>`
+  return `<dialog id="item-dialog"${family ? ' class="grammar-family-dialog"' : ''}><div class="dialog-body">
+  ${family ? `<header class="gf-item-header"><div>${pill(ui.grammar, 'green')}${title}${original}</div>${close}</header>
+    <p class="gf-item-gloss" lang="vi">${escape(item.vi)}</p>
+    <div class="gf-item-status" lang="ja">${statusLabels.map(([name, value]) => `<span><b>${name}</b> ${value}</span>`).join('')}</div>
+    ${family}${metadata.trim() ? `<details class="gf-metadata"><summary lang="ja">教材の詳細</summary>${metadata}</details>` : ''}`
+    : `<div class="dialog-top">${pill(ui.grammar, 'green')}${close}</div>${title}${original}
+      ${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
+      ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
+      ${label(ui.vietnamese, item.vi, 'vi')}${label(ui.english, english || 'Chưa có bản dịch kiểm chứng', english ? 'en' : 'vi')}
+      ${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}
+      ${item.note ? label(ui.explanation, item.note, 'vi') : ''}${wordUsage ? label(ui.lessonCollocations, wordUsage.collocations.join(' · ')) : ''}
+      <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
+      <div class="review-status">${statusLabels.map(([name, value]) => label(name, value)).join('')}</div>`}
+
   ${item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
-  ${grammarFamilyDetail(ctx, item)}
   ${memory ? grammarMemorySection(memory, item.id, ctx.level === 'N3') : ''}
   ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
     ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}
