@@ -359,3 +359,12 @@ button.gf-node { cursor: pointer; }
   .grammar-family-dialog .dialog-body { padding: 10px; }
   .gf-compare { gap: 4px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 83px), 1fr)); }
 }
+
+/* Shared grammar family detail: compact, consistent reading typography. */
+.grammar-family-dialog .example span,.grammar-family-dialog .gf-usage [lang="vi"]{font-family:inherit}
+.gf-selection .gf-meaning:not(:first-child){margin-top:10px}
+.gf-usage dd{overflow-wrap:anywhere}
+.gf-usage dd small[lang="ja"]{font-size:.7rem;margin-top:2px}
+.gf-note-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:3px}
+.grammar-family-dialog .dialog-body{scroll-padding-block:12px}
+.gf-metadata{margin-block:8px}
