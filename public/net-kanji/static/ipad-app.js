@@ -3,7 +3,7 @@ const LocalLibrary=window.LocalLibrary;
 const $ = s => document.querySelector(s);
 const make = (tag, cls, value) => { const el = document.createElement(tag); if (cls) el.className = cls; if (value !== undefined) el.textContent = value; return el; };
 const sourceTitle=e=>e.volume ? `Hack não Kanji ${e.volume}` : e.title;
-const sourcePage=e=>e.printed_page != null ? `Trang ${e.printed_page}` : 'Chưa xác định trang in';
+const sourcePage=e=>e.printed_page != null ? `tr. ${e.printed_page}` : 'Chưa xác định trang in';
 document.addEventListener('contextmenu',e=>{if(e.target.closest('img'))e.preventDefault();});
 document.addEventListener('dragstart',e=>{if(e.target.closest('img'))e.preventDefault();});
 const imageProtection=document.createElement('style');imageProtection.textContent='img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}';document.head.append(imageProtection);
@@ -108,8 +108,8 @@ async function search(character) {
       if(known.length){
         empty.append(make('h2','','Đã biết vị trí trong sách · Chưa có PDF ở trình duyệt này'));
         for(const source of known){
-          const location=source.volume&&source.printed_page?`Hack Não Kanji · Tập ${source.volume} · Trang in ${source.printed_page}`:source.title;
-          empty.append(make('p','',`${character} — ${location} (trang PDF ${source.page} trong tệp đã lập chỉ mục).`));
+          const location=source.volume&&source.printed_page?`Hack não Kanji ${source.volume}, tr. ${source.printed_page}`:source.title;
+          empty.append(make('p','',`${character} — ${location}`));
         }
         empty.append(make('p','','Chọn lại đúng PDF dưới đây trong Thư viện sách để xem ảnh đã đánh dấu. Bạn không cần đánh dấu lại chữ này.'));
         for(const title of new Set(known.map(s=>s.title)))empty.append(make('p','helper',`Tệp đã dùng: ${title}`));
@@ -121,7 +121,7 @@ async function search(character) {
       const card = make('article', 'panel result-card'), source = make('div', 'source'), details = make('div');
       const reviewLabel=entry.review_status==='pending'?'Ảnh cắt theo bố cục · Chưa xác nhận':entry.review_status==='confirmed'?'Vùng ảnh đã xác nhận':'Vùng trích từ sách';
       card.dataset.entryId=entry.id;
-      details.append(make('strong', '', sourceTitle(entry)), make('span', '', sourcePage(entry)));
+      details.append(make('strong', '', `${sourceTitle(entry)}, ${sourcePage(entry)}`));
       source.append(details);
       const image = make('img', 'excerpt'); setImage(image, `/api/entries/${entry.id}/image`); image.alt = `Trích vùng chữ ${entry.character}, ${entry.title}, trang PDF ${entry.page}`; image.loading = 'lazy';
       const body = make('div', 'result-body');
@@ -137,7 +137,7 @@ async function search(character) {
       const card = make('article', 'panel result-card catalog-group');
       const source = make('div', 'source'), title = make('div');
       const sourceKind=sourceGroup.method==='page_header_transcription'?'Chép từ bảng nhóm trên trang':'Chép từ mục lục “Kanji giống nhau”';
-      title.append(make('strong', '', `Hack não Kanji ${sourceGroup.volume}`),make('span', '', `Trang ${sourceGroup.first_page}–${sourceGroup.last_page}`));
+      title.append(make('strong', '', `Hack não Kanji ${sourceGroup.volume}, tr. ${sourceGroup.first_page}–${sourceGroup.last_page}`));
       source.append(title); card.append(source);
       const illustration=sourceGroup.illustration_entry;
       if(illustration){
@@ -155,7 +155,7 @@ async function search(character) {
       for(const p of sourceGroup.pages){
         const figure=make('figure');
         const img=make('img');setImage(img,`/api/books/${p.book_id}/pages/${p.page}`);img.alt=`Tập ${sourceGroup.volume}, trang in ${p.printed_page}`;img.loading='lazy';figure.append(img);
-        const caption=make('figcaption','',`Trang ${p.printed_page}`);figure.append(caption);grid.append(figure);
+        const caption=make('figcaption','',`tr. ${p.printed_page}`);figure.append(caption);grid.append(figure);
       }
       pages.append(grid);body.append(pages);
 
@@ -163,7 +163,7 @@ async function search(character) {
     }
     if (result.mentions.length) {
       const section = make('section', 'mentions'); section.append(make('h2', '', 'Ký tự xuất hiện trên trang'), make('p', '', 'Đây là kết quả tìm trong lớp văn bản PDF, chưa xác nhận là mục từ chính hoặc nhóm chữ tương tự.'));
-      for (const mention of result.mentions) { const b = make('span', 'mention', `${sourceTitle(mention)} · ${sourcePage(mention)}`); section.append(b); }
+      for (const mention of result.mentions) { const b = make('span', 'mention', `${sourceTitle(mention)}, ${sourcePage(mention)}`); section.append(b); }
       container.append(section);
     }
   } catch (error) { if (version === searchVersion) container.replaceChildren(make('div', 'panel empty', error.message)); }
