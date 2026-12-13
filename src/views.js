@@ -11,7 +11,8 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
-import { grammarFamilyDetail, grammarFamilyMeaning } from './grammar-family-detail.js'
+import { grammarFamilySources } from './grammar-family-data.js'
+import { grammarFamilyDetail, grammarFamilyMeaning, familyFormMatches } from './grammar-family-detail.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
 import { memorySpelling } from './vocabulary-memory.js'
 import { n3Materials } from './n3-materials.js'
@@ -229,27 +230,41 @@ export function keigoMaster() {
 }
 
 export function library(ctx) {
-  const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
+  const { query = '', domain = '', page = 0, familyMode = 'list' } = ctx.ui
+  const kind = ['grammar','topic'].includes(ctx.ui.kind) ? ctx.ui.kind : 'vocabulary'
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
-  const filtered = ctx.items.filter(item => (kind === 'all' || kind === item.kind) &&
-    (!domain || item.domains.includes(domain)) && (!keyword ||
+  const matches = item => (!domain || item.domains.includes(domain)) && (!keyword ||
       [item.jp, item.kana, item.han, item.vi, item.en, item.suruForm, item.suruKana, memorySpelling(item), ...(item.alternativeSpellings ?? []),
-        ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword))))
-  const pages = Math.max(1, Math.ceil(filtered.length / 18))
+        ...(grammarMemory(item, ctx.level)?.aliases ?? [])].some(value => norm(value).includes(keyword)))
+  const filtered = ctx.items.filter(item => (kind === 'topic' || kind === item.kind) && matches(item))
+  const tabs = (entries, selected, event) => '<div role="group" style="display:flex;gap:6px;margin-block:10px">' + entries.map(([value,label]) => `<button type="button" class="button ${selected===value?'primary':'secondary'}" style="flex:1;min-width:0;padding-inline:6px" data-action="${event}" data-value="${value}" aria-pressed="${selected===value}">${label}</button>`).join('') + '</div>'
+  const keigo = kind === 'grammar' && (!keyword || norm('敬語 尊敬語 謙譲語 梨 なし がさ いただく お ご kính ngữ tôn kính khiêm nhường').includes(keyword))
+  const keigoCard = '<details class="panel word-card" style="grid-column:1/-1"><summary lang="ja">敬語 · 尊敬語・謙譲語</summary>' + keigoMaster().replace(/<details[^>]*>/,'<div>').replace(/<summary[^>]*>.*?<\/summary>/,'').replace(/<\/details>$/,'</div>') + '</details>'
+  const cards = filtered.map(wordCard)
+  if (keigo) cards.unshift(keigoCard)
+  const pages = Math.max(1, Math.ceil(cards.length / 18))
   const visiblePage = Math.min(page, pages - 1)
+  const familyCards = grammarFamilySources.map(family => {
+    const members = filtered.filter(item => family.forms.some(form => familyFormMatches(form,item)))
+    if (!members.length) return ''
+    return `<details class="panel" style="padding:12px"><summary><b lang="ja">${escape(family.title)}</b> · ${members.length}件</summary><p lang="vi">${escape(family.core)}</p><div class="word-grid library-grid">${members.map(wordCard).join('')}</div></details>`
+  }).join('')
+  const unmatched = filtered.filter(item => !grammarFamilySources.some(family => family.forms.some(form => familyFormMatches(form,item))))
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
     (ctx.level === 'N3' ? n3Materials(Boolean(ctx.data.packs[hostedN3Id])) : '') +
-    (['N1','N2','N3'].includes(ctx.level) && kind !== 'vocabulary' ? keigoMaster() : '') +
-    (!ctx.items.length ? (ctx.level === 'N3' ? '' : blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse))) :
-    `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
-    ${ctx.level === 'N3' ? ctx.lessons.map(lesson => `<a class="panel topic-item" href="#learn"><span class="mini-icon green">${icon('learn')}</span><span>${escape(lesson.title)}</span></a>`).join('') : domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}
-    <form class="panel filters" data-form="search" aria-label="${ui.filters}"><label class="search">${icon('search')}<input type="search" name="query" aria-label="${ui.keyword}" placeholder="${ui.searchPlaceholder}" value="${escape(query)}"></label>
-    <select name="kind" aria-label="${ui.kind}">${[['all',ui.all],['vocabulary',ui.vocabulary],['grammar',ui.grammar]].map(([value, title]) => `<option value="${value}" ${value === kind ? 'selected' : ''}>${title}</option>`).join('')}</select>
-    <select name="domain" aria-label="${ui.category}"><option value="">${ui.allCategories}</option>${ctx.level === 'N3' ? '' : domainMap.map(([name]) => `<option value="${escape(name)}" ${name === domain ? 'selected' : ''}>${domainsJa[name]}</option>`).join('')}</select><button class="button primary" type="submit">${ui.search}</button></form>
-    <div class="results-meta">${fmt(filtered.length)}件</div><div class="word-grid library-grid">${filtered.slice(visiblePage * 18, visiblePage * 18 + 18).map(wordCard).join('')}</div>
-    ${!filtered.length ? blank(ui.noResults, 'Thử từ khóa hoặc bộ lọc khác.') : ''}
-    ${pages > 1 ? `<div class="pagination">${visiblePage ? action('page', `${icon('back')} ${ui.previousPage}`, 'secondary', `data-value="${visiblePage - 1}"`) : ''}<span>${ui.page} ${visiblePage + 1} / ${pages}</span>${visiblePage + 1 < pages ? action('page', `${ui.next} ${icon('arrow')}`, 'secondary', `data-value="${visiblePage + 1}"`) : ''}</div>` : ''}`)
+    tabs([['vocabulary','語彙'],['grammar','文法'],['topic','テーマ']],kind,'library-tab') +
+    (kind === 'topic' ? `<div class="topic-shelf" role="group" aria-label="${ui.category}">
+    ${ctx.level === 'N3' ? ctx.lessons.map(lesson => `<a class="panel topic-item" href="#learn"><span class="mini-icon green">${icon('learn')}</span><span>${escape(lesson.title)}</span></a>`).join('') : domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>` : '') +
+    `<form class="panel filters" data-form="search" aria-label="${ui.filters}"><label class="search">${icon('search')}<input type="search" name="query" aria-label="${ui.keyword}" placeholder="${ui.searchPlaceholder}" value="${escape(query)}"></label>
+    <input type="hidden" name="kind" value="${kind}">
+    <select name="domain" aria-label="${ui.category}"><option value="">${ui.allCategories}</option>${ctx.level === 'N3' ? '' : domainMap.map(([name]) => `<option value="${escape(name)}" ${name === domain ? 'selected' : ''}>${domainsJa[name]}</option>`).join('')}</select><button class="button primary" type="submit">${ui.search}</button></form>` +
+    (kind === 'grammar' ? tabs([['list','文法一覧'],['family','文法ファミリー']],familyMode,'library-mode') : '') +
+    `<div class="results-meta">${fmt(filtered.length)}件</div>` +
+    (kind === 'grammar' && familyMode === 'family' ? `<div class="stack">${keigo?keigoCard:''}${familyCards}${unmatched.length?`<details class="panel" style="padding:12px"><summary>その他の文法 · ${unmatched.length}件</summary><div class="word-grid library-grid">${unmatched.map(wordCard).join('')}</div></details>`:''}</div>` :
+    `<div class="word-grid library-grid">${cards.slice(visiblePage*18,visiblePage*18+18).join('')}</div>
+    ${pages > 1 ? `<div class="pagination">${visiblePage ? action('page', ui.previousPage, 'secondary', `data-value="${visiblePage-1}"`) : ''}<span>${ui.page} ${visiblePage+1} / ${pages}</span>${visiblePage+1<pages?action('page',ui.next,'secondary',`data-value="${visiblePage+1}"`):''}</div>`:''}`) +
+    (!cards.length ? blank(ui.noResults,'Thử từ khóa hoặc bộ lọc khác.') : '')
 }
 
 function learnedId(ctx, itemId, dimension) {
