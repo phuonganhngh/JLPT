@@ -11,12 +11,34 @@ let books = [], activeBook, activePage = 1, crop = null, searchVersion = 0, page
 let toastTimer;
 function toast(message) { $('#status').textContent = message; $('#status').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#status').hidden = true, 6500); }
 async function api(path, options) { return LocalLibrary.api(path, options); }
+
+const viewer=document.createElement('dialog');
+viewer.setAttribute('aria-label','Hình minh họa phóng to');
+viewer.style.cssText='position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(0,0,0,.92);overflow:hidden;touch-action:none';
+const stage=make('div');stage.style.cssText='position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;touch-action:none';
+const large=make('canvas');large.style.cssText='max-width:100%;max-height:100%;object-fit:contain;touch-action:none;transform-origin:center;user-select:none;-webkit-touch-callout:none';
+const closeViewer=make('button','','×');closeViewer.setAttribute('aria-label','Đóng ảnh');closeViewer.style.cssText='position:absolute;right:16px;top:16px;z-index:2;font-size:32px;color:white;background:#333;border:0;border-radius:50%;width:48px;height:48px';
+stage.append(large);viewer.append(stage,closeViewer);document.body.append(viewer);
+let zoom=1,dx=0,dy=0,previous=null;const pointers=new Map();
+function transformImage(){large.style.transform='translate('+dx+'px,'+dy+'px) scale('+zoom+')';}
+function resetViewer(){pointers.clear();previous=null;zoom=1;dx=dy=0;transformImage();}
+closeViewer.onclick=()=>viewer.close();stage.onclick=e=>{if(e.target===stage) viewer.close();};
+viewer.addEventListener('close',()=>{resetViewer();large.width=large.height=1;});
+viewer.addEventListener('contextmenu',e=>e.preventDefault());
+function gesture(){const a=[...pointers.values()];return a.length>1?{x:(a[0].x+a[1].x)/2,y:(a[0].y+a[1].y)/2,d:Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y)}:a.length?{...a[0],d:0}:null;}
+large.onpointerdown=e=>{e.preventDefault();large.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});previous=gesture();};
+large.onpointermove=e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});const g=gesture();if(previous&&g){if(g.d&&previous.d)zoom=Math.max(1,Math.min(6,zoom*g.d/previous.d));if(zoom>1){dx+=g.x-previous.x;dy+=g.y-previous.y;}else dx=dy=0;transformImage();}previous=g;};
+large.onpointerup=large.onpointercancel=large.onlostpointercapture=e=>{pointers.delete(e.pointerId);previous=gesture();};
+large.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(1,Math.min(6,zoom*Math.exp(-e.deltaY*.002)));if(zoom===1)dx=dy=0;transformImage();},{passive:false});
+function openProtectedImage(source){resetViewer();large.width=source.width;large.height=source.height;large.getContext('2d').drawImage(source,0,0);viewer.showModal();}
+function protectPreview(img,decoded){const preview=make('canvas',img.className);preview.width=decoded.naturalWidth;preview.height=decoded.naturalHeight;preview.style.cssText='display:block;width:100%;height:auto;cursor:zoom-in;-webkit-touch-callout:none;user-select:none';preview.setAttribute('role','button');preview.setAttribute('aria-label',img.alt||'Phóng to hình minh họa');preview.tabIndex=0;preview.getContext('2d').drawImage(decoded,0,0);preview.onclick=()=>openProtectedImage(preview);preview.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProtectedImage(preview);}};preview.oncontextmenu=e=>e.preventDefault();img.replaceWith(preview);}
+
 const imageObserver=new IntersectionObserver(items=>{for(const item of items)if(item.isIntersecting){imageObserver.unobserve(item.target);loadLocalImage(item.target,item.target.dataset.image);}}, {rootMargin:'300px'});
 function setImage(img,path){img.dataset.image=path;if(img.id!=='page-image')imageObserver.observe(img);else loadLocalImage(img,path);}
 async function loadLocalImage(img,path){
   let status=img.previousElementSibling;
   if(!status?.classList.contains('image-status')){status=make('p','helper image-status','Đang mở ảnh từ sách đã gửi… Lần đầu có thể cần chờ tải sách.');img.before(status);}
-  try{const blob=await LocalLibrary.image(path);if(img.dataset.image!==path||!img.isConnected){status.remove();return;}const old=img.dataset.blobUrl,url=URL.createObjectURL(blob);img.dataset.blobUrl=url;img.src=url;status.remove();if(old)URL.revokeObjectURL(old);}
+  try{const blob=await LocalLibrary.image(path);if(img.dataset.image!==path||!img.isConnected){status.remove();return;}if(img.id!=='page-image'){const url=URL.createObjectURL(blob);try{const decoded=new Image();decoded.src=url;await decoded.decode();if(img.isConnected&&img.dataset.image===path){protectPreview(img,decoded);status.remove();}}finally{URL.revokeObjectURL(url);}return;}const old=img.dataset.blobUrl,url=URL.createObjectURL(blob);img.dataset.blobUrl=url;img.src=url;status.remove();if(old)URL.revokeObjectURL(old);}
   catch(error){if(img.dataset.image!==path)return;status.textContent=error.message;img.alt=error.message;img.onerror?.();}
 }
 const imageCleanup=new MutationObserver(records=>{for(const record of records)for(const node of record.removedNodes){if(node.nodeType!==1)continue;for(const img of [ ...(node.matches?.('img')?[node]:[]),...node.querySelectorAll('img')]){imageObserver.unobserve(img);if(img.dataset.blobUrl)URL.revokeObjectURL(img.dataset.blobUrl);}}});
