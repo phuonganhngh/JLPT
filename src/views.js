@@ -202,7 +202,33 @@ export function learn(ctx) {
     <div class="actions${stage === unitStagesJa.length - 1 ? ' unit-pet-anchor' : ''}">${stage ? action('stage', ui.back, 'secondary', `data-value="${stage - 1}"`) : ''}${action('advance', stage === 4 ? ui.finishUnit : `${ui.next} ${icon('arrow')}`, 'primary', `data-value="${stage}"`)}</div></section></div>`
 }
 
-export function library(ctx) {
+export function keigoMaster() {
+  return `<details class="panel keigo-master" style="padding:12px;margin-block:12px">
+  <summary style="cursor:pointer;color:#3b5940;font-weight:700">敬語 · 尊敬語・謙譲語</summary>
+  <div style="display:grid;gap:16px;margin-top:12px;line-height:1.55">
+  <section><h3>梨（なし）— Quy tắc quả lê</h3><p lang="vi">Mượn hai âm な và し để ghi nhớ dấu hiệu nhận diện kính ngữ.</p>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;color:#4d423c">
+  <div style="background:#e8efe3;border-radius:10px;padding:10px;overflow-wrap:anywhere"><h3>な · 尊敬語</h3><p>Tôn kính ngữ</p><hr><p>なる・さい・っしゃい</p><p>お読み<strong>になる</strong><br><strong>なさい</strong>ます<br>くだ<strong>さい</strong>ます<br>いらっ<strong>しゃい</strong>ます<br>おっ<strong>しゃい</strong>ます</p></div>
+  <div style="background:#faf0e3;border-radius:10px;padding:10px;overflow-wrap:anywhere"><h3>し · 謙譲語</h3><p>Khiêm nhường ngữ</p><hr><strong>おしまい</strong><p>お → おります<br>し → します<br>し → いたします<br>まい → まいります<br>もう<strong>し</strong>ます</p></div></div>
+  <small>注意：Đây là mẹo nhận diện, không phải quy tắc tuyệt đối. お探しです là tôn kính ngữ dù có âm し. おります・まいります là 謙譲語II（丁重語）.</small></section>
+  <section><h3>がさ・にいただき — Mẹo trợ từ</h3>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;color:#4d423c">
+  <div style="background:#e8efe3;padding:10px;border-radius:10px"><strong>が → くださり</strong><h3>が → さ</h3>Cùng nguyên âm a.</div>
+  <div style="background:#faf0e3;padding:10px;border-radius:10px"><strong>に → いただき</strong><h3>に・い・き</h3>Cùng nguyên âm i.</div></div>
+  <svg viewBox="0 0 340 128" width="100%" role="img" aria-label="Cùng hướng hành động từ giáo viên đến tôi, khác chủ thể">
+  <g fill="none" stroke="#819b7c"><rect x="5" y="8" width="70" height="35" rx="6"/><rect x="265" y="8" width="70" height="35" rx="6"/><path d="M82 26H258l-7 -5m7 5l-7 5"/><rect x="5" y="72" width="70" height="35" rx="6"/><rect x="265" y="72" width="70" height="35" rx="6"/><path d="M82 90H258l-7 -5m7 5l-7 5"/></g>
+  <g fill="currentColor" text-anchor="middle" font-size="12"><text x="40" y="29">先生が</text><text x="300" y="29">私</text><text x="170" y="19">貸してくださる</text><text x="40" y="56">Chủ thể</text><text x="40" y="93">先生に</text><text x="300" y="93">私</text><text x="170" y="83">貸していただく</text><text x="300" y="120">Chủ thể</text></g></svg>
+  <p>先生が本を貸してくださる。<br>先生に本を貸していただく。</p><p lang="vi">Cùng một hành động, khác góc nhìn: người cho và người nhận.</p></section>
+  <section><h3>お・ご — Quy tắc tiền tố</h3><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><div><h3>お</h3>和語 — Từ thuần Nhật<p>お名前・お話・お手紙</p></div><div><h3>ご</h3>漢語 — Từ gốc Hán<p>ご説明・ご連絡・ご案内</p></div></div><hr><strong>例外 — Ngoại lệ</strong><p>お掃除・お洗濯・お邪魔</p></section>
+  <section><h3>いただく — Phân biệt cấu trúc</h3>
+  <div style="display:grid;gap:8px">
+  <div class="panel" style="padding:10px"><strong>～させていただく</strong><p>Xin phép được…</p><small>Người nói thực hiện hành động.</small><p>説明させていただきます。<br>Xin phép được giải thích.</p></div>
+  <div class="panel" style="padding:10px"><strong>～ていただく</strong><p>Được ai đó làm gì cho mình.</p><small>Người khác thực hiện hành động.</small><p>説明していただきます。<br>Được người khác giải thích cho.</p></div>
+  <div class="panel" style="padding:10px"><strong>お／ご～いただく</strong><p>Được ai đó làm gì cho mình.</p><p>ご説明いただきます。<br>Được quý vị giải thích cho.</p></div></div></section>
+  </div></details>`
+}
+
+function library(ctx) {
   const { query = '', kind = 'all', domain = '', page = 0 } = ctx.ui
   const norm = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase()
   const keyword = norm(query.trim())
@@ -214,6 +240,7 @@ export function library(ctx) {
   const visiblePage = Math.min(page, pages - 1)
   return heading(ui.library, `Tra cứu từ vựng và ngữ pháp ${ctx.level}.`, link('reading', `${icon('reading')} ${ui.reading}`)) +
     (ctx.level === 'N3' ? n3Materials(Boolean(ctx.data.packs[hostedN3Id])) : '') +
+    (['N1','N2','N3'].includes(ctx.level) && kind !== 'vocabulary' ? keigoMaster() : '') +
     (!ctx.items.length ? (ctx.level === 'N3' ? '' : blank(ui.noCourse, 'Nhập gói JSON đã chuẩn bị để mở thư viện.', link('settings', ui.importCourse))) :
     `${ctx.data.game.focus ? '' : `<div class="topic-shelf" role="group" aria-label="${ui.category}">
     ${ctx.level === 'N3' ? ctx.lessons.map(lesson => `<a class="panel topic-item" href="#learn"><span class="mini-icon green">${icon('learn')}</span><span>${escape(lesson.title)}</span></a>`).join('') : domainMap.map(([name], index) => `<button type="button" class="panel topic-item" data-action="topic" data-value="${index}" aria-pressed="${name === domain}">${illustration('topic-'+index)}<span>${domainsJa[name]}</span></button>`).join('')}</div>`}
