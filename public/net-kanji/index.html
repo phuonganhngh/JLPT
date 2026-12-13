@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#175c4b">
   <title>Nét Kanji · Tra chữ từ trang sách</title>
-  <link rel="stylesheet" href="./static/style.css?v=c30241b">
+  <link rel="stylesheet" href="./static/style.css?v=6db53d3">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icon.png">
   <script src="./vendor/fflate.js" defer></script>
-  <script type="module" src="./static/ipad-app.js"></script>
+  <script type="module" src="./static/ipad-app.js?v=6db53d3"></script>
   <style>
   .topbar .brand,.device-strip,.local-note,.results-top,#results > .welcome,#results > .note-card{display:none!important}
   .topbar{justify-content:flex-end;padding-block:8px}
   footer{display:none!important}
   .kanjivg-credit{font-size:11px;color:inherit}
+  html,body{min-width:0;max-width:100%;overflow-x:hidden}
+  @media(max-width:680px){.workspace{grid-template-columns:minmax(0,1fr)}.write-panel,.results-panel{min-width:0;max-width:100%}.topbar{min-height:0;height:auto}main{padding:12px}.results-panel:has(#results > .welcome):not(:has(.result-card)){display:none}}
   </style>
 </head>
 <body>
