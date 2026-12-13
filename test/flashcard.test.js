@@ -20,10 +20,10 @@ const ready = profile => {
   return { id, index, card: ids[index] }
 }
 
-test('the supplied deck retains 91 unique stable IDs in the nine original groups', () => {
+test('the supplied deck contains 92 stable IDs in the nine original groups', () => {
   assert.equal(validateFlashcardDeck(builtin), builtin)
-  assert.equal(builtin.cards.length, 91)
-  assert.deepEqual(builtin.groups.map(group => builtin.cards.filter(card => card.group === group).length), [10,5,6,9,9,10,7,16,19])
+  assert.equal(builtin.cards.length, 92)
+  assert.deepEqual(builtin.groups.map(group => builtin.cards.filter(card => card.group === group).length), [10,5,6,9,9,10,7,16,20])
   for (const [offset, group] of builtin.groups.entries()) {
     const cards = builtin.cards.filter(card => card.group === group)
     cards.forEach((card, i) => assert.equal(card.id, [builtin.id, String(offset + 1).padStart(2,'0'), String(i + 1).padStart(2,'0')].join('-')))
@@ -32,21 +32,22 @@ test('the supplied deck retains 91 unique stable IDs in the nine original groups
     ['Consider a factor','Consider an option'])
   assert.deepEqual(['考慮','検討'].map(jp => builtin.cards.find(card => card.japanese === jp).vietnamese),
     ['Tính đến một yếu tố','Xem xét một phương án'])
+  assert.equal(builtin.cards.find(card => card.id === `${builtin.id}-09-20`)?.japanese, '力を身につける')
   assert.throws(() => validateFlashcardDeck({ ...builtin, cards: [builtin.cards[0], builtin.cards[0]] }), /ID/)
 })
 
 test('session sizes, topics and shuffle preserve identities and distinguish session from deck completion', () => {
   for (const size of [10,20,40,'all']) {
     const { profile } = setup('en-jp', { size })
-    assert.equal(profile.session.ids.length, size === 'all' ? 91 : size)
+    assert.equal(profile.session.ids.length, size === 'all' ? builtin.cards.length : size)
   }
   const { profile } = setup('en-jp', { group: 'コロケーション', size: 'all', shuffle: true })
   const ids = profile.session.ids
-  assert.equal(ids.length, 19)
+  assert.equal(ids.length, 20)
   assert.deepEqual(new Set(shuffleIds(ids)), new Set(ids))
-  for (let i = 0; i < 19; i++) assert.ok(gradeFlashcard(profile, ready(profile), 'Good', now))
-  assert.equal(profile.session.index, 19)
-  assert.deepEqual(deckSummary(profile, builtin, now), { new:72, learning:19, review:0, completed:0, due:0 })
+  for (const id of ids) assert.ok(gradeFlashcard(profile, ready(profile), 'Good', now), id)
+  assert.equal(profile.session.index, ids.length)
+  assert.deepEqual(deckSummary(profile, builtin, now), { new:72, learning:20, review:0, completed:0, due:0 })
 })
 
 test('four ratings use real FSRS while undo restores a reviewed card and removes an undone new card', () => {
@@ -80,7 +81,7 @@ test('direction isolation and JSON backup round trip preserve the active attempt
   profile.session.answer = 'けいけん'
   profile.session.hint = true
   const original = profile.session
-  for (const mode of ['vi-jp','jp-en']) assert.equal(deckSummary(direction(state,builtin.id,mode),builtin).new,91)
+  for (const mode of ['vi-jp','jp-en']) assert.equal(deckSummary(direction(state,builtin.id,mode),builtin).new,builtin.cards.length)
   const payload = JSON.parse(JSON.stringify({ format:'kitsune-flashcards', version:1, deck:builtin, study:state.study[builtin.id] }))
   const restored = freshFlashcards()
   importFlashcards(payload, restored, builtin)

@@ -185,7 +185,7 @@ test('single-user session saves in response to learning and reconnects without p
   assert.equal(phone.state.data.events.length, 2)
 })
 
-test('the iPhone 91-card deck merges into a tablet with an ungraded EN → JP session', async () => {
+test('a completed iPhone deck merges into a tablet with an ungraded EN → JP session', async () => {
   const key = await makeKey(), remote = git(), iphone = device(), ipad = device()
   const sync = local => synchronize({ local, remote, key, target })
   const settings = { size: 'all', group: '', hard: false, shuffle: false }
@@ -207,13 +207,13 @@ test('the iPhone 91-card deck merges into a tablet with an ungraded EN → JP se
   assert.equal(await sync(iphone), 'synced')
   assert.equal(await sync(ipad), 'downloaded')
   const profile = ipad.state.data.flashcards.study[builtin.id]['en-jp']
-  assert.equal(Object.keys(profile.cards).length, 91)
-  assert.equal(profile.events.length, 91)
+  assert.equal(Object.keys(profile.cards).length, builtin.cards.length)
+  assert.equal(profile.events.length, builtin.cards.length)
   assert.deepEqual(profile.cards, JSON.parse(JSON.stringify(iphone.state.data.flashcards.study[builtin.id]['en-jp'].cards)))
   assert.equal(await sync(iphone), 'downloaded')
   assert.equal(iphone.state.data.units['ipad-only-lesson'], 1)
   assert.equal(await sync(ipad), 'synced')
-  assert.equal(ipad.state.data.flashcards.study[builtin.id]['en-jp'].events.length, 91)
+  assert.equal(ipad.state.data.flashcards.study[builtin.id]['en-jp'].events.length, builtin.cards.length)
 })
 
 test('legacy cloud packets with core data migrate independently of local flashcards and dictionary decks', async () => {
