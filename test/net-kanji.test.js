@@ -6,7 +6,7 @@ test('Nét Kanji has a peer tab and keeps the three JLPT levels independent',asy
  const source=await readFile(new URL('../src/views.js',import.meta.url),'utf8')
  assert.match(source,/\['N1', 'N2', 'N3'\]/);assert.match(source,/data-action="kanji"/)
  assert.match(source,/ctx\.route !== 'kanji' && ctx\.level === level/)
- assert.match(netKanjiView(),/src="\.\/net-kanji\/index.html"/)
+ assert.match(netKanjiView(),/src="\.\/net-kanji\/index\.html(?:\?v=[a-f0-9]+)?"/)
 })
 test('private library links are consumed locally and removed from the address',()=>{
  const value='A'.repeat(43),saved=new Map(),history={state:null,replaceState(_a,_b,hash){this.hash=hash}}
