@@ -54,6 +54,11 @@ function activityLinks(ids) {
   }).join('')
 }
 
+export function adventureWorlds() {
+  return `<div class="n3-adventure"><section><h2>学習ワールド / Thế giới học tập</h2><div class="n3-world-grid">${worlds.map(world => `<a class="n3-card n3-world-${world.id}" href="${path('world', world.id)}">
+    ${artwork(world.art, '(max-width: 570px) 95vw, (max-width: 940px) 45vw, 30vw')}<div><h3>${e(world.title)} / ${e(({horror:"Kinh dị・Bí ẩn",adventure:"Phiêu lưu・Khám phá",science:"Mô phỏng khoa học",culture:"Văn hóa・Truyền thuyết",fantasy:"Giả tưởng・Dị giới"})[world.id] ?? "")}</h3><p lang="vi">${e(world.purpose)}</p></div></a>`).join('')}</div></section></div>`
+}
+
 function home(ctx) {
   const progress = adventureTotals(ctx)
   const last = episodes.map(ep => [ep, recordOf(ctx, 'episodes', ep.id)])
@@ -68,8 +73,7 @@ function home(ctx) {
     <div class="n3-stats"><div><small>${last ? '途中のエピソード / Tập đang học' : 'おすすめ / Đề xuất'}</small><strong>${e(suggested.title)}</strong></div>
     <div><small>冒険の進捗 / Tiến độ phiêu lưu</small><strong>${progress.episodes} 話 / tập</strong></div>
     ${installed ? `<div><small>今日の復習 / Ôn tập hôm nay</small><strong>${courseDueQueue(ctx).length} 枚 / thẻ</strong>${link('#review/n3', '復習する / Ôn tập')}</div>` : `<div>${link('#library', '教材を開く / Mở học liệu')}</div>`}</div></header>
-    <section><h2>学習ワールド / Thế giới học tập</h2><div class="n3-world-grid">${worlds.map(world => `<a class="n3-card n3-world-${world.id}" href="${path('world', world.id)}">
-    ${artwork(world.art, '(max-width: 570px) 95vw, (max-width: 940px) 45vw, 30vw')}<div><h3>${e(world.title)} / ${e(({horror:"Kinh dị・Bí ẩn",adventure:"Phiêu lưu・Khám phá",science:"Mô phỏng khoa học",culture:"Văn hóa・Truyền thuyết",fantasy:"Giả tưởng・Dị giới"})[world.id] ?? "")}</h3><p lang="vi">${e(world.purpose)}</p></div></a>`).join('')}</div></section>
+    ${adventureWorlds()}
     <div class="actions">${link(path('activities'), '冒険チャレンジ / Thử thách phiêu lưu')}${link('#library', 'ライブラリ・教材 / Thư viện học liệu')}${link('#learn', '学習ユニット / Bài học')}</div>`
 }
 
