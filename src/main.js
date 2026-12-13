@@ -39,12 +39,15 @@ import { saveDictionaryCard, gradeDictionaryCard, dueDictionaryCards } from './d
 import { n3Materials } from './n3-materials.js'
 import './dictionary.css'
 
+import { mediaView, mountMedia } from './media-learning.js'
+let unmountMedia
 const root = document.querySelector('#app')
 const pet = createPetPlayer(root)
 const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
+  media: mediaView,
   flashcard: () => '<section class="flashcard" data-flashcard><p data-fc-status role="status">読み込み中…</p></section>',
   kanji: netKanjiView,
   today: ctx => ctx.level === 'N3' ? adventureView(ctx) : views.today(ctx), adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
@@ -189,7 +192,26 @@ function render(petEvent) {
   if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
   const ctx = context()
   unmountAdventure?.()
+  unmountMedia?.()
+  unmountMedia = undefined
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
+  const mediaNav = root.querySelector('.levels')
+  if (mediaNav) {
+    const b = document.createElement('button')
+    b.type = 'button'
+    b.textContent = 'メディア学習'
+    b.className = ctx.route === 'media' ? 'selected' : ''
+    b.setAttribute('aria-pressed', String(ctx.route === 'media'))
+    b.onclick = () => { location.hash = '#media' }
+    mediaNav.insertBefore(b, mediaNav.querySelector('[data-action="kanji"]'))
+    if (ctx.route === 'media') mediaNav.querySelectorAll('[data-action="level"]').forEach(n => { n.classList.remove('selected'); n.setAttribute('aria-pressed','false') })
+  }
+  const mediaHost = root.querySelector('[data-media-learning]')
+  if (mediaHost) {
+    const crumb = root.querySelector('.breadcrumb strong')
+    if (crumb) crumb.textContent = 'メディア学習'
+    unmountMedia = mountMedia(mediaHost, ctx)
+  }
   const flashcardHost = root.querySelector('[data-flashcard]')
   if (flashcardHost) void import('./flashcard/view.js').then(({ mountFlashcard }) => {
     if (flashcardHost.isConnected) mountFlashcard(flashcardHost)
@@ -372,7 +394,7 @@ async function dispatch(button) {
       return
     case 'level':
       if (!levels.includes(value)) return
-      if (ctx.route === 'kanji' || value !== 'N3' && (ctx.route === 'adventure' || ctx.hash.startsWith('#review/n3'))) {
+      if (ctx.route === 'media' || ctx.route === 'kanji' || value !== 'N3' && (ctx.route === 'adventure' || ctx.hash.startsWith('#review/n3'))) {
         history.replaceState(history.state, '', '#today')
       }
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
