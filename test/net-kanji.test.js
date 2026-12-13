@@ -5,7 +5,10 @@ import {kanjiAccessFromHash,acceptKanjiAccessLink,netKanjiView,netKanjiStorageKe
 test('Nét Kanji has a peer tab and keeps the three JLPT levels independent',async()=>{
  const source=await readFile(new URL('../src/views.js',import.meta.url),'utf8')
  assert.match(source,/\['N1', 'N2', 'N3'\]/);assert.match(source,/data-action="kanji"/)
- assert.match(source,/ctx\.route !== 'kanji' && ctx\.level === level/)
+ assert.match(source,/!\['home','kanji','media'\]\.includes\(ctx\.route\) && ctx\.level === level/)
+ const main=await readFile(new URL('../src/main.js',import.meta.url),'utf8')
+ assert.match(main,/if \(ctx\.route === 'home' \|\| ctx\.route === 'media' \|\| ctx\.route === 'kanji'/)
+ assert.match(source,/\.route-home \.sidebar,\.route-home \.mobile-nav\{display:none!important\}/)
  assert.match(netKanjiView(),/src="\.\/net-kanji\/index\.html(?:\?v=[a-f0-9]+)?"/)
 })
 test('private library links are consumed locally and removed from the address',()=>{
