@@ -2,6 +2,8 @@ import './ipad-library.js';
 const LocalLibrary=window.LocalLibrary;
 const $ = s => document.querySelector(s);
 const make = (tag, cls, value) => { const el = document.createElement(tag); if (cls) el.className = cls; if (value !== undefined) el.textContent = value; return el; };
+const sourceTitle=e=>e.volume ? `Hack não Kanji ${e.volume}` : e.title;
+const sourcePage=e=>e.printed_page != null ? `Trang ${e.printed_page}` : 'Chưa xác định trang in';
 let books = [], activeBook, activePage = 1, crop = null, searchVersion = 0, pageVersion = 0, editingEntryId = null;
 let toastTimer;
 function toast(message) { $('#status').textContent = message; $('#status').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#status').hidden = true, 6500); }
@@ -118,7 +120,7 @@ async function search(character) {
       const card = make('article', 'panel result-card'), source = make('div', 'source'), details = make('div');
       const reviewLabel=entry.review_status==='pending'?'Ảnh cắt theo bố cục · Chưa xác nhận':entry.review_status==='confirmed'?'Vùng ảnh đã xác nhận':'Vùng trích từ sách';
       card.dataset.entryId=entry.id;
-      details.append(make('strong', '', entry.title), make('span', '', `Trang PDF ${entry.page} · ${reviewLabel}`));
+      details.append(make('strong', '', sourceTitle(entry)), make('span', '', sourcePage(entry)));
       const view = make('button', 'button secondary', 'Mở trang ↗'); view.onclick = () => openEditor(entry.book_id, entry.page); source.append(details, view);
       const image = make('img', 'excerpt'); setImage(image, `/api/entries/${entry.id}/image`); image.alt = `Trích vùng chữ ${entry.character}, ${entry.title}, trang PDF ${entry.page}`; image.loading = 'lazy';
       const body = make('div', 'result-body');
@@ -144,7 +146,7 @@ async function search(character) {
       const card = make('article', 'panel result-card catalog-group');
       const source = make('div', 'source'), title = make('div');
       const sourceKind=sourceGroup.method==='page_header_transcription'?'Chép từ bảng nhóm trên trang':'Chép từ mục lục “Kanji giống nhau”';
-      title.append(make('strong', '', `Tập ${sourceGroup.volume} · Nhóm ${sourceGroup.number} trong sách`),make('span', '', `Trang in ${sourceGroup.first_page}–${sourceGroup.last_page} · Hình minh họa từ bài học`));
+      title.append(make('strong', '', `Hack não Kanji ${sourceGroup.volume}`),make('span', '', `Trang ${sourceGroup.first_page}–${sourceGroup.last_page}`));
       const view = make('button','button secondary','Xem nguồn'); view.onclick = () => {evidence.open=!evidence.open;if(evidence.open)evidence.scrollIntoView({block:'nearest',behavior:'smooth'});};
       source.append(title,view); card.append(source);
       const illustration=sourceGroup.illustration_entry;
@@ -164,7 +166,7 @@ async function search(character) {
       for(const p of sourceGroup.pages){
         const figure=make('figure'),link=make('a');link.href='#';link.onclick=async event=>{event.preventDefault();openEditor(p.book_id,p.page);};link.target='_blank';link.rel='noopener';link.title=`Mở ảnh trang in ${p.printed_page} để phóng to`;
         const img=make('img');setImage(img,`/api/books/${p.book_id}/pages/${p.page}`);img.alt=`Tập ${sourceGroup.volume}, trang in ${p.printed_page}`;img.loading='lazy';link.append(img);
-        const caption=make('figcaption','',`Trang in ${p.printed_page} · PDF ${p.page}`),b=make('button','text-button','Mở & đánh dấu');b.onclick=()=>openEditor(p.book_id,p.page);caption.append(b);figure.append(link,caption);grid.append(figure);
+        const caption=make('figcaption','',`Trang ${p.printed_page}`),b=make('button','text-button','Mở & đánh dấu');b.onclick=()=>openEditor(p.book_id,p.page);caption.append(b);figure.append(link,caption);grid.append(figure);
       }
       pages.append(grid);body.append(pages);
       const evidence=make('details','illustration-pages group-evidence');evidence.append(make('summary','',`Nguồn xác nhận nhóm · ${sourceKind}`));
@@ -174,7 +176,7 @@ async function search(character) {
     }
     if (result.mentions.length) {
       const section = make('section', 'mentions'); section.append(make('h2', '', 'Ký tự xuất hiện trên trang'), make('p', '', 'Đây là kết quả tìm trong lớp văn bản PDF, chưa xác nhận là mục từ chính hoặc nhóm chữ tương tự.'));
-      for (const mention of result.mentions) { const b = make('button', 'mention', `${mention.title} · Trang PDF ${mention.page} ↗`); b.onclick = () => openEditor(mention.book_id, mention.page); section.append(b); }
+      for (const mention of result.mentions) { const b = make('button', 'mention', `${sourceTitle(mention)} · ${sourcePage(mention)} ↗`); b.onclick = () => openEditor(mention.book_id, mention.page); section.append(b); }
       container.append(section);
     }
   } catch (error) { if (version === searchVersion) container.replaceChildren(make('div', 'panel empty', error.message)); }
