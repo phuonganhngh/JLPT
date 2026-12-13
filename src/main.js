@@ -47,6 +47,7 @@ const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
 const routes = {
+  home: views.home,
   media: mediaView,
   flashcard: () => '<section class="flashcard" data-flashcard><p data-fc-status role="status">読み込み中…</p></section>',
   kanji: netKanjiView,
@@ -136,7 +137,7 @@ function mountDictionaryRoute(ctx) {
 
 function route() {
   const name = location.hash.slice(1).split('/', 1)[0]
-  return Object.hasOwn(routes, name) ? name : 'today'
+  return Object.hasOwn(routes, name) ? name : (name ? 'today' : 'home')
 }
 
 function context() {
