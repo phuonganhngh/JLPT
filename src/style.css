@@ -368,3 +368,6 @@ button.gf-node { cursor: pointer; }
 .gf-note-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:3px}
 .grammar-family-dialog .dialog-body{scroll-padding-block:12px}
 .gf-metadata{margin-block:8px}
+
+/* Keep example provenance in markup, but omit standalone source labels in the learning UI. */
+.gf-usage dd > small[lang="ja"] { display: none; }
