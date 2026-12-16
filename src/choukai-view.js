@@ -140,7 +140,12 @@ function exercise(state, correctOnly, result) {
 }
 
 function fullExercise(state, correctOnly, answers, submitted, pending) {
-  if (correctOnly) return '<p class="subtle">会話練習用です。</p>'
+  if (correctOnly) {
+    const scripts = content(state.questions.map(q => q.script), true)
+    return `<p class="subtle">会話練習用です。</p><h3>スクリプト</h3>
+      ${scripts ? `<div class="choukai-full-script">${scripts}</div>` :
+        '<p class="subtle">正解のみのスクリプトは準備中です。</p>'}`
+  }
   if (!state.questions.length) return '<p role="status">教材準備中</p>'
   const gradeable = state.questions.filter(gradedQuestion)
   const rows = state.questions.map(q => {
@@ -163,10 +168,12 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     if (seen.has(key)) return false
     seen.add(key); return true
   }).map(block => content(block, true)).join('')
-  const scripts = original(state.questions.map(q => q.script))
+  const script = content(state.section?.full_script, true)
   const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
   return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
-    <p class="choukai-full-marks">${marks}</p><h3>スクリプト</h3><div class="choukai-full-script">${scripts}</div>
+    <p class="choukai-full-marks">${marks}</p><h3>スクリプト</h3>
+    ${script ? `<div class="choukai-full-script">${script}</div>` :
+      '<p class="subtle">全文スクリプトは準備中です。</p>'}
     ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
     ${button('full-reset','もう一度')}`
 }
