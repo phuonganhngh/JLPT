@@ -72,10 +72,10 @@ const select = (key, title, options) => `<label>${title}<select data-field="${ke
 const dateLabel = date => date ? `${date.slice(0, 4)}年${Number(date.slice(5))}月` : '開催回なし'
 const has = value => value != null && (!Array.isArray(value) || value.length > 0) && value !== ''
 
-function content(value) {
+function content(value, originalOnly = false) {
   if (!has(value)) return ''
   if (typeof value === 'string') return `<p class="choukai-text">${e(value)}</p>`
-  if (Array.isArray(value)) return value.map(content).join('')
+  if (Array.isArray(value)) return value.map(item => content(item, originalOnly)).join('')
   if (value.type === 'table' && Array.isArray(value.rows)) return `<div class="choukai-table"><table>
     ${value.caption ? `<caption>${e(value.caption)}</caption>` : ''}
     ${value.headers?.length ? `<thead><tr>${value.headers.map(cell => `<th scope="col">${content(cell)}</th>`).join('')}</tr></thead>` : ''}
@@ -85,10 +85,12 @@ function content(value) {
     const url = new URL(value.src, curriculumBase).href
     return `<figure><img loading="lazy" src="${e(url)}" alt="${e(value.alt ?? '教材原本')}">
       ${value.caption ? `<figcaption>${e(value.caption)}</figcaption>` : ''}</figure>
-      ${value.text ? `<details><summary>文字認識の下書き</summary>${content(value.text)}</details>` : ''}`
+      ${value.text && !originalOnly ? `<details><summary>文字認識の下書き</summary>${content(value.text)}</details>` : ''}`
   }
   return content(value.text)
 }
+
+const fullExam = state => state.level === 'N1' && state.mondai === 4
 
 function filters(state) {
   const exam = select('date', '開催回', state.choices.map(date => option(date, dateLabel(date), state.date)).join(''))
@@ -100,7 +102,7 @@ function filters(state) {
   const tabs = mondaiNames[state.level].map((name, i) => button(`mondai-${i + 1}`, `問題${i + 1}`,
     `aria-label="問題${i + 1} ${name}" aria-pressed="${state.mondai === i + 1}"`)).join('')
   return `<div class="segments choukai-segments" aria-label="選び方">${order}</div>
-    <div class="choukai-filters">${state.order === 'year' ? exam + type : type + exam}${select('question', '設問', numbers)}</div>
+    <div class="choukai-filters">${state.order === 'year' ? exam + type : type + exam}${fullExam(state) ? '' : select('question', '設問', numbers)}</div>
     <p class="subtle">${state.level} · ${dateLabel(state.date)}</p>
     <div class="segments choukai-segments choukai-mondai" aria-label="問題の切り替え">${tabs}</div>`
 }
@@ -133,18 +135,52 @@ function exercise(state, correctOnly, result) {
       ${button('retry', 'もう一度', result ? '' : 'disabled')}</div>`
 }
 
+function fullExercise(state, correctOnly, answers, submitted, pending) {
+  if (correctOnly) return '<p class="subtle">会話練習用です。</p>'
+  if (!state.questions.length) return '<p role="status">教材準備中</p>'
+  const gradeable = state.questions.filter(gradedQuestion)
+  const rows = state.questions.map(q => {
+    const selected = answers.get(q.question_id)
+    const choices = choiceList(q).map((item, i) => {
+      const tone = submitted && gradedQuestion(q) ? (item.id === String(q.correct_answer) ? ' positive' : selected === item.id ? ' negative' : '') : ''
+      return `<button type="button" class="button secondary${tone}" data-listen="full-answer" data-id="${e(q.question_id)}" data-choice="${e(item.id)}" aria-pressed="${selected === item.id}" ${submitted || pending || !gradedQuestion(q) ? 'disabled' : ''}>${i+1}</button>`
+    }).join('')
+    return `<div class="choukai-options"><span>${e(q.question_label ?? q.question_number)}番</span>${choices}</div>`
+  }).join('')
+  if (!submitted) return `<h3>解答欄</h3><div class="choukai-full-answers">${rows}</div>
+    <p class="subtle">${answers.size}/${gradeable.length} 回答済み</p>
+    ${gradeable.length !== state.questions.length ? '<p class="subtle">一部の設問は教材準備中です。</p>' : ''}
+    ${button('full-submit','採点する',pending || !gradeable.length || answers.size !== gradeable.length ? 'disabled' : '')}`
+  const score = gradeable.filter(q => answers.get(q.question_id) === String(q.correct_answer)).length
+  const marks = gradeable.map(q => `<span>${e(q.question_label ?? q.question_number)} ${answers.get(q.question_id) === String(q.correct_answer) ? '○' : '×'}</span>`).join(' ')
+  const seen = new Set()
+  const original = blocks => blocks.flat(Infinity).filter(has).filter(block => {
+    const key = typeof block === 'object' && block.src ? block.src : JSON.stringify(block)
+    if (seen.has(key)) return false
+    seen.add(key); return true
+  }).map(block => content(block, true)).join('')
+  const scripts = original(state.questions.map(q => q.script))
+  const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
+  return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
+    <p class="choukai-full-marks">${marks}</p><h3>スクリプト</h3><div class="choukai-full-script">${scripts}</div>
+    ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
+    ${button('full-reset','もう一度')}`
+}
+
 export function mountChoukai(host, ctx, saveAnswer) {
   const controller = new AbortController()
   const { signal } = controller
   let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
+  const answers = new Map()
+  let submitted = false
   const go = change => { location.hash = choukaiHash({ ...state, question: 1, ...change }) }
-  const paint = () => { drill.innerHTML = exercise(state, correctOnly, result) }
+  const paint = () => { drill.innerHTML = fullExam(state) ? fullExercise(state, correctOnly, answers, submitted, pending) : exercise(state, correctOnly, result) }
 
   function showAudio() {
     stop = undefined
-    const source = audio(state.section, state.group, state.question, correctOnly)
-    interval = !correctOnly && source ? verifiedInterval(state.question, state.group, source.file) : undefined
+    const source = audio(state.section, fullExam(state) ? undefined : state.group, fullExam(state) ? undefined : state.question, correctOnly)
+    interval = !fullExam(state) && !correctOnly && source ? verifiedInterval(state.question, state.group, source.file) : undefined
     const panel = host.querySelector('[data-choukai-player]')
     if (!source) {
       panel.innerHTML = '<p role="status">音声準備中</p>'
@@ -203,7 +239,7 @@ export function mountChoukai(host, ctx, saveAnswer) {
   }
 
   function render() {
-    const number = state.question ? ` · Q${state.question.question_label ?? state.question.question_number}` : ''
+    const number = state.question && !fullExam(state) ? ` · Q${state.question.question_label ?? state.question.question_number}` : ''
     const variants = state.level === 'N1' && state.mondai === 4
     host.innerHTML = `${filters(state)}<h2>${mondaiNames[state.level][state.mondai - 1]}${e(number)}</h2>
       ${variants ? `<div class="segments choukai-segments" aria-label="音声の種類">${button('normal', '通常音声', 'aria-pressed="true"')}
@@ -248,6 +284,28 @@ export function mountChoukai(host, ctx, saveAnswer) {
       player.dispatchEvent(new Event('choukai-replay'))
       player.currentTime = interval.start
       try { await player.play() } catch { audioStatus.textContent = '再生できませんでした。' }
+      return
+    }
+    if (fullExam(state)) {
+      if (action === 'full-answer' && !submitted && !pending && !correctOnly) {
+        const q = state.questions.find(item => item.question_id === element.dataset.id)
+        if (gradedQuestion(q) && choiceList(q).some(item => item.id === element.dataset.choice)) {
+          answers.set(q.question_id, element.dataset.choice); paint()
+        }
+      } else if (action === 'full-submit' && !submitted && !pending && !correctOnly) {
+        const questions = state.questions.filter(gradedQuestion)
+        if (!questions.length || questions.some(q => !answers.has(q.question_id))) return
+        player?.pause()
+        pending = true; paint()
+        try {
+          for (const q of questions) await saveAnswer(q, answers.get(q.question_id))
+          submitted = true
+        } catch {
+          if (!signal.aborted) { pending = false; paint(); drill.insertAdjacentHTML('beforeend','<p role="status">記録を保存できませんでした。</p>') }
+        } finally { pending = false; if (!signal.aborted && submitted) paint() }
+      } else if (action === 'full-reset' && !pending) {
+        answers.clear(); submitted = false; player?.pause(); showAudio(); paint()
+      }
       return
     }
     if (action === 'retry') { if (!pending) { result = ''; paint() }; return }
