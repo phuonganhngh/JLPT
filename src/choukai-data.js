@@ -6,6 +6,7 @@ export const mondaiNames = {
 
 const datePattern = /^20\d{2}-(?:0[1-9]|1[0-2])$/
 const safeFile = /^[\w-]+\.mp3$/i
+const n1AudioFile = /^N1_(20\d{2})-(0[1-9]|1[0-2])_M0[1-5](?:_correct)?\.mp3$/
 export const examDate = entry => `${entry.year}-${String(entry.month).padStart(2, '0')}`
 export const sectionKey = (level, date, mondai) => `${level}_${date}_M0${mondai}`
 
@@ -106,7 +107,7 @@ export function verifiedInterval(question, group, file = undefined) {
   return undefined
 }
 
-export function createChoukaiAudioManager(base) {
+export function createChoukaiAudioManager(base, n1PagesBase) {
   return (section, group, question, correctOnly) => {
     const variant = [section, group, question].find(item => item?.correct_audio)
     const candidate = correctOnly ? variant?.correct_audio
@@ -115,9 +116,12 @@ export function createChoukaiAudioManager(base) {
     const verification = typeof candidate === 'string'
       ? variant?.correct_audio_verification_status : candidate?.verification_status
     if (!safeFile.test(file ?? '') || (correctOnly && verification !== 'verified')) return undefined
-    const root = new URL(base.endsWith('/') ? base : base + '/', globalThis.document?.baseURI)
+    const exam = n1PagesBase && n1AudioFile.exec(file)
+    const directory = exam ? n1PagesBase : base
+    const path = exam ? `${exam[1]}/${exam[2]}/${encodeURIComponent(file)}` : encodeURIComponent(file)
+    const root = new URL(directory.endsWith('/') ? directory : directory + '/', globalThis.document?.baseURI)
     if (!['http:', 'https:'].includes(root.protocol)) return undefined
-    return { file, url: new URL(encodeURIComponent(file), root).href }
+    return { file, url: new URL(path, root).href }
   }
 }
 

@@ -9,7 +9,11 @@ const base = new URL(import.meta.env.BASE_URL, location.href)
 const curriculumBase = new URL(
   (import.meta.env.VITE_CHOUKAI_DATA_BASE ?? 'choukai/').replace(/\/?$/, '/'), base,
 )
-const audio = createChoukaiAudioManager(import.meta.env.VITE_CHOUKAI_AUDIO_BASE || new URL('choukai/audio/', base).href)
+const audioOverride = import.meta.env.VITE_CHOUKAI_AUDIO_BASE
+const audio = createChoukaiAudioManager(
+  audioOverride || new URL('choukai/audio/', base).href,
+  audioOverride ? undefined : (import.meta.env.VITE_CHOUKAI_N1_PAGES_BASE || 'https://phuonganhngh.github.io/kitsune-audio-n1/'),
+)
 let indexRequest
 
 async function readJson(file, optional = false) {

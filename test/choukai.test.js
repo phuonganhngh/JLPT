@@ -43,6 +43,21 @@ test('correct-only uses a verified independent source or remains unavailable', (
     'N1_2026-07_M04_correct.mp3')
 })
 
+test('N1 Pages URLs share exam folders for normal, timestamped and correct-only playback', () => {
+  const local = 'https://app.example.test/choukai/audio/'
+  const pages = 'https://phuonganhngh.github.io/kitsune-audio-n1/'
+  const manager = createChoukaiAudioManager(local, pages.slice(0, -1))
+  const normal = manager(section, common, first, false)
+  assert.deepEqual(normal, {file:section.audio_file, url:`${pages}2026/07/${section.audio_file}`})
+  assert.deepEqual(verifiedInterval(first, common, normal.file), {start:12,end:66})
+  const correct = {file:'N1_2011-07_M04_correct.mp3',verification_status:'verified'}
+  assert.equal(manager({...section,correct_audio:correct}, null, null, true).url,
+    `${pages}2011/07/${correct.file}`)
+  const n3 = {audio_file:'N3_2026-07_M01.mp3'}
+  assert.equal(manager(n3, null, null, false).url, local + n3.audio_file)
+  assert.equal(createChoukaiAudioManager(local)(section, common, first, false).url, local + section.audio_file)
+})
+
 test('question progress uses the existing event history and keeps retries', () => {
   const state = emptyState()
   recordChoukaiAttempt(state,first,'1')
