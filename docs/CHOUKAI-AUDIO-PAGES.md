@@ -11,3 +11,5 @@ Gói gồm 160 MP3 Mondai, 7 MP3 正解のみ và ba tệp tĩnh. Tổng dung l�
 URL MP3 trên Pages công khai có thể truy cập trực tiếp. Quyền mở bài trong giao diện KITSUNE không kiểm soát URL đó. Cần xác nhận quyền công khai đối với bản ghi gốc và bản 正解のみ trước khi đẩy commit.
 
 Sau khi Pages phục vụ manifest, dùng `Range: bytes=1000-1999` trên MP3 dạng thường và 正解のみ. So sánh `206 Partial Content`, `Content-Range` và byte trả về với tệp trong kho. Phát thử từ KITSUNE trên desktop và mobile, gồm tua trong một đoạn đã xác minh, phát lại đoạn dùng chung và đổi sang 正解のみ. Kiểm tra URL Pages thực tế trước khi phát hành website KITSUNE.
+
+Gói cục bộ đã qua kiểm tra SHA-256 và HTTP Range trên đủ 167 MP3. Kiểm tra Chromium trên desktop và mobile mô phỏng xác nhận phát từ kho riêng, tua theo timestamp và phát 正解のみ. Với N1 Mondai 5 kỳ 7/2017, Q2 phát lại theo mốc đã xác minh. Q3.1 và Q3.2 phát cả Mondai theo giới hạn đã được chấp nhận.
