@@ -114,6 +114,7 @@ function exercise(state, correctOnly, result) {
   const choices = choiceList(question)
   const gradeable = gradedQuestion(question)
   const showText = state.mondai < 3
+  const integratedListening = state.level === 'N1' && state.mondai === 5
   const script = [group?.script, question.script, group?.translation, question.translation].filter(has)
   const guidance = [group?.explanation, question.explanation, group?.tips, question.tips].filter(has)
   const index = state.questions.indexOf(question)
@@ -123,10 +124,13 @@ function exercise(state, correctOnly, result) {
       ${result || !gradeable ? 'disabled' : ''}>${i + 1}${showText ? '　' + e(item.text) : ''}</button>`
   }).join('')
   const feedback = result ? `<p class="drill-feedback" role="status">${result === String(question.correct_answer) ? '正解' : '不正解'}</p>` : ''
-  const panels = [['スクリプト', script], ['解説・コツ', guidance]].map(([title, blocks]) =>
+  const guidanceTitle = integratedListening && !script.length ? 'スクリプト・解説' : '解説・コツ'
+  const showMissingPanels = state.level !== 'N1' || showText
+  const panels = [['スクリプト', script], [guidanceTitle, guidance]].map(([title, blocks]) =>
     blocks.length ? `<details><summary>${title}</summary>${content(blocks)}</details>` :
-      `<button type="button" class="button secondary" disabled>${title} · 教材準備中</button>`).join('')
-  return `${content(group?.references)}${content(question.references)}${showText ? content(question.question_text) : ''}
+      showMissingPanels ? `<button type="button" class="button secondary" disabled>${title} · 教材準備中</button>` : '').join('')
+  const prompt = showText || integratedListening ? content(question.question_text) : ''
+  return `${content(group?.references)}${content(question.references)}${prompt}
     ${choices.length && (gradeable || !showText) ? `<div class="choukai-options" aria-label="選択肢">${answers}</div>` : ''}
     ${gradeable ? feedback : '<p role="status">教材準備中</p>'}
     ${result ? `<div class="choukai-review">${panels}</div>` : ''}
