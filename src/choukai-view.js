@@ -27,7 +27,8 @@ function loadIndex() {
   return indexRequest ??= Promise.all([
     readJson('audio.json'), readJson('lessons.json', true),
     readJson('alignment.json', true), readJson('correct-audio.json', true),
-  ]).then(([catalog, lessons, alignment, correct]) => {
+    readJson('section-starts.json', true),
+  ]).then(([catalog, lessons, alignment, correct, sectionStarts]) => {
     lessons ??= { version: 1, groups: [], questions: [] }
     const insertIntervals = (entries, clips, id) => {
       const indexed = new Map(entries.map(item => [item[id], item]))
@@ -46,7 +47,9 @@ function loadIndex() {
       const name = section.audio_file?.replace(/\.mp3$/, '_correct.mp3')
       section.correct_audio = correct?.files?.find(item => item.file === name && item.verification_status === 'verified')
     }
-    return indexChoukai(catalog, lessons)
+    const index = indexChoukai(catalog, lessons)
+    index.sectionStarts = sectionStarts?.version === 1 && sectionStarts.unit === 'seconds' ? sectionStarts.starts : {}
+    return index
   }).catch(error => { indexRequest = undefined; throw error })
 }
 
@@ -133,7 +136,7 @@ function exercise(state, correctOnly, result) {
 export function mountChoukai(host, ctx, saveAnswer) {
   const controller = new AbortController()
   const { signal } = controller
-  let state, player, audioStatus, interval, stop, drill
+  let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
   const go = change => { location.hash = choukaiHash({ ...state, question: 1, ...change }) }
   const paint = () => { drill.innerHTML = exercise(state, correctOnly, result) }
@@ -157,6 +160,8 @@ export function mountChoukai(host, ctx, saveAnswer) {
     const replay = panel.querySelector('[data-listen="replay"]')
     media.addEventListener('loadedmetadata', () => {
       status.textContent = ''
+      const start = sectionStarts?.[source.file]
+      if (Number.isFinite(start) && start > 0 && start < media.duration) media.currentTime = start
       if (replay) {
         replay.disabled = interval.end > media.duration + 0.05
         if (replay.disabled) status.textContent = '設問の再生位置を確認できません。'
@@ -241,6 +246,7 @@ export function mountChoukai(host, ctx, saveAnswer) {
 
   void loadIndex().then(index => {
     if (signal.aborted) return
+    sectionStarts = index.sectionStarts
     state = choukaiSelection(index, ctx.level, choukaiRoute(ctx.hash))
     const last = choukaiProgress(ctx.data.events, ctx.level).latest.get(state.question?.question_id)
     if (gradedQuestion(state.question) && choiceList(state.question).some(item => item.id === last?.choice)) result = last.choice
