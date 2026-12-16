@@ -158,10 +158,32 @@ export function mountChoukai(host, ctx, saveAnswer) {
     const media = player = panel.querySelector('audio')
     const status = audioStatus = panel.querySelector('[data-audio-status]')
     const replay = panel.querySelector('[data-listen="replay"]')
+    const start = sectionStarts?.[source.file]
+    let initialSeekPending = Number.isFinite(start) && start > 0
+    let initialSeekRequested = false
+    function seekInitial() {
+      if (!initialSeekPending || media.readyState < 1 || media.seeking) return
+      if (start >= media.duration) {
+        initialSeekPending = false
+        status.textContent = '音声の開始位置を確認できません。'
+        return
+      }
+      if (Math.abs(media.currentTime - start) <= 0.1) {
+        initialSeekPending = false
+        return
+      }
+      initialSeekRequested = true
+      media.currentTime = start
+    }
+    media.addEventListener('seeked', () => {
+      if (initialSeekRequested && Math.abs(media.currentTime - start) <= 0.1) initialSeekPending = false
+    }, { signal })
+    media.addEventListener('choukai-replay', () => { initialSeekPending = false }, { signal })
+    media.addEventListener('play', seekInitial, { signal })
+    media.addEventListener('canplay', seekInitial, { signal })
     media.addEventListener('loadedmetadata', () => {
       status.textContent = ''
-      const start = sectionStarts?.[source.file]
-      if (Number.isFinite(start) && start > 0 && start < media.duration) media.currentTime = start
+      seekInitial()
       if (replay) {
         replay.disabled = interval.end > media.duration + 0.05
         if (replay.disabled) status.textContent = '設問の再生位置を確認できません。'
@@ -223,6 +245,7 @@ export function mountChoukai(host, ctx, saveAnswer) {
     }
     if (action === 'replay' && player && interval && interval.end <= player.duration + 0.05) {
       stop = interval.end
+      player.dispatchEvent(new Event('choukai-replay'))
       player.currentTime = interval.start
       try { await player.play() } catch { audioStatus.textContent = '再生できませんでした。' }
       return
