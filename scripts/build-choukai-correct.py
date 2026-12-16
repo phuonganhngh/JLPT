@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import subprocess
 from tempfile import TemporaryDirectory
+import wave
 
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('recipe',type=Path)
@@ -40,20 +41,24 @@ for question,edit in zip(questions,edits):
 def ffmpeg(*command):
     subprocess.run(['ffmpeg','-nostdin','-v','error',*map(str,command)],check=True)
 
-result=subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(input_file)],text=True)
-source_duration=float(result)
 args.output.mkdir(parents=True,exist_ok=True)
 with TemporaryDirectory(dir=args.output) as temporary:
     pieces=[]
     last_end=0
     directory=Path(temporary)
+    # Duration guessed from MP3 bitrate can be shorter than the decoded audio.
+    # Decode once so validation and clipping use the same sample timeline.
+    decoded=directory/'source.wav'
+    ffmpeg('-i',input_file,'-map','0:a:0','-ar','44100','-ac','1','-c:a','pcm_s16le',decoded)
+    with wave.open(str(decoded),'rb') as pcm:
+        source_duration=pcm.getnframes()/pcm.getframerate()
     for i,edit in enumerate(edits):
         for part,delay in [('prompt',.35),('answer',1.05)]:
             start,end=edit[part]
             if not all(isinstance(v,(int,float)) and math.isfinite(v) for v in (start,end)) or not last_end<=start<end<=source_duration:
                 raise ValueError(f"Invalid source interval: {edit['question_id']} {part}")
             clip=directory/f'{i:02d}-{part}.wav'
-            ffmpeg('-ss',start,'-i',input_file,'-map','0:a:0','-af',
+            ffmpeg('-ss',start,'-i',decoded,'-map','0:a:0','-af',
                        f'atrim=duration={end-start:.6f},asetpts=PTS-STARTPTS,apad=pad_dur={delay}',
                        '-ar','44100','-ac','1','-c:a','pcm_s16le',clip)
             pieces.append(clip)
