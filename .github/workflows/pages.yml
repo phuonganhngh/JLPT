@@ -34,6 +34,7 @@ jobs:
             echo 'files<<CHECKSUMS'
             sha256sum index.html n3/assets/ep-{future-world,time-travel,world-customs,yokai}-960.webp
             sha256sum n3-materials/v2/curriculum.json
+            sha256sum choukai/{audio,lessons,alignment,correct-audio}.json
             sha256sum assets/learning-methods-*.webp
             sha256sum assets/{business-supplement,finance,food,home,media,nature,people,places,study,tools,wellness}-*.png
             sha256sum assets/{index,view}-*.{js,css} dictionary/{manifest.json,00.gz,course-references.json.gz,editorial-vi.json.gz,wordnet-vi.json.gz,credits.html}
@@ -45,6 +46,7 @@ jobs:
           path: dist
 
   publish:
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -59,7 +61,7 @@ jobs:
         id: deploy
         with:
           artifact_name: github-pages
-      - name: Verify published app, Flashcard, dictionary, N3 curriculum, and artwork
+      - name: Verify published app, Flashcard, dictionary, N3 curriculum, artwork, and Choukai
         env:
           PAGES_URL: ${{ steps.deploy.outputs.page_url }}
           CHECKSUMS: ${{ needs.build.outputs.checksums }}

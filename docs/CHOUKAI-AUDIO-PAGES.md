@@ -8,18 +8,13 @@ Repository audio đã phục vụ GitHub Pages từ nhánh `main`, thư mục g�
 
 Gói gồm 160 MP3 Mondai, 7 MP3 正解のみ và ba tệp tĩnh. Tổng dung lượng là 570.267.480 byte. Tệp lớn nhất là 6.414.887 byte. Các con số này nằm dưới mức 1 GB cho site Pages và mức 100 MiB cho một tệp Git. Pages có giới hạn băng thông mềm 100 GB/tháng. [Giới hạn GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) · [Giới hạn tệp GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)
 
-## Quyền phân phối và điều kiện phát hành
+## Quyền phân phối và phát hành
 
-| Tài liệu | Kết quả kiểm tra quyền | Xử lý |
-| --- | --- | --- |
-| Câu hỏi, đáp án, script, hình nguồn và lời giải | Chưa xác minh quyền phân phối hoặc quyền chuyển thể từ 30 PDF theo nhóm, bảng đáp án và script bổ sung. | Giới hạn ở bản riêng. |
-| 160 MP3 thường và 7 MP3 正解のみ | Chưa xác minh quyền phân phối bản ghi hoặc quyền cắt ghép và phân phối bản dẫn xuất. Xác nhận đẩy commit trước đây cho phép thao tác Git. | Đánh dấu cả 167 MP3 hiện có trên Pages là công khai với quyền phân phối chưa xác minh. Giữ nguyên kho trong lần chuẩn bị này. |
+Chủ dự án đã xác nhận quyền xuất bản, phân phối và chuyển thể tài liệu Choukai cho KITSUNE. Nhánh `feature/choukai` chứa bản chuẩn bị phát hành. Workflow Pages chỉ có thể triển khai từ `main`. Chờ phê duyệt trước khi hợp nhất và triển khai.
 
-Không tìm thấy văn bản cấp quyền cho tài liệu Choukai trong hồ sơ nguồn đã kiểm tra. Trang thông tin bản quyền JLPT chuyển đến trang bảo trì khi kiểm tra. Cần văn bản của chủ thể quyền, hoặc điều khoản giấy phép áp dụng cho từng nguồn, cho phép phân phối qua KITSUNE và chuyển thể nếu có. Phê duyệt phát hành cuối cùng của người dùng là bước riêng. [Thông tin bản quyền JLPT](https://www.jlpt.jp/e/reference/copyright.html)
+Bản build Pages chứa 689 câu, 663 câu chấm được, 523 timestamp đã xác minh và 822 ảnh nguồn được tham chiếu. Bản này giữ giới hạn đã chấp nhận của Mondai 5 kỳ 7/2017. Dữ liệu phát hành nằm tại `public/choukai/lessons.json` và `public/choukai/source/`. Báo cáo kiểm chứng và dữ liệu cắt audio vẫn nằm trong workspace riêng.
 
-KITSUNE dùng trạng thái mở giáo trình hiện có theo cấp độ. Sau khi nhập Pass N1, trang Choukai tự tải dữ liệu N1 từ đường dẫn đã cấu hình. Pass N3 mở riêng N3. Đây là kiểm soát giao diện phía trình duyệt. URL tệp trên Pages công khai có thể truy cập trực tiếp.
-
-Bản sản xuất hiện giữ danh mục audio và mốc phát lại, với danh sách câu hỏi rỗng. Bản riêng giữ 689 câu, 663 câu chấm được, 523 timestamp xác minh và giới hạn được chấp nhận cho Mondai 5 kỳ 7/2017. Khi có quyền và phê duyệt, chỉ đóng gói các mục đã được phép cùng ảnh liên quan theo cấu trúc `choukai/lessons.json` và `choukai/source/`. Trình duyệt dùng Pass hiện có, không cần nhập gói Choukai.
+Sau khi mở giáo trình, KITSUNE dùng trạng thái Pass của từng cấp để hiển thị Choukai. N3 vẫn mở riêng và hiển thị trạng thái chờ tài liệu Choukai. Người học không cần nhập gói Choukai. Pass kiểm soát giao diện phía trình duyệt. Các tệp tĩnh của Pages có thể đọc trực tiếp qua URL sau khi triển khai.
 
 Mondai 1–2 và câu hỏi kỳ 7/2026 đang thiếu nguồn. 正解のみ có 7/32 kỳ hoàn chỉnh. Trong 25 kỳ còn lại, 24 kỳ thiếu các đoạn lời dẫn hoặc lời đáp đúng đã xác minh, còn kỳ 7/2026 thiếu cả tài liệu câu hỏi.
 

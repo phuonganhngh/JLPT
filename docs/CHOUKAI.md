@@ -4,7 +4,7 @@ Mở 聴解 từ 問題演習 hoặc mục công cụ. 年度別 và 問題別 l
 
 ## Chạy với dữ liệu riêng
 
-Bản build mặc định chỉ chứa manifest và cấu trúc bài nghe. Script, đáp án và ảnh gốc đã trích từ PDF nằm tại private/choukai-content trong môi trường phát triển. Thư mục private bị loại khỏi Git và bản build. Các MP3 dùng thử nằm ngoài repository tại /workspace/work/choukai-source/audio.
+Bản build Pages dùng `public/choukai/lessons.json`, các ảnh được tham chiếu trong `public/choukai/source/`, cùng danh mục audio và mốc phát lại. Bản sao phát hành giữ nguyên nội dung đã xử lý từ `private/choukai-content`. Hồ sơ làm việc trong `private/` và các MP3 dùng thử nằm ngoài bản build công khai.
 
 `npm run build:private` ghép `lessons.json` và ảnh trong `source/` vào `private/site/choukai/`. Bản riêng dùng các mốc đã có trong `public/choukai/alignment.json` và audio N1 trên GitHub Pages. Nếu có `private/n1.json`, bản riêng nạp sẵn giáo trình N1. Nếu chưa có tệp này, dùng Pass N1 hiện có như trên Pages. Pass N3 mở riêng nội dung N3. Chỉ phục vụ `private/site` trên máy cục bộ hoặc qua máy chủ có kiểm soát truy cập.
 
@@ -17,7 +17,7 @@ VITE_CHOUKAI_DATA_BASE=/@fs/workspace/work/JLPT/private/choukai-content \
 npm run dev -- --port 3100
 ```
 
-Trước khi triển khai thực tế, trỏ VITE_CHOUKAI_DATA_BASE tới nơi cung cấp lessons.json và thư mục source có kiểm soát truy cập. Trỏ VITE_CHOUKAI_AUDIO_BASE tới nơi phục vụ MP3 và hỗ trợ HTTP Range. Trang Pages mặc định không phục vụ tài liệu riêng. Quyền hiển thị trong ứng dụng dựa trên khóa giáo trình hiện có. Quyền truy cập tệp qua HTTP cần được cấu hình ở nơi lưu trữ. Không đặt đáp án hay audio vào public để vượt qua bước này.
+Triển khai Pages dùng đường dẫn mặc định của ứng dụng, với audio từ kho N1 đã cấu hình. Các biến môi trường trên chỉ phục vụ kiểm thử cục bộ. Pass giáo trình điều khiển giao diện theo từng cấp độ. Tệp tĩnh phục vụ qua Pages có URL công khai và có thể truy cập trực tiếp.
 
 ## Nhập kỳ thi và câu hỏi
 
