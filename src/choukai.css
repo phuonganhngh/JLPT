@@ -5,7 +5,12 @@
 .choukai-filters select { width:100%; }
 .choukai-segments,.choukai-options { display:flex; flex-wrap:wrap; gap:.45rem; }
 .choukai button[aria-pressed="true"] { font-weight:700; box-shadow:inset 0 0 0 1px currentColor; }
-.choukai-player audio { display:block; width:100%; max-width:38rem; }
+.choukai-player { min-width:0; }
+.choukai-player audio {
+  display:block; width:100%; max-width:38rem;
+  height:54px; min-height:54px; max-height:none;
+  box-sizing:border-box; flex-shrink:0; align-self:start;
+}
 .choukai-player [role="status"]:empty { display:none; }
 .choukai-player .actions,.choukai-options { margin-top:.45rem; }
 .choukai-options button { min-width:3rem; text-align:start; }
