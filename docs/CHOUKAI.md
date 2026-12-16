@@ -6,6 +6,8 @@ Mở 聴解 từ 問題演習 hoặc mục công cụ. 年度別 và 問題別 l
 
 Bản build mặc định chỉ chứa manifest và cấu trúc bài nghe. Script, đáp án và ảnh gốc đã trích từ PDF nằm tại private/choukai-content trong môi trường phát triển. Thư mục private bị loại khỏi Git và bản build. Các MP3 dùng thử nằm ngoài repository tại /workspace/work/choukai-source/audio.
 
+`npm run build:private` ghép `lessons.json` và ảnh trong `source/` vào `private/site/choukai/`. Bản riêng dùng các mốc đã có trong `public/choukai/alignment.json` và audio N1 trên GitHub Pages. Nếu có `private/n1.json`, bản riêng nạp sẵn giáo trình N1. Nếu chưa có tệp này, mở khóa hoặc nhập giáo trình trong trình duyệt theo luồng hiện có. Chỉ phục vụ `private/site` trên máy cục bộ hoặc qua máy chủ có kiểm soát truy cập.
+
 Mẫu cấu hình đã dùng để kiểm thử cục bộ.
 
 ```bash
