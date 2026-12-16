@@ -36,7 +36,7 @@ function detailLinks(entry) {
   }).join('')
 }
 
-export function attachDictionary(root, { context, dictionary, supplement, save }) {
+export function attachDictionary(root, { context, dictionary, supplement, save, flashcard }) {
   const popup = document.createElement('aside')
   popup.className = 'dictionary-popup'
   popup.hidden = true
@@ -79,7 +79,7 @@ export function attachDictionary(root, { context, dictionary, supplement, save }
     const sel = window.getSelection()
     if (payingAttention || popup.contains(document.activeElement) || popup.contains(sel?.anchorNode)) return
     const ctx = context()
-    if (!ctx || !['learn','practice','reading','adventure','reading-analysis','listening-analysis','library'].includes(ctx.route)
+    if (!ctx || !['learn','practice','reading','adventure','reading-analysis','listening-analysis','library','choukai'].includes(ctx.route)
         && !document.querySelector('#item-dialog[open]')) return clear()
     const query = dictionarySelection(sel?.toString())
     const anchor = sel?.anchorNode?.parentElement
@@ -103,7 +103,9 @@ export function attachDictionary(root, { context, dictionary, supplement, save }
     if (!entries.length) return paint(`<p role="status">${result.unavailable ? '辞書を読み込めません。もう一度選択してください。' : '見つかりませんでした。'}</p>`,range)
     paint(entries.map((entry,index)=>`<section class="dictionary-result">
       <header><strong lang="ja">${e(entry.jp)}</strong>
-      <button type="button" data-dictionary-save="${index}" aria-label="${e(entry.jp)}を単語帳に追加" title="単語帳に追加">＋</button></header>
+      <button type="button" data-dictionary-save="${index}" aria-label="${e(entry.jp)}を単語帳に追加" title="単語帳に追加">＋</button>
+      ${ctx.route === 'choukai' && ctx.unlocked(ctx.level) && flashcard?.available(entry)
+        ? `<button type="button" data-choukai-flashcard="${index}" aria-label="${e(entry.jp)}を暗記カードに追加">暗記カード</button>` : ''}</header>
       <p class="dictionary-reading" lang="ja">${e(entry.kana)} ${pos(entry) ? `<small>${e(pos(entry))}</small>` : ''}</p>
       ${definitions(entry)}<div class="dictionary-links">${detailLinks(entry)}</div></section>`).join('')
       + '<p data-dictionary-status role="status"></p>', range)
@@ -134,6 +136,21 @@ export function attachDictionary(root, { context, dictionary, supplement, save }
   })
   popup.addEventListener('click', async event => {
     if (event.target.closest('[data-dictionary-close],a')) { clear(); return }
+    const cardButton = event.target.closest('[data-choukai-flashcard]')
+    if (cardButton && selectionContext?.route === 'choukai' && selectionContext.unlocked(selectionContext.level)) {
+      const entry = entries[Number(cardButton.dataset.choukaiFlashcard)]
+      if (!entry || !flashcard?.available(entry)) return
+      const status = popup.querySelector('[data-dictionary-status]')
+      cardButton.disabled = true
+      try {
+        const created = await flashcard.save(selectionContext.level, entry)
+        status.textContent = created ? '暗記カードに追加しました。' : '暗記カードに登録済みです。'
+      } catch {
+        status.textContent = '暗記カードに保存できませんでした。'
+        cardButton.disabled = false
+      }
+      return
+    }
     const button = event.target.closest('[data-dictionary-save],[data-dictionary-level]')
     if (!button || !selectionContext) return
     const status = popup.querySelector('[data-dictionary-status]')

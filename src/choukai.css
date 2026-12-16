@@ -1,0 +1,26 @@
+.choukai { display:grid; gap:.85rem; min-width:0; }
+.choukai h2,.choukai p { margin:0; }
+.choukai-filters { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; }
+.choukai-filters label { display:grid; gap:.25rem; min-width:0; }
+.choukai-filters select { width:100%; }
+.choukai-segments,.choukai-options { display:flex; flex-wrap:wrap; gap:.45rem; }
+.choukai button[aria-pressed="true"] { font-weight:700; box-shadow:inset 0 0 0 1px currentColor; }
+.choukai-player audio { display:block; width:100%; max-width:38rem; }
+.choukai-player [role="status"]:empty { display:none; }
+.choukai-player .actions,.choukai-options { margin-top:.45rem; }
+.choukai-options button { min-width:3rem; text-align:start; }
+.choukai-options .positive { outline:2px solid #24784a; }
+.choukai-options .negative { outline:2px solid #b35740; }
+.choukai-actions,.choukai-review { margin-top:.8rem; }
+.choukai-review summary { cursor:pointer; font-weight:600; padding:.6rem 0; }
+.choukai figure { margin:.5rem 0; }
+.choukai img { display:block; max-width:100%; height:auto; }
+.choukai-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+.choukai-table { overflow-x:auto; }
+.choukai-table table { border-collapse:collapse; }
+.choukai-table th,.choukai-table td { border:1px solid currentColor; padding:.35rem; }
+@media (max-width: 560px) {
+  .choukai { gap: .65rem; }
+  .choukai-mondai { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); }
+  .choukai-mondai .button { min-width: 0; padding-inline: .15rem; white-space: nowrap; }
+}

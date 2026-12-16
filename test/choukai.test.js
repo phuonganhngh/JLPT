@@ -1,0 +1,86 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {
+  choukaiHash, choukaiRoute, choukaiSelection, indexChoukai, gradedQuestion,
+  verifiedInterval, createChoukaiAudioManager, choukaiProgress,
+} from '../src/choukai-data.js'
+import { emptyState, recordChoukaiAttempt } from '../src/model.js'
+import { addChoukaiFlashcard, choukaiFlashcard } from '../src/choukai-flashcard.js'
+import { mergeProgress } from '../src/sync-merge.js'
+
+const section = {level:'N1',year:2026,month:7,mondai:5,audio_file:'N1_2026-07_M05.mp3'}
+const common = {...section,question_group_id:'group',audio_start:12,audio_end:66,timestamp_verification_status:'verified'}
+const first = {...section,question_id:'first',question_number:1,question_group_id:'group',
+  data_status:'ready',answer_verification_status:'verified',options:[{id:'1'},{id:'2'}],correct_answer:'2'}
+const second = {...first,question_id:'second',question_number:2}
+
+test('both Choukai entry orders resolve the same question and common audio', () => {
+  const index = indexChoukai({version:1,sections:[section]},{version:1,groups:[common],questions:[first,second]})
+  const state = ['year','type'].map(order => choukaiSelection(index,'N1',choukaiRoute(
+    choukaiHash({level:'N1',order,date:'2026-07',mondai:5,question:2}))))
+  assert.equal(state[0].question, second)
+  assert.equal(state[1].question, second)
+  assert.deepEqual(verifiedInterval(first,state[0].group), verifiedInterval(second,state[1].group))
+  assert.equal(state[1].section.audio_file, section.audio_file)
+})
+
+test('answer and timeline verification are independent', () => {
+  assert.equal(gradedQuestion(first),true)
+  assert.equal(gradedQuestion({...first,mondai:2}),false)
+  assert.equal(gradedQuestion({...first,answer_verification_status:'missing'}),false)
+  assert.equal(gradedQuestion({...first,options:[{id:'1'}]}),false)
+  assert.equal(verifiedInterval({...first,audio_start:0,audio_end:5}),undefined)
+  assert.equal(verifiedInterval(undefined,{...common,audio_end:11}),undefined)
+  assert.deepEqual(verifiedInterval(first,common),{start:12,end:66})
+})
+
+test('correct-only uses a verified independent source or remains unavailable', () => {
+  const manager = createChoukaiAudioManager('https://example.test/audio/')
+  assert.equal(manager(section,common,first,false).url,'https://example.test/audio/N1_2026-07_M05.mp3')
+  assert.equal(manager(section,common,first,true),undefined)
+  assert.equal(manager({...section,correct_audio:{file:'N1_2026-07_M04_correct.mp3',verification_status:'pending'}},null,null,true),undefined)
+  assert.equal(manager({...section,correct_audio:{file:'N1_2026-07_M04_correct.mp3',verification_status:'verified'}},null,null,true).file,
+    'N1_2026-07_M04_correct.mp3')
+})
+
+test('N1 Pages URLs share exam folders for normal, timestamped and correct-only playback', () => {
+  const local = 'https://app.example.test/choukai/audio/'
+  const pages = 'https://phuonganhngh.github.io/kitsune-audio-n1/'
+  const manager = createChoukaiAudioManager(local, pages.slice(0, -1))
+  const normal = manager(section, common, first, false)
+  assert.deepEqual(normal, {file:section.audio_file, url:`${pages}2026/07/${section.audio_file}`})
+  assert.deepEqual(verifiedInterval(first, common, normal.file), {start:12,end:66})
+  const correct = {file:'N1_2011-07_M04_correct.mp3',verification_status:'verified'}
+  assert.equal(manager({...section,correct_audio:correct}, null, null, true).url,
+    `${pages}2011/07/${correct.file}`)
+  const n3 = {audio_file:'N3_2026-07_M01.mp3'}
+  assert.equal(manager(n3, null, null, false).url, local + n3.audio_file)
+  assert.equal(createChoukaiAudioManager(local)(section, common, first, false).url, local + section.audio_file)
+})
+
+test('question progress uses the existing event history and keeps retries', () => {
+  const state = emptyState()
+  recordChoukaiAttempt(state,first,'1')
+  recordChoukaiAttempt(state,first,'2')
+  const progress = choukaiProgress(state.events,'N1')
+  assert.deepEqual([progress.attempts,progress.answered,progress.correct],[2,1,1])
+  assert.equal(choukaiProgress(state.events,'N3').answered,0)
+  assert.deepEqual([state.events[0].year,state.events[0].month,state.events[0].mondai],[2026,7,5])
+})
+
+
+test('Choukai vocabulary saves to the existing Flashcard store and merges across devices', async () => {
+  const entry = {jp:'約束',kana:'やくそく',homograph:'1',senses:[{en:['promise']}],vi:['lời hứa']}
+  const n1 = await choukaiFlashcard(entry,'N1')
+  const n3 = await choukaiFlashcard(entry,'N3')
+  assert.equal(await choukaiFlashcard({...entry,vi:[]},'N1'),undefined)
+  const makeState = () => ({...emptyState(),flashcards:{decks:{},study:{},active:''}})
+  const left=makeState(), right=makeState()
+  assert.equal(addChoukaiFlashcard(left.flashcards,n1),true)
+  assert.equal(addChoukaiFlashcard(left.flashcards,n1),false)
+  assert.equal(addChoukaiFlashcard(right.flashcards,n3),true)
+  const merged=mergeProgress(left,right,makeState())
+  const deck=merged.flashcards.decks['choukai-vocabulary']
+  assert.deepEqual(deck.groups,['N1','N3'])
+  assert.equal(deck.cards.length,2)
+})
