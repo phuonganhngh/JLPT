@@ -42,3 +42,5 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.dictionary-result [data-choukai-flashcard] { white-space: nowrap; }

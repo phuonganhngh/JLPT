@@ -108,6 +108,11 @@ export function grade(data, key, rating, expectedReps, now = new Date()) {
   return true
 }
 
+export function recordChoukaiAttempt(data, question, choice) {
+  addEvent(data, { type: 'choukai', level: question.level, year: question.year, month: question.month,
+    mondai: question.mondai, questionId: question.question_id, choice, correct: String(question.correct_answer) === choice })
+}
+
 export function practice(data, ids, mode, result, assistance) {
   addEvent(data, { type: 'practice', ids, mode, result, assistance })
 }

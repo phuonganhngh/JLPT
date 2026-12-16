@@ -3,6 +3,7 @@ import { courseDueQueue, preferredSuruId } from './suru-equivalents.js'
 import { Rating } from 'ts-fsrs'
 import { domainMap, unitItems } from './curriculum.js'
 import { analyse } from './reading.js'
+import { choukaiProgress, choukaiLevels } from './choukai-data.js'
 import { analysisLessons } from './analysis-lessons.js'
 
 import { escape } from './markup.js'
@@ -95,9 +96,9 @@ export function home(ctx) {
 const nav = [
   ['today', ui.today], ['learn', 'テーマ学習'], ['practice', '問題演習'], ['library', '語彙・文法'], ['progress', ui.progress],
 ]
-const more = [['reading', ui.reading], ['settings', ui.settings], ['flashcard', '暗記カード']]
+const more = [['reading', ui.reading], ['choukai', '聴解'], ['settings', ui.settings], ['flashcard', '暗記カード']]
 const routeLabel = {
-  home: 'ホーム',
+  home: 'ホーム', choukai: '聴解',
   kanji: 'Nét Kanji', 'my-dictionary': 'マイ辞書', 'dictionary-detail': '語彙詳細', adventure: '未知の世界へ',
   ...Object.fromEntries([...nav, ...more]), review: ui.review, unlock: ui.unlock,
   'listening-analysis': ui.listeningAnalysis, 'reading-analysis': ui.readingAnalysis,
@@ -118,7 +119,7 @@ const fileInput = (id, accept, title) => `<label class="file-label file-picker">
 
 function navLink([name, title], route) {
   const selected = name === route || (name === 'today' && ['review', 'adventure'].includes(route))
-  return `<a href="#${name}" class="nav-link${selected ? ' active' : ''}" ${selected ? 'aria-current="page"' : ''}>${icon(name)}<span>${title}</span></a>`
+  return `<a href="#${name}" class="nav-link${selected ? ' active' : ''}" ${selected ? 'aria-current="page"' : ''}>${icon(name === 'choukai' ? 'listening' : name)}<span>${title}</span></a>`
 }
 
 export function shell(ctx, body) {
@@ -442,12 +443,13 @@ export function practiceView(ctx) {
       ? ['reading', 'reading/n2', 'N2 読解', 'lilac', 'Đề đọc hiểu các kỳ trước']
       : ['reading', 'reading-analysis', ui.readingAnalysis, 'lilac', 'Căn cứ trong bài và cách loại đáp án'],
   ]
+  if (!hasN2Exams) skills.unshift(['listening', 'choukai', '聴解', 'green', '年度別・問題別'])
   const analysisLinks = skills.map(([skill, route, title, tone, note]) => {
-    const hasLessons = route === 'reading/n2' || analysisLessons[ctx.level][skill].length > 0
-    return `<a class="practice-skill panel" href="#${route}" aria-labelledby="practice-${skill}-label" aria-describedby="practice-${skill}-note">
+    const hasLessons = route === 'choukai' || route === 'reading/n2' || analysisLessons[ctx.level][skill].length > 0
+    return `<a class="practice-skill panel" href="#${route}" aria-labelledby="practice-${route}-label" aria-describedby="practice-${route}-note">
       <span class="mini-icon ${tone}">${icon(skill)}</span>
-      <span class="practice-skill-copy"><strong lang="ja" id="practice-${skill}-label">${title}</strong>
-        <small id="practice-${skill}-note" lang="${hasLessons ? 'vi' : 'ja'}">${hasLessons ? note : ui.analysisAwaitingMaterial}</small></span>
+      <span class="practice-skill-copy"><strong lang="ja" id="practice-${route}-label">${title}</strong>
+        <small id="practice-${route}-note" lang="${hasLessons ? 'vi' : 'ja'}">${hasLessons ? note : ui.analysisAwaitingMaterial}</small></span>
       <span class="practice-skill-arrow">${icon('chevron')}</span>
     </a>`
   }).join('')
@@ -476,7 +478,12 @@ export function progress(ctx) {
     return `<div class="domain-row"><strong>${domainsJa[domain]}</strong><div class="progress-bar"><span style="width:${subset.length ? started / subset.length * 100 : 0}%"></span></div><span>${started} / ${subset.length}</span></div>`
   })
   const adventure = ctx.level === 'N3' ? adventureTotals(ctx) : undefined
+  const listening = choukaiLevels.includes(ctx.level) && ctx.dictionaryUnlocked(ctx.level)
+    ? choukaiProgress(ctx.data.events, ctx.level) : null
   return heading(ui.progress, `Hoạt động và lịch ôn ${ctx.level}.`) +
+    (listening ? `<section class="panel content-panel"><h2>聴解の進捗</h2>
+      ${label('回答した設問', listening.answered + ' 問')}${label('正解した設問', listening.correct + ' 問')}
+      ${label('回答回数', listening.attempts + ' 回')}${link('choukai', '聴解')}</section>` : '') +
     (adventure ? `<section class="panel content-panel"><h2>冒険の進捗</h2>
       ${label('エピソード', adventure.episodes + ' 話')}${label('チャレンジ', adventure.activities + ' 件')}
       ${link('adventure', '未知の世界へ')}</section>` : '') +

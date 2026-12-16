@@ -16,7 +16,7 @@ import './journey.css'
 import './pet.css'
 import './analysis.css'
 import { dictionaryDeck, flashcardState, load, readSyncRecovery, readSyncState, update, writeSyncState } from './storage.js'
-import { emptyState, validatePack, validateBackup, cardKey, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels } from './model.js'
+import { emptyState, validatePack, validateBackup, cardKey, enroll, grade, practice, saveArticle, deleteExample, deleteArticle, levels, recordChoukaiAttempt } from './model.js'
 import { courseDueQueue } from './suru-equivalents.js'
 import { availableUnits, catalogs, domainMap, unitItems } from './curriculum.js'
 import { analyse, extractFile } from './reading.js'
@@ -30,6 +30,9 @@ import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
 import { grammarMemory } from './grammar-memory.js'
 import * as views from './views.js'
+import { choukaiView, mountChoukai } from './choukai-view.js'
+import { choukaiRoute } from './choukai-data.js'
+import { addChoukaiFlashcard, choukaiFlashcard, choukaiFlashcardFields } from './choukai-flashcard.js'
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
 
@@ -56,6 +59,7 @@ const routes = {
   'my-dictionary': ctx => dictionaryDeckView(ctx, dictionarySessions.get(ctx.level)),
   'dictionary-detail': dictionaryDetailView,
   reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
+  choukai: choukaiView,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
 }
@@ -73,6 +77,7 @@ let toastTimer
 let busy = false
 let petRoute
 let unmountAdventure
+let unmountChoukai
 const events = typeof BroadcastChannel === 'function' ? new BroadcastChannel('kotoba-updates') : null
 
 const dictionarySessions = new Map()
@@ -90,6 +95,17 @@ const popup = attachDictionary(root, {
   },
   dictionary: createJMdict(import.meta.env.BASE_URL + 'dictionary/'),
   supplement: createDictionarySupplement(import.meta.env.BASE_URL + 'dictionary/'),
+  flashcard: {
+    available: entry => Boolean(choukaiFlashcardFields(entry)),
+    async save(target, entry) {
+      if (!dictionaryUnlocked(target)) return false
+      const card = await choukaiFlashcard(entry, target)
+      if (!card) return false
+      let created
+      await flashcardState(state => { created = addChoukaiFlashcard(state, card) })
+      return created
+    },
+  },
   save: async (target, entry) => {
     if (!dictionaryUnlocked(target)) return false
     let created
@@ -196,6 +212,7 @@ function render(petEvent) {
   if (requested) level = requested.level
   else if (route() === 'my-dictionary') level = deckLevel?.toUpperCase() ?? (level === 'N3' ? 'N3' : 'N1')
   else if (location.hash === '#library/n3') level = 'N3'
+  if (route() === 'choukai') level = choukaiRoute(location.hash).level ?? level
   if (dokkaiLocation(location.hash)) level = 'N2'
   if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
   try { sessionStorage.setItem(levelStorageKey, level) } catch { /* Storage may be unavailable. */ }
@@ -203,6 +220,8 @@ function render(petEvent) {
   unmountAdventure?.()
   unmountMedia?.()
   unmountMedia = undefined
+  unmountChoukai?.()
+  unmountChoukai = undefined
   root.innerHTML = views.shell(ctx, routes[ctx.route](ctx))
   const mediaNav = root.querySelector('.levels')
   if (mediaNav) {
@@ -230,6 +249,9 @@ function render(petEvent) {
     save: (kind, id, record) => save(next => { next.adventure = storeAdventureRecord(next.adventure, kind, id, record) }),
     redraw: () => render(),
   })
+  const choukai = root.querySelector('[data-choukai]')
+  if (choukai) unmountChoukai = mountChoukai(choukai, ctx, (question, choice) =>
+    save(next => recordChoukaiAttempt(next, question, choice)))
   const dokkai = root.querySelector('[data-dokkai]')
   if (dokkai) void mountDokkai(dokkai, ctx.hash)
   if (sync) {
@@ -417,6 +439,12 @@ async function dispatch(button) {
       }
       if (value !== 'N2' && dokkaiLocation(location.hash)) history.replaceState(history.state, '', '#reading')
       level = value
+      if (ctx.route === 'choukai') {
+        const target = value === 'N2' ? '#choukai' : '#choukai/' + value.toLowerCase()
+        if (location.hash === target) render()
+        else location.hash = target
+        return
+      }
       if (['my-dictionary','dictionary-detail'].includes(ctx.route)) {
         location.hash = value === 'N2' ? '#today' : '#my-dictionary/' + value.toLowerCase()
         return

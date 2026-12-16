@@ -107,10 +107,21 @@ function mergeInterview(a, b, base) {
     typeof left === 'number' && typeof right === 'number' ? Math.max(left, right) : prefer(left, right))
 }
 
+function mergeChoukaiDeck(a, b, base) {
+  if (a.id !== 'choukai-vocabulary' || b.id !== a.id
+      || a.title !== b.title || a.schemaVersion !== 1 || b.schemaVersion !== 1) return conflict()
+  return {
+    ...a,
+    groups: [...new Set([...a.groups, ...b.groups])].sort(),
+    cards: mergeList(a.cards, b.cards, base?.cards ?? [], card => card.id, prefer)
+      .sort((left, right) => left.id.localeCompare(right.id)),
+  }
+}
+
 function mergeFlash(a, b, base) {
   return {
     ...mergeRecords(a, b, base, (left, right) => prefer(left, right)),
-    decks: mergeRecords(a.decks, b.decks, base?.decks),
+    decks: mergeRecords(a.decks, b.decks, base?.decks, mergeChoukaiDeck),
     study: mergeRecords(a.study, b.study, base?.study, mergeStudy),
     ...(a.interview && b.interview ? { interview: mergeValue(a.interview, b.interview, base?.interview, mergeInterview) } : {}),
   }
