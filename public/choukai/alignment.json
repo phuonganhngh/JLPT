@@ -3465,6 +3465,20 @@
       "audio_start": 0,
       "audio_end": 186.75,
       "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2016-12-m05-q2",
+      "audio_file": "N1_2016-12_M05.mp3",
+      "audio_start": 212.275,
+      "audio_end": 368.153,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2017-07-m05-q2",
+      "audio_file": "N1_2017-07_M05.mp3",
+      "audio_start": 197.124,
+      "audio_end": 341.03,
+      "timestamp_verification_status": "verified"
     }
   ],
   "groups": [
@@ -3550,6 +3564,13 @@
       "audio_file": "N1_2025-12_M05.mp3",
       "audio_start": 203.475,
       "audio_end": 382.616,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_group_id": "n1-2016-12-m05-g3",
+      "audio_file": "N1_2016-12_M05.mp3",
+      "audio_start": 368.153,
+      "audio_end": 572.421,
       "timestamp_verification_status": "verified"
     }
   ]

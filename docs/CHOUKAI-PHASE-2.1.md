@@ -6,8 +6,8 @@
 | --- | ---: | ---: | ---: | ---: |
 | Mondai 3 | 176 | 140 → 176 | 14 → 111 | 0 |
 | Mondai 4 | 400 | 187 → 400 | 14 → 355 | 0 |
-| Mondai 5 | 113 | 87 → 87 | 4 → 53 | 26 |
-| **Tổng** | 689 | 414 → 663 | 32 → 519 | 26 |
+| Mondai 5 | 113 | 87 → 87 | 4 → 57 | 26 |
+| **Tổng** | 689 | 414 → 663 | 32 → 523 | 26 |
 
 Cột timestamp đếm số **câu** nghe được theo đoạn đã xác minh. Hai câu Mondai 5 có cùng hội thoại dùng một mục trong `alignment.json`. Các mốc xác minh từ commit `37761e5` được giữ nguyên. Các mốc mới tính theo giây từ đầu MP3 của Mondai và dựa trên lời đọc số câu, khoảng lặng, tín hiệu mở đầu cùng thứ tự trong tài liệu. Các khoảng chưa xác định đủ hai đầu vẫn ở trạng thái chờ kiểm tra.
 
@@ -17,7 +17,7 @@ Cột timestamp đếm số **câu** nghe được theo đoạn đã xác minh. 
 
 **Chế độ 正解のみ tăng từ 1 lên 7 tệp.** Bản 2010-07 có 28 đoạn gốc theo đúng thứ tự. Các kỳ mới gồm 2010-12, 2011-07, 2011-12, 2014-07, 2014-12, 2025-12. FFmpeg ghép từ MP3 nguồn và mã hóa tệp dẫn xuất, các khung âm thanh nén trong tệp Mondai được giữ nguyên. Kiểm tra FFprobe, đối chiếu dạng sóng từng lời dẫn/lời đáp với bản cắt nguồn được lưu giữ và khoảng nghỉ xác nhận tệp phát đúng thứ tự. Các kỳ còn lại (24/31) đang chờ xác minh khoảng lời dẫn và lời đáp đúng đầy đủ. Mốc phát cả câu chưa đủ để tạo chế độ này.
 
-**Tài liệu cần bổ sung.** 26 câu dùng chung đoạn nghe trong 13 nhóm còn thiếu trang đề hoặc hình có các lựa chọn đã đánh số. Các kỳ gồm 2010-07 (Q3.1 và Q3.2), 2011-12 (Q3.1 và Q3.2), 2012-12 (Q3.1 và Q3.2), 2015-12 (Q3.1 và Q3.2), 2016-12 (Q3.1 và Q3.2), 2017-07 (Q3.1 và Q3.2), 2018-07 (Q3.1 và Q3.2), 2018-12 (Q3.1 và Q3.2), 2019-12 (Q3.1 và Q3.2), 2021-07 (Q2.1 và Q2.2), 2023-07 (Q2.1 và Q2.2), 2023-12 (Q2.1 và Q2.2), 2024-12 (Q2.1 và Q2.2). Đáp án số đã đối chiếu. Với các mốc chưa xác minh, ưu tiên tiếp tục kiểm tra audio đang có. Các bản 2016-12 và 2017-07 của Mondai 5 cần đối chiếu với bản đầy đủ phần chờ trả lời cuối.
+**Tài liệu cần bổ sung.** 26 câu dùng chung đoạn nghe trong 13 nhóm còn thiếu trang đề hoặc hình có các lựa chọn đã đánh số. Các kỳ gồm 2010-07 (Q3.1 và Q3.2), 2011-12 (Q3.1 và Q3.2), 2012-12 (Q3.1 và Q3.2), 2015-12 (Q3.1 và Q3.2), 2016-12 (Q3.1 và Q3.2), 2017-07 (Q3.1 và Q3.2), 2018-07 (Q3.1 và Q3.2), 2018-12 (Q3.1 và Q3.2), 2019-12 (Q3.1 và Q3.2), 2021-07 (Q2.1 và Q2.2), 2023-07 (Q2.1 và Q2.2), 2023-12 (Q2.1 và Q2.2), 2024-12 (Q2.1 và Q2.2). Đáp án số đã đối chiếu. Với các mốc chưa xác minh, ưu tiên tiếp tục kiểm tra audio đang có. Hai tệp M4A bổ sung của kỳ 2016-12 và 2017-07 khớp dạng sóng với các MP3 Mondai 5 đang dùng và kết thúc cùng vị trí. Hai mục Q2 đã xác minh được. Nhóm Q3 của kỳ 2016-12 chứa đủ hai câu hỏi và khoảng 5,7 giây chờ sau câu hỏi cuối nên có thể phát lại. Nhóm Q3 của kỳ 2017-07 vẫn chờ bản có phần chờ trả lời cuối. Các tệp MP3 và đáp án giữ nguyên.
 
 MP3 kỳ 7/2011 báo thời lượng ước tính 426,61 giây trong FFprobe. Dữ liệu giải mã đủ 442,04 giây. Công cụ ghép hiện xác định thời lượng trên audio PCM đã giải mã, và đã cắt trọn lời đáp cuối của kỳ này. Đã tạo bản phát cho 93 MP3 Mondai 3–5 có sai lệch thời lượng bằng FFmpeg stream copy và dựng lại bảng tìm vị trí trong MP3. SHA-256 của các gói audio nén khớp với các bản cắt trước. Bản cắt trước sửa nằm tại `/workspace/work/choukai-source/audio-before-phase21`. Tệp đối chiếu nằm tại `private/choukai-content/seek-index-phase-2.1.json`.
 
