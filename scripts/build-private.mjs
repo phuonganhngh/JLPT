@@ -13,8 +13,8 @@ if (hasChoukai) {
   await Promise.all([access(`${choukai}/lessons.json`), access(`${choukai}/source`)])
 }
 
-// Only preload N1 when a course pack is present. Otherwise use the normal browser import.
-await build({ mode: hasCourse ? 'private' : 'private-choukai', build: { outDir: site, emptyOutDir: true } })
+// Without a preloaded N1 pack, use the same Pass flow as the Pages build.
+await build({ mode: hasCourse ? 'private' : 'hosted-locked', build: { outDir: site, emptyOutDir: true } })
 if (hasCourse) await copyFile(course, `${site}/n1.json`)
 if (hasChoukai) {
   await copyFile(`${choukai}/lessons.json`, `${site}/choukai/lessons.json`)
