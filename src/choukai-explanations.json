@@ -3315,7 +3315,7 @@
         "index": 1,
         "ja": "安くするほどいいんだね",
         "vi": "Càng giảm giá càng tốt nhỉ.",
-        "analysis": "Đảo ngược lời nhắc về giới hạn."
+        "analysis": "安くするほどいい nghĩa là càng giảm giá càng tốt; trái với ～にも程がある, lời trách vì đã giảm quá mức."
       },
       {
         "index": 2,
@@ -3335,7 +3335,7 @@
         "ja": "木村さん、お客さんに頼まれたからって安くするにも程があるんじゃない？",
         "highlight": "安くするにも程があるんじゃない",
         "vi": "Kimura, dù khách có nhờ thì giảm giá cũng phải có giới hạn chứ?",
-        "analysis": "Đây là lời phê bình nhẹ dưới dạng câu hỏi tu từ, không phải hỏi có nên giảm giá thêm."
+        "analysis": "～にも程がある nghĩa là làm gì cũng phải có chừng mực. んじゃない？ là câu hỏi tu từ nhắc nhở Kimura đã giảm giá quá mức, không phải khuyến khích giảm thêm."
       }
     ],
     "vocabulary": [
@@ -3345,9 +3345,9 @@
         "vi": "Nhờ, yêu cầu"
       },
       {
-        "ja": "程がある",
-        "reading": "ほどがある",
-        "vi": "Có giới hạn"
+        "ja": "～にも程がある",
+        "reading": "にもほどがある",
+        "vi": "… cũng phải có chừng mực; trách hành động quá mức"
       },
       {
         "ja": "気をつける",
@@ -3369,12 +3369,22 @@
       {
         "pattern": "～にも程がある",
         "vi": "… cũng phải có giới hạn",
-        "connection": "Vる＋にも程がある",
-        "nuance": "Phê bình hành động vượt mức chấp nhận.",
+        "connection": "Vる／N＋にも程がある",
+        "nuance": "Phê phán hành động vượt quá mức chấp nhận. 程 là giới hạn, không phải quan hệ tỷ lệ càng… càng… như ～ば～ほど.",
         "ja": "安くするにも程があるんじゃない？",
         "translation": "Giảm giá cũng phải có giới hạn chứ?",
         "example": "冗談を言うにも程がある。",
         "exampleVi": "Đùa cũng phải có giới hạn."
+      },
+      {
+        "pattern": "～ほど（程度）／～ば～ほど",
+        "vi": "Đến mức… / Càng… càng…",
+        "connection": "Vる＋ほど／Vば＋Vる＋ほど",
+        "nuance": "Diễn tả mức độ hoặc quan hệ tỷ lệ; khác với lời trách ～にも程がある. Lựa chọn 1 dùng Vる＋ほどいい với nghĩa càng làm càng tốt.",
+        "ja": "安くするほどいいんだね",
+        "translation": "Càng giảm giá càng tốt nhỉ.",
+        "example": "安ければ安いほど売れる。",
+        "exampleVi": "Càng rẻ thì càng bán được nhiều."
       }
     ],
     "spokenForms": [
@@ -3391,18 +3401,23 @@
     ],
     "listeningTechniques": [
       {
-        "ja": "程がある",
-        "vi": "Có giới hạn",
-        "role": "Chỉ ra mức độ quá đà."
+        "ja": "安くするにも程がある",
+        "vi": "Giảm giá cũng phải có chừng mực",
+        "role": "Nhận diện cả cụm ～にも程がある: lời trách vì đã giảm quá mức."
       },
       {
-        "ja": "次からは",
-        "vi": "Từ lần sau",
-        "role": "Phản hồi bằng điều chỉnh hành vi."
+        "ja": "安くするほどいい",
+        "vi": "Càng giảm giá càng tốt",
+        "role": "Bẫy ở lựa chọn 1: nghĩa trái ngược với lời trách."
+      },
+      {
+        "ja": "次からは気をつける",
+        "vi": "Lần sau sẽ chú ý",
+        "role": "Phản hồi tiếp thu lời nhắc và điều chỉnh hành vi."
       }
     ],
-    "biggestTrap": "Nhầm ほど trong 程がある với cấu trúc càng… càng….",
-    "transferableRule": "Nhận diện lời phê bình gián tiếp; chọn phản ứng tiếp thu thay vì tăng mức hành động."
+    "biggestTrap": "Hiểu lời trách 安くするにも程がある (giảm giá cũng phải có chừng mực) thành 安くするほどいい (càng giảm giá càng tốt). Hai lựa chọn 1 và 2 đều hiểu sai hướng phê bình.",
+    "transferableRule": "Nghe cả cụm ～にも程がある để nhận diện lời trách hành động quá mức. Chọn phản ứng tiếp thu hoặc sửa đổi hành vi, không chọn tăng mức hành động."
   },
   {
     "schemaVersion": "1.0",
@@ -3436,7 +3451,7 @@
         "index": 2,
         "ja": "いずれにしても予定が分かったらお伝えしますね",
         "vi": "Dù thế nào, khi biết lịch tôi sẽ báo lại.",
-        "analysis": "Đáp ứng yêu cầu báo cả hai trường hợp."
+        "analysis": "いずれにしても thay cho 参加するにせよしないにせよ; 予定が分かったら nêu thời điểm sẽ báo, không loại bỏ trường hợp nào."
       },
       {
         "index": 3,
@@ -3450,7 +3465,7 @@
         "ja": "山下さん、来月の自治会の集まりですが、参加するにせよしないにせよ、出欠をお知らせいただけますか？",
         "highlight": "参加するにせよしないにせよ",
         "vi": "Yamashita, về buổi họp hội dân cư tháng sau, dù tham gia hay không, anh/chị có thể báo lại việc có mặt hay vắng mặt được không?",
-        "analysis": "Người nói yêu cầu phản hồi bất kể có tham dự hay không."
+        "analysis": "AにせよBにせよ bao quát cả hai khả năng: tham gia và không tham gia đều phải báo. Đáp án dùng いずれにしても (bất kể trường hợp nào) để diễn đạt lại đúng phạm vi này."
       }
     ],
     "vocabulary": [
@@ -3472,14 +3487,24 @@
     ],
     "grammar": [
       {
-        "pattern": "～にせよ～にせよ",
+        "pattern": "AにせよBにせよ",
         "vi": "Dù… hay…",
-        "connection": "Thể thường／N＋にせよ＋…にせよ",
-        "nuance": "Cả hai trường hợp đều dẫn đến cùng yêu cầu.",
+        "connection": "A（thể thường／N）＋にせよ、B（thể thường／N）＋にせよ",
+        "nuance": "Aにせよ đứng riêng nghĩa là cho dù A; khi lặp với B, nghĩa là dù A hay B, cả hai đều dẫn đến cùng kết luận. Ở đây dù tham gia hay không đều phải báo.",
         "ja": "参加するにせよしないにせよ",
         "translation": "Dù tham gia hay không.",
         "example": "採用するにせよしないにせよ、結果を連絡します。",
         "exampleVi": "Dù tuyển hay không, chúng tôi sẽ thông báo kết quả."
+      },
+      {
+        "pattern": "いずれにしても",
+        "vi": "Dù thế nào đi nữa / Bất kể trường hợp nào",
+        "connection": "いずれにしても＋mệnh đề",
+        "nuance": "Tóm lược các khả năng đã nêu; trong câu này thay cho 参加するにせよしないにせよ. Gần nghĩa いずれにせよ; どちらにしても thường chỉ hai khả năng.",
+        "ja": "いずれにしても予定が分かったらお伝えしますね",
+        "translation": "Dù thế nào, khi biết lịch tôi sẽ báo lại.",
+        "example": "いずれにしても、結果を連絡します。",
+        "exampleVi": "Dù thế nào đi nữa, tôi vẫn sẽ thông báo kết quả."
       }
     ],
     "spokenForms": [
@@ -3491,18 +3516,23 @@
     ],
     "listeningTechniques": [
       {
-        "ja": "にせよ",
-        "vi": "Dù",
-        "role": "Bao quát hai khả năng."
+        "ja": "参加するにせよしないにせよ",
+        "vi": "Dù tham gia hay không tham gia",
+        "role": "AにせよBにせよ: yêu cầu áp dụng cho cả hai trường hợp."
+      },
+      {
+        "ja": "いずれにしても",
+        "vi": "Dù thế nào đi nữa",
+        "role": "言い換え: tóm lược cả hai khả năng trong câu hỏi, dẫn đến đáp án 2."
       },
       {
         "ja": "のみ",
         "vi": "Chỉ",
-        "role": "Dấu hiệu thu hẹp sai phạm vi ở lựa chọn 3."
+        "role": "Bẫy ở lựa chọn 3: thu hẹp yêu cầu thành chỉ báo khi không tham gia."
       }
     ],
-    "biggestTrap": "Chỉ nghe 参加 hoặc 不参加 rồi chọn một trường hợp.",
-    "transferableRule": "Khi hai vế đối lập cùng đi với にせよ, giữ nguyên phạm vi cả hai."
+    "biggestTrap": "Chỉ nghe 参加 hoặc 不参加 rồi tưởng rằng chỉ một trường hợp phải báo. Lựa chọn 1 miễn báo cho người tham gia, lựa chọn 3 dùng のみ để chỉ báo khi không tham gia; cả hai đều trái với AにせよBにせよ.",
+    "transferableRule": "Nhận diện cả cấu trúc AにせよBにせよ (dù A hay B) và cách diễn đạt tương đương いずれにしても (bất kể trường hợp nào). Giữ nguyên phạm vi cả hai khi chọn đáp án."
   },
   {
     "schemaVersion": "1.0",
