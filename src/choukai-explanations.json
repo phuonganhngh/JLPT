@@ -11394,7 +11394,7 @@
     "mondai": 2,
     "questionId": "n1-2025-07-m02-q5",
     "questionNumber": 5,
-    "status": "verified",
+    "status": "reviewed",
     "sources": [
       "public/choukai/source/n1-2025-07-m02-q5-booklet.webp",
       "public/choukai/source/n1-2025-07-m02-q5-script.webp",
@@ -11544,7 +11544,7 @@
         "role": "Xác nhận không đổi."
       }
     ],
-    "biggestTrap": "Nhầm nhận xét màu hơi sặc sỡ thành chỉ thị đổi màu. Lưu ý nguồn script in ② nhưng bảng chấm ghi ① và hội thoại chỉ yêu cầu tăng độ cứng.",
+    "biggestTrap": "Nhầm nhận xét màu hơi sặc sỡ thành chỉ thị đổi màu. Lưu ý nguồn script in ② nhưng bảng chấm ghi ① và hội thoại chỉ yêu cầu tăng độ cứng. Chưa xác minh độc lập bằng audio; giữ nguyên khóa chấm hiện tại.",
     "transferableRule": "Phân biệt nhận xét, đề xuất thay đổi và quyết định giữ nguyên. Khi nguồn đáp án mâu thuẫn, nêu rõ và đối chiếu lời thoại.",
     "conversationFlow": [
       {
