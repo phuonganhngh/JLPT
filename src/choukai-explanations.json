@@ -430,5 +430,889 @@
     ],
     "biggestTrap": "Nhầm xu hướng thị trường với chiến lược của chính công ty.",
     "transferableRule": "Khoanh đúng chủ thể câu hỏi; sau 一方 và わが社では, ưu tiên thông tin thuộc công ty được hỏi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 1,
+    "questionId": "n1-2026-07-m01-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m01-q1-booklet.webp",
+      "public/choukai/source/n1-2026-07-m01-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生はこの後何をしますか？",
+      "vi": "Sau đây nữ sinh sẽ làm gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "アンケートに試験的に回答する",
+      "vi": "Trả lời thử bảng khảo sát"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "フォームに学生の入力らんを作る",
+        "vi": "Tạo ô nhập thông tin sinh viên trên biểu mẫu",
+        "analysis": "Nam sinh nói mình định tạo ô nhập năm học; không giao việc này cho nữ sinh. Lựa chọn dùng 学生, trong khi script nói 学年."
+      },
+      {
+        "index": 2,
+        "ja": "フォームに質問を入力する",
+        "vi": "Nhập câu hỏi vào biểu mẫu",
+        "analysis": "Nam sinh nhận làm việc này qua やっとくね."
+      },
+      {
+        "index": 3,
+        "ja": "アンケートに試験的に回答する",
+        "vi": "Trả lời thử bảng khảo sát",
+        "analysis": "Nam sinh nhờ nữ sinh thử trả lời sau khi biểu mẫu hoàn thành để kiểm tra lỗi."
+      },
+      {
+        "index": 4,
+        "ja": "アンケートのリンクをメールする",
+        "vi": "Gửi liên kết khảo sát qua email",
+        "analysis": "Nam sinh sẽ gửi link cho nữ sinh, không phải ngược lại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "それからウェブ上の新しいフォームに質問を入力するのもやっとくね。",
+        "highlight": "やっとくね",
+        "vi": "Tớ cũng sẽ nhập câu hỏi vào biểu mẫu mới trên web.",
+        "analysis": "Chủ thể lược bỏ là nam sinh đang nói."
+      },
+      {
+        "ja": "ウェブのアンケートフォームが完成したら、試しに答えてみてくれる？",
+        "highlight": "試しに答えてみてくれる",
+        "vi": "Khi biểu mẫu khảo sát web hoàn thành, cậu thử trả lời giúp tớ nhé?",
+        "analysis": "Đây là yêu cầu trực tiếp dành cho nữ sinh."
+      },
+      {
+        "ja": "リンクをメールで送るから。",
+        "highlight": "送るから",
+        "vi": "Tớ sẽ gửi link qua email.",
+        "analysis": "Nam sinh gửi link để nữ sinh thử."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "アンケート用紙を作ってもらった",
+        "vi": "Đã nhờ nữ sinh làm phiếu khảo sát giấy.",
+        "key": false
+      },
+      {
+        "label": "変更",
+        "meaning": "Thay đổi",
+        "ja": "アンケートフォームに変更",
+        "vi": "Chuyển sang biểu mẫu trên điện thoại.",
+        "key": false
+      },
+      {
+        "label": "分担",
+        "meaning": "Phân công",
+        "ja": "質問を入力するのもやっとくね",
+        "vi": "Nam sinh nhập câu hỏi.",
+        "key": false
+      },
+      {
+        "label": "依頼",
+        "meaning": "Yêu cầu",
+        "ja": "試しに答えてみてくれる？",
+        "vi": "Nữ sinh trả lời thử.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "匿名",
+        "reading": "とくめい",
+        "vi": "Ẩn danh"
+      },
+      {
+        "ja": "入力欄",
+        "reading": "にゅうりょくらん",
+        "vi": "Ô nhập liệu"
+      },
+      {
+        "ja": "学年",
+        "reading": "がくねん",
+        "vi": "Năm học"
+      },
+      {
+        "ja": "不具合",
+        "reading": "ふぐあい",
+        "vi": "Lỗi, trục trặc"
+      },
+      {
+        "ja": "試しに",
+        "reading": "ためしに",
+        "vi": "Thử xem"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てみてくれる？",
+        "vi": "Thử làm giúp mình nhé?",
+        "connection": "Vて＋みてくれる",
+        "nuance": "Nhờ người nghe thử thực hiện.",
+        "ja": "試しに答えてみてくれる？",
+        "translation": "Cậu thử trả lời giúp tớ nhé?",
+        "example": "新しい予約フォームを使ってみてくれる？",
+        "exampleVi": "Bạn thử dùng biểu mẫu đặt phòng mới giúp mình nhé?"
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "やっとく",
+        "standard": "やっておく",
+        "vi": "Làm trước, chuẩn bị sẵn. Nghe とく thay cho ておく."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "その代わり",
+        "vi": "Thay vào đó",
+        "role": "Đổi từ ô tên sang ô năm học."
+      },
+      {
+        "ja": "完成したら",
+        "vi": "Khi hoàn thành",
+        "role": "Điều kiện trước khi nữ sinh thực hiện."
+      },
+      {
+        "ja": "～てくれる？",
+        "vi": "Làm giúp mình nhé?",
+        "role": "Chuyển từ việc người nói làm sang yêu cầu người nghe."
+      }
+    ],
+    "biggestTrap": "Cả bốn việc đều liên quan đến khảo sát, nhưng chủ thể thực hiện khác nhau.",
+    "transferableRule": "Ghi nhớ ai làm gì; phân biệt ～ておく của người nói và ～てくれる？ nhờ người nghe."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 1,
+    "questionId": "n1-2026-07-m01-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m01-q2-booklet.webp",
+      "public/choukai/source/n1-2026-07-m01-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "客はバスを降りて、まず何をしますか？",
+      "vi": "Sau khi xuống xe buýt, khách sẽ làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "セミナー室で講義を聞く",
+      "vi": "Nghe bài giảng tại phòng seminar"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ロッカーに荷物を入れる",
+        "vi": "Cất hành lý vào tủ khóa",
+        "analysis": "Hướng dẫn viên yêu cầu để hành lý không phải đồ quý giá trên xe và hạn chế dùng tủ."
+      },
+      {
+        "index": 2,
+        "ja": "セミナー室で講義を聞く",
+        "vi": "Nghe bài giảng tại phòng seminar",
+        "analysis": "Cả đoàn nghe giảng trước khi tự do tham quan."
+      },
+      {
+        "index": 3,
+        "ja": "展示室を見学する",
+        "vi": "Tham quan phòng trưng bày",
+        "analysis": "Diễn ra sau bài giảng, được báo bằng その後."
+      },
+      {
+        "index": 4,
+        "ja": "楽器のえんそうを聞く",
+        "vi": "Nghe biểu diễn nhạc cụ",
+        "analysis": "Buổi biểu diễn bắt đầu vào nửa sau thời gian tham quan, không phải hoạt động đầu tiên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "館内の無料ロッカーの使用はお控えください。",
+        "highlight": "お控えください",
+        "vi": "Xin hạn chế sử dụng tủ khóa miễn phí trong bảo tàng.",
+        "analysis": "Loại phương án 1."
+      },
+      {
+        "ja": "セミナー室で皆さん揃って、祭りの歴史について講義を聞いていただき、その後集合時間まで展示室を自由にご見学いただきます。",
+        "highlight": "講義を聞いていただき、その後",
+        "vi": "Mọi người tập trung tại phòng seminar nghe giảng về lịch sử lễ hội, sau đó tự do tham quan phòng trưng bày đến giờ tập trung.",
+        "analysis": "その後 xác định thứ tự 2 rồi 3."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "注意",
+        "meaning": "Lưu ý",
+        "ja": "無料ロッカーの使用はお控えください",
+        "vi": "Hạn chế dùng tủ khóa.",
+        "key": false
+      },
+      {
+        "label": "最初",
+        "meaning": "Đầu tiên",
+        "ja": "講義を聞いていただき",
+        "vi": "Nghe bài giảng.",
+        "key": true
+      },
+      {
+        "label": "その後",
+        "meaning": "Sau đó",
+        "ja": "展示室を自由にご見学",
+        "vi": "Tự do tham quan.",
+        "key": false
+      },
+      {
+        "label": "後半",
+        "meaning": "Nửa sau",
+        "ja": "楽器の演奏会",
+        "vi": "Buổi biểu diễn nhạc cụ.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "貴重品",
+        "reading": "きちょうひん",
+        "vi": "Đồ quý giá"
+      },
+      {
+        "ja": "揃う",
+        "reading": "そろう",
+        "vi": "Tập hợp đầy đủ"
+      },
+      {
+        "ja": "講義",
+        "reading": "こうぎ",
+        "vi": "Bài giảng"
+      },
+      {
+        "ja": "展示室",
+        "reading": "てんじしつ",
+        "vi": "Phòng trưng bày"
+      },
+      {
+        "ja": "控える",
+        "reading": "ひかえる",
+        "vi": "Hạn chế, kiêng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "お～ください",
+        "vi": "Xin vui lòng…",
+        "connection": "お＋Vます bỏ ます＋ください",
+        "nuance": "Yêu cầu lịch sự trong hướng dẫn khách.",
+        "ja": "館内の無料ロッカーの使用はお控えください。",
+        "translation": "Xin hạn chế dùng tủ khóa miễn phí trong bảo tàng.",
+        "example": "館内での通話はお控えください。",
+        "exampleVi": "Xin hạn chế gọi điện trong tòa nhà."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "その後",
+        "vi": "Sau đó",
+        "role": "Đánh dấu hoạt động tiếp theo."
+      },
+      {
+        "ja": "後半",
+        "vi": "Nửa sau",
+        "role": "Đặt buổi biểu diễn ở thời điểm muộn hơn."
+      },
+      {
+        "ja": "お控えください",
+        "vi": "Xin hạn chế",
+        "role": "Không phải chỉ dẫn thực hiện hành động."
+      }
+    ],
+    "biggestTrap": "Nghe thấy 展示室 hoặc ロッカー trước rồi chọn mà bỏ qua phủ định và trình tự.",
+    "transferableRule": "Với lịch trình du lịch, tách lưu ý cấm/hạn chế khỏi hoạt động thực tế; xếp các hoạt động theo tín hiệu thời gian."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 1,
+    "questionId": "n1-2026-07-m01-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m01-q3-booklet.webp",
+      "public/choukai/source/n1-2026-07-m01-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はこの後、まず何をしますか？",
+      "vi": "Sau đây người đàn ông sẽ làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "先方と会う約束を取り付ける",
+      "vi": "Sắp xếp cuộc hẹn gặp đối tác"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "電話をかけて謝る",
+        "vi": "Gọi điện xin lỗi",
+        "analysis": "Đã thực hiện: 電話で謝罪をしました."
+      },
+      {
+        "index": 2,
+        "ja": "注文された商品を納品する",
+        "vi": "Giao sản phẩm đã được đặt",
+        "analysis": "Xe chở hàng đã rời kho; không phải nhiệm vụ tiếp theo của nhân viên này."
+      },
+      {
+        "index": 3,
+        "ja": "間違えた原因を調べる",
+        "vi": "Điều tra nguyên nhân nhầm lẫn",
+        "analysis": "Trưởng phòng giao việc điều tra cho phía kho."
+      },
+      {
+        "index": 4,
+        "ja": "先方と会う約束を取り付ける",
+        "vi": "Sắp xếp cuộc hẹn gặp đối tác",
+        "analysis": "Trưởng phòng yêu cầu đặt lịch với người phụ trách bên khách để trực tiếp xin lỗi."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "電話で謝罪をしました。",
+        "highlight": "しました",
+        "vi": "Tôi đã xin lỗi qua điện thoại.",
+        "analysis": "Hành động đã hoàn thành."
+      },
+      {
+        "ja": "それは倉庫の方で調べてもらいますね。",
+        "highlight": "倉庫の方で",
+        "vi": "Việc đó sẽ nhờ phía kho điều tra.",
+        "analysis": "それ chỉ nguyên nhân sai sót, người làm là phía kho."
+      },
+      {
+        "ja": "それより、直接謝罪しないといけないから、あちらの担当者にアポを入れてください。",
+        "highlight": "アポを入れてください",
+        "vi": "Quan trọng hơn, vì phải trực tiếp xin lỗi nên hãy đặt lịch với người phụ trách bên đó.",
+        "analysis": "あちら chỉ phía khách hàng; đây là chỉ thị tiếp theo."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "問題",
+        "meaning": "Sự cố",
+        "ja": "ご注文と異なるサイズ",
+        "vi": "Giao sai kích thước.",
+        "key": false
+      },
+      {
+        "label": "対応済み",
+        "meaning": "Đã xử lý",
+        "ja": "電話で謝罪をしました",
+        "vi": "Đã xin lỗi qua điện thoại.",
+        "key": false
+      },
+      {
+        "label": "分担",
+        "meaning": "Phân công",
+        "ja": "倉庫の方で調べてもらいます",
+        "vi": "Nhờ kho điều tra.",
+        "key": false
+      },
+      {
+        "label": "指示",
+        "meaning": "Chỉ thị",
+        "ja": "アポを入れてください",
+        "vi": "Đặt lịch gặp đối tác.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "謝罪",
+        "reading": "しゃざい",
+        "vi": "Xin lỗi"
+      },
+      {
+        "ja": "納品",
+        "reading": "のうひん",
+        "vi": "Giao hàng"
+      },
+      {
+        "ja": "伝票",
+        "reading": "でんぴょう",
+        "vi": "Phiếu chứng từ"
+      },
+      {
+        "ja": "先方",
+        "reading": "せんぽう",
+        "vi": "Phía đối tác"
+      },
+      {
+        "ja": "アポを入れる",
+        "reading": "アポをいれる",
+        "vi": "Đặt lịch hẹn"
+      },
+      {
+        "ja": "同行",
+        "reading": "どうこう",
+        "vi": "Đi cùng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てもらう",
+        "vi": "Nhờ ai làm cho",
+        "connection": "Vて＋もらう",
+        "nuance": "Người thực hiện khác người nhận lợi ích.",
+        "ja": "それは倉庫の方で調べてもらいますね。",
+        "translation": "Việc đó sẽ nhờ phía kho điều tra.",
+        "example": "担当部署に確認してもらいます。",
+        "exampleVi": "Tôi sẽ nhờ bộ phận phụ trách xác nhận."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "分かってます",
+        "standard": "分かっています",
+        "vi": "Đã biết; い bị lược trong hội thoại."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "もう",
+        "vi": "Đã",
+        "role": "Xe đã rời kho."
+      },
+      {
+        "ja": "それより",
+        "vi": "Quan trọng hơn việc đó",
+        "role": "Chuyển ưu tiên sang xin lỗi trực tiếp."
+      },
+      {
+        "ja": "～てください",
+        "vi": "Hãy…",
+        "role": "Chỉ thị dành cho nhân viên."
+      }
+    ],
+    "biggestTrap": "Nhầm việc đã làm hoặc việc của bộ phận khác với việc nhân viên phải làm ngay.",
+    "transferableRule": "Phân loại nhiệm vụ theo đã làm, đang xử lý, người khác làm và việc tiếp theo của chủ thể câu hỏi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 1,
+    "questionId": "n1-2026-07-m01-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m01-q4-booklet.webp",
+      "public/choukai/source/n1-2026-07-m01-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はこの後、まず何をしますか？",
+      "vi": "Sau đây người đàn ông sẽ làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "消火器を駐車場に運ぶ",
+      "vi": "Mang bình chữa cháy đến bãi đỗ xe"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "消防への通報方法を確認する",
+        "vi": "Xác nhận cách báo cho lực lượng cứu hỏa",
+        "analysis": "Đây là bước đầu của buổi diễn tập lúc 10 giờ, không phải chuẩn bị ngay bây giờ."
+      },
+      {
+        "index": 2,
+        "ja": "シーツをロビーに持っていく",
+        "vi": "Mang ga giường đến sảnh",
+        "analysis": "Trưởng phòng đã chuyển số ga cần thiết ra ngoài; không yêu cầu người đàn ông mang đến sảnh."
+      },
+      {
+        "index": 3,
+        "ja": "消火器を駐車場に運ぶ",
+        "vi": "Mang bình chữa cháy đến bãi đỗ xe",
+        "analysis": "Trưởng phòng nhờ đặt bình diễn tập ở góc bãi đỗ xe trước khi quay lại văn phòng."
+      },
+      {
+        "index": 4,
+        "ja": "訓練前に利用者へ声をかける",
+        "vi": "Trấn an người sử dụng trước diễn tập",
+        "analysis": "Thực hiện ngay trước lúc bắt đầu diễn tập, không phải việc chuẩn bị đầu tiên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "それで事務室の入り口に並べてある訓練用の消火器を駐車場の隅に置いといてくれませんか？",
+        "highlight": "駐車場の隅に置いといてくれませんか",
+        "vi": "Anh đặt giúp các bình chữa cháy dùng diễn tập đang xếp ở cửa văn phòng vào góc bãi đỗ xe được không?",
+        "analysis": "Yêu cầu chuẩn bị ngay trước buổi tập."
+      },
+      {
+        "ja": "訓練を始める直前に利用者さんへ",
+        "highlight": "直前に",
+        "vi": "Ngay trước khi bắt đầu diễn tập, với người sử dụng dịch vụ…",
+        "analysis": "Giới hạn thời điểm trấn an người sử dụng."
+      },
+      {
+        "ja": "10時に訓練を始めるから、それまでに事務室に戻ってきてください。",
+        "highlight": "それまでに",
+        "vi": "Vì 10 giờ bắt đầu diễn tập nên hãy quay lại văn phòng trước lúc đó.",
+        "analysis": "Việc mang bình phải hoàn thành trước giờ bắt đầu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "火災発生時に備えた訓練",
+        "vi": "Diễn tập ứng phó cháy.",
+        "key": false
+      },
+      {
+        "label": "説明",
+        "meaning": "Lịch diễn tập",
+        "ja": "消防への通報手順の確認から始めます",
+        "vi": "Bắt đầu buổi tập bằng xác nhận quy trình báo cháy.",
+        "key": false
+      },
+      {
+        "label": "準備",
+        "meaning": "Chuẩn bị ngay",
+        "ja": "消火器を駐車場の隅に置いといて",
+        "vi": "Mang bình đến góc bãi xe.",
+        "key": true
+      },
+      {
+        "label": "直前",
+        "meaning": "Ngay trước giờ",
+        "ja": "声掛けをして安心してもらいましょう",
+        "vi": "Trấn an người sử dụng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "介護施設",
+        "reading": "かいごしせつ",
+        "vi": "Cơ sở chăm sóc"
+      },
+      {
+        "ja": "備える",
+        "reading": "そなえる",
+        "vi": "Chuẩn bị ứng phó"
+      },
+      {
+        "ja": "通報",
+        "reading": "つうほう",
+        "vi": "Thông báo cho cơ quan chức năng"
+      },
+      {
+        "ja": "移送",
+        "reading": "いそう",
+        "vi": "Di chuyển người"
+      },
+      {
+        "ja": "誘導",
+        "reading": "ゆうどう",
+        "vi": "Hướng dẫn di chuyển"
+      },
+      {
+        "ja": "消火器",
+        "reading": "しょうかき",
+        "vi": "Bình chữa cháy"
+      },
+      {
+        "ja": "隅",
+        "reading": "すみ",
+        "vi": "Góc"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てある",
+        "vi": "Đã được làm sẵn",
+        "connection": "Vて＋ある (ngoại động từ)",
+        "nuance": "Trạng thái kết quả do ai đó chủ động chuẩn bị.",
+        "ja": "事務室の入り口に並べてある",
+        "translation": "Đã được xếp ở cửa văn phòng.",
+        "example": "資料は机に置いてあります。",
+        "exampleVi": "Tài liệu đã được đặt sẵn trên bàn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "置いといて",
+        "standard": "置いておいて",
+        "vi": "Đặt sẵn; ておく rút gọn thành とく."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "初めに",
+        "vi": "Đầu tiên",
+        "role": "Ở đây là đầu buổi diễn tập, không phải đầu công việc hiện tại."
+      },
+      {
+        "ja": "直前に",
+        "vi": "Ngay trước",
+        "role": "Xác định thời điểm trấn an."
+      },
+      {
+        "ja": "それまでに",
+        "vi": "Trước thời điểm đó",
+        "role": "Hạn hoàn thành chuẩn bị."
+      }
+    ],
+    "biggestTrap": "Nghe 初めに rồi chọn bước đầu của buổi tập, trong khi câu hỏi hỏi việc làm ngay sau hội thoại.",
+    "transferableRule": "Phân biệt mốc thời gian của kế hoạch với mốc この後 trong câu hỏi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 1,
+    "questionId": "n1-2026-07-m01-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m01-q5-booklet.webp",
+      "public/choukai/source/n1-2026-07-m01-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ウェブに掲載する記事について、女の学生はこの後、まず何をしますか？",
+      "vi": "Về bài viết đăng trên web, nữ sinh sẽ làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "ターゲットとする読者を絞る",
+      "vi": "Thu hẹp nhóm độc giả mục tiêu"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "タイトルを繰り返す",
+        "vi": "Lặp lại tiêu đề",
+        "analysis": "Ảnh đề ghi 繰り返す (lặp lại), còn nữ sinh nói 練り直す (trau chuốt lại). Dù hiểu là sửa tiêu đề, người phụ trách vẫn nói để sau."
+      },
+      {
+        "index": 2,
+        "ja": "ターゲットとする読者を絞る",
+        "vi": "Thu hẹp nhóm độc giả mục tiêu",
+        "analysis": "Nhóm nữ 20 tuổi còn quá rộng; cần xác định sinh viên hay người đi làm trước khi quyết định nội dung và giờ đăng."
+      },
+      {
+        "index": 3,
+        "ja": "紹介するグッズを選び直す",
+        "vi": "Chọn lại các món đồ giới thiệu",
+        "analysis": "Chỉ là đề xuất có điều kiện nếu chọn sinh viên làm đối tượng."
+      },
+      {
+        "index": 4,
+        "ja": "公開する時間を決める",
+        "vi": "Quyết định giờ đăng",
+        "analysis": "Giờ đăng phụ thuộc vào nhóm độc giả, nên chưa quyết định trước."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "タイトルは後で考えたらいいかな。",
+        "highlight": "後で",
+        "vi": "Tiêu đề thì để sau nghĩ cũng được nhỉ.",
+        "analysis": "Hoãn việc tiêu đề."
+      },
+      {
+        "ja": "ウェブ記事を書く上では、その記事を読んでほしい読者層をいかに絞り込むかが大事ですよ。",
+        "highlight": "読者層をいかに絞り込むか",
+        "vi": "Khi viết bài web, điều quan trọng là thu hẹp nhóm độc giả mà mình muốn họ đọc bài như thế nào.",
+        "analysis": "Nêu rõ ưu tiên xác định đối tượng."
+      },
+      {
+        "ja": "対象が定まったら、公開時間も決まってくるから。",
+        "highlight": "対象が定まったら",
+        "vi": "Khi đối tượng đã xác định thì giờ đăng cũng sẽ dần xác định được.",
+        "analysis": "Giờ đăng là quyết định phụ thuộc vào đối tượng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "相談",
+        "meaning": "Xin tư vấn",
+        "ja": "タイトルがありきたり",
+        "vi": "Tiêu đề thiếu mới mẻ.",
+        "key": false
+      },
+      {
+        "label": "優先順位",
+        "meaning": "Ưu tiên",
+        "ja": "タイトルは後で",
+        "vi": "Để tiêu đề sau.",
+        "key": false
+      },
+      {
+        "label": "条件",
+        "meaning": "Điều kiện",
+        "ja": "社会人も学生もいる",
+        "vi": "Người đi làm và sinh viên có ngân sách khác nhau.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "読者層をいかに絞り込むかが大事",
+        "vi": "Thu hẹp độc giả mục tiêu.",
+        "key": true
+      },
+      {
+        "label": "結果",
+        "meaning": "Hệ quả",
+        "ja": "公開時間も決まってくる",
+        "vi": "Sau đó mới xác định giờ đăng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "掲載",
+        "reading": "けいさい",
+        "vi": "Đăng tải"
+      },
+      {
+        "ja": "ありきたり",
+        "reading": "ありきたり",
+        "vi": "Thông thường, thiếu mới mẻ"
+      },
+      {
+        "ja": "練り直す",
+        "reading": "ねりなおす",
+        "vi": "Trau chuốt, xây dựng lại"
+      },
+      {
+        "ja": "読者層",
+        "reading": "どくしゃそう",
+        "vi": "Nhóm độc giả"
+      },
+      {
+        "ja": "想定",
+        "reading": "そうてい",
+        "vi": "Dự kiến, giả định"
+      },
+      {
+        "ja": "手頃",
+        "reading": "てごろ",
+        "vi": "Vừa túi tiền, phù hợp"
+      },
+      {
+        "ja": "絞り込む",
+        "reading": "しぼりこむ",
+        "vi": "Thu hẹp, khoanh vùng"
+      },
+      {
+        "ja": "定まる",
+        "reading": "さだまる",
+        "vi": "Được xác định"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～上では",
+        "vi": "Trong quá trình / khi xét việc…",
+        "connection": "Vる＋上では",
+        "nuance": "Nêu phạm vi và yếu tố quan trọng khi thực hiện công việc.",
+        "ja": "ウェブ記事を書く上では、その記事を読んでほしい読者層をいかに絞り込むかが大事ですよ。",
+        "translation": "Khi viết bài web, điều quan trọng là thu hẹp nhóm độc giả mục tiêu.",
+        "example": "広告を作る上では、顧客のニーズを把握することが重要です。",
+        "exampleVi": "Khi làm quảng cáo, hiểu nhu cầu khách hàng là quan trọng."
+      },
+      {
+        "pattern": "～と言っても",
+        "vi": "Dù nói là…",
+        "connection": "N／mệnh đề＋と言っても",
+        "nuance": "Điều chỉnh cách hiểu quá rộng của một khái niệm.",
+        "ja": "20代と言っても幅広いから。",
+        "translation": "Dù nói là tuổi 20 thì phạm vi vẫn rộng.",
+        "example": "海外客と言っても、ニーズは国によって異なります。",
+        "exampleVi": "Dù nói là khách quốc tế, nhu cầu khác nhau tùy quốc gia."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "思ってる",
+        "standard": "思っている",
+        "vi": "Đang nghĩ; lược い."
+      },
+      {
+        "ja": "思ってた",
+        "standard": "思っていた",
+        "vi": "Đã nghĩ, vốn định; lược い."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "それより",
+        "vi": "Quan trọng hơn việc đó",
+        "role": "Chuyển ưu tiên từ tiêu đề sang độc giả."
+      },
+      {
+        "ja": "学生なら",
+        "vi": "Nếu là sinh viên",
+        "role": "Đề xuất chọn đồ giá vừa phải chỉ có điều kiện."
+      },
+      {
+        "ja": "対象が定まったら",
+        "vi": "Khi đối tượng đã xác định",
+        "role": "Đặt việc xác định đối tượng trước giờ đăng."
+      }
+    ],
+    "biggestTrap": "Nhầm đề xuất ban đầu của nữ sinh hoặc phương án có điều kiện với nhiệm vụ ưu tiên cuối cùng.",
+    "transferableRule": "Trong bài 課題理解, tìm việc làm tiền đề cho các quyết định khác; chú ý 後で, それより, ～なら và ～たら.",
+    "decisionMatrix": {
+      "headers": [
+        "作業",
+        "Thứ tự / điều kiện"
+      ],
+      "rows": [
+        [
+          "タイトル",
+          "Để sau"
+        ],
+        [
+          "読者層",
+          "Xác định trước"
+        ],
+        [
+          "グッズ",
+          "Tùy nhóm độc giả"
+        ],
+        [
+          "公開時間",
+          "Sau khi xác định đối tượng"
+        ]
+      ]
+    }
   }
 ]
