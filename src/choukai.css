@@ -29,3 +29,19 @@
   .choukai-mondai { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); }
   .choukai-mondai .button { min-width: 0; padding-inline: .15rem; white-space: nowrap; }
 }
+
+/* Listening-only typography and proportional source scans. */
+.choukai { font-size: 16px; line-height: 1.55; }
+.choukai .button { font-size: 15px; min-height: 40px; }
+.choukai-filters label, .choukai-filters select { font-size: 16px; }
+.choukai .subtle { font-size: 14px; }
+.choukai-review summary { font-size: 16px; }
+.choukai [data-choukai-exercise] > figure img { max-width: min(76%, 28rem); }
+.choukai-review figure img, .choukai-full-script figure img { max-width: min(88%, 36rem); }
+@media (max-width: 560px) {
+  .choukai .button { font-size: 14px; padding-inline: .55rem; }
+  .choukai-mondai .button { padding-inline: .1rem; }
+  .choukai-filters { gap: .4rem; }
+  .choukai-filters select { min-width: 0; padding-inline: .3rem; }
+  .choukai-options button { min-height: 44px; }
+}
