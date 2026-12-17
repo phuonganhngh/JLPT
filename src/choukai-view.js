@@ -122,9 +122,9 @@ function exercise(state, correctOnly, result) {
   const answers = choices.map((item, i) => {
     const tone = result && String(question.correct_answer) === item.id ? ' positive' : result === item.id ? ' negative' : ''
     return `<button type="button" class="button secondary${tone}" data-listen="answer" data-choice="${e(item.id)}"
+      ${tone ? `aria-label="${i + 1} ${tone === ' positive' ? '正解' : '不正解'}"` : ''}
       ${result || !gradeable ? 'disabled' : ''}>${i + 1}${showText && !printedChoices ? '　' + e(item.text) : ''}</button>`
   }).join('')
-  const feedback = result ? `<p class="drill-feedback" role="status">${result === String(question.correct_answer) ? '正解' : '不正解'}</p>` : ''
   const guidanceTitle = integratedListening && !script.length ? 'スクリプト・解説' : '解説・コツ'
   const showMissingPanels = state.level !== 'N1' || showText
   const panels = [['スクリプト', script], [guidanceTitle, guidance]].map(([title, blocks]) =>
@@ -133,7 +133,7 @@ function exercise(state, correctOnly, result) {
   const prompt = showText || integratedListening ? content(question.question_text) : ''
   return `${content(group?.references)}${content(question.references)}${prompt}
     ${choices.length && (gradeable || !showText) ? `<div class="choukai-options" aria-label="選択肢">${answers}</div>` : ''}
-    ${gradeable ? feedback : '<p role="status">教材準備中</p>'}
+    ${gradeable ? '' : '<p role="status">教材準備中</p>'}
     ${result ? `<div class="choukai-review">${panels}</div>` : ''}
     <div class="actions choukai-actions">${button('prev', '前の設問', index > 0 ? '' : 'disabled')}
       ${button('next', '次の設問', index < state.questions.length - 1 ? '' : 'disabled')}
