@@ -1314,5 +1314,1033 @@
         ]
       ]
     }
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の記者はどうしてイヤホンの販売が好調だと言っていますか？",
+      "vi": "Theo nam phóng viên, vì sao tai nghe bán chạy?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "使用する目的が多様化したから",
+      "vi": "Vì mục đích sử dụng đa dạng hơn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "性能が良くなったから",
+        "vi": "Vì tính năng tốt hơn",
+        "analysis": "Tính năng cao được nêu là nguyên nhân giá tăng, không phải nguyên nhân chính của doanh số."
+      },
+      {
+        "index": 2,
+        "ja": "価格が安くなったから",
+        "vi": "Vì giá giảm",
+        "analysis": "Ngược lại, giá đang tăng."
+      },
+      {
+        "index": 3,
+        "ja": "使用する目的が多様化したから",
+        "vi": "Vì mục đích sử dụng đa dạng hơn",
+        "analysis": "Tai nghe được dùng cho video, họp trực tuyến, trò chơi và sách nói, không chỉ nghe nhạc."
+      },
+      {
+        "index": 4,
+        "ja": "配信サービスの音質が向上したから",
+        "vi": "Vì chất lượng âm thanh dịch vụ phát trực tuyến cải thiện",
+        "analysis": "Đây là điều kiện giả định cho nhu cầu tương lai, không phải nguyên nhân hiện tại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "高機能になったことで価格が高騰しています。",
+        "highlight": "価格が高騰",
+        "vi": "Do tính năng cao hơn nên giá đang tăng mạnh.",
+        "analysis": "Phân biệt nguyên nhân tăng giá và nguyên nhân bán chạy."
+      },
+      {
+        "ja": "様々な場面で使われるようになったことが最たる要因です。",
+        "highlight": "最たる要因",
+        "vi": "Nguyên nhân lớn nhất là tai nghe đã được sử dụng trong nhiều tình huống.",
+        "analysis": "Khớp với sự đa dạng hóa mục đích sử dụng."
+      },
+      {
+        "ja": "今後配信サービスの音質がさらに向上すれば、需要はより高まりそうです。",
+        "highlight": "向上すれば",
+        "vi": "Nếu chất lượng âm thanh dịch vụ phát trực tuyến tiếp tục cải thiện, nhu cầu có vẻ sẽ tăng hơn nữa.",
+        "analysis": "Điều kiện tương lai."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "現状",
+        "meaning": "Hiện trạng",
+        "ja": "売れ行きが好調",
+        "vi": "Bán chạy.",
+        "key": false
+      },
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "価格が高騰",
+        "vi": "Giá tăng mạnh.",
+        "key": false
+      },
+      {
+        "label": "要因",
+        "meaning": "Nguyên nhân chính",
+        "ja": "様々な場面で使われる",
+        "vi": "Dùng trong nhiều tình huống.",
+        "key": true
+      },
+      {
+        "label": "今後",
+        "meaning": "Tương lai",
+        "ja": "需要はより高まりそう",
+        "vi": "Nhu cầu có thể tăng thêm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "売れ行き",
+        "reading": "うれゆき",
+        "vi": "Tình hình bán hàng"
+      },
+      {
+        "ja": "好調",
+        "reading": "こうちょう",
+        "vi": "Thuận lợi"
+      },
+      {
+        "ja": "主流",
+        "reading": "しゅりゅう",
+        "vi": "Xu hướng chủ đạo"
+      },
+      {
+        "ja": "高騰",
+        "reading": "こうとう",
+        "vi": "Tăng vọt"
+      },
+      {
+        "ja": "最たる",
+        "reading": "さいたる",
+        "vi": "Lớn nhất, tiêu biểu nhất"
+      },
+      {
+        "ja": "多岐にわたる",
+        "reading": "たきにわたる",
+        "vi": "Trải rộng nhiều lĩnh vực"
+      },
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようになる",
+        "vi": "Trở nên, bắt đầu có sự thay đổi",
+        "connection": "Vる／V可能形＋ようになる",
+        "nuance": "Diễn tả thay đổi về trạng thái hoặc thói quen.",
+        "ja": "様々な場面で使われるようになった",
+        "translation": "Đã được dùng trong nhiều tình huống.",
+        "example": "海外からも直接予約できるようになりました。",
+        "exampleVi": "Khách từ nước ngoài đã có thể đặt trực tiếp."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "それでも",
+        "vi": "Dù vậy",
+        "role": "Giá tăng nhưng vẫn nhiều người mua."
+      },
+      {
+        "ja": "最たる要因",
+        "vi": "Nguyên nhân lớn nhất",
+        "role": "Tín hiệu đáp án trực tiếp."
+      },
+      {
+        "ja": "今後",
+        "vi": "Từ nay về sau",
+        "role": "Phân biệt dự báo với hiện trạng."
+      }
+    ],
+    "biggestTrap": "Chọn một yếu tố được nhắc đến mà không xác định nó giải thích hiện tượng nào.",
+    "transferableRule": "Với câu hỏi どうして, nối đúng nguyên nhân với kết quả được hỏi; tách hiện tại khỏi dự báo."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "柔道の選手が引退を決めた理由は何ですか？",
+      "vi": "Vì sao vận động viên judo quyết định giải nghệ?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "目標がなくなったから",
+      "vi": "Vì không còn mục tiêu"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "けがが良くならなかったから",
+        "vi": "Vì chấn thương không hồi phục",
+        "analysis": "Cô nói đã vượt qua chấn thương nhờ sự cổ vũ."
+      },
+      {
+        "index": 2,
+        "ja": "体力がなくなったと感じたから",
+        "vi": "Vì cảm thấy không còn thể lực",
+        "analysis": "Cô vẫn tự tin về thể lực."
+      },
+      {
+        "index": 3,
+        "ja": "目標がなくなったから",
+        "vi": "Vì không còn mục tiêu",
+        "analysis": "Sau khi đạt huy chương vàng mơ ước, cô mất mục tiêu và nghĩ đã đến lúc dừng lại."
+      },
+      {
+        "index": 4,
+        "ja": "新しいことにチャレンジしたいから",
+        "vi": "Vì muốn thử thách điều mới",
+        "analysis": "Đây là dự định sau giải nghệ, không phải lý do quyết định."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "体力的にはまだまだやれる自信はあるのですが。",
+        "highlight": "まだまだやれる自信",
+        "vi": "Về thể lực tôi vẫn tự tin có thể tiếp tục.",
+        "analysis": "Loại phương án 2."
+      },
+      {
+        "ja": "夢が実現してから目標を失い、これは潮時なのだろうと思うようになりました。",
+        "highlight": "目標を失い",
+        "vi": "Sau khi giấc mơ thành hiện thực, tôi mất mục tiêu và dần nghĩ có lẽ đã đến lúc dừng lại.",
+        "analysis": "Lý do trực tiếp."
+      },
+      {
+        "ja": "引退後はこれまでできなかったことにチャレンジしたいと思います。",
+        "highlight": "引退後は",
+        "vi": "Sau khi giải nghệ, tôi muốn thử những điều trước đây chưa thể làm.",
+        "analysis": "Kế hoạch sau quyết định."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "過去",
+        "meaning": "Quá khứ",
+        "ja": "怪我に苦しむ",
+        "vi": "Từng khổ sở vì chấn thương.",
+        "key": false
+      },
+      {
+        "label": "達成",
+        "meaning": "Thành tựu",
+        "ja": "念願の金メダル",
+        "vi": "Huy chương vàng hằng mong ước.",
+        "key": false
+      },
+      {
+        "label": "理由",
+        "meaning": "Lý do",
+        "ja": "目標を失い",
+        "vi": "Mất mục tiêu.",
+        "key": true
+      },
+      {
+        "label": "将来",
+        "meaning": "Tương lai",
+        "ja": "引退後はチャレンジしたい",
+        "vi": "Muốn thử điều mới.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "引退",
+        "reading": "いんたい",
+        "vi": "Giải nghệ"
+      },
+      {
+        "ja": "決意",
+        "reading": "けつい",
+        "vi": "Quyết tâm"
+      },
+      {
+        "ja": "惜しむ",
+        "reading": "おしむ",
+        "vi": "Tiếc nuối"
+      },
+      {
+        "ja": "乗り越える",
+        "reading": "のりこえる",
+        "vi": "Vượt qua"
+      },
+      {
+        "ja": "念願",
+        "reading": "ねんがん",
+        "vi": "Mong ước lâu nay"
+      },
+      {
+        "ja": "潮時",
+        "reading": "しおどき",
+        "vi": "Thời điểm thích hợp để dừng hoặc chuyển hướng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～おかげで／おかげです",
+        "vi": "Nhờ…",
+        "connection": "Nの／V thể thường＋おかげ",
+        "nuance": "Nêu nguyên nhân có kết quả tích cực.",
+        "ja": "皆様の応援のおかげです。",
+        "translation": "Nhờ sự cổ vũ của mọi người.",
+        "example": "皆様のご協力のおかげで無事に終了しました。",
+        "exampleVi": "Nhờ mọi người hợp tác, công việc đã kết thúc tốt đẹp."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "のですが",
+        "vi": "Tuy nhiên",
+        "role": "Thể lực vẫn tốt, lý do nằm ở chỗ khác."
+      },
+      {
+        "ja": "実現してから",
+        "vi": "Sau khi đạt được",
+        "role": "Mốc bắt đầu mất mục tiêu."
+      },
+      {
+        "ja": "引退後",
+        "vi": "Sau giải nghệ",
+        "role": "Tách kế hoạch tương lai."
+      }
+    ],
+    "biggestTrap": "Nhầm khó khăn quá khứ hoặc dự định tương lai với nguyên nhân quyết định hiện tại.",
+    "transferableRule": "Xác định trục thời gian trước–lý do–sau quyết định."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は高齢者に趣味を勧める１番の理由は何ですか？",
+      "vi": "Lý do quan trọng nhất chuyên gia khuyên người cao tuổi có sở thích là gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "人との交流が増えるから",
+      "vi": "Vì tăng giao lưu với người khác"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "リラックスできるから",
+        "vi": "Vì có thể thư giãn",
+        "analysis": "Là lợi ích chung được nêu đầu bài, không phải lý do đặc biệt cho người cao tuổi."
+      },
+      {
+        "index": 2,
+        "ja": "体が丈夫になるから",
+        "vi": "Vì cơ thể khỏe hơn",
+        "analysis": "Lợi ích của golf và leo núi."
+      },
+      {
+        "index": 3,
+        "ja": "のうの働きが活発になるから",
+        "vi": "Vì hoạt động não bộ tích cực hơn",
+        "analysis": "Lợi ích của shogi và cờ vây."
+      },
+      {
+        "index": 4,
+        "ja": "人との交流が増えるから",
+        "vi": "Vì tăng giao lưu với người khác",
+        "analysis": "Có sở thích giúp ra ngoài, gặp gỡ, trò chuyện và phòng tránh cô lập."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "高齢になると、人との関わりが徐々に減っていき、１人の時間が長くなる傾向があります。",
+        "highlight": "人との関わりが徐々に減っていき",
+        "vi": "Khi về già, giao tiếp với người khác có xu hướng giảm dần và thời gian ở một mình tăng.",
+        "analysis": "Vấn đề riêng của nhóm cao tuổi."
+      },
+      {
+        "ja": "この孤立を防げる点が、特に趣味を持つことを勧めたい理由です。",
+        "highlight": "孤立を防げる点",
+        "vi": "Khả năng phòng tránh sự cô lập chính là lý do đặc biệt muốn khuyên họ có sở thích.",
+        "analysis": "Khớp với tăng giao lưu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "一般",
+        "meaning": "Lợi ích chung",
+        "ja": "脳はリラックス",
+        "vi": "Thư giãn.",
+        "key": false
+      },
+      {
+        "label": "例",
+        "meaning": "Ví dụ",
+        "ja": "体が丈夫／脳の働きが活発",
+        "vi": "Sức khỏe thể chất và não bộ.",
+        "key": false
+      },
+      {
+        "label": "課題",
+        "meaning": "Vấn đề",
+        "ja": "人との関わりが徐々に減っていき",
+        "vi": "Giảm tương tác xã hội.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "孤立を防げる",
+        "vi": "Phòng tránh cô lập.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "映画鑑賞",
+        "reading": "えいがかんしょう",
+        "vi": "Thưởng thức phim"
+      },
+      {
+        "ja": "活発",
+        "reading": "かっぱつ",
+        "vi": "Sôi nổi, tích cực"
+      },
+      {
+        "ja": "関わり",
+        "reading": "かかわり",
+        "vi": "Mối liên hệ"
+      },
+      {
+        "ja": "徐々に",
+        "reading": "じょじょに",
+        "vi": "Dần dần"
+      },
+      {
+        "ja": "傾向",
+        "reading": "けいこう",
+        "vi": "Xu hướng"
+      },
+      {
+        "ja": "孤立",
+        "reading": "こりつ",
+        "vi": "Cô lập"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～傾向がある",
+        "vi": "Có xu hướng…",
+        "connection": "Vる／Nの＋傾向がある",
+        "nuance": "Mô tả xu hướng chung, không khẳng định mọi trường hợp.",
+        "ja": "１人の時間が長くなる傾向があります。",
+        "translation": "Thời gian ở một mình có xu hướng tăng.",
+        "example": "冬は予約が増える傾向があります。",
+        "exampleVi": "Mùa đông lượng đặt phòng có xu hướng tăng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "高齢になると",
+        "vi": "Khi về già",
+        "role": "Chuyển từ lợi ích chung sang đối tượng được hỏi."
+      },
+      {
+        "ja": "特に",
+        "vi": "Đặc biệt",
+        "role": "Đánh dấu lý do trọng tâm."
+      },
+      {
+        "ja": "この孤立",
+        "vi": "Sự cô lập này",
+        "role": "Liên kết vấn đề với lợi ích xã hội."
+      }
+    ],
+    "biggestTrap": "Cả bốn lợi ích đều được nhắc tới; chỉ một là lý do chính dành cho người cao tuổi.",
+    "transferableRule": "Khi nghe １番 hoặc 特に, phân biệt lợi ích chung và luận điểm được nhấn mạnh."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は改善点としてどんな点を指摘しましたか？",
+      "vi": "Người phụ nữ chỉ ra điểm nào cần cải thiện?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "くずを決められた場所に移動させること",
+      "vi": "Chuyển phế liệu đến nơi quy định"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "道具を整理すること",
+        "vi": "Sắp xếp dụng cụ",
+        "analysis": "Dụng cụ đã được sắp xếp dễ sử dụng và được đánh giá tốt."
+      },
+      {
+        "index": 2,
+        "ja": "くずを決められた場所に移動させること",
+        "vi": "Chuyển phế liệu đến nơi quy định",
+        "analysis": "Cần đưa phế liệu về kho quy định cuối ca thay vì tích tụ cạnh máy."
+      },
+      {
+        "index": 3,
+        "ja": "機械の掃除を習慣にすること",
+        "vi": "Tạo thói quen vệ sinh máy móc",
+        "analysis": "Vệ sinh đã được thực hiện triệt để và ghi checklist thành thói quen."
+      },
+      {
+        "index": 4,
+        "ja": "防犯カメラを取り付けること",
+        "vi": "Lắp camera an ninh",
+        "analysis": "Camera hiện có hoạt động bình thường."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "道具は使いやすいように整理されていました。",
+        "highlight": "整理されていました",
+        "vi": "Dụng cụ đã được sắp xếp dễ sử dụng.",
+        "analysis": "Điểm đạt yêu cầu."
+      },
+      {
+        "ja": "そういうものは溜め込まず、終業時に所定の倉庫に運び出す必要があります。",
+        "highlight": "所定の倉庫に運び出す必要があります",
+        "vi": "Cần không tích tụ những thứ đó mà chuyển ra kho quy định khi kết thúc ca.",
+        "analysis": "Chỉ thị cải thiện trực tiếp."
+      },
+      {
+        "ja": "工場の機械の掃除は徹底されていました。",
+        "highlight": "徹底されていました",
+        "vi": "Việc vệ sinh máy móc đã được thực hiện triệt để.",
+        "analysis": "Không phải thiếu sót."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "良好",
+        "meaning": "Đạt",
+        "ja": "道具は使いやすいように整理",
+        "vi": "Dụng cụ gọn gàng.",
+        "key": false
+      },
+      {
+        "label": "改善",
+        "meaning": "Cần cải thiện",
+        "ja": "所定の倉庫に運び出す",
+        "vi": "Chuyển phế liệu đến kho quy định.",
+        "key": true
+      },
+      {
+        "label": "良好",
+        "meaning": "Đạt",
+        "ja": "掃除は徹底",
+        "vi": "Vệ sinh triệt để.",
+        "key": false
+      },
+      {
+        "label": "正常",
+        "meaning": "Bình thường",
+        "ja": "防犯カメラも正常でした",
+        "vi": "Camera bình thường.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "定期点検",
+        "reading": "ていきてんけん",
+        "vi": "Kiểm tra định kỳ"
+      },
+      {
+        "ja": "指摘",
+        "reading": "してき",
+        "vi": "Chỉ ra"
+      },
+      {
+        "ja": "くず",
+        "reading": "くず",
+        "vi": "Phế liệu, vụn thừa"
+      },
+      {
+        "ja": "終業時",
+        "reading": "しゅうぎょうじ",
+        "vi": "Lúc kết thúc ca"
+      },
+      {
+        "ja": "所定",
+        "reading": "しょてい",
+        "vi": "Được quy định"
+      },
+      {
+        "ja": "徹底",
+        "reading": "てってい",
+        "vi": "Triệt để"
+      },
+      {
+        "ja": "習慣づける",
+        "reading": "しゅうかんづける",
+        "vi": "Tạo thành thói quen"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ず",
+        "vi": "Không làm… mà…",
+        "connection": "Vない bỏ ない＋ず (する→せず)",
+        "nuance": "Phủ định hành động, thường nối với hành động tiếp theo.",
+        "ja": "溜め込まず",
+        "translation": "Không tích tụ.",
+        "example": "記録を放置せず、毎日確認します。",
+        "exampleVi": "Không bỏ mặc hồ sơ mà kiểm tra mỗi ngày."
+      },
+      {
+        "pattern": "～に沿って",
+        "vi": "Theo…",
+        "connection": "N＋に沿って",
+        "nuance": "Thực hiện theo quy trình hoặc hướng dẫn.",
+        "ja": "マニュアルに沿って行い",
+        "translation": "Thực hiện theo hướng dẫn.",
+        "example": "手順書に沿って点検します。",
+        "exampleVi": "Kiểm tra theo quy trình."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "けど",
+        "vi": "Nhưng",
+        "role": "Chuyển từ hiện trạng sang vấn đề."
+      },
+      {
+        "ja": "必要があります",
+        "vi": "Cần phải",
+        "role": "Đánh dấu yêu cầu cải thiện."
+      },
+      {
+        "ja": "正常でした",
+        "vi": "Bình thường",
+        "role": "Xác nhận hạng mục đạt."
+      }
+    ],
+    "biggestTrap": "Chọn một hạng mục kiểm tra được nhắc đến dù nó đã đạt.",
+    "transferableRule": "Trong báo cáo kiểm tra, phân biệt đánh giá đạt với yêu cầu khắc phục; nghe 必要があります và chỉ thị cụ thể."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はドライバーの募集で最もアピールできる点は何だと言っていますか？",
+      "vi": "Theo người đàn ông, điểm hấp dẫn nhất khi tuyển tài xế là gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "シフトを柔軟に変えてもらえること",
+      "vi": "Được điều chỉnh ca làm linh hoạt"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "シフトを柔軟に変えてもらえること",
+        "vi": "Được điều chỉnh ca làm linh hoạt",
+        "analysis": "Anh nhấn mạnh hiếm có công ty thay đổi ngày và giờ làm theo hoàn cảnh nhân viên."
+      },
+      {
+        "index": 2,
+        "ja": "給与が良いこと",
+        "vi": "Lương tốt",
+        "analysis": "Đã ghi trong tin tuyển dụng; lương tốt vẫn không giữ được người nếu công việc quá vất vả."
+      },
+      {
+        "index": 3,
+        "ja": "こまやかな対応マニュアルがあること",
+        "vi": "Có hướng dẫn xử lý chi tiết",
+        "analysis": "Hữu ích với anh lúc mới vào nhưng có người không thích."
+      },
+      {
+        "index": 4,
+        "ja": "環境にはいりょしていること",
+        "vi": "Quan tâm đến môi trường",
+        "analysis": "Anh đánh giá tốt nhưng không biết ứng viên có coi trọng khi ứng tuyển không."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "給与はもちろん載せたんですが、それとは別にうちの会社のアピールポイントです。",
+        "highlight": "それとは別に",
+        "vi": "Lương thì tất nhiên đã đăng, nhưng tôi muốn nói đến điểm hấp dẫn khác của công ty.",
+        "analysis": "Phạm vi câu hỏi loại lương."
+      },
+      {
+        "ja": "やっぱり勤務日や時間を都合に合わせて変更してくれる会社はなかなかないんじゃないでしょうか。",
+        "highlight": "都合に合わせて変更してくれる",
+        "vi": "Quả thật, hiếm có công ty điều chỉnh ngày giờ làm theo hoàn cảnh của nhân viên nhỉ.",
+        "analysis": "Điểm khác biệt được nhấn mạnh."
+      },
+      {
+        "ja": "応募の際に重要視するかはちょっと私には分かりません。",
+        "highlight": "重要視するか",
+        "vi": "Tôi không rõ ứng viên có coi trọng điều đó khi ứng tuyển hay không.",
+        "analysis": "Không khẳng định môi trường là điểm hấp dẫn nhất."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "経験",
+        "meaning": "Trải nghiệm",
+        "ja": "勤務シフトの調整",
+        "vi": "Được điều chỉnh ca.",
+        "key": false
+      },
+      {
+        "label": "候補",
+        "meaning": "Các yếu tố",
+        "ja": "給与／顧客対応マニュアル",
+        "vi": "Lương và hướng dẫn khách hàng.",
+        "key": false
+      },
+      {
+        "label": "強み",
+        "meaning": "Điểm mạnh",
+        "ja": "都合に合わせて変更してくれる",
+        "vi": "Điều chỉnh ca linh hoạt.",
+        "key": true
+      },
+      {
+        "label": "留保",
+        "meaning": "Chưa chắc",
+        "ja": "応募の際に重要視するか",
+        "vi": "Chưa rõ ứng viên coi trọng môi trường.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "募集",
+        "reading": "ぼしゅう",
+        "vi": "Tuyển dụng"
+      },
+      {
+        "ja": "勤務シフト",
+        "reading": "きんむシフト",
+        "vi": "Ca làm việc"
+      },
+      {
+        "ja": "顧客対応",
+        "reading": "こきゃくたいおう",
+        "vi": "Phục vụ, xử lý yêu cầu khách"
+      },
+      {
+        "ja": "入社当初",
+        "reading": "にゅうしゃとうしょ",
+        "vi": "Thời gian đầu vào công ty"
+      },
+      {
+        "ja": "都合",
+        "reading": "つごう",
+        "vi": "Hoàn cảnh, sự thuận tiện"
+      },
+      {
+        "ja": "配慮",
+        "reading": "はいりょ",
+        "vi": "Quan tâm, cân nhắc"
+      },
+      {
+        "ja": "重要視",
+        "reading": "じゅうようし",
+        "vi": "Coi trọng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ても",
+        "vi": "Dù… vẫn…",
+        "connection": "Vて／イAくて／ナA・Nで＋も",
+        "nuance": "Nêu điều kiện không đảm bảo kết quả mong muốn.",
+        "ja": "給与がよくても仕事がつらかったらすぐ辞めちゃう人もいるだろうし。",
+        "translation": "Dù lương tốt, nếu công việc vất vả thì có người sẽ nghỉ ngay.",
+        "example": "待遇がよくても働きやすいとは限りません。",
+        "exampleVi": "Dù đãi ngộ tốt, chưa chắc môi trường dễ làm việc."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "辞めちゃう",
+        "standard": "辞めてしまう",
+        "vi": "Nghỉ việc; dạng rút gọn của てしまう."
+      },
+      {
+        "ja": "ないんじゃないでしょうか",
+        "standard": "ないのではないでしょうか",
+        "vi": "Có lẽ không có / hiếm có, cách nhận định mềm."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "それとは別に",
+        "vi": "Ngoài điều đó",
+        "role": "Loại yếu tố lương."
+      },
+      {
+        "ja": "やっぱり",
+        "vi": "Quả thật",
+        "role": "Nhấn mạnh đánh giá chính."
+      },
+      {
+        "ja": "分かりません",
+        "vi": "Không rõ",
+        "role": "Giới hạn mức chắc chắn về yếu tố môi trường."
+      }
+    ],
+    "biggestTrap": "Nhầm ý kiến của cấp trên hoặc yếu tố tích cực bất kỳ với ưu tiên của tài xế.",
+    "transferableRule": "Với câu hỏi 最も, theo dõi người được hỏi và mức độ khẳng định của từng nhận xét."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 2,
+    "questionId": "n1-2026-07-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2026-07-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "新しい品種のイチゴについてこれまでのイチゴと異なる点は何だと言っていますか？",
+      "vi": "Giống dâu mới khác giống trước đây ở điểm nào?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "実に硬さがあり痛みにくいこと",
+      "vi": "Quả cứng và khó bị hư hỏng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "甘みが強いこと",
+        "vi": "Có vị ngọt đậm",
+        "analysis": "Đặc điểm giống loại trước đây, được nêu bằng 同様."
+      },
+      {
+        "index": 2,
+        "ja": "実に硬さがあり痛みにくいこと",
+        "vi": "Quả cứng và khó bị hư hỏng",
+        "analysis": "Giống mới cứng hơn, khó trầy xước, giữ được lâu và thích hợp vận chuyển xa."
+      },
+      {
+        "index": 3,
+        "ja": "病気や虫に強く育てやすいこと",
+        "vi": "Kháng bệnh và sâu, dễ trồng",
+        "analysis": "Người phụ trách phủ nhận việc khả năng kháng bệnh và sâu tăng lên đáng kể."
+      },
+      {
+        "index": 4,
+        "ja": "収穫量が安定していること",
+        "vi": "Sản lượng thu hoạch ổn định",
+        "analysis": "Cũng như giống cũ, cần xử lý phù hợp mới kỳ vọng sản lượng ổn định."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "従来のものと同様、甘みが強いのが特徴です。",
+        "highlight": "従来のものと同様",
+        "vi": "Giống như loại trước đây, đặc điểm là vị ngọt đậm.",
+        "analysis": "Điểm giống nhau."
+      },
+      {
+        "ja": "これは硬めで傷が付きにくいんです。",
+        "highlight": "硬めで傷が付きにくい",
+        "vi": "Loại này khá cứng và khó bị trầy xước.",
+        "analysis": "Điểm khác biệt trực tiếp."
+      },
+      {
+        "ja": "病気や害虫に対しては特に強くなったわけではないんですが",
+        "highlight": "強くなったわけではない",
+        "vi": "Không phải là đã trở nên đặc biệt có khả năng kháng bệnh và sâu hại.",
+        "analysis": "Loại phương án 3."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "共通",
+        "meaning": "Giống nhau",
+        "ja": "甘みが強い",
+        "vi": "Vị ngọt đậm.",
+        "key": false
+      },
+      {
+        "label": "従来",
+        "meaning": "Giống cũ",
+        "ja": "果実が柔らかく",
+        "vi": "Quả mềm, dễ hư.",
+        "key": false
+      },
+      {
+        "label": "相違",
+        "meaning": "Khác biệt",
+        "ja": "硬めで傷が付きにくい",
+        "vi": "Quả cứng, khó trầy xước.",
+        "key": true
+      },
+      {
+        "label": "共通",
+        "meaning": "Giống nhau",
+        "ja": "適切に処置をすれば安定した収穫量",
+        "vi": "Xử lý đúng thì sản lượng ổn định.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "品種",
+        "reading": "ひんしゅ",
+        "vi": "Giống"
+      },
+      {
+        "ja": "従来",
+        "reading": "じゅうらい",
+        "vi": "Trước đây"
+      },
+      {
+        "ja": "果実",
+        "reading": "かじつ",
+        "vi": "Quả"
+      },
+      {
+        "ja": "収穫",
+        "reading": "しゅうかく",
+        "vi": "Thu hoạch"
+      },
+      {
+        "ja": "長持ち",
+        "reading": "ながもち",
+        "vi": "Giữ được lâu"
+      },
+      {
+        "ja": "栽培",
+        "reading": "さいばい",
+        "vi": "Canh tác"
+      },
+      {
+        "ja": "駆除",
+        "reading": "くじょ",
+        "vi": "Diệt trừ"
+      },
+      {
+        "ja": "処置",
+        "reading": "しょち",
+        "vi": "Xử lý"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にくい",
+        "vi": "Khó làm / khó xảy ra",
+        "connection": "Vます bỏ ます＋にくい",
+        "nuance": "Diễn tả đặc tính khiến hành động hoặc hiện tượng khó xảy ra.",
+        "ja": "傷が付きにくい",
+        "translation": "Khó bị trầy xước.",
+        "example": "この素材は汚れにくいです。",
+        "exampleVi": "Chất liệu này khó bị bẩn."
+      },
+      {
+        "pattern": "～わけではない",
+        "vi": "Không hẳn là…",
+        "connection": "Thể thường＋わけではない",
+        "nuance": "Phủ định cách hiểu hoặc kết luận cụ thể.",
+        "ja": "特に強くなったわけではない",
+        "translation": "Không phải đã trở nên đặc biệt có sức kháng cao.",
+        "example": "価格が高いからといって品質がいいわけではありません。",
+        "exampleVi": "Không phải cứ giá cao thì chất lượng tốt."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "同様",
+        "vi": "Tương tự",
+        "role": "Đánh dấu điểm giống."
+      },
+      {
+        "ja": "ですが、これは",
+        "vi": "Nhưng loại này",
+        "role": "Chuyển sang khác biệt."
+      },
+      {
+        "ja": "わけではない",
+        "vi": "Không phải là",
+        "role": "Phủ định cải thiện khả năng kháng bệnh."
+      }
+    ],
+    "biggestTrap": "Chọn đặc điểm tốt của sản phẩm mà quên câu hỏi yêu cầu điểm khác biệt so với trước.",
+    "transferableRule": "Lập hai nhóm 共通点 và 相違点; chỉ chọn đặc tính thay đổi. "
   }
 ]
