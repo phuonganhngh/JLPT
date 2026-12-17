@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { renderExplanation, answerExplanation, bindExplanationControls } from '../src/choukai-explanation.js'
+import { renderExplanation, answerExplanation, bindExplanationControls, correctOnlyExplanation } from '../src/choukai-explanation.js'
 const entries=JSON.parse(readFileSync(new URL('../src/choukai-explanations.json',import.meta.url),'utf8'))
 test('all reviewed explanation entries render answer, evidence and practice',()=>{
   assert.ok(entries.length>=33)
@@ -23,4 +23,14 @@ test('controls register delegated handlers with abort signal',()=>{
   const signal=new AbortController().signal
   bindExplanationControls({addEventListener:(type,fn,opts)=>{assert.equal(typeof fn,'function');assert.equal(opts.signal,signal);events.push(type)}},signal)
   assert.deepEqual(events,['click','input','keydown'])
+})
+
+test('M4 correct-only review reuses evidence and tips without grading or distractors',()=>{
+  for(const x of entries.filter(x=>x.mondai===4 && ['verified','reviewed'].includes(x.status))){
+    const q={question_id:x.questionId,answer_verification_status:'verified',correct_answer:x.correctAnswer.index,options:x.optionAnalysis.map(o=>({id:o.index}))}
+    const html=correctOnlyExplanation(entries,q)
+    for(const marker of ['ce-m4-logic','ce-m4-response','聴解テクニック','最大の罠','応用ポイント'])assert.ok(html.includes(marker),x.questionId+' '+marker)
+    for(const marker of ['選択肢の罠','ce-practice','ce-answer-card','重要文法','重要語彙'])assert.ok(!html.includes(marker),x.questionId+' '+marker)
+  }
+  assert.ok(correctOnlyExplanation(entries,{}).includes('準備中'))
 })
