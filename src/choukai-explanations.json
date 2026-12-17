@@ -11747,5 +11747,964 @@
         "key": true
       }
     ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 3,
+    "questionId": "n1-2025-07-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m03-q1-7-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ガイドは何かについて話していますか。",
+      "vi": "Hướng dẫn viên đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "野鳥の観察の楽しみ方",
+      "vi": "Cách tận hưởng việc quan sát chim hoang dã"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "野鳥の観察の楽しみ方",
+        "vi": "Cách tận hưởng việc quan sát chim hoang dã",
+        "analysis": "Đúng: thời điểm dễ quan sát, lắng nghe tiếng chim, nhìn bằng mắt thường và nhận biết loài đều phục vụ trải nghiệm quan sát."
+      },
+      {
+        "index": 2,
+        "ja": "自然保険で育つ植物",
+        "vi": "Thực vật mọc trong công viên thiên nhiên",
+        "analysis": "Thực vật chỉ được nhắc ở lời mở đầu; không có phần giới thiệu các loài cây."
+      },
+      {
+        "index": 3,
+        "ja": "自然公園を歩く時の注意点",
+        "vi": "Những lưu ý khi đi bộ trong công viên thiên nhiên",
+        "analysis": "Đường đi bộ là bối cảnh quan sát, không có cảnh báo hay quy tắc an toàn."
+      },
+      {
+        "index": 4,
+        "ja": "野鳥の保護の必要性",
+        "vi": "Sự cần thiết của việc bảo vệ chim hoang dã",
+        "analysis": "Chim thuộc diện bảo vệ chỉ là ví dụ về loài có thể gặp; không kêu gọi bảo tồn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "特に冬の今の時期は木々の葉が落ちているので、野鳥を探しやすいです。",
+        "highlight": "野鳥を探しやすい",
+        "vi": "Đặc biệt vào mùa đông hiện nay, lá cây đã rụng nên dễ tìm chim hoang dã.",
+        "analysis": "Chuyển từ giới thiệu công viên sang chủ đề quan sát chim."
+      },
+      {
+        "ja": "散策しながら、野生の小鳥たちのさえずりに耳を傾けてみましょう。",
+        "highlight": "さえずりに耳を傾けてみましょう",
+        "vi": "Hãy vừa đi dạo vừa lắng nghe tiếng hót của những chú chim nhỏ hoang dã.",
+        "analysis": "Lời mời trải nghiệm bằng thính giác."
+      },
+      {
+        "ja": "双眼鏡がなくても肉眼で可愛い姿を見つけられます。",
+        "highlight": "肉眼で可愛い姿を見つけられます",
+        "vi": "Dù không có ống nhòm vẫn có thể nhìn thấy dáng vẻ đáng yêu của chúng bằng mắt thường.",
+        "analysis": "Cách quan sát dễ tiếp cận."
+      },
+      {
+        "ja": "種類を見分けるには羽や嘴がそれぞれ特徴的なので、様子を眺めてみてください。",
+        "highlight": "種類を見分けるには",
+        "vi": "Để phân biệt các loài, hãy quan sát vì lông cánh và mỏ mỗi loài có đặc điểm riêng.",
+        "analysis": "Hướng dẫn nhận biết loài."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Dẫn nhập",
+        "ja": "珍しい動物や植物",
+        "vi": "Công viên có động thực vật hiếm.",
+        "key": false
+      },
+      {
+        "label": "時期",
+        "meaning": "Thời điểm",
+        "ja": "野鳥を探しやすい",
+        "vi": "Mùa đông dễ tìm chim.",
+        "key": true
+      },
+      {
+        "label": "観察",
+        "meaning": "Quan sát",
+        "ja": "さえずりに耳を傾けてみましょう",
+        "vi": "Nghe tiếng hót và quan sát bằng mắt.",
+        "key": true
+      },
+      {
+        "label": "楽しみ",
+        "meaning": "Trải nghiệm",
+        "ja": "貴重な野鳥にも巡り会えるかもしれません",
+        "vi": "Có thể gặp chim quý.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "野鳥",
+        "reading": "やちょう",
+        "vi": "Chim hoang dã"
+      },
+      {
+        "ja": "散策",
+        "reading": "さんさく",
+        "vi": "Đi dạo"
+      },
+      {
+        "ja": "さえずり",
+        "reading": "さえずり",
+        "vi": "Tiếng chim hót"
+      },
+      {
+        "ja": "耳を傾ける",
+        "reading": "みみをかたむける",
+        "vi": "Chú tâm lắng nghe"
+      },
+      {
+        "ja": "双眼鏡",
+        "reading": "そうがんきょう",
+        "vi": "Ống nhòm"
+      },
+      {
+        "ja": "肉眼",
+        "reading": "にくがん",
+        "vi": "Mắt thường"
+      },
+      {
+        "ja": "嘴",
+        "reading": "くちばし",
+        "vi": "Mỏ chim"
+      },
+      {
+        "ja": "巡り会う",
+        "reading": "めぐりあう",
+        "vi": "Tình cờ gặp được"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ながら",
+        "vi": "Vừa… vừa…",
+        "connection": "Vます bỏ ます＋ながら",
+        "nuance": "Hai hành động đồng thời của cùng chủ thể.",
+        "ja": "散策しながら",
+        "translation": "Vừa đi dạo.",
+        "example": "音楽を聞きながら勉強します。",
+        "exampleVi": "Tôi vừa nghe nhạc vừa học."
+      },
+      {
+        "pattern": "～なくても",
+        "vi": "Dù không có/làm… vẫn…",
+        "connection": "Vない bỏ い＋くても",
+        "nuance": "Điều kiện thiếu vẫn không cản trở kết quả.",
+        "ja": "双眼鏡がなくても肉眼で可愛い姿を見つけられます。",
+        "translation": "Dù không có ống nhòm vẫn có thể nhìn thấy chúng bằng mắt thường.",
+        "example": "車がなくても観光できます。",
+        "exampleVi": "Dù không có xe vẫn có thể tham quan."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "特に",
+        "vi": "Đặc biệt",
+        "role": "Thu hẹp chủ đề từ thiên nhiên nói chung sang chim."
+      },
+      {
+        "ja": "～てみましょう",
+        "vi": "Hãy thử…",
+        "role": "Nhận ra mục đích hướng dẫn trải nghiệm."
+      },
+      {
+        "ja": "運が良ければ",
+        "vi": "Nếu may mắn",
+        "role": "Chi tiết bổ sung, không phải luận điểm bảo tồn."
+      }
+    ],
+    "biggestTrap": "Nghe 保護の対象 ở cuối rồi chọn bảo vệ chim, dù toàn bài hướng dẫn cách quan sát.",
+    "transferableRule": "Tìm hoạt động chung mà các lời khuyên cùng phục vụ; không chọn một danh từ nổi bật ở cuối bài."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 3,
+    "questionId": "n1-2025-07-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m03-q2-8-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "講師は主に空飛ぶ車の何について話していますか。",
+      "vi": "Giảng viên chủ yếu nói về khía cạnh nào của ô tô bay?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "地方での活用への期待",
+      "vi": "Kỳ vọng ứng dụng tại địa phương"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "デザインの特徴",
+        "vi": "Đặc điểm thiết kế",
+        "analysis": "Chỉ nhắc cạnh tranh thiết kế, không mô tả đặc điểm."
+      },
+      {
+        "index": 2,
+        "ja": "技術改善の難しさ",
+        "vi": "Khó khăn cải tiến kỹ thuật",
+        "analysis": "Không trình bày trở ngại kỹ thuật hay giải pháp cải tiến."
+      },
+      {
+        "index": 3,
+        "ja": "重大な事故の危険性",
+        "vi": "Nguy cơ tai nạn nghiêm trọng",
+        "analysis": "Là lo ngại ở đô thị trước しかし, không phải trọng tâm kết luận."
+      },
+      {
+        "index": 4,
+        "ja": "地方での活用への期待",
+        "vi": "Kỳ vọng ứng dụng tại địa phương",
+        "analysis": "Đúng: thiếu phương tiện, nhu cầu cao và triển vọng kết nối nhà dân với cơ sở y tế, thương mại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ただ、都市部では墜落したら大きな被害につながると心配する人々もいます。",
+        "highlight": "都市部では",
+        "vi": "Tuy nhiên, ở đô thị cũng có người lo nếu rơi sẽ gây thiệt hại lớn.",
+        "analysis": "Quan điểm lo ngại của một nhóm người, không phải kết luận của giảng viên."
+      },
+      {
+        "ja": "しかし、一部の地方では鉄道もなくなり、交通手段の確保が問題になっていて、空飛ぶ車を求める声が多いんです。",
+        "highlight": "空飛ぶ車を求める声が多い",
+        "vi": "Tuy nhiên, ở một số địa phương đường sắt đã mất, việc bảo đảm phương tiện đi lại trở thành vấn đề và nhiều người mong có ô tô bay.",
+        "analysis": "Chuyển sang nhu cầu địa phương."
+      },
+      {
+        "ja": "空飛ぶ車の普及で点在する民家と医療機関や商業施設を結ぶことができれば、ずっと便利になるでしょう。",
+        "highlight": "ずっと便利になるでしょう",
+        "vi": "Nếu ô tô bay phổ biến và kết nối được các nhà dân nằm rải rác với cơ sở y tế, thương mại thì sẽ tiện lợi hơn nhiều.",
+        "analysis": "Kỳ vọng của người nói, không khẳng định đã triển khai."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Dẫn nhập",
+        "ja": "開発が進んでいます",
+        "vi": "Phát triển đang tiến triển.",
+        "key": false
+      },
+      {
+        "label": "懸念",
+        "meaning": "Lo ngại",
+        "ja": "都市部では墜落したら",
+        "vi": "Rủi ro ở đô thị.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "Chuyển ý",
+        "ja": "しかし、一部の地方では",
+        "vi": "Thiếu phương tiện ở địa phương.",
+        "key": true
+      },
+      {
+        "label": "期待",
+        "meaning": "Kỳ vọng",
+        "ja": "ずっと便利になるでしょう",
+        "vi": "Kết nối dịch vụ sẽ thuận tiện hơn.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "交通手段",
+        "reading": "こうつうしゅだん",
+        "vi": "Phương tiện đi lại"
+      },
+      {
+        "ja": "墜落",
+        "reading": "ついらく",
+        "vi": "Rơi, rơi từ trên cao"
+      },
+      {
+        "ja": "確保",
+        "reading": "かくほ",
+        "vi": "Bảo đảm"
+      },
+      {
+        "ja": "普及",
+        "reading": "ふきゅう",
+        "vi": "Phổ biến"
+      },
+      {
+        "ja": "点在",
+        "reading": "てんざい",
+        "vi": "Nằm rải rác"
+      },
+      {
+        "ja": "医療機関",
+        "reading": "いりょうきかん",
+        "vi": "Cơ sở y tế"
+      },
+      {
+        "ja": "商業施設",
+        "reading": "しょうぎょうしせつ",
+        "vi": "Cơ sở thương mại"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～につながる",
+        "vi": "Dẫn đến…",
+        "connection": "N＋につながる",
+        "nuance": "Nêu hệ quả, ở đây là thiệt hại.",
+        "ja": "大きな被害につながる",
+        "translation": "Dẫn đến thiệt hại lớn.",
+        "example": "接客の改善はリピーターの増加につながります。",
+        "exampleVi": "Cải thiện phục vụ dẫn đến tăng khách quay lại."
+      },
+      {
+        "pattern": "～ことができれば",
+        "vi": "Nếu có thể…",
+        "connection": "V辞書形＋ことができれば",
+        "nuance": "Điều kiện để đạt kết quả kỳ vọng.",
+        "ja": "結ぶことができれば、ずっと便利になるでしょう。",
+        "translation": "Nếu có thể kết nối thì sẽ tiện lợi hơn nhiều.",
+        "example": "直接予約を増やすことができれば、手数料を削減できます。",
+        "exampleVi": "Nếu tăng được đặt phòng trực tiếp thì có thể giảm phí hoa hồng."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "多いんです",
+        "standard": "多いのです",
+        "vi": "Cách nói giải thích, nhấn mạnh thực trạng có nhiều nhu cầu."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "ただ",
+        "vi": "Tuy nhiên",
+        "role": "Đưa ra lo ngại bổ sung."
+      },
+      {
+        "ja": "しかし",
+        "vi": "Tuy nhiên",
+        "role": "Đổi trọng tâm sang địa phương."
+      },
+      {
+        "ja": "～でしょう",
+        "vi": "Có lẽ/sẽ…",
+        "role": "Thể hiện dự báo, kỳ vọng chứ không phải kết quả đã xảy ra."
+      }
+    ],
+    "biggestTrap": "Chọn nguy cơ tai nạn vì nghe từ 墜落 và 被害 mà bỏ qua chuyển ý しかし.",
+    "transferableRule": "Theo dõi đối tượng và quan điểm sau từ chuyển ý; đối chiếu với kết luận để xác định thông điệp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 3,
+    "questionId": "n1-2025-07-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m03-q3-8-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "料理研究家は何について話していますか。",
+      "vi": "Nhà nghiên cứu ẩm thực đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "地方によって異なる醤油の味",
+      "vi": "Hương vị nước tương khác nhau theo vùng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "醤油の作り方",
+        "vi": "Cách làm nước tương",
+        "analysis": "Nguyên liệu và cách làm là nền tảng giải thích sự khác biệt, không có quy trình chế biến."
+      },
+      {
+        "index": 2,
+        "ja": "醤油の製造に適した地方",
+        "vi": "Địa phương thích hợp sản xuất nước tương",
+        "analysis": "Không xếp hạng nơi nào phù hợp sản xuất."
+      },
+      {
+        "index": 3,
+        "ja": "地方によって異なる醤油の味",
+        "vi": "Hương vị nước tương khác nhau theo vùng",
+        "analysis": "Đúng: so sánh vị ngọt và mặn theo vùng, giải thích bằng phong thổ và sở thích."
+      },
+      {
+        "index": 4,
+        "ja": "醤油の上手な選び方",
+        "vi": "Cách chọn nước tương khéo léo",
+        "analysis": "Khuyên thử nhiều loại nhưng không đưa tiêu chí chọn loại tốt nhất."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "原料の配合、割合、作り方や熟成期間は作られる地方によって異なります。",
+        "highlight": "地方によって異なります",
+        "vi": "Cách phối nguyên liệu, tỷ lệ, phương pháp làm và thời gian ủ khác nhau tùy vùng sản xuất.",
+        "analysis": "Đặt trục khác biệt theo vùng."
+      },
+      {
+        "ja": "例えば、日本の南の地方では甘味料が入っている甘めのものが作られ、西の方では塩分が濃いしょっぱいものが作られています。",
+        "highlight": "甘めのもの",
+        "vi": "Ví dụ, miền nam Nhật làm loại hơi ngọt có chất tạo ngọt, còn phía tây làm loại mặn có hàm lượng muối cao.",
+        "analysis": "Hai ví dụ về khác biệt hương vị theo lời người nói."
+      },
+      {
+        "ja": "それぞれの地方の風土や嗜好などに深く根ざし、様々な味が生まれます。",
+        "highlight": "様々な味が生まれます",
+        "vi": "Bắt rễ sâu trong phong thổ và sở thích từng vùng, nhiều hương vị khác nhau được tạo ra.",
+        "analysis": "Khái quát nguyên nhân và kết quả."
+      },
+      {
+        "ja": "どこの醤油を用いるかで、料理の味も様々に変わります。",
+        "highlight": "料理の味も様々に変わります",
+        "vi": "Tùy dùng nước tương ở đâu mà vị món ăn cũng thay đổi đa dạng.",
+        "analysis": "Thông điệp ứng dụng sự đa dạng hương vị."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Dẫn nhập",
+        "ja": "醤油の主な原料",
+        "vi": "Nguyên liệu cơ bản.",
+        "key": false
+      },
+      {
+        "label": "比較",
+        "meaning": "So sánh",
+        "ja": "地方によって異なります",
+        "vi": "Khác biệt theo vùng.",
+        "key": true
+      },
+      {
+        "label": "具体例",
+        "meaning": "Ví dụ",
+        "ja": "甘めのもの",
+        "vi": "Vị ngọt và mặn.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "様々な味が生まれます",
+        "vi": "Phong thổ và sở thích tạo ra nhiều vị.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "配合",
+        "reading": "はいごう",
+        "vi": "Phối trộn"
+      },
+      {
+        "ja": "熟成",
+        "reading": "じゅくせい",
+        "vi": "Ủ chín"
+      },
+      {
+        "ja": "甘味料",
+        "reading": "かんみりょう",
+        "vi": "Chất tạo ngọt"
+      },
+      {
+        "ja": "風土",
+        "reading": "ふうど",
+        "vi": "Phong thổ"
+      },
+      {
+        "ja": "嗜好",
+        "reading": "しこう",
+        "vi": "Sở thích, thị hiếu"
+      },
+      {
+        "ja": "根ざす",
+        "reading": "ねざす",
+        "vi": "Bắt rễ, có nền tảng từ"
+      },
+      {
+        "ja": "用いる",
+        "reading": "もちいる",
+        "vi": "Sử dụng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～によって異なる",
+        "vi": "Khác nhau tùy…",
+        "connection": "N＋によって＋異なる",
+        "nuance": "Chỉ tiêu chí làm phát sinh sự khác biệt.",
+        "ja": "作られる地方によって異なります。",
+        "translation": "Khác nhau tùy vùng sản xuất.",
+        "example": "国によって旅行者のニーズは異なります。",
+        "exampleVi": "Nhu cầu du khách khác nhau tùy quốc gia."
+      },
+      {
+        "pattern": "～め",
+        "vi": "Hơi…, thiên về…",
+        "connection": "Tính từ い bỏ い＋め",
+        "nuance": "Mức độ tương đối, không nhất thiết rất mạnh.",
+        "ja": "甘めのもの",
+        "translation": "Loại hơi ngọt.",
+        "example": "少なめのご飯をお願いします。",
+        "exampleVi": "Cho tôi phần cơm hơi ít."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "しょっぱい",
+        "standard": "塩辛い",
+        "vi": "Mặn; cách nói thông dụng."
+      },
+      {
+        "ja": "いろんな",
+        "standard": "いろいろな",
+        "vi": "Nhiều loại khác nhau; dạng thông dụng trong hội thoại."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "例えば",
+        "vi": "Ví dụ",
+        "role": "Chi tiết minh họa cho trục so sánh."
+      },
+      {
+        "ja": "それぞれ",
+        "vi": "Từng",
+        "role": "Liên kết đặc điểm riêng của từng vùng."
+      },
+      {
+        "ja": "どこの～かで",
+        "vi": "Tùy ở đâu",
+        "role": "Khẳng định tác động của nguồn gốc đến hương vị."
+      }
+    ],
+    "biggestTrap": "Nghe nguyên liệu đầu bài rồi chọn cách làm, hoặc nghe 試してみてください cuối bài rồi chọn cách chọn.",
+    "transferableRule": "Đáp án ý chính phải bao quát cả ví dụ và kết luận; không biến lời khuyên cuối thành chủ đề mới."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 3,
+    "questionId": "n1-2025-07-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m03-q4-8-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "家具を作る職人は何について話していますか。",
+      "vi": "Người thợ làm nội thất đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "家具職人としてのこだわり",
+      "vi": "Sự tận tâm và tiêu chí riêng của người thợ nội thất"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "家具職人としてのこだわり",
+        "vi": "Sự tận tâm và tiêu chí riêng của người thợ nội thất",
+        "analysis": "Đúng: nghiên cứu đặc tính gỗ, dự liệu thay đổi và chọn vật liệu theo vẻ đẹp tương lai."
+      },
+      {
+        "index": 2,
+        "ja": "家具に使用される木の種類",
+        "vi": "Các loại gỗ dùng làm nội thất",
+        "analysis": "Không liệt kê hay phân loại gỗ."
+      },
+      {
+        "index": 3,
+        "ja": "木の家具の手入れの仕方",
+        "vi": "Cách chăm sóc đồ nội thất gỗ",
+        "analysis": "Không hướng dẫn vệ sinh hay bảo dưỡng."
+      },
+      {
+        "index": 4,
+        "ja": "家具職人の大変さ",
+        "vi": "Sự vất vả của nghề làm nội thất",
+        "analysis": "Việc học hỏi là biểu hiện tiêu chí nghề nghiệp, không than phiền khó khăn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "木材は時間が経つにつれて変化するので、木の家具は年月が経つと色や質感にいい味が出てくるんです。",
+        "highlight": "色や質感にいい味が出てくる",
+        "vi": "Gỗ thay đổi theo thời gian nên màu sắc và chất cảm của nội thất gỗ càng có nét đẹp riêng qua năm tháng.",
+        "analysis": "Quan điểm tích cực về sự thay đổi của gỗ."
+      },
+      {
+        "ja": "私は木材それぞれの特徴を常々勉強し、木材の変化を見越して、最適なものを選ぶことが大切だと思っています。",
+        "highlight": "木材の変化を見越して",
+        "vi": "Tôi thường xuyên tìm hiểu đặc tính từng loại gỗ và cho rằng dự liệu sự thay đổi của gỗ để chọn loại phù hợp nhất là điều quan trọng.",
+        "analysis": "Tiêu chí nghề nghiệp được nói trực tiếp."
+      },
+      {
+        "ja": "数十年後の色に深みが増し、木目が様々な美しい模様に変化する姿をイメージし、一つ一つ作っています。",
+        "highlight": "一つ一つ作っています",
+        "vi": "Tôi hình dung màu sắc đậm sâu hơn và vân gỗ biến thành những hoa văn đẹp sau vài chục năm, rồi làm từng món một.",
+        "analysis": "Cách hiện thực hóa triết lý nghề nghiệp."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "家具を手作りで作っています",
+        "vi": "Làm nội thất thủ công.",
+        "key": false
+      },
+      {
+        "label": "価値",
+        "meaning": "Giá trị",
+        "ja": "いい味が出てくる",
+        "vi": "Gỗ đẹp lên theo năm tháng.",
+        "key": false
+      },
+      {
+        "label": "信念",
+        "meaning": "Quan điểm",
+        "ja": "最適なものを選ぶことが大切",
+        "vi": "Chọn gỗ dựa trên thay đổi tương lai.",
+        "key": true
+      },
+      {
+        "label": "実践",
+        "meaning": "Thực hành",
+        "ja": "一つ一つ作っています",
+        "vi": "Hình dung vẻ đẹp lâu dài khi làm từng món.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "木材",
+        "reading": "もくざい",
+        "vi": "Gỗ làm vật liệu"
+      },
+      {
+        "ja": "質感",
+        "reading": "しつかん",
+        "vi": "Chất cảm"
+      },
+      {
+        "ja": "常々",
+        "reading": "つねづね",
+        "vi": "Thường xuyên"
+      },
+      {
+        "ja": "見越す",
+        "reading": "みこす",
+        "vi": "Dự liệu trước"
+      },
+      {
+        "ja": "木目",
+        "reading": "もくめ",
+        "vi": "Vân gỗ"
+      },
+      {
+        "ja": "深み",
+        "reading": "ふかみ",
+        "vi": "Chiều sâu, độ đậm"
+      },
+      {
+        "ja": "こだわり",
+        "reading": "こだわり",
+        "vi": "Tiêu chí riêng, sự chú trọng kỹ lưỡng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～につれて",
+        "vi": "Càng theo… thì… / Khi… dần…",
+        "connection": "V辞書形／N＋につれて",
+        "nuance": "Hai sự thay đổi diễn tiến tương ứng theo thời gian.",
+        "ja": "木材は時間が経つにつれて変化する",
+        "translation": "Gỗ thay đổi theo thời gian.",
+        "example": "経験を積むにつれて自信がついてきました。",
+        "exampleVi": "Khi tích lũy kinh nghiệm, tôi dần tự tin hơn."
+      },
+      {
+        "pattern": "～を見越して",
+        "vi": "Dự liệu trước…",
+        "connection": "N＋を見越して",
+        "nuance": "Tính đến diễn biến tương lai khi quyết định hiện tại.",
+        "ja": "木材の変化を見越して、最適なものを選ぶ",
+        "translation": "Dự liệu sự thay đổi của gỗ để chọn loại phù hợp nhất.",
+        "example": "繁忙期の需要を見越して人員を確保します。",
+        "exampleVi": "Dự liệu nhu cầu mùa cao điểm để bảo đảm nhân sự."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "出てくるんです",
+        "standard": "出てくるのです",
+        "vi": "Cách nói giải thích, nhấn mạnh đặc tính xuất hiện theo thời gian."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "私は",
+        "vi": "Tôi",
+        "role": "Báo hiệu quan điểm cá nhân của người thợ."
+      },
+      {
+        "ja": "大切だと思っています",
+        "vi": "Tôi cho rằng quan trọng",
+        "role": "Dấu hiệu trực tiếp của tiêu chí nghề nghiệp."
+      },
+      {
+        "ja": "数十年後",
+        "vi": "Sau vài chục năm",
+        "role": "Cho thấy tầm nhìn dài hạn, không phải hướng dẫn bảo dưỡng."
+      }
+    ],
+    "biggestTrap": "Nghe 木材の特徴 rồi chọn loại gỗ, bỏ qua lời khẳng định điều người thợ coi trọng.",
+    "transferableRule": "Khi người nói mô tả công việc bằng 大切だと思う và cách thực hiện, tìm đáp án về quan điểm hoặc nguyên tắc nghề nghiệp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 3,
+    "questionId": "n1-2025-07-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m03-q5-9-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は何について話していますか。",
+      "vi": "Chuyên gia đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "公衆電話が完全に無くならない理由",
+      "vi": "Lý do điện thoại công cộng không biến mất hoàn toàn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "今後の公衆電話に必要な機能",
+        "vi": "Chức năng cần có của điện thoại công cộng trong tương lai",
+        "analysis": "Các chức năng được nêu là ưu điểm hiện có theo bài, không phải đề xuất phát triển."
+      },
+      {
+        "index": 2,
+        "ja": "災害時の公衆電話をかけ方",
+        "vi": "Cách gọi điện thoại công cộng khi thiên tai",
+        "analysis": "Không có hướng dẫn thao tác gọi."
+      },
+      {
+        "index": 3,
+        "ja": "公衆電話を利用する時の注意点",
+        "vi": "Lưu ý khi sử dụng điện thoại công cộng",
+        "analysis": "Không nêu quy tắc hay cảnh báo sử dụng."
+      },
+      {
+        "index": 4,
+        "ja": "公衆電話が完全に無くならない理由",
+        "vi": "Lý do điện thoại công cộng không biến mất hoàn toàn",
+        "analysis": "Đúng: bài giải đáp câu hỏi mở đầu bằng quy định duy trì và vai trò liên lạc khi thiên tai."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "公衆電話の数は携帯電話の普及に伴い、減少する一方です。",
+        "highlight": "減少する一方です",
+        "vi": "Số điện thoại công cộng liên tục giảm cùng với sự phổ biến của điện thoại di động.",
+        "analysis": "Đặt bối cảnh và vấn đề."
+      },
+      {
+        "ja": "このまますっかり消えてしまうのでしょうか？",
+        "highlight": "すっかり消えてしまう",
+        "vi": "Liệu cứ thế chúng sẽ biến mất hoàn toàn chăng?",
+        "analysis": "Câu hỏi dẫn dắt toàn bài."
+      },
+      {
+        "ja": "実は公衆電話は一定区域に一つは設置するよう、国の規則で決められています。",
+        "highlight": "国の規則で決められています",
+        "vi": "Thực ra theo lời chuyên gia, quy định quốc gia yêu cầu bố trí ít nhất một điện thoại công cộng trong một khu vực nhất định.",
+        "analysis": "Lý do trực tiếp về duy trì số lượng."
+      },
+      {
+        "ja": "というのも公衆電話は災害時の最も有効な通信手段だからです。",
+        "highlight": "災害時の最も有効な通信手段",
+        "vi": "Bởi vì điện thoại công cộng là phương tiện liên lạc rất hữu hiệu khi thiên tai, theo người nói.",
+        "analysis": "Giải thích mục đích của việc duy trì."
+      },
+      {
+        "ja": "このようなことから一定数設置されています。",
+        "highlight": "一定数設置されています",
+        "vi": "Vì những lý do như vậy, một số lượng nhất định vẫn được bố trí.",
+        "analysis": "Kết luận trả lời câu hỏi mở đầu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "現状",
+        "meaning": "Hiện trạng",
+        "ja": "減少する一方です",
+        "vi": "Số lượng liên tục giảm.",
+        "key": false
+      },
+      {
+        "label": "疑問",
+        "meaning": "Câu hỏi",
+        "ja": "すっかり消えてしまうのでしょうか",
+        "vi": "Có biến mất hoàn toàn không?",
+        "key": true
+      },
+      {
+        "label": "理由",
+        "meaning": "Lý do",
+        "ja": "国の規則で決められています",
+        "vi": "Có quy định duy trì.",
+        "key": true
+      },
+      {
+        "label": "根拠",
+        "meaning": "Cơ sở",
+        "ja": "災害時の最も有効な通信手段",
+        "vi": "Vai trò khi thiên tai.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "一定数設置されています",
+        "vi": "Vẫn duy trì số lượng nhất định.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "公衆電話",
+        "reading": "こうしゅうでんわ",
+        "vi": "Điện thoại công cộng"
+      },
+      {
+        "ja": "普及",
+        "reading": "ふきゅう",
+        "vi": "Sự phổ biến"
+      },
+      {
+        "ja": "一定区域",
+        "reading": "いっていくいき",
+        "vi": "Khu vực nhất định"
+      },
+      {
+        "ja": "設置",
+        "reading": "せっち",
+        "vi": "Lắp đặt, bố trí"
+      },
+      {
+        "ja": "停電",
+        "reading": "ていでん",
+        "vi": "Mất điện"
+      },
+      {
+        "ja": "電話回線",
+        "reading": "でんわかいせん",
+        "vi": "Đường dây điện thoại"
+      },
+      {
+        "ja": "通信制限",
+        "reading": "つうしんせいげん",
+        "vi": "Hạn chế liên lạc"
+      },
+      {
+        "ja": "混み合う",
+        "reading": "こみあう",
+        "vi": "Đông, quá tải"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に伴い",
+        "vi": "Cùng với… / Kéo theo…",
+        "connection": "N／V辞書形＋に伴い",
+        "nuance": "Một biến đổi đi kèm biến đổi khác.",
+        "ja": "携帯電話の普及に伴い",
+        "translation": "Cùng với sự phổ biến của điện thoại di động.",
+        "example": "海外客の増加に伴い、多言語対応を強化します。",
+        "exampleVi": "Cùng với lượng khách quốc tế tăng, chúng tôi tăng cường hỗ trợ đa ngôn ngữ."
+      },
+      {
+        "pattern": "～一方だ",
+        "vi": "Ngày càng… / Cứ tiếp tục…",
+        "connection": "V辞書形＋一方だ",
+        "nuance": "Diễn biến liên tục theo một hướng, không phải 一方で đối chiếu.",
+        "ja": "減少する一方です。",
+        "translation": "Cứ tiếp tục giảm.",
+        "example": "人件費は増加する一方です。",
+        "exampleVi": "Chi phí nhân sự cứ tiếp tục tăng."
+      },
+      {
+        "pattern": "～であっても",
+        "vi": "Ngay cả khi là… / Dù…",
+        "connection": "N／Na＋であっても",
+        "nuance": "Nhượng bộ trang trọng, kết quả vẫn giữ nguyên.",
+        "ja": "停電時であっても使用が可能",
+        "translation": "Ngay cả khi mất điện vẫn có thể sử dụng.",
+        "example": "繁忙期であっても品質を維持します。",
+        "exampleVi": "Ngay cả mùa cao điểm vẫn duy trì chất lượng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "実は",
+        "vi": "Thực ra",
+        "role": "Đưa ra câu trả lời trái với suy đoán mở đầu."
+      },
+      {
+        "ja": "というのも～からです",
+        "vi": "Bởi vì…",
+        "role": "Giải thích lý do của mệnh đề trước."
+      },
+      {
+        "ja": "このようなことから",
+        "vi": "Từ những lý do như vậy",
+        "role": "Tổng kết nguyên nhân và kết quả."
+      }
+    ],
+    "biggestTrap": "Nghe 災害時 và 停電時 rồi chọn cách gọi khi thiên tai, dù đó chỉ là lý do duy trì.",
+    "transferableRule": "Nếu bài mở đầu bằng câu hỏi rồi giải thích bằng 実は・というのも・このようなことから, chọn đáp án trả lời câu hỏi đó."
   }
 ]
