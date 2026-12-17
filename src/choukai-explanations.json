@@ -5877,5 +5877,1017 @@
     ],
     "biggestTrap": "Chọn tăng lượt hoặc kéo dài vì nghe thấy đề xuất, không phân biệt phương án bị bác với quyết định cuối.",
     "transferableRule": "So sánh kế hoạch ban đầu với quyết định được chấp thuận; chỉ ghi thay đổi thực tế."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "店長はこの店で一番重視していることは何だと言っていますか。",
+      "vi": "Quản lý nói cửa hàng coi trọng điều gì nhất?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "季節感のあるケーキを作ること",
+      "vi": "Làm bánh mang đặc trưng mùa"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "季節感のあるケーキを作ること",
+        "vi": "Làm bánh mang đặc trưng mùa",
+        "analysis": "Đúng: thay toàn bộ sản phẩm theo mùa, chú trọng nguyên liệu, hình dáng và màu sắc riêng của mùa."
+      },
+      {
+        "index": 2,
+        "ja": "地元で取れる果物を使うこと",
+        "vi": "Dùng trái cây thu hoạch tại địa phương",
+        "analysis": "Trái cây được nhập trực tiếp từ nông trại khắp cả nước, không giới hạn địa phương."
+      },
+      {
+        "index": 3,
+        "ja": "大人がおいしいと思うケーキを作ること",
+        "vi": "Làm bánh mà người lớn thấy ngon",
+        "analysis": "Giảm độ ngọt để cả người lớn thưởng thức là một đặc điểm, không phải ưu tiên cao nhất."
+      },
+      {
+        "index": 4,
+        "ja": "安くて大きいケーキを作ること",
+        "vi": "Làm bánh rẻ và lớn",
+        "analysis": "Giá vừa phải nhưng bánh cố ý làm nhỏ, trái với 大きい."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "その季節ならではの素材や形、彩りを味わっていただきたい。",
+        "highlight": "その季節ならでは",
+        "vi": "Muốn khách thưởng thức nguyên liệu, hình dáng và màu sắc đặc trưng của mùa đó.",
+        "analysis": "Nêu triết lý sản phẩm."
+      },
+      {
+        "ja": "それが何にも増して私どもがこだわっている点です。",
+        "highlight": "何にも増して",
+        "vi": "Đó là điều chúng tôi chú trọng hơn bất cứ điều gì khác.",
+        "analysis": "Tín hiệu so sánh mức ưu tiên cao nhất."
+      },
+      {
+        "ja": "果物は地元に限らず、全国の農園から直接仕入れています。",
+        "highlight": "地元に限らず",
+        "vi": "Trái cây được nhập trực tiếp từ các nông trại toàn quốc, không chỉ địa phương.",
+        "analysis": "Loại đáp án 2."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "特徴",
+        "meaning": "Đặc điểm",
+        "ja": "季節ごとに商品を入れ替えている",
+        "vi": "Đổi sản phẩm theo mùa.",
+        "key": false
+      },
+      {
+        "label": "重視",
+        "meaning": "Ưu tiên",
+        "ja": "何にも増して私どもがこだわっている点",
+        "vi": "Đặc trưng mùa là ưu tiên số một.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Bổ sung",
+        "ja": "甘さを控えめにして",
+        "vi": "Ít ngọt, bánh nhỏ, giá vừa phải.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "季節感",
+        "reading": "きせつかん",
+        "vi": "Cảm giác đặc trưng theo mùa"
+      },
+      {
+        "ja": "彩り",
+        "reading": "いろどり",
+        "vi": "Màu sắc"
+      },
+      {
+        "ja": "こだわる",
+        "reading": "こだわる",
+        "vi": "Chú trọng, kỹ tính về"
+      },
+      {
+        "ja": "仕入れる",
+        "reading": "しいれる",
+        "vi": "Nhập hàng"
+      },
+      {
+        "ja": "小ぶり",
+        "reading": "こぶり",
+        "vi": "Kích thước hơi nhỏ"
+      },
+      {
+        "ja": "手頃",
+        "reading": "てごろ",
+        "vi": "Vừa phải, hợp túi tiền"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ならでは",
+        "vi": "Chỉ riêng… mới có",
+        "connection": "N＋ならでは",
+        "nuance": "Đặc trưng riêng khó có ở nơi khác.",
+        "ja": "その季節ならではの素材や形、彩り",
+        "translation": "Nguyên liệu, hình dáng, màu sắc riêng của mùa.",
+        "example": "北海道ならではの体験を提供します。",
+        "exampleVi": "Cung cấp trải nghiệm đặc trưng riêng của Hokkaido."
+      },
+      {
+        "pattern": "～に限らず",
+        "vi": "Không chỉ giới hạn ở…",
+        "connection": "N＋に限らず",
+        "nuance": "Mở rộng phạm vi.",
+        "ja": "果物は地元に限らず",
+        "translation": "Trái cây không chỉ giới hạn ở địa phương.",
+        "example": "国内に限らず海外にも販売します。",
+        "exampleVi": "Bán cả trong và ngoài nước."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "一番重視",
+        "vi": "Coi trọng nhất",
+        "role": "Tìm thứ tự ưu tiên."
+      },
+      {
+        "ja": "何にも増して",
+        "vi": "Hơn mọi thứ",
+        "role": "Đánh dấu đáp án chính."
+      },
+      {
+        "ja": "あえて",
+        "vi": "Cố ý",
+        "role": "Nhận ra bánh nhỏ là chủ đích."
+      }
+    ],
+    "biggestTrap": "Chọn đặc điểm đúng nhưng không phải điều quan trọng nhất.",
+    "transferableRule": "Khi nghe 一番, tìm cụm nhấn mạnh mức độ như 何にも増して, không chọn chỉ vì thông tin đúng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はこの商品の売り上げが伸びたきっかけは何だと言っていますか。",
+      "vi": "Người nữ nói điều gì đã tạo bước ngoặt tăng doanh số sản phẩm?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "商品の名前を変更したこと",
+      "vi": "Đổi tên sản phẩm"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "品質を改善したこと",
+        "vi": "Cải thiện chất lượng",
+        "analysis": "Chất lượng đã tăng trước khi bán, nhưng giá cao khiến việc bán ban đầu khó khăn."
+      },
+      {
+        "index": 2,
+        "ja": "価格設定を低くしたこと",
+        "vi": "Đặt mức giá thấp hơn",
+        "analysis": "Không có thông tin giảm giá; giá ban đầu cao do nâng chất lượng."
+      },
+      {
+        "index": 3,
+        "ja": "商品の名前を変更したこと",
+        "vi": "Đổi tên sản phẩm",
+        "analysis": "Đúng: đổi từ 柔らかティッシュ sang ふんわりタッチ để truyền đạt đặc điểm rõ hơn, sau đó doanh số tăng."
+      },
+      {
+        "index": 4,
+        "ja": "コマーシャルなどの広告を増やしたこと",
+        "vi": "Tăng quảng cáo như TV commercial",
+        "analysis": "Nguồn nói rõ doanh số tăng mà không cần tăng quảng cáo."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "「ふんわりタッチ」に改めたところ",
+        "highlight": "改めたところ",
+        "vi": "Sau khi đổi thành ふんわりタッチ…",
+        "analysis": "Hành động dẫn tới kết quả tăng doanh số."
+      },
+      {
+        "ja": "コマーシャルなどの広告を増やすことなく売上を伸ばすことができました。",
+        "highlight": "増やすことなく",
+        "vi": "Đã tăng doanh số mà không cần tăng quảng cáo.",
+        "analysis": "Phủ định phương án 4."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "当初",
+        "meaning": "Ban đầu",
+        "ja": "価格設定が高く、発売当初、販売に苦戦していました",
+        "vi": "Giá cao, bán khó.",
+        "key": false
+      },
+      {
+        "label": "課題",
+        "meaning": "Vấn đề",
+        "ja": "商品の特徴をよりわかりやすく伝えられるように",
+        "vi": "Cần truyền đạt đặc điểm dễ hiểu hơn.",
+        "key": false
+      },
+      {
+        "label": "施策",
+        "meaning": "Biện pháp",
+        "ja": "「ふんわりタッチ」に改めたところ",
+        "vi": "Đổi tên sản phẩm.",
+        "key": true
+      },
+      {
+        "label": "成果",
+        "meaning": "Kết quả",
+        "ja": "広告を増やすことなく売上を伸ばす",
+        "vi": "Tăng doanh số không tăng quảng cáo.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "従来",
+        "reading": "じゅうらい",
+        "vi": "Trước đây"
+      },
+      {
+        "ja": "価格設定",
+        "reading": "かかくせってい",
+        "vi": "Định giá"
+      },
+      {
+        "ja": "苦戦",
+        "reading": "くせん",
+        "vi": "Gặp khó khăn"
+      },
+      {
+        "ja": "肌触り",
+        "reading": "はだざわり",
+        "vi": "Cảm giác khi chạm da"
+      },
+      {
+        "ja": "確信",
+        "reading": "かくしん",
+        "vi": "Niềm tin chắc chắn"
+      },
+      {
+        "ja": "改める",
+        "reading": "あらためる",
+        "vi": "Thay đổi, sửa đổi"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～たところ",
+        "vi": "Sau khi làm… thì…",
+        "connection": "Vた＋ところ",
+        "nuance": "Nêu kết quả phát sinh sau hành động.",
+        "ja": "「ふんわりタッチ」に改めたところ",
+        "translation": "Sau khi đổi thành ふんわりタッチ…",
+        "example": "商品名を変更したところ、問い合わせが増えました。",
+        "exampleVi": "Sau khi đổi tên sản phẩm, số lượt hỏi tăng."
+      },
+      {
+        "pattern": "～ことなく",
+        "vi": "Mà không…",
+        "connection": "Vる＋ことなく",
+        "nuance": "Thực hiện việc chính mà không làm việc phụ.",
+        "ja": "広告を増やすことなく売上を伸ばす",
+        "translation": "Tăng doanh số mà không tăng quảng cáo.",
+        "example": "予算を増やすことなく成果を改善しました。",
+        "exampleVi": "Cải thiện kết quả mà không tăng ngân sách."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "きっかけ",
+        "vi": "Bước ngoặt",
+        "role": "Tìm hành động tạo thay đổi."
+      },
+      {
+        "ja": "そこで",
+        "vi": "Vì vậy",
+        "role": "Chuyển từ vấn đề sang biện pháp."
+      },
+      {
+        "ja": "ことなく",
+        "vi": "Mà không",
+        "role": "Loại biện pháp bị phủ định."
+      }
+    ],
+    "biggestTrap": "Nhầm cải thiện chất lượng ban đầu với biện pháp thực sự giúp doanh số tăng.",
+    "transferableRule": "Tách bối cảnh, vấn đề, biện pháp và kết quả; nối đúng biện pháp với kết quả được hỏi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "リーダーはこの靴下の改良すべき点は何だと言っていますか。",
+      "vi": "Trưởng nhóm nói cần cải tiến điểm nào của đôi tất?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "クッション性が低いこと",
+      "vi": "Khả năng đệm giảm chấn thấp"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "保温性が低いこと",
+        "vi": "Khả năng giữ nhiệt thấp",
+        "analysis": "Giữ nhiệt được đánh giá cao, ngón chân không lạnh vào mùa đông."
+      },
+      {
+        "index": 2,
+        "ja": "汗のにおいがおさえられないこと",
+        "vi": "Không khử được mùi mồ hôi",
+        "analysis": "Khả năng khử mùi được đánh giá cao."
+      },
+      {
+        "index": 3,
+        "ja": "生地が傷みやすいこと",
+        "vi": "Vải dễ hỏng",
+        "analysis": "Không nhanh thủng; độ bền đạt yêu cầu."
+      },
+      {
+        "index": 4,
+        "ja": "クッション性が低いこと",
+        "vi": "Khả năng đệm giảm chấn thấp",
+        "analysis": "Đúng: cần tăng độ đàn hồi ở đế để giảm va đập khi làm việc trên bê tông cứng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "取り組むべきは底の部分にもっと弾力性が欲しい、衝撃が和らぐような工夫をしてほしいという意見への対応です。",
+        "highlight": "もっと弾力性が欲しい",
+        "vi": "Điều cần xử lý là ý kiến muốn đế đàn hồi hơn và có thiết kế giảm va đập.",
+        "analysis": "弾力性 và 衝撃が和らぐ tương ứng với クッション性."
+      },
+      {
+        "ja": "耐久性についても合格点と考えています。",
+        "highlight": "合格点",
+        "vi": "Độ bền cũng được xem là đạt yêu cầu.",
+        "analysis": "Loại phương án vải dễ hỏng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "評価",
+        "meaning": "Đánh giá tốt",
+        "ja": "保温性、消臭性に高い評価を受けました",
+        "vi": "Giữ nhiệt và khử mùi tốt.",
+        "key": false
+      },
+      {
+        "label": "合格",
+        "meaning": "Đạt",
+        "ja": "耐久性についても合格点",
+        "vi": "Độ bền đạt.",
+        "key": false
+      },
+      {
+        "label": "改善",
+        "meaning": "Cải tiến",
+        "ja": "底の部分にもっと弾力性が欲しい",
+        "vi": "Tăng đệm giảm chấn ở đế.",
+        "key": true
+      },
+      {
+        "label": "理由",
+        "meaning": "Lý do",
+        "ja": "体への負担が大きい",
+        "vi": "Giảm gánh nặng cơ thể khi làm trên bê tông.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "保温性",
+        "reading": "ほおんせい",
+        "vi": "Khả năng giữ nhiệt"
+      },
+      {
+        "ja": "消臭性",
+        "reading": "しょうしゅうせい",
+        "vi": "Khả năng khử mùi"
+      },
+      {
+        "ja": "耐久性",
+        "reading": "たいきゅうせい",
+        "vi": "Độ bền"
+      },
+      {
+        "ja": "弾力性",
+        "reading": "だんりょくせい",
+        "vi": "Độ đàn hồi"
+      },
+      {
+        "ja": "衝撃",
+        "reading": "しょうげき",
+        "vi": "Va đập"
+      },
+      {
+        "ja": "和らぐ",
+        "reading": "やわらぐ",
+        "vi": "Dịu đi, giảm bớt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～べき",
+        "vi": "Nên, cần phải…",
+        "connection": "Vる＋べき",
+        "nuance": "Chỉ việc cần thực hiện.",
+        "ja": "取り組むべきは",
+        "translation": "Điều cần giải quyết là…",
+        "example": "改善すべき点を整理します。",
+        "exampleVi": "Tổng hợp các điểm cần cải tiến."
+      },
+      {
+        "pattern": "～ような",
+        "vi": "Sao cho…, kiểu như…",
+        "connection": "V thể thường＋ような＋N",
+        "nuance": "Mô tả đặc tính mong muốn.",
+        "ja": "衝撃が和らぐような工夫",
+        "translation": "Thiết kế sao cho giảm va đập.",
+        "example": "負担が減るような仕組みを作ります。",
+        "exampleVi": "Tạo cơ chế giúp giảm gánh nặng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "高い評価",
+        "vi": "Đánh giá cao",
+        "role": "Loại các đặc điểm đã tốt."
+      },
+      {
+        "ja": "合格点",
+        "vi": "Đạt yêu cầu",
+        "role": "Không phải vấn đề cần sửa."
+      },
+      {
+        "ja": "取り組むべき",
+        "vi": "Cần giải quyết",
+        "role": "Chuyển sang điểm cải tiến."
+      }
+    ],
+    "biggestTrap": "Nghe tên các đặc tính kỹ thuật rồi chọn mà bỏ qua đánh giá tích cực hay tiêu cực.",
+    "transferableRule": "Lập hai nhóm đạt yêu cầu và cần cải tiến; nhận diện cách diễn đạt đồng nghĩa thay vì đợi đúng từ trong đáp án."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "絵本作家が桜町に美術館を作った理由は何だと言っていますか。",
+      "vi": "Tác giả sách tranh nói vì sao xây bảo tàng ở Sakuramachi?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "絵本の世界のような体験してほしいから",
+      "vi": "Vì muốn khách trải nghiệm như trong thế giới sách tranh"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "都心からアクセスがいいから",
+        "vi": "Vì thuận tiện đi từ trung tâm",
+        "analysis": "Tác giả nói không thể gọi là thuận tiện."
+      },
+      {
+        "index": 2,
+        "ja": "絵本にえがいた自然を守りたかったから",
+        "vi": "Vì muốn bảo vệ thiên nhiên vẽ trong sách",
+        "analysis": "Hoạt động bảo vệ thiên nhiên là đặc điểm địa phương, không phải mục đích được nêu."
+      },
+      {
+        "index": 3,
+        "ja": "子供の頃に過ごした場所だから",
+        "vi": "Vì đây là nơi từng sống thời thơ ấu",
+        "analysis": "Nơi này gợi nhớ cảnh thiên nhiên từng chơi lúc nhỏ; không nói đây chính là nơi đó."
+      },
+      {
+        "index": 4,
+        "ja": "絵本の世界のような体験してほしいから",
+        "vi": "Vì muốn khách trải nghiệm như trong thế giới sách tranh",
+        "analysis": "Đúng: đặt mình trong môi trường thiên nhiên này giúp khách trải nghiệm mô phỏng thế giới sách tranh."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "この環境に身を置いてもらうことで、絵本の世界を疑似体験してほしい。",
+        "highlight": "絵本の世界を疑似体験してほしい",
+        "vi": "Muốn khách đặt mình trong môi trường này và trải nghiệm mô phỏng thế giới sách tranh.",
+        "analysis": "Mục đích trực tiếp."
+      },
+      {
+        "ja": "この辺りは私が子供の頃遊んでいた自然の風景を思い起こさせます。",
+        "highlight": "思い起こさせます",
+        "vi": "Khu vực này gợi nhớ cảnh thiên nhiên nơi tôi chơi lúc nhỏ.",
+        "analysis": "Gợi nhớ không đồng nghĩa là cùng địa điểm."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "条件",
+        "meaning": "Điều kiện",
+        "ja": "都心からのアクセスはいいとは言えません",
+        "vi": "Đi lại không thật thuận tiện.",
+        "key": false
+      },
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "自然を守る活動が盛ん",
+        "vi": "Thiên nhiên được bảo vệ tốt.",
+        "key": false
+      },
+      {
+        "label": "原動力",
+        "meaning": "Động lực sáng tác",
+        "ja": "小さい時の風景や体験",
+        "vi": "Ký ức thời nhỏ truyền cảm hứng sáng tác.",
+        "key": false
+      },
+      {
+        "label": "目的",
+        "meaning": "Mục đích",
+        "ja": "絵本の世界を疑似体験してほしい",
+        "vi": "Cho khách trải nghiệm thế giới sách tranh.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "都心",
+        "reading": "としん",
+        "vi": "Trung tâm đô thị"
+      },
+      {
+        "ja": "原画",
+        "reading": "げんが",
+        "vi": "Tranh gốc"
+      },
+      {
+        "ja": "思い起こす",
+        "reading": "おもいおこす",
+        "vi": "Gợi nhớ"
+      },
+      {
+        "ja": "原動力",
+        "reading": "げんどうりょく",
+        "vi": "Động lực"
+      },
+      {
+        "ja": "疑似体験",
+        "reading": "ぎじたいけん",
+        "vi": "Trải nghiệm mô phỏng"
+      },
+      {
+        "ja": "身を置く",
+        "reading": "みをおく",
+        "vi": "Đặt mình vào môi trường"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～と言っても過言ではない",
+        "vi": "Nói rằng… cũng không quá lời",
+        "connection": "Thể thường＋と言っても過言ではない",
+        "nuance": "Nhấn mạnh mức độ.",
+        "ja": "絵本作りの原動力になっていると言っても過言ではありません",
+        "translation": "Nói đó là động lực sáng tác sách tranh cũng không quá lời.",
+        "example": "口コミが集客の原動力だと言っても過言ではありません。",
+        "exampleVi": "Nói đánh giá truyền miệng là động lực thu hút khách cũng không quá lời."
+      },
+      {
+        "pattern": "～ことで",
+        "vi": "Bằng việc…",
+        "connection": "Vる＋ことで",
+        "nuance": "Nêu phương thức tạo kết quả.",
+        "ja": "この環境に身を置いてもらうことで",
+        "translation": "Bằng việc để khách ở trong môi trường này.",
+        "example": "現地を訪れることで文化への理解が深まります。",
+        "exampleVi": "Đến tận nơi giúp hiểu sâu hơn về văn hóa."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "とは言えません",
+        "vi": "Không thể nói là",
+        "role": "Phủ định nhẹ."
+      },
+      {
+        "ja": "思い起こさせる",
+        "vi": "Gợi nhớ",
+        "role": "Phân biệt liên tưởng với sự kiện."
+      },
+      {
+        "ja": "してほしい",
+        "vi": "Muốn người khác làm",
+        "role": "Chỉ mục đích hướng tới khách."
+      }
+    ],
+    "biggestTrap": "Nhầm động lực sáng tác thời thơ ấu với mục đích chọn địa điểm xây bảo tàng.",
+    "transferableRule": "Với câu hỏi lý do, phân biệt bối cảnh, động lực cá nhân và mục đích cụ thể của hành động."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "学長はこの大学で海外に留学する学生が増えた理由は何だと言っていますか。",
+      "vi": "Hiệu trưởng nói vì sao số sinh viên đi du học tăng?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "帰国後のサポートを充実させたこと",
+      "vi": "Tăng cường hỗ trợ sau khi về nước"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "帰国後のサポートを充実させたこと",
+        "vi": "Tăng cường hỗ trợ sau khi về nước",
+        "analysis": "Đúng: hỗ trợ trở lại đời sống học đường và tư vấn kết nối kinh nghiệm du học với nghề nghiệp."
+      },
+      {
+        "index": 2,
+        "ja": "留学の費用の支援を増やしたこと",
+        "vi": "Tăng hỗ trợ chi phí du học",
+        "analysis": "Học bổng được nêu là biện pháp thường được coi trọng, nhưng chỉ vậy chưa đủ; không nói đây là thay đổi đã tạo kết quả."
+      },
+      {
+        "index": 3,
+        "ja": "留学先の情報発信を充実させたこと",
+        "vi": "Tăng cường cung cấp thông tin nơi du học",
+        "analysis": "Cùng nhóm biện pháp chung, không phải nguyên nhân được xác nhận."
+      },
+      {
+        "index": 4,
+        "ja": "海外の大学との交流を増やしたこと",
+        "vi": "Tăng giao lưu với đại học nước ngoài",
+        "analysis": "Đây là kế hoạch tương lai, không phải nguyên nhân của mức tăng hiện tại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "留学から戻った学生を対象に日本での学校生活にスムーズに戻れるよう支援をしたり",
+        "highlight": "留学から戻った学生を対象に",
+        "vi": "Hỗ trợ sinh viên trở về từ du học để hòa nhập lại đời sống học đường Nhật Bản.",
+        "analysis": "Xác định đối tượng hỗ trợ sau khi về nước."
+      },
+      {
+        "ja": "このような支援体制を整えたことで、多くの学生たちが留学を決心できたと思います。",
+        "highlight": "支援体制を整えたことで",
+        "vi": "Tôi nghĩ nhờ thiết lập hệ thống hỗ trợ như vậy mà nhiều sinh viên quyết định du học.",
+        "analysis": "Quan hệ nguyên nhân kết quả rõ ràng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "障壁",
+        "meaning": "Rào cản",
+        "ja": "国内で資格を取った方が就職に有利だ",
+        "vi": "Lo du học không có lợi bằng lấy chứng chỉ trong nước.",
+        "key": false
+      },
+      {
+        "label": "対策",
+        "meaning": "Biện pháp",
+        "ja": "留学から戻った学生を対象に",
+        "vi": "Hỗ trợ tái hòa nhập và tư vấn nghề nghiệp sau du học.",
+        "key": true
+      },
+      {
+        "label": "成果",
+        "meaning": "Kết quả",
+        "ja": "留学を決心できた",
+        "vi": "Nhiều sinh viên quyết định du học.",
+        "key": false
+      },
+      {
+        "label": "今後",
+        "meaning": "Tương lai",
+        "ja": "交換プログラムをより一層拡充したい",
+        "vi": "Muốn mở rộng chương trình trao đổi.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "学長",
+        "reading": "がくちょう",
+        "vi": "Hiệu trưởng đại học"
+      },
+      {
+        "ja": "有利",
+        "reading": "ゆうり",
+        "vi": "Có lợi"
+      },
+      {
+        "ja": "就職課",
+        "reading": "しゅうしょくか",
+        "vi": "Bộ phận hỗ trợ việc làm"
+      },
+      {
+        "ja": "支援体制",
+        "reading": "しえんたいせい",
+        "vi": "Hệ thống hỗ trợ"
+      },
+      {
+        "ja": "奨学金",
+        "reading": "しょうがくきん",
+        "vi": "Học bổng"
+      },
+      {
+        "ja": "拡充",
+        "reading": "かくじゅう",
+        "vi": "Mở rộng, tăng cường"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ものの",
+        "vi": "Mặc dù… nhưng…",
+        "connection": "Thể thường＋ものの",
+        "nuance": "Thừa nhận một thực tế rồi nêu kết quả trái kỳ vọng.",
+        "ja": "興味はあるものの留学を選択しない",
+        "translation": "Dù quan tâm nhưng không chọn du học.",
+        "example": "関心はあるものの応募には至りませんでした。",
+        "exampleVi": "Dù quan tâm nhưng chưa đi đến ứng tuyển."
+      },
+      {
+        "pattern": "～を対象に",
+        "vi": "Hướng tới đối tượng…",
+        "connection": "N＋を対象に",
+        "nuance": "Xác định nhóm được phục vụ.",
+        "ja": "留学から戻った学生を対象に",
+        "translation": "Hướng tới sinh viên trở về từ du học.",
+        "example": "外国人社員を対象に研修を実施します。",
+        "exampleVi": "Tổ chức đào tạo dành cho nhân viên nước ngoài."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "それで",
+        "vi": "Vì vậy",
+        "role": "Dẫn từ rào cản sang biện pháp."
+      },
+      {
+        "ja": "このような",
+        "vi": "Như vậy",
+        "role": "Tham chiếu các biện pháp vừa kể."
+      },
+      {
+        "ja": "今後",
+        "vi": "Tương lai",
+        "role": "Loại kế hoạch chưa thực hiện."
+      }
+    ],
+    "biggestTrap": "Chọn học bổng vì đó là biện pháp phổ biến, bỏ qua hỗ trợ sau du học mà hiệu trưởng nhấn mạnh.",
+    "transferableRule": "Tìm biện pháp thực tế giải quyết rào cản của đối tượng; tách nhận định chung và kế hoạch tương lai."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 2,
+    "questionId": "n1-2025-12-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2025-12-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は今回の選挙で票の獲得を左右するのは何だと言っていますか。",
+      "vi": "Người nữ nói điều gì chi phối việc giành phiếu trong cuộc bầu cử này?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "国民の生活に直結する経済政策",
+      "vi": "Chính sách kinh tế gắn trực tiếp với đời sống người dân"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "与党議員による汚職問題",
+        "vi": "Vấn đề tham nhũng của nghị sĩ đảng cầm quyền",
+        "analysis": "Phe đối lập lấy làm vấn đề tranh cử, nhưng người nữ cho rằng dân quan tâm hơn đến chuyện sát đời sống."
+      },
+      {
+        "index": 2,
+        "ja": "国民の生活に直結する経済政策",
+        "vi": "Chính sách kinh tế gắn trực tiếp với đời sống người dân",
+        "analysis": "Đúng: giá cả, giảm thuế, tăng thu nhập được nhắc nhiều trong khảo sát và chính sách các đảng khác nhau rõ rệt."
+      },
+      {
+        "index": 3,
+        "ja": "高齢者の福祉に関する政策",
+        "vi": "Chính sách phúc lợi người cao tuổi",
+        "analysis": "Có người quan tâm nhưng chính sách các đảng không khác biệt lớn."
+      },
+      {
+        "index": 4,
+        "ja": "環境問題に関する政策",
+        "vi": "Chính sách về môi trường",
+        "analysis": "Người nữ phân biệt mức độ chú ý với khả năng chuyển thành phiếu; cho rằng vấn đề dài hạn khó tác động đến phiếu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ただ、国民はそれ以上に身近なことに関心を持っていると思いますよ。",
+        "highlight": "それ以上に身近なこと",
+        "vi": "Tuy nhiên, tôi nghĩ người dân quan tâm hơn đến những vấn đề gần gũi với mình.",
+        "analysis": "Chuyển trọng tâm từ tham nhũng sang đời sống."
+      },
+      {
+        "ja": "物価高、減税、所得の向上といった言葉が、選挙のキーワードとして多く挙げられていました。",
+        "highlight": "物価高、減税、所得の向上",
+        "vi": "Giá cả tăng, giảm thuế, nâng thu nhập được nêu nhiều như từ khóa bầu cử.",
+        "analysis": "Các ví dụ quy về chính sách kinh tế sát đời sống."
+      },
+      {
+        "ja": "長期的な問題は票に結びつきにくいと思います。",
+        "highlight": "票に結びつきにくい",
+        "vi": "Tôi nghĩ vấn đề dài hạn khó chuyển thành phiếu bầu.",
+        "analysis": "Loại phương án môi trường theo quan điểm người nói."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "争点",
+        "meaning": "Vấn đề tranh cử",
+        "ja": "野党はそこを争点に",
+        "vi": "Phe đối lập nhấn mạnh tham nhũng.",
+        "key": false
+      },
+      {
+        "label": "関心",
+        "meaning": "Quan tâm của dân",
+        "ja": "物価高、減税、所得の向上",
+        "vi": "Kinh tế sát đời sống.",
+        "key": true
+      },
+      {
+        "label": "比較",
+        "meaning": "So sánh",
+        "ja": "政策が大きく異なっています",
+        "vi": "Chính sách kinh tế khác biệt giữa các đảng; phúc lợi ít khác biệt.",
+        "key": false
+      },
+      {
+        "label": "除外",
+        "meaning": "Loại trừ",
+        "ja": "票に結びつくかは別問題",
+        "vi": "Chú ý đến môi trường không đồng nghĩa bỏ phiếu.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "獲得",
+        "reading": "かくとく",
+        "vi": "Giành được"
+      },
+      {
+        "ja": "左右する",
+        "reading": "さゆうする",
+        "vi": "Chi phối, ảnh hưởng quyết định"
+      },
+      {
+        "ja": "汚職",
+        "reading": "おしょく",
+        "vi": "Tham nhũng"
+      },
+      {
+        "ja": "争点",
+        "reading": "そうてん",
+        "vi": "Vấn đề tranh luận"
+      },
+      {
+        "ja": "世論調査",
+        "reading": "せろんちょうさ",
+        "vi": "Khảo sát dư luận"
+      },
+      {
+        "ja": "減税",
+        "reading": "げんぜい",
+        "vi": "Giảm thuế"
+      },
+      {
+        "ja": "直結",
+        "reading": "ちょっけつ",
+        "vi": "Liên quan trực tiếp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～といった",
+        "vi": "Như…",
+        "connection": "N＋といった＋N",
+        "nuance": "Nêu các ví dụ đại diện.",
+        "ja": "物価高、減税、所得の向上といった言葉",
+        "translation": "Những từ như giá tăng, giảm thuế, tăng thu nhập.",
+        "example": "人件費や広告費といった費用を見直します。",
+        "exampleVi": "Rà soát các chi phí như nhân sự và quảng cáo."
+      },
+      {
+        "pattern": "～にくい",
+        "vi": "Khó…",
+        "connection": "Vます bỏ ます＋にくい",
+        "nuance": "Diễn tả việc khó xảy ra hoặc thực hiện.",
+        "ja": "票に結びつきにくい",
+        "translation": "Khó chuyển thành phiếu bầu.",
+        "example": "認知度の向上はすぐには予約に結びつきにくいです。",
+        "exampleVi": "Tăng nhận diện khó chuyển ngay thành đặt phòng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "ただ",
+        "vi": "Tuy nhiên",
+        "role": "Chuyển sang quan điểm chính."
+      },
+      {
+        "ja": "それ以上に",
+        "vi": "Hơn thế",
+        "role": "So sánh mức độ quan tâm."
+      },
+      {
+        "ja": "別問題",
+        "vi": "Vấn đề khác",
+        "role": "Phân biệt chú ý và hành động bỏ phiếu."
+      }
+    ],
+    "biggestTrap": "Chọn chủ đề được người dẫn nhắc tới hoặc chủ đề được quan tâm mà không xét khả năng ảnh hưởng đến phiếu theo người nữ.",
+    "transferableRule": "Xác định đúng người được hỏi và tiêu chí đánh giá; chú ý từ chuyển ý và các nhận định loại trừ."
   }
 ]
