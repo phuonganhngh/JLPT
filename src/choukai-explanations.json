@@ -4332,5 +4332,707 @@
     ],
     "biggestTrap": "Tưởng điều kiện tốt là ngoại lệ cho phép trả lời ngay.",
     "transferableRule": "Với nhượng bộ mạnh, giữ nguyên yêu cầu ở mệnh đề chính bất kể điều kiện trước đó."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 5,
+    "questionId": "n1-2026-07-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m05-q1-options.webp",
+      "public/choukai/source/n1-2026-07-m05-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この商店街では、まずどんな工夫をすることにしましたか？",
+      "vi": "Khu phố mua sắm quyết định thực hiện biện pháp nào trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "ベンチを設置する",
+      "vi": "Lắp đặt ghế băng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "祭りを企画する",
+        "vi": "Lên kế hoạch lễ hội",
+        "analysis": "Nam đề xuất, nữ 1 ban đầu đồng tình nhưng nữ 2 cho rằng hiệu quả chỉ nhất thời. Cuối cùng sự kiện được hoãn."
+      },
+      {
+        "index": 2,
+        "ja": "セールを実施する",
+        "vi": "Thực hiện giảm giá",
+        "analysis": "Cùng nhóm sự kiện với lễ hội; không đáp ứng mục tiêu thu hút khách quay lại thường xuyên."
+      },
+      {
+        "index": 3,
+        "ja": "ポイント制を導入する",
+        "vi": "Áp dụng tích điểm",
+        "analysis": "Có tính liên tục nhưng siêu thị đối thủ đã áp dụng. Nữ 1 cũng không muốn làm giống đối thủ."
+      },
+      {
+        "index": 4,
+        "ja": "ベンチを設置する",
+        "vi": "Lắp đặt ghế băng",
+        "analysis": "Tạo nơi giao lưu, có thể làm ngay. Nữ 1 đồng tình với việc thu hút người đến tự nhiên, nam tán thành."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "うん、継続性は確かにあるけど、スーパーがもうやってるからなあ。",
+        "highlight": "スーパーがもうやってる",
+        "vi": "Ừ, đúng là có tính liên tục, nhưng siêu thị đã làm rồi.",
+        "analysis": "Nam chỉ ra trở ngại của tích điểm."
+      },
+      {
+        "ja": "商店街のあちこちにベンチを置いたらどうでしょう？すぐにでもできますよね。",
+        "highlight": "すぐにでもできますよね",
+        "vi": "Đặt ghế băng ở nhiều nơi trong khu phố thì sao? Có thể làm ngay nhỉ.",
+        "analysis": "Nữ 2 đề xuất giải pháp khả thi ngay."
+      },
+      {
+        "ja": "イベントは様子を見てからまた検討しましょう。",
+        "highlight": "様子を見てから",
+        "vi": "Sự kiện thì hãy xem tình hình rồi bàn lại.",
+        "analysis": "Nữ 1 hoãn sự kiện, nam đồng ý."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1・背景",
+        "meaning": "Vấn đề",
+        "ja": "客足が遠のいてますよね",
+        "vi": "Khách ít đến từ khi có siêu thị lớn.",
+        "key": false
+      },
+      {
+        "label": "男・提案",
+        "meaning": "Đề xuất",
+        "ja": "祭りをしたり、格安セールをしたり",
+        "vi": "Lễ hội hoặc giảm giá.",
+        "key": false
+      },
+      {
+        "label": "女2・反対",
+        "meaning": "Phản đối",
+        "ja": "もっと継続的な何か",
+        "vi": "Cần hiệu quả lâu dài hơn.",
+        "key": false
+      },
+      {
+        "label": "男・条件",
+        "meaning": "Trở ngại",
+        "ja": "スーパーがもうやってる",
+        "vi": "Siêu thị đã có tích điểm.",
+        "key": false
+      },
+      {
+        "label": "女2・代案",
+        "meaning": "Phương án khác",
+        "ja": "ベンチを置いたらどうでしょう？",
+        "vi": "Đặt ghế băng tạo nơi giao lưu.",
+        "key": true
+      },
+      {
+        "label": "女1・男・結論",
+        "meaning": "Đồng thuận",
+        "ja": "イベントは様子を見てからまた検討しましょう。",
+        "vi": "Thu hút người đến tự nhiên trước; sự kiện xét sau.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "客足",
+        "reading": "きゃくあし",
+        "vi": "Lượng khách đến"
+      },
+      {
+        "ja": "遠のく",
+        "reading": "とおのく",
+        "vi": "Thưa dần"
+      },
+      {
+        "ja": "盛り上げる",
+        "reading": "もりあげる",
+        "vi": "Làm sôi động"
+      },
+      {
+        "ja": "格安",
+        "reading": "かくやす",
+        "vi": "Rất rẻ"
+      },
+      {
+        "ja": "継続性",
+        "reading": "けいぞくせい",
+        "vi": "Tính liên tục"
+      },
+      {
+        "ja": "足を運ぶ",
+        "reading": "あしをはこぶ",
+        "vi": "Đích thân đến"
+      },
+      {
+        "ja": "憩いの場",
+        "reading": "いこいのば",
+        "vi": "Nơi nghỉ ngơi"
+      },
+      {
+        "ja": "様子を見る",
+        "reading": "ようすをみる",
+        "vi": "Theo dõi tình hình"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～たらどうでしょう",
+        "vi": "… thì sao?",
+        "connection": "Vた＋らどうでしょう",
+        "nuance": "Đề xuất lịch sự.",
+        "ja": "商店街のあちこちにベンチを置いたらどうでしょう？",
+        "translation": "Đặt ghế băng ở nhiều nơi trong khu phố thì sao?",
+        "example": "宿泊客向けの案内を改善したらどうでしょう？",
+        "exampleVi": "Cải thiện hướng dẫn cho khách lưu trú thì sao?"
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "遠のいてます",
+        "standard": "遠のいています",
+        "vi": "Đang thưa dần; lược い."
+      },
+      {
+        "ja": "それじゃ",
+        "standard": "それでは",
+        "vi": "Nếu vậy."
+      },
+      {
+        "ja": "やってる",
+        "standard": "やっている",
+        "vi": "Đang thực hiện; lược い."
+      },
+      {
+        "ja": "っていうの",
+        "standard": "というの",
+        "vi": "Điều gọi là…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "でも",
+        "vi": "Nhưng",
+        "role": "Phản đối hiệu quả nhất thời."
+      },
+      {
+        "ja": "確かにあるけど",
+        "vi": "Đúng là có, nhưng",
+        "role": "Thừa nhận ưu điểm rồi nêu trở ngại."
+      },
+      {
+        "ja": "すぐにでも",
+        "vi": "Ngay lập tức",
+        "role": "Khả năng thực hiện trước."
+      },
+      {
+        "ja": "様子を見てから",
+        "vi": "Sau khi xem tình hình",
+        "role": "Hoãn sự kiện."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "方法",
+        "Đánh giá trong hội thoại",
+        "Quyết định"
+      ],
+      "rows": [
+        [
+          "祭り",
+          "Hiệu quả nhất thời",
+          "Xét sau"
+        ],
+        [
+          "セール",
+          "Hiệu quả nhất thời",
+          "Xét sau"
+        ],
+        [
+          "ポイント制",
+          "Có tính liên tục nhưng siêu thị đã làm",
+          "Không chọn"
+        ],
+        [
+          "ベンチ",
+          "Tạo nơi giao lưu, làm được ngay",
+          "Ưu tiên"
+        ]
+      ]
+    },
+    "biggestTrap": "Nhầm lời đồng tình ban đầu với quyết định cuối hoặc bỏ qua việc đối thủ đã áp dụng tích điểm.",
+    "transferableRule": "Theo dõi từng người, loại đề xuất bị phản đối và xác định thứ tự thực hiện cuối cùng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 5,
+    "questionId": "n1-2026-07-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m05-q2-1-booklet.webp",
+      "public/choukai/source/n1-2026-07-m05-g2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の学生はどのコースを選択しますか？",
+      "vi": "Nam sinh sẽ chọn khóa nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "コース1",
+      "vi": "Khóa 1"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "コース1",
+        "vi": "Khóa 1",
+        "analysis": "Đào tạo người hướng dẫn vận động viên hướng tới chuyên nghiệp, có tâm lý thể thao. Khớp kinh nghiệm thi đấu và mối quan tâm tâm lý."
+      },
+      {
+        "index": 2,
+        "ja": "コース2",
+        "vi": "Khóa 2",
+        "analysis": "Có nội dung tâm lý nhưng đối tượng là học sinh tiểu học và THCS, không phải định hướng vận động viên của nam sinh."
+      },
+      {
+        "index": 3,
+        "ja": "コース3",
+        "vi": "Khóa 3",
+        "analysis": "Sức khỏe nhiều thế hệ và quản lý cơ sở thể thao; phù hợp nữ sinh hơn."
+      },
+      {
+        "index": 4,
+        "ja": "コース4",
+        "vi": "Khóa 4",
+        "analysis": "Chuyên hướng dẫn người cao tuổi; nam sinh không nêu nguyện vọng này."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "コース１はプロを目指すスポーツ選手の指導者育成を目的としています。",
+        "highlight": "プロを目指すスポーツ選手の指導者育成",
+        "vi": "Khóa 1 nhằm đào tạo người hướng dẫn vận động viên hướng tới chuyên nghiệp.",
+        "analysis": "Giảng viên nêu đối tượng."
+      },
+      {
+        "ja": "トレーニングのノウハウの他に、スポーツ心理も学びます。",
+        "highlight": "スポーツ心理も学びます",
+        "vi": "Ngoài kỹ thuật huấn luyện còn học tâm lý thể thao.",
+        "analysis": "Khớp mối quan tâm của nam sinh."
+      },
+      {
+        "ja": "将来のことを考えると、選手としての自分の経験を生かせるコースがいいな。",
+        "highlight": "選手としての自分の経験を生かせる",
+        "vi": "Xét tương lai, tôi muốn khóa học tận dụng kinh nghiệm của mình với tư cách vận động viên.",
+        "analysis": "Tiêu chí nghề nghiệp."
+      },
+      {
+        "ja": "プレイヤーの気持ちとか、心の状態みたいなものにも興味あるし。",
+        "highlight": "心の状態みたいなものにも興味ある",
+        "vi": "Tôi cũng quan tâm đến cảm xúc người chơi và những thứ như trạng thái tinh thần.",
+        "analysis": "Tiêu chí thứ hai."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "先生・説明",
+        "meaning": "Thông tin",
+        "ja": "コース１／２／３／４",
+        "vi": "Bốn khóa khác nhau về mục tiêu và đối tượng.",
+        "key": false
+      },
+      {
+        "label": "男・現状",
+        "meaning": "Hiện tại",
+        "ja": "僕は今バスケやってて",
+        "vi": "Đang chơi bóng rổ, mong làm vận động viên chuyên nghiệp.",
+        "key": false
+      },
+      {
+        "label": "男・将来",
+        "meaning": "Định hướng",
+        "ja": "選手としての自分の経験を生かせる",
+        "vi": "Muốn tận dụng kinh nghiệm vận động viên.",
+        "key": true
+      },
+      {
+        "label": "男・関心",
+        "meaning": "Quan tâm",
+        "ja": "心の状態みたいなものにも興味あるし",
+        "vi": "Quan tâm tâm lý người chơi.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "指導者",
+        "reading": "しどうしゃ",
+        "vi": "Người hướng dẫn"
+      },
+      {
+        "ja": "育成",
+        "reading": "いくせい",
+        "vi": "Đào tạo"
+      },
+      {
+        "ja": "ノウハウ",
+        "reading": "ノウハウ",
+        "vi": "Kiến thức thực hành"
+      },
+      {
+        "ja": "スポーツ心理",
+        "reading": "スポーツしんり",
+        "vi": "Tâm lý thể thao"
+      },
+      {
+        "ja": "生かす",
+        "reading": "いかす",
+        "vi": "Phát huy, tận dụng"
+      },
+      {
+        "ja": "心の状態",
+        "reading": "こころのじょうたい",
+        "vi": "Trạng thái tinh thần"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách…",
+        "connection": "N＋として",
+        "nuance": "Nêu vai trò.",
+        "ja": "選手としての自分の経験を生かせるコースがいいな。",
+        "translation": "Tôi muốn khóa học phát huy kinh nghiệm với tư cách vận động viên.",
+        "example": "人事担当者としての経験を生かしたいです。",
+        "exampleVi": "Tôi muốn phát huy kinh nghiệm với tư cách người phụ trách nhân sự."
+      },
+      {
+        "pattern": "～の他に",
+        "vi": "Ngoài… còn…",
+        "connection": "N＋の他に",
+        "nuance": "Bổ sung nội dung.",
+        "ja": "トレーニングのノウハウの他に、スポーツ心理も学びます。",
+        "translation": "Ngoài kỹ thuật huấn luyện còn học tâm lý thể thao.",
+        "example": "接客の他に、マーケティングも学びます。",
+        "exampleVi": "Ngoài phục vụ khách còn học marketing."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "バスケやってて",
+        "standard": "バスケットボールをやっていて",
+        "vi": "Đang chơi bóng rổ; lược trợ từ và い."
+      },
+      {
+        "ja": "プロにって思ってる",
+        "standard": "プロになりたいと思っている",
+        "vi": "Mong trở thành chuyên nghiệp; phần động từ được lược theo ngữ cảnh."
+      },
+      {
+        "ja": "興味あるし",
+        "standard": "興味があるし",
+        "vi": "Cũng quan tâm; lược が."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "できれば",
+        "vi": "Nếu có thể",
+        "role": "Mong muốn chưa chắc chắn."
+      },
+      {
+        "ja": "将来のことを考えると",
+        "vi": "Xét về tương lai",
+        "role": "Chuyển sang tiêu chí chọn khóa."
+      },
+      {
+        "ja": "～にも興味あるし",
+        "vi": "Cũng quan tâm đến…",
+        "role": "Bổ sung tiêu chí tâm lý."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "コース",
+        "Đối tượng / nội dung",
+        "Mức phù hợp"
+      ],
+      "rows": [
+        [
+          "1",
+          "Vận động viên hướng chuyên nghiệp; tâm lý thể thao",
+          "Khớp cả hai tiêu chí"
+        ],
+        [
+          "2",
+          "Học sinh tiểu học và THCS; đặc điểm tâm lý",
+          "Chỉ trùng một phần"
+        ],
+        [
+          "3",
+          "Sức khỏe nhiều thế hệ; quản lý cơ sở",
+          "Không khớp định hướng chính"
+        ],
+        [
+          "4",
+          "Người cao tuổi",
+          "Không khớp đối tượng"
+        ]
+      ]
+    },
+    "biggestTrap": "Chọn khóa 2 chỉ vì nghe tâm lý hoặc nhầm lời nam sinh gợi ý cho nữ sinh là lựa chọn của chính mình.",
+    "transferableRule": "Tách người nói và người được tư vấn; đối chiếu mục tiêu nghề nghiệp và nội dung quan tâm. Nam sinh không nói trực tiếp số khóa, đáp án là suy luận."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 5,
+    "questionId": "n1-2026-07-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m05-q2-2-booklet.webp",
+      "public/choukai/source/n1-2026-07-m05-g2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生はどのコースを選択しますか？",
+      "vi": "Nữ sinh sẽ chọn khóa nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "コース3",
+      "vi": "Khóa 3"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "コース1",
+        "vi": "Khóa 1",
+        "analysis": "Đào tạo người hướng dẫn vận động viên chuyên nghiệp, phù hợp nam sinh hơn."
+      },
+      {
+        "index": 2,
+        "ja": "コース2",
+        "vi": "Khóa 2",
+        "analysis": "Nam gợi ý vì nữ thích trẻ em và dự định lấy bằng giáo viên. Cô nói đó chỉ là phương án dự phòng, không phải ước mơ."
+      },
+      {
+        "index": 3,
+        "ja": "コース3",
+        "vi": "Khóa 3",
+        "analysis": "Nâng cao sức khỏe nhiều thế hệ và quản lý cơ sở thể thao. Khớp mong muốn tạo nơi nhiều thế hệ cùng tận hưởng thể thao."
+      },
+      {
+        "index": 4,
+        "ja": "コース4",
+        "vi": "Khóa 4",
+        "analysis": "Chuyên hướng dẫn người cao tuổi. Câu chuyện về mẹ chỉ là động lực; nữ sinh muốn phục vụ nhiều thế hệ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "コース３は子供から大人まで幅広い世代の健康づくりのための指導について学ぶコースです。",
+        "highlight": "子供から大人まで幅広い世代の健康づくり",
+        "vi": "Khóa 3 học hướng dẫn nâng cao sức khỏe nhiều thế hệ, từ trẻ em đến người lớn.",
+        "analysis": "Tiêu chí khóa 3."
+      },
+      {
+        "ja": "それは将来の保険というかなんというか、特に夢ってわけじゃないんだ。",
+        "highlight": "特に夢ってわけじゃない",
+        "vi": "Đó giống như phương án dự phòng cho tương lai, chứ không hẳn là ước mơ.",
+        "analysis": "それ chỉ dự định lấy bằng giáo viên."
+      },
+      {
+        "ja": "私はスポーツを通してみんなの健康づくりに関わる仕事ができればいいなって思ってるんだ。",
+        "highlight": "みんなの健康づくりに関わる仕事",
+        "vi": "Tôi mong làm công việc nâng cao sức khỏe mọi người thông qua thể thao.",
+        "analysis": "Mục tiêu thực sự."
+      },
+      {
+        "ja": "色んな世代の人がスポーツを楽しめる場が作れたらいいなって思ってるんだ。",
+        "highlight": "色んな世代の人",
+        "vi": "Tôi mong tạo được nơi mọi người thuộc nhiều thế hệ tận hưởng thể thao.",
+        "analysis": "Khớp phạm vi khóa 3."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "男・提案",
+        "meaning": "Gợi ý",
+        "ja": "子供の指導が学べるのがいいんじゃない？",
+        "vi": "Gợi ý khóa hướng dẫn trẻ em.",
+        "key": false
+      },
+      {
+        "label": "女・訂正",
+        "meaning": "Đính chính",
+        "ja": "特に夢ってわけじゃないんだ",
+        "vi": "Bằng giáo viên chỉ là dự phòng.",
+        "key": false
+      },
+      {
+        "label": "女・希望",
+        "meaning": "Mong muốn",
+        "ja": "みんなの健康づくりに関わる仕事",
+        "vi": "Muốn nâng cao sức khỏe cộng đồng.",
+        "key": true
+      },
+      {
+        "label": "女・背景",
+        "meaning": "Động lực",
+        "ja": "母が地域の運動教室に通うようになってね",
+        "vi": "Mẹ tham gia lớp vận động, khỏe hơn và có thêm bạn.",
+        "key": false
+      },
+      {
+        "label": "女・決定",
+        "meaning": "Quyết định",
+        "ja": "色んな世代の人がスポーツを楽しめる場",
+        "vi": "Muốn tạo nơi nhiều thế hệ tận hưởng thể thao.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "教員免許",
+        "reading": "きょういんめんきょ",
+        "vi": "Giấy phép hành nghề giáo viên"
+      },
+      {
+        "ja": "保険",
+        "reading": "ほけん",
+        "vi": "Bảo hiểm; nghĩa bóng: dự phòng"
+      },
+      {
+        "ja": "健康づくり",
+        "reading": "けんこうづくり",
+        "vi": "Nâng cao sức khỏe"
+      },
+      {
+        "ja": "関わる",
+        "reading": "かかわる",
+        "vi": "Tham gia, liên quan"
+      },
+      {
+        "ja": "世代",
+        "reading": "せだい",
+        "vi": "Thế hệ"
+      },
+      {
+        "ja": "運動施設",
+        "reading": "うんどうしせつ",
+        "vi": "Cơ sở thể thao"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～わけではない",
+        "vi": "Không hẳn là…",
+        "connection": "Thể thường＋わけではない (N＋という／ナA＋な)",
+        "nuance": "Phủ định một cách hiểu.",
+        "ja": "特に夢ってわけじゃないんだ。",
+        "translation": "Không hẳn là ước mơ của tôi.",
+        "example": "資格を取ること自体が目標というわけではありません。",
+        "exampleVi": "Không hẳn lấy chứng chỉ tự nó là mục tiêu."
+      },
+      {
+        "pattern": "～を通して",
+        "vi": "Thông qua…",
+        "connection": "N＋を通して",
+        "nuance": "Chỉ phương tiện.",
+        "ja": "スポーツを通してみんなの健康づくりに関わる仕事",
+        "translation": "Công việc nâng cao sức khỏe mọi người thông qua thể thao.",
+        "example": "研修を通して接客力を高めます。",
+        "exampleVi": "Nâng cao năng lực phục vụ thông qua đào tạo."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "夢ってわけじゃない",
+        "standard": "夢というわけではない",
+        "vi": "Không hẳn là ước mơ; dạng nói."
+      },
+      {
+        "ja": "思ってるんだ",
+        "standard": "思っているのだ",
+        "vi": "Đang nghĩ, mong muốn; lược い."
+      },
+      {
+        "ja": "友達も増えたって",
+        "standard": "友達も増えたと言っていた",
+        "vi": "Nghe mẹ nói có thêm bạn; って truyền đạt lời kể."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "それは",
+        "vi": "Việc đó",
+        "role": "Quay lại dự định lấy bằng giáo viên."
+      },
+      {
+        "ja": "特に～わけじゃない",
+        "vi": "Không hẳn là…",
+        "role": "Bác bỏ cách hiểu đó là ước mơ."
+      },
+      {
+        "ja": "色んな世代",
+        "vi": "Nhiều thế hệ",
+        "role": "Phạm vi đối tượng quyết định."
+      },
+      {
+        "ja": "このコースにしよう",
+        "vi": "Chọn khóa này thôi",
+        "role": "Chốt lựa chọn, số khóa suy ra từ tiêu chí."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "コース",
+        "Đối tượng",
+        "Mức phù hợp"
+      ],
+      "rows": [
+        [
+          "1",
+          "Vận động viên hướng chuyên nghiệp",
+          "Không khớp mục tiêu"
+        ],
+        [
+          "2",
+          "Học sinh tiểu học và THCS",
+          "Hướng dự phòng"
+        ],
+        [
+          "3",
+          "Trẻ em đến người lớn; sức khỏe cộng đồng",
+          "Khớp mục tiêu nhiều thế hệ"
+        ],
+        [
+          "4",
+          "Người cao tuổi",
+          "Phạm vi quá hẹp"
+        ]
+      ]
+    },
+    "biggestTrap": "Chọn khóa 2 vì lời gợi ý đầu tiên hoặc khóa 4 vì câu chuyện về mẹ.",
+    "transferableRule": "Phân biệt ví dụ tạo động lực với phạm vi đối tượng thực sự; ưu tiên lời tự xác định mục tiêu cuối cùng."
   }
 ]
