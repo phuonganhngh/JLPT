@@ -34,6 +34,19 @@ test('answer and timeline verification are independent', () => {
   assert.deepEqual(verifiedInterval(first,common),{start:12,end:66})
 })
 
+test('N1 Mondai 1–2 accept four numbered choices from a verified printed prompt', () => {
+  const data = {...first,level:'N1',mondai:1,choice_presentation:'printed',
+    options:['1','2','3','4'].map(id => ({id})),
+    question_text:[{type:'image',src:'source/n1-2010-07-m01-q1-booklet.webp'}]}
+  assert.equal(gradedQuestion(data),true)
+  assert.equal(gradedQuestion({...data,mondai:2}),true)
+  assert.equal(gradedQuestion({...data,level:'N3'}),false)
+  assert.equal(gradedQuestion({...data,question_text:[]}),false)
+  assert.equal(gradedQuestion({...data,options:data.options.slice(0,3)}),false)
+  assert.equal(gradedQuestion({...data,correct_answer:'5'}),false)
+  assert.equal(gradedQuestion({...data,answer_verification_status:'missing'}),false)
+})
+
 test('correct-only uses a verified independent source or remains unavailable', () => {
   const manager = createChoukaiAudioManager('https://example.test/audio/')
   assert.equal(manager(section,common,first,false).url,'https://example.test/audio/N1_2026-07_M05.mp3')

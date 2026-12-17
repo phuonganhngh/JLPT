@@ -88,10 +88,22 @@ export function choiceList(question) {
   })
 }
 
+export function hasPrintedChoices(question) {
+  return question?.level === 'N1' && [1, 2].includes(question.mondai)
+    && question.choice_presentation === 'printed'
+    && Array.isArray(question.question_text)
+    && question.question_text.some(block => block?.type === 'image'
+      && /^source\/[a-z0-9_/-]+\.webp$/i.test(block.src ?? ''))
+}
+
 export function gradedQuestion(question) {
   if (!question || question.data_status !== 'ready'
       || (question.answer_verification_status ?? question.verification_status) !== 'verified') return false
   const options = choiceList(question)
+  if (hasPrintedChoices(question)) {
+    return options.map(option => option.id).join(',') === '1,2,3,4'
+      && options.some(option => option.id === String(question.correct_answer))
+  }
   return options.length > 1 && new Set(options.map(option => option.id)).size === options.length
     && options.some(option => option.id === String(question.correct_answer))
     && (question.mondai > 2 || options.every(option => typeof option.text === 'string' && option.text.trim()))
