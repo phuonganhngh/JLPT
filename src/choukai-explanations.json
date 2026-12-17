@@ -1,0 +1,434 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2010-07",
+    "mondai": 3,
+    "status": "reviewed",
+    "sources": [
+      "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf (repository OCR)",
+      "Sequence 01(1).txt / Sequence 03.txt (Premiere transcript)",
+      "lessons.json (verified answer key)"
+    ],
+    "questionId": "n1-2010-07-m03-q1",
+    "questionNumber": 1,
+    "question": {
+      "ja": "留守番電話の内容はどのようなことですか。",
+      "vi": "Nội dung tin nhắn thoại là gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "約束を変更したい",
+      "vi": "Muốn thay đổi cuộc hẹn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "子供の世話をしてほしい",
+        "vi": "Muốn nhờ chăm sóc trẻ",
+        "analysis": "Tanaka nói chính mình sẽ chăm con của chị, không nhờ người nhận cuộc gọi chăm trẻ."
+      },
+      {
+        "index": 2,
+        "ja": "約束を変更したい",
+        "vi": "Muốn thay đổi cuộc hẹn",
+        "analysis": "Lời đề nghị chuyển cuộc hẹn ngày mai sang ngày khác là mục đích của cuộc gọi."
+      },
+      {
+        "index": 3,
+        "ja": "一緒に大阪に行きたい",
+        "vi": "Muốn cùng đi Osaka",
+        "analysis": "Người đi Osaka là chị gái; không có lời rủ người nhận đi cùng."
+      },
+      {
+        "index": 4,
+        "ja": "会う場所を決めたい",
+        "vi": "Muốn quyết định địa điểm gặp",
+        "analysis": "Thay đổi ngày, không phải địa điểm."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "姉の子供たちの面倒を私が見ることになりまして",
+        "highlight": "私が見る",
+        "vi": "Tôi sẽ phải chăm sóc các con của chị gái.",
+        "analysis": "私が xác định người chăm sóc là người gọi."
+      },
+      {
+        "ja": "別の日にしていただければと思いまして",
+        "highlight": "別の日にしていただければ",
+        "vi": "Tôi mong có thể chuyển sang một ngày khác.",
+        "analysis": "Lời đề nghị lịch sự; đối tượng bị lược là cuộc hẹn ngày mai đã nhắc trước đó."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "父がちょっと具合が悪くなりまして",
+        "vi": "Bố bị ốm.",
+        "key": false
+      },
+      {
+        "label": "理由",
+        "meaning": "Lý do",
+        "ja": "姉が大阪に行くことになったんです",
+        "vi": "Chị gái sẽ đi Osaka.",
+        "key": false
+      },
+      {
+        "label": "結果",
+        "meaning": "Hệ quả",
+        "ja": "姉の子供たちの面倒を私が見ることになりまして",
+        "vi": "Tôi sẽ chăm các con của chị.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Mục đích",
+        "ja": "別の日にしていただければと思いまして",
+        "vi": "Mong chuyển sang ngày khác.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "留守番電話",
+        "reading": "るすばんでんわ",
+        "vi": "Điện thoại có ghi lời nhắn"
+      },
+      {
+        "ja": "具合が悪い",
+        "reading": "ぐあいがわるい",
+        "vi": "Không khỏe"
+      },
+      {
+        "ja": "面倒を見る",
+        "reading": "めんどうをみる",
+        "vi": "Chăm sóc"
+      },
+      {
+        "ja": "約束",
+        "reading": "やくそく",
+        "vi": "Cuộc hẹn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ことになる",
+        "vi": "Được quyết định / thành ra phải",
+        "connection": "Vる／Vない＋ことになる",
+        "nuance": "Kết quả do hoàn cảnh hoặc quyết định, không nhất thiết do ý muốn cá nhân.",
+        "ja": "姉が大阪に行くことになったんです",
+        "translation": "Chị gái sẽ đi Osaka.",
+        "example": "来月から東京で働くことになりました。",
+        "exampleVi": "Tôi sẽ làm việc tại Tokyo từ tháng sau."
+      },
+      {
+        "pattern": "～ていただければと思う",
+        "vi": "Mong được ai đó làm…",
+        "connection": "Vて＋いただければと思う",
+        "nuance": "Đề nghị lịch sự, gián tiếp.",
+        "ja": "別の日にしていただければと思いまして",
+        "translation": "Tôi mong chuyển sang ngày khác.",
+        "example": "資料を送っていただければと思います。",
+        "exampleVi": "Tôi mong bạn gửi tài liệu."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "それで",
+        "vi": "Vì vậy",
+        "role": "Nối nguyên nhân với hệ quả."
+      },
+      {
+        "ja": "申し訳ないんですが",
+        "vi": "Rất xin lỗi, nhưng…",
+        "role": "Dẫn vào đề nghị khó nói."
+      },
+      {
+        "ja": "別の日",
+        "vi": "Ngày khác",
+        "role": "Xác định thay đổi thời gian."
+      }
+    ],
+    "biggestTrap": "Nghe thấy 子供の世話 hoặc 大阪 rồi chọn theo từ khóa mà bỏ qua chủ thể và mục đích cuộc gọi.",
+    "transferableRule": "Với tin nhắn thoại, tách lý do khỏi yêu cầu chính; chú ý lời đề nghị lịch sự cuối đoạn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2010-07",
+    "mondai": 3,
+    "status": "reviewed",
+    "sources": [
+      "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf (repository OCR)",
+      "Sequence 01(1).txt / Sequence 03.txt (Premiere transcript)",
+      "lessons.json (verified answer key)"
+    ],
+    "questionId": "n1-2010-07-m03-q2",
+    "questionNumber": 2,
+    "question": {
+      "ja": "女の人の話のテーマは何ですか。",
+      "vi": "Chủ đề câu chuyện của người phụ nữ là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "女優になったきっかけ",
+      "vi": "Cơ duyên trở thành nữ diễn viên"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "子どもの頃の思い出",
+        "vi": "Kỷ niệm thời thơ ấu",
+        "analysis": "Việc học nhạc chỉ là bối cảnh, không bao quát quá trình vào nghề."
+      },
+      {
+        "index": 2,
+        "ja": "大学時代の友人との思い出",
+        "vi": "Kỷ niệm với bạn thời đại học",
+        "analysis": "Người bạn là mắt xích dẫn đến diễn xuất, không phải chủ đề chính."
+      },
+      {
+        "index": 3,
+        "ja": "女優になったきっかけ",
+        "vi": "Cơ duyên trở thành nữ diễn viên",
+        "analysis": "Toàn đoạn giải thích từ chỗ không nghĩ đến nghề diễn đến khi được đạo diễn chú ý."
+      },
+      {
+        "index": 4,
+        "ja": "映画監督になったきっかけ",
+        "vi": "Cơ duyên trở thành đạo diễn điện ảnh",
+        "analysis": "Đạo diễn là người phát hiện cô, không phải nghề của cô."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "女優になるなんて、夢にも思っていませんでした",
+        "highlight": "夢にも思っていませんでした",
+        "vi": "Tôi chưa từng mơ rằng mình sẽ trở thành diễn viên.",
+        "analysis": "Đặt bối cảnh đối lập với kết quả."
+      },
+      {
+        "ja": "それで、この道に入りました",
+        "highlight": "この道に入りました",
+        "vi": "Vì thế tôi bước vào con đường này.",
+        "analysis": "この道 chỉ nghề diễn viên đã nhắc trước đó."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "楽器や歌を習ったりしていました",
+        "vi": "Từng học nhạc cụ và hát.",
+        "key": false
+      },
+      {
+        "label": "きっかけ",
+        "meaning": "Cơ duyên",
+        "ja": "ちょっとした役をやったんです",
+        "vi": "Đóng một vai nhỏ.",
+        "key": false
+      },
+      {
+        "label": "結果",
+        "meaning": "Kết quả",
+        "ja": "それで、この道に入りました",
+        "vi": "Từ đó bước vào nghề.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "演劇",
+        "reading": "えんげき",
+        "vi": "Kịch sân khấu"
+      },
+      {
+        "ja": "劇団",
+        "reading": "げきだん",
+        "vi": "Đoàn kịch"
+      },
+      {
+        "ja": "たまたま",
+        "reading": "たまたま",
+        "vi": "Tình cờ"
+      },
+      {
+        "ja": "声をかける",
+        "reading": "こえをかける",
+        "vi": "Bắt chuyện, ngỏ lời"
+      },
+      {
+        "ja": "きっかけ",
+        "reading": "きっかけ",
+        "vi": "Cơ duyên, tác nhân khởi đầu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～なんて",
+        "vi": "Việc… (thật khó tưởng tượng)",
+        "connection": "Cụm từ／mệnh đề＋なんて",
+        "nuance": "Thể hiện ngạc nhiên hoặc đánh giá.",
+        "ja": "女優になるなんて、夢にも思っていませんでした",
+        "translation": "Tôi chưa từng mơ sẽ trở thành diễn viên.",
+        "example": "海外で働くなんて、想像もしていませんでした。",
+        "exampleVi": "Tôi chưa từng tưởng tượng sẽ làm việc ở nước ngoài."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "でも",
+        "vi": "Nhưng",
+        "role": "Đối lập bối cảnh với nghề nghiệp sau này."
+      },
+      {
+        "ja": "それで",
+        "vi": "Vì thế",
+        "role": "Dẫn đến kết quả cuối cùng."
+      }
+    ],
+    "biggestTrap": "Chọn kỷ niệm thời thơ ấu hoặc bạn đại học vì chúng được kể chi tiết.",
+    "transferableRule": "Trong 概要理解, tìm kết quả mà toàn bộ các sự kiện trước đó cùng giải thích."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2010-07",
+    "mondai": 3,
+    "status": "reviewed",
+    "sources": [
+      "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf (repository OCR)",
+      "Sequence 01(1).txt / Sequence 03.txt (Premiere transcript)",
+      "lessons.json (verified answer key)"
+    ],
+    "questionId": "n1-2010-07-m03-q3",
+    "questionNumber": 3,
+    "question": {
+      "ja": "社長は自分の会社の商品についてどう考えていますか。",
+      "vi": "Giám đốc nghĩ thế nào về sản phẩm của công ty mình?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "昔からの味を大切にしたい",
+      "vi": "Muốn trân trọng hương vị truyền thống"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "いままでにない味を開発したい",
+        "vi": "Muốn phát triển hương vị chưa từng có",
+        "analysis": "Không phải định hướng được nêu; công ty muốn gợi lại hương vị cũ."
+      },
+      {
+        "index": 2,
+        "ja": "昔からの味を大切にしたい",
+        "vi": "Muốn trân trọng hương vị truyền thống",
+        "analysis": "Giám đốc coi truyền lại hương vị là truyền lại văn hóa."
+      },
+      {
+        "index": 3,
+        "ja": "若い人向けの商品を作りたい",
+        "vi": "Muốn làm sản phẩm cho giới trẻ",
+        "analysis": "Đây là xu hướng thị trường ở đầu đoạn, không phải chủ trương công ty."
+      },
+      {
+        "index": 4,
+        "ja": "刺激の少ない商品を作りたい",
+        "vi": "Muốn làm sản phẩm ít kích thích",
+        "analysis": "Việc giảm vị mạnh được mô tả như xu hướng chung, không phải kết luận về công ty."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "味を伝えることは文化を伝えること",
+        "highlight": "文化を伝える",
+        "vi": "Truyền lại hương vị là truyền lại văn hóa.",
+        "analysis": "Nêu quan điểm cốt lõi."
+      },
+      {
+        "ja": "子どものころに食べた味を思い出すような商品を作るようにしています",
+        "highlight": "食べた味を思い出す",
+        "vi": "Công ty cố gắng làm sản phẩm gợi nhớ hương vị từng ăn thời thơ ấu.",
+        "analysis": "Hành động cụ thể chứng minh định hướng giữ gìn hương vị cũ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Xu hướng",
+        "ja": "子どもや若い人でも食べやすいように",
+        "vi": "Để trẻ em và người trẻ cũng dễ ăn.",
+        "key": false
+      },
+      {
+        "label": "対比",
+        "meaning": "Đối chiếu",
+        "ja": "昔からの味が懐かしいという方からの意見も多く",
+        "vi": "Nhiều người nhớ hương vị xưa.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Định hướng",
+        "ja": "味を伝えることは文化を伝えること",
+        "vi": "Truyền hương vị là truyền văn hóa.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "工夫",
+        "reading": "くふう",
+        "vi": "Sáng kiến, cách cải tiến"
+      },
+      {
+        "ja": "懐かしい",
+        "reading": "なつかしい",
+        "vi": "Gợi nhớ, hoài niệm"
+      },
+      {
+        "ja": "わが社",
+        "reading": "わがしゃ",
+        "vi": "Công ty chúng tôi"
+      },
+      {
+        "ja": "伝える",
+        "reading": "つたえる",
+        "vi": "Truyền đạt, truyền lại"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようにしている",
+        "vi": "Cố gắng duy trì việc…",
+        "connection": "Vる／Vない＋ようにしている",
+        "nuance": "Chủ động thực hiện thường xuyên.",
+        "ja": "商品を作るようにしています",
+        "translation": "Công ty cố gắng làm sản phẩm như vậy.",
+        "example": "毎月売上を確認するようにしています。",
+        "exampleVi": "Tôi duy trì việc kiểm tra doanh thu mỗi tháng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "一方",
+        "vi": "Mặt khác",
+        "role": "Chuyển từ xu hướng chung sang quan điểm đối lập."
+      },
+      {
+        "ja": "わが社では",
+        "vi": "Ở công ty chúng tôi",
+        "role": "Đổi phạm vi sang đúng đối tượng câu hỏi."
+      }
+    ],
+    "biggestTrap": "Nhầm xu hướng thị trường với chiến lược của chính công ty.",
+    "transferableRule": "Khoanh đúng chủ thể câu hỏi; sau 一方 và わが社では, ưu tiên thông tin thuộc công ty được hỏi."
+  }
+]
