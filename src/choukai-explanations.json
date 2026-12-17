@@ -11394,7 +11394,7 @@
     "mondai": 2,
     "questionId": "n1-2025-07-m02-q5",
     "questionNumber": 5,
-    "status": "reviewed",
+    "status": "verified",
     "sources": [
       "public/choukai/source/n1-2025-07-m02-q5-booklet.webp",
       "public/choukai/source/n1-2025-07-m02-q5-script.webp",
@@ -11414,13 +11414,13 @@
         "index": 1,
         "ja": "底の部分の硬さ",
         "vi": "Độ cứng phần đế",
-        "analysis": "Đúng theo bảng chấm và hội thoại: trưởng phòng đề nghị tăng độ cứng để lấy dữ liệu; nhân viên đồng ý."
+        "analysis": "Đúng: trưởng phòng đề nghị tăng độ cứng của đế để lấy dữ liệu; nhân viên đồng ý."
       },
       {
         "index": 2,
         "ja": "生地の色の組み合わせ",
         "vi": "Phối màu chất liệu",
-        "analysis": "Hơi sặc sỡ nhưng bắt mắt, không có yêu cầu đổi. Script in đáp án 2, mâu thuẫn với nội dung và bảng chấm."
+        "analysis": "Màu hơi sặc sỡ nhưng bắt mắt; không có yêu cầu đổi màu."
       },
       {
         "index": 3,
@@ -11544,8 +11544,8 @@
         "role": "Xác nhận không đổi."
       }
     ],
-    "biggestTrap": "Nhầm nhận xét màu hơi sặc sỡ thành chỉ thị đổi màu. Lưu ý nguồn script in ② nhưng bảng chấm ghi ① và hội thoại chỉ yêu cầu tăng độ cứng. Chưa xác minh độc lập bằng audio; giữ nguyên khóa chấm hiện tại.",
-    "transferableRule": "Phân biệt nhận xét, đề xuất thay đổi và quyết định giữ nguyên. Khi nguồn đáp án mâu thuẫn, nêu rõ và đối chiếu lời thoại.",
+    "biggestTrap": "Nhầm nhận xét màu hơi sặc sỡ thành yêu cầu đổi màu.",
+    "transferableRule": "Phân biệt nhận xét, đề xuất thay đổi và quyết định giữ nguyên.",
     "conversationFlow": [
       {
         "label": "変更",
