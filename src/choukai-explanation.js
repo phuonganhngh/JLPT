@@ -94,6 +94,12 @@ export function bindExplanationControls(host,signal) {
     event.preventDefault();selectTab(tabs[next]);tabs[next].focus()
   },{signal})
 }
+const m4Evidence = x => { const a=x.correctAnswer; return section('決め手・意図・応答', '<div class="ce-m4-logic">'+arr(x.keyEvidence).map(v=>'<div class="ce-m4-signal"><p><strong>'+txt(v.highlight||v.ja)+'</strong></p>'+p(v.analysis,'ce-vi')+'</div>').join('')+'<div class="ce-m4-response"><span class="ce-meta">応答 · '+circ(a.index)+'</span>'+p(a.ja)+'</div></div>') }
+const listeningTips = x => { const techniques=table(['聞き取りのサイン','Nghĩa và vai trò'],arr(x.listeningTechniques).map(v=>row([txt(v.ja),p(v.vi)+p(v.role)]))); return section('聴解テクニック — Kỹ thuật nghe',techniques)+section('最大の罠・応用ポイント',panel('<h5>最大の罠</h5>'+p(x.biggestTrap)+'<h5>応用ポイント</h5>'+p(x.transferableRule))) }
+export function correctOnlyExplanation(entries,q) {
+  const x=explanationFor(entries,q)
+  return x?.mondai===4 ? '<div class="ce-body ce-m4">'+m4Evidence(x)+listeningTips(x)+'</div>' : '<p class="subtle ce-missing">聴解解説 · 準備中</p>'
+}
 export function renderExplanation(x) {
   const a=x.correctAnswer
   const options=table(['選択肢','Phân tích'],arr(x.optionAnalysis).map(o=>row([p(circ(o.index)+' '+o.ja),p(o.vi,'ce-vi')+p(o.analysis)],String(o.index)===String(a.index))))
@@ -105,7 +111,7 @@ export function renderExplanation(x) {
   const techniques=table(['聞き取りのサイン','Nghĩa và vai trò'],arr(x.listeningTechniques).map(v=>row([txt(v.ja),p(v.vi)+p(v.role)])))
   const matrix=x.decisionMatrix
   if (x.mondai===4) {
-    const groups=[['解説',section('選択肢の罠 — Bẫy đáp án',options)+section('決め手・意図・応答', '<div class="ce-m4-logic">'+arr(x.keyEvidence).map(v=>'<div class="ce-m4-signal"><p><strong>'+txt(v.highlight||v.ja)+'</strong></p>'+p(v.analysis,'ce-vi')+'</div>').join('')+'<div class="ce-m4-response"><span class="ce-meta">応答 · '+circ(a.index)+'</span>'+p(a.ja)+'</div></div>')],['語彙',section('重要語彙 — Từ vựng',vocab)+section('話し言葉 — Khẩu ngữ',spoken)+section('類似表現 — Phân biệt',comparisons)],['文法',section('重要文法 — Ngữ pháp trọng tâm',grammarTabs(x))],['コツ',section('聴解テクニック — Kỹ thuật nghe',techniques)+section('最大の罠・応用ポイント',panel('<h5>最大の罠</h5>'+p(x.biggestTrap)+'<h5>応用ポイント</h5>'+p(x.transferableRule)))],['練習',section('練習 — Luyện phản xạ',practice(x))]].filter(v=>v[1])
+    const groups=[['解説',section('選択肢の罠 — Bẫy đáp án',options)+m4Evidence(x)],['語彙',section('重要語彙 — Từ vựng',vocab)+section('話し言葉 — Khẩu ngữ',spoken)+section('類似表現 — Phân biệt',comparisons)],['文法',section('重要文法 — Ngữ pháp trọng tâm',grammarTabs(x))],['コツ',listeningTips(x)],['練習',section('練習 — Luyện phản xạ',practice(x))]].filter(v=>v[1])
     const id='ce-m4-'+txt(x.questionId)
     return '<div class="ce-body ce-m4">'+panel('<div class="ce-question">'+bilingual(x.question.ja,x.question.vi)+'</div><div class="ce-answer">'+p('正解：'+circ(a.index),'ce-meta')+'<strong>'+txt(a.ja)+'</strong>'+p(a.vi)+'</div>','ce-answer-card')+'<div class="ce-tabs ce-main-tabs"><div class="ce-tabbar" role="tablist" aria-label="聴解解説">'+groups.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+v[0]+'</button>').join('')+'</div>'+groups.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+v[1]+'</div>').join('')+'</div><p class="ce-meta">資料照合: '+txt(x.status==='verified'?'原本確認済み':'テキスト照合済み・原本確認待ち')+'</p></div>'
   }
