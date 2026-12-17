@@ -2342,5 +2342,851 @@
     ],
     "biggestTrap": "Chọn đặc điểm tốt của sản phẩm mà quên câu hỏi yêu cầu điểm khác biệt so với trước.",
     "transferableRule": "Lập hai nhóm 共通点 và 相違点; chỉ chọn đặc tính thay đổi. "
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 3,
+    "questionId": "n1-2026-07-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m03-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は何について話していますか？",
+      "vi": "Người phụ nữ đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "会社を立ち上げた理由",
+      "vi": "Lý do thành lập công ty"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "会社を立ち上げた理由",
+        "vi": "Lý do thành lập công ty",
+        "analysis": "Bao quát cả việc phát hiện công nghệ, các ứng dụng và mong muốn phổ biến công nghệ để thay đổi nhận thức."
+      },
+      {
+        "index": 2,
+        "ja": "洋服の素材へのこだわり",
+        "vi": "Sự chú trọng chất liệu quần áo",
+        "analysis": "Vải cotton là nguyên liệu tái chế, không phải tiêu chí chọn chất liệu để mặc."
+      },
+      {
+        "index": 3,
+        "ja": "布をリサイクルする為の条件",
+        "vi": "Điều kiện để tái chế vải",
+        "analysis": "Bài nêu công nghệ và ứng dụng, không trình bày các điều kiện cần để tái chế."
+      },
+      {
+        "index": 4,
+        "ja": "ファッション業界の課題",
+        "vi": "Thách thức của ngành thời trang",
+        "analysis": "Việc vứt quần áo là bối cảnh, không có phân tích toàn ngành."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "このような技術があることをより多くの方に知っていただくために、事業を起こすに至りました。",
+        "highlight": "事業を起こすに至りました",
+        "vi": "Để nhiều người biết đến công nghệ này hơn, tôi đã đi đến quyết định khởi nghiệp.",
+        "analysis": "Nêu trực tiếp mục đích thành lập doanh nghiệp."
+      },
+      {
+        "ja": "人々の意識を変えられるように努めます。",
+        "highlight": "意識を変えられるように",
+        "vi": "Tôi sẽ nỗ lực để có thể thay đổi nhận thức của mọi người.",
+        "analysis": "Khẳng định mục tiêu rộng hơn của việc khởi nghiệp."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "着なくなった服は捨ててしまう",
+        "vi": "Quần áo không mặc nữa thường bị bỏ.",
+        "key": false
+      },
+      {
+        "label": "着目",
+        "meaning": "Phát hiện",
+        "ja": "綿の布を紙に作り変える技術",
+        "vi": "Công nghệ biến vải cotton thành giấy.",
+        "key": false
+      },
+      {
+        "label": "具体例",
+        "meaning": "Minh họa",
+        "ja": "清涼飲料水のラベルやコースター",
+        "vi": "Ứng dụng như nhãn đồ uống, đế lót cốc.",
+        "key": false
+      },
+      {
+        "label": "目的",
+        "meaning": "Mục đích",
+        "ja": "より多くの方に知っていただくために",
+        "vi": "Khởi nghiệp để phổ biến công nghệ.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "衣類",
+        "reading": "いるい",
+        "vi": "Quần áo"
+      },
+      {
+        "ja": "綿",
+        "reading": "めん",
+        "vi": "Cotton"
+      },
+      {
+        "ja": "着目",
+        "reading": "ちゃくもく",
+        "vi": "Chú ý, tập trung vào"
+      },
+      {
+        "ja": "起業",
+        "reading": "きぎょう",
+        "vi": "Khởi nghiệp"
+      },
+      {
+        "ja": "水をはじく",
+        "reading": "みずをはじく",
+        "vi": "Đẩy nước, không thấm nước"
+      },
+      {
+        "ja": "立ち上げる",
+        "reading": "たちあげる",
+        "vi": "Thành lập, khởi động"
+      },
+      {
+        "ja": "努める",
+        "reading": "つとめる",
+        "vi": "Nỗ lực"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に至る",
+        "vi": "Đi đến mức / đi đến kết quả…",
+        "connection": "Vる／N＋に至る",
+        "nuance": "Nhấn mạnh kết quả của một quá trình.",
+        "ja": "事業を起こすに至りました。",
+        "translation": "Tôi đã đi đến quyết định khởi nghiệp.",
+        "example": "調査を重ね、新サービスを導入するに至りました。",
+        "exampleVi": "Sau nhiều lần khảo sát, chúng tôi đã đi đến việc triển khai dịch vụ mới."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "ものって",
+        "standard": "ものというのは",
+        "vi": "Những thứ…; って nêu chủ đề trong văn nói."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "特に",
+        "vi": "Đặc biệt",
+        "role": "Thu hẹp nguyên liệu được chú ý."
+      },
+      {
+        "ja": "ために",
+        "vi": "Để",
+        "role": "Nêu mục đích khởi nghiệp."
+      },
+      {
+        "ja": "に至りました",
+        "vi": "Đã đi đến",
+        "role": "Kết nối quá trình với kết quả."
+      }
+    ],
+    "biggestTrap": "Nghe nhiều tên vật liệu và sản phẩm rồi tưởng bài giải thích kỹ thuật tái chế.",
+    "transferableRule": "Trong 概要理解, tìm mục đích bao quát các ví dụ; phân biệt phương tiện với mục tiêu."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 3,
+    "questionId": "n1-2026-07-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m03-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "アナウンサーは無人タクシーの何について話していますか？",
+      "vi": "Phát thanh viên nói về khía cạnh nào của taxi không người lái?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "実用化における問題点",
+      "vi": "Các vấn đề khi đưa vào sử dụng thực tế"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "安全な乗り方",
+        "vi": "Cách đi xe an toàn",
+        "analysis": "Không hướng dẫn hành khách cách sử dụng xe."
+      },
+      {
+        "index": 2,
+        "ja": "開発のプロセス",
+        "vi": "Quy trình phát triển",
+        "analysis": "Chỉ nêu các hãng đang đầu tư phát triển, không mô tả các bước."
+      },
+      {
+        "index": 3,
+        "ja": "実用化における問題点",
+        "vi": "Các vấn đề khi đưa vào sử dụng thực tế",
+        "analysis": "Bao quát trở ngại giao thông, tai nạn, pháp luật và thời gian cần để sử dụng an tâm."
+      },
+      {
+        "index": 4,
+        "ja": "自動運転の仕組み",
+        "vi": "Cơ chế tự lái",
+        "analysis": "Không giải thích cảm biến, điều khiển hoặc cơ chế vận hành."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "大きな期待が寄せられる一方、課題も見られます。",
+        "highlight": "一方、課題も見られます",
+        "vi": "Một mặt được kỳ vọng lớn, mặt khác cũng xuất hiện những vấn đề.",
+        "analysis": "Chuyển từ kỳ vọng sang luận điểm chính."
+      },
+      {
+        "ja": "その他法律についても整える必要があり、安心して利用できるようになるまでにはもう少し時間がかかりそうです。",
+        "highlight": "法律についても整える必要",
+        "vi": "Ngoài ra còn cần hoàn thiện pháp luật, có vẻ phải mất thêm thời gian mới có thể sử dụng an tâm.",
+        "analysis": "Kết luận về rào cản thực dụng hóa."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "ドライバー不足を解消するアイディア",
+        "vi": "Giải pháp thiếu tài xế.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "Chuyển ý",
+        "ja": "課題も見られます",
+        "vi": "Xuất hiện vấn đề.",
+        "key": true
+      },
+      {
+        "label": "具体例",
+        "meaning": "Ví dụ",
+        "ja": "急な停止で交通の妨げ",
+        "vi": "Dừng đột ngột cản trở giao thông, có tai nạn.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "もう少し時間がかかりそう",
+        "vi": "Cần thêm thời gian và hoàn thiện luật.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "無人",
+        "reading": "むじん",
+        "vi": "Không người điều khiển"
+      },
+      {
+        "ja": "解消",
+        "reading": "かいしょう",
+        "vi": "Giải quyết, xóa bỏ"
+      },
+      {
+        "ja": "期待が寄せられる",
+        "reading": "きたいがよせられる",
+        "vi": "Được kỳ vọng"
+      },
+      {
+        "ja": "試験的",
+        "reading": "しけんてき",
+        "vi": "Mang tính thử nghiệm"
+      },
+      {
+        "ja": "妨げ",
+        "reading": "さまたげ",
+        "vi": "Sự cản trở"
+      },
+      {
+        "ja": "実用化",
+        "reading": "じつようか",
+        "vi": "Đưa vào sử dụng thực tế"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～一方",
+        "vi": "Mặt khác / trong khi…",
+        "connection": "Thể thường＋一方 (で)",
+        "nuance": "Đặt hai mặt tương phản cạnh nhau.",
+        "ja": "大きな期待が寄せられる一方、課題も見られます。",
+        "translation": "Được kỳ vọng lớn nhưng cũng có vấn đề.",
+        "example": "予約が増える一方、人手不足も深刻になっています。",
+        "exampleVi": "Lượng đặt phòng tăng nhưng thiếu nhân lực cũng nghiêm trọng hơn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "力を入れる",
+        "vi": "Dồn công sức",
+        "role": "Giới thiệu bối cảnh phát triển."
+      },
+      {
+        "ja": "一方",
+        "vi": "Mặt khác",
+        "role": "Chuyển sang vấn đề."
+      },
+      {
+        "ja": "その他",
+        "vi": "Ngoài ra",
+        "role": "Bổ sung rào cản pháp luật."
+      }
+    ],
+    "biggestTrap": "Chọn 開発 vì xuất hiện ngay đầu bài hoặc 安全 vì xuất hiện cuối bài.",
+    "transferableRule": "Tìm điểm chuyển hướng và chủ đề chung của các ví dụ sau đó."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 3,
+    "questionId": "n1-2026-07-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m03-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "栄養士は野菜の何について話していますか？",
+      "vi": "Chuyên gia dinh dưỡng nói về khía cạnh nào của rau?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "調理法によって異なる利点と欠点",
+      "vi": "Ưu và nhược điểm khác nhau tùy cách chế biến"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "美味しく食べる為の工夫",
+        "vi": "Cách chế biến để ăn ngon",
+        "analysis": "Không bàn về hương vị hay mẹo nấu ngon."
+      },
+      {
+        "index": 2,
+        "ja": "食べる量と健康の関係",
+        "vi": "Quan hệ giữa lượng ăn và sức khỏe",
+        "analysis": "Lượng ăn chỉ là một khía cạnh trong so sánh rau chín và sống."
+      },
+      {
+        "index": 3,
+        "ja": "たくさん食べた方がいいわけ",
+        "vi": "Lý do nên ăn nhiều",
+        "analysis": "Bài còn cảnh báo ăn quá nhiều rau sống khi tiêu hóa yếu."
+      },
+      {
+        "index": 4,
+        "ja": "調理法によって異なる利点と欠点",
+        "vi": "Ưu và nhược điểm khác nhau tùy cách chế biến",
+        "analysis": "Bao quát cả lợi ích và hạn chế của rau chín lẫn rau sống, dẫn tới kết luận kết hợp hai loại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "一度にたくさん食べられる上に消化しやすいです。",
+        "highlight": "上に消化しやすい",
+        "vi": "Có thể ăn nhiều cùng lúc, hơn nữa dễ tiêu hóa.",
+        "analysis": "Ưu điểm của rau nấu chín."
+      },
+      {
+        "ja": "温野菜に比べ、消化吸収に時間がかかります。",
+        "highlight": "温野菜に比べ",
+        "vi": "So với rau chín, mất nhiều thời gian để tiêu hóa và hấp thu.",
+        "analysis": "Nhược điểm của rau sống."
+      },
+      {
+        "ja": "温野菜と生野菜、上手に組み合わせて食べるのが理想的ですね。",
+        "highlight": "組み合わせて食べる",
+        "vi": "Lý tưởng là kết hợp khéo léo rau chín và rau sống.",
+        "analysis": "Kết luận dựa trên hai mặt của mỗi cách ăn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "温野菜",
+        "meaning": "Rau chín",
+        "ja": "かさが減り、消化しやすい",
+        "vi": "Giảm thể tích, dễ tiêu; bài cũng nêu hao hụt dưỡng chất.",
+        "key": false
+      },
+      {
+        "label": "生野菜",
+        "meaning": "Rau sống",
+        "ja": "豊富なビタミンや食物繊維",
+        "vi": "Tiếp nhận dưỡng chất, nhưng tiêu hóa lâu.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "上手に組み合わせて食べる",
+        "vi": "Kết hợp hai loại.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "欠かせない",
+        "reading": "かかせない",
+        "vi": "Không thể thiếu"
+      },
+      {
+        "ja": "茹でる",
+        "reading": "ゆでる",
+        "vi": "Luộc"
+      },
+      {
+        "ja": "かさ",
+        "reading": "かさ",
+        "vi": "Thể tích"
+      },
+      {
+        "ja": "流出",
+        "reading": "りゅうしゅつ",
+        "vi": "Chảy ra, thất thoát"
+      },
+      {
+        "ja": "食物繊維",
+        "reading": "しょくもつせんい",
+        "vi": "Chất xơ"
+      },
+      {
+        "ja": "消化吸収",
+        "reading": "しょうかきゅうしゅう",
+        "vi": "Tiêu hóa và hấp thu"
+      },
+      {
+        "ja": "胃腸",
+        "reading": "いちょう",
+        "vi": "Dạ dày và ruột"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～上に",
+        "vi": "Hơn nữa",
+        "connection": "Thể thường＋上に (ナAな／Nの)",
+        "nuance": "Bổ sung đặc điểm cùng chiều.",
+        "ja": "一度にたくさん食べられる上に消化しやすいです。",
+        "translation": "Có thể ăn nhiều cùng lúc, hơn nữa dễ tiêu hóa.",
+        "example": "駅に近い上に、温泉もあります。",
+        "exampleVi": "Vừa gần ga, lại có suối nước nóng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "ただ",
+        "vi": "Tuy nhiên",
+        "role": "Chuyển sang hạn chế của rau chín."
+      },
+      {
+        "ja": "一方",
+        "vi": "Mặt khác",
+        "role": "Chuyển sang rau sống."
+      },
+      {
+        "ja": "に比べ",
+        "vi": "So với",
+        "role": "Đối chiếu hai cách ăn."
+      }
+    ],
+    "biggestTrap": "Chọn một lợi ích hoặc cảnh báo riêng lẻ thay vì chủ đề so sánh toàn bài.",
+    "transferableRule": "Khi nghe A và B cùng ưu nhược điểm, ưu tiên đáp án bao quát cả hai.",
+    "decisionMatrix": {
+      "headers": [
+        "調理法",
+        "Lợi ích trong bài",
+        "Hạn chế trong bài"
+      ],
+      "rows": [
+        [
+          "温野菜",
+          "Giảm thể tích, dễ tiêu",
+          "Hao hụt một số dưỡng chất"
+        ],
+        [
+          "生野菜",
+          "Tiếp nhận vitamin, chất xơ",
+          "Tiêu hóa lâu; ăn quá nhiều khi tiêu hóa yếu có thể gây gánh nặng"
+        ]
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 3,
+    "questionId": "n1-2026-07-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m03-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "先生は何について話していますか？",
+      "vi": "Giảng viên đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "台風による恩恵",
+      "vi": "Lợi ích do bão mang lại"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "台風による恩恵",
+        "vi": "Lợi ích do bão mang lại",
+        "analysis": "Bao quát điều hòa nhiệt độ biển, môi trường sinh vật và nguồn nước."
+      },
+      {
+        "index": 2,
+        "ja": "台風の進路",
+        "vi": "Đường đi của bão",
+        "analysis": "Nơi bão đi qua chỉ liên quan đến lượng mưa; không dự báo hay phân tích đường đi."
+      },
+      {
+        "index": 3,
+        "ja": "台風から環境を守る方法",
+        "vi": "Cách bảo vệ môi trường khỏi bão",
+        "analysis": "Bài mô tả tác động có lợi của bão, không nêu biện pháp bảo vệ khỏi bão."
+      },
+      {
+        "index": 4,
+        "ja": "台風が発生する原因",
+        "vi": "Nguyên nhân hình thành bão",
+        "analysis": "Chỉ giới thiệu mùa bão, không giải thích nguyên nhân hình thành."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "海の表面近くの温度が高くなりすぎるのを抑えられます。",
+        "highlight": "高くなりすぎるのを抑えられます",
+        "vi": "Có thể hạn chế nhiệt độ gần mặt biển tăng quá cao.",
+        "analysis": "Một tác động có lợi."
+      },
+      {
+        "ja": "海の生物が住みやすい環境になります。",
+        "highlight": "住みやすい環境",
+        "vi": "Trở thành môi trường thuận lợi cho sinh vật biển.",
+        "analysis": "Lợi ích sinh thái."
+      },
+      {
+        "ja": "農業用や生活用など資源としての水が得られます。",
+        "highlight": "資源としての水が得られます",
+        "vi": "Có được nước làm tài nguyên cho nông nghiệp và sinh hoạt.",
+        "analysis": "Lợi ích nguồn nước."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "夏から秋にかけて",
+        "vi": "Bão thường xuất hiện từ hè đến thu.",
+        "key": false
+      },
+      {
+        "label": "恩恵①",
+        "meaning": "Lợi ích 1",
+        "ja": "海の表面近くの温度",
+        "vi": "Hạn chế nhiệt độ biển tăng quá cao.",
+        "key": true
+      },
+      {
+        "label": "恩恵②",
+        "meaning": "Lợi ích 2",
+        "ja": "酸素や栄養分がよく混ざり",
+        "vi": "Oxy và dưỡng chất hòa trộn, thuận lợi cho sinh vật.",
+        "key": true
+      },
+      {
+        "label": "恩恵③",
+        "meaning": "Lợi ích 3",
+        "ja": "資源としての水",
+        "vi": "Cung cấp nguồn nước.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "台風",
+        "reading": "たいふう",
+        "vi": "Bão"
+      },
+      {
+        "ja": "通過",
+        "reading": "つうか",
+        "vi": "Đi qua"
+      },
+      {
+        "ja": "かき混ぜる",
+        "reading": "かきまぜる",
+        "vi": "Khuấy trộn"
+      },
+      {
+        "ja": "抑える",
+        "reading": "おさえる",
+        "vi": "Hạn chế"
+      },
+      {
+        "ja": "栄養分",
+        "reading": "えいようぶん",
+        "vi": "Chất dinh dưỡng"
+      },
+      {
+        "ja": "資源",
+        "reading": "しげん",
+        "vi": "Tài nguyên"
+      },
+      {
+        "ja": "恩恵",
+        "reading": "おんけい",
+        "vi": "Lợi ích được hưởng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～から～にかけて",
+        "vi": "Từ… đến…",
+        "connection": "N＋から＋N＋にかけて",
+        "nuance": "Khoảng thời gian hoặc không gian có ranh giới tương đối.",
+        "ja": "台風は夏から秋にかけて多く発生します。",
+        "translation": "Bão xuất hiện nhiều từ hè đến thu.",
+        "example": "12月から2月にかけて観光客が増えます。",
+        "exampleVi": "Khách du lịch tăng từ tháng 12 đến tháng 2."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "通過すると",
+        "vi": "Khi đi qua",
+        "role": "Nêu hệ quả, không phải nguyên nhân hình thành."
+      },
+      {
+        "ja": "この時",
+        "vi": "Lúc này",
+        "role": "Liên kết hiện tượng khuấy trộn với lợi ích sinh thái."
+      },
+      {
+        "ja": "また",
+        "vi": "Ngoài ra",
+        "role": "Bổ sung lợi ích nguồn nước."
+      }
+    ],
+    "biggestTrap": "Dựa vào kiến thức thường gặp về thiệt hại do bão thay vì nội dung thực tế bài nghe.",
+    "transferableRule": "Gom các hệ quả được nêu thành một chủ đề; không để kiến thức ngoài bài chi phối."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 3,
+    "questionId": "n1-2026-07-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m03-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は何について話していますか？",
+      "vi": "Chuyên gia đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "恐竜の足跡からわかること",
+      "vi": "Những điều có thể biết từ dấu chân khủng long"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "最近発見された恐竜の化石",
+        "vi": "Hóa thạch khủng long mới được phát hiện",
+        "analysis": "Không có thông tin về phát hiện gần đây."
+      },
+      {
+        "index": 2,
+        "ja": "恐竜の骨や歯の研究成果",
+        "vi": "Kết quả nghiên cứu xương và răng khủng long",
+        "analysis": "Xương và răng chỉ dùng làm đối chiếu với dấu chân."
+      },
+      {
+        "index": 3,
+        "ja": "恐竜の化石が見つかりやすい場所",
+        "vi": "Nơi dễ tìm thấy hóa thạch khủng long",
+        "analysis": "Không giải thích địa điểm tìm hóa thạch."
+      },
+      {
+        "index": 4,
+        "ja": "恐竜の足跡からわかること",
+        "vi": "Những điều có thể biết từ dấu chân khủng long",
+        "analysis": "Bao quát nhận dạng loài, chiều cao hông, tốc độ, sống theo đàn và dấu hiệu chấn thương."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "それを見ると恐竜の大まかな種類が識別できます。",
+        "highlight": "大まかな種類が識別できます",
+        "vi": "Nhìn vào đó có thể nhận dạng loại khủng long một cách khái quát.",
+        "analysis": "それ chỉ dấu chân hóa thạch vừa được giới thiệu."
+      },
+      {
+        "ja": "歩幅から歩行の速度を推定することもできます。",
+        "highlight": "歩行の速度を推定",
+        "vi": "Cũng có thể ước tính tốc độ đi từ độ dài bước chân.",
+        "analysis": "Ví dụ thông tin suy ra từ dấu chân."
+      },
+      {
+        "ja": "骨や歯の化石だけからは定かにできない多くのことを語りかけてくれます。",
+        "highlight": "骨や歯の化石だけからは定かにできない",
+        "vi": "Chúng cho ta biết nhiều điều không thể xác định chỉ từ hóa thạch xương và răng.",
+        "analysis": "Chủ thể lược bỏ là dấu chân; kết luận về giá trị thông tin của chúng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Mở đầu",
+        "ja": "骨や歯をイメージしますが",
+        "vi": "Thường nghĩ đến xương và răng.",
+        "key": false
+      },
+      {
+        "label": "主題",
+        "meaning": "Chủ đề",
+        "ja": "足跡も化石として残っています",
+        "vi": "Dấu chân cũng lưu lại dưới dạng hóa thạch.",
+        "key": true
+      },
+      {
+        "label": "具体例",
+        "meaning": "Ví dụ",
+        "ja": "種類／腰の高さ／歩行の速度",
+        "vi": "Loại, chiều cao hông, tốc độ; thêm tập tính và chấn thương.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "多くのことを語りかけてくれます",
+        "vi": "Dấu chân cung cấp thông tin bổ sung.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "化石",
+        "reading": "かせき",
+        "vi": "Hóa thạch"
+      },
+      {
+        "ja": "足跡",
+        "reading": "あしあと",
+        "vi": "Dấu chân"
+      },
+      {
+        "ja": "大まか",
+        "reading": "おおまか",
+        "vi": "Khái quát"
+      },
+      {
+        "ja": "識別",
+        "reading": "しきべつ",
+        "vi": "Nhận dạng"
+      },
+      {
+        "ja": "把握",
+        "reading": "はあく",
+        "vi": "Nắm bắt"
+      },
+      {
+        "ja": "歩幅",
+        "reading": "ほはば",
+        "vi": "Độ dài bước chân"
+      },
+      {
+        "ja": "推定",
+        "reading": "すいてい",
+        "vi": "Ước tính"
+      },
+      {
+        "ja": "手がかり",
+        "reading": "てがかり",
+        "vi": "Manh mối"
+      },
+      {
+        "ja": "定か",
+        "reading": "さだか",
+        "vi": "Rõ ràng, chắc chắn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～かどうか",
+        "vi": "Có… hay không",
+        "connection": "Thể thường＋かどうか (N／ナA bỏ だ)",
+        "nuance": "Biểu thị câu hỏi có/không nằm trong mệnh đề.",
+        "ja": "群れで生活していたかどうか",
+        "translation": "Có sống theo đàn hay không.",
+        "example": "予約が確定したかどうか確認します。",
+        "exampleVi": "Tôi sẽ xác nhận đặt phòng đã được chốt hay chưa."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "というと",
+        "vi": "Nói đến…",
+        "role": "Gợi liên tưởng thông thường để dẫn nhập."
+      },
+      {
+        "ja": "それを見ると",
+        "vi": "Nhìn vào đó",
+        "role": "Liên kết với dấu chân."
+      },
+      {
+        "ja": "他にも",
+        "vi": "Ngoài ra còn",
+        "role": "Mở rộng các thông tin có thể suy ra."
+      }
+    ],
+    "biggestTrap": "Chọn xương và răng vì xuất hiện cả đầu lẫn cuối bài.",
+    "transferableRule": "Theo dõi đại từ và chủ thể bị lược; xác định đối tượng chung của toàn bộ ví dụ."
   }
 ]
