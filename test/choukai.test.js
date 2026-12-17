@@ -152,3 +152,32 @@ test('Sequence 02 adds only 114 new verified N1 M1–2 intervals and retains 201
   }
   assert.equal(alignment.clips.filter(c=>/^n1-2010-(07|12)-m0[12]-q\d+$/.test(c.question_id)).length,26)
 })
+
+test('Sequence 03 adds 13 verified intervals for December 2015 without replacing existing clips', async () => {
+  const {readFile} = await import('node:fs/promises')
+  const read = async name => JSON.parse(await readFile(new URL('../public/choukai/' + name, import.meta.url), 'utf8'))
+  const [catalog, lessons, alignment, starts] = await Promise.all(['audio.json','lessons.json','alignment.json','section-starts.json'].map(read))
+  const target = /^n1-2015-12-m0[12]-q\d+$/
+  const clips = alignment.clips.filter(c=>target.test(c.question_id))
+  const questions = lessons.questions.filter(q=>target.test(q.question_id))
+  assert.equal(questions.length,13)
+  assert.equal(clips.length,13)
+  assert.equal(new Set(alignment.clips.map(c=>c.question_id)).size,alignment.clips.length)
+  for (const m of [1,2]) {
+    const audioFile = `N1_2015-12_M0${m}.mp3`
+    const section = catalog.sections.find(s=>s.audio_file===audioFile)
+    const group = clips.filter(c=>c.audio_file===audioFile).sort((a,b)=>a.audio_start-b.audio_start)
+    assert.equal(group.length,m===1?6:7)
+    assert.equal(group[0].audio_start,starts.starts[audioFile])
+    for (const [i,c] of group.entries()) {
+      const q = questions.find(q=>q.question_id===c.question_id)
+      assert.ok(gradedQuestion(q) && q.script?.length)
+      assert.equal(q.question_number,i+1)
+      assert.equal(q.mondai,m)
+      assert.equal(c.timestamp_verification_status,'verified')
+      assert.deepEqual(verifiedInterval({...q,...c},undefined,audioFile),{start:c.audio_start,end:c.audio_end})
+      assert.ok(c.audio_start>=0 && c.audio_end>c.audio_start && c.audio_end<=section.duration)
+      if (i) assert.ok(group[i-1].audio_end<c.audio_start)
+    }
+  }
+})
