@@ -165,7 +165,7 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     ${gradeable.length !== state.questions.length ? '<p class="subtle">一部の設問は教材準備中です。</p>' : ''}
     ${button('full-submit','採点する',pending || !gradeable.length || answers.size !== gradeable.length ? 'disabled' : '')}`
   const score = gradeable.filter(q => answers.get(q.question_id) === String(q.correct_answer)).length
-  const marks = gradeable.map(q => `<span>${e(q.question_label ?? q.question_number)} ${answers.get(q.question_id) === String(q.correct_answer) ? '○' : '×'}</span>`).join(' ')
+  const marks = gradeable.map((q,i) => { const correct=answers.get(q.question_id) === String(q.correct_answer); return `<button type="button" class="ce-mark ${correct?'ce-correct':'ce-wrong'}" data-ce-pick="${i}" aria-pressed="${i===0}" data-ce-correct="${correct}">${e(q.question_label ?? q.question_number)} ${correct?'○':'×'}</button>` }).join(' ')
   const seen = new Set()
   const original = blocks => blocks.flat(Infinity).filter(has).filter(block => {
     const key = typeof block === 'object' && block.src ? block.src : JSON.stringify(block)
@@ -175,11 +175,11 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
   const script = content(state.section?.full_script, true)
   const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
   return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
-    <p class="choukai-full-marks">${marks}</p><h3>スクリプト</h3>
+    <div class="ce-result-nav"><div class="ce-filter"><button type="button" data-ce-filter="all" aria-pressed="true">すべて</button><button type="button" data-ce-filter="wrong" aria-pressed="false">間違えた問題</button></div><div class="ce-marks">${marks}</div></div><h3>スクリプト</h3>
     ${script ? `<div class="choukai-full-script">${script}</div>` :
       '<p class="subtle">全文スクリプトは準備中です。</p>'}
     ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
-    <div class="choukai-review">${state.questions.map(q => answerExplanation(explanations, q, submitted)).join('')}</div>
+    <div class="choukai-review ce-question-reviews">${gradeable.map((q,i) => `<section data-ce-review-index="${i}" ${i?"hidden":""}><h3 tabindex="-1">聴解解説 · ${e(q.question_label ?? q.question_number)}番</h3>${answerExplanation(explanations, q, submitted)}</section>`).join('')}</div>
     ${button('full-reset','もう一度')}`
 }
 
@@ -187,6 +187,32 @@ export function mountChoukai(host, ctx, saveAnswer) {
   const controller = new AbortController()
   const { signal } = controller
   bindExplanationControls(host, signal)
+  host.addEventListener('click', event => {
+    const pick=event.target.closest('[data-ce-pick]')
+    const filter=event.target.closest('[data-ce-filter]')
+    if(!pick&&!filter)return
+    const nav=host.querySelector('.ce-result-nav')
+    if(!nav)return
+    const marks=[...nav.querySelectorAll('[data-ce-pick]')]
+    const select=(mark,scroll)=>{
+      if(!mark)return
+      marks.forEach(m=>m.setAttribute('aria-pressed',String(m===mark)))
+      host.querySelectorAll('[data-ce-review-index]').forEach(p=>{
+        p.hidden=p.dataset.ceReviewIndex!==mark.dataset.cePick
+        if(!p.hidden&&scroll){p.querySelector('h3')?.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
+      })
+    }
+    if(pick){select(pick,true);return}
+    const wrong=filter.dataset.ceFilter==='wrong'
+    nav.querySelectorAll('[data-ce-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===filter)))
+    marks.forEach(m=>m.hidden=wrong&&m.dataset.ceCorrect==='true')
+    const active=marks.find(m=>m.getAttribute('aria-pressed')==='true'&&!m.hidden)
+    if(!active){
+      const next=marks.find(m=>!m.hidden)
+      if(next)select(next,false)
+      else {marks.forEach(m=>m.setAttribute('aria-pressed','false'));host.querySelectorAll('[data-ce-review-index]').forEach(p=>p.hidden=true)}
+    }
+  }, {signal})
   let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
   const answers = new Map()
