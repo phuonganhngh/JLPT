@@ -6,7 +6,7 @@ import {
 import './choukai.css'
 import './choukai-explanation.css'
 import explanations from './choukai-explanations.json'
-import { answerExplanation } from './choukai-explanation.js'
+import { answerExplanation, explanationFor, bindExplanationControls } from './choukai-explanation.js'
 
 const base = new URL(import.meta.env.BASE_URL, location.href)
 const curriculumBase = new URL(
@@ -132,7 +132,7 @@ function exercise(state, correctOnly, result) {
   const showMissingPanels = state.level !== 'N1' || showText
   const panels = [['スクリプト', script], [guidanceTitle, guidance]].map(([title, blocks]) =>
     blocks.length ? `<details><summary>${title}</summary>${content(blocks)}</details>` :
-      showMissingPanels ? `<button type="button" class="button secondary" disabled>${title} · 教材準備中</button>` : '').join('')
+      showMissingPanels && !(title === guidanceTitle && explanationFor(explanations, question)) ? `<button type="button" class="button secondary" disabled>${title} · 教材準備中</button>` : '').join('')
   const prompt = showText || integratedListening ? content(question.question_text) : ''
   return `${content(group?.references)}${content(question.references)}${prompt}
     ${choices.length && (gradeable || !showText) ? `<div class="choukai-options" aria-label="選択肢">${answers}</div>` : ''}
@@ -186,6 +186,7 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
 export function mountChoukai(host, ctx, saveAnswer) {
   const controller = new AbortController()
   const { signal } = controller
+  bindExplanationControls(host, signal)
   let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
   const answers = new Map()
