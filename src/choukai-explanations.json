@@ -13930,5 +13930,844 @@
     ],
     "biggestTrap": "Hiểu phủ định kép thành không muốn giúp hoặc suy ra người mới đã tự làm được.",
     "transferableRule": "Nhận diện toàn bộ ～ずにはいられない như một cấu trúc khẳng định thôi thúc mạnh."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 5,
+    "questionId": "n1-2025-07-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m05-q1-8-printed.webp",
+      "public/choukai/source/n1-2025-07-m05-q1-9-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "今年のハイキングはどのコースにしますか。",
+      "vi": "Năm nay nhóm sẽ chọn tuyến đi bộ đường dài nào?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "２番コース",
+      "vi": "Tuyến 2"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "１番コース",
+        "vi": "Tuyến 1",
+        "analysis": "Nữ 2 đề xuất vì rộng, phù hợp người mới; nam lưu ý tuyến phổ biến nên thường đông, không đáp ứng tiêu chí ít đông."
+      },
+      {
+        "index": 2,
+        "ja": "２番コース",
+        "vi": "Tuyến 2",
+        "analysis": "Nữ 2 đề xuất vì ít người, đường thoai thoải, có thể vừa đi vừa trò chuyện. Khớp cả mục tiêu giao lưu và điều kiện cuối của trưởng nhóm."
+      },
+      {
+        "index": 3,
+        "ja": "３番コース",
+        "vi": "Tuyến 3",
+        "analysis": "Nam thích cảnh ven suối và thác nhỏ, nhưng có đoạn dốc; trưởng nhóm dành tuyến đẹp cho dịp khác."
+      },
+      {
+        "index": 4,
+        "ja": "４番コース",
+        "vi": "Tuyến 4",
+        "analysis": "Nam đề xuất vì rừng đẹp, dễ chịu, nhưng đường chưa được chỉnh trang tốt và khó đi; không phù hợp người mới."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "初めて参加する人もいると思うからそれも考慮しないとね。",
+        "highlight": "初めて参加する人",
+        "vi": "Tôi nghĩ cũng có người lần đầu tham gia nên phải cân nhắc điều đó nữa.",
+        "analysis": "Đặt điều kiện về người mới."
+      },
+      {
+        "ja": "あそこは歩きやすくて人気のコースだから混雑することが多いですよ。",
+        "highlight": "混雑することが多い",
+        "vi": "Tuyến đó dễ đi và nổi tiếng nên thường đông.",
+        "analysis": "Loại tuyến 1 theo tiêu chí cuối."
+      },
+      {
+        "ja": "所要時間が長いから人はあまり多くないですよね？道もなだらかだし、みんなでおしゃべりしながら歩けると思います。",
+        "highlight": "道もなだらかだし",
+        "vi": "Vì mất nhiều thời gian nên không có nhiều người lắm nhỉ? Đường cũng thoai thoải, tôi nghĩ mọi người có thể vừa đi vừa trò chuyện.",
+        "analysis": "Tuyến 2 đáp ứng điều kiện ít đông, dễ đi và giao lưu."
+      },
+      {
+        "ja": "今回は交流が目的だからみんなでゆっくり話しながら歩けるコースで込まないほうにしよう。",
+        "highlight": "交流が目的",
+        "vi": "Lần này mục đích là giao lưu nên chọn tuyến ít đông, mọi người có thể vừa đi vừa thong thả trò chuyện.",
+        "analysis": "Quyết định cuối dựa trên mục đích, không dựa vào cảnh đẹp."
+      },
+      {
+        "ja": "景色のいいコースは次の機会に行けたらいいね。",
+        "highlight": "次の機会",
+        "vi": "Hy vọng dịp sau có thể đi tuyến có cảnh đẹp.",
+        "analysis": "Dời ưu tiên cảnh đẹp sang lần sau."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1・前提",
+        "meaning": "Tuyến thường dùng không khả dụng",
+        "ja": "５番コースが今年は整備中で使えない",
+        "vi": "Tuyến 5 đang chỉnh trang, không dùng được năm nay.",
+        "key": true
+      },
+      {
+        "label": "女2・提案",
+        "meaning": "Tuyến 1",
+        "ja": "１番コースがいいんじゃないんですか？",
+        "vi": "Đề xuất tuyến 1 phù hợp người mới.",
+        "key": false
+      },
+      {
+        "label": "男・指摘",
+        "meaning": "Tuyến 1 đông",
+        "ja": "混雑することが多いですよ。",
+        "vi": "Nam nêu nhược điểm đông người.",
+        "key": true
+      },
+      {
+        "label": "女2・再提案",
+        "meaning": "Tuyến 2",
+        "ja": "道もなだらかだし、みんなでおしゃべりしながら歩けると思います。",
+        "vi": "Đường thoai thoải, vừa đi vừa trò chuyện được.",
+        "key": true
+      },
+      {
+        "label": "男・提案",
+        "meaning": "Tuyến 3 và 4",
+        "ja": "途中、急なところはありますが。",
+        "vi": "Tuyến 3 có cảnh đẹp nhưng có đoạn dốc; tuyến 4 rừng đẹp nhưng khó đi.",
+        "key": false
+      },
+      {
+        "label": "女2・条件",
+        "meaning": "Ưu tiên người mới",
+        "ja": "初めて参加する人も多いから歩きやすいコースがいいかと。",
+        "vi": "Nhắc lại điều kiện dễ đi.",
+        "key": true
+      },
+      {
+        "label": "女1・決定",
+        "meaning": "Giao lưu, ít đông",
+        "ja": "今回は交流が目的だから",
+        "vi": "Trưởng nhóm chọn theo mục tiêu giao lưu; tuyến 2.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "コース",
+        "利点",
+        "条件との照合",
+        "判断"
+      ],
+      "rows": [
+        [
+          "1",
+          "Rộng, dễ đi",
+          "Thường đông",
+          "Loại"
+        ],
+        [
+          "2",
+          "Thoai thoải, ít người, trò chuyện được",
+          "Đáp ứng mục tiêu giao lưu; thời gian dài không phải điều kiện loại",
+          "Chọn"
+        ],
+        [
+          "3",
+          "Ven suối, thác nhỏ",
+          "Có đoạn dốc",
+          "Để dịp khác"
+        ],
+        [
+          "4",
+          "Rừng đẹp",
+          "Đường khó đi",
+          "Để dịp khác"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "恒例",
+        "reading": "こうれい",
+        "vi": "Thông lệ hằng năm"
+      },
+      {
+        "ja": "整備中",
+        "reading": "せいびちゅう",
+        "vi": "Đang chỉnh trang"
+      },
+      {
+        "ja": "考慮する",
+        "reading": "こうりょする",
+        "vi": "Cân nhắc"
+      },
+      {
+        "ja": "傾斜",
+        "reading": "けいしゃ",
+        "vi": "Độ dốc"
+      },
+      {
+        "ja": "混雑する",
+        "reading": "こんざつする",
+        "vi": "Đông đúc"
+      },
+      {
+        "ja": "所要時間",
+        "reading": "しょようじかん",
+        "vi": "Thời gian cần thiết"
+      },
+      {
+        "ja": "なだらか",
+        "reading": "なだらか",
+        "vi": "Thoai thoải"
+      },
+      {
+        "ja": "渓流",
+        "reading": "けいりゅう",
+        "vi": "Suối vùng núi"
+      },
+      {
+        "ja": "交流",
+        "reading": "こうりゅう",
+        "vi": "Giao lưu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ないと",
+        "vi": "Phải…",
+        "connection": "Vない＋と（いけない）",
+        "nuance": "Lược phần hậu quả hoặc nghĩa vụ; ở đây là điều cần cân nhắc khi chọn tuyến.",
+        "ja": "それも考慮しないとね。",
+        "translation": "Phải cân nhắc điều đó nữa nhỉ.",
+        "example": "参加者の安全も考慮しないと。",
+        "exampleVi": "Cũng phải cân nhắc an toàn của người tham gia."
+      },
+      {
+        "pattern": "～ながら",
+        "vi": "Vừa… vừa…",
+        "connection": "Vます bỏ ます＋ながら",
+        "nuance": "Hai hành động cùng chủ thể diễn ra đồng thời; khả năng trò chuyện trong lúc đi là tiêu chí.",
+        "ja": "おしゃべりしながら歩ける",
+        "translation": "Có thể vừa trò chuyện vừa đi bộ.",
+        "example": "景色を見ながら歩きます。",
+        "exampleVi": "Vừa ngắm cảnh vừa đi bộ."
+      },
+      {
+        "pattern": "～ほうにする",
+        "vi": "Chọn phương án… hơn",
+        "connection": "Mệnh đề bổ nghĩa＋ほう＋にする",
+        "nuance": "Chọn một phía trong các phương án đối chiếu; しよう là ý chí chung.",
+        "ja": "込まないほうにしよう。",
+        "translation": "Chọn tuyến ít đông hơn nhé.",
+        "example": "歩きやすいほうにしましょう。",
+        "exampleVi": "Hãy chọn phương án dễ đi hơn."
+      },
+      {
+        "pattern": "～たらいいね",
+        "vi": "Hy vọng có thể…",
+        "connection": "Vた dạng điều kiện＋らいいね",
+        "nuance": "Ở đây là mong muốn cho dịp khác, không phải quyết định hiện tại.",
+        "ja": "次の機会に行けたらいいね。",
+        "translation": "Hy vọng dịp sau có thể đi.",
+        "example": "次回参加できたらいいですね。",
+        "exampleVi": "Hy vọng lần sau có thể tham gia."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "行ってる",
+        "standard": "行っている",
+        "vi": "Thường đi, đã đi nhiều lần"
+      },
+      {
+        "ja": "考慮しないとね",
+        "standard": "考慮しないといけないね",
+        "vi": "Phải cân nhắc"
+      },
+      {
+        "ja": "いいかと",
+        "standard": "いいかと思います",
+        "vi": "Tôi nghĩ có lẽ tốt hơn"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "初めて参加",
+        "vi": "Lần đầu tham gia",
+        "role": "Điều kiện về đối tượng."
+      },
+      {
+        "ja": "混雑する",
+        "vi": "Đông đúc",
+        "role": "Nhược điểm tuyến 1."
+      },
+      {
+        "ja": "なだらか",
+        "vi": "Thoai thoải",
+        "role": "Ưu điểm tuyến 2."
+      },
+      {
+        "ja": "今回は交流が目的",
+        "vi": "Lần này mục đích là giao lưu",
+        "role": "Tiêu chí quyết định của trưởng nhóm."
+      },
+      {
+        "ja": "次の機会",
+        "vi": "Dịp sau",
+        "role": "Loại phương án cảnh đẹp khỏi quyết định hiện tại."
+      }
+    ],
+    "biggestTrap": "Chọn tuyến 1 vì được đề xuất đầu tiên hoặc tuyến 3/4 vì cảnh đẹp; bỏ qua tiêu chí ít đông, dễ đi và giao lưu ở cuối.",
+    "transferableRule": "Trong hội thoại nhiều người, tách ưu điểm từng phương án khỏi tiêu chí của người quyết định. Khi mục đích được nêu ở cuối, đối chiếu lại toàn bộ ứng viên."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 5,
+    "questionId": "n1-2025-07-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m05-q2-1-8-printed.webp",
+      "public/choukai/source/n1-2025-07-m05-g2-10-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何番の香水にすると言っていますか。",
+      "vi": "Người nam nói sẽ chọn nước hoa số mấy?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "スパイス",
+      "vi": "Hương gia vị"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "果物系",
+        "vi": "Hương trái cây",
+        "analysis": "Nam thích và thường dùng hương trái cây, ban đầu định chọn nhưng đổi ý ở cuối."
+      },
+      {
+        "index": 2,
+        "ja": "ハーブ",
+        "vi": "Hương thảo mộc",
+        "analysis": "Hương thảo mộc là lựa chọn của nữ; không nằm trong hai ứng viên nam nêu."
+      },
+      {
+        "index": 3,
+        "ja": "スパイス",
+        "vi": "Hương gia vị",
+        "analysis": "Nam phân vân giữa gia vị và trái cây; cuối cùng muốn chọn loại khác mùi thường dùng, nên chọn gia vị."
+      },
+      {
+        "index": 4,
+        "ja": "花の香り",
+        "vi": "Hương hoa",
+        "analysis": "Hương hoa là phương án nữ cân nhắc rồi loại; nam không nêu loại này trong hai ứng viên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "１番の香水はレモンのような果物系の香水です。",
+        "highlight": "果物系",
+        "vi": "Nước hoa số 1 thuộc nhóm hương trái cây như chanh.",
+        "analysis": "Gắn hương trái cây với số 1."
+      },
+      {
+        "ja": "３番はスパイスのようなような刺激的で独特な香りです。",
+        "highlight": "刺激的で独特な香り",
+        "vi": "Số 3 là mùi mạnh và độc đáo như gia vị.",
+        "analysis": "Gắn hương gia vị với số 3; nguồn lặp ような."
+      },
+      {
+        "ja": "スパイスみたいな香りかフルーツの香りで迷うな。",
+        "highlight": "スパイスみたいな香りかフルーツの香り",
+        "vi": "Mình phân vân giữa mùi giống gia vị và mùi trái cây.",
+        "analysis": "Thu hẹp ứng viên của nam còn 3 và 1."
+      },
+      {
+        "ja": "でもフルーツの香りが好きで普段から使っているんだよね。それにしようかな。",
+        "highlight": "普段から使っている",
+        "vi": "Nhưng mình thích mùi trái cây và thường dùng. Hay chọn loại đó nhỉ.",
+        "analysis": "Ý định ban đầu là số 1, chưa phải quyết định cuối."
+      },
+      {
+        "ja": "そっか、やっぱり僕もいつも使っているのと違うほうにするよ。",
+        "highlight": "いつも使っているのと違うほう",
+        "vi": "À vậy à, cuối cùng mình cũng chọn loại khác với loại thường dùng.",
+        "analysis": "Đổi ý; trong hai ứng viên, loại khác trái cây là gia vị."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "講師・説明",
+        "meaning": "Gắn số với mùi",
+        "ja": "１番の香水はレモンのような果物系の香水です。",
+        "vi": "Số 1 trái cây; số 2 thảo mộc; số 3 gia vị; số 4 hoa.",
+        "key": false
+      },
+      {
+        "label": "男・候補",
+        "meaning": "Hai ứng viên",
+        "ja": "スパイスみたいな香りかフルーツの香りで迷うな。",
+        "vi": "Phân vân 3 hoặc 1.",
+        "key": true
+      },
+      {
+        "label": "男・仮決定",
+        "meaning": "Tạm nghiêng số 1",
+        "ja": "それにしようかな。",
+        "vi": "Định chọn trái cây vì thích và thường dùng.",
+        "key": false
+      },
+      {
+        "label": "女・判断",
+        "meaning": "Không chọn mùi đã có",
+        "ja": "同じようなの持ってるから。",
+        "vi": "Nữ loại mùi hoa vì đã có loại tương tự.",
+        "key": true
+      },
+      {
+        "label": "男・変更",
+        "meaning": "Đổi sang số 3",
+        "ja": "やっぱり僕もいつも使っているのと違うほうにするよ。",
+        "vi": "Nam cũng muốn đổi mùi; chọn gia vị.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "香水",
+        "男の判断",
+        "女の判断"
+      ],
+      "rows": [
+        [
+          "1・果物系",
+          "Thích, thường dùng; ban đầu định chọn, cuối cùng đổi",
+          "Không chọn; không nêu đánh giá riêng"
+        ],
+        [
+          "2・ハーブ",
+          "Không thuộc hai loại nam đang phân vân",
+          "Chọn: cảm giác sảng khoái"
+        ],
+        [
+          "3・スパイス",
+          "Chọn: ứng viên còn lại, khác mùi thường dùng",
+          "Không chọn; không nêu đánh giá riêng"
+        ],
+        [
+          "4・花の香り",
+          "Không thuộc hai loại nam đang phân vân",
+          "Thích nhưng đã có mùi tương tự; loại"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "香水",
+        "reading": "こうすい",
+        "vi": "Nước hoa"
+      },
+      {
+        "ja": "果物系",
+        "reading": "くだものけい",
+        "vi": "Nhóm hương trái cây"
+      },
+      {
+        "ja": "爽やか",
+        "reading": "さわやか",
+        "vi": "Sảng khoái, tươi mát"
+      },
+      {
+        "ja": "スッキリする",
+        "reading": "すっきりする",
+        "vi": "Cảm thấy sảng khoái, nhẹ nhõm"
+      },
+      {
+        "ja": "刺激的",
+        "reading": "しげきてき",
+        "vi": "Có tính kích thích, mạnh"
+      },
+      {
+        "ja": "独特",
+        "reading": "どくとく",
+        "vi": "Độc đáo, đặc trưng"
+      },
+      {
+        "ja": "普段",
+        "reading": "ふだん",
+        "vi": "Thường ngày"
+      },
+      {
+        "ja": "迷う",
+        "reading": "まよう",
+        "vi": "Phân vân"
+      },
+      {
+        "ja": "演出する",
+        "reading": "えんしゅつする",
+        "vi": "Tạo ra ấn tượng"
+      },
+      {
+        "ja": "材料",
+        "reading": "ざいりょう",
+        "vi": "Nguyên liệu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～か～で迷う",
+        "vi": "Phân vân giữa… và…",
+        "connection": "N1＋か＋N2＋で迷う",
+        "nuance": "Giới hạn các ứng viên đang cân nhắc, không phải quyết định.",
+        "ja": "スパイスみたいな香りかフルーツの香りで迷うな。",
+        "translation": "Mình phân vân giữa mùi gia vị và trái cây.",
+        "example": "電車かバスで迷っています。",
+        "exampleVi": "Tôi đang phân vân giữa tàu và xe buýt."
+      },
+      {
+        "pattern": "～にしようかな",
+        "vi": "Hay là chọn… nhỉ",
+        "connection": "N＋にする → にしよう＋かな",
+        "nuance": "Ý định còn do dự, có thể thay đổi.",
+        "ja": "それにしようかな。",
+        "translation": "Hay chọn loại đó nhỉ.",
+        "example": "このプランにしようかな。",
+        "exampleVi": "Hay chọn gói này nhỉ."
+      },
+      {
+        "pattern": "～のと違うほうにする",
+        "vi": "Chọn loại khác với…",
+        "connection": "Mệnh đề＋の＋と違う＋ほう＋にする",
+        "nuance": "の thay danh từ đã biết; と là đối tượng so sánh, ほう chỉ phía còn lại trong lựa chọn.",
+        "ja": "いつも使っているのと違うほうにするよ。",
+        "translation": "Mình chọn loại khác với loại thường dùng.",
+        "example": "前回選んだのと違うほうにします。",
+        "exampleVi": "Tôi chọn loại khác với loại lần trước."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "みたいな",
+        "standard": "のような",
+        "vi": "Giống như"
+      },
+      {
+        "ja": "そっか",
+        "standard": "そうか",
+        "vi": "À vậy à"
+      },
+      {
+        "ja": "持ってる",
+        "standard": "持っている",
+        "vi": "Đang có"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "か～で迷う",
+        "vi": "Phân vân giữa",
+        "role": "Ghi hai ứng viên."
+      },
+      {
+        "ja": "普段から使っている",
+        "vi": "Thường dùng",
+        "role": "Xác định mùi quen thuộc là trái cây."
+      },
+      {
+        "ja": "しようかな",
+        "vi": "Hay chọn…",
+        "role": "Chưa chốt."
+      },
+      {
+        "ja": "やっぱり僕も",
+        "vi": "Cuối cùng mình cũng…",
+        "role": "Dấu hiệu đổi ý theo lời nữ."
+      },
+      {
+        "ja": "違うほうにする",
+        "vi": "Chọn loại khác",
+        "role": "Chọn ứng viên còn lại là gia vị."
+      }
+    ],
+    "biggestTrap": "Chọn số 1 vì nam nói thích trái cây và định chọn; bỏ qua lời đổi ý cuối. Hoặc hiểu 僕も là chọn cùng mùi với nữ, trong khi chỉ cùng nguyên tắc chọn mùi khác.",
+    "transferableRule": "Ghi ứng viên ban đầu và đối tượng tham chiếu của それ・の・ほう. Khi nghe やっぱり kèm quyết định mới, cập nhật đáp án theo lựa chọn cuối."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 5,
+    "questionId": "n1-2025-07-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m05-q2-2-8-printed.webp",
+      "public/choukai/source/n1-2025-07-m05-g2-10-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は何番の香水にすると言っていますか。",
+      "vi": "Người nữ nói sẽ chọn nước hoa số mấy?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "ハーブ",
+      "vi": "Hương thảo mộc"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "果物系",
+        "vi": "Hương trái cây",
+        "analysis": "Trái cây là mùi nam thường dùng; nữ không nêu đây là lựa chọn của mình."
+      },
+      {
+        "index": 2,
+        "ja": "ハーブ",
+        "vi": "Hương thảo mộc",
+        "analysis": "Giảng viên mô tả thảo mộc giúp cảm thấy sảng khoái; nữ chọn loại làm tâm trạng sảng khoái."
+      },
+      {
+        "index": 3,
+        "ja": "スパイス",
+        "vi": "Hương gia vị",
+        "analysis": "Gia vị là lựa chọn cuối của nam, không phải nữ."
+      },
+      {
+        "index": 4,
+        "ja": "花の香り",
+        "vi": "Hương hoa",
+        "analysis": "Nữ thấy mùi ngọt cũng tốt nhưng đã có loại tương tự nên không chọn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "２番は夏にぴったりの爽やかなハーブの香りです。つけているとスッキリとした気分になれます。",
+        "highlight": "スッキリとした気分",
+        "vi": "Số 2 là mùi thảo mộc tươi mát hợp mùa hè. Khi dùng có thể cảm thấy sảng khoái.",
+        "analysis": "Liên kết đặc điểm sảng khoái với số 2."
+      },
+      {
+        "ja": "４番は甘い花の香りの香水です。",
+        "highlight": "甘い花の香り",
+        "vi": "Số 4 là nước hoa có hương hoa ngọt.",
+        "analysis": "Xác định loại mùi ngọt được nữ cân nhắc."
+      },
+      {
+        "ja": "私は気分がスッキリするのにする。",
+        "highlight": "気分がスッキリするのにする",
+        "vi": "Tôi chọn loại khiến tâm trạng sảng khoái.",
+        "analysis": "の thay cho loại nước hoa, にする biểu thị chọn; tương ứng số 2."
+      },
+      {
+        "ja": "甘い香りのも良かったけど、同じようなの持ってるから。",
+        "highlight": "同じようなの持ってるから",
+        "vi": "Loại mùi ngọt cũng tốt, nhưng tôi đã có loại tương tự rồi.",
+        "analysis": "Loại số 4 dù đánh giá tích cực."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "講師・説明",
+        "meaning": "Đặc điểm số 2",
+        "ja": "つけているとスッキリとした気分になれます。",
+        "vi": "Thảo mộc giúp cảm thấy sảng khoái.",
+        "key": true
+      },
+      {
+        "label": "講師・説明",
+        "meaning": "Đặc điểm số 4",
+        "ja": "４番は甘い花の香りの香水です。",
+        "vi": "Hương hoa ngọt.",
+        "key": false
+      },
+      {
+        "label": "男・候補",
+        "meaning": "Lựa chọn của nam",
+        "ja": "スパイスみたいな香りかフルーツの香りで迷うな。",
+        "vi": "Nam phân vân giữa gia vị và trái cây; không phải ý nữ.",
+        "key": false
+      },
+      {
+        "label": "女・決定",
+        "meaning": "Chọn theo cảm giác",
+        "ja": "私は気分がスッキリするのにする。",
+        "vi": "Nữ chọn loại sảng khoái, tức số 2.",
+        "key": true
+      },
+      {
+        "label": "女・除外",
+        "meaning": "Loại mùi ngọt",
+        "ja": "甘い香りのも良かったけど、同じようなの持ってるから。",
+        "vi": "Đã có mùi tương tự nên loại số 4.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "香水",
+        "男の判断",
+        "女の判断"
+      ],
+      "rows": [
+        [
+          "1・果物系",
+          "Thích, thường dùng; ban đầu định chọn, cuối cùng đổi",
+          "Không chọn; không nêu đánh giá riêng"
+        ],
+        [
+          "2・ハーブ",
+          "Không thuộc hai loại nam đang phân vân",
+          "Chọn: cảm giác sảng khoái"
+        ],
+        [
+          "3・スパイス",
+          "Chọn: ứng viên còn lại, khác mùi thường dùng",
+          "Không chọn; không nêu đánh giá riêng"
+        ],
+        [
+          "4・花の香り",
+          "Không thuộc hai loại nam đang phân vân",
+          "Thích nhưng đã có mùi tương tự; loại"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "香水",
+        "reading": "こうすい",
+        "vi": "Nước hoa"
+      },
+      {
+        "ja": "果物系",
+        "reading": "くだものけい",
+        "vi": "Nhóm hương trái cây"
+      },
+      {
+        "ja": "爽やか",
+        "reading": "さわやか",
+        "vi": "Sảng khoái, tươi mát"
+      },
+      {
+        "ja": "スッキリする",
+        "reading": "すっきりする",
+        "vi": "Cảm thấy sảng khoái, nhẹ nhõm"
+      },
+      {
+        "ja": "刺激的",
+        "reading": "しげきてき",
+        "vi": "Có tính kích thích, mạnh"
+      },
+      {
+        "ja": "独特",
+        "reading": "どくとく",
+        "vi": "Độc đáo, đặc trưng"
+      },
+      {
+        "ja": "普段",
+        "reading": "ふだん",
+        "vi": "Thường ngày"
+      },
+      {
+        "ja": "迷う",
+        "reading": "まよう",
+        "vi": "Phân vân"
+      },
+      {
+        "ja": "演出する",
+        "reading": "えんしゅつする",
+        "vi": "Tạo ra ấn tượng"
+      },
+      {
+        "ja": "材料",
+        "reading": "ざいりょう",
+        "vi": "Nguyên liệu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のにする",
+        "vi": "Chọn loại…",
+        "connection": "Mệnh đề bổ nghĩa＋の＋にする",
+        "nuance": "の thay cho danh từ 香水; にする là chọn. Không phải liên từ ～のに nghĩa mặc dù.",
+        "ja": "気分がスッキリするのにする。",
+        "translation": "Tôi chọn loại khiến tâm trạng sảng khoái.",
+        "example": "使いやすいのにします。",
+        "exampleVi": "Tôi chọn loại dễ sử dụng."
+      },
+      {
+        "pattern": "～けど、～から",
+        "vi": "… nhưng vì…",
+        "connection": "Thể thường＋けど、mệnh đề＋から",
+        "nuance": "Thừa nhận ưu điểm rồi nêu lý do loại; phần kết luận không chọn được lược.",
+        "ja": "甘い香りのも良かったけど、同じようなの持ってるから。",
+        "translation": "Mùi ngọt cũng tốt, nhưng vì tôi đã có loại tương tự.",
+        "example": "この色もいいけど、同じ色を持っているから。",
+        "exampleVi": "Màu này cũng đẹp, nhưng vì tôi đã có màu giống vậy."
+      },
+      {
+        "pattern": "～ような＋N／の",
+        "vi": "Loại giống như…",
+        "connection": "N＋のような＋N／の",
+        "nuance": "Chỉ sự tương tự; の ở cuối thay cho danh từ đã biết.",
+        "ja": "同じようなの持ってるから。",
+        "translation": "Vì tôi đã có loại tương tự.",
+        "example": "似たようなのを持っています。",
+        "exampleVi": "Tôi có loại tương tự."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "同じようなの持ってる",
+        "standard": "同じようなのを持っている",
+        "vi": "Đã có loại tương tự; lược を và い"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "スッキリとした気分",
+        "vi": "Cảm giác sảng khoái",
+        "role": "Đặc điểm số 2 trong lời giảng viên."
+      },
+      {
+        "ja": "私は",
+        "vi": "Còn tôi",
+        "role": "Chuyển sang lựa chọn của nữ."
+      },
+      {
+        "ja": "スッキリするのにする",
+        "vi": "Chọn loại sảng khoái",
+        "role": "Diễn đạt lại đặc điểm số 2."
+      },
+      {
+        "ja": "良かったけど",
+        "vi": "Cũng tốt nhưng",
+        "role": "Báo hiệu lý do không chọn."
+      },
+      {
+        "ja": "同じようなの持ってる",
+        "vi": "Đã có loại tương tự",
+        "role": "Loại số 4."
+      }
+    ],
+    "biggestTrap": "Chọn số 4 vì nghe nữ khen mùi ngọt, hoặc nhầm quyết định số 3 của nam với nữ. Đọc nhầm のにする thành cấu trúc nhượng bộ のに cũng làm mất tín hiệu chọn.",
+    "transferableRule": "Trong bài hai người chọn độc lập, lập hai cột riêng. Nối cách diễn đạt của người chọn với đặc điểm trong phần giới thiệu, không chỉ nghe tên sản phẩm; ưu tiên quyết định và lý do sau けど."
   }
 ]
