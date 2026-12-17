@@ -7801,5 +7801,1193 @@
     ],
     "biggestTrap": "Nhầm hành vi trong thí nghiệm với hành vi thường gặp hoặc nhầm việc viết giấy với truyền đạt cảm xúc.",
     "transferableRule": "Khi bài giới thiệu thí nghiệm, xác định vấn đề, cách can thiệp, nhóm so sánh và kết quả; chọn thông điệp ứng dụng bao quát, không chỉ một bước thí nghiệm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "小野くん。昨日、小野くんが出たサッカー部の試合観たけど、チームがまとまってたね。",
+      "vi": "Ono này, hôm qua mình xem trận bóng của câu lạc bộ mà cậu tham gia, cả đội phối hợp rất ăn ý nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "ありがとう。お互いのプレイを信頼しているからね。",
+      "vi": "Cảm ơn. Vì bọn mình tin tưởng lối chơi của nhau mà."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "うーん、何が問題なんだろうね。",
+        "vi": "Ừm, vấn đề là gì nhỉ?",
+        "analysis": "Sai: lời nói là khen, không đặt vấn đề."
+      },
+      {
+        "index": 2,
+        "ja": "ありがとう。お互いのプレイを信頼しているからね。",
+        "vi": "Cảm ơn. Vì bọn mình tin tưởng lối chơi của nhau mà.",
+        "analysis": "Đúng: tiếp nhận lời khen và giải thích lý do đoàn kết."
+      },
+      {
+        "index": 3,
+        "ja": "チームがバラバラなの、観ててもわかるんだね。",
+        "vi": "Xem thôi cũng nhận ra đội rời rạc nhỉ.",
+        "analysis": "Sai: バラバラ trái nghĩa với まとまる."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "小野くん。昨日、小野くんが出たサッカー部の試合観たけど、チームがまとまってたね。",
+        "highlight": "チームがまとまってたね",
+        "vi": "Ono này, hôm qua mình xem trận bóng của câu lạc bộ mà cậu tham gia, cả đội phối hợp rất ăn ý nhỉ.",
+        "analysis": "Người nói đánh giá tích cực sự phối hợp của đội; đáp lại bằng cảm ơn và lý do là tự nhiên."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "まとまる",
+        "reading": "まとまる",
+        "vi": "Đoàn kết, thống nhất"
+      },
+      {
+        "ja": "お互い",
+        "reading": "おたがい",
+        "vi": "Lẫn nhau"
+      },
+      {
+        "ja": "信頼",
+        "reading": "しんらい",
+        "vi": "Tin tưởng"
+      },
+      {
+        "ja": "バラバラ",
+        "reading": "ばらばら",
+        "vi": "Rời rạc"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～からね",
+        "vi": "Vì… mà",
+        "connection": "Thể thường＋からね",
+        "nuance": "Giải thích lý do với sắc thái chia sẻ.",
+        "ja": "お互いのプレイを信頼しているからね。",
+        "translation": "Vì tin tưởng lối chơi của nhau mà.",
+        "example": "みんなで協力しているからね。",
+        "exampleVi": "Vì mọi người cùng hợp tác mà."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "まとまってた",
+        "standard": "まとまっていた",
+        "vi": "Rút gọn ていた."
+      },
+      {
+        "ja": "試合観た",
+        "standard": "試合を観た",
+        "vi": "Lược trợ từ を."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "まとまる",
+        "vi": "Đoàn kết",
+        "role": "Nhận diện đánh giá tích cực."
+      },
+      {
+        "ja": "ね",
+        "vi": "Nhỉ",
+        "role": "Mời người nghe đồng tình."
+      }
+    ],
+    "biggestTrap": "Hiểu まとまる thành đội có vấn đề hoặc rời rạc.",
+    "transferableRule": "Khi nghe lời khen, chọn phản ứng tiếp nhận tích cực, không đảo cực tính."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "課長、来月からカメラの部品の値上げをすること、あおば社にお話し願えますか。",
+      "vi": "Trưởng phòng, anh có thể trao đổi với công ty Aoba về việc tăng giá linh kiện máy ảnh từ tháng sau được không ạ?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "わかりました。任せておいてください。",
+      "vi": "Tôi hiểu rồi. Cứ để tôi lo."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ありがとう。説明してくれるんですね。",
+        "vi": "Cảm ơn. Bạn sẽ giải thích giúp tôi nhỉ.",
+        "analysis": "Sai: đảo người thực hiện; người nói đang nhờ trưởng phòng."
+      },
+      {
+        "index": 2,
+        "ja": "わかりました。任せておいてください。",
+        "vi": "Tôi hiểu rồi. Cứ để tôi lo.",
+        "analysis": "Đúng: trưởng phòng chấp nhận yêu cầu."
+      },
+      {
+        "index": 3,
+        "ja": "じゃ、あおば社に価格を聞いておいてください。",
+        "vi": "Vậy hãy hỏi trước giá bên Aoba nhé.",
+        "analysis": "Sai: chuyển nhiệm vụ sang người nói và đổi nội dung từ thông báo tăng giá sang hỏi giá."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "課長、来月からカメラの部品の値上げをすること、あおば社にお話し願えますか。",
+        "highlight": "お話し願えますか",
+        "vi": "Trưởng phòng, anh có thể trao đổi với công ty Aoba về việc tăng giá linh kiện máy ảnh từ tháng sau được không ạ?",
+        "analysis": "Đây là yêu cầu lịch sự hướng đến trưởng phòng, không phải lời đề nghị tự mình thực hiện."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "課長",
+        "reading": "かちょう",
+        "vi": "Trưởng phòng"
+      },
+      {
+        "ja": "部品",
+        "reading": "ぶひん",
+        "vi": "Linh kiện"
+      },
+      {
+        "ja": "値上げ",
+        "reading": "ねあげ",
+        "vi": "Tăng giá"
+      },
+      {
+        "ja": "任せる",
+        "reading": "まかせる",
+        "vi": "Giao phó"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "お～願えますか",
+        "vi": "Có thể vui lòng… được không?",
+        "connection": "お＋Vます bỏ ます＋願えますか",
+        "nuance": "Cách nhờ vả trang trọng, hướng hành động về người nghe.",
+        "ja": "あおば社にお話し願えますか。",
+        "translation": "Có thể trao đổi với công ty Aoba giúp được không ạ?",
+        "example": "こちらの書類をご確認願えますか。",
+        "exampleVi": "Anh/chị có thể kiểm tra tài liệu này giúp được không ạ?"
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "願えますか",
+        "vi": "Có thể nhờ… không",
+        "role": "Nhận diện yêu cầu."
+      },
+      {
+        "ja": "来月から",
+        "vi": "Từ tháng sau",
+        "role": "Mốc áp dụng tăng giá."
+      }
+    ],
+    "biggestTrap": "Nghe お話し rồi nhầm người nói sẽ giải thích.",
+    "transferableRule": "Xác định ai nhờ ai, làm gì, cho ai trước khi chọn câu nhận lời."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "来週のグループ発表の準備、ぐずぐずしてはいられないね。",
+      "vi": "Việc chuẩn bị thuyết trình nhóm tuần sau, không thể cứ chần chừ được nữa nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "急いでまとめないとね。",
+      "vi": "Phải nhanh chóng tổng hợp lại nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "急いでまとめないとね。",
+        "vi": "Phải nhanh chóng tổng hợp lại nhỉ.",
+        "analysis": "Đúng: đồng tình với tính cấp bách."
+      },
+      {
+        "index": 2,
+        "ja": "じゃ、ゆっくり進めようか。",
+        "vi": "Vậy cứ từ từ làm nhé.",
+        "analysis": "Sai: trái với không thể chần chừ."
+      },
+      {
+        "index": 3,
+        "ja": "え、準備、一緒にできないの？",
+        "vi": "Ơ, không thể chuẩn bị cùng nhau à?",
+        "analysis": "Sai: phủ định việc trì hoãn, không phủ định việc cùng chuẩn bị."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "来週のグループ発表の準備、ぐずぐずしてはいられないね。",
+        "highlight": "ぐずぐずしてはいられない",
+        "vi": "Việc chuẩn bị thuyết trình nhóm tuần sau, không thể cứ chần chừ được nữa nhỉ.",
+        "analysis": "Thời hạn gần khiến người nói thúc giục hành động ngay."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "発表",
+        "reading": "はっぴょう",
+        "vi": "Thuyết trình"
+      },
+      {
+        "ja": "ぐずぐず",
+        "reading": "ぐずぐず",
+        "vi": "Chần chừ"
+      },
+      {
+        "ja": "まとめる",
+        "reading": "まとめる",
+        "vi": "Tổng hợp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てはいられない",
+        "vi": "Không thể cứ… mãi",
+        "connection": "Vて＋はいられない",
+        "nuance": "Hoàn cảnh không cho phép tiếp tục trạng thái hoặc hành động.",
+        "ja": "ぐずぐずしてはいられないね。",
+        "translation": "Không thể cứ chần chừ mãi nhỉ.",
+        "example": "締め切りが近いので、のんびりしてはいられません。",
+        "exampleVi": "Hạn chót gần nên không thể thong thả mãi."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "まとめないとね",
+        "standard": "まとめないといけないね",
+        "vi": "Lược いけない, diễn đạt nghĩa phải làm."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "来週",
+        "vi": "Tuần sau",
+        "role": "Tạo bối cảnh thời hạn."
+      },
+      {
+        "ja": "てはいられない",
+        "vi": "Không thể cứ…",
+        "role": "Tín hiệu phải thay đổi hành động ngay."
+      }
+    ],
+    "biggestTrap": "Nghe phủ định いられない rồi tưởng không thể làm việc cùng nhau.",
+    "transferableRule": "Xác định chính xác hành động đứng trước てはいられない; chọn hành động khắc phục."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "さっき見た映画の主役、あの迫力ある演技は彼ならではだよね。",
+      "vi": "Nam chính bộ phim vừa xem, diễn xuất đầy sức mạnh ấy đúng là chỉ riêng anh ấy mới có nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "あれは彼にしかできないよね。",
+      "vi": "Điều đó chỉ anh ấy mới làm được nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "彼にはできない演技だよね。",
+        "vi": "Đó là kiểu diễn xuất anh ấy không làm được nhỉ.",
+        "analysis": "Sai: đảo nghĩa khả năng."
+      },
+      {
+        "index": 2,
+        "ja": "彼の演技に不満なの？",
+        "vi": "Cậu không hài lòng với diễn xuất của anh ấy à?",
+        "analysis": "Sai: lời nói đang khen."
+      },
+      {
+        "index": 3,
+        "ja": "あれは彼にしかできないよね。",
+        "vi": "Điều đó chỉ anh ấy mới làm được nhỉ.",
+        "analysis": "Đúng: diễn đạt lại tính độc đáo của ならでは."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "さっき見た映画の主役、あの迫力ある演技は彼ならではだよね。",
+        "highlight": "彼ならでは",
+        "vi": "Nam chính bộ phim vừa xem, diễn xuất đầy sức mạnh ấy đúng là chỉ riêng anh ấy mới có nhỉ.",
+        "analysis": "Đánh giá cao nét riêng mà người khác khó có được; mong người nghe đồng tình."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "主役",
+        "reading": "しゅやく",
+        "vi": "Vai chính"
+      },
+      {
+        "ja": "迫力",
+        "reading": "はくりょく",
+        "vi": "Sức mạnh gây ấn tượng"
+      },
+      {
+        "ja": "演技",
+        "reading": "えんぎ",
+        "vi": "Diễn xuất"
+      },
+      {
+        "ja": "不満",
+        "reading": "ふまん",
+        "vi": "Không hài lòng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ならでは",
+        "vi": "Chỉ riêng… mới có",
+        "connection": "N＋ならでは（の）",
+        "nuance": "Nhấn mạnh đặc trưng riêng, thường mang sắc thái đánh giá cao.",
+        "ja": "あの迫力ある演技は彼ならではだよね。",
+        "translation": "Diễn xuất đầy sức mạnh ấy chỉ riêng anh ấy mới có nhỉ.",
+        "example": "北海道ならではの体験を提供します。",
+        "exampleVi": "Cung cấp trải nghiệm đặc trưng chỉ có ở Hokkaido."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "迫力ある",
+        "vi": "Đầy sức mạnh",
+        "role": "Dấu hiệu khen."
+      },
+      {
+        "ja": "ならでは",
+        "vi": "Riêng có",
+        "role": "Tương ứng với しか～ない về tính độc đáo."
+      }
+    ],
+    "biggestTrap": "Nhầm 彼にしかできない với 彼にはできない.",
+    "transferableRule": "Phân biệt しか＋phủ định (chỉ) và は＋phủ định (không thể)."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "昼に駅前の店で食べてきたけど、「昼の営業は本日をもって終了」って書いてあったよ。",
+      "vi": "Trưa nay mình ăn ở quán trước ga, thấy ghi rằng việc phục vụ buổi trưa sẽ kết thúc kể từ hết hôm nay."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "本当？明日から昼はやらないのか。",
+      "vi": "Thật à? Từ mai không phục vụ buổi trưa nữa sao."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "本当？明日から昼はやらないのか。",
+        "vi": "Thật à? Từ mai không phục vụ buổi trưa nữa sao.",
+        "analysis": "Đúng: hôm nay là ngày cuối của hoạt động buổi trưa."
+      },
+      {
+        "index": 2,
+        "ja": "え、今日は早めに終わっちゃうの？",
+        "vi": "Ơ, hôm nay đóng cửa sớm à?",
+        "analysis": "Sai: thông báo không nói giờ đóng cửa hôm nay."
+      },
+      {
+        "index": 3,
+        "ja": "あー、今日は昼だけの営業なんだ。",
+        "vi": "À, hôm nay chỉ mở buổi trưa thôi à.",
+        "analysis": "Sai: không nói chỉ mở trưa hôm nay; nói kết thúc hoạt động buổi trưa."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "昼に駅前の店で食べてきたけど、「昼の営業は本日をもって終了」って書いてあったよ。",
+        "highlight": "本日をもって終了",
+        "vi": "Trưa nay mình ăn ở quán trước ga, thấy ghi rằng việc phục vụ buổi trưa sẽ kết thúc kể từ hết hôm nay.",
+        "analysis": "Mốc kết thúc là hôm nay; từ ngày mai hoạt động buổi trưa không tiếp tục. Không suy ra tình trạng buổi tối."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "営業",
+        "reading": "えいぎょう",
+        "vi": "Hoạt động kinh doanh"
+      },
+      {
+        "ja": "本日",
+        "reading": "ほんじつ",
+        "vi": "Hôm nay (trang trọng)"
+      },
+      {
+        "ja": "終了",
+        "reading": "しゅうりょう",
+        "vi": "Kết thúc"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～をもって",
+        "vi": "Lấy… làm mốc kết thúc",
+        "connection": "N chỉ thời điểm＋をもって",
+        "nuance": "Cách thông báo trang trọng về mốc kết thúc hoặc chuyển đổi.",
+        "ja": "昼の営業は本日をもって終了",
+        "translation": "Hoạt động buổi trưa kết thúc vào hết hôm nay.",
+        "example": "本キャンペーンは今月末をもって終了します。",
+        "exampleVi": "Chiến dịch này kết thúc vào cuối tháng."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "って書いてあった",
+        "standard": "と書いてあった",
+        "vi": "って trích dẫn nội dung đã đọc."
+      },
+      {
+        "ja": "昼はやらない",
+        "standard": "昼の営業はしない",
+        "vi": "Cách nói giản lược về hoạt động kinh doanh."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "本日をもって",
+        "vi": "Tính đến hết hôm nay",
+        "role": "Xác định mốc kết thúc."
+      },
+      {
+        "ja": "昼の営業",
+        "vi": "Phục vụ buổi trưa",
+        "role": "Giới hạn phạm vi thông báo."
+      }
+    ],
+    "biggestTrap": "Nhầm mốc kết thúc hoạt động với giờ đóng cửa trong ngày.",
+    "transferableRule": "Với をもって終了, xác định hoạt động nào chấm dứt và mốc nào là cuối cùng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "佐藤くんの誕生日会、本人に内緒のはずが、バレてたよ。",
+      "vi": "Tiệc sinh nhật của Sato đáng lẽ phải giấu chính cậu ấy, vậy mà bị lộ rồi."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "えー、どうしてわかっちゃったの？",
+      "vi": "Ơ, sao cậu ấy lại biết mất rồi?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "いつわかっちゃうか、ハラハラするね。",
+        "vi": "Hồi hộp không biết khi nào cậu ấy sẽ phát hiện nhỉ.",
+        "analysis": "Sai: bí mật đã lộ, không còn là chuyện tương lai."
+      },
+      {
+        "index": 2,
+        "ja": "まだ佐藤君は気づいてないんだね。",
+        "vi": "Sato vẫn chưa nhận ra nhỉ.",
+        "analysis": "Sai: trái với バレてた."
+      },
+      {
+        "index": 3,
+        "ja": "えー、どうしてわかっちゃったの？",
+        "vi": "Ơ, sao cậu ấy lại biết mất rồi?",
+        "analysis": "Đúng: ngạc nhiên và hỏi nguyên nhân bí mật bị lộ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "佐藤くんの誕生日会、本人に内緒のはずが、バレてたよ。",
+        "highlight": "内緒のはずが、バレてた",
+        "vi": "Tiệc sinh nhật của Sato đáng lẽ phải giấu chính cậu ấy, vậy mà bị lộ rồi.",
+        "analysis": "Đối lập giữa dự định giữ bí mật và thực tế đã bị phát hiện."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "本人",
+        "reading": "ほんにん",
+        "vi": "Chính người đó"
+      },
+      {
+        "ja": "内緒",
+        "reading": "ないしょ",
+        "vi": "Bí mật"
+      },
+      {
+        "ja": "ばれる",
+        "reading": "ばれる",
+        "vi": "Bị lộ"
+      },
+      {
+        "ja": "ハラハラ",
+        "reading": "はらはら",
+        "vi": "Hồi hộp, lo lắng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～はずが",
+        "vi": "Đáng lẽ… nhưng…",
+        "connection": "V thể thường／Nの＋はずが",
+        "nuance": "Kết quả thực tế trái với dự kiến.",
+        "ja": "本人に内緒のはずが、バレてたよ。",
+        "translation": "Đáng lẽ giấu người đó, nhưng bị lộ rồi.",
+        "example": "予定通りに終わるはずが、作業が長引きました。",
+        "exampleVi": "Đáng lẽ xong đúng lịch, nhưng công việc kéo dài."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "バレてた",
+        "standard": "バレていた",
+        "vi": "Trạng thái đã bị lộ."
+      },
+      {
+        "ja": "わかっちゃった",
+        "standard": "わかってしまった",
+        "vi": "Rút gọn, sắc thái ngoài mong muốn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "はずが",
+        "vi": "Đáng lẽ nhưng",
+        "role": "Báo hiệu đảo chiều dự kiến."
+      },
+      {
+        "ja": "バレてた",
+        "vi": "Đã bị lộ",
+        "role": "Xác định sự việc đã xảy ra."
+      }
+    ],
+    "biggestTrap": "Bám vào 内緒 mà bỏ qua kết quả sau が.",
+    "transferableRule": "Khi nghe はずが, ưu tiên thông tin thực tế phía sau が."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q7",
+    "questionNumber": 7,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "うちの１年生、次の大会で期待できそうなのは林さんぐらいだよね。",
+      "vi": "Trong số học sinh năm nhất bên mình, có vẻ chỉ Hayashi là người đáng kỳ vọng ở giải đấu tới nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "他の１年生のレベル上げなきゃね。",
+      "vi": "Phải nâng trình độ các bạn năm nhất khác nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "他の１年生のレベル上げなきゃね。",
+        "vi": "Phải nâng trình độ các bạn năm nhất khác nhỉ.",
+        "analysis": "Đúng: suy ra những người khác chưa đạt mức kỳ vọng."
+      },
+      {
+        "index": 2,
+        "ja": "今年の１年生、みんなレベル高いからね。",
+        "vi": "Vì học sinh năm nhất năm nay ai cũng giỏi mà.",
+        "analysis": "Sai: trái với hàm ý giới hạn ở Hayashi."
+      },
+      {
+        "index": 3,
+        "ja": "じゃ、どの人ならいいと思う？",
+        "vi": "Vậy cậu nghĩ ai thì được?",
+        "analysis": "Sai: người nói đã chỉ ra Hayashi."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "うちの１年生、次の大会で期待できそうなのは林さんぐらいだよね。",
+        "highlight": "林さんぐらい",
+        "vi": "Trong số học sinh năm nhất bên mình, có vẻ chỉ Hayashi là người đáng kỳ vọng ở giải đấu tới nhỉ.",
+        "analysis": "Trong ngữ cảnh đánh giá một nhóm, ぐらい giới hạn người đáng kỳ vọng vào Hayashi, hàm ý các thành viên khác cần cải thiện."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "大会",
+        "reading": "たいかい",
+        "vi": "Giải đấu"
+      },
+      {
+        "ja": "期待",
+        "reading": "きたい",
+        "vi": "Kỳ vọng"
+      },
+      {
+        "ja": "レベルを上げる",
+        "reading": "れべるをあげる",
+        "vi": "Nâng trình độ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ぐらい",
+        "vi": "Chừng…; chỉ khoảng…",
+        "connection": "N＋ぐらい",
+        "nuance": "Ở đây giới hạn đối tượng nổi bật, không phải số lượng chính xác.",
+        "ja": "期待できそうなのは林さんぐらいだよね。",
+        "translation": "Có vẻ chỉ Hayashi là đáng kỳ vọng nhỉ.",
+        "example": "この仕事を任せられるのは田中さんぐらいです。",
+        "exampleVi": "Có lẽ chỉ Tanaka là người có thể giao việc này."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "上げなきゃね",
+        "standard": "上げなければならないね",
+        "vi": "Rút gọn nghĩa phải nâng lên."
+      },
+      {
+        "ja": "レベル上げる",
+        "standard": "レベルを上げる",
+        "vi": "Lược を trong hội thoại."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "期待できそう",
+        "vi": "Có vẻ đáng kỳ vọng",
+        "role": "Đánh giá triển vọng."
+      },
+      {
+        "ja": "林さんぐらい",
+        "vi": "Chỉ khoảng Hayashi",
+        "role": "Hàm ý giới hạn."
+      }
+    ],
+    "biggestTrap": "Hiểu ぐらい chỉ là mức độ mà bỏ qua phạm vi đối tượng.",
+    "transferableRule": "Với Nぐらい trong câu xác định người phù hợp, xét hàm ý những người còn lại."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q8",
+    "questionNumber": 8,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "今の会議、私が最後に質問したばっかりに長引いちゃったね。",
+      "vi": "Cuộc họp vừa rồi chỉ vì mình hỏi vào phút cuối mà kéo dài mất nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "聞きたいことあったんだから、いいんじゃない？",
+      "vi": "Vì có điều muốn hỏi mà, cũng đâu sao nhỉ?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "気にしないで聞けばよかったのに。",
+        "vi": "Lẽ ra cậu cứ hỏi mà không cần bận tâm.",
+        "analysis": "Sai: phản ứng như thể người nói đã không hỏi, trong khi họ đã hỏi."
+      },
+      {
+        "index": 2,
+        "ja": "聞きたいことあったんだから、いいんじゃない？",
+        "vi": "Vì có điều muốn hỏi mà, cũng đâu sao nhỉ?",
+        "analysis": "Đúng: trấn an người đang tự trách."
+      },
+      {
+        "index": 3,
+        "ja": "他にも質問したいこと、出てきちゃったの？",
+        "vi": "Cậu lại có thêm điều muốn hỏi à?",
+        "analysis": "Sai: không có thông tin về câu hỏi mới."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "今の会議、私が最後に質問したばっかりに長引いちゃったね。",
+        "highlight": "質問したばっかりに長引いちゃった",
+        "vi": "Cuộc họp vừa rồi chỉ vì mình hỏi vào phút cuối mà kéo dài mất nhỉ.",
+        "analysis": "Người nói quy nguyên nhân kết quả không mong muốn cho mình; cần phản ứng trấn an thay vì trách móc."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "会議",
+        "reading": "かいぎ",
+        "vi": "Cuộc họp"
+      },
+      {
+        "ja": "長引く",
+        "reading": "ながびく",
+        "vi": "Kéo dài"
+      },
+      {
+        "ja": "気にする",
+        "reading": "きにする",
+        "vi": "Bận tâm"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ばかりに",
+        "vi": "Chỉ vì… mà…",
+        "connection": "Thể thường＋ばかりに",
+        "nuance": "Nhấn mạnh nguyên nhân dẫn đến kết quả không mong muốn, thường có tiếc nuối.",
+        "ja": "私が最後に質問したばっかりに長引いちゃったね。",
+        "translation": "Chỉ vì mình hỏi cuối buổi mà cuộc họp kéo dài mất.",
+        "example": "確認を怠ったばかりに、対応が遅れました。",
+        "exampleVi": "Chỉ vì lơ là xác nhận mà việc xử lý bị chậm."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "ばっかりに",
+        "standard": "ばかりに",
+        "vi": "Dạng khẩu ngữ nhấn mạnh."
+      },
+      {
+        "ja": "長引いちゃった",
+        "standard": "長引いてしまった",
+        "vi": "Kết quả không mong muốn."
+      },
+      {
+        "ja": "聞きたいことあった",
+        "standard": "聞きたいことがあった",
+        "vi": "Lược が."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "私が",
+        "vi": "Do mình",
+        "role": "Xác định người tự trách."
+      },
+      {
+        "ja": "ばっかりに",
+        "vi": "Chỉ vì… mà",
+        "role": "Tín hiệu tiếc nuối."
+      },
+      {
+        "ja": "ちゃった",
+        "vi": "Mất rồi",
+        "role": "Kết quả đã xảy ra."
+      }
+    ],
+    "biggestTrap": "Chọn lời khuyên về việc nên hỏi mà bỏ qua việc câu hỏi đã được đặt.",
+    "transferableRule": "Với ばかりに và kết quả xấu do bản thân, nhận diện tự trách và chọn lời trấn an phù hợp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q9",
+    "questionNumber": 9,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "田中さん、新商品の発表会、「前倒しでやれないか」って、社長が…。",
+      "vi": "Tanaka này, về buổi công bố sản phẩm mới, giám đốc hỏi liệu có thể tổ chức sớm hơn không…"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "え、どのくらい早めたいんでしょうか？",
+      "vi": "Ơ, giám đốc muốn đẩy sớm bao nhiêu vậy?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え、予定より遅れるんですか？",
+        "vi": "Ơ, sẽ muộn hơn dự kiến à?",
+        "analysis": "Sai: đảo chiều 前倒し."
+      },
+      {
+        "index": 2,
+        "ja": "え、発表会の前に何をするんですか？",
+        "vi": "Ơ, trước buổi công bố sẽ làm gì vậy?",
+        "analysis": "Sai: nhầm thay đổi lịch với một hoạt động trước sự kiện."
+      },
+      {
+        "index": 3,
+        "ja": "え、どのくらい早めたいんでしょうか？",
+        "vi": "Ơ, giám đốc muốn đẩy sớm bao nhiêu vậy?",
+        "analysis": "Đúng: hỏi mức độ điều chỉnh lịch sớm hơn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "田中さん、新商品の発表会、「前倒しでやれないか」って、社長が…。",
+        "highlight": "前倒しでやれないか",
+        "vi": "Tanaka này, về buổi công bố sản phẩm mới, giám đốc hỏi liệu có thể tổ chức sớm hơn không…",
+        "analysis": "Giám đốc đề nghị xem xét tổ chức sự kiện sớm hơn lịch dự kiến; chưa nói sớm bao nhiêu."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "新商品",
+        "reading": "しんしょうひん",
+        "vi": "Sản phẩm mới"
+      },
+      {
+        "ja": "発表会",
+        "reading": "はっぴょうかい",
+        "vi": "Buổi công bố"
+      },
+      {
+        "ja": "前倒し",
+        "reading": "まえだおし",
+        "vi": "Đẩy lịch lên sớm"
+      },
+      {
+        "ja": "早める",
+        "reading": "はやめる",
+        "vi": "Đẩy sớm"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ないか",
+        "vi": "Liệu có thể… không?",
+        "connection": "V khả năng phủ định＋か",
+        "nuance": "Ở đây là đề xuất xem xét khả năng thực hiện.",
+        "ja": "前倒しでやれないか",
+        "translation": "Liệu có thể tổ chức sớm hơn không?",
+        "example": "納品を一週間早められないか。",
+        "exampleVi": "Liệu có thể giao hàng sớm hơn một tuần không?"
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "って、社長が…",
+        "standard": "と社長が言っていました",
+        "vi": "Trích dẫn và lược phần động từ nói ở cuối."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "前倒し",
+        "vi": "Đẩy sớm",
+        "role": "Xác định chiều thay đổi lịch."
+      },
+      {
+        "ja": "やれないか",
+        "vi": "Có thể làm không",
+        "role": "Nhận ra đề nghị, chưa phải quyết định."
+      }
+    ],
+    "biggestTrap": "Nghe 前 rồi hiểu là làm việc gì đó trước buổi công bố.",
+    "transferableRule": "Phân biệt 前倒し (sớm hơn lịch) với 後ろ倒し (lùi lịch); hỏi mức thay đổi nếu chưa rõ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q10",
+    "questionNumber": 10,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "サッカーの森監督、来年はチームの監督を務めると同時に会長にも就くんだってね。",
+      "vi": "Huấn luyện viên Mori của đội bóng, nghe nói năm sau vừa làm huấn luyện viên vừa đảm nhiệm chức chủ tịch nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "両方なんて大変そうだね。",
+      "vi": "Làm cả hai thì có vẻ vất vả nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え、監督辞めちゃうの？",
+        "vi": "Ơ, ông ấy thôi làm huấn luyện viên à?",
+        "analysis": "Sai: vẫn đảm nhiệm vai trò huấn luyện viên."
+      },
+      {
+        "index": 2,
+        "ja": "どちらか選ばざるを得ないんだね。",
+        "vi": "Ông ấy buộc phải chọn một trong hai nhỉ.",
+        "analysis": "Sai: と同時に và にも cho thấy kiêm nhiệm cả hai."
+      },
+      {
+        "index": 3,
+        "ja": "両方なんて大変そうだね。",
+        "vi": "Làm cả hai thì có vẻ vất vả nhỉ.",
+        "analysis": "Đúng: phản ứng trước việc kiêm hai chức vụ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "サッカーの森監督、来年はチームの監督を務めると同時に会長にも就くんだってね。",
+        "highlight": "監督を務めると同時に会長にも就く",
+        "vi": "Huấn luyện viên Mori của đội bóng, nghe nói năm sau vừa làm huấn luyện viên vừa đảm nhiệm chức chủ tịch nhỉ.",
+        "analysis": "Hai vai trò cùng tồn tại, không phải thay thế hoặc buộc chọn một."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "監督",
+        "reading": "かんとく",
+        "vi": "Huấn luyện viên"
+      },
+      {
+        "ja": "務める",
+        "reading": "つとめる",
+        "vi": "Đảm nhiệm"
+      },
+      {
+        "ja": "会長",
+        "reading": "かいちょう",
+        "vi": "Chủ tịch"
+      },
+      {
+        "ja": "就く",
+        "reading": "つく",
+        "vi": "Nhậm chức"
+      },
+      {
+        "ja": "両方",
+        "reading": "りょうほう",
+        "vi": "Cả hai"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～と同時に",
+        "vi": "Đồng thời…",
+        "connection": "Vる＋と同時に",
+        "nuance": "Hai vai trò hoặc hành động cùng tồn tại.",
+        "ja": "監督を務めると同時に会長にも就く",
+        "translation": "Vừa làm huấn luyện viên vừa nhậm chức chủ tịch.",
+        "example": "営業を担当すると同時に新人の指導も行います。",
+        "exampleVi": "Vừa phụ trách kinh doanh vừa hướng dẫn nhân viên mới."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "んだってね",
+        "standard": "のだそうですね",
+        "vi": "Truyền đạt thông tin nghe được, mời đồng tình."
+      },
+      {
+        "ja": "監督辞めちゃう",
+        "standard": "監督を辞めてしまう",
+        "vi": "Lược を và rút gọn てしまう."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "と同時に",
+        "vi": "Đồng thời",
+        "role": "Nhận ra quan hệ cộng thêm."
+      },
+      {
+        "ja": "にも",
+        "vi": "Cũng",
+        "role": "Xác nhận vai trò thứ hai."
+      }
+    ],
+    "biggestTrap": "Tưởng nhậm chức chủ tịch đồng nghĩa thôi chức huấn luyện viên.",
+    "transferableRule": "Khi nghe と同時に và も, kiểm tra quan hệ kiêm nhiệm thay vì thay thế."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 4,
+    "questionId": "n1-2025-12-m04-q11",
+    "questionNumber": 11,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "さっき言ってた奨学金の申請、先輩に聞いた限りでは学年の条件はないって。",
+      "vi": "Về việc xin học bổng vừa nói lúc nãy, theo những gì mình hỏi được từ anh chị khóa trên thì không có điều kiện về năm học."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "じゃ、僕も申し込めるかも。",
+      "vi": "Vậy có lẽ mình cũng đăng ký được."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え、これから先輩が調べてくれるの？",
+        "vi": "Ơ, từ giờ anh chị khóa trên sẽ tìm hiểu giúp à?",
+        "analysis": "Sai: đã hỏi và nhận được thông tin."
+      },
+      {
+        "index": 2,
+        "ja": "じゃ、僕も申し込めるかも。",
+        "vi": "Vậy có lẽ mình cũng đăng ký được.",
+        "analysis": "Đúng: suy ra khả năng đủ điều kiện về năm học, vẫn giữ sắc thái chưa chắc chắn."
+      },
+      {
+        "index": 3,
+        "ja": "先輩も自信がないんだね。",
+        "vi": "Anh chị khóa trên cũng không tự tin nhỉ.",
+        "analysis": "Sai: giới hạn nguồn thông tin không đồng nghĩa người cung cấp thiếu tự tin."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "さっき言ってた奨学金の申請、先輩に聞いた限りでは学年の条件はないって。",
+        "highlight": "先輩に聞いた限りでは学年の条件はない",
+        "vi": "Về việc xin học bổng vừa nói lúc nãy, theo những gì mình hỏi được từ anh chị khóa trên thì không có điều kiện về năm học.",
+        "analysis": "Thông tin chỉ trong phạm vi đã hỏi; không có điều kiện năm học, nhưng chưa xác nhận mọi điều kiện khác."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "奨学金",
+        "reading": "しょうがくきん",
+        "vi": "Học bổng"
+      },
+      {
+        "ja": "申請",
+        "reading": "しんせい",
+        "vi": "Nộp đơn"
+      },
+      {
+        "ja": "学年",
+        "reading": "がくねん",
+        "vi": "Năm học"
+      },
+      {
+        "ja": "条件",
+        "reading": "じょうけん",
+        "vi": "Điều kiện"
+      },
+      {
+        "ja": "申し込む",
+        "reading": "もうしこむ",
+        "vi": "Đăng ký"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～限りでは",
+        "vi": "Theo phạm vi…",
+        "connection": "V thể thường＋限りでは",
+        "nuance": "Giới hạn nhận định theo nguồn hoặc phạm vi thông tin.",
+        "ja": "先輩に聞いた限りでは学年の条件はないって。",
+        "translation": "Theo những gì hỏi được từ khóa trên thì không có điều kiện năm học.",
+        "example": "私が確認した限りでは、追加料金はありません。",
+        "exampleVi": "Theo phạm vi tôi xác nhận thì không có phụ phí."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "言ってた",
+        "standard": "言っていた",
+        "vi": "Rút gọn ていた."
+      },
+      {
+        "ja": "ないって",
+        "standard": "ないそうだ",
+        "vi": "Truyền đạt thông tin nghe được."
+      },
+      {
+        "ja": "申し込めるかも",
+        "standard": "申し込めるかもしれない",
+        "vi": "Lược しれない, chỉ khả năng."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "聞いた限りでは",
+        "vi": "Theo những gì đã hỏi",
+        "role": "Giới hạn độ chắc chắn."
+      },
+      {
+        "ja": "条件はない",
+        "vi": "Không có điều kiện đó",
+        "role": "Phủ định riêng điều kiện năm học."
+      },
+      {
+        "ja": "かも",
+        "vi": "Có lẽ",
+        "role": "Phản ứng phù hợp với thông tin chưa đầy đủ."
+      }
+    ],
+    "biggestTrap": "Nhầm giới hạn nguồn thông tin với sự thiếu tự tin hoặc kết luận chắc chắn đủ mọi điều kiện.",
+    "transferableRule": "Với 限りでは, chọn suy luận vừa đủ theo phạm vi được nêu; không khẳng định quá mức."
   }
 ]
