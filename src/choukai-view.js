@@ -175,7 +175,7 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
   const script = content(state.section?.full_script, true)
   const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
   return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
-    <div class="ce-result-nav"><div class="ce-filter"><button type="button" data-ce-filter="all" aria-pressed="true">すべて</button><button type="button" data-ce-filter="wrong" aria-pressed="false">間違えた問題</button></div><div class="ce-marks">${marks}</div></div><h3>スクリプト</h3>
+    <div class="ce-result-nav"><div class="ce-marks">${marks}</div></div><h3>スクリプト</h3>
     ${script ? `<div class="choukai-full-script">${script}</div>` :
       '<p class="subtle">全文スクリプトは準備中です。</p>'}
     ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
@@ -189,8 +189,7 @@ export function mountChoukai(host, ctx, saveAnswer) {
   bindExplanationControls(host, signal)
   host.addEventListener('click', event => {
     const pick=event.target.closest('[data-ce-pick]')
-    const filter=event.target.closest('[data-ce-filter]')
-    if(!pick&&!filter)return
+    if(!pick)return
     const nav=host.querySelector('.ce-result-nav')
     if(!nav)return
     const marks=[...nav.querySelectorAll('[data-ce-pick]')]
@@ -202,16 +201,7 @@ export function mountChoukai(host, ctx, saveAnswer) {
         if(!p.hidden&&scroll){p.querySelector('h3')?.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
       })
     }
-    if(pick){select(pick,true);return}
-    const wrong=filter.dataset.ceFilter==='wrong'
-    nav.querySelectorAll('[data-ce-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===filter)))
-    marks.forEach(m=>m.hidden=wrong&&m.dataset.ceCorrect==='true')
-    const active=marks.find(m=>m.getAttribute('aria-pressed')==='true'&&!m.hidden)
-    if(!active){
-      const next=marks.find(m=>!m.hidden)
-      if(next)select(next,false)
-      else {marks.forEach(m=>m.setAttribute('aria-pressed','false'));host.querySelectorAll('[data-ce-review-index]').forEach(p=>p.hidden=true)}
-    }
+    select(pick,true)
   }, {signal})
   let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
