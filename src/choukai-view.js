@@ -206,7 +206,10 @@ export function mountChoukai(host, ctx, saveAnswer) {
     const media = player = panel.querySelector('audio')
     const status = audioStatus = panel.querySelector('[data-audio-status]')
     const replay = panel.querySelector('[data-listen="replay"]')
-    const start = sectionStarts?.[source.file]
+    // Verified N1 M1–2 questions use their own bounds for native play as well as replay.
+    // Preserve full-section playback for unaligned questions and all other Mondai.
+    const questionBounded = state.level === 'N1' && state.mondai <= 2 && !!interval
+    const start = questionBounded ? interval.start : sectionStarts?.[source.file]
     let initialSeekPending = Number.isFinite(start) && start > 0
     let initialSeekRequested = false
     function seekInitial() {
@@ -227,7 +230,15 @@ export function mountChoukai(host, ctx, saveAnswer) {
       if (initialSeekRequested && Math.abs(media.currentTime - start) <= 0.1) initialSeekPending = false
     }, { signal })
     media.addEventListener('choukai-replay', () => { initialSeekPending = false }, { signal })
-    media.addEventListener('play', seekInitial, { signal })
+    media.addEventListener('play', () => {
+      if (questionBounded) {
+        if (media.currentTime < interval.start || media.currentTime >= interval.end) {
+          media.currentTime = interval.start
+        }
+        stop = interval.end
+      }
+      seekInitial()
+    }, { signal })
     media.addEventListener('canplay', seekInitial, { signal })
     media.addEventListener('loadedmetadata', () => {
       status.textContent = ''

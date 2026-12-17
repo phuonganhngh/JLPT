@@ -97,3 +97,28 @@ test('Choukai vocabulary saves to the existing Flashcard store and merges across
   assert.deepEqual(deck.groups,['N1','N3'])
   assert.equal(deck.cards.length,2)
 })
+
+test('2010 N1 M1–2 have 26 unique verified question clips matched to source and audio', async () => {
+  const {readFile} = await import('node:fs/promises')
+  const read = async name => JSON.parse(await readFile(new URL('../public/choukai/' + name, import.meta.url), 'utf8'))
+  const [catalog, lessons, alignment, starts] = await Promise.all(['audio.json','lessons.json','alignment.json','section-starts.json'].map(read))
+  const clips = alignment.clips.filter(c => /^n1-2010-(07|12)-m0[12]-q\d+$/.test(c.question_id))
+  assert.equal(clips.length, 26)
+  assert.equal(new Set(clips.map(c => c.question_id)).size, 26)
+  for (const month of [7,12]) for (const mondai of [1,2]) {
+    const section = catalog.sections.find(s => s.level === 'N1' && s.year === 2010 && s.month === month && s.mondai === mondai)
+    const group = clips.filter(c => c.audio_file === section.audio_file).sort((a,b) => a.audio_start - b.audio_start)
+    assert.equal(group.length, mondai === 1 ? 6 : 7)
+    assert.equal(group[0].audio_start, starts.starts[section.audio_file])
+    for (const [i,c] of group.entries()) {
+      const q = lessons.questions.find(q => q.question_id === c.question_id)
+      assert.ok(gradedQuestion(q))
+      assert.ok(q.script.length)
+      assert.equal(q.question_number, i + 1)
+      assert.equal(c.timestamp_verification_status, 'verified')
+      assert.deepEqual(verifiedInterval({...q,...c}, undefined, section.audio_file), {start:c.audio_start,end:c.audio_end})
+      assert.ok(c.audio_start >= 0 && c.audio_end <= section.duration && c.audio_end > c.audio_start)
+      if (i !== 0) assert.ok(group[i-1].audio_end < c.audio_start)
+    }
+  }
+})
