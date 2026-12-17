@@ -43,3 +43,26 @@
 .choukai .ce-practice>[data-ce-action=reset] { margin-top:10px; }
 .choukai .ce-body [hidden] { display:none!important; }
 .choukai .ce-missing { font-size:.85rem; }
+
+/* Compact Mondai 4 review; preserve original script and audio. */
+.choukai .ce-m4 { --ce-green:#247747; font-size:.94rem; line-height:1.5; }
+.choukai .ce-m4 .ce-section { margin-block:.7rem; }
+.choukai .ce-m4 .ce-section h4 { font-size:1rem; margin-bottom:.4rem; }
+.choukai .ce-m4 .ce-card,.choukai .ce-m4 .ce-tabs { padding:9px; }
+.choukai .ce-m4 .ce-answer strong,.choukai .ce-m4 .ce-evidence strong,.choukai .ce-m4 .ce-key td:first-child,.choukai .ce-m4 .ce-conclusion p:first-child { color:var(--ce-green)!important; }
+.choukai .ce-m4 .ce-answer strong { font-size:1.12rem; }
+.choukai .ce-m4 .ce-node:only-child { grid-column:1/-1; }
+.choukai .ce-m4 .ce-main-tabs { margin-top:10px; }
+.choukai .ce-m4 .ce-main-tabs > .ce-tabbar { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; }
+.choukai .ce-m4 .ce-main-tabs > .ce-tabbar > button { padding:4px 0; font-size:.85rem; }
+.choukai .ce-result-nav { margin-block:.5rem 1rem; }
+.choukai .ce-filter { display:flex; gap:6px; margin-bottom:8px; }
+.choukai .ce-marks { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:5px; }
+.choukai .ce-result-nav button { min-height:44px; min-width:0; border:1px solid currentColor; border-radius:8px; background:transparent; font:inherit; font-size:.88rem; padding:4px; }
+.choukai .ce-filter button { padding-inline:8px; }
+.choukai .ce-result-nav button[aria-pressed=true] { outline:2px solid currentColor; outline-offset:-3px; font-weight:700; }
+.choukai .ce-mark.ce-correct { color:#247747; }
+.choukai .ce-mark.ce-wrong { color:#a13d32; }
+.choukai .ce-result-nav [hidden],.choukai .ce-question-reviews > [hidden] { display:none!important; }
+.choukai .ce-question-reviews > section { scroll-margin-top:16px; }
+@media(prefers-color-scheme:dark){.choukai .ce-m4{--ce-green:#78d39b}.choukai .ce-mark.ce-correct{color:#78d39b}.choukai .ce-mark.ce-wrong{color:#f09a90}}
