@@ -5034,5 +5034,848 @@
     },
     "biggestTrap": "Chọn khóa 2 vì lời gợi ý đầu tiên hoặc khóa 4 vì câu chuyện về mẹ.",
     "transferableRule": "Phân biệt ví dụ tạo động lực với phạm vi đối tượng thực sự; ưu tiên lời tự xác định mục tiêu cuối cùng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 1,
+    "questionId": "n1-2025-12-m01-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m01-q1-booklet.webp",
+      "public/choukai/source/n1-2025-12-m01-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はこの後、まず何をしなければなりませんか。",
+      "vi": "Người nữ phải làm gì trước tiên sau đây?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "リストの情報を修正する",
+      "vi": "Sửa thông tin trong danh sách"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "リストの情報を修正する",
+        "vi": "Sửa thông tin trong danh sách",
+        "analysis": "Đúng. Tên tòa nhà đã đổi; người nam yêu cầu sửa danh sách trước khi xử lý âm thanh."
+      },
+      {
+        "index": 2,
+        "ja": "写真を整理する",
+        "vi": "Sắp xếp ảnh",
+        "analysis": "Người nam tự đảm nhận việc này."
+      },
+      {
+        "index": 3,
+        "ja": "録音した音声を文字化する",
+        "vi": "Chuyển âm thanh đã ghi thành văn bản",
+        "analysis": "Là nhiệm vụ của người nữ nhưng sau khi sửa danh sách."
+      },
+      {
+        "index": 4,
+        "ja": "資料を電子ファイルにする",
+        "vi": "Số hóa tài liệu",
+        "analysis": "Chỉ làm nếu còn thời gian."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "忘れないうちにリストの修正しとかないと。そっちを先にね。",
+        "highlight": "そっちを先にね",
+        "vi": "Phải sửa danh sách trước khi quên. Làm việc đó trước nhé.",
+        "analysis": "そっち chỉ việc sửa danh sách vừa nhắc, đảo thứ tự so với yêu cầu chuyển âm thanh."
+      },
+      {
+        "ja": "写真は私がやるから",
+        "highlight": "私がやる",
+        "vi": "Ảnh thì tôi sẽ xử lý.",
+        "analysis": "Chủ thể là người nam, không phải người nữ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh",
+        "ja": "ビルの名前が変わってた",
+        "vi": "Tên tòa nhà đã thay đổi.",
+        "key": false
+      },
+      {
+        "label": "分担",
+        "meaning": "Phân công",
+        "ja": "写真は私がやるから",
+        "vi": "Người nam xử lý ảnh; người nữ chuyển âm thanh thành chữ.",
+        "key": false
+      },
+      {
+        "label": "優先",
+        "meaning": "Ưu tiên",
+        "ja": "そっちを先にね",
+        "vi": "Sửa danh sách trước.",
+        "key": true
+      },
+      {
+        "label": "条件",
+        "meaning": "Điều kiện",
+        "ja": "あと時間が余ったら",
+        "vi": "Số hóa tài liệu nếu còn thời gian.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "取材",
+        "reading": "しゅざい",
+        "vi": "Thu thập tư liệu, phỏng vấn"
+      },
+      {
+        "ja": "同行",
+        "reading": "どうこう",
+        "vi": "Đi cùng"
+      },
+      {
+        "ja": "文字化",
+        "reading": "もじか",
+        "vi": "Chuyển thành văn bản"
+      },
+      {
+        "ja": "照合",
+        "reading": "しょうごう",
+        "vi": "Đối chiếu"
+      },
+      {
+        "ja": "修正",
+        "reading": "しゅうせい",
+        "vi": "Chỉnh sửa"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ないうちに",
+        "vi": "Trước khi…",
+        "connection": "Vない＋うちに",
+        "nuance": "Thực hiện trước khi trạng thái thay đổi.",
+        "ja": "忘れないうちにリストの修正しとかないと",
+        "translation": "Phải sửa danh sách trước khi quên.",
+        "example": "忘れないうちに議事録をまとめてください。",
+        "exampleVi": "Hãy tổng hợp biên bản trước khi quên."
+      },
+      {
+        "pattern": "～たら",
+        "vi": "Nếu…",
+        "connection": "Vた＋ら",
+        "nuance": "Điều kiện để thực hiện nhiệm vụ phụ.",
+        "ja": "あと時間が余ったら",
+        "translation": "Nếu còn thời gian.",
+        "example": "時間が余ったら資料を確認します。",
+        "exampleVi": "Nếu còn thời gian tôi sẽ kiểm tra tài liệu."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "しとかないと",
+        "standard": "しておかないといけない",
+        "vi": "Phải làm trước."
+      },
+      {
+        "ja": "しなきゃいけない",
+        "standard": "しなければいけない",
+        "vi": "Phải làm."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "まず",
+        "vi": "Trước tiên",
+        "role": "Chỉ chọn nhiệm vụ ưu tiên."
+      },
+      {
+        "ja": "そっちを先に",
+        "vi": "Việc đó trước",
+        "role": "Cập nhật thứ tự."
+      },
+      {
+        "ja": "時間が余ったら",
+        "vi": "Nếu còn thời gian",
+        "role": "Nhận diện nhiệm vụ tùy điều kiện."
+      }
+    ],
+    "biggestTrap": "Chọn chuyển âm thanh vì đó là yêu cầu trực tiếp đầu tiên, bỏ qua câu đổi ưu tiên cuối đoạn.",
+    "transferableRule": "Ghi người thực hiện, thứ tự và điều kiện riêng biệt; ưu tiên chỉ thị cuối cùng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 1,
+    "questionId": "n1-2025-12-m01-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m01-q2-booklet.webp",
+      "public/choukai/source/n1-2025-12-m01-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はどの日を予約しますか。",
+      "vi": "Người nam sẽ đặt phòng vào những ngày nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "6月7・9・21・23・28・30日",
+      "vi": "Ngày 7, 9, 21, 23, 28, 30/6"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "6月7・9・14・16・21・23・28・30日",
+        "vi": "Ngày 7, 9, 14, 16, 21, 23, 28, 30/6",
+        "analysis": "Đặt thứ Hai và thứ Tư hằng tuần, trái với 隔週."
+      },
+      {
+        "index": 2,
+        "ja": "6月7・9・21・23日",
+        "vi": "Ngày 7, 9, 21, 23/6",
+        "analysis": "Đúng lịch chính nhưng thiếu tuần dự phòng 28 và 30."
+      },
+      {
+        "index": 3,
+        "ja": "6月7・9・21・23・28・30日",
+        "vi": "Ngày 7, 9, 21, 23, 28, 30/6",
+        "analysis": "Đúng: lịch chính 9, 23; dự phòng 30; thêm thứ Hai tương ứng 7, 21, 28."
+      },
+      {
+        "index": 4,
+        "ja": "6月7・9・28・30日",
+        "vi": "Ngày 7, 9, 28, 30/6",
+        "analysis": "Bỏ ngày 21 và 23 dù lịch công tác chưa xác định."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "隔週でお願いします。初回は６月９日です。",
+        "highlight": "隔週",
+        "vi": "Cách tuần nhé. Buổi đầu là 9/6.",
+        "analysis": "Lịch chính là 9 và 23, không phải mỗi tuần."
+      },
+      {
+        "ja": "念のため、翌週も押さえておいて。",
+        "highlight": "翌週も",
+        "vi": "Để phòng hờ, giữ chỗ cả tuần sau.",
+        "analysis": "も bổ sung ngày 30, không hủy ngày 23."
+      },
+      {
+        "ja": "合同会議の週の月曜日も予約を入れてくれますか？23日の次の週もね。",
+        "highlight": "月曜日も",
+        "vi": "Đặt cả thứ Hai của tuần họp chung nhé, cả tuần sau ngày 23 nữa.",
+        "analysis": "Thêm 7, 21, 28."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "基本",
+        "meaning": "Lịch chính",
+        "ja": "初回は６月９日です",
+        "vi": "Thứ Tư cách tuần: 9, 23.",
+        "key": false
+      },
+      {
+        "label": "予備",
+        "meaning": "Dự phòng",
+        "ja": "翌週も押さえておいて",
+        "vi": "Thêm 30.",
+        "key": false
+      },
+      {
+        "label": "追加",
+        "meaning": "Bổ sung",
+        "ja": "合同会議の週の月曜日も",
+        "vi": "Thêm 7, 21, 28.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "定例",
+        "reading": "ていれい",
+        "vi": "Định kỳ"
+      },
+      {
+        "ja": "隔週",
+        "reading": "かくしゅう",
+        "vi": "Cách tuần"
+      },
+      {
+        "ja": "押さえる",
+        "reading": "おさえる",
+        "vi": "Giữ chỗ"
+      },
+      {
+        "ja": "念のため",
+        "reading": "ねんのため",
+        "vi": "Để phòng hờ"
+      },
+      {
+        "ja": "確定",
+        "reading": "かくてい",
+        "vi": "Xác định chính thức"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～おき",
+        "vi": "Cách mỗi…",
+        "connection": "Số lượng＋おき",
+        "nuance": "Khoảng cách lặp lại; １週間おき là cách một tuần.",
+        "ja": "６月９日から１週間おきですね",
+        "translation": "Cách một tuần kể từ 9/6 nhỉ.",
+        "example": "会議は２日おきに開きます。",
+        "exampleVi": "Cuộc họp diễn ra cách hai ngày."
+      },
+      {
+        "pattern": "～ておく",
+        "vi": "Làm trước, chuẩn bị",
+        "connection": "Vて＋おく",
+        "nuance": "Giữ chỗ dự phòng trước khi lịch xác định.",
+        "ja": "翌週も押さえておいて",
+        "translation": "Giữ chỗ cả tuần sau.",
+        "example": "会議室を予約しておきます。",
+        "exampleVi": "Tôi sẽ đặt phòng họp trước."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "隔週",
+        "vi": "Cách tuần",
+        "role": "Loại lịch hằng tuần."
+      },
+      {
+        "ja": "念のため",
+        "vi": "Phòng hờ",
+        "role": "Thêm lịch dự phòng."
+      },
+      {
+        "ja": "も",
+        "vi": "Cũng",
+        "role": "Bổ sung chứ không thay thế."
+      }
+    ],
+    "biggestTrap": "Hiểu lịch dự phòng là thay thế lịch ngày 23, hoặc quên các ngày thứ Hai.",
+    "transferableRule": "Vẽ lịch chính, đánh dấu ngày dự phòng rồi thêm các ngày chuẩn bị tương ứng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 1,
+    "questionId": "n1-2025-12-m01-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m01-q3-booklet.webp",
+      "public/choukai/source/n1-2025-12-m01-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "留学生は来週の授業の前までに何をしなければなりませんか。",
+      "vi": "Du học sinh phải làm gì trước buổi học tuần sau?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "自分の国のじょうきょうを調べる",
+      "vi": "Tìm hiểu tình hình nước mình"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "日本の現状を分析する",
+        "vi": "Phân tích hiện trạng Nhật Bản",
+        "analysis": "Đã làm trong buổi học hôm nay."
+      },
+      {
+        "index": 2,
+        "ja": "日本人にインタビューする",
+        "vi": "Phỏng vấn người Nhật",
+        "analysis": "Tuần sau sẽ thảo luận với sinh viên Nhật, không có yêu cầu phỏng vấn trước."
+      },
+      {
+        "index": 3,
+        "ja": "自分の国のじょうきょうを調べる",
+        "vi": "Tìm hiểu tình hình nước mình",
+        "analysis": "Đúng: thu thập hiện trạng và chính sách nước mình để chia sẻ."
+      },
+      {
+        "index": 4,
+        "ja": "自分ができることをリストにする",
+        "vi": "Liệt kê những việc mình có thể làm",
+        "analysis": "Thực hiện dựa trên ý kiến sau cuộc thảo luận, không phải trước buổi học."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "自分の国の現状や施策などを共有してもらいますので情報を収集しておいてください。",
+        "highlight": "情報を収集しておいてください",
+        "vi": "Các bạn sẽ chia sẻ hiện trạng và chính sách của nước mình, nên hãy thu thập thông tin trước.",
+        "analysis": "Yêu cầu chuẩn bị trực tiếp."
+      },
+      {
+        "ja": "日本人の学生との話し合いで出た意見をもとに",
+        "highlight": "意見をもとに",
+        "vi": "Dựa trên ý kiến từ cuộc thảo luận với sinh viên Nhật.",
+        "analysis": "Nhiệm vụ liệt kê hành động chỉ có thể thực hiện sau thảo luận."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "今日",
+        "meaning": "Hôm nay",
+        "ja": "日本の現状を分析しました",
+        "vi": "Đã phân tích Nhật Bản.",
+        "key": false
+      },
+      {
+        "label": "準備",
+        "meaning": "Chuẩn bị",
+        "ja": "情報を収集しておいてください",
+        "vi": "Tìm hiểu nước mình trước tuần sau.",
+        "key": true
+      },
+      {
+        "label": "来週",
+        "meaning": "Tuần sau",
+        "ja": "皆さんと話し合います",
+        "vi": "Thảo luận với sinh viên Nhật.",
+        "key": false
+      },
+      {
+        "label": "発表",
+        "meaning": "Trình bày",
+        "ja": "日常で取り組めることをいくつか挙げて",
+        "vi": "Nêu những việc có thể thực hiện hằng ngày.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "現状",
+        "reading": "げんじょう",
+        "vi": "Hiện trạng"
+      },
+      {
+        "ja": "施策",
+        "reading": "しさく",
+        "vi": "Chính sách, biện pháp"
+      },
+      {
+        "ja": "共有",
+        "reading": "きょうゆう",
+        "vi": "Chia sẻ"
+      },
+      {
+        "ja": "収集",
+        "reading": "しゅうしゅう",
+        "vi": "Thu thập"
+      },
+      {
+        "ja": "取り組む",
+        "reading": "とりくむ",
+        "vi": "Bắt tay thực hiện"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～までに",
+        "vi": "Chậm nhất trước…",
+        "connection": "Thời điểm＋までに",
+        "nuance": "Hạn hoàn thành, không phải khoảng thời gian kéo dài.",
+        "ja": "来週の授業の前までに",
+        "translation": "Trước buổi học tuần sau.",
+        "example": "金曜日までに報告書を提出してください。",
+        "exampleVi": "Hãy nộp báo cáo chậm nhất thứ Sáu."
+      },
+      {
+        "pattern": "～をもとに",
+        "vi": "Dựa trên…",
+        "connection": "N＋をもとに",
+        "nuance": "Dùng dữ liệu hoặc ý kiến làm căn cứ.",
+        "ja": "話し合いで出た意見をもとに",
+        "translation": "Dựa trên ý kiến từ thảo luận.",
+        "example": "調査結果をもとに計画を立てます。",
+        "exampleVi": "Lập kế hoạch dựa trên kết quả khảo sát."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "今日は",
+        "vi": "Hôm nay",
+        "role": "Việc đã làm."
+      },
+      {
+        "ja": "～ておいてください",
+        "vi": "Hãy chuẩn bị trước",
+        "role": "Xác định bài tập trước hạn."
+      },
+      {
+        "ja": "～をもとに",
+        "vi": "Dựa trên",
+        "role": "Xác định công việc phụ thuộc kết quả sau đó."
+      }
+    ],
+    "biggestTrap": "Chọn phân tích Nhật Bản vì nghe rõ từ 現状, nhưng việc đó đã hoàn thành.",
+    "transferableRule": "Chia nội dung theo trục đã làm – chuẩn bị trước – thực hiện trong/sau buổi học."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 1,
+    "questionId": "n1-2025-12-m01-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m01-q4-booklet.webp",
+      "public/choukai/source/n1-2025-12-m01-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はまず何をしなければなりませんか。",
+      "vi": "Người nam phải làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "山川デパートに関する記録を読む",
+      "vi": "Đọc hồ sơ liên quan đến bách hóa Yamakawa"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "山川デパートにアポイントメントを取る",
+        "vi": "Đặt lịch hẹn với bách hóa Yamakawa",
+        "analysis": "Người nữ đã đặt được lịch."
+      },
+      {
+        "index": 2,
+        "ja": "山川デパートに関する記録を読む",
+        "vi": "Đọc hồ sơ liên quan đến bách hóa Yamakawa",
+        "analysis": "Đúng: cần nắm quá trình giao dịch và bắt tay làm ngay."
+      },
+      {
+        "index": 3,
+        "ja": "山川デパートに送る資料を作る",
+        "vi": "Soạn tài liệu gửi Yamakawa",
+        "analysis": "Người nữ nói sẽ gửi tài liệu, không giao nhiệm vụ soạn cho người nam."
+      },
+      {
+        "index": 4,
+        "ja": "山川デパートにあいさつメールを送る",
+        "vi": "Gửi email chào hỏi Yamakawa",
+        "analysis": "Chỉ gửi sau khi người nữ thông báo thay đổi người phụ trách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "それを見て、これまでの経緯を把握しておいてください。",
+        "highlight": "経緯を把握しておいてください",
+        "vi": "Hãy xem hồ sơ và nắm quá trình đến nay.",
+        "analysis": "それ là hồ sơ giao dịch."
+      },
+      {
+        "ja": "早速取りかかってくださいね。",
+        "highlight": "早速",
+        "vi": "Hãy bắt tay vào ngay nhé.",
+        "analysis": "Tín hiệu ưu tiên."
+      },
+      {
+        "ja": "挨拶メールはその後にお願いします。",
+        "highlight": "その後",
+        "vi": "Email chào hỏi thì gửi sau đó nhé.",
+        "analysis": "Sau thông báo đổi người phụ trách."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "済み",
+        "meaning": "Đã xong",
+        "ja": "打ち合わせのアポが取れた",
+        "vi": "Đã có lịch họp.",
+        "key": false
+      },
+      {
+        "label": "最優先",
+        "meaning": "Ưu tiên",
+        "ja": "早速取りかかってくださいね",
+        "vi": "Đọc hồ sơ ngay.",
+        "key": true
+      },
+      {
+        "label": "連絡",
+        "meaning": "Thông báo",
+        "ja": "担当者変更の連絡もしますね",
+        "vi": "Người nữ thông báo đổi người phụ trách.",
+        "key": false
+      },
+      {
+        "label": "次",
+        "meaning": "Tiếp theo",
+        "ja": "挨拶メールはその後",
+        "vi": "Người nam gửi email sau.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "取引",
+        "reading": "とりひき",
+        "vi": "Giao dịch"
+      },
+      {
+        "ja": "経緯",
+        "reading": "けいい",
+        "vi": "Quá trình, diễn biến"
+      },
+      {
+        "ja": "把握",
+        "reading": "はあく",
+        "vi": "Nắm rõ"
+      },
+      {
+        "ja": "引き継ぐ",
+        "reading": "ひきつぐ",
+        "vi": "Bàn giao, tiếp nhận"
+      },
+      {
+        "ja": "先方",
+        "reading": "せんぽう",
+        "vi": "Phía đối tác"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ておく",
+        "vi": "Làm trước",
+        "connection": "Vて＋おく",
+        "nuance": "Chuẩn bị để phục vụ việc sau.",
+        "ja": "経緯を把握しておいてください",
+        "translation": "Hãy nắm trước quá trình giao dịch.",
+        "example": "面接の前に会社の概要を把握しておきます。",
+        "exampleVi": "Tôi sẽ tìm hiểu trước tổng quan công ty."
+      },
+      {
+        "pattern": "～ので",
+        "vi": "Vì…",
+        "connection": "Thể thường＋ので (N/なA＋な)",
+        "nuance": "Nêu lý do cho yêu cầu.",
+        "ja": "アポが取れたので",
+        "translation": "Vì đã đặt được lịch hẹn.",
+        "example": "資料がそろったので、確認をお願いします。",
+        "exampleVi": "Vì tài liệu đã đầy đủ, xin hãy kiểm tra."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "アポ",
+        "standard": "アポイントメント",
+        "vi": "Lịch hẹn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "アポが取れた",
+        "vi": "Đã đặt được lịch",
+        "role": "Loại việc đã hoàn thành."
+      },
+      {
+        "ja": "早速",
+        "vi": "Ngay lập tức",
+        "role": "Xác định ưu tiên."
+      },
+      {
+        "ja": "その後",
+        "vi": "Sau đó",
+        "role": "Nhận diện nhiệm vụ phụ thuộc."
+      }
+    ],
+    "biggestTrap": "Chọn gửi email vì xuất hiện cuối đoạn, bỏ qua điều kiện phải chờ thông báo.",
+    "transferableRule": "Trong bàn giao, tách việc đã hoàn tất, việc chuẩn bị ngay và việc cần chờ người khác."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 1,
+    "questionId": "n1-2025-12-m01-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m01-q5-booklet.webp",
+      "public/choukai/source/n1-2025-12-m01-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の社員はイベントの企画書をどう修正しますか。",
+      "vi": "Nhân viên nữ sẽ sửa bản kế hoạch sự kiện như thế nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "一日の受け入れ人数を減らす",
+      "vi": "Giảm số người tiếp nhận mỗi ngày"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "一日の受け入れ人数を減らす",
+        "vi": "Giảm số người tiếp nhận mỗi ngày",
+        "analysis": "Đúng: từ 10 xuống 5, giữ một lượt/ngày."
+      },
+      {
+        "index": 2,
+        "ja": "体験してもらう内容を減らす",
+        "vi": "Giảm nội dung trải nghiệm",
+        "analysis": "Quản lý không muốn giới hạn riêng trải nghiệm thu ngân; không yêu cầu bỏ hoạt động."
+      },
+      {
+        "index": 3,
+        "ja": "一日の実施回数を増やす",
+        "vi": "Tăng số lượt tổ chức mỗi ngày",
+        "analysis": "Nhân viên đề xuất hai lượt nhưng quản lý bác vì khâu chuẩn bị quá bận."
+      },
+      {
+        "index": 4,
+        "ja": "実施期間を長くする",
+        "vi": "Kéo dài thời gian tổ chức",
+        "analysis": "Được nhắc như phương án để nhận nhiều người nhưng không chấp nhận vì gánh nặng cửa hàng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "受け入れは１日１回５人が限界でしょう。",
+        "highlight": "１日１回５人が限界",
+        "vi": "Tiếp nhận một lượt mỗi ngày, tối đa năm người.",
+        "analysis": "Giới hạn cuối cùng thay thế kế hoạch 10 người."
+      },
+      {
+        "ja": "店の負担を考えるとこれ以上はちょっとね。",
+        "highlight": "これ以上はちょっとね",
+        "vi": "Xét gánh nặng cửa hàng thì thêm nữa hơi khó.",
+        "analysis": "Từ chối gián tiếp kéo dài thời gian."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "当初",
+        "meaning": "Ban đầu",
+        "ja": "１日１回10人、実施期間を５日",
+        "vi": "10 người/lượt, một lượt/ngày, 5 ngày.",
+        "key": false
+      },
+      {
+        "label": "問題",
+        "meaning": "Vấn đề",
+        "ja": "他のレジが混んでしまう",
+        "vi": "Nguy cơ ùn tắc quầy khác.",
+        "key": false
+      },
+      {
+        "label": "提案",
+        "meaning": "Đề xuất",
+        "ja": "１日２回実施するのはどうでしょうか",
+        "vi": "Hai lượt/ngày, mỗi lượt 5 người; bị bác.",
+        "key": false
+      },
+      {
+        "label": "決定",
+        "meaning": "Quyết định",
+        "ja": "１日１回５人が限界でしょう",
+        "vi": "Giảm còn 5 người/ngày.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "企画書",
+        "reading": "きかくしょ",
+        "vi": "Bản kế hoạch"
+      },
+      {
+        "ja": "陳列",
+        "reading": "ちんれつ",
+        "vi": "Trưng bày hàng hóa"
+      },
+      {
+        "ja": "受け入れ",
+        "reading": "うけいれ",
+        "vi": "Tiếp nhận"
+      },
+      {
+        "ja": "実施",
+        "reading": "じっし",
+        "vi": "Tổ chức, thực hiện"
+      },
+      {
+        "ja": "負担",
+        "reading": "ふたん",
+        "vi": "Gánh nặng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～とはいえ",
+        "vi": "Tuy… nhưng…",
+        "connection": "Thể thường＋とはいえ",
+        "nuance": "Thừa nhận điều kiện nhưng vẫn nêu vấn đề.",
+        "ja": "いくらお客さんが少ない時間帯とはいえ",
+        "translation": "Dù là khung giờ ít khách.",
+        "example": "休日とはいえ、準備が必要です。",
+        "exampleVi": "Dù là ngày nghỉ vẫn cần chuẩn bị."
+      },
+      {
+        "pattern": "～しかない",
+        "vi": "Chỉ còn cách…",
+        "connection": "Vる＋しかない",
+        "nuance": "Nêu lựa chọn duy nhất trong điều kiện giả định, chưa chắc được chấp thuận.",
+        "ja": "期間も延ばすしかないですが",
+        "translation": "Chỉ còn cách kéo dài thời gian, nhưng…",
+        "example": "人手が足りなければ日程を変えるしかありません。",
+        "exampleVi": "Nếu thiếu nhân lực thì chỉ còn cách đổi lịch."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "バタバタする",
+        "standard": "慌ただしくなる",
+        "vi": "Trở nên tất bật."
+      },
+      {
+        "ja": "これ以上はちょっとね",
+        "standard": "これ以上は難しい",
+        "vi": "Thêm nữa thì khó; từ chối nhẹ."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "それだと",
+        "vi": "Nếu như vậy",
+        "role": "Mở đầu phản đối đề xuất."
+      },
+      {
+        "ja": "限界",
+        "vi": "Giới hạn",
+        "role": "Chốt mức tối đa."
+      },
+      {
+        "ja": "ちょっとね",
+        "vi": "Hơi khó",
+        "role": "Nhận diện từ chối gián tiếp."
+      }
+    ],
+    "biggestTrap": "Chọn tăng lượt hoặc kéo dài vì nghe thấy đề xuất, không phân biệt phương án bị bác với quyết định cuối.",
+    "transferableRule": "So sánh kế hoạch ban đầu với quyết định được chấp thuận; chỉ ghi thay đổi thực tế."
   }
 ]
