@@ -1,7 +1,7 @@
 import { escape as e } from './markup.js'
 import {
   choukaiLevels, choukaiRoute, choukaiHash, choukaiSelection, indexChoukai, mondaiNames,
-  choiceList, gradedQuestion, createChoukaiAudioManager, verifiedInterval, choukaiProgress,
+  choiceList, gradedQuestion, hasPrintedChoices, createChoukaiAudioManager, verifiedInterval, choukaiProgress,
 } from './choukai-data.js'
 import './choukai.css'
 
@@ -114,6 +114,7 @@ function exercise(state, correctOnly, result) {
   const choices = choiceList(question)
   const gradeable = gradedQuestion(question)
   const showText = state.mondai < 3
+  const printedChoices = hasPrintedChoices(question)
   const integratedListening = state.level === 'N1' && state.mondai === 5
   const script = [group?.script, question.script, group?.translation, question.translation].filter(has)
   const guidance = [group?.explanation, question.explanation, group?.tips, question.tips].filter(has)
@@ -121,7 +122,7 @@ function exercise(state, correctOnly, result) {
   const answers = choices.map((item, i) => {
     const tone = result && String(question.correct_answer) === item.id ? ' positive' : result === item.id ? ' negative' : ''
     return `<button type="button" class="button secondary${tone}" data-listen="answer" data-choice="${e(item.id)}"
-      ${result || !gradeable ? 'disabled' : ''}>${i + 1}${showText ? '　' + e(item.text) : ''}</button>`
+      ${result || !gradeable ? 'disabled' : ''}>${i + 1}${showText && !printedChoices ? '　' + e(item.text) : ''}</button>`
   }).join('')
   const feedback = result ? `<p class="drill-feedback" role="status">${result === String(question.correct_answer) ? '正解' : '不正解'}</p>` : ''
   const guidanceTitle = integratedListening && !script.length ? 'スクリプト・解説' : '解説・コツ'
@@ -205,7 +206,10 @@ export function mountChoukai(host, ctx, saveAnswer) {
     const media = player = panel.querySelector('audio')
     const status = audioStatus = panel.querySelector('[data-audio-status]')
     const replay = panel.querySelector('[data-listen="replay"]')
-    const start = sectionStarts?.[source.file]
+    // Verified N1 M1–2 questions use their own bounds for native play as well as replay.
+    // Preserve full-section playback for unaligned questions and all other Mondai.
+    const questionBounded = state.level === 'N1' && state.mondai <= 2 && !!interval
+    const start = questionBounded ? interval.start : sectionStarts?.[source.file]
     let initialSeekPending = Number.isFinite(start) && start > 0
     let initialSeekRequested = false
     function seekInitial() {
@@ -226,7 +230,15 @@ export function mountChoukai(host, ctx, saveAnswer) {
       if (initialSeekRequested && Math.abs(media.currentTime - start) <= 0.1) initialSeekPending = false
     }, { signal })
     media.addEventListener('choukai-replay', () => { initialSeekPending = false }, { signal })
-    media.addEventListener('play', seekInitial, { signal })
+    media.addEventListener('play', () => {
+      if (questionBounded) {
+        if (media.currentTime < interval.start || media.currentTime >= interval.end) {
+          media.currentTime = interval.start
+        }
+        stop = interval.end
+      }
+      seekInitial()
+    }, { signal })
     media.addEventListener('canplay', seekInitial, { signal })
     media.addEventListener('loadedmetadata', () => {
       status.textContent = ''

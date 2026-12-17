@@ -2,6 +2,188 @@
   "version": 1,
   "clips": [
     {
+      "question_id": "n1-2010-07-m01-q1",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 122.465,
+      "audio_end": 209.897,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m01-q2",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 210.367,
+      "audio_end": 296.831,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m01-q3",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 297.301,
+      "audio_end": 376.445,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m01-q4",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 376.915,
+      "audio_end": 463.678,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m01-q5",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 464.148,
+      "audio_end": 573.092,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m01-q6",
+      "audio_file": "N1_2010-07_M01.mp3",
+      "audio_start": 573.562,
+      "audio_end": 689.58,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q1",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 159.64,
+      "audio_end": 267.105,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q2",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 267.575,
+      "audio_end": 365.111,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q3",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 365.581,
+      "audio_end": 469.755,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q4",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 470.225,
+      "audio_end": 567.381,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q5",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 567.851,
+      "audio_end": 683.825,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q6",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 684.295,
+      "audio_end": 812.726,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-07-m02-q7",
+      "audio_file": "N1_2010-07_M02.mp3",
+      "audio_start": 813.196,
+      "audio_end": 962.899,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q1",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 0.0,
+      "audio_end": 63.323,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q2",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 63.793,
+      "audio_end": 132.674,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q3",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 133.144,
+      "audio_end": 214.364,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q4",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 214.834,
+      "audio_end": 315.767,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q5",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 316.237,
+      "audio_end": 394.743,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m01-q6",
+      "audio_file": "N1_2010-12_M01.mp3",
+      "audio_start": 395.213,
+      "audio_end": 479.7,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q1",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 132.792,
+      "audio_end": 241.205,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q2",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 241.675,
+      "audio_end": 339.284,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q3",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 339.754,
+      "audio_end": 438.835,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q4",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 439.305,
+      "audio_end": 532.434,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q5",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 532.904,
+      "audio_end": 656.829,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q6",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 657.299,
+      "audio_end": 760.328,
+      "timestamp_verification_status": "verified"
+    },
+    {
+      "question_id": "n1-2010-12-m02-q7",
+      "audio_file": "N1_2010-12_M02.mp3",
+      "audio_start": 760.798,
+      "audio_end": 887.76,
+      "timestamp_verification_status": "verified"
+    },
+    {
       "question_id": "n1-2010-07-m03-q1",
       "audio_file": "N1_2010-07_M03.mp3",
       "audio_start": 165.624,
