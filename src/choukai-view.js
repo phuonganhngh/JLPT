@@ -150,9 +150,7 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     const review = available ? `<h3 class="ce-review-title">聴解解説</h3>
       <div class="ce-result-nav ce-review-nav"><div class="ce-marks" role="tablist" aria-label="解説する設問">${state.questions.map((q,i) => `<button type="button" role="tab" id="ce-m4-tab-${i}" aria-controls="ce-m4-panel-${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}" class="button secondary ce-mark" data-ce-pick="${i}" aria-pressed="${i===0}"><span>${e(q.question_label ?? q.question_number)}番</span></button>`).join('')}</div></div>
       <div class="choukai-review ce-question-reviews">${state.questions.map((q,i) => `<section role="tabpanel" id="ce-m4-panel-${i}" aria-labelledby="ce-m4-tab-${i}" data-ce-review-index="${i}" ${i?'hidden':''}>${correctOnlyExplanation(explanations,q)}</section>`).join('')}</div>` : ''
-    return `<p class="subtle">会話練習用です。</p><h3>スクリプト</h3>
-      ${scripts ? `<div class="choukai-full-script">${scripts}</div>` :
-        '<p class="subtle">正解のみのスクリプトは準備中です。</p>'}${review}`
+    return `<p class="subtle">会話練習用です。</p>${review || (scripts ? `<h3>スクリプト</h3><div class="choukai-full-script">${scripts}</div>` : '<p class="subtle">正解のみのスクリプトは準備中です。</p>')}`
   }
   if (!state.questions.length) return '<p role="status">教材準備中</p>'
   const gradeable = state.questions.filter(gradedQuestion)
