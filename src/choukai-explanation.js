@@ -49,8 +49,8 @@ const normalize = v => String(v??'').normalize('NFKC').replace(/[\s。．、！�
 function selectTab(tab) {
   const group=tab.closest('.ce-tabs')
   if(!group)return
-  group.querySelectorAll('[role="tab"]').forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1})
-  group.querySelectorAll('[role="tabpanel"]').forEach((p,i)=>{p.hidden=String(i)!==tab.dataset.ceTab})
+  group.querySelectorAll(':scope > .ce-tabbar > [role="tab"]').forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1})
+  group.querySelectorAll(':scope > [role="tabpanel"]').forEach((p,i)=>{p.hidden=String(i)!==tab.dataset.ceTab})
 }
 function progress(group) {
   const tasks=[...group.querySelectorAll('.ce-task')]
@@ -104,6 +104,11 @@ export function renderExplanation(x) {
   const comparisons=arr(x.comparisons).map(v=>panel(p(v.title)+p(v.analysis))).join('')
   const techniques=table(['聞き取りのサイン','Nghĩa và vai trò'],arr(x.listeningTechniques).map(v=>row([txt(v.ja),p(v.vi)+p(v.role)])))
   const matrix=x.decisionMatrix
+  if (x.mondai===4) {
+    const groups=[['解説',section('選択肢の罠 — Bẫy đáp án',options)+section('決め手 — Dấu hiệu quyết định',panel(evidence+reasoning(x)))],['語彙',section('重要語彙 — Từ vựng',vocab)+section('話し言葉 — Khẩu ngữ',spoken)+section('類似表現 — Phân biệt',comparisons)],['文法',section('重要文法 — Ngữ pháp trọng tâm',grammarTabs(x))],['コツ',section('聴解テクニック — Kỹ thuật nghe',techniques)+section('最大の罠・応用ポイント',panel('<h5>最大の罠</h5>'+p(x.biggestTrap)+'<h5>応用ポイント</h5>'+p(x.transferableRule)))],['練習',section('練習 — Luyện phản xạ',practice(x))]].filter(v=>v[1])
+    const id='ce-m4-'+txt(x.questionId)
+    return '<div class="ce-body ce-m4">'+panel(p('即時応答 · '+x.questionNumber+'番','ce-meta')+'<div class="ce-question">'+bilingual(x.question.ja,x.question.vi)+'</div><div class="ce-answer">'+p('正解：'+circ(a.index),'ce-meta')+'<strong>'+txt(a.ja)+'</strong>'+p(a.vi)+'</div>','ce-answer-card')+'<div class="ce-tabs ce-main-tabs"><div class="ce-tabbar" role="tablist" aria-label="聴解解説">'+groups.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+v[0]+'</button>').join('')+'</div>'+groups.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+v[1]+'</div>').join('')+'</div><p class="ce-meta">資料照合: '+txt(x.status==='verified'?'原本確認済み':'テキスト照合済み・原本確認待ち')+'</p></div>'
+  }
   return '<details class="ce-review"><summary>聴解解説'+(x.mondai===4?' · '+txt(x.questionNumber)+'番':'')+'</summary><div class="ce-body">'+
     panel(p('JLPT 聴解 — '+(['','課題理解','ポイント理解','概要理解','即時応答','統合理解'][x.mondai]||'')+' · '+x.questionNumber+'番','ce-meta')+'<div class="ce-question">'+bilingual(x.question.ja,x.question.vi)+'</div><div class="ce-answer">'+p('正解：'+circ(a.index),'ce-meta')+'<strong>'+txt(a.ja)+'</strong>'+p(a.vi)+'</div>','ce-answer-card')+
     section('① 選択肢の罠 — Bẫy đáp án',options)+section('② 決め手 — Dấu hiệu quyết định',panel(evidence+reasoning(x)))+section('③ 話の流れ — Mạch lập luận',flow?panel(flow):'')+
