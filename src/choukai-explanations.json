@@ -10717,5 +10717,1035 @@
     ],
     "biggestTrap": "Chọn cải tạo cửa sổ vì là ý tưởng cuối, bỏ qua giới hạn chi phí.",
     "transferableRule": "Phân biệt việc đã làm, giải pháp khả thi ngay và đề xuất dài hạn; nghe câu chốt về tính khả thi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "店員は商品を選ぶ時、どんな点に注目するといいと言っていますか。",
+      "vi": "Nhân viên khuyên chú ý điểm nào khi chọn sản phẩm?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "すすぎの温度が高いかどうか",
+      "vi": "Nhiệt độ nước tráng có cao không"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "せまい台所に置けるかどうか",
+        "vi": "Có đặt được trong bếp hẹp không",
+        "analysis": "Đây là nhu cầu ban đầu của khách; dòng máy slim đã đáp ứng."
+      },
+      {
+        "index": 2,
+        "ja": "さまざまな食器が入れやすいかどうか",
+        "vi": "Có dễ xếp nhiều loại bát đĩa không",
+        "analysis": "Đặc tính phổ biến của dòng slim, không phải tiêu chí phân biệt."
+      },
+      {
+        "index": 3,
+        "ja": "使用する水が少ないかどうか",
+        "vi": "Có dùng ít nước không",
+        "analysis": "Khách quan tâm nhưng nhân viên nói các hãng hiện đều tiết kiệm nước."
+      },
+      {
+        "index": 4,
+        "ja": "すすぎの温度が高いかどうか",
+        "vi": "Nhiệt độ nước tráng có cao không",
+        "analysis": "Đúng: tráng ở nhiệt độ cao là tiêu chí quyết định được nhân viên nêu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "選ぶ時に見ていただきたいのは殺菌効果が高いかどうかですね。",
+        "highlight": "殺菌効果が高いかどうか",
+        "vi": "Khi chọn, điều tôi muốn quý khách xem là hiệu quả diệt khuẩn có cao không.",
+        "analysis": "Định hướng tiêu chí."
+      },
+      {
+        "ja": "そこで高温ですすぎができるか、それが決め手になると思います。",
+        "highlight": "それが決め手になる",
+        "vi": "Vì vậy, có tráng được ở nhiệt độ cao không sẽ là yếu tố quyết định.",
+        "analysis": "言い換え: 高温ですすぎができるか → すすぎの温度が高いかどうか."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "食洗器",
+        "reading": "しょくせんき",
+        "vi": "Máy rửa bát"
+      },
+      {
+        "ja": "こびりつく",
+        "reading": "こびりつく",
+        "vi": "Bám chặt"
+      },
+      {
+        "ja": "殺菌効果",
+        "reading": "さっきんこうか",
+        "vi": "Hiệu quả diệt khuẩn"
+      },
+      {
+        "ja": "節水",
+        "reading": "せっすい",
+        "vi": "Tiết kiệm nước"
+      },
+      {
+        "ja": "すすぎ",
+        "reading": "すすぎ",
+        "vi": "Tráng, xả nước"
+      },
+      {
+        "ja": "決め手",
+        "reading": "きめて",
+        "vi": "Yếu tố quyết định"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～かどうか",
+        "vi": "Có… hay không",
+        "connection": "Thể thường＋かどうか",
+        "nuance": "Biến câu hỏi có/không thành một tiêu chí đánh giá.",
+        "ja": "殺菌効果が高いかどうか",
+        "translation": "Hiệu quả diệt khuẩn có cao không.",
+        "example": "予約できるかどうか確認します。",
+        "exampleVi": "Tôi sẽ kiểm tra có đặt được không."
+      },
+      {
+        "pattern": "～のは…",
+        "vi": "Điều… là…",
+        "connection": "V thể thường＋のは＋…",
+        "nuance": "Đưa phần cần chú ý lên làm chủ đề rồi nêu tiêu chí.",
+        "ja": "選ぶ時に見ていただきたいのは殺菌効果が高いかどうかですね。",
+        "translation": "Điều cần xem khi chọn là hiệu quả diệt khuẩn có cao không.",
+        "example": "重視しているのは安全性です。",
+        "exampleVi": "Điều chúng tôi coi trọng là tính an toàn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "ほとんどのもの",
+        "vi": "Hầu hết sản phẩm",
+        "role": "Đặc tính chung, không phân biệt được sản phẩm."
+      },
+      {
+        "ja": "どのメーカーも",
+        "vi": "Hãng nào cũng",
+        "role": "Loại tiêu chí tiết kiệm nước."
+      },
+      {
+        "ja": "決め手",
+        "vi": "Yếu tố quyết định",
+        "role": "Đánh dấu tiêu chí cuối cùng."
+      }
+    ],
+    "biggestTrap": "Chọn nhu cầu ban đầu của khách hoặc tính năng chung thay vì lời khuyên của nhân viên.",
+    "transferableRule": "Khi hỏi tiêu chí chọn, phân biệt điều kiện nền với điểm tạo khác biệt; nghe 決め手 và đối chiếu cách diễn đạt tương đương.",
+    "conversationFlow": [
+      {
+        "label": "希望",
+        "meaning": "Nhu cầu",
+        "ja": "台所が狭くても置ける",
+        "vi": "Máy đặt được trong bếp hẹp.",
+        "key": false
+      },
+      {
+        "label": "共通点",
+        "meaning": "Điểm chung",
+        "ja": "どのメーカーも",
+        "vi": "Các hãng đều tiết kiệm nước.",
+        "key": false
+      },
+      {
+        "label": "決め手",
+        "meaning": "Quyết định",
+        "ja": "高温ですすぎができるか",
+        "vi": "Tráng ở nhiệt độ cao.",
+        "key": true
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は自分のサッカーチームでプレーすることのどんな点がいいと言っていますか。",
+      "vi": "Người đàn ông thấy điểm nào tốt khi chơi trong đội bóng của mình?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "みんなで助け合うところ",
+      "vi": "Mọi người giúp đỡ lẫn nhau"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "みんなが元気でいられるところ",
+        "vi": "Mọi người có thể giữ sức khỏe",
+        "analysis": "Là mục đích khuyến khích người mới tham gia cuối bài, không phải sức hấp dẫn được nêu."
+      },
+      {
+        "index": 2,
+        "ja": "みんなでコートを走り回るところ",
+        "vi": "Mọi người cùng chạy khắp sân",
+        "analysis": "Chỉ là điều ao ước như trước đây; có người không chạy tốt."
+      },
+      {
+        "index": 3,
+        "ja": "みんなで助け合うところ",
+        "vi": "Mọi người giúp đỡ lẫn nhau",
+        "analysis": "Đúng: 互いに助け合います được xác định là 魅力."
+      },
+      {
+        "index": 4,
+        "ja": "みんなが満足いくプレーができるところ",
+        "vi": "Ai cũng chơi được như ý",
+        "analysis": "Bị giới hạn bởi とは限りません; không phải ai cũng chơi như ý."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "この年齢ですから、みんなが満足いくプレイができるとは限りませんが、互いに助け合います。",
+        "highlight": "互いに助け合います",
+        "vi": "Ở tuổi này, không hẳn ai cũng chơi được như ý, nhưng mọi người giúp đỡ nhau.",
+        "analysis": "Vế sau が là điểm tích cực thực tế."
+      },
+      {
+        "ja": "このようなことが魅力だと感じます。",
+        "highlight": "魅力だと感じます",
+        "vi": "Tôi cảm thấy đó chính là sức hấp dẫn.",
+        "analysis": "このようなこと quy chiếu việc giúp đỡ lẫn nhau."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "憧れる",
+        "reading": "あこがれる",
+        "vi": "Ao ước"
+      },
+      {
+        "ja": "合言葉",
+        "reading": "あいことば",
+        "vi": "Khẩu hiệu"
+      },
+      {
+        "ja": "凌ぐ",
+        "reading": "しのぐ",
+        "vi": "Vượt qua tình thế khó khăn"
+      },
+      {
+        "ja": "互いに",
+        "reading": "たがいに",
+        "vi": "Lẫn nhau"
+      },
+      {
+        "ja": "助け合う",
+        "reading": "たすけあう",
+        "vi": "Giúp đỡ nhau"
+      },
+      {
+        "ja": "魅力",
+        "reading": "みりょく",
+        "vi": "Sức hấp dẫn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～とは限らない",
+        "vi": "Không hẳn…",
+        "connection": "Thể thường＋とは限らない",
+        "nuance": "Phủ định tính tất yếu, không có nghĩa là tất cả đều không thể.",
+        "ja": "みんなが満足いくプレイができるとは限りません",
+        "translation": "Không hẳn ai cũng chơi được như ý.",
+        "example": "高い商品がいいとは限りません。",
+        "exampleVi": "Hàng đắt chưa chắc đã tốt."
+      },
+      {
+        "pattern": "～合う",
+        "vi": "… lẫn nhau",
+        "connection": "Vます bỏ ます＋合う",
+        "nuance": "Hai hay nhiều bên cùng thực hiện hành động qua lại.",
+        "ja": "互いに助け合います",
+        "translation": "Giúp đỡ lẫn nhau.",
+        "example": "スタッフ同士で支え合います。",
+        "exampleVi": "Nhân viên hỗ trợ lẫn nhau."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "憧れていますが",
+        "vi": "Ao ước nhưng",
+        "role": "Phân biệt lý tưởng và thực tế."
+      },
+      {
+        "ja": "とは限りませんが",
+        "vi": "Không hẳn… nhưng",
+        "role": "Loại lựa chọn tuyệt đối, nghe vế sau."
+      },
+      {
+        "ja": "このようなことが魅力",
+        "vi": "Đó là sức hấp dẫn",
+        "role": "Quy chiếu nội dung ngay trước."
+      }
+    ],
+    "biggestTrap": "Chọn lợi ích sức khỏe cuối bài hoặc lý tưởng chạy khắp sân thay vì điểm hấp dẫn thực tế.",
+    "transferableRule": "Khi hỏi điểm tốt, tìm lời đánh giá 魅力 và xác định nội dung đại từ quy chiếu.",
+    "conversationFlow": [
+      {
+        "label": "理想",
+        "meaning": "Lý tưởng",
+        "ja": "かつてのようにコートを全員で走り回る",
+        "vi": "Cùng chạy như ngày trước.",
+        "key": false
+      },
+      {
+        "label": "現実",
+        "meaning": "Thực tế",
+        "ja": "十分に走れない人もいます",
+        "vi": "Có người không chạy tốt.",
+        "key": false
+      },
+      {
+        "label": "魅力",
+        "meaning": "Điểm hấp dẫn",
+        "ja": "互いに助け合います",
+        "vi": "Giúp nhau.",
+        "key": true
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "先輩はリモコンカーをどう直した方がいいと言っていますか。",
+      "vi": "Đàn anh khuyên sửa xe điều khiển từ xa như thế nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "タイヤを大きくする",
+      "vi": "Tăng kích thước lốp"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "受信機の反応を良くする",
+        "vi": "Cải thiện phản ứng bộ thu",
+        "analysis": "Đã thử cải tiến nhưng tốc độ không thay đổi đáng kể."
+      },
+      {
+        "index": 2,
+        "ja": "車の本体を軽くする",
+        "vi": "Làm thân xe nhẹ hơn",
+        "analysis": "Thân xe vốn đã khá nhẹ; không phải lời khuyên cuối."
+      },
+      {
+        "index": 3,
+        "ja": "タイヤを大きくする",
+        "vi": "Tăng kích thước lốp",
+        "analysis": "Đúng: lốp hiện nhỏ so với thân xe; cuối cùng khuyên đổi đường kính bánh xe."
+      },
+      {
+        "index": 4,
+        "ja": "パワーの強いバッテリーに替える",
+        "vi": "Đổi pin công suất mạnh hơn",
+        "analysis": "Đề xuất trung gian bị phản đối vì pin sẽ không trụ được."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "車本体も割と軽いし、本体と比べるとタイヤのサイズが小さめだね。",
+        "highlight": "タイヤのサイズが小さめ",
+        "vi": "Thân xe khá nhẹ, lốp hơi nhỏ so với thân.",
+        "analysis": "Xác định điểm cần cải thiện."
+      },
+      {
+        "ja": "これ以上強くするとバッテリーが持たないと思います。",
+        "highlight": "バッテリーが持たない",
+        "vi": "Nếu mạnh hơn nữa, tôi nghĩ pin sẽ không trụ được.",
+        "analysis": "Loại đề xuất đổi pin."
+      },
+      {
+        "ja": "そう。じゃあ、車輪の直径を変えてみて。",
+        "highlight": "車輪の直径を変えてみて",
+        "vi": "Vậy à. Thế thì thử đổi đường kính bánh xe.",
+        "analysis": "Lời khuyên cuối, kết hợp nhận xét lốp nhỏ để chọn tăng kích thước."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "受信機",
+        "reading": "じゅしんき",
+        "vi": "Bộ thu tín hiệu"
+      },
+      {
+        "ja": "鈍い",
+        "reading": "にぶい",
+        "vi": "Chậm, kém nhạy"
+      },
+      {
+        "ja": "改良",
+        "reading": "かいりょう",
+        "vi": "Cải tiến"
+      },
+      {
+        "ja": "割と",
+        "reading": "わりと",
+        "vi": "Khá, tương đối"
+      },
+      {
+        "ja": "直径",
+        "reading": "ちょっけい",
+        "vi": "Đường kính"
+      },
+      {
+        "ja": "追求",
+        "reading": "ついきゅう",
+        "vi": "Theo đuổi"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "思ったほど～ない",
+        "vi": "Không… như tưởng",
+        "connection": "思ったほど＋phủ định",
+        "nuance": "ほど biểu thị mức độ so với kỳ vọng, không phải càng… càng….",
+        "ja": "思ったほどスピードが出ないんですよ。",
+        "translation": "Xe không đạt tốc độ như tôi tưởng.",
+        "example": "思ったほど予約が増えませんでした。",
+        "exampleVi": "Đặt phòng không tăng như dự kiến."
+      },
+      {
+        "pattern": "～てみて",
+        "vi": "Hãy thử…",
+        "connection": "Vて＋みて",
+        "nuance": "Lời khuyên thử thực hiện hành động.",
+        "ja": "車輪の直径を変えてみて。",
+        "translation": "Thử đổi đường kính bánh xe.",
+        "example": "設定を変えてみて。",
+        "exampleVi": "Thử đổi cài đặt."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "じゃあ",
+        "standard": "では",
+        "vi": "Vậy thì; chuyển sang kết luận."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "改良したんですが",
+        "vi": "Đã cải tiến nhưng",
+        "role": "Việc đã thử, không phải đề xuất mới."
+      },
+      {
+        "ja": "これ以上",
+        "vi": "Hơn mức này",
+        "role": "Nhận diện giới hạn pin."
+      },
+      {
+        "ja": "じゃあ",
+        "vi": "Vậy thì",
+        "role": "Chốt lời khuyên sau khi loại phương án khác."
+      }
+    ],
+    "biggestTrap": "Chọn đề xuất pin vì nghe đúng từ khóa nhưng bỏ qua điều kiện khiến đề xuất bị loại.",
+    "transferableRule": "Theo dõi trạng thái từng phương án: đã thử, hiện trạng, đề xuất bị loại, quyết định cuối.",
+    "conversationFlow": [
+      {
+        "label": "既実施",
+        "meaning": "Đã thử",
+        "ja": "受信機の反応",
+        "vi": "Cải tiến bộ thu không hiệu quả.",
+        "key": false
+      },
+      {
+        "label": "制約",
+        "meaning": "Giới hạn",
+        "ja": "バッテリーが持たない",
+        "vi": "Pin mạnh hơn không trụ được.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "車輪の直径を変えてみて",
+        "vi": "Thử đổi đường kính bánh.",
+        "key": true
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の留学生が１番驚いたことは何だと言っていますか。",
+      "vi": "Điều khiến nam du học sinh ngạc nhiên nhất là gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "観客がかけ声をかけること",
+      "vi": "Khán giả hô gọi"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "舞台にいろいろな装置があること",
+        "vi": "Sân khấu có nhiều thiết bị",
+        "analysis": "Anh có bất ngờ nhưng sau đó chỉ rõ điều gây sốc nhất là tiếng hô."
+      },
+      {
+        "index": 2,
+        "ja": "観客がかけ声をかけること",
+        "vi": "Khán giả hô gọi",
+        "analysis": "Đúng: anh bất ngờ khi người bên cạnh hô lớn, rồi nói 何と言ってもそれ."
+      },
+      {
+        "index": 3,
+        "ja": "着物がごうかできれいなこと",
+        "vi": "Kimono lộng lẫy và đẹp",
+        "analysis": "Anh đã biết trước, không phải điều bất ngờ nhất."
+      },
+      {
+        "index": 4,
+        "ja": "男性の俳優が女性役をすること",
+        "vi": "Nam diễn viên đóng vai nữ",
+        "analysis": "Đây là điều nữ du học sinh nhấn mạnh, không phải ý kiến nam."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "上演中、僕の隣の男の人が突然大声で叫んだからびっくりしちゃったよ。",
+        "highlight": "突然大声で叫んだ",
+        "vi": "Trong lúc diễn, người đàn ông cạnh tôi đột nhiên hô lớn nên tôi giật mình.",
+        "analysis": "Nêu trải nghiệm bất ngờ."
+      },
+      {
+        "ja": "今回の衝撃は何と言ってもそれだな。",
+        "highlight": "何と言ってもそれ",
+        "vi": "Điều gây sốc nhất lần này chắc chắn là chuyện đó.",
+        "analysis": "それ chỉ tiếng hô gọi diễn viên vừa được giải thích."
+      },
+      {
+        "ja": "着物が豪華できれいなのは知ってたけど、それは全然知らなかったんだよね。",
+        "highlight": "それは全然知らなかった",
+        "vi": "Tôi biết kimono đẹp lộng lẫy, nhưng chuyện đó thì hoàn toàn không biết.",
+        "analysis": "Đối lập thông tin đã biết với điều mới."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "歌舞伎",
+        "reading": "かぶき",
+        "vi": "Kịch Kabuki"
+      },
+      {
+        "ja": "装置",
+        "reading": "そうち",
+        "vi": "Thiết bị"
+      },
+      {
+        "ja": "上演",
+        "reading": "じょうえん",
+        "vi": "Biểu diễn"
+      },
+      {
+        "ja": "掛け声",
+        "reading": "かけごえ",
+        "vi": "Tiếng hô gọi, cổ vũ"
+      },
+      {
+        "ja": "衝撃",
+        "reading": "しょうげき",
+        "vi": "Cú sốc, ấn tượng mạnh"
+      },
+      {
+        "ja": "豪華",
+        "reading": "ごうか",
+        "vi": "Lộng lẫy"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "何と言っても",
+        "vi": "Trên hết, hơn cả",
+        "connection": "何と言っても＋nội dung nhấn mạnh",
+        "nuance": "Chọn yếu tố nổi bật nhất trong nhiều yếu tố; không dịch máy móc là nói gì đi nữa.",
+        "ja": "今回の衝撃は何と言ってもそれだな。",
+        "translation": "Điều gây sốc nhất lần này chính là chuyện đó.",
+        "example": "このホテルの魅力は何と言っても温泉です。",
+        "exampleVi": "Điểm hấp dẫn nhất của khách sạn này là onsen."
+      },
+      {
+        "pattern": "～しか見えない",
+        "vi": "Chỉ trông như…",
+        "connection": "N＋にしか見えない",
+        "nuance": "Nhấn mạnh ấn tượng bề ngoài; ở đây thuộc ý kiến nữ.",
+        "ja": "美しい女性にしか見えないんだもん。",
+        "translation": "Trông chẳng khác gì một phụ nữ đẹp.",
+        "example": "本物にしか見えません。",
+        "exampleVi": "Trông y như thật."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "びっくりしちゃった",
+        "standard": "びっくりしてしまった",
+        "vi": "Đã giật mình."
+      },
+      {
+        "ja": "知ってた",
+        "standard": "知っていた",
+        "vi": "Đã biết."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "男の留学生",
+        "vi": "Nam du học sinh",
+        "role": "Theo đúng người được hỏi."
+      },
+      {
+        "ja": "何と言っても",
+        "vi": "Hơn cả",
+        "role": "Tín hiệu mức độ cao nhất."
+      },
+      {
+        "ja": "私はやっぱり",
+        "vi": "Còn tôi thì quả nhiên",
+        "role": "Chuyển sang ý kiến nữ."
+      }
+    ],
+    "biggestTrap": "Chọn ý kiến cuối của nữ hoặc chi tiết sân khấu xuất hiện đầu tiên.",
+    "transferableRule": "Với câu hỏi 一番, xác định đúng người nói, tìm từ nhấn mạnh và giải mã đại từ それ.",
+    "conversationFlow": [
+      {
+        "label": "装置",
+        "meaning": "Thiết bị",
+        "ja": "いろいろな装置",
+        "vi": "Nam bất ngờ về sân khấu.",
+        "key": false
+      },
+      {
+        "label": "衝撃",
+        "meaning": "Ấn tượng nhất",
+        "ja": "何と言ってもそれ",
+        "vi": "Tiếng hô của khán giả.",
+        "key": true
+      },
+      {
+        "label": "別意見",
+        "meaning": "Ý kiến khác",
+        "ja": "私はやっぱり俳優が全て男性",
+        "vi": "Nữ bất ngờ về diễn viên nam.",
+        "key": false
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ランニングシューズの次の試作品では何を変えますか。",
+      "vi": "Mẫu thử giày chạy tiếp theo sẽ thay đổi điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "底の部分の硬さ",
+      "vi": "Độ cứng phần đế"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "底の部分の硬さ",
+        "vi": "Độ cứng phần đế",
+        "analysis": "Đúng theo bảng chấm và hội thoại: trưởng phòng đề nghị tăng độ cứng để lấy dữ liệu; nhân viên đồng ý."
+      },
+      {
+        "index": 2,
+        "ja": "生地の色の組み合わせ",
+        "vi": "Phối màu chất liệu",
+        "analysis": "Hơi sặc sỡ nhưng bắt mắt, không có yêu cầu đổi. Script in đáp án 2, mâu thuẫn với nội dung và bảng chấm."
+      },
+      {
+        "index": 3,
+        "ja": "生地の防水性",
+        "vi": "Khả năng chống nước của chất liệu",
+        "analysis": "Giữ nguyên vì tăng chống nước quá mức sẽ giảm độ thoáng."
+      },
+      {
+        "index": 4,
+        "ja": "ひもを通す穴の位置",
+        "vi": "Vị trí lỗ xỏ dây",
+        "analysis": "Vị trí lệch là kết quả thử nghiệm để dây khó tuột, không có yêu cầu đổi."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "もう少し硬さを増したものでデータ取ってみましょうか？",
+        "highlight": "もう少し硬さを増したもの",
+        "vi": "Thử lấy dữ liệu với mẫu cứng hơn một chút nhé?",
+        "analysis": "Yêu cầu thay đổi cụ thể, nhân viên đáp そうですね."
+      },
+      {
+        "ja": "まぁ、目に止まっていいですけど",
+        "highlight": "目に止まっていい",
+        "vi": "Ừm, nhưng bắt mắt thì cũng tốt.",
+        "analysis": "Nhận xét màu sắc không phải yêu cầu thay đổi."
+      },
+      {
+        "ja": "防水性を高めすぎると空気の通りが悪くなるし。これでいいとしましょう。",
+        "highlight": "これでいいとしましょう",
+        "vi": "Tăng chống nước quá mức sẽ giảm độ thoáng. Cứ giữ thế này.",
+        "analysis": "Xác nhận giữ nguyên chống nước."
+      },
+      {
+        "ja": "これですと、紐が解けにくいです。",
+        "highlight": "紐が解けにくい",
+        "vi": "Với cách này dây khó tuột.",
+        "analysis": "Giải thích lợi ích thiết kế lỗ hiện tại."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "試作品",
+        "reading": "しさくひん",
+        "vi": "Mẫu thử"
+      },
+      {
+        "ja": "反発性",
+        "reading": "はんぱつせい",
+        "vi": "Độ đàn hồi bật lại"
+      },
+      {
+        "ja": "硬さ",
+        "reading": "かたさ",
+        "vi": "Độ cứng"
+      },
+      {
+        "ja": "生地",
+        "reading": "きじ",
+        "vi": "Chất liệu vải"
+      },
+      {
+        "ja": "目に止まる",
+        "reading": "めにとまる",
+        "vi": "Bắt mắt, thu hút chú ý"
+      },
+      {
+        "ja": "防水性",
+        "reading": "ぼうすいせい",
+        "vi": "Khả năng chống nước"
+      },
+      {
+        "ja": "ずらす",
+        "reading": "ずらす",
+        "vi": "Dịch lệch vị trí"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～すぎると",
+        "vi": "Nếu quá… thì…",
+        "connection": "Vます bỏ ます＋すぎると",
+        "nuance": "Nêu hậu quả của việc vượt mức; ở đây giải thích vì sao không tăng chống nước.",
+        "ja": "防水性を高めすぎると空気の通りが悪くなる",
+        "translation": "Nếu tăng chống nước quá mức thì giảm độ thoáng.",
+        "example": "価格を上げすぎると需要が減ります。",
+        "exampleVi": "Nếu tăng giá quá mức, nhu cầu sẽ giảm."
+      },
+      {
+        "pattern": "～にくい",
+        "vi": "Khó…",
+        "connection": "Vます bỏ ます＋にくい",
+        "nuance": "Mô tả đặc tính khiến hành động khó xảy ra.",
+        "ja": "紐が解けにくいです。",
+        "translation": "Dây khó tuột.",
+        "example": "この素材は汚れにくいです。",
+        "exampleVi": "Chất liệu này khó bám bẩn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "データ取って",
+        "standard": "データを取って",
+        "vi": "Lấy dữ liệu; lược trợ từ を."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "もう少し～を増した",
+        "vi": "Tăng thêm một chút",
+        "role": "Yêu cầu thay đổi."
+      },
+      {
+        "ja": "いいですけど",
+        "vi": "Cũng tốt nhưng",
+        "role": "Không tự suy ra yêu cầu sửa từ nhận xét."
+      },
+      {
+        "ja": "これでいい",
+        "vi": "Giữ như vậy là được",
+        "role": "Xác nhận không đổi."
+      }
+    ],
+    "biggestTrap": "Nhầm nhận xét màu hơi sặc sỡ thành chỉ thị đổi màu. Lưu ý nguồn script in ② nhưng bảng chấm ghi ① và hội thoại chỉ yêu cầu tăng độ cứng.",
+    "transferableRule": "Phân biệt nhận xét, đề xuất thay đổi và quyết định giữ nguyên. Khi nguồn đáp án mâu thuẫn, nêu rõ và đối chiếu lời thoại.",
+    "conversationFlow": [
+      {
+        "label": "変更",
+        "meaning": "Thay đổi",
+        "ja": "もう少し硬さを増したもの",
+        "vi": "Tăng độ cứng đế.",
+        "key": true
+      },
+      {
+        "label": "評価",
+        "meaning": "Nhận xét",
+        "ja": "目に止まっていい",
+        "vi": "Màu bắt mắt, không yêu cầu đổi.",
+        "key": false
+      },
+      {
+        "label": "維持",
+        "meaning": "Giữ nguyên",
+        "ja": "これでいいとしましょう",
+        "vi": "Giữ khả năng chống nước.",
+        "key": false
+      },
+      {
+        "label": "設計",
+        "meaning": "Thiết kế",
+        "ja": "紐が解けにくい",
+        "vi": "Lỗ xỏ dây hiện tại có lợi.",
+        "key": false
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-07",
+    "mondai": 2,
+    "questionId": "n1-2025-07-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-07-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2025-07-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この施設では、新しくどんな取り組みを始めると言っていますか。",
+      "vi": "Cơ sở này sẽ bắt đầu hoạt động mới nào?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "高校の介護体験の受け入れ",
+      "vi": "Tiếp nhận học sinh THPT trải nghiệm chăm sóc"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "介護士の活動紹介",
+        "vi": "Giới thiệu hoạt động của nhân viên chăm sóc",
+        "analysis": "Đã thực hiện qua Internet từ trước."
+      },
+      {
+        "index": 2,
+        "ja": "地域のお祭りへの参加",
+        "vi": "Tham gia lễ hội địa phương",
+        "analysis": "Hoạt động diễn ra hằng năm."
+      },
+      {
+        "index": 3,
+        "ja": "小学生との交流会",
+        "vi": "Giao lưu với học sinh tiểu học",
+        "analysis": "Đã diễn ra định kỳ."
+      },
+      {
+        "index": 4,
+        "ja": "高校の介護体験の受け入れ",
+        "vi": "Tiếp nhận học sinh THPT trải nghiệm chăm sóc",
+        "analysis": "Đúng: việc tiếp nhận từ trường THPT lân cận vừa được quyết định."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "インターネットで介護士の活動を紹介してきました。",
+        "highlight": "紹介してきました",
+        "vi": "Chúng tôi đã giới thiệu hoạt động nhân viên chăm sóc qua Internet.",
+        "analysis": "Hoạt động đã thực hiện đến nay."
+      },
+      {
+        "ja": "近くの小学生が定期的に来てくれ、交流会を行っています。",
+        "highlight": "定期的に",
+        "vi": "Học sinh tiểu học gần đây đến định kỳ và chúng tôi tổ chức giao lưu.",
+        "analysis": "Hoạt động đang diễn ra."
+      },
+      {
+        "ja": "近隣の高校から介護体験を受け入れることも決まりました。",
+        "highlight": "受け入れることも決まりました",
+        "vi": "Việc tiếp nhận trải nghiệm chăm sóc từ trường THPT lân cận cũng đã được quyết định.",
+        "analysis": "Quyết định mới, đúng phạm vi 新しく."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "介護施設",
+        "reading": "かいごしせつ",
+        "vi": "Cơ sở chăm sóc"
+      },
+      {
+        "ja": "根差す",
+        "reading": "ねざす",
+        "vi": "Gắn bó, bén rễ"
+      },
+      {
+        "ja": "反響",
+        "reading": "はんきょう",
+        "vi": "Phản hồi, tiếng vang"
+      },
+      {
+        "ja": "定期的",
+        "reading": "ていきてき",
+        "vi": "Định kỳ"
+      },
+      {
+        "ja": "近隣",
+        "reading": "きんりん",
+        "vi": "Lân cận"
+      },
+      {
+        "ja": "受け入れる",
+        "reading": "うけいれる",
+        "vi": "Tiếp nhận"
+      },
+      {
+        "ja": "接点",
+        "reading": "せってん",
+        "vi": "Điểm tiếp xúc, kết nối"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てきた",
+        "vi": "Đã… từ trước đến nay",
+        "connection": "Vて＋きた",
+        "nuance": "Diễn tả quá trình kéo dài đến hiện tại, không phải việc mới bắt đầu.",
+        "ja": "介護士の活動を紹介してきました。",
+        "translation": "Đã giới thiệu hoạt động nhân viên chăm sóc từ trước đến nay.",
+        "example": "地域との交流を続けてきました。",
+        "exampleVi": "Đã duy trì giao lưu với địa phương đến nay."
+      },
+      {
+        "pattern": "～ことが決まる",
+        "vi": "Việc… được quyết định",
+        "connection": "Vる＋ことが／も決まる",
+        "nuance": "Thông báo quyết định đã được xác lập; も bổ sung hoạt động mới.",
+        "ja": "介護体験を受け入れることも決まりました。",
+        "translation": "Việc tiếp nhận trải nghiệm chăm sóc cũng đã được quyết định.",
+        "example": "来月から研修を始めることが決まりました。",
+        "exampleVi": "Đã quyết định bắt đầu đào tạo từ tháng sau."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "新しく",
+        "vi": "Mới",
+        "role": "Giới hạn thời gian của câu hỏi."
+      },
+      {
+        "ja": "毎年・定期的に",
+        "vi": "Hằng năm, định kỳ",
+        "role": "Loại hoạt động đang duy trì."
+      },
+      {
+        "ja": "ことも決まりました",
+        "vi": "Cũng đã quyết định",
+        "role": "Đánh dấu hoạt động mới."
+      }
+    ],
+    "biggestTrap": "Chọn hoạt động giao lưu với học sinh tiểu học vì gần nghĩa với trải nghiệm của học sinh THPT, nhưng khác đối tượng và thời điểm.",
+    "transferableRule": "Khi hỏi 新しく, phân loại từng hoạt động theo thời gian: đã làm, đang làm, mới quyết định.",
+    "conversationFlow": [
+      {
+        "label": "過去から",
+        "meaning": "Từ trước",
+        "ja": "紹介してきました",
+        "vi": "Giới thiệu qua Internet.",
+        "key": false
+      },
+      {
+        "label": "継続",
+        "meaning": "Đang duy trì",
+        "ja": "毎年・定期的に",
+        "vi": "Lễ hội và giao lưu tiểu học.",
+        "key": false
+      },
+      {
+        "label": "新規",
+        "meaning": "Mới",
+        "ja": "介護体験を受け入れることも決まりました",
+        "vi": "Tiếp nhận trải nghiệm từ THPT.",
+        "key": true
+      }
+    ]
   }
 ]
