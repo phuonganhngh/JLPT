@@ -66,3 +66,39 @@
 .choukai .ce-result-nav [hidden],.choukai .ce-question-reviews > [hidden] { display:none!important; }
 .choukai .ce-question-reviews > section { scroll-margin-top:16px; }
 @media(prefers-color-scheme:dark){.choukai .ce-m4{--ce-green:#78d39b}.choukai .ce-mark.ce-correct{color:#78d39b}.choukai .ce-mark.ce-wrong{color:#f09a90}}
+
+/* Final N1 M4 review density; no changes to audio or scoring. */
+.choukai .ce-m4-script { margin-block:.4rem .8rem; }
+.choukai .ce-m4-script figure img { max-width:100%; width:100%; height:auto; }
+.choukai .ce-script-question { padding:.55rem 0; border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent); font-size:16px; line-height:1.55; }
+.choukai .ce-script-question p { margin:.12rem 0; }
+.choukai .ce-script-number,.choukai .ce-script-correct { color:#a13d32; font-weight:700; }
+.choukai .ce-script-prompt { font-weight:600; }
+.choukai .ce-review-nav { margin-block:.6rem .35rem; }
+.choukai .ce-question-reviews { margin-top:.35rem; }
+.choukai .ce-question-reviews h3 { margin:.4rem 0; }
+.choukai .ce-m4 { --ce-green:#247747; font-size:16px; line-height:1.5; }
+.choukai .ce-m4 .ce-card { padding:8px; }
+.choukai .ce-m4 .ce-main-tabs { border:0; padding:0; background:transparent; }
+.choukai .ce-m4 .ce-question { font-size:17px; }
+.choukai .ce-m4 .ce-answer { margin-top:6px; padding-top:6px; }
+.choukai .ce-m4 .ce-answer strong { font-size:17px; }
+.choukai .ce-m4 table { font-size:15px; }
+.choukai .ce-m4 th,.choukai .ce-m4 td { padding:.4rem .25rem; }
+.choukai .ce-m4 .ce-vi { font-size:15px; }
+.choukai .ce-m4-logic { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:6px; align-items:stretch; }
+.choukai .ce-m4-signal,.choukai .ce-m4-response { border:1px solid var(--ce-line); border-radius:6px; padding:6px; min-width:0; }
+.choukai .ce-m4-response { display:grid; align-content:center; }
+.choukai .ce-m4-response p,.choukai .ce-m4-signal strong { color:var(--ce-green)!important; font-weight:700; }
+.choukai .ce-m4-signal .ce-vi { font-size:14px; }
+@media(prefers-color-scheme:dark){.choukai .ce-m4{--ce-green:#78d39b}.choukai .ce-script-number,.choukai .ce-script-correct{color:#f09a90}}
+
+/* One responsive question tab strip doubles as the grading summary. */
+.choukai .ce-review-title { margin:.6rem 0 .3rem; }
+.choukai .ce-review-nav .ce-marks { grid-template-columns:repeat(auto-fit,minmax(48px,1fr)); gap:4px; }
+.choukai .ce-review-nav .ce-mark { display:flex; align-items:center; justify-content:center; gap:3px; white-space:nowrap; font-size:14px; padding:4px 2px; }
+.choukai .ce-review-nav .ce-mark[aria-selected=true] { background:color-mix(in srgb,currentColor 9%,transparent); outline:2px solid currentColor; outline-offset:-2px; }
+.choukai .ce-source-fallback { margin:.65rem 0; }
+.choukai .ce-source-fallback summary { cursor:pointer; font-size:14px; }
+@media(max-width:560px){.choukai .ce-review-nav .ce-marks{grid-template-columns:repeat(6,minmax(0,1fr))}.choukai .ce-review-nav .ce-mark{flex-direction:column;gap:0;line-height:1.2}}
+@media(max-width:340px){.choukai .ce-review-nav .ce-marks{grid-template-columns:repeat(4,minmax(0,1fr))}}

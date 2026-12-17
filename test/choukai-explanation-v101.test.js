@@ -7,10 +7,11 @@ test('all reviewed explanation entries render answer, evidence and practice',()=
   assert.ok(entries.length>=33)
   for(const x of entries){
     const html=renderExplanation(x)
-    for(const marker of ['ce-answer-card','ce-logic','ce-practice','data-ce-input','data-ce-action="check"','data-ce-action="hint"','data-ce-action="reveal"'])assert.ok(html.includes(marker),x.questionId+' '+marker)
+    for(const marker of ['ce-answer-card',x.mondai===4?'ce-m4-logic':'ce-logic','ce-practice','data-ce-input','data-ce-action="check"','data-ce-action="hint"','data-ce-action="reveal"'])assert.ok(html.includes(marker),x.questionId+' '+marker)
     assert.equal(html.includes('role="tablist" aria-label="重要文法"'),x.grammar.length>1,x.questionId+' grammar tabs')
     assert.equal(html.includes('role="tablist" aria-label="聴解解説"'),x.mondai===4,x.questionId+' review tabs')
     if(x.mondai===4){
+      for(const marker of ['ce-m4-signal','ce-m4-response'])assert.ok(html.includes(marker),x.questionId+' '+marker)
       for(const label of ['解説','語彙','文法','コツ','練習'])assert.ok(html.includes('>'+label+'</button>'),x.questionId+' '+label)
     }
     if(x.decisionMatrix)assert.ok(html.includes('判断のポイント'))

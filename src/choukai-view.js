@@ -165,21 +165,25 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     ${gradeable.length !== state.questions.length ? '<p class="subtle">一部の設問は教材準備中です。</p>' : ''}
     ${button('full-submit','採点する',pending || !gradeable.length || answers.size !== gradeable.length ? 'disabled' : '')}`
   const score = gradeable.filter(q => answers.get(q.question_id) === String(q.correct_answer)).length
-  const marks = gradeable.map((q,i) => { const correct=answers.get(q.question_id) === String(q.correct_answer); return `<button type="button" class="ce-mark ${correct?'ce-correct':'ce-wrong'}" data-ce-pick="${i}" aria-pressed="${i===0}" data-ce-correct="${correct}">${e(q.question_label ?? q.question_number)} ${correct?'○':'×'}</button>` }).join(' ')
+  const marks = gradeable.map((q,i) => {
+    const correct = answers.get(q.question_id) === String(q.correct_answer)
+    const label = e(q.question_label ?? q.question_number)
+    return `<button type="button" role="tab" id="ce-m4-tab-${i}" aria-controls="ce-m4-panel-${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}" class="ce-mark ${correct?'ce-correct':'ce-wrong'}" data-ce-pick="${i}" aria-pressed="${i===0}" aria-label="${label}番 ${correct?'正解':'不正解'}"><span>${label}番</span><span aria-hidden="true">${correct?'○':'×'}</span></button>`
+  }).join('')
+  const missingExplanation = state.questions.some(q => !explanationFor(explanations, q))
+  const fallbackScript = missingExplanation ? content(state.section?.full_script, true) : ''
   const seen = new Set()
-  const original = blocks => blocks.flat(Infinity).filter(has).filter(block => {
+  const guidance = state.questions.flatMap(q => [q.explanation, q.tips]).flat(Infinity).filter(has).filter(block => {
     const key = typeof block === 'object' && block.src ? block.src : JSON.stringify(block)
     if (seen.has(key)) return false
     seen.add(key); return true
   }).map(block => content(block, true)).join('')
-  const script = content(state.section?.full_script, true)
-  const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
   return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
-    <div class="ce-result-nav"><div class="ce-marks">${marks}</div></div><h3>スクリプト</h3>
-    ${script ? `<div class="choukai-full-script">${script}</div>` :
-      '<p class="subtle">全文スクリプトは準備中です。</p>'}
-    ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
-    <div class="choukai-review ce-question-reviews">${gradeable.map((q,i) => `<section data-ce-review-index="${i}" ${i?"hidden":""}><h3 tabindex="-1">聴解解説 · ${e(q.question_label ?? q.question_number)}番</h3>${answerExplanation(explanations, q, submitted)}</section>`).join('')}</div>
+    <h3 class="ce-review-title">聴解解説</h3>
+    <div class="ce-result-nav ce-review-nav"><div class="ce-marks" role="tablist" aria-label="解説する設問">${marks}</div></div>
+    <div class="choukai-review ce-question-reviews">${gradeable.map((q,i) => `<section role="tabpanel" id="ce-m4-panel-${i}" aria-labelledby="ce-m4-tab-${i}" data-ce-review-index="${i}" ${i?"hidden":""}>${answerExplanation(explanations, q, submitted)}</section>`).join('')}</div>
+    ${fallbackScript ? '<details class="ce-source-fallback"><summary>原本スクリプト</summary><div class="choukai-full-script ce-m4-script">'+fallbackScript+'</div></details>' : ''}
+    ${guidance ? '<details class="ce-source-fallback"><summary>原本解説・コツ</summary>'+guidance+'</details>' : ''}
     ${button('full-reset','もう一度')}`
 }
 
@@ -187,21 +191,30 @@ export function mountChoukai(host, ctx, saveAnswer) {
   const controller = new AbortController()
   const { signal } = controller
   bindExplanationControls(host, signal)
+  const selectReview = pick => {
+    host.querySelectorAll('[data-ce-pick]').forEach(tab => {
+      const active = tab === pick
+      tab.setAttribute('aria-pressed', String(active))
+      tab.setAttribute('aria-selected', String(active))
+      tab.tabIndex = active ? 0 : -1
+    })
+    host.querySelectorAll('[data-ce-review-index]').forEach(panel => {
+      panel.hidden = panel.dataset.ceReviewIndex !== pick.dataset.cePick
+    })
+  }
   host.addEventListener('click', event => {
-    const pick=event.target.closest('[data-ce-pick]')
-    if(!pick)return
-    const nav=host.querySelector('.ce-result-nav')
-    if(!nav)return
-    const marks=[...nav.querySelectorAll('[data-ce-pick]')]
-    const select=(mark,scroll)=>{
-      if(!mark)return
-      marks.forEach(m=>m.setAttribute('aria-pressed',String(m===mark)))
-      host.querySelectorAll('[data-ce-review-index]').forEach(p=>{
-        p.hidden=p.dataset.ceReviewIndex!==mark.dataset.cePick
-        if(!p.hidden&&scroll){p.querySelector('h3')?.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
-      })
-    }
-    select(pick,true)
+    const pick = event.target.closest('[data-ce-pick]')
+    if (pick) selectReview(pick)
+  }, {signal})
+  host.addEventListener('keydown', event => {
+    const pick = event.target.closest('[data-ce-pick]')
+    if (!pick || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return
+    const tabs = [...host.querySelectorAll('[data-ce-pick]')]
+    const i = tabs.indexOf(pick)
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length-1 : (i+(event.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length
+    event.preventDefault()
+    selectReview(tabs[next])
+    tabs[next].focus()
   }, {signal})
   let state, player, audioStatus, interval, stop, drill, sectionStarts
   let result = '', correctOnly = false, pending = false
