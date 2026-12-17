@@ -4,6 +4,9 @@ import {
   choiceList, gradedQuestion, hasPrintedChoices, createChoukaiAudioManager, verifiedInterval, choukaiProgress,
 } from './choukai-data.js'
 import './choukai.css'
+import './choukai-explanation.css'
+import explanations from './choukai-explanations.json'
+import { answerExplanation } from './choukai-explanation.js'
 
 const base = new URL(import.meta.env.BASE_URL, location.href)
 const curriculumBase = new URL(
@@ -134,7 +137,7 @@ function exercise(state, correctOnly, result) {
   return `${content(group?.references)}${content(question.references)}${prompt}
     ${choices.length && (gradeable || !showText) ? `<div class="choukai-options" aria-label="選択肢">${answers}</div>` : ''}
     ${gradeable ? '' : '<p role="status">教材準備中</p>'}
-    ${result ? `<div class="choukai-review">${panels}</div>` : ''}
+    ${result ? `<div class="choukai-review">${panels}${answerExplanation(explanations, question, true)}</div>` : ''}
     <div class="actions choukai-actions">${button('prev', '前の設問', index > 0 ? '' : 'disabled')}
       ${button('next', '次の設問', index < state.questions.length - 1 ? '' : 'disabled')}
       ${button('retry', 'もう一度', result ? '' : 'disabled')}</div>`
@@ -176,6 +179,7 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     ${script ? `<div class="choukai-full-script">${script}</div>` :
       '<p class="subtle">全文スクリプトは準備中です。</p>'}
     ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
+    <div class="choukai-review">${state.questions.map(q => answerExplanation(explanations, q, submitted)).join('')}</div>
     ${button('full-reset','もう一度')}`
 }
 
