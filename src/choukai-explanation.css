@@ -1,15 +1,45 @@
 
 .choukai .ce-review { margin-block: .65rem; min-width: 0; }
-.choukai .ce-body { min-width: 0; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.55; }
-.choukai .ce-section { margin-block: .85rem; }
-.choukai .ce-section h4 { font-size: 1rem; margin: 0 0 .4rem; }
-.choukai .ce-section h5 { font-size: .9rem; margin: .55rem 0 .25rem; }
-.choukai .ce-body p { margin: .2rem 0; white-space: normal; }
-.choukai .ce-body table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: inherit; }
-.choukai .ce-body th, .choukai .ce-body td { text-align: start; vertical-align: top; padding: .35rem; border-bottom: 1px solid currentColor; border-bottom-color: color-mix(in srgb, currentColor 18%, transparent); overflow-wrap: anywhere; }
-.choukai .ce-body th:first-child { width: 36%; }
-.choukai .ce-vi { opacity: .82; font-size: .88em; }
-.choukai .ce-key { color: #187744; background: #e6f4eb; border-radius: .3rem; padding: .25rem; }
-.choukai .ce-evidence, .choukai .ce-grammar { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: .4rem; padding: .45rem; margin-block: .35rem; }
-.choukai .ce-evidence strong { font-weight: 700; color: #187744; background: #e6f4eb; }
-.choukai .ce-missing { font-size: .85rem; }
+.choukai .ce-body { min-width:0; overflow-wrap:anywhere; font-size:1rem; line-height:1.6; --ce-line:color-mix(in srgb,currentColor 20%,transparent); --ce-panel:color-mix(in srgb,currentColor 3%,transparent); --ce-green:#247747; }
+@media(prefers-color-scheme:dark){.choukai .ce-body{--ce-green:#66c58a}}
+.choukai .ce-section { margin-block:1.25rem; }
+.choukai .ce-section h4 { font-size:1.125rem; line-height:1.4; margin:0 0 .65rem; font-weight:700; }
+.choukai .ce-section h5 { font-size:1rem; margin:.5rem 0 .3rem; }
+.choukai .ce-body p { margin:.25rem 0; white-space:normal; }
+.choukai .ce-body table { width:100%; table-layout:fixed; border-collapse:collapse; font-size:.94rem; }
+.choukai .ce-body th,.choukai .ce-body td { text-align:start; vertical-align:top; padding:.55rem .3rem; border-bottom:1px solid var(--ce-line); overflow-wrap:anywhere; }
+.choukai .ce-body th:first-child { width:44%; }
+.choukai .ce-vi { font-size:.94rem; opacity:.9; }
+.choukai .ce-meta { font-size:.8rem; opacity:.85; }
+.choukai .ce-card,.choukai .ce-tabs,.choukai .ce-grammar { border:1px solid var(--ce-line); border-radius:12px; padding:12px; background:var(--ce-panel); min-width:0; }
+.choukai .ce-question { font-size:1.06rem; }
+.choukai .ce-question p:first-child { font-weight:700; }
+.choukai .ce-answer { border-top:1px solid var(--ce-line); margin-top:12px; padding-top:12px; }
+.choukai .ce-answer strong { font-size:1.25rem; color:var(--ce-green); }
+.choukai .ce-key td:first-child,.choukai .ce-key>div:last-child>p:first-child,.choukai .ce-conclusion p:first-child { color:var(--ce-green); font-weight:700; }
+.choukai .ce-evidence+.ce-evidence,.choukai .ce-flow-row+.ce-flow-row { border-top:1px solid var(--ce-line); margin-top:10px; padding-top:10px; }
+.choukai .ce-evidence strong { font-weight:700; color:var(--ce-green); }
+.choukai .ce-logic { max-width:380px; margin:12px auto 0; border-top:1px solid var(--ce-line); padding-top:8px; text-align:center; }
+.choukai .ce-nodes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+.choukai .ce-node { border:1px solid var(--ce-line); border-radius:8px; padding:6px; font-size:.88rem; min-width:0; }
+.choukai .ce-node .ce-vi { font-size:.8rem; }
+.choukai .ce-arrow { line-height:1.3; font-size:1.25rem; }
+.choukai .ce-conclusion { border:1px solid var(--ce-line); border-radius:8px; padding:6px; }
+.choukai .ce-flow-row { display:grid; grid-template-columns:minmax(65px,27%) minmax(0,1fr); gap:10px; }
+.choukai .ce-flow-row>div:first-child { font-size:.9rem; }
+.choukai .ce-tabbar { display:flex; gap:4px; overflow-x:auto; padding-bottom:8px; }
+.choukai .ce-body button { min-height:44px; font:inherit; font-size:.88rem; color:inherit; background:transparent; border:1px solid var(--ce-line); border-radius:8px; padding:6px 10px; cursor:pointer; }
+.choukai .ce-tabbar button { flex:0 0 auto; white-space:nowrap; }
+.choukai .ce-tabbar button[aria-selected=true] { font-weight:700; border-color:var(--ce-green); color:var(--ce-green); background:var(--ce-panel); }
+.choukai .ce-tabs .ce-grammar { border:0; padding:0; background:transparent; }
+.choukai .ce-grammar h5 { font-size:1.15rem; }
+.choukai .ce-connection { font-weight:600; }
+.choukai .ce-example { border-top:1px solid var(--ce-line); margin-top:10px; padding-top:8px; }
+.choukai .ce-practice-head { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.choukai .ce-task { padding:12px 0; border-bottom:1px solid var(--ce-line); }
+.choukai .ce-task input { display:block; width:100%; box-sizing:border-box; min-height:44px; font:inherit; font-size:16px; color:inherit; background:transparent; border:1px solid var(--ce-line); border-radius:8px; padding:8px; margin:4px 0; }
+.choukai .ce-practice-actions { display:flex; flex-wrap:wrap; gap:5px; }
+.choukai .ce-task[data-correct=true] [data-ce-feedback],.choukai [data-ce-answer] { color:var(--ce-green); }
+.choukai .ce-practice>[data-ce-action=reset] { margin-top:10px; }
+.choukai .ce-body [hidden] { display:none!important; }
+.choukai .ce-missing { font-size:.85rem; }
