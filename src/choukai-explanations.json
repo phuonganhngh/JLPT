@@ -6889,5 +6889,917 @@
     ],
     "biggestTrap": "Chọn chủ đề được người dẫn nhắc tới hoặc chủ đề được quan tâm mà không xét khả năng ảnh hưởng đến phiếu theo người nữ.",
     "transferableRule": "Xác định đúng người được hỏi và tiêu chí đánh giá; chú ý từ chuyển ý và các nhận định loại trừ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 3,
+    "questionId": "n1-2025-12-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m03-q1-10-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何について話していますか。",
+      "vi": "Người nam đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "栽培地の地形によるお茶の味の違い",
+      "vi": "Sự khác biệt hương vị trà tùy địa hình nơi trồng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "栽培地の地形によるお茶の味の違い",
+        "vi": "Sự khác biệt hương vị trà tùy địa hình nơi trồng",
+        "analysis": "Đúng: bao quát hai nhóm địa hình và ảnh hưởng của ánh sáng, chênh lệch nhiệt độ đến vị chát, vị ngọt và hương thơm."
+      },
+      {
+        "index": 2,
+        "ja": "お茶の葉を育てるのが難しい気候",
+        "vi": "Khí hậu gây khó khăn cho việc trồng trà",
+        "analysis": "Bài so sánh đặc tính trà, không kết luận khí hậu nào khó trồng."
+      },
+      {
+        "index": 3,
+        "ja": "海外で人気がある日本茶の種類",
+        "vi": "Các loại trà Nhật được ưa chuộng ở nước ngoài",
+        "analysis": "Sự phổ biến ở nước ngoài chỉ là lời dẫn; không phân loại theo thị hiếu quốc tế."
+      },
+      {
+        "index": 4,
+        "ja": "香りを引き出す、お茶の入れ方",
+        "vi": "Cách pha trà để làm nổi bật hương thơm",
+        "analysis": "Hương thơm được giải thích bằng điều kiện trồng, không phải cách pha."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "大きく分けると、平地で育てられたものと山間部で育てられたものがあります。",
+        "highlight": "平地で育てられたものと山間部で育てられたもの",
+        "vi": "Chia khái quát thì có trà trồng ở đồng bằng và trà trồng ở vùng núi.",
+        "analysis": "Đặt trục so sánh theo địa hình."
+      },
+      {
+        "ja": "葉っぱに厚みが出て渋みが増すんです。",
+        "highlight": "渋みが増す",
+        "vi": "Lá dày lên và vị chát tăng.",
+        "analysis": "Kết quả của thời gian nhận nắng dài ở đồng bằng."
+      },
+      {
+        "ja": "一日の気温差が大きく、それがお茶の葉の甘みと香りを引き出すことがわかっています。",
+        "highlight": "甘みと香りを引き出す",
+        "vi": "Chênh lệch nhiệt độ trong ngày lớn, điều đó được biết là làm nổi bật vị ngọt và hương thơm của lá trà.",
+        "analysis": "Vế đối chiếu ở vùng núi; kết nối địa hình với hương vị."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Dẫn nhập",
+        "ja": "海外でも人気がある日本茶",
+        "vi": "Trà Nhật được ưa chuộng ở nước ngoài.",
+        "key": false
+      },
+      {
+        "label": "分類",
+        "meaning": "Phân loại",
+        "ja": "平地で育てられたものと山間部で育てられたもの",
+        "vi": "Hai nhóm theo địa hình.",
+        "key": true
+      },
+      {
+        "label": "平地",
+        "meaning": "Đồng bằng",
+        "ja": "葉っぱに厚みが出て渋みが増す",
+        "vi": "Nắng lâu, lá dày, vị chát tăng.",
+        "key": false
+      },
+      {
+        "label": "山間部",
+        "meaning": "Vùng núi",
+        "ja": "甘みと香りを引き出す",
+        "vi": "Chênh lệch nhiệt độ làm nổi bật vị ngọt và hương.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "栽培",
+        "reading": "さいばい",
+        "vi": "Trồng trọt"
+      },
+      {
+        "ja": "平地",
+        "reading": "へいち",
+        "vi": "Đồng bằng"
+      },
+      {
+        "ja": "山間部",
+        "reading": "さんかんぶ",
+        "vi": "Vùng núi"
+      },
+      {
+        "ja": "遮る",
+        "reading": "さえぎる",
+        "vi": "Che chắn"
+      },
+      {
+        "ja": "渋み",
+        "reading": "しぶみ",
+        "vi": "Vị chát"
+      },
+      {
+        "ja": "甘み",
+        "reading": "あまみ",
+        "vi": "Vị ngọt"
+      },
+      {
+        "ja": "引き出す",
+        "reading": "ひきだす",
+        "vi": "Làm nổi bật, phát huy"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に比べて",
+        "vi": "So với…",
+        "connection": "N＋に比べて",
+        "nuance": "Đặt hai đối tượng trên cùng tiêu chí so sánh.",
+        "ja": "平地に比べて日の当たる時間が短い",
+        "translation": "Thời gian nhận nắng ngắn hơn so với đồng bằng.",
+        "example": "昨年に比べて海外からの予約が増えました。",
+        "exampleVi": "So với năm ngoái, đặt phòng từ nước ngoài tăng."
+      },
+      {
+        "pattern": "～に挟まれた",
+        "vi": "Nằm kẹp giữa…",
+        "connection": "N＋に挟まれた＋N",
+        "nuance": "Dạng bị động bổ nghĩa danh từ, mô tả vị trí.",
+        "ja": "山と山に挟まれた山間部",
+        "translation": "Vùng núi nằm giữa các ngọn núi.",
+        "example": "二つの山に挟まれた温泉街です。",
+        "exampleVi": "Đây là phố suối nóng nằm giữa hai ngọn núi."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "葉っぱ",
+        "standard": "葉",
+        "vi": "Lá; cách nói thông dụng trong hội thoại."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "大きく分けると",
+        "vi": "Chia khái quát",
+        "role": "Báo hiệu cấu trúc phân loại của toàn bài."
+      },
+      {
+        "ja": "に比べて",
+        "vi": "So với",
+        "role": "Nhận ra hai nhóm được đối chiếu."
+      },
+      {
+        "ja": "それが",
+        "vi": "Điều đó",
+        "role": "Nối điều kiện nhiệt độ với hương vị."
+      }
+    ],
+    "biggestTrap": "Chọn 海外 vì xuất hiện đầu bài hoặc 香り vì xuất hiện cuối bài mà bỏ qua trục so sánh địa hình.",
+    "transferableRule": "Khi bài có hai nhóm đối chiếu, tìm tiêu chí chung và kết quả khác nhau của cả hai; đáp án phải bao quát cả hai vế."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 3,
+    "questionId": "n1-2025-12-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m03-q2-11-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "レポーターはこの林の何について話していますか。",
+      "vi": "Phóng viên đang nói về khía cạnh nào của khu rừng này?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "観光地化されるまでの過程",
+      "vi": "Quá trình trở thành điểm du lịch"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "環境に負担をかけない開発",
+        "vi": "Phát triển không gây gánh nặng môi trường",
+        "analysis": "Tận dụng tre đã chặt là một biện pháp, nhưng bài không đánh giá tác động môi trường của dự án."
+      },
+      {
+        "index": 2,
+        "ja": "整備に必要な条件",
+        "vi": "Điều kiện cần để chỉnh trang",
+        "analysis": "Kinh phí là một bước trong câu chuyện đã diễn ra, không phải danh sách điều kiện cần."
+      },
+      {
+        "index": 3,
+        "ja": "竹を使った新製品の魅力",
+        "vi": "Sức hấp dẫn của sản phẩm mới từ tre",
+        "analysis": "Sản phẩm tre được bán để tạo kinh phí; bài không giới thiệu sức hấp dẫn của chúng."
+      },
+      {
+        "index": 4,
+        "ja": "観光地化されるまでの過程",
+        "vi": "Quá trình trở thành điểm du lịch",
+        "analysis": "Đúng: từ rừng bỏ bê, người dân hợp tác, tạo kinh phí, chỉnh trang, quảng bá đến thu hút du khách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "そこで地元の有志が協力して、竹を切って、地元の見どころとなるよう整備したんです。",
+        "highlight": "地元の見どころとなるよう整備",
+        "vi": "Vì vậy những người tình nguyện địa phương hợp tác chặt tre, chỉnh trang để trở thành điểm tham quan.",
+        "analysis": "Nêu mục tiêu chuyển đổi khu rừng."
+      },
+      {
+        "ja": "その売り上げで遊歩道を設置し、イベントを行ったり、夜間にライトアップしたりして、SNSにも投稿しました。",
+        "highlight": "その売り上げで遊歩道を設置し",
+        "vi": "Dùng doanh thu đó xây lối đi bộ, tổ chức sự kiện, chiếu sáng ban đêm và đăng lên mạng xã hội.",
+        "analysis": "Nối nguồn kinh phí với chỉnh trang và quảng bá."
+      },
+      {
+        "ja": "幻想的な風景が受け、今では海外からも多くの人が訪れるようになったとのことです。",
+        "highlight": "今では海外からも多くの人が訪れるようになった",
+        "vi": "Cảnh sắc huyền ảo được yêu thích, nay nhiều người từ nước ngoài cũng đến thăm.",
+        "analysis": "Kết quả cuối của quá trình."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "以前",
+        "meaning": "Trước đây",
+        "ja": "手入れされず",
+        "vi": "Rừng không được chăm sóc, tối vì tre mọc dày.",
+        "key": false
+      },
+      {
+        "label": "資金",
+        "meaning": "Tạo kinh phí",
+        "ja": "竹細工の製品にして販売しました",
+        "vi": "Bán sản phẩm tre và chất cải tạo đất.",
+        "key": false
+      },
+      {
+        "label": "整備・発信",
+        "meaning": "Chỉnh trang và quảng bá",
+        "ja": "遊歩道を設置し",
+        "vi": "Lối đi, sự kiện, chiếu sáng và SNS.",
+        "key": false
+      },
+      {
+        "label": "結果",
+        "meaning": "Kết quả",
+        "ja": "今では海外からも多くの人が訪れる",
+        "vi": "Trở thành điểm thu hút khách du lịch.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "竹林",
+        "reading": "ちくりん",
+        "vi": "Rừng tre"
+      },
+      {
+        "ja": "密集",
+        "reading": "みっしゅう",
+        "vi": "Mọc dày, tập trung"
+      },
+      {
+        "ja": "有志",
+        "reading": "ゆうし",
+        "vi": "Người tự nguyện tham gia"
+      },
+      {
+        "ja": "見どころ",
+        "reading": "みどころ",
+        "vi": "Điểm đáng xem"
+      },
+      {
+        "ja": "整備",
+        "reading": "せいび",
+        "vi": "Chỉnh trang, hoàn thiện"
+      },
+      {
+        "ja": "遊歩道",
+        "reading": "ゆうほどう",
+        "vi": "Lối đi dạo"
+      },
+      {
+        "ja": "幻想的",
+        "reading": "げんそうてき",
+        "vi": "Huyền ảo"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～となるよう",
+        "vi": "Để trở thành…",
+        "connection": "N＋となるよう",
+        "nuance": "Nêu trạng thái hướng tới.",
+        "ja": "地元の見どころとなるよう整備した",
+        "translation": "Chỉnh trang để trở thành điểm tham quan địa phương.",
+        "example": "地域の交流拠点となるよう整備します。",
+        "exampleVi": "Chỉnh trang để trở thành trung tâm giao lưu địa phương."
+      },
+      {
+        "pattern": "～とのことです",
+        "vi": "Được biết là…",
+        "connection": "Thể thường＋とのことです",
+        "nuance": "Truyền đạt thông tin nghe được từ nguồn khác.",
+        "ja": "多くの人が訪れるようになったとのことです。",
+        "translation": "Được biết nay đã có nhiều người đến thăm.",
+        "example": "来月から運行を再開するとのことです。",
+        "exampleVi": "Được biết dịch vụ sẽ hoạt động lại từ tháng sau."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "数年前まで",
+        "vi": "Cho đến vài năm trước",
+        "role": "Đặt mốc xuất phát."
+      },
+      {
+        "ja": "そこで・まず",
+        "vi": "Vì vậy, trước tiên",
+        "role": "Báo hiệu biện pháp và trình tự."
+      },
+      {
+        "ja": "今では",
+        "vi": "Hiện nay",
+        "role": "Đánh dấu kết quả chuyển đổi."
+      }
+    ],
+    "biggestTrap": "Nhầm sản phẩm tre hoặc kinh phí với chủ đề chính vì chúng được mô tả cụ thể.",
+    "transferableRule": "Khi bài đi từ trạng thái cũ qua nhiều bước đến kết quả mới, ưu tiên đáp án mô tả toàn bộ quá trình."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 3,
+    "questionId": "n1-2025-12-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m03-q3-11-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "アナウンサーは北山駅にある犬型のロボットの何について話していますか。",
+      "vi": "Phát thanh viên đang nói về khía cạnh nào của robot hình chó tại ga Kitayama?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "触った人に反応を返す仕組み",
+      "vi": "Cơ chế phản hồi với người chạm vào robot"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "触った人に反応を返す仕組み",
+        "vi": "Cơ chế phản hồi với người chạm vào robot",
+        "analysis": "Đúng: cảm biến, camera và micro thu nhận dữ liệu; AI phân tích, suy đoán cảm xúc rồi quyết định phản ứng."
+      },
+      {
+        "index": 2,
+        "ja": "駅に設置されたきっかけ",
+        "vi": "Lý do robot được đặt ở ga",
+        "analysis": "Vị trí ở ga chỉ là giới thiệu; không nêu lý do lắp đặt."
+      },
+      {
+        "index": 3,
+        "ja": "人の感情表現を真似する能力",
+        "vi": "Khả năng bắt chước cách con người biểu lộ cảm xúc",
+        "analysis": "Robot suy đoán cảm xúc và phản hồi bằng tiếng kêu, đuôi; không nói bắt chước biểu cảm của người."
+      },
+      {
+        "index": 4,
+        "ja": "駅の利用者を見守る機能",
+        "vi": "Chức năng theo dõi, trông nom người sử dụng ga",
+        "analysis": "Camera và micro phục vụ tương tác; không nêu chức năng giám sát an toàn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "頭に埋め込まれたセンサーで触った人の力の強さを読み取ると同時に内蔵されたカメラとマイクで声や表情を認識します。",
+        "highlight": "読み取ると同時に",
+        "vi": "Cảm biến trong đầu đọc lực chạm, đồng thời camera và micro tích hợp nhận diện giọng nói và nét mặt.",
+        "analysis": "Mô tả đầu vào của cơ chế."
+      },
+      {
+        "ja": "人工知能が受け取った情報を分析し、触った人の気持ちを推測した上で、それに合うように鳴き声やしっぽの振り方を決めます。",
+        "highlight": "気持ちを推測した上で",
+        "vi": "AI phân tích dữ liệu, suy đoán cảm xúc người chạm rồi quyết định tiếng kêu và cách vẫy đuôi phù hợp.",
+        "analysis": "Mô tả xử lý và phản hồi, không phải bắt chước."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "入力",
+        "meaning": "Đầu vào",
+        "ja": "力の強さを読み取る",
+        "vi": "Đọc lực chạm, nhận diện giọng và nét mặt.",
+        "key": false
+      },
+      {
+        "label": "分析",
+        "meaning": "Phân tích",
+        "ja": "受け取った情報を分析し",
+        "vi": "AI xử lý dữ liệu.",
+        "key": false
+      },
+      {
+        "label": "推測",
+        "meaning": "Suy đoán",
+        "ja": "触った人の気持ちを推測した上で",
+        "vi": "Suy đoán cảm xúc người chạm.",
+        "key": false
+      },
+      {
+        "label": "反応",
+        "meaning": "Phản hồi",
+        "ja": "鳴き声やしっぽの振り方を決めます",
+        "vi": "Tạo phản ứng phù hợp; toàn chuỗi là cơ chế tương tác.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "改札口",
+        "reading": "かいさつぐち",
+        "vi": "Cổng soát vé"
+      },
+      {
+        "ja": "埋め込む",
+        "reading": "うめこむ",
+        "vi": "Gắn chìm, nhúng"
+      },
+      {
+        "ja": "内蔵",
+        "reading": "ないぞう",
+        "vi": "Tích hợp bên trong"
+      },
+      {
+        "ja": "読み取る",
+        "reading": "よみとる",
+        "vi": "Đọc, thu nhận thông tin"
+      },
+      {
+        "ja": "認識",
+        "reading": "にんしき",
+        "vi": "Nhận diện"
+      },
+      {
+        "ja": "推測",
+        "reading": "すいそく",
+        "vi": "Suy đoán"
+      },
+      {
+        "ja": "鳴き声",
+        "reading": "なきごえ",
+        "vi": "Tiếng kêu động vật"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～と同時に",
+        "vi": "Đồng thời với…",
+        "connection": "Vる＋と同時に",
+        "nuance": "Hai hoạt động xảy ra đồng thời.",
+        "ja": "力の強さを読み取ると同時に",
+        "translation": "Đồng thời đọc độ mạnh của lực chạm.",
+        "example": "予約を受け付けると同時に確認メールを送信します。",
+        "exampleVi": "Đồng thời tiếp nhận đặt phòng và gửi email xác nhận."
+      },
+      {
+        "pattern": "～た上で",
+        "vi": "Sau khi… rồi…",
+        "connection": "Vた＋上で",
+        "nuance": "Hành động trước là cơ sở cho quyết định sau.",
+        "ja": "気持ちを推測した上で",
+        "translation": "Sau khi suy đoán cảm xúc.",
+        "example": "データを分析した上で施策を決定します。",
+        "exampleVi": "Quyết định biện pháp sau khi phân tích dữ liệu."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "人が触ると",
+        "vi": "Khi có người chạm",
+        "role": "Xác định điều kiện kích hoạt."
+      },
+      {
+        "ja": "と同時に",
+        "vi": "Đồng thời",
+        "role": "Nhận ra các nguồn dữ liệu đầu vào."
+      },
+      {
+        "ja": "た上で・そして",
+        "vi": "Sau khi, rồi",
+        "role": "Theo dõi chuỗi xử lý đến phản hồi."
+      }
+    ],
+    "biggestTrap": "Nghe camera, biểu cảm và cảm xúc rồi suy ra robot giám sát hoặc bắt chước con người.",
+    "transferableRule": "Với bài mô tả thiết bị, phân biệt nơi đặt, mục đích, đầu vào, xử lý và đầu ra; chọn chủ đề bao quát chuỗi được giải thích."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 3,
+    "questionId": "n1-2025-12-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m03-q4-12-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何について話していますか。",
+      "vi": "Người nam đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "地方で起業するメリット",
+      "vi": "Lợi ích của việc khởi nghiệp ở địa phương"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "地方で起業するための手続き",
+        "vi": "Thủ tục khởi nghiệp ở địa phương",
+        "analysis": "Không hướng dẫn đăng ký hay thủ tục pháp lý."
+      },
+      {
+        "index": 2,
+        "ja": "地方での起業に適した仕事の分野",
+        "vi": "Lĩnh vực phù hợp để khởi nghiệp ở địa phương",
+        "analysis": "Không so sánh ngành nghề hoặc lĩnh vực kinh doanh."
+      },
+      {
+        "index": 3,
+        "ja": "地元の会社との協力の仕方",
+        "vi": "Cách hợp tác với doanh nghiệp địa phương",
+        "analysis": "Cơ hội hợp tác là một lợi ích, không có hướng dẫn cách hợp tác."
+      },
+      {
+        "index": 4,
+        "ja": "地方で起業するメリット",
+        "vi": "Lợi ích của việc khởi nghiệp ở địa phương",
+        "analysis": "Đúng: chi phí thấp, có thể có trợ cấp, ít cạnh tranh, cơ hội hợp tác và mạng lưới địa phương."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "地方都市って事務所を構える場合でも家賃や初期費用がかなり抑えられるんですよ。",
+        "highlight": "家賃や初期費用がかなり抑えられる",
+        "vi": "Ở thành phố địa phương, ngay cả khi mở văn phòng cũng có thể giảm đáng kể tiền thuê và chi phí ban đầu.",
+        "analysis": "Lợi ích về chi phí."
+      },
+      {
+        "ja": "それに競合する相手が少ない分、地元の会社にも覚えてもらえて、共同で仕事をする機会が増えるんです。",
+        "highlight": "共同で仕事をする機会が増える",
+        "vi": "Hơn nữa, vì ít đối thủ nên doanh nghiệp địa phương dễ nhớ đến mình và cơ hội làm việc chung tăng.",
+        "analysis": "Lợi ích cạnh tranh và hợp tác."
+      },
+      {
+        "ja": "皆さんも地方を拠点とすることをぜひ検討してみてください。",
+        "highlight": "地方を拠点とすること",
+        "vi": "Mọi người hãy cân nhắc lấy địa phương làm cơ sở hoạt động.",
+        "analysis": "Lời khuyến nghị tổng hợp các lợi ích trước đó."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "経験",
+        "meaning": "Kinh nghiệm",
+        "ja": "若菜市で起業しました",
+        "vi": "Người nói từng khởi nghiệp tại Wakana.",
+        "key": false
+      },
+      {
+        "label": "費用",
+        "meaning": "Chi phí",
+        "ja": "家賃や初期費用がかなり抑えられる",
+        "vi": "Chi phí thấp, một số địa phương có trợ cấp.",
+        "key": false
+      },
+      {
+        "label": "競合・人脈",
+        "meaning": "Cạnh tranh và quan hệ",
+        "ja": "共同で仕事をする機会が増える",
+        "vi": "Ít đối thủ, nhiều cơ hội hợp tác và mạng lưới.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận",
+        "ja": "地方を拠点とすることをぜひ検討",
+        "vi": "Khuyến nghị cân nhắc khởi nghiệp ở địa phương vì các lợi ích.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "起業",
+        "reading": "きぎょう",
+        "vi": "Khởi nghiệp"
+      },
+      {
+        "ja": "事務所を構える",
+        "reading": "じむしょをかまえる",
+        "vi": "Mở văn phòng"
+      },
+      {
+        "ja": "初期費用",
+        "reading": "しょきひよう",
+        "vi": "Chi phí ban đầu"
+      },
+      {
+        "ja": "自治体",
+        "reading": "じちたい",
+        "vi": "Chính quyền địa phương"
+      },
+      {
+        "ja": "補助金",
+        "reading": "ほじょきん",
+        "vi": "Khoản trợ cấp"
+      },
+      {
+        "ja": "競合",
+        "reading": "きょうごう",
+        "vi": "Cạnh tranh, đối thủ"
+      },
+      {
+        "ja": "人脈",
+        "reading": "じんみゃく",
+        "vi": "Mạng lưới quan hệ"
+      },
+      {
+        "ja": "拠点",
+        "reading": "きょてん",
+        "vi": "Cơ sở hoạt động"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～分",
+        "vi": "Tương ứng với mức…, vì… nên…",
+        "connection": "Thể thường＋分",
+        "nuance": "Nêu kết quả tương ứng với một điều kiện.",
+        "ja": "競合する相手が少ない分",
+        "translation": "Vì ít đối thủ cạnh tranh nên…",
+        "example": "固定費が低い分、新しい施策に投資できます。",
+        "exampleVi": "Nhờ chi phí cố định thấp, có thể đầu tư vào biện pháp mới."
+      },
+      {
+        "pattern": "～上では",
+        "vi": "Xét về việc…, trong việc…",
+        "connection": "Vる＋上では",
+        "nuance": "Nêu phạm vi đánh giá.",
+        "ja": "起業する上ではプラスに働く",
+        "translation": "Có tác động tích cực trong việc khởi nghiệp.",
+        "example": "海外市場を開拓する上では現地の知識が重要です。",
+        "exampleVi": "Kiến thức địa phương quan trọng khi khai thác thị trường nước ngoài."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "地方都市って",
+        "standard": "地方都市というのは",
+        "vi": "Nêu chủ đề thành phố địa phương trong văn nói."
+      },
+      {
+        "ja": "というか",
+        "standard": "というより／と言えば",
+        "vi": "Điều chỉnh cách gọi, ở đây giải thích 人脈 bằng ネットワーク."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "それに",
+        "vi": "Hơn nữa",
+        "role": "Bổ sung lợi ích cùng chiều."
+      },
+      {
+        "ja": "また",
+        "vi": "Ngoài ra",
+        "role": "Thêm một lợi ích khác."
+      },
+      {
+        "ja": "ぜひ検討",
+        "vi": "Hãy cân nhắc",
+        "role": "Kết luận mang tính khuyến nghị."
+      }
+    ],
+    "biggestTrap": "Chọn cách hợp tác vì đó là một ví dụ nổi bật, bỏ qua các lợi ích chi phí và mạng lưới.",
+    "transferableRule": "Khi nhiều ý được nối bằng それに・また và cùng hỗ trợ một khuyến nghị, tìm khái niệm chung bao trùm các ý."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 3,
+    "questionId": "n1-2025-12-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m03-q5-12-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "心理カウンセラーは何について話していますか。",
+      "vi": "Chuyên gia tư vấn tâm lý đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "感じた怒りに対処する方法",
+      "vi": "Phương pháp xử lý cơn tức giận đã cảm nhận"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "怒りの気持ちの伝え方",
+        "vi": "Cách truyền đạt cảm xúc tức giận",
+        "analysis": "Viết cảm xúc ra giấy là một bước thí nghiệm, không phải cách truyền đạt cho người khác."
+      },
+      {
+        "index": 2,
+        "ja": "怒りを抑えることの大切さ",
+        "vi": "Tầm quan trọng của việc kiềm chế tức giận",
+        "analysis": "Bài nêu cách xử lý và kết quả thí nghiệm, không lập luận vì sao kiềm chế là quan trọng."
+      },
+      {
+        "index": 3,
+        "ja": "感じた怒りに対処する方法",
+        "vi": "Phương pháp xử lý cơn tức giận đã cảm nhận",
+        "analysis": "Đúng: mở đầu bằng hít thở và đếm số, sau đó giới thiệu thí nghiệm viết rồi bỏ giấy giúp giảm tức giận."
+      },
+      {
+        "index": 4,
+        "ja": "怒りを感じた時にとりがちな行動",
+        "vi": "Hành vi thường làm khi tức giận",
+        "analysis": "Hành động trong thí nghiệm được bố trí để so sánh hiệu quả, không phải khảo sát thói quen tự nhiên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "そんな時は深呼吸するとか数字を数えるのが効果的だと言われています。",
+        "highlight": "効果的だと言われています",
+        "vi": "Khi đó, hít thở sâu hoặc đếm số được cho là có hiệu quả.",
+        "analysis": "Đặt chủ đề về cách đối phó."
+      },
+      {
+        "ja": "書いた紙をそのまま持っていた人たちは怒りの程度があまり変わらなかったそうです。",
+        "highlight": "怒りの程度があまり変わらなかった",
+        "vi": "Những người giữ nguyên tờ giấy đã viết được cho là không thay đổi nhiều mức độ tức giận.",
+        "analysis": "Nhóm so sánh không có cải thiện đáng kể theo lời kể."
+      },
+      {
+        "ja": "一方、紙を丸めて捨てたり、シュレッダーで裁断した人たちは怒りが軽減したそうです。",
+        "highlight": "怒りが軽減した",
+        "vi": "Ngược lại, những người vò giấy vứt đi hoặc cắt bằng máy hủy giấy được cho là giảm tức giận.",
+        "analysis": "Kết quả minh họa một phương pháp xử lý cảm xúc."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Dẫn nhập",
+        "ja": "怒りを感じることってありますよね",
+        "vi": "Tức giận trong đời sống thường ngày.",
+        "key": false
+      },
+      {
+        "label": "方法",
+        "meaning": "Phương pháp quen thuộc",
+        "ja": "深呼吸するとか数字を数える",
+        "vi": "Hít thở sâu, đếm số.",
+        "key": false
+      },
+      {
+        "label": "実験",
+        "meaning": "Thí nghiệm",
+        "ja": "紙に書いてもらいました",
+        "vi": "Viết cảm xúc rồi so sánh giữ giấy với bỏ hoặc hủy giấy.",
+        "key": false
+      },
+      {
+        "label": "結果・提案",
+        "meaning": "Kết quả và gợi ý",
+        "ja": "怒りが軽減したそうです",
+        "vi": "Nhóm bỏ giấy giảm tức giận; người nghe có thể tham khảo.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "怒り",
+        "reading": "いかり",
+        "vi": "Sự tức giận"
+      },
+      {
+        "ja": "深呼吸",
+        "reading": "しんこきゅう",
+        "vi": "Hít thở sâu"
+      },
+      {
+        "ja": "程度",
+        "reading": "ていど",
+        "vi": "Mức độ"
+      },
+      {
+        "ja": "丸める",
+        "reading": "まるめる",
+        "vi": "Vo tròn"
+      },
+      {
+        "ja": "裁断",
+        "reading": "さいだん",
+        "vi": "Cắt nhỏ"
+      },
+      {
+        "ja": "軽減",
+        "reading": "けいげん",
+        "vi": "Giảm nhẹ"
+      },
+      {
+        "ja": "対処",
+        "reading": "たいしょ",
+        "vi": "Xử lý, ứng phó"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～によって",
+        "vi": "Bởi…",
+        "connection": "N＋によって",
+        "nuance": "Trong câu bị động, chỉ chủ thể thực hiện.",
+        "ja": "ある研究グループによって怒りを感じた時の行動について実験が行われました。",
+        "translation": "Một nhóm nghiên cứu đã tiến hành thí nghiệm về hành động khi tức giận.",
+        "example": "専門家によって調査が行われました。",
+        "exampleVi": "Cuộc khảo sát được thực hiện bởi chuyên gia."
+      },
+      {
+        "pattern": "～そうです",
+        "vi": "Nghe nói, được biết…",
+        "connection": "Thể thường＋そうです",
+        "nuance": "Truyền đạt kết quả nghe được, không phải trực tiếp xác nhận.",
+        "ja": "怒りが軽減したそうです。",
+        "translation": "Được biết mức độ tức giận đã giảm.",
+        "example": "新しい研修は好評だったそうです。",
+        "exampleVi": "Nghe nói khóa đào tạo mới được đánh giá tốt."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "怒りを感じることって",
+        "standard": "怒りを感じることというのは",
+        "vi": "Cách nêu chủ đề trong văn nói."
+      },
+      {
+        "ja": "深呼吸するとか",
+        "standard": "深呼吸することなど",
+        "vi": "Nêu ví dụ không giới hạn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "そんな時は",
+        "vi": "Khi đó",
+        "role": "Chuyển từ vấn đề sang cách ứng phó."
+      },
+      {
+        "ja": "一方",
+        "vi": "Mặt khác, ngược lại",
+        "role": "Đối chiếu kết quả hai nhóm."
+      },
+      {
+        "ja": "参考にしてみてください",
+        "vi": "Hãy thử tham khảo",
+        "role": "Cho thấy mục đích thực tiễn của bài."
+      }
+    ],
+    "biggestTrap": "Nhầm hành vi trong thí nghiệm với hành vi thường gặp hoặc nhầm việc viết giấy với truyền đạt cảm xúc.",
+    "transferableRule": "Khi bài giới thiệu thí nghiệm, xác định vấn đề, cách can thiệp, nhóm so sánh và kết quả; chọn thông điệp ứng dụng bao quát, không chỉ một bước thí nghiệm."
   }
 ]
