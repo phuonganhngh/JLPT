@@ -3188,5 +3188,1149 @@
     ],
     "biggestTrap": "Chọn xương và răng vì xuất hiện cả đầu lẫn cuối bài.",
     "transferableRule": "Theo dõi đại từ và chủ thể bị lược; xác định đối tượng chung của toàn bộ ví dụ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "桜舎の人たちと一緒に仕事するのはコリゴリですよね。",
+      "vi": "Làm việc cùng những người bên Sakurasha thì ngán đến mức không muốn làm lại nữa nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "ほんと苦労しましたね",
+      "vi": "Đúng là đã vất vả thật nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ご一緒できてよかったですね",
+        "vi": "Thật tốt vì đã được làm việc cùng nhau nhỉ.",
+        "analysis": "Đánh giá tích cực, trái với sự chán ngán của người nói."
+      },
+      {
+        "index": 2,
+        "ja": "ほんと苦労しましたね",
+        "vi": "Đúng là đã vất vả thật nhỉ.",
+        "analysis": "Đồng cảm với trải nghiệm khó khăn; phù hợp với コリゴリ và lời mời đồng tình よね."
+      },
+      {
+        "index": 3,
+        "ja": "またぜひ仕事したいですよね",
+        "vi": "Rất muốn làm việc cùng họ lần nữa nhỉ.",
+        "analysis": "Trái với hàm ý không muốn lặp lại trải nghiệm."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "桜舎の人たちと一緒に仕事するのはコリゴリですよね。",
+        "highlight": "コリゴリですよね",
+        "vi": "Làm việc cùng những người bên Sakurasha thì ngán đến mức không muốn làm lại nữa nhỉ.",
+        "analysis": "Người nói bày tỏ sự chán ngán sau trải nghiệm không tốt và mong người nghe đồng tình."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "こりごり",
+        "reading": "こりごり",
+        "vi": "Ngán đến mức không muốn lặp lại"
+      },
+      {
+        "ja": "苦労",
+        "reading": "くろう",
+        "vi": "Vất vả"
+      },
+      {
+        "ja": "ご一緒",
+        "reading": "ごいっしょ",
+        "vi": "Cùng nhau (lịch sự)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のは",
+        "vi": "Việc… thì…",
+        "connection": "V thể thường＋のは",
+        "nuance": "Danh từ hóa hành động để đưa ra đánh giá.",
+        "ja": "一緒に仕事するのはコリゴリですよね。",
+        "translation": "Làm việc cùng nhau thì ngán lắm rồi nhỉ.",
+        "example": "同じミスを繰り返すのは避けたいです。",
+        "exampleVi": "Tôi muốn tránh lặp lại cùng một lỗi."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "ほんと",
+        "standard": "ほんとうに",
+        "vi": "Thật sự; cách nói ngắn trong hội thoại."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "コリゴリ",
+        "vi": "Ngán lắm rồi",
+        "role": "Xác định cảm xúc tiêu cực."
+      },
+      {
+        "ja": "よね",
+        "vi": "Nhỉ",
+        "role": "Mời người nghe chia sẻ đánh giá."
+      }
+    ],
+    "biggestTrap": "Nghe 一緒に仕事 rồi chọn phản ứng tích cực mà bỏ qua コリゴリ.",
+    "transferableRule": "Xác định cực tính cảm xúc trước khi chọn câu đồng cảm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "木村さん、お客さんに頼まれたからって安くするにも程があるんじゃない？",
+      "vi": "Kimura, dù khách có nhờ thì giảm giá cũng phải có giới hạn chứ?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "次からは気をつけるよ",
+      "vi": "Lần sau tôi sẽ chú ý."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "安くするほどいいんだね",
+        "vi": "Càng giảm giá càng tốt nhỉ.",
+        "analysis": "Đảo ngược lời nhắc về giới hạn."
+      },
+      {
+        "index": 2,
+        "ja": "もっと安くした方がよかった？",
+        "vi": "Lẽ ra nên giảm thêm à?",
+        "analysis": "Hiểu sai hướng phê bình: người nói cho rằng đã giảm quá mức."
+      },
+      {
+        "index": 3,
+        "ja": "次からは気をつけるよ",
+        "vi": "Lần sau tôi sẽ chú ý.",
+        "analysis": "Tiếp nhận lời nhắc và cam kết cẩn thận hơn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "木村さん、お客さんに頼まれたからって安くするにも程があるんじゃない？",
+        "highlight": "安くするにも程があるんじゃない",
+        "vi": "Kimura, dù khách có nhờ thì giảm giá cũng phải có giới hạn chứ?",
+        "analysis": "Đây là lời phê bình nhẹ dưới dạng câu hỏi tu từ, không phải hỏi có nên giảm giá thêm."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "頼む",
+        "reading": "たのむ",
+        "vi": "Nhờ, yêu cầu"
+      },
+      {
+        "ja": "程がある",
+        "reading": "ほどがある",
+        "vi": "Có giới hạn"
+      },
+      {
+        "ja": "気をつける",
+        "reading": "きをつける",
+        "vi": "Chú ý, cẩn thận"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～からって",
+        "vi": "Chỉ vì… thì cũng…",
+        "connection": "Thể thường＋からって",
+        "nuance": "Dạng nói của からといって; bác bỏ việc lấy lý do để biện minh.",
+        "ja": "お客さんに頼まれたからって",
+        "translation": "Chỉ vì khách nhờ…",
+        "example": "忙しいからって、確認を省いてはいけない。",
+        "exampleVi": "Không được bỏ qua kiểm tra chỉ vì bận."
+      },
+      {
+        "pattern": "～にも程がある",
+        "vi": "… cũng phải có giới hạn",
+        "connection": "Vる＋にも程がある",
+        "nuance": "Phê bình hành động vượt mức chấp nhận.",
+        "ja": "安くするにも程があるんじゃない？",
+        "translation": "Giảm giá cũng phải có giới hạn chứ?",
+        "example": "冗談を言うにも程がある。",
+        "exampleVi": "Đùa cũng phải có giới hạn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "からって",
+        "standard": "からといって",
+        "vi": "Chỉ vì…; nghe dạng rút gọn って."
+      },
+      {
+        "ja": "んじゃない",
+        "standard": "のではない",
+        "vi": "Ở đây là câu hỏi tu từ mang ý nhắc nhở."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "程がある",
+        "vi": "Có giới hạn",
+        "role": "Chỉ ra mức độ quá đà."
+      },
+      {
+        "ja": "次からは",
+        "vi": "Từ lần sau",
+        "role": "Phản hồi bằng điều chỉnh hành vi."
+      }
+    ],
+    "biggestTrap": "Nhầm ほど trong 程がある với cấu trúc càng… càng….",
+    "transferableRule": "Nhận diện lời phê bình gián tiếp; chọn phản ứng tiếp thu thay vì tăng mức hành động."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "山下さん、来月の自治会の集まりですが、参加するにせよしないにせよ、出欠をお知らせいただけますか？",
+      "vi": "Yamashita, về buổi họp hội dân cư tháng sau, dù tham gia hay không, anh/chị có thể báo lại việc có mặt hay vắng mặt được không?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "いずれにしても予定が分かったらお伝えしますね",
+      "vi": "Dù thế nào, khi biết lịch tôi sẽ báo lại."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "参加する人は連絡する必要ないってことですね",
+        "vi": "Tức là người tham gia không cần liên lạc nhỉ.",
+        "analysis": "Loại bỏ một trường hợp mà người nói yêu cầu báo."
+      },
+      {
+        "index": 2,
+        "ja": "いずれにしても予定が分かったらお伝えしますね",
+        "vi": "Dù thế nào, khi biết lịch tôi sẽ báo lại.",
+        "analysis": "Đáp ứng yêu cầu báo cả hai trường hợp."
+      },
+      {
+        "index": 3,
+        "ja": "不参加の場合のみ、お知らせすればいいですよね",
+        "vi": "Chỉ cần báo khi không tham gia nhỉ.",
+        "analysis": "のみ giới hạn sai phạm vi yêu cầu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "山下さん、来月の自治会の集まりですが、参加するにせよしないにせよ、出欠をお知らせいただけますか？",
+        "highlight": "参加するにせよしないにせよ",
+        "vi": "Yamashita, về buổi họp hội dân cư tháng sau, dù tham gia hay không, anh/chị có thể báo lại việc có mặt hay vắng mặt được không?",
+        "analysis": "Người nói yêu cầu phản hồi bất kể có tham dự hay không."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "自治会",
+        "reading": "じちかい",
+        "vi": "Hội dân cư"
+      },
+      {
+        "ja": "出欠",
+        "reading": "しゅっけつ",
+        "vi": "Có mặt hay vắng mặt"
+      },
+      {
+        "ja": "いずれにしても",
+        "reading": "いずれにしても",
+        "vi": "Dù thế nào đi nữa"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にせよ～にせよ",
+        "vi": "Dù… hay…",
+        "connection": "Thể thường／N＋にせよ＋…にせよ",
+        "nuance": "Cả hai trường hợp đều dẫn đến cùng yêu cầu.",
+        "ja": "参加するにせよしないにせよ",
+        "translation": "Dù tham gia hay không.",
+        "example": "採用するにせよしないにせよ、結果を連絡します。",
+        "exampleVi": "Dù tuyển hay không, chúng tôi sẽ thông báo kết quả."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "ってこと",
+        "standard": "ということ",
+        "vi": "Tức là…; dạng nói rút gọn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "にせよ",
+        "vi": "Dù",
+        "role": "Bao quát hai khả năng."
+      },
+      {
+        "ja": "のみ",
+        "vi": "Chỉ",
+        "role": "Dấu hiệu thu hẹp sai phạm vi ở lựa chọn 3."
+      }
+    ],
+    "biggestTrap": "Chỉ nghe 参加 hoặc 不参加 rồi chọn một trường hợp.",
+    "transferableRule": "Khi hai vế đối lập cùng đi với にせよ, giữ nguyên phạm vi cả hai."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "岡本さんが何だか不機嫌なんだけど、理由聞くに聞けなくて。",
+      "vi": "Okamoto có vẻ không vui, nhưng tôi muốn hỏi lý do mà lại không tiện hỏi."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "聞いたら余計に機嫌悪くなりそうだもんね",
+      "vi": "Nếu hỏi thì có vẻ người ấy sẽ càng khó chịu hơn nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "どうして不機嫌なのか聞きたくないんだ",
+        "vi": "Bạn không muốn hỏi vì sao người ấy khó chịu à.",
+        "analysis": "Nhầm không thể hỏi với không muốn hỏi."
+      },
+      {
+        "index": 2,
+        "ja": "理由、何て言ってた？",
+        "vi": "Người ấy nói lý do là gì?",
+        "analysis": "Giả định đã hỏi và nhận được câu trả lời, trong khi chưa hỏi được."
+      },
+      {
+        "index": 3,
+        "ja": "聞いたら余計に機嫌悪くなりそうだもんね",
+        "vi": "Nếu hỏi thì có vẻ người ấy sẽ càng khó chịu hơn nhỉ.",
+        "analysis": "Đồng cảm với sự khó xử; nêu khả năng khiến người nói ngại hỏi, không khẳng định đó là sự thật."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "岡本さんが何だか不機嫌なんだけど、理由聞くに聞けなくて。",
+        "highlight": "聞くに聞けなくて",
+        "vi": "Okamoto có vẻ không vui, nhưng tôi muốn hỏi lý do mà lại không tiện hỏi.",
+        "analysis": "Người nói muốn hoặc có lý do để hỏi nhưng hoàn cảnh khiến việc hỏi khó thực hiện."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "不機嫌",
+        "reading": "ふきげん",
+        "vi": "Không vui, khó chịu"
+      },
+      {
+        "ja": "何だか",
+        "reading": "なんだか",
+        "vi": "Không hiểu sao, có vẻ"
+      },
+      {
+        "ja": "余計に",
+        "reading": "よけいに",
+        "vi": "Càng thêm"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に～ない",
+        "vi": "Muốn làm mà không thể làm",
+        "connection": "Vる＋に＋V khả năng phủ định",
+        "nuance": "Lặp động từ để diễn tả trở ngại tâm lý hoặc hoàn cảnh.",
+        "ja": "理由聞くに聞けなくて。",
+        "translation": "Muốn hỏi lý do mà không tiện hỏi.",
+        "example": "忙しそうで、頼むに頼めない。",
+        "exampleVi": "Trông họ bận nên muốn nhờ mà không tiện nhờ."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "なんだけど",
+        "standard": "なのだけれど",
+        "vi": "Nhưng…; dẫn vào sự khó xử."
+      },
+      {
+        "ja": "だもんね",
+        "standard": "だものね",
+        "vi": "Vì… mà nhỉ; sắc thái đồng cảm, giải thích."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "聞くに聞けない",
+        "vi": "Muốn hỏi mà không thể",
+        "role": "Phân biệt khả năng với mong muốn."
+      },
+      {
+        "ja": "～そう",
+        "vi": "Có vẻ",
+        "role": "Phản hồi nêu khả năng, không khẳng định."
+      }
+    ],
+    "biggestTrap": "Đồng nhất 聞けない với 聞きたくない.",
+    "transferableRule": "Phân biệt phủ định khả năng và phủ định mong muốn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ねえ、物価が上がった分、アルバイト代にも反映して欲しくない？",
+      "vi": "Này, chẳng phải bạn cũng muốn tiền làm thêm tăng tương ứng với mức giá cả đã tăng sao?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "ほんと、物価に合わせて上がらないかな",
+      "vi": "Đúng vậy, mong tiền công tăng theo giá cả."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ほんと、物価に合わせて上がらないかな",
+        "vi": "Đúng vậy, mong tiền công tăng theo giá cả.",
+        "analysis": "Chia sẻ mong muốn tăng lương tương ứng."
+      },
+      {
+        "index": 2,
+        "ja": "ちょうど物価と釣り合ってるね",
+        "vi": "Đang vừa cân đối với giá cả nhỉ.",
+        "analysis": "Khẳng định đã cân đối, không đáp lại mong muốn điều chỉnh."
+      },
+      {
+        "index": 3,
+        "ja": "え？物価とは関係なくあげてほしいの？",
+        "vi": "Hả? Bạn muốn tăng mà không liên quan đến giá cả à?",
+        "analysis": "Trái với 上がった分 và 反映."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ねえ、物価が上がった分、アルバイト代にも反映して欲しくない？",
+        "highlight": "物価が上がった分",
+        "vi": "Này, chẳng phải bạn cũng muốn tiền làm thêm tăng tương ứng với mức giá cả đã tăng sao?",
+        "analysis": "Người nói mong mức tiền công phản ánh phần tăng giá, đồng thời mời người nghe đồng tình."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "物価",
+        "reading": "ぶっか",
+        "vi": "Mặt bằng giá cả"
+      },
+      {
+        "ja": "反映",
+        "reading": "はんえい",
+        "vi": "Phản ánh"
+      },
+      {
+        "ja": "釣り合う",
+        "reading": "つりあう",
+        "vi": "Cân đối, tương xứng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～分",
+        "vi": "Tương ứng với phần/mức…",
+        "connection": "V thể thường＋分",
+        "nuance": "Diễn tả mức độ tương ứng.",
+        "ja": "物価が上がった分",
+        "translation": "Tương ứng với phần giá cả đã tăng.",
+        "example": "業務が増えた分、手当も見直してほしいです。",
+        "exampleVi": "Tôi muốn phụ cấp được xem xét tương ứng với phần công việc tăng thêm."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "釣り合ってる",
+        "standard": "釣り合っている",
+        "vi": "Đang cân đối; lược い."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "欲しくない？",
+        "vi": "Chẳng muốn… sao?",
+        "role": "Câu hỏi phủ định mời đồng tình."
+      },
+      {
+        "ja": "～ないかな",
+        "vi": "Không biết có… không nhỉ",
+        "role": "Bày tỏ mong muốn."
+      }
+    ],
+    "biggestTrap": "Hiểu 欲しくない？ là không muốn, bỏ qua ngữ điệu hỏi và ngữ cảnh.",
+    "transferableRule": "Phân biệt câu hỏi phủ định mời đồng tình với lời phủ định mong muốn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "最新のスマホ買ってって親に頼んだら、軽くあしらわれたよ。",
+      "vi": "Tôi nhờ bố mẹ mua điện thoại mới nhất thì bị gạt đi qua loa."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "高いし、なかなか買ってもらえないよね",
+      "vi": "Đắt mà, khó được mua cho nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "高いし、なかなか買ってもらえないよね",
+        "vi": "Đắt mà, khó được mua cho nhỉ.",
+        "analysis": "Đồng cảm với việc yêu cầu không được đón nhận."
+      },
+      {
+        "index": 2,
+        "ja": "簡単にお金出してくれたんだ",
+        "vi": "Họ dễ dàng bỏ tiền ra cho bạn nhỉ.",
+        "analysis": "Trái với hàm ý bị gạt đi."
+      },
+      {
+        "index": 3,
+        "ja": "買ってもらえそうでラッキーじゃない？",
+        "vi": "Có vẻ sắp được mua cho, may quá nhỉ?",
+        "analysis": "Suy ra triển vọng tích cực không có căn cứ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "最新のスマホ買ってって親に頼んだら、軽くあしらわれたよ。",
+        "highlight": "軽くあしらわれた",
+        "vi": "Tôi nhờ bố mẹ mua điện thoại mới nhất thì bị gạt đi qua loa.",
+        "analysis": "あしらう ở đây là đối xử qua loa, gạt yêu cầu đi; không phải dễ dàng chấp thuận."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "最新",
+        "reading": "さいしん",
+        "vi": "Mới nhất"
+      },
+      {
+        "ja": "あしらう",
+        "reading": "あしらう",
+        "vi": "Đối xử qua loa, gạt đi"
+      },
+      {
+        "ja": "なかなか～ない",
+        "reading": "なかなか～ない",
+        "vi": "Không dễ, mãi không"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～たら",
+        "vi": "Khi… thì…",
+        "connection": "Vた＋ら",
+        "nuance": "Ở đây kể kết quả xảy ra sau một hành động.",
+        "ja": "親に頼んだら、軽くあしらわれたよ。",
+        "translation": "Khi nhờ bố mẹ thì bị gạt đi qua loa.",
+        "example": "上司に相談したら、別の案を勧められました。",
+        "exampleVi": "Khi trao đổi với cấp trên, tôi được gợi ý phương án khác."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "買ってって",
+        "standard": "買ってと",
+        "vi": "Nhờ mua cho; って đánh dấu lời yêu cầu được trích dẫn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "軽く",
+        "vi": "Qua loa",
+        "role": "Mô tả cách phản ứng, không phải mức giá."
+      },
+      {
+        "ja": "あしらわれた",
+        "vi": "Bị gạt đi",
+        "role": "Xác định kết quả tiêu cực."
+      }
+    ],
+    "biggestTrap": "Hiểu 軽く là dễ dàng được đồng ý.",
+    "transferableRule": "Học cả cụm thành ngữ thay vì dịch từng từ; xác định thái độ của người phản hồi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q7",
+    "questionNumber": 7,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "織田さんは学生会の会長だけあるよね。",
+      "vi": "Oda quả xứng là chủ tịch hội sinh viên nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "いかにもリーダーって感じだよね",
+      "vi": "Đúng là có phong thái lãnh đạo nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "彼ならきっと会長になれるよね",
+        "vi": "Nếu là anh ấy thì chắc sẽ trở thành chủ tịch nhỉ.",
+        "analysis": "Nhầm trạng thái hiện tại với khả năng tương lai."
+      },
+      {
+        "index": 2,
+        "ja": "いかにもリーダーって感じだよね",
+        "vi": "Đúng là có phong thái lãnh đạo nhỉ.",
+        "analysis": "Đồng tình với đánh giá tích cực, phù hợp vai trò hiện có."
+      },
+      {
+        "index": 3,
+        "ja": "会長にふさわしくないの？",
+        "vi": "Không xứng làm chủ tịch à?",
+        "analysis": "Đảo ngược sắc thái khen ngợi."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "織田さんは学生会の会長だけあるよね。",
+        "highlight": "会長だけある",
+        "vi": "Oda quả xứng là chủ tịch hội sinh viên nhỉ.",
+        "analysis": "だけある biểu thị đánh giá rằng phẩm chất hoặc biểu hiện tương xứng với vị trí, kinh nghiệm."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "学生会",
+        "reading": "がくせいかい",
+        "vi": "Hội sinh viên"
+      },
+      {
+        "ja": "会長",
+        "reading": "かいちょう",
+        "vi": "Chủ tịch"
+      },
+      {
+        "ja": "いかにも",
+        "reading": "いかにも",
+        "vi": "Quả đúng là"
+      },
+      {
+        "ja": "ふさわしい",
+        "reading": "ふさわしい",
+        "vi": "Xứng đáng, phù hợp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～だけある",
+        "vi": "Quả xứng là…",
+        "connection": "N／V thể thường＋だけある",
+        "nuance": "Đánh giá kết quả hoặc năng lực tương xứng với nền tảng.",
+        "ja": "学生会の会長だけあるよね。",
+        "translation": "Quả xứng là chủ tịch hội sinh viên nhỉ.",
+        "example": "経験豊富なマネージャーだけあって、対応が早い。",
+        "exampleVi": "Quả là quản lý giàu kinh nghiệm, xử lý rất nhanh."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "リーダーって感じ",
+        "standard": "リーダーという感じ",
+        "vi": "Có phong thái lãnh đạo; って thay cho という."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "だけある",
+        "vi": "Quả xứng là",
+        "role": "Tín hiệu khen ngợi."
+      },
+      {
+        "ja": "いかにも",
+        "vi": "Quả đúng là",
+        "role": "Khẳng định ấn tượng tương xứng."
+      }
+    ],
+    "biggestTrap": "Nhầm だけある với だけ mang nghĩa chỉ.",
+    "transferableRule": "Nhận diện だけある như một cấu trúc đánh giá, không tách riêng だけ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q8",
+    "questionNumber": 8,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "アオバ機械への納品の日程、あちらの都合で変更を余儀なくされました。",
+      "vi": "Lịch giao hàng cho Aoba Kikai buộc phải thay đổi do hoàn cảnh phía họ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "スケジュールを調整しないといけないですね",
+      "vi": "Phải điều chỉnh lịch trình rồi nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "変更せずに済んで助かりましたね",
+        "vi": "May là không phải thay đổi nhỉ.",
+        "analysis": "Trái với việc buộc phải thay đổi."
+      },
+      {
+        "index": 2,
+        "ja": "うちの都合を聞いてもらえたんですね",
+        "vi": "Họ đã xem xét hoàn cảnh của bên mình nhỉ.",
+        "analysis": "Đảo chủ thể: あちらの都合 là hoàn cảnh phía đối tác."
+      },
+      {
+        "index": 3,
+        "ja": "スケジュールを調整しないといけないですね",
+        "vi": "Phải điều chỉnh lịch trình rồi nhỉ.",
+        "analysis": "Phản hồi phù hợp với hệ quả của việc buộc đổi lịch."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "アオバ機械への納品の日程、あちらの都合で変更を余儀なくされました。",
+        "highlight": "変更を余儀なくされました",
+        "vi": "Lịch giao hàng cho Aoba Kikai buộc phải thay đổi do hoàn cảnh phía họ.",
+        "analysis": "Thay đổi là điều không thể tránh do hoàn cảnh bên đối tác, không phải lựa chọn tự nguyện."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "納品",
+        "reading": "のうひん",
+        "vi": "Giao hàng"
+      },
+      {
+        "ja": "日程",
+        "reading": "にってい",
+        "vi": "Lịch trình"
+      },
+      {
+        "ja": "都合",
+        "reading": "つごう",
+        "vi": "Hoàn cảnh, sự thuận tiện"
+      },
+      {
+        "ja": "余儀なくされる",
+        "reading": "よぎなくされる",
+        "vi": "Buộc phải"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を余儀なくされる",
+        "vi": "Buộc phải…",
+        "connection": "N chỉ hành động＋を余儀なくされる",
+        "nuance": "Diễn tả tình thế không còn lựa chọn khác.",
+        "ja": "変更を余儀なくされました。",
+        "translation": "Đã buộc phải thay đổi.",
+        "example": "悪天候でイベントの延期を余儀なくされました。",
+        "exampleVi": "Do thời tiết xấu, sự kiện buộc phải hoãn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "調整しないといけない",
+        "standard": "調整しなければならない",
+        "vi": "Phải điều chỉnh; cách nói thông dụng."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "あちら",
+        "vi": "Phía bên kia",
+        "role": "Xác định bên gây thay đổi."
+      },
+      {
+        "ja": "余儀なくされる",
+        "vi": "Buộc phải",
+        "role": "Xác định tính bắt buộc."
+      }
+    ],
+    "biggestTrap": "Nhầm bên có hoàn cảnh thay đổi hoặc tưởng đã tránh được việc đổi lịch.",
+    "transferableRule": "Với bị động và cụm chỉ sự bắt buộc, xác định tác nhân, hành động và hệ quả."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q9",
+    "questionNumber": 9,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "去年発売したうちのチーズ、人気俳優のコメントを機に、売り上げが急に伸びましたね。",
+      "vi": "Doanh số loại phô mai bên mình ra mắt năm ngoái tăng đột ngột sau bước ngoặt là bình luận của một diễn viên nổi tiếng nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "確かに、あれがきっかけで売れましたね",
+      "vi": "Đúng vậy, nhờ dịp đó mà bán chạy nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "確かに、あれがきっかけで売れましたね",
+        "vi": "Đúng vậy, nhờ dịp đó mà bán chạy nhỉ.",
+        "analysis": "あれ chỉ bình luận của diễn viên; きっかけ diễn đạt lại を機に."
+      },
+      {
+        "index": 2,
+        "ja": "発売直後からよく売れましたもんね",
+        "vi": "Bán chạy ngay sau khi ra mắt mà nhỉ.",
+        "analysis": "Thay mốc tăng doanh số bằng thời điểm ra mắt, không được xác nhận."
+      },
+      {
+        "index": 3,
+        "ja": "売れたのはコメントと関係ないってことですか？",
+        "vi": "Tức là bán chạy không liên quan bình luận à?",
+        "analysis": "Phủ nhận mối liên hệ mà người nói vừa nêu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "去年発売したうちのチーズ、人気俳優のコメントを機に、売り上げが急に伸びましたね。",
+        "highlight": "コメントを機に",
+        "vi": "Doanh số loại phô mai bên mình ra mắt năm ngoái tăng đột ngột sau bước ngoặt là bình luận của một diễn viên nổi tiếng nhỉ.",
+        "analysis": "Bình luận là bước ngoặt gắn với sự tăng doanh số; không nhất thiết chứng minh đó là nguyên nhân duy nhất."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "発売",
+        "reading": "はつばい",
+        "vi": "Ra mắt, mở bán"
+      },
+      {
+        "ja": "売り上げ",
+        "reading": "うりあげ",
+        "vi": "Doanh số"
+      },
+      {
+        "ja": "機",
+        "reading": "き",
+        "vi": "Dịp, bước ngoặt"
+      },
+      {
+        "ja": "きっかけ",
+        "reading": "きっかけ",
+        "vi": "Cơ hội, tác nhân khởi đầu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を機に",
+        "vi": "Nhân dịp… / lấy… làm bước ngoặt",
+        "connection": "N＋を機に",
+        "nuance": "Đánh dấu sự kiện dẫn đến thay đổi.",
+        "ja": "人気俳優のコメントを機に",
+        "translation": "Lấy bình luận của diễn viên nổi tiếng làm bước ngoặt.",
+        "example": "サイトの刷新を機に、広告戦略を見直しました。",
+        "exampleVi": "Nhân dịp đổi mới website, chúng tôi xem xét lại chiến lược quảng cáo."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "うち",
+        "standard": "自分の会社",
+        "vi": "Bên mình, công ty mình trong ngữ cảnh này."
+      },
+      {
+        "ja": "もんね",
+        "standard": "ものね",
+        "vi": "Mà nhỉ; nhắc lý do hoặc điều được xem là cùng biết."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "を機に",
+        "vi": "Nhân dịp",
+        "role": "Xác định bước ngoặt."
+      },
+      {
+        "ja": "あれがきっかけ",
+        "vi": "Điều đó là tác nhân khởi đầu",
+        "role": "Diễn đạt lại cùng quan hệ."
+      }
+    ],
+    "biggestTrap": "Nhầm thời điểm ra mắt với thời điểm doanh số tăng.",
+    "transferableRule": "Nghe các dấu hiệu bước ngoặt và tìm phương án diễn đạt tương đương."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q10",
+    "questionNumber": 10,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "週末の学園祭、台風の影響で中止の可能性も否定できないって。",
+      "vi": "Nghe nói lễ hội trường cuối tuần cũng không thể loại trừ khả năng bị hủy do ảnh hưởng của bão."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "そう、中止にならないといいけど",
+      "vi": "Vậy à, mong là không bị hủy."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え？中止になっちゃったの？",
+        "vi": "Hả? Đã bị hủy rồi à?",
+        "analysis": "Biến khả năng thành sự kiện đã xảy ra."
+      },
+      {
+        "index": 2,
+        "ja": "よかった、中止の心配は全くないんだ",
+        "vi": "May quá, hoàn toàn không lo bị hủy.",
+        "analysis": "Đảo nghĩa: không thể loại trừ khả năng hủy."
+      },
+      {
+        "index": 3,
+        "ja": "そう、中止にならないといいけど",
+        "vi": "Vậy à, mong là không bị hủy.",
+        "analysis": "Phản hồi phù hợp với tình trạng chưa chắc chắn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "週末の学園祭、台風の影響で中止の可能性も否定できないって。",
+        "highlight": "中止の可能性も否定できない",
+        "vi": "Nghe nói lễ hội trường cuối tuần cũng không thể loại trừ khả năng bị hủy do ảnh hưởng của bão.",
+        "analysis": "Chưa có kết luận hủy; khả năng hủy vẫn tồn tại."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "学園祭",
+        "reading": "がくえんさい",
+        "vi": "Lễ hội trường"
+      },
+      {
+        "ja": "中止",
+        "reading": "ちゅうし",
+        "vi": "Hủy"
+      },
+      {
+        "ja": "否定",
+        "reading": "ひてい",
+        "vi": "Phủ định, bác bỏ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～可能性も否定できない",
+        "vi": "Không thể loại trừ khả năng…",
+        "connection": "Nの／V thể thường＋可能性も否定できない",
+        "nuance": "Diễn tả khả năng còn tồn tại, không khẳng định kết quả.",
+        "ja": "中止の可能性も否定できない",
+        "translation": "Không thể loại trừ khả năng bị hủy.",
+        "example": "交通機関が遅れる可能性も否定できません。",
+        "exampleVi": "Không thể loại trừ khả năng phương tiện giao thông bị chậm."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "って",
+        "standard": "と言っていた／とのことだ",
+        "vi": "Nghe nói; đánh dấu thông tin truyền lại."
+      },
+      {
+        "ja": "なっちゃった",
+        "standard": "なってしまった",
+        "vi": "Đã thành ra…; dạng rút gọn."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "否定できない",
+        "vi": "Không thể phủ nhận",
+        "role": "Giữ lại khả năng, không khẳng định."
+      },
+      {
+        "ja": "～といいけど",
+        "vi": "Mong là…",
+        "role": "Bày tỏ hy vọng khi chưa biết kết quả."
+      }
+    ],
+    "biggestTrap": "Nghe 中止 rồi tưởng đã hủy, hoặc nghe 否定 rồi tưởng không hủy.",
+    "transferableRule": "Phân biệt khả năng, quyết định đã chốt và phủ định khả năng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2026-07",
+    "mondai": 4,
+    "questionId": "n1-2026-07-m04-q11",
+    "questionNumber": 11,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2026-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "南電気からの機械の購入ですが、いくら条件がよかろうと、相手への即答は避けてくださいね。",
+      "vi": "Về việc mua máy móc từ Minami Denki, dù điều kiện có tốt đến đâu, hãy tránh trả lời ngay cho đối tác nhé."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "いい条件を出されても慎重に進めます",
+      "vi": "Dù được đưa ra điều kiện tốt, tôi vẫn sẽ tiến hành thận trọng."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "いい条件を出されても慎重に進めます",
+        "vi": "Dù được đưa ra điều kiện tốt, tôi vẫn sẽ tiến hành thận trọng.",
+        "analysis": "Tiếp nhận chỉ thị không trả lời vội."
+      },
+      {
+        "index": 2,
+        "ja": "条件によっては即答してもいいですね",
+        "vi": "Tùy điều kiện thì có thể trả lời ngay nhỉ.",
+        "analysis": "Tạo ngoại lệ trái với いくら…よかろうと."
+      },
+      {
+        "index": 3,
+        "ja": "では、すぐに契約に移ります",
+        "vi": "Vậy tôi sẽ chuyển sang ký hợp đồng ngay.",
+        "analysis": "Hành động vội vàng, trái với yêu cầu thận trọng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "南電気からの機械の購入ですが、いくら条件がよかろうと、相手への即答は避けてくださいね。",
+        "highlight": "いくら条件がよかろうと",
+        "vi": "Về việc mua máy móc từ Minami Denki, dù điều kiện có tốt đến đâu, hãy tránh trả lời ngay cho đối tác nhé.",
+        "analysis": "Nhượng bộ không làm thay đổi chỉ thị: dù điều kiện tốt đến mức nào cũng tránh trả lời ngay."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "購入",
+        "reading": "こうにゅう",
+        "vi": "Mua"
+      },
+      {
+        "ja": "即答",
+        "reading": "そくとう",
+        "vi": "Trả lời ngay"
+      },
+      {
+        "ja": "慎重",
+        "reading": "しんちょう",
+        "vi": "Thận trọng"
+      },
+      {
+        "ja": "契約",
+        "reading": "けいやく",
+        "vi": "Hợp đồng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "いくら～ようと",
+        "vi": "Dù… đến đâu",
+        "connection": "いくら＋V ý chí／イAかろう＋と",
+        "nuance": "Nhượng bộ mạnh; kết luận không thay đổi theo mức độ điều kiện.",
+        "ja": "いくら条件がよかろうと",
+        "translation": "Dù điều kiện có tốt đến đâu.",
+        "example": "いくら価格が安かろうと、品質確認は必要です。",
+        "exampleVi": "Dù giá rẻ đến đâu, vẫn cần kiểm tra chất lượng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "いくら",
+        "vi": "Dù bao nhiêu / đến đâu",
+        "role": "Nhấn mạnh không có ngoại lệ theo mức độ."
+      },
+      {
+        "ja": "避けてください",
+        "vi": "Hãy tránh",
+        "role": "Chỉ thị không thực hiện hành động ngay."
+      }
+    ],
+    "biggestTrap": "Tưởng điều kiện tốt là ngoại lệ cho phép trả lời ngay.",
+    "transferableRule": "Với nhượng bộ mạnh, giữ nguyên yêu cầu ở mệnh đề chính bất kể điều kiện trước đó."
   }
 ]
