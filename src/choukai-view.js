@@ -172,13 +172,18 @@ function fullExercise(state, correctOnly, answers, submitted, pending) {
     if (seen.has(key)) return false
     seen.add(key); return true
   }).map(block => content(block, true)).join('')
-  const script = content(state.section?.full_script, true)
+  // Only replace a scan when every question has a verified, complete transcription.
+  const verifiedScripts = state.questions.map(q => explanationFor(explanations, q))
+  const cleanScript = verifiedScripts.length && verifiedScripts.every(x => x?.status === 'verified')
+    ? verifiedScripts.map(x => `<section class="ce-script-question"><p class="ce-script-number">${e(x.questionNumber)}番　正解：${e(x.correctAnswer.index)}</p><p class="ce-script-prompt">${e(x.question.ja)}</p>${x.optionAnalysis.map(o => `<p class="${String(o.index) === String(x.correctAnswer.index) ? 'ce-script-correct' : ''}">${e(o.index)} ${e(o.ja)}</p>`).join('')}</section>`).join('') : ''
+  const script = cleanScript || content(state.section?.full_script, true)
   const guidance = original(state.questions.flatMap(q => [q.explanation, q.tips]))
   return `<h3>採点結果 ${score}/${gradeable.length} · ${Math.round(100*score/gradeable.length)}%</h3>
     <div class="ce-result-nav"><div class="ce-marks">${marks}</div></div><h3>スクリプト</h3>
-    ${script ? `<div class="choukai-full-script">${script}</div>` :
+    ${script ? `<div class="choukai-full-script ce-m4-script">${script}</div>` :
       '<p class="subtle">全文スクリプトは準備中です。</p>'}
     ${guidance ? '<h3>解説・コツ</h3>'+guidance : ''}
+    <div class="ce-result-nav ce-review-nav" aria-label="解説する設問"><div class="ce-marks">${marks}</div></div>
     <div class="choukai-review ce-question-reviews">${gradeable.map((q,i) => `<section data-ce-review-index="${i}" ${i?"hidden":""}><h3 tabindex="-1">聴解解説 · ${e(q.question_label ?? q.question_number)}番</h3>${answerExplanation(explanations, q, submitted)}</section>`).join('')}</div>
     ${button('full-reset','もう一度')}`
 }
@@ -190,12 +195,10 @@ export function mountChoukai(host, ctx, saveAnswer) {
   host.addEventListener('click', event => {
     const pick=event.target.closest('[data-ce-pick]')
     if(!pick)return
-    const nav=host.querySelector('.ce-result-nav')
-    if(!nav)return
-    const marks=[...nav.querySelectorAll('[data-ce-pick]')]
+    const marks=[...host.querySelectorAll('.ce-result-nav [data-ce-pick]')]
     const select=(mark,scroll)=>{
       if(!mark)return
-      marks.forEach(m=>m.setAttribute('aria-pressed',String(m===mark)))
+      marks.forEach(m=>m.setAttribute('aria-pressed',String(m.dataset.cePick===mark.dataset.cePick)))
       host.querySelectorAll('[data-ce-review-index]').forEach(p=>{
         p.hidden=p.dataset.ceReviewIndex!==mark.dataset.cePick
         if(!p.hidden&&scroll){p.querySelector('h3')?.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
