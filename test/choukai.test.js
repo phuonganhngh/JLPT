@@ -122,3 +122,33 @@ test('2010 N1 M1–2 have 26 unique verified question clips matched to source an
     }
   }
 })
+
+test('Sequence 02 adds only 114 new verified N1 M1–2 intervals and retains 2010 intervals', async () => {
+  const {readFile} = await import('node:fs/promises')
+  const read = async name => JSON.parse(await readFile(new URL('../public/choukai/' + name, import.meta.url), 'utf8'))
+  const [catalog, lessons, alignment] = await Promise.all(['audio.json','lessons.json','alignment.json'].map(read))
+  const target = /^n1-(201[1-4]-(07|12)|2015-07)-m0[12]-q\d+$/
+  const clips = alignment.clips.filter(c => target.test(c.question_id))
+  const targets = lessons.questions.filter(q => target.test(q.question_id))
+  const missing = targets.filter(q=>!clips.some(c=>c.question_id===q.question_id)).map(q=>q.question_id).sort()
+  assert.equal(targets.length,116)
+  assert.equal(clips.length,114)
+  assert.deepEqual(missing,['n1-2013-12-m01-q1','n1-2013-12-m01-q2'])
+  assert.equal(new Set(alignment.clips.map(c => c.question_id)).size,alignment.clips.length)
+  for (const c of clips) {
+    const q = targets.find(q=>q.question_id===c.question_id)
+    const section = catalog.sections.find(s => s.audio_file === c.audio_file)
+    assert.ok(gradedQuestion(q) && q.script?.length)
+    assert.equal(section.year,q.year)
+    assert.equal(section.month,q.month)
+    assert.equal(section.mondai,q.mondai)
+    assert.equal(c.timestamp_verification_status,'verified')
+    assert.deepEqual(verifiedInterval({...q,...c},undefined,c.audio_file),{start:c.audio_start,end:c.audio_end})
+    assert.ok(c.audio_start>=0 && c.audio_end>c.audio_start && c.audio_end<=section.duration)
+  }
+  for (const f of new Set(clips.map(c=>c.audio_file))) {
+    const group=clips.filter(c=>c.audio_file===f).sort((a,b)=>a.audio_start-b.audio_start)
+    for (let i=1;i<group.length;i++) assert.ok(group[i-1].audio_end<group[i].audio_start)
+  }
+  assert.equal(alignment.clips.filter(c=>/^n1-2010-(07|12)-m0[12]-q\d+$/.test(c.question_id)).length,26)
+})
