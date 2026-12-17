@@ -8989,5 +8989,811 @@
     ],
     "biggestTrap": "Nhầm giới hạn nguồn thông tin với sự thiếu tự tin hoặc kết luận chắc chắn đủ mọi điều kiện.",
     "transferableRule": "Với 限りでは, chọn suy luận vừa đủ theo phạm vi được nêu; không khẳng định quá mức."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 5,
+    "questionId": "n1-2025-12-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m05-q1-11-printed.webp",
+      "public/choukai/source/n1-2025-12-m05-q1-12-guide.webp",
+      "public/choukai/source/n1-2025-12-m05-q1-13-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "食品の廃棄を減らすためにまず何をすることにしましたか。",
+      "vi": "Để giảm lượng thực phẩm bị bỏ đi, họ quyết định làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "商品にくじ引きのシールを貼る",
+      "vi": "Dán nhãn bốc thăm trúng thưởng lên sản phẩm"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "売り場のポスターを増やす",
+        "vi": "Tăng số poster tại khu bán hàng",
+        "analysis": "Nhân viên nữ đề xuất tăng poster khuyến khích mua hàng gần hạn. Quản lý ghi nhận nhưng không chọn phương án này ở kết luận."
+      },
+      {
+        "index": 2,
+        "ja": "福祉団体に食品を提供する",
+        "vi": "Cung cấp thực phẩm cho tổ chức phúc lợi",
+        "analysis": "Nhân viên nam đề xuất; quản lý cho rằng mặt hàng có thể cung cấp bị giới hạn nên khó giảm nhiều rác thải. Chỉ mong hợp tác về lâu dài."
+      },
+      {
+        "index": 3,
+        "ja": "商品にくじ引きのシールを貼る",
+        "vi": "Dán nhãn bốc thăm trúng thưởng lên sản phẩm",
+        "analysis": "Nhân viên nữ đề xuất sản phẩm miễn phí nếu trúng; khách có thể thích, cửa hàng còn nhãn từ sự kiện trước. Quản lý chọn bắt đầu bằng việc khiến khách vui."
+      },
+      {
+        "index": 4,
+        "ja": "需要を予測するソフトウェアを利用する",
+        "vi": "Dùng phần mềm dự báo nhu cầu",
+        "analysis": "Nam đề xuất dự báo chính xác hơn để điều chỉnh nhập hàng; nữ nhắc phí sử dụng. Quản lý chỉ xem xét nếu phương án đầu không hiệu quả."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "それだと提供できる品物は限られるから、結局廃棄するものはあまり減らないよね。",
+        "highlight": "提供できる品物は限られる",
+        "vi": "Nếu vậy thì mặt hàng có thể cung cấp bị giới hạn, rốt cuộc lượng hàng bỏ đi cũng không giảm nhiều nhỉ.",
+        "analysis": "Loại phương án phúc lợi khỏi ưu tiên trước mắt."
+      },
+      {
+        "ja": "ああ、前にイベントで使ったシールの在庫があるから、あれを活用できそうだね。",
+        "highlight": "シールの在庫がある",
+        "vi": "À, còn tồn kho nhãn từng dùng trong sự kiện trước nên có vẻ tận dụng được.",
+        "analysis": "Nhãn có sẵn làm phương án bốc thăm khả thi."
+      },
+      {
+        "ja": "うん、じゃ、お客様に喜んでもらえそうなことから始めよう。",
+        "highlight": "お客様に喜んでもらえそうなことから始めよう",
+        "vi": "Ừ, vậy bắt đầu từ việc có vẻ sẽ khiến khách hàng vui nhé.",
+        "analysis": "Quản lý chốt phương án bốc thăm, liên hệ với lời nữ nói khách sẽ thích."
+      },
+      {
+        "ja": "それであまり効果がなかったらソフトウェアの利用を検討しよう。ゆくゆくは福祉活動にも協力できるといいね。",
+        "highlight": "あまり効果がなかったら",
+        "vi": "Nếu cách đó không mấy hiệu quả thì xem xét dùng phần mềm. Về lâu dài, mong có thể hợp tác cả hoạt động phúc lợi.",
+        "analysis": "Phân biệt điều kiện dự phòng và mục tiêu lâu dài với quyết định trước tiên."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "店長・背景",
+        "meaning": "Vấn đề",
+        "ja": "今も消費期限が近いものは割引してるけど",
+        "vi": "Đã giảm giá hàng gần hạn nhưng vẫn có hàng bị bỏ.",
+        "key": false
+      },
+      {
+        "label": "女・提案1",
+        "meaning": "Poster",
+        "ja": "もっと増やしましょうか？",
+        "vi": "Tăng poster nhắc khách mua hàng gần hạn.",
+        "key": false
+      },
+      {
+        "label": "男・提案2",
+        "meaning": "Phúc lợi",
+        "ja": "そういう団体に食品を提供するとか。",
+        "vi": "Cung cấp hàng có nguy cơ tồn cho tổ chức phúc lợi.",
+        "key": false
+      },
+      {
+        "label": "店長・制約",
+        "meaning": "Giới hạn",
+        "ja": "提供できる品物は限られる",
+        "vi": "Phạm vi hàng được cung cấp hạn chế.",
+        "key": false
+      },
+      {
+        "label": "女・提案3",
+        "meaning": "Bốc thăm",
+        "ja": "当たりが出たらその商品が無料になる",
+        "vi": "Dán nhãn, trúng thì được miễn phí sản phẩm.",
+        "key": true
+      },
+      {
+        "label": "店長・反応",
+        "meaning": "Nguồn lực",
+        "ja": "あれを活用できそうだね。",
+        "vi": "Có thể tận dụng nhãn tồn kho.",
+        "key": true
+      },
+      {
+        "label": "男・提案4",
+        "meaning": "Dự báo",
+        "ja": "需要を予測するソフトウェアを導入するのはどうですか？",
+        "vi": "Dùng phần mềm điều chỉnh nhập hàng.",
+        "key": false
+      },
+      {
+        "label": "女・制約",
+        "meaning": "Chi phí",
+        "ja": "ソフトウェアは利用料がかかりますよね。",
+        "vi": "Phần mềm mất phí.",
+        "key": false
+      },
+      {
+        "label": "店長・結論",
+        "meaning": "Thứ tự",
+        "ja": "お客様に喜んでもらえそうなことから始めよう。",
+        "vi": "Bốc thăm trước; phần mềm nếu ít hiệu quả; phúc lợi về lâu dài.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "廃棄",
+        "reading": "はいき",
+        "vi": "Vứt bỏ"
+      },
+      {
+        "ja": "消費期限",
+        "reading": "しょうひきげん",
+        "vi": "Hạn sử dụng an toàn"
+      },
+      {
+        "ja": "売れ残る",
+        "reading": "うれのこる",
+        "vi": "Bán không hết"
+      },
+      {
+        "ja": "福祉団体",
+        "reading": "ふくしだんたい",
+        "vi": "Tổ chức phúc lợi"
+      },
+      {
+        "ja": "くじ引き",
+        "reading": "くじびき",
+        "vi": "Bốc thăm"
+      },
+      {
+        "ja": "在庫",
+        "reading": "ざいこ",
+        "vi": "Hàng tồn kho"
+      },
+      {
+        "ja": "仕入れ",
+        "reading": "しいれ",
+        "vi": "Nhập hàng"
+      },
+      {
+        "ja": "売れ行き",
+        "reading": "うれゆき",
+        "vi": "Tình hình bán hàng"
+      },
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      },
+      {
+        "ja": "ゆくゆく",
+        "reading": "ゆくゆく",
+        "vi": "Về lâu dài"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てもらえる",
+        "vi": "Có thể nhận được hành động từ người khác",
+        "connection": "Vて＋もらえる",
+        "nuance": "Ở đây 喜んでもらえる diễn tả làm cho khách vui và nhận được phản ứng tích cực.",
+        "ja": "お客様に喜んでもらえると思います。",
+        "translation": "Tôi nghĩ khách hàng sẽ thích.",
+        "example": "お客様に満足してもらえるサービスを目指します。",
+        "exampleVi": "Hướng tới dịch vụ khiến khách hàng hài lòng."
+      },
+      {
+        "pattern": "～たら",
+        "vi": "Nếu… thì…",
+        "connection": "Vた＋ら",
+        "nuance": "Điều kiện để xem xét phương án dự phòng.",
+        "ja": "それであまり効果がなかったらソフトウェアの利用を検討しよう。",
+        "translation": "Nếu cách đó ít hiệu quả thì xem xét dùng phần mềm.",
+        "example": "予約が増えなかったら広告を見直しましょう。",
+        "exampleVi": "Nếu đặt phòng không tăng thì hãy xem lại quảng cáo."
+      },
+      {
+        "pattern": "～ことから始める",
+        "vi": "Bắt đầu từ việc…",
+        "connection": "V thể thường＋ことから始める",
+        "nuance": "Chỉ thứ tự ưu tiên hành động.",
+        "ja": "お客様に喜んでもらえそうなことから始めよう。",
+        "translation": "Bắt đầu từ việc có vẻ sẽ khiến khách vui.",
+        "example": "できることから始めましょう。",
+        "exampleVi": "Hãy bắt đầu từ những việc có thể làm."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "割引してる",
+        "standard": "割引している",
+        "vi": "Lược い."
+      },
+      {
+        "ja": "っていう",
+        "standard": "という",
+        "vi": "Cách trích dẫn khẩu ngữ."
+      },
+      {
+        "ja": "ないかな",
+        "standard": "ないだろうか",
+        "vi": "Tự hỏi liệu có cách nào không."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "まず",
+        "vi": "Trước tiên",
+        "role": "Câu hỏi yêu cầu thứ tự, không phải tất cả giải pháp."
+      },
+      {
+        "ja": "いい案だと思うけど",
+        "vi": "Ý hay nhưng",
+        "role": "Ghi nhận rồi nêu trở ngại."
+      },
+      {
+        "ja": "ことから始めよう",
+        "vi": "Bắt đầu từ việc",
+        "role": "Tín hiệu chốt ưu tiên."
+      },
+      {
+        "ja": "効果がなかったら",
+        "vi": "Nếu không hiệu quả",
+        "role": "Phương án dự phòng."
+      },
+      {
+        "ja": "ゆくゆくは",
+        "vi": "Về lâu dài",
+        "role": "Không phải hành động đầu tiên."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "方法",
+        "提案・条件",
+        "店長の判断"
+      ],
+      "rows": [
+        [
+          "ポスター",
+          "Nữ: tăng poster đang dùng",
+          "Ghi nhận, không chọn trước"
+        ],
+        [
+          "福祉団体",
+          "Nam: cung cấp hàng dư; giới hạn mặt hàng",
+          "Về lâu dài"
+        ],
+        [
+          "くじ引きシール",
+          "Nữ: khách thích; có nhãn tồn",
+          "Chọn trước"
+        ],
+        [
+          "需要予測ソフト",
+          "Nam: dự báo chính xác; nữ: mất phí",
+          "Nếu cách đầu ít hiệu quả"
+        ]
+      ]
+    },
+    "biggestTrap": "Nhầm そうだね hoặc いい案 với quyết định cuối; chọn phần mềm vì nghe đề xuất cuối cùng mà bỏ qua điều kiện.",
+    "transferableRule": "Theo dõi đề xuất, phản hồi và điều kiện; với まず, tìm hành động được chốt trước, tách dự phòng và dài hạn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 5,
+    "questionId": "n1-2025-12-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m05-q2-1-11-printed.webp",
+      "public/choukai/source/n1-2025-12-m05-g2-13-guide.webp",
+      "public/choukai/source/n1-2025-12-m05-g2-14-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "2人は今週末どのコースに行くと言っていますか。",
+      "vi": "Hai người nói sẽ đi tuyến nào vào cuối tuần này?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "緑川",
+      "vi": "Sông Midori"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "緑川",
+        "vi": "Sông Midori",
+        "analysis": "Nam thích cầu được chiếu sáng và khu công nghiệp. Nữ thấy cả hai tốt, kiểm tra lịch tuyến không thường xuyên; tuyến 4 không chạy nên hai người chốt tuyến 1."
+      },
+      {
+        "index": 2,
+        "ja": "観覧車",
+        "vi": "Vòng đu quay",
+        "analysis": "Tuyến ven biển có vòng đu quay và cao ốc, nhưng không thuộc hai lựa chọn đang cân nhắc cho cuối tuần này. Đây là lựa chọn của nữ cho gia đình tháng sau."
+      },
+      {
+        "index": 3,
+        "ja": "コース料理",
+        "vi": "Bữa ăn theo thực đơn nhiều món",
+        "analysis": "Cùng tuyến 2 nhưng có bữa ăn; chỉ được nam gợi ý cho chuyến gia đình tháng sau."
+      },
+      {
+        "index": 4,
+        "ja": "工業地帯",
+        "vi": "Khu công nghiệp",
+        "analysis": "Nam cũng thích, nữ đồng ý cân nhắc, nhưng tuyến này chạy không định kỳ và không có chuyến cuối tuần này."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "なお、こちらのコースのみ不定期ですが、その他のコースは毎週末運航されています。",
+        "highlight": "こちらのコースのみ不定期",
+        "vi": "Riêng tuyến này chạy không định kỳ, các tuyến khác chạy mỗi cuối tuần.",
+        "analysis": "こちら chỉ tuyến 4 vừa được giới thiệu; tuyến 1 vẫn chạy cuối tuần."
+      },
+      {
+        "ja": "ライトアップされた橋もいいけど、工業地帯もいいね。",
+        "highlight": "橋もいいけど、工業地帯もいい",
+        "vi": "Cầu được chiếu sáng cũng hay, khu công nghiệp cũng hay nhỉ.",
+        "analysis": "Nam đưa hai ứng viên: tuyến 1 và 4."
+      },
+      {
+        "ja": "一つは不定期運航でしょ？今週末やってるのかサイト見てみるね。あー、ないみたい。",
+        "highlight": "ないみたい",
+        "vi": "Một tuyến chạy không định kỳ nhỉ? Để xem trang web cuối tuần này có chạy không. À, hình như không có.",
+        "analysis": "Nữ kiểm tra lịch và loại tuyến 4."
+      },
+      {
+        "ja": "じゃあ、決まりだね。",
+        "highlight": "決まりだね",
+        "vi": "Vậy chốt rồi nhỉ.",
+        "analysis": "Nam chốt phương án còn lại là tuyến 1, không cần nói lại tên tuyến."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "ラジオ・紹介",
+        "meaning": "Bốn tuyến",
+        "ja": "こちらのコースのみ不定期",
+        "vi": "Tuyến 4 không định kỳ; 1–3 chạy mỗi cuối tuần.",
+        "key": false
+      },
+      {
+        "label": "男・希望",
+        "meaning": "Hai ứng viên",
+        "ja": "ライトアップされた橋もいいけど、工業地帯もいいね。",
+        "vi": "Thích tuyến 1 và 4.",
+        "key": true
+      },
+      {
+        "label": "女・同意",
+        "meaning": "Đồng ý cân nhắc",
+        "ja": "どっちも良さそうだね。",
+        "vi": "Cả hai đều có vẻ tốt.",
+        "key": false
+      },
+      {
+        "label": "女・確認",
+        "meaning": "Kiểm tra lịch",
+        "ja": "あー、ないみたい。",
+        "vi": "Tuyến 4 không chạy cuối tuần này.",
+        "key": true
+      },
+      {
+        "label": "男・結論",
+        "meaning": "Chốt",
+        "ja": "じゃあ、決まりだね。",
+        "vi": "Chọn tuyến 1 còn lại.",
+        "key": true
+      },
+      {
+        "label": "女・話題転換",
+        "meaning": "Đổi thời điểm",
+        "ja": "あ、来月、家族が遊びに来るんだけど",
+        "vi": "Chuyển sang chuyến gia đình tháng sau, không thuộc câu hỏi này.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "観光クルーズ",
+        "reading": "かんこうクルーズ",
+        "vi": "Du thuyền tham quan"
+      },
+      {
+        "ja": "緑川",
+        "reading": "みどりかわ",
+        "vi": "Sông Midori"
+      },
+      {
+        "ja": "くぐる",
+        "reading": "くぐる",
+        "vi": "Đi xuyên qua, đi dưới"
+      },
+      {
+        "ja": "観覧車",
+        "reading": "かんらんしゃ",
+        "vi": "Vòng đu quay"
+      },
+      {
+        "ja": "工業地帯",
+        "reading": "こうぎょうちたい",
+        "vi": "Khu công nghiệp"
+      },
+      {
+        "ja": "不定期",
+        "reading": "ふていき",
+        "vi": "Không định kỳ"
+      },
+      {
+        "ja": "運航",
+        "reading": "うんこう",
+        "vi": "Vận hành tàu"
+      },
+      {
+        "ja": "決まり",
+        "reading": "きまり",
+        "vi": "Quyết định đã chốt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のみ",
+        "vi": "Chỉ…",
+        "connection": "N＋のみ",
+        "nuance": "Giới hạn đối tượng có đặc điểm nêu sau.",
+        "ja": "こちらのコースのみ不定期ですが、その他のコースは毎週末運航されています。",
+        "translation": "Chỉ tuyến này không định kỳ, các tuyến khác chạy mỗi cuối tuần.",
+        "example": "このプランのみ事前予約が必要です。",
+        "exampleVi": "Chỉ gói này cần đặt trước."
+      },
+      {
+        "pattern": "～てみる",
+        "vi": "Thử làm…",
+        "connection": "Vて＋みる",
+        "nuance": "Thực hiện để kiểm tra hoặc trải nghiệm.",
+        "ja": "今週末やってるのかサイト見てみるね。",
+        "translation": "Để xem trang web cuối tuần này có chạy không.",
+        "example": "空室があるか確認してみます。",
+        "exampleVi": "Tôi sẽ thử kiểm tra còn phòng không."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "やってる",
+        "standard": "やっている",
+        "vi": "Lược い; ở đây chỉ việc vận hành."
+      },
+      {
+        "ja": "サイト見てみる",
+        "standard": "サイトを見てみる",
+        "vi": "Lược を."
+      },
+      {
+        "ja": "ないみたい",
+        "standard": "ないようだ",
+        "vi": "Có vẻ không có."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "今週末",
+        "vi": "Cuối tuần này",
+        "role": "Khoanh đúng thời điểm."
+      },
+      {
+        "ja": "のみ不定期",
+        "vi": "Chỉ tuyến này không định kỳ",
+        "role": "Gắn điều kiện với tuyến 4."
+      },
+      {
+        "ja": "どっちも",
+        "vi": "Cả hai",
+        "role": "Giữ hai ứng viên."
+      },
+      {
+        "ja": "ないみたい",
+        "vi": "Có vẻ không có",
+        "role": "Loại tuyến vừa kiểm tra."
+      },
+      {
+        "ja": "決まりだね",
+        "vi": "Chốt rồi",
+        "role": "Suy ra ứng viên còn lại."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "コース",
+        "希望・運航条件",
+        "今週末"
+      ],
+      "rows": [
+        [
+          "緑川",
+          "Nam thích cầu; nữ đồng ý; chạy mỗi cuối tuần",
+          "Chọn"
+        ],
+        [
+          "観覧車",
+          "Chạy mỗi cuối tuần; không thuộc hai ứng viên",
+          "Không chọn"
+        ],
+        [
+          "コース料理",
+          "Chạy mỗi cuối tuần; gợi ý cho tháng sau",
+          "Không chọn"
+        ],
+        [
+          "工業地帯",
+          "Cả hai thích; không có chuyến cuối tuần này",
+          "Loại"
+        ]
+      ]
+    },
+    "biggestTrap": "Chọn khu công nghiệp vì cả hai thích, hoặc chọn vòng đu quay do nghe phần hội thoại tháng sau.",
+    "transferableRule": "Tách sở thích khỏi tính khả thi; khi một trong hai ứng viên bị loại và người nói chốt, suy ra ứng viên còn lại."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2025-12",
+    "mondai": 5,
+    "questionId": "n1-2025-12-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2025-12-m05-q2-2-11-printed.webp",
+      "public/choukai/source/n1-2025-12-m05-g2-13-guide.webp",
+      "public/choukai/source/n1-2025-12-m05-g2-14-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生は来月家族とどのコースに行きたいと言っていますか。",
+      "vi": "Nữ sinh nói muốn đi tuyến nào cùng gia đình vào tháng sau?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "観覧車",
+      "vi": "Vòng đu quay"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "緑川",
+        "vi": "Sông Midori",
+        "analysis": "Là tuyến hai sinh viên chọn cho cuối tuần này, không phải tuyến nữ muốn đi cùng gia đình tháng sau."
+      },
+      {
+        "index": 2,
+        "ja": "観覧車",
+        "vi": "Vòng đu quay",
+        "analysis": "Tuyến 2 có cảnh vòng đu quay và cao ốc ven biển. Nữ nghĩ gia đình sẽ thích và muốn thong thả ngắm cảnh."
+      },
+      {
+        "index": 3,
+        "ja": "コース料理",
+        "vi": "Bữa ăn theo thực đơn nhiều món",
+        "analysis": "Tuyến 3 cùng lộ trình tuyến 2 và có bữa ăn. Nam gợi ý, nữ thấy hấp dẫn nhưng vừa ăn vừa ngắm sẽ khó thưởng cảnh thong thả."
+      },
+      {
+        "index": 4,
+        "ja": "工業地帯",
+        "vi": "Khu công nghiệp",
+        "analysis": "Được cân nhắc cho cuối tuần này, không được nữ chọn cho gia đình. Không suy ra tuyến này không chạy tháng sau."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "２番のコースは海沿いの観覧車や高層ビル群が美しく浮かび上がる景色が楽しめます。",
+        "highlight": "観覧車や高層ビル群",
+        "vi": "Tuyến 2 cho phép thưởng thức cảnh vòng đu quay và các cao ốc ven biển hiện lên tuyệt đẹp.",
+        "analysis": "Gắn cảnh nữ mong muốn với tuyến 2."
+      },
+      {
+        "ja": "３番のコースはルートは２番と同じですが、クルーズ中に本格的なコース料理が楽しめます。",
+        "highlight": "ルートは２番と同じ",
+        "vi": "Tuyến 3 cùng lộ trình tuyến 2 nhưng có thể thưởng thức bữa ăn nhiều món trên tàu.",
+        "analysis": "Hai tuyến cùng cảnh; điểm khác biệt là bữa ăn."
+      },
+      {
+        "ja": "あ、来月、家族が遊びに来るんだけど、その時も行こうかな。ビルとか観覧車とかの夜景喜びそうだから、それがいいな。",
+        "highlight": "ビルとか観覧車とかの夜景喜びそう",
+        "vi": "À, tháng sau gia đình đến chơi, lúc đó mình cũng muốn đi. Có vẻ họ sẽ thích cảnh đêm của cao ốc và vòng đu quay, nên mình thích tuyến đó.",
+        "analysis": "Đổi thời điểm, đối tượng và tiêu chí lựa chọn."
+      },
+      {
+        "ja": "それも魅力的だけど、食べながらだと景色がゆっくり楽しめないから。",
+        "highlight": "景色がゆっくり楽しめない",
+        "vi": "Cách đó cũng hấp dẫn, nhưng vừa ăn thì không thể thong thả thưởng cảnh.",
+        "analysis": "Nữ không chọn tuyến có bữa ăn; tuyến 2 phù hợp hơn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "ラジオ・比較",
+        "meaning": "Hai tuyến cùng cảnh",
+        "ja": "ルートは２番と同じですが",
+        "vi": "Tuyến 3 cùng tuyến 2 nhưng có bữa ăn.",
+        "key": false
+      },
+      {
+        "label": "女・話題転換",
+        "meaning": "Chuyến khác",
+        "ja": "来月、家族が遊びに来るんだけど",
+        "vi": "Gia đình đến tháng sau.",
+        "key": true
+      },
+      {
+        "label": "女・希望",
+        "meaning": "Tiêu chí",
+        "ja": "ビルとか観覧車とかの夜景喜びそうだから",
+        "vi": "Gia đình có vẻ thích cảnh cao ốc và vòng đu quay.",
+        "key": true
+      },
+      {
+        "label": "男・提案",
+        "meaning": "Bữa ăn",
+        "ja": "家族と船の上で食事ができるのいいんじゃない？",
+        "vi": "Gợi ý tuyến 3 có ăn trên tàu.",
+        "key": false
+      },
+      {
+        "label": "女・判断",
+        "meaning": "Loại trừ",
+        "ja": "それも魅力的だけど、食べながらだと景色がゆっくり楽しめないから。",
+        "vi": "Thấy hấp dẫn nhưng ưu tiên ngắm cảnh thong thả; chọn tuyến 2.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "海沿い",
+        "reading": "うみぞい",
+        "vi": "Ven biển"
+      },
+      {
+        "ja": "高層ビル群",
+        "reading": "こうそうビルぐん",
+        "vi": "Cụm cao ốc"
+      },
+      {
+        "ja": "浮かび上がる",
+        "reading": "うかびあがる",
+        "vi": "Hiện lên nổi bật"
+      },
+      {
+        "ja": "夜景",
+        "reading": "やけい",
+        "vi": "Cảnh đêm"
+      },
+      {
+        "ja": "本格的",
+        "reading": "ほんかくてき",
+        "vi": "Đúng chuẩn, thực thụ"
+      },
+      {
+        "ja": "コース料理",
+        "reading": "コースりょうり",
+        "vi": "Bữa ăn theo thực đơn nhiều món"
+      },
+      {
+        "ja": "魅力的",
+        "reading": "みりょくてき",
+        "vi": "Hấp dẫn"
+      },
+      {
+        "ja": "ゆっくり",
+        "reading": "ゆっくり",
+        "vi": "Thong thả"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ながら",
+        "vi": "Vừa… vừa…",
+        "connection": "Vます bỏ ます＋ながら",
+        "nuance": "Hai hành động đồng thời; trong câu này gây cản trở việc ngắm cảnh.",
+        "ja": "食べながらだと景色がゆっくり楽しめないから。",
+        "translation": "Vì vừa ăn thì không thể thong thả thưởng cảnh.",
+        "example": "歩きながら景色を楽しみます。",
+        "exampleVi": "Vừa đi bộ vừa thưởng cảnh."
+      },
+      {
+        "pattern": "～そうだ",
+        "vi": "Có vẻ…",
+        "connection": "Vます bỏ ます＋そうだ",
+        "nuance": "Dự đoán phản ứng của gia đình.",
+        "ja": "ビルとか観覧車とかの夜景喜びそうだから、それがいいな。",
+        "translation": "Vì có vẻ họ sẽ thích cảnh đêm cao ốc và vòng đu quay nên mình thích tuyến đó.",
+        "example": "このプランなら家族も喜びそうです。",
+        "exampleVi": "Gói này có vẻ sẽ khiến gia đình vui."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "とか",
+        "standard": "など",
+        "vi": "Liệt kê ví dụ trong hội thoại."
+      },
+      {
+        "ja": "行こうかな",
+        "standard": "行こうかと思う",
+        "vi": "Đang cân nhắc đi."
+      },
+      {
+        "ja": "夜景喜びそう",
+        "standard": "夜景を喜びそう",
+        "vi": "Lược を."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "来月・家族",
+        "vi": "Tháng sau, gia đình",
+        "role": "Tách khỏi chuyến cuối tuần này."
+      },
+      {
+        "ja": "ルートは２番と同じ",
+        "vi": "Cùng lộ trình tuyến 2",
+        "role": "So sánh hai ứng viên theo dịch vụ khác biệt."
+      },
+      {
+        "ja": "魅力的だけど",
+        "vi": "Hấp dẫn nhưng",
+        "role": "Thừa nhận ưu điểm rồi nêu lý do không chọn."
+      },
+      {
+        "ja": "ゆっくり楽しめない",
+        "vi": "Không thể thưởng thức thong thả",
+        "role": "Tiêu chí quyết định loại tuyến ăn uống."
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "コース",
+        "女の希望・条件",
+        "来月の家族旅行"
+      ],
+      "rows": [
+        [
+          "緑川",
+          "Chuyến hai sinh viên cuối tuần này",
+          "Không chọn"
+        ],
+        [
+          "観覧車",
+          "Cao ốc, vòng đu quay; tập trung ngắm cảnh",
+          "Chọn"
+        ],
+        [
+          "コース料理",
+          "Cùng cảnh tuyến 2; vừa ăn khó ngắm thong thả",
+          "Loại"
+        ],
+        [
+          "工業地帯",
+          "Không phải cảnh nữ muốn cho gia đình",
+          "Không chọn"
+        ]
+      ]
+    },
+    "biggestTrap": "Chọn tuyến 3 vì cùng cảnh và có thêm bữa ăn, hoặc nhầm quyết định tuyến 1 của cuối tuần này với tháng sau.",
+    "transferableRule": "Khi hai phương án cùng lộ trình, tìm dịch vụ khác biệt và tiêu chí người quyết định; theo dõi đổi thời điểm và đối tượng."
   }
 ]
