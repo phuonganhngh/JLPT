@@ -26340,6 +26340,16 @@
     ],
     "grammar": [
       {
+        "pattern": "～ている",
+        "vi": "Đang / đã ở trạng thái…",
+        "connection": "Vて＋いる",
+        "nuance": "馴染んでいる diễn tả trạng thái đã hòa nhập; 馴染んでます là dạng rút gọn lịch sự.",
+        "ja": "うちのチームに馴染んでますね",
+        "translation": "Đã hòa nhập với nhóm chúng ta nhỉ.",
+        "example": "新しい職場に馴染んでいます。",
+        "exampleVi": "Đã hòa nhập với nơi làm việc mới."
+      },
+      {
         "pattern": "～たばかり",
         "vi": "Vừa mới…",
         "connection": "Vた＋ばかり",
