@@ -31,14 +31,23 @@ function reasoning(x) {
   const label=['','担当・行動','要点','主張・結論','意図・応答','条件・最終判断'][x.mondai]||'判断'
   return '<div class="ce-logic"><p class="ce-meta">'+label+'</p><div class="ce-nodes">'+items.map(v=>node(v.ja,v.vi)).join('')+'</div><div class="ce-arrow" aria-hidden="true">↓</div><div class="ce-conclusion">'+bilingual(x.correctAnswer.ja,x.correctAnswer.vi)+'</div></div>'
 }
-function grammarCard(v) {
+function grammarCard(v, x) {
+  if (x.mondai===4) {
+    const prompt=v.ja && x.question.ja.includes(v.ja)
+    const answer=v.ja && x.correctAnswer.ja.includes(v.ja)
+    const original=prompt?x.question:answer?x.correctAnswer:{ja:v.ja,vi:v.translation}
+    const parts=arr(v.parts)
+    const similar=arr(v.similar)
+    const example=v.displayExample||v.example, exampleVi=v.displayExampleVi||v.exampleVi
+    return '<div class="ce-grammar"><h5>'+txt(v.pattern)+'</h5>'+p(v.kind,'ce-meta')+'<strong>'+txt(v.vi)+'</strong>'+p(v.connection,'ce-connection')+p(v.nuance)+(parts.length?'<div class="ce-grammar-parts">'+parts.map(z=>node(z.ja,z.vi)).join('')+'</div>':'')+'<div class="ce-example"><span class="ce-meta">原文 — '+(prompt?'Câu đề':answer?'Đáp án trong đề':'Ví dụ trong đề')+'</span><p class="ce-original">'+highlight(original.ja||'',v.ja)+'</p>'+p(original.vi,'ce-vi')+'</div>'+(similar.length?'<div class="ce-example"><span class="ce-meta">類似表現 — Từ tương đương</span>'+table(['Tiếng Nhật','Tiếng Việt'],similar.map(z=>row([txt(z.ja),txt(z.vi)])))+'</div>':'')+(example?'<div class="ce-example"><span class="ce-meta">例文</span>'+bilingual(example,exampleVi)+'</div>':'')+'</div>'
+  }
   return '<div class="ce-grammar"><h5>'+txt(v.pattern)+'</h5><strong>'+txt(v.vi)+'</strong>'+p(v.connection,'ce-connection')+p(v.nuance)+'<div class="ce-example"><span class="ce-meta">本文の例文</span>'+bilingual(v.ja,v.translation)+'</div>'+(v.example?'<div class="ce-example"><span class="ce-meta">応用例文</span>'+bilingual(v.example,v.exampleVi)+'</div>':'')+'</div>'
 }
 function grammarTabs(x) {
   const items=arr(x.grammar)
-  if(items.length<2) return items.map(grammarCard).join('')
+  if(items.length<2) return items.map(v=>grammarCard(v,x)).join('')
   const id='ce-g-'+txt(x.questionId)
-  return '<div class="ce-tabs"><div class="ce-tabbar" role="tablist" aria-label="重要文法">'+items.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+txt(v.pattern)+'</button>').join('')+'</div>'+items.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+grammarCard(v)+'</div>').join('')+'</div>'
+  return '<div class="ce-tabs"><div class="ce-tabbar" role="tablist" aria-label="重要文法">'+items.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+txt(v.pattern)+'</button>').join('')+'</div>'+items.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+grammarCard(v,x)+'</div>').join('')+'</div>'
 }
 function practice(x) {
   const items=arr(x.grammar).filter(v=>v.example&&v.exampleVi)
@@ -94,11 +103,25 @@ export function bindExplanationControls(host,signal) {
     event.preventDefault();selectTab(tabs[next]);tabs[next].focus()
   },{signal})
 }
-const m4Evidence = x => { const a=x.correctAnswer; return section('決め手・意図・応答', '<div class="ce-m4-logic">'+arr(x.keyEvidence).map(v=>'<div class="ce-m4-signal"><p><strong>'+txt(v.highlight||v.ja)+'</strong></p>'+p(v.analysis,'ce-vi')+'</div>').join('')+'<div class="ce-m4-response"><span class="ce-meta">応答 · '+circ(a.index)+'</span>'+p(a.ja)+'</div></div>') }
-const listeningTips = x => { const techniques=table(['聞き取りのサイン','Nghĩa và vai trò'],arr(x.listeningTechniques).map(v=>row([txt(v.ja),p(v.vi)+p(v.role)]))); return section('聴解テクニック — Kỹ thuật nghe',techniques)+section('最大の罠・応用ポイント',panel('<h5>最大の罠</h5>'+p(x.biggestTrap)+'<h5>応用ポイント</h5>'+p(x.transferableRule))) }
+function m4Evidence(x) {
+  const a=x.correctAnswer
+  const evidence=arr(x.keyEvidence)
+  const keys=evidence.map(v=>v.highlight).filter(k=>k&&x.question.ja.includes(k))
+  const key=keys[0]
+  return section('決め手・意図・応答',panel('<div class="ce-m4-logic"><div class="ce-m4-signal"><span class="ce-meta">決め手 — Dấu hiệu quyết định</span><p class="ce-original">'+highlight(x.question.ja,key)+'</p>'+p(x.question.vi,'ce-vi')+evidence.map(v=>p('Ý định: '+v.analysis,'ce-m4-intent')).join('')+'</div><div class="ce-m4-response"><span class="ce-meta">応答・'+circ(a.index)+'</span><p class="ce-response-ja">'+txt(a.ja)+'</p>'+p(a.vi,'ce-vi')+'</div></div>','ce-answer-card'))
+}
+function m4Tabs(x,groups,mode) {
+  const filtered=groups.filter(v=>v[1])
+  const id='ce-m4-'+mode+'-'+txt(x.questionId)
+  return '<div class="ce-tabs ce-main-tabs"><div class="ce-tabbar" role="tablist" aria-label="聴解解説">'+filtered.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+v[0]+'</button>').join('')+'</div>'+filtered.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+v[1]+'</div>').join('')+'</div>'
+}
 export function correctOnlyExplanation(entries,q) {
   const x=explanationFor(entries,q)
-  return x?.mondai===4 ? '<div class="ce-body ce-m4">'+m4Evidence(x)+listeningTips(x)+'</div>' : '<p class="subtle ce-missing">聴解解説 · 準備中</p>'
+  if (x?.mondai!==4) return '<p class="subtle ce-missing">聴解解説 · 準備中</p>'
+  // A grammar example taken from a distractor belongs to the normal review only.
+  const grammar=arr(x.grammar).filter(v=>!arr(x.optionAnalysis).some(o=>String(o.index)!==String(x.correctAnswer.index)&&v.ja&&o.ja.includes(v.ja)&&!x.question.ja.includes(v.ja)&&!x.correctAnswer.ja.includes(v.ja)))
+  const content=section('重要文法 — Ngữ pháp trọng tâm',grammarTabs({...x,grammar}))
+  return '<div class="ce-body ce-m4">'+m4Evidence(x)+content+'</div>'
 }
 export function renderExplanation(x) {
   const a=x.correctAnswer
@@ -111,9 +134,8 @@ export function renderExplanation(x) {
   const techniques=table(['聞き取りのサイン','Nghĩa và vai trò'],arr(x.listeningTechniques).map(v=>row([txt(v.ja),p(v.vi)+p(v.role)])))
   const matrix=x.decisionMatrix
   if (x.mondai===4) {
-    const groups=[['解説',section('選択肢の罠 — Bẫy đáp án',options)+m4Evidence(x)],['語彙',section('重要語彙 — Từ vựng',vocab)+section('話し言葉 — Khẩu ngữ',spoken)+section('類似表現 — Phân biệt',comparisons)],['文法',section('重要文法 — Ngữ pháp trọng tâm',grammarTabs(x))],['コツ',listeningTips(x)],['練習',section('練習 — Luyện phản xạ',practice(x))]].filter(v=>v[1])
-    const id='ce-m4-'+txt(x.questionId)
-    return '<div class="ce-body ce-m4">'+panel('<div class="ce-question">'+bilingual(x.question.ja,x.question.vi)+'</div><div class="ce-answer">'+p('正解：'+circ(a.index),'ce-meta')+'<strong>'+txt(a.ja)+'</strong>'+p(a.vi)+'</div>','ce-answer-card')+'<div class="ce-tabs ce-main-tabs"><div class="ce-tabbar" role="tablist" aria-label="聴解解説">'+groups.map((v,i)=>'<button type="button" role="tab" data-ce-tab="'+i+'" id="'+id+'-t'+i+'" aria-controls="'+id+'-p'+i+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+v[0]+'</button>').join('')+'</div>'+groups.map((v,i)=>'<div role="tabpanel" id="'+id+'-p'+i+'" aria-labelledby="'+id+'-t'+i+'" '+(i?'hidden':'')+'>'+v[1]+'</div>').join('')+'</div><p class="ce-meta">資料照合: '+txt(x.status==='verified'?'原本確認済み':'テキスト照合済み・原本確認待ち')+'</p></div>'
+    const groups=[['解説',section('選択肢の罠 — Bẫy đáp án',options)],['語彙',section('重要語彙 — Từ vựng',vocab)+section('話し言葉 — Khẩu ngữ',spoken)+section('類似表現 — Phân biệt',comparisons)],['文法',section('重要文法 — Ngữ pháp trọng tâm',grammarTabs(x))],['練習',section('練習 — Luyện phản xạ',practice(x))]]
+    return '<div class="ce-body ce-m4">'+m4Evidence(x)+m4Tabs(x,groups,'normal')+'<p class="ce-meta">資料照合: '+txt(x.status==='verified'?'原本確認済み':'テキスト照合済み・原本確認待ち')+'</p></div>'
   }
   return '<details class="ce-review"><summary>聴解解説'+(x.mondai===4?' · '+txt(x.questionNumber)+'番':'')+'</summary><div class="ce-body">'+
     panel(p('JLPT 聴解 — '+(['','課題理解','ポイント理解','概要理解','即時応答','統合理解'][x.mondai]||'')+' · '+x.questionNumber+'番','ce-meta')+'<div class="ce-question">'+bilingual(x.question.ja,x.question.vi)+'</div><div class="ce-answer">'+p('正解：'+circ(a.index),'ce-meta')+'<strong>'+txt(a.ja)+'</strong>'+p(a.vi)+'</div>','ce-answer-card')+

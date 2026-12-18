@@ -102,3 +102,15 @@
 .choukai .ce-source-fallback summary { cursor:pointer; font-size:14px; }
 @media(max-width:560px){.choukai .ce-review-nav .ce-marks{grid-template-columns:repeat(6,minmax(0,1fr))}.choukai .ce-review-nav .ce-mark{flex-direction:column;gap:0;line-height:1.2}}
 @media(max-width:340px){.choukai .ce-review-nav .ce-marks{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Approved M4 review: full prompt, intent and bilingual response in one compact card. */
+.choukai .ce-m4 .ce-main-tabs > .ce-tabbar { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.choukai .ce-m4 .ce-m4-logic { display:block; }
+.choukai .ce-m4 .ce-m4-signal,.choukai .ce-m4 .ce-m4-response { border:0; border-radius:0; padding:0; display:block; }
+.choukai .ce-m4 .ce-m4-response { border-top:1px solid var(--ce-line); margin-top:9px; padding-top:9px; }
+.choukai .ce-m4 .ce-original { font-weight:600; }
+.choukai .ce-m4 .ce-original strong,.choukai .ce-m4 .ce-response-ja { color:var(--ce-green)!important; font-weight:700; }
+.choukai .ce-m4 .ce-m4-response .ce-vi { color:inherit!important; font-weight:400; }
+.choukai .ce-m4 .ce-m4-intent { font-size:14px; }
+.choukai .ce-m4 .ce-grammar-parts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; margin-block:8px; }
+.choukai .ce-m4 .ce-grammar-parts .ce-node p:first-child { font-weight:600; }
