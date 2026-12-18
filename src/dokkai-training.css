@@ -62,3 +62,48 @@
   .dokkai-training [data-dt-training] { padding: .65rem; }
   .dokkai-training .dt-tabs .button { font-size: .85rem; }
 }
+
+.dokkai-training .dt-completed { color: var(--green-dark); margin-inline-start: .25rem; }
+.dokkai-training .dt-structured-syntax .dt-skeleton {
+  background: var(--green-light);
+  color: var(--green-dark);
+  border-inline-start: 3px solid var(--green);
+  border-radius: 4px;
+  padding: .45rem .6rem;
+  font-weight: 700;
+}
+.dokkai-training .dt-structure-map { max-width: 360px; margin: .35rem auto .75rem; }
+.dokkai-training .dt-structure-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  color: var(--muted);
+}
+.dokkai-training .dt-map-edge {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+}
+.dokkai-training [data-relation="reference"] { stroke-dasharray: 5 3; }
+.dokkai-training [data-relation="condition"] { stroke-dasharray: 2 3; }
+.dokkai-training [data-relation="modality"] { stroke-dasharray: 5 2 1 2; }
+.dokkai-training .dt-map-node {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 3px 6px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--cream);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.dokkai-training .dt-structure-map figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem .6rem; font-size: .75rem; }
+.dokkai-training .dt-structure-map figcaption i { display: inline-block; width: .75rem; margin-inline-end: .2rem; vertical-align: middle; border-top: 1px solid currentColor; }
+.dokkai-training .dt-structure-map figcaption [data-relation="reference"],
+.dokkai-training .dt-structure-map figcaption [data-relation="modality"] { border-top-style: dashed; }
+.dokkai-training .dt-structure-map figcaption [data-relation="condition"] { border-top-style: dotted; }
