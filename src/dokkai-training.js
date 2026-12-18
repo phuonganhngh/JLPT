@@ -21,15 +21,11 @@ const fields = entries => `<dl>${entries.filter(([,text]) => Array.isArray(text)
 const codes = values => values.map(value => `${value} ${errorLabels[value]}`).join('・')
 const passage = text => `<p class="dt-passage" lang="ja">${escape(text)}</p>`
 
-export function dokkaiTrainingShell(normal) {
-  return `<div class="dokkai-training" data-dokkai-training>
-    <h1 class="dt-title" lang="ja" hidden>N1 読解</h1>
-    <nav class="actions" aria-label="読解モード" lang="ja">
-      <button type="button" class="button secondary" data-dt="normal" aria-pressed="true">通常モード</button>
-      <button type="button" class="button secondary" data-dt="training" aria-pressed="false">読解トレーニング</button>
-    </nav>
-    <div data-dt-normal>${normal}</div>
-    <section class="panel content-panel" data-dt-training lang="ja" hidden>
+export function dokkaiTrainingShell() {
+  return `<div class="dokkai-training" data-dokkai-training lang="ja">
+    <h1 class="dt-title">N1 読解トレーニング</h1>
+    <div class="actions"><a href="#practice" class="button secondary">← 問題演習</a></div>
+    <section class="panel content-panel" data-dt-training>
       <div class="dt-selectors">
         <label><span class="dt-sr">試験</span><select data-dt="exam">${periods.map(period =>
           option(period, `${period.slice(0,4)}年${Number(period.slice(-2))}月`)).join('')}</select></label>
@@ -202,9 +198,6 @@ function panel(item, state) {
 
 export function mountDokkaiTraining(host, lookupDictionary) {
   const reviewReading = createReviewReadingLookup(lookupDictionary)
-  const title = host.querySelector('.dt-title')
-  const normal = host.querySelector('[data-dt-normal]')
-  const training = host.querySelector('[data-dt-training]')
   const body = host.querySelector('[data-dt-body]')
   const question = host.querySelector('[data-dt="question"]')
   const group = host.querySelector('[data-dt-question-group]')
@@ -247,13 +240,7 @@ export function mountDokkaiTraining(host, lookupDictionary) {
     const control = event.target.closest('button[data-dt]')
     if (!control) return
     const action = control.dataset.dt
-    if (action === 'normal' || action === 'training') {
-      normal.hidden = action === 'training'
-      training.hidden = !normal.hidden
-      title.hidden = training.hidden
-      for (const mode of ['normal','training']) host.querySelector(`[data-dt="${mode}"]`).setAttribute('aria-pressed', String(mode===action))
-      if (!training.hidden && request===0) void load()
-    } else if (action === 'retry') void load()
+    if (action === 'retry') void load()
     else if (exam && action === 'tab') {
       state.tab = Number(control.dataset.index)
       paint(`#dt-tab-${state.tab}`)
@@ -302,4 +289,5 @@ export function mountDokkaiTraining(host, lookupDictionary) {
       (state.tab + offsets[event.key] + tabs.length) % tabs.length
     paint(`#dt-tab-${state.tab}`)
   })
+  void load()
 }

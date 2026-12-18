@@ -5,6 +5,7 @@ import { domainMap, unitItems } from './curriculum.js'
 import { analyse } from './reading.js'
 import { choukaiProgress, choukaiLevels } from './choukai-data.js'
 import { analysisLessons } from './analysis-lessons.js'
+import { canUseDokkaiTraining, dokkaiTrainingPath } from './dokkai-training-route.js'
 
 import { escape } from './markup.js'
 import { growth } from './kitsune.js'
@@ -443,13 +444,14 @@ export function practiceView(ctx) {
       ? ['reading', 'reading/n2', 'N2 読解', 'lilac', 'Đề đọc hiểu các kỳ trước']
       : ['reading', 'reading-analysis', ui.readingAnalysis, 'lilac', 'Căn cứ trong bài và cách loại đáp án'],
   ]
+  if (canUseDokkaiTraining(ctx)) skills.push(['reading', dokkaiTrainingPath, '読解トレーニング', 'lilac', 'N1 過去問・逐次処理'])
   if (!hasN2Exams) skills.unshift(['listening', 'choukai', '聴解', 'green', '年度別・問題別'])
   const analysisLinks = skills.map(([skill, route, title, tone, note]) => {
-    const hasLessons = route === 'choukai' || route === 'reading/n2' || analysisLessons[ctx.level][skill].length > 0
+    const hasLessons = route === dokkaiTrainingPath || route === 'choukai' || route === 'reading/n2' || analysisLessons[ctx.level][skill].length > 0
     return `<a class="practice-skill panel" href="#${route}" aria-labelledby="practice-${route}-label" aria-describedby="practice-${route}-note">
       <span class="mini-icon ${tone}">${icon(skill)}</span>
       <span class="practice-skill-copy"><strong lang="ja" id="practice-${route}-label">${title}</strong>
-        <small id="practice-${route}-note" lang="${hasLessons ? 'vi' : 'ja'}">${hasLessons ? note : ui.analysisAwaitingMaterial}</small></span>
+        <small id="practice-${route}-note" lang="${hasLessons && route !== dokkaiTrainingPath ? 'vi' : 'ja'}">${hasLessons ? note : ui.analysisAwaitingMaterial}</small></span>
       <span class="practice-skill-arrow">${icon('chevron')}</span>
     </a>`
   }).join('')
