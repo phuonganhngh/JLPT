@@ -33654,5 +33654,1307 @@
     ],
     "biggestTrap": "Chọn hủy đặt chỗ vì nữ chủ động nhắc đến, hoặc đăng website vì cùng là thông báo.",
     "transferableRule": "Phân biệt yêu cầu ngay, việc sau điều kiện, việc người khác đã làm và việc không cần làm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の学生が今使っている照明器具を選んだ理由はなんですか。",
+      "vi": "Vì sao nam sinh chọn thiết bị chiếu sáng đang sử dụng?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "けいたいに便利だから",
+      "vi": "Vì tiện mang theo"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "光の強さが細かく調節できるから",
+        "vi": "Vì có thể điều chỉnh cường độ sáng chi tiết",
+        "analysis": "Tính năng phổ biến với người quay video, không phải tiêu chí ưu tiên của nam."
+      },
+      {
+        "index": 2,
+        "ja": "けいたいに便利だから",
+        "vi": "Vì tiện mang theo",
+        "analysis": "Đúng: nam thường di chuyển giữa các cửa hàng nên ưu tiên tính cơ động."
+      },
+      {
+        "index": 3,
+        "ja": "値段が安かったから",
+        "vi": "Vì giá rẻ",
+        "analysis": "Nam nói giá cũng khá đáng kể, không phải lý do chọn."
+      },
+      {
+        "index": 4,
+        "ja": "防水機能があるから",
+        "vi": "Vì có tính năng chống nước",
+        "analysis": "Lời khuyên dành cho nữ khi đi cắm trại, không phải lý do nam chọn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "暗いところで撮影するなら照明は必需品だよ。",
+        "highlight": "照明は必需品",
+        "vi": "Nếu quay ở nơi tối thì đèn là vật thiết yếu.",
+        "analysis": "Bối cảnh sử dụng, chưa nêu tiêu chí chọn."
+      },
+      {
+        "ja": "動画やる人にはそういうのがかなり細かく調節できるのが人気だよね。",
+        "highlight": "人気だよね",
+        "vi": "Với người quay video, loại điều chỉnh chi tiết như thế khá được ưa chuộng.",
+        "analysis": "Sở thích chung, không phải lựa chọn cá nhân."
+      },
+      {
+        "ja": "でも僕はそれより持ち運びやすさを基準にして決めたんだ。あちこち店を移動するからね。",
+        "highlight": "持ち運びやすさを基準にして",
+        "vi": "Nhưng tôi quyết định dựa trên độ dễ mang theo hơn thế, vì di chuyển qua nhiều cửa hàng.",
+        "analysis": "Tiêu chí thực tế được nêu trực tiếp."
+      },
+      {
+        "ja": "片手に収まるくらい小型なんだ。まあ、値段はそこそこしたけどね。",
+        "highlight": "値段はそこそこした",
+        "vi": "Nó nhỏ đến mức nằm gọn trong một tay. Giá cũng khá đấy.",
+        "analysis": "Kích thước củng cố đáp án, giá không phải ưu thế."
+      },
+      {
+        "ja": "キャンプで使うなら、防水機能があるのがいいんじゃない？",
+        "highlight": "キャンプで使うなら",
+        "vi": "Nếu dùng khi cắm trại thì loại chống nước sẽ tốt hơn nhỉ?",
+        "analysis": "Lời khuyên cho người nữ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh sử dụng, chưa nêu tiêu chí chọn.",
+        "ja": "暗いところで撮影するなら照明は必需品だよ。",
+        "vi": "Nếu quay ở nơi tối thì đèn là vật thiết yếu.",
+        "key": false
+      },
+      {
+        "label": "一般論",
+        "meaning": "Sở thích chung, không phải lựa chọn cá nhân.",
+        "ja": "動画やる人にはそういうのがかなり細かく調節できるのが人気だよね。",
+        "vi": "Với người quay video, loại điều chỉnh chi tiết như thế khá được ưa chuộng.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Tiêu chí thực tế được nêu trực tiếp.",
+        "ja": "でも僕はそれより持ち運びやすさを基準にして決めたんだ。あちこち店を移動するからね。",
+        "vi": "Nhưng tôi quyết định dựa trên độ dễ mang theo hơn thế, vì di chuyển qua nhiều cửa hàng.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Kích thước củng cố đáp án, giá không phải ưu thế.",
+        "ja": "片手に収まるくらい小型なんだ。まあ、値段はそこそこしたけどね。",
+        "vi": "Nó nhỏ đến mức nằm gọn trong một tay. Giá cũng khá đấy.",
+        "key": false
+      },
+      {
+        "label": "助言",
+        "meaning": "Lời khuyên cho người nữ.",
+        "ja": "キャンプで使うなら、防水機能があるのがいいんじゃない？",
+        "vi": "Nếu dùng khi cắm trại thì loại chống nước sẽ tốt hơn nhỉ?",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "照明器具",
+        "reading": "しょうめいきぐ",
+        "vi": "Thiết bị chiếu sáng"
+      },
+      {
+        "ja": "配信",
+        "reading": "はいしん",
+        "vi": "Phát nội dung"
+      },
+      {
+        "ja": "食べ歩き",
+        "reading": "たべあるき",
+        "vi": "Đi nhiều nơi thưởng thức đồ ăn"
+      },
+      {
+        "ja": "必需品",
+        "reading": "ひつじゅひん",
+        "vi": "Vật thiết yếu"
+      },
+      {
+        "ja": "調節",
+        "reading": "ちょうせつ",
+        "vi": "Điều chỉnh"
+      },
+      {
+        "ja": "携帯",
+        "reading": "けいたい",
+        "vi": "Mang theo"
+      },
+      {
+        "ja": "基準",
+        "reading": "きじゅん",
+        "vi": "Tiêu chí"
+      },
+      {
+        "ja": "収まる",
+        "reading": "おさまる",
+        "vi": "Nằm gọn"
+      },
+      {
+        "ja": "防水",
+        "reading": "ぼうすい",
+        "vi": "Chống nước"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を基準にして",
+        "vi": "Lấy… làm tiêu chí",
+        "connection": "N＋を基準にして",
+        "nuance": "Chỉ căn cứ ra quyết định.",
+        "ja": "持ち運びやすさを基準にして決めた",
+        "translation": "Quyết định dựa vào độ dễ mang theo.",
+        "example": "費用を基準にして選ぶ。",
+        "exampleVi": "Chọn dựa trên chi phí."
+      },
+      {
+        "pattern": "～なら",
+        "vi": "Nếu là / nếu làm…",
+        "connection": "N／V thường＋なら",
+        "nuance": "Đưa lời khuyên theo điều kiện sử dụng.",
+        "ja": "キャンプで使うなら",
+        "translation": "Nếu dùng khi cắm trại.",
+        "example": "屋外で使うなら軽いものがいい。",
+        "exampleVi": "Nếu dùng ngoài trời thì loại nhẹ sẽ tốt."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "配信してる",
+        "standard": "配信している",
+        "vi": "Đang phát nội dung"
+      },
+      {
+        "ja": "使ってる",
+        "standard": "使っている",
+        "vi": "Đang sử dụng"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "照明は必需品",
+        "vi": "Nếu quay ở nơi tối thì đèn là vật thiết yếu.",
+        "role": "Bối cảnh sử dụng, chưa nêu tiêu chí chọn."
+      },
+      {
+        "ja": "人気だよね",
+        "vi": "Với người quay video, loại điều chỉnh chi tiết như thế khá được ưa chuộng.",
+        "role": "Sở thích chung, không phải lựa chọn cá nhân."
+      },
+      {
+        "ja": "持ち運びやすさを基準にして",
+        "vi": "Nhưng tôi quyết định dựa trên độ dễ mang theo hơn thế, vì di chuyển qua nhiều cửa hàng.",
+        "role": "Tiêu chí thực tế được nêu trực tiếp."
+      },
+      {
+        "ja": "値段はそこそこした",
+        "vi": "Nó nhỏ đến mức nằm gọn trong một tay. Giá cũng khá đấy.",
+        "role": "Kích thước củng cố đáp án, giá không phải ưu thế."
+      },
+      {
+        "ja": "キャンプで使うなら",
+        "vi": "Nếu dùng khi cắm trại thì loại chống nước sẽ tốt hơn nhỉ?",
+        "role": "Lời khuyên cho người nữ."
+      }
+    ],
+    "biggestTrap": "Nhầm tính năng được nhiều người ưa chuộng hoặc lời khuyên cho nữ với tiêu chí nam thực sự chọn.",
+    "transferableRule": "Nghe でも僕はそれより và ～を基準にして để xác định tiêu chí cá nhân."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この部署では今年の展示会の準備で何を担当しますか。",
+      "vi": "Bộ phận này phụ trách việc gì trong chuẩn bị triển lãm năm nay?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "製品の使用例を展示用にまとめる",
+      "vi": "Tổng hợp ví dụ sử dụng sản phẩm để trưng bày"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "サンプル商品を会場に運ぶ",
+        "vi": "Vận chuyển sản phẩm mẫu đến hội trường",
+        "analysis": "Nhiệm vụ thường niên nhưng năm nay đã được bỏ khỏi phân công."
+      },
+      {
+        "index": 2,
+        "ja": "製品の使用例を展示用にまとめる",
+        "vi": "Tổng hợp ví dụ sử dụng sản phẩm để trưng bày",
+        "analysis": "Đúng: làm poster giới thiệu trường hợp doanh nghiệp sử dụng sản phẩm."
+      },
+      {
+        "index": 3,
+        "ja": "ウェブサイトに情報をのせる",
+        "vi": "Đăng thông tin lên website",
+        "analysis": "Website chỉ được nhắc như nguồn ví dụ cần tránh trùng."
+      },
+      {
+        "index": 4,
+        "ja": "パンフレットを作成する",
+        "vi": "Làm brochure",
+        "analysis": "Bộ phận truyền thông phụ trách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "今年も新規顧客の獲得のため、展示会に出展することになりました。",
+        "highlight": "新規顧客の獲得",
+        "vi": "Năm nay tiếp tục tham gia triển lãm để thu hút khách hàng mới.",
+        "analysis": "Mục tiêu chung."
+      },
+      {
+        "ja": "運搬の方は担当から外れました。",
+        "highlight": "担当から外れました",
+        "vi": "Việc vận chuyển đã được bỏ khỏi phần phụ trách.",
+        "analysis": "Loại nhiệm vụ năm trước."
+      },
+      {
+        "ja": "ポスターでは当社の製品を使用している企業の事例を紹介するので、早速、事例の候補を検討してください。",
+        "highlight": "事例の候補を検討してください",
+        "vi": "Poster sẽ giới thiệu trường hợp doanh nghiệp sử dụng sản phẩm công ty, hãy xem xét các ví dụ ứng viên ngay.",
+        "analysis": "Nhiệm vụ năm nay."
+      },
+      {
+        "ja": "ウェブサイトで紹介しているのとは別の例がいいと思います。",
+        "highlight": "別の例",
+        "vi": "Tôi nghĩ nên dùng ví dụ khác với ví dụ trên website.",
+        "analysis": "Website không phải nhiệm vụ đăng tải."
+      },
+      {
+        "ja": "展示会で配るパンフレットは広報部が作成してくれることになっています。",
+        "highlight": "広報部が作成",
+        "vi": "Brochure phát tại triển lãm sẽ do bộ phận truyền thông làm.",
+        "analysis": "Phân công cho bộ phận khác."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Mục tiêu chung.",
+        "ja": "今年も新規顧客の獲得のため、展示会に出展することになりました。",
+        "vi": "Năm nay tiếp tục tham gia triển lãm để thu hút khách hàng mới.",
+        "key": false
+      },
+      {
+        "label": "変更",
+        "meaning": "Loại nhiệm vụ năm trước.",
+        "ja": "運搬の方は担当から外れました。",
+        "vi": "Việc vận chuyển đã được bỏ khỏi phần phụ trách.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Nhiệm vụ năm nay.",
+        "ja": "ポスターでは当社の製品を使用している企業の事例を紹介するので、早速、事例の候補を検討してください。",
+        "vi": "Poster sẽ giới thiệu trường hợp doanh nghiệp sử dụng sản phẩm công ty, hãy xem xét các ví dụ ứng viên ngay.",
+        "key": true
+      },
+      {
+        "label": "条件",
+        "meaning": "Website không phải nhiệm vụ đăng tải.",
+        "ja": "ウェブサイトで紹介しているのとは別の例がいいと思います。",
+        "vi": "Tôi nghĩ nên dùng ví dụ khác với ví dụ trên website.",
+        "key": false
+      },
+      {
+        "label": "分担",
+        "meaning": "Phân công cho bộ phận khác.",
+        "ja": "展示会で配るパンフレットは広報部が作成してくれることになっています。",
+        "vi": "Brochure phát tại triển lãm sẽ do bộ phận truyền thông làm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "新規顧客",
+        "reading": "しんきこきゃく",
+        "vi": "Khách hàng mới"
+      },
+      {
+        "ja": "獲得",
+        "reading": "かくとく",
+        "vi": "Thu hút, giành được"
+      },
+      {
+        "ja": "出展",
+        "reading": "しゅってん",
+        "vi": "Tham gia trưng bày"
+      },
+      {
+        "ja": "割り振り",
+        "reading": "わりふり",
+        "vi": "Phân công"
+      },
+      {
+        "ja": "例年",
+        "reading": "れいねん",
+        "vi": "Mọi năm"
+      },
+      {
+        "ja": "運搬",
+        "reading": "うんぱん",
+        "vi": "Vận chuyển"
+      },
+      {
+        "ja": "事例",
+        "reading": "じれい",
+        "vi": "Trường hợp thực tế"
+      },
+      {
+        "ja": "広報部",
+        "reading": "こうほうぶ",
+        "vi": "Bộ phận truyền thông"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～から外れる",
+        "vi": "Không còn thuộc…",
+        "connection": "N＋から外れる",
+        "nuance": "Chỉ nhiệm vụ được loại khỏi phạm vi.",
+        "ja": "担当から外れました",
+        "translation": "Không còn phụ trách.",
+        "example": "今回の対象から外れました。",
+        "exampleVi": "Không còn thuộc đối tượng lần này."
+      },
+      {
+        "pattern": "～ことになっている",
+        "vi": "Đã được sắp xếp rằng…",
+        "connection": "V thường＋ことになっている",
+        "nuance": "Quyết định phân công đã có.",
+        "ja": "広報部が作成してくれることになっています",
+        "translation": "Đã sắp xếp để bộ phận truyền thông làm.",
+        "example": "営業部が説明することになっています。",
+        "exampleVi": "Đã phân công bộ phận kinh doanh giải thích."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "新規顧客の獲得",
+        "vi": "Năm nay tiếp tục tham gia triển lãm để thu hút khách hàng mới.",
+        "role": "Mục tiêu chung."
+      },
+      {
+        "ja": "担当から外れました",
+        "vi": "Việc vận chuyển đã được bỏ khỏi phần phụ trách.",
+        "role": "Loại nhiệm vụ năm trước."
+      },
+      {
+        "ja": "事例の候補を検討してください",
+        "vi": "Poster sẽ giới thiệu trường hợp doanh nghiệp sử dụng sản phẩm công ty, hãy xem xét các ví dụ ứng viên ngay.",
+        "role": "Nhiệm vụ năm nay."
+      },
+      {
+        "ja": "別の例",
+        "vi": "Tôi nghĩ nên dùng ví dụ khác với ví dụ trên website.",
+        "role": "Website không phải nhiệm vụ đăng tải."
+      },
+      {
+        "ja": "広報部が作成",
+        "vi": "Brochure phát tại triển lãm sẽ do bộ phận truyền thông làm.",
+        "role": "Phân công cho bộ phận khác."
+      }
+    ],
+    "biggestTrap": "Chọn nhiệm vụ thường niên hoặc công việc của bộ phận khác vì nghe từ khóa trùng đáp án.",
+    "transferableRule": "Đánh dấu 例年・今年・担当から外れる và chủ thể từng nhiệm vụ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生はインターネットで就職の面接を受ける時に、最も気をつけていることは何だと言っていますか？",
+      "vi": "Nữ sinh nói điều cô chú ý nhất khi phỏng vấn xin việc trực tuyến là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "カメラに目線を合わせて話すこと",
+      "vi": "Nói chuyện với ánh mắt hướng vào camera"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "相手が聞き取りやすいようにはっきり話すこと",
+        "vi": "Nói rõ để đối phương dễ nghe",
+        "analysis": "Lời khuyên phổ biến, không được nữ nhấn mạnh nhất."
+      },
+      {
+        "index": 2,
+        "ja": "画面表示が明るくなるようにすること",
+        "vi": "Điều chỉnh hiển thị sáng hơn",
+        "analysis": "Việc chuẩn bị trước phỏng vấn; nam nói mình chưa làm."
+      },
+      {
+        "index": 3,
+        "ja": "カメラに目線を合わせて話すこと",
+        "vi": "Nói chuyện với ánh mắt hướng vào camera",
+        "analysis": "Đúng: nữ hay nhìn màn hình thay vì camera nên đặc biệt chú ý."
+      },
+      {
+        "index": 4,
+        "ja": "音声が途切れても冷静に対処すること",
+        "vi": "Bình tĩnh xử lý khi âm thanh gián đoạn",
+        "analysis": "Lời khuyên đáp lại lo lắng của nam, không phải ưu tiên nhất của nữ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "相手が聞き取りやすいようにゆっくりはっきり話すようにってよく言われてるよね。",
+        "highlight": "よく言われてる",
+        "vi": "Người ta thường khuyên nói chậm, rõ để đối phương dễ nghe.",
+        "analysis": "Lời khuyên chung."
+      },
+      {
+        "ja": "画面上で顔が明るく見えるように設定を変えといたほうがいいんだよね。",
+        "highlight": "設定を変えといたほうがいい",
+        "vi": "Nên chỉnh cài đặt trước để khuôn mặt trông sáng trên màn hình.",
+        "analysis": "Nam nhắc việc chuẩn bị."
+      },
+      {
+        "ja": "ずっと目線が下がったままだと、面接に集中してないって誤解を与えてしまうかもって聞いたよ。",
+        "highlight": "目線が下がったまま",
+        "vi": "Tôi nghe nói nếu cứ nhìn xuống thì có thể khiến người ta hiểu nhầm mình không tập trung phỏng vấn.",
+        "analysis": "Giải thích vì sao cần nhìn camera."
+      },
+      {
+        "ja": "面接で話してると私、時々それやっちゃうから、特に意識してるんだ。",
+        "highlight": "特に意識してる",
+        "vi": "Khi nói trong phỏng vấn, đôi lúc tôi lại làm thế nên đặc biệt chú ý.",
+        "analysis": "それ chỉ việc nhìn mặt đối phương trên màn hình thay vì camera."
+      },
+      {
+        "ja": "冷静に対処すれば何とかなるよ。",
+        "highlight": "冷静に対処すれば",
+        "vi": "Nếu bình tĩnh xử lý thì sẽ xoay xở được.",
+        "analysis": "Lời khuyên về sự cố kết nối."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "一般論",
+        "meaning": "Lời khuyên chung.",
+        "ja": "相手が聞き取りやすいようにゆっくりはっきり話すようにってよく言われてるよね。",
+        "vi": "Người ta thường khuyên nói chậm, rõ để đối phương dễ nghe.",
+        "key": false
+      },
+      {
+        "label": "準備",
+        "meaning": "Nam nhắc việc chuẩn bị.",
+        "ja": "画面上で顔が明るく見えるように設定を変えといたほうがいいんだよね。",
+        "vi": "Nên chỉnh cài đặt trước để khuôn mặt trông sáng trên màn hình.",
+        "key": false
+      },
+      {
+        "label": "理由",
+        "meaning": "Giải thích vì sao cần nhìn camera.",
+        "ja": "ずっと目線が下がったままだと、面接に集中してないって誤解を与えてしまうかもって聞いたよ。",
+        "vi": "Tôi nghe nói nếu cứ nhìn xuống thì có thể khiến người ta hiểu nhầm mình không tập trung phỏng vấn.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "それ chỉ việc nhìn mặt đối phương trên màn hình thay vì camera.",
+        "ja": "面接で話してると私、時々それやっちゃうから、特に意識してるんだ。",
+        "vi": "Khi nói trong phỏng vấn, đôi lúc tôi lại làm thế nên đặc biệt chú ý.",
+        "key": true
+      },
+      {
+        "label": "助言",
+        "meaning": "Lời khuyên về sự cố kết nối.",
+        "ja": "冷静に対処すれば何とかなるよ。",
+        "vi": "Nếu bình tĩnh xử lý thì sẽ xoay xở được.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "聞き取る",
+        "reading": "ききとる",
+        "vi": "Nghe hiểu"
+      },
+      {
+        "ja": "画面上",
+        "reading": "がめんじょう",
+        "vi": "Trên màn hình"
+      },
+      {
+        "ja": "目線",
+        "reading": "めせん",
+        "vi": "Hướng nhìn"
+      },
+      {
+        "ja": "誤解",
+        "reading": "ごかい",
+        "vi": "Hiểu nhầm"
+      },
+      {
+        "ja": "意識する",
+        "reading": "いしきする",
+        "vi": "Chú ý có ý thức"
+      },
+      {
+        "ja": "途切れる",
+        "reading": "とぎれる",
+        "vi": "Gián đoạn"
+      },
+      {
+        "ja": "冷静",
+        "reading": "れいせい",
+        "vi": "Bình tĩnh"
+      },
+      {
+        "ja": "対処",
+        "reading": "たいしょ",
+        "vi": "Xử lý"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～たまま",
+        "vi": "Giữ nguyên trạng thái…",
+        "connection": "Vた＋まま",
+        "nuance": "Trạng thái kéo dài.",
+        "ja": "目線が下がったまま",
+        "translation": "Ánh mắt cứ hướng xuống.",
+        "example": "画面を開いたままにする。",
+        "exampleVi": "Để nguyên màn hình đang mở."
+      },
+      {
+        "pattern": "～ように",
+        "vi": "Để…",
+        "connection": "V khả năng／V thường＋ように",
+        "nuance": "Chỉ mục tiêu điều chỉnh hành động.",
+        "ja": "聞き取りやすいように",
+        "translation": "Để dễ nghe.",
+        "example": "相手に伝わるように話す。",
+        "exampleVi": "Nói sao cho đối phương hiểu."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "変えといた",
+        "standard": "変えておいた",
+        "vi": "Đã chỉnh trước"
+      },
+      {
+        "ja": "やっちゃう",
+        "standard": "やってしまう",
+        "vi": "Lỡ làm"
+      },
+      {
+        "ja": "意識してる",
+        "standard": "意識している",
+        "vi": "Đang chú ý"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "よく言われてる",
+        "vi": "Người ta thường khuyên nói chậm, rõ để đối phương dễ nghe.",
+        "role": "Lời khuyên chung."
+      },
+      {
+        "ja": "設定を変えといたほうがいい",
+        "vi": "Nên chỉnh cài đặt trước để khuôn mặt trông sáng trên màn hình.",
+        "role": "Nam nhắc việc chuẩn bị."
+      },
+      {
+        "ja": "目線が下がったまま",
+        "vi": "Tôi nghe nói nếu cứ nhìn xuống thì có thể khiến người ta hiểu nhầm mình không tập trung phỏng vấn.",
+        "role": "Giải thích vì sao cần nhìn camera."
+      },
+      {
+        "ja": "特に意識してる",
+        "vi": "Khi nói trong phỏng vấn, đôi lúc tôi lại làm thế nên đặc biệt chú ý.",
+        "role": "それ chỉ việc nhìn mặt đối phương trên màn hình thay vì camera."
+      },
+      {
+        "ja": "冷静に対処すれば",
+        "vi": "Nếu bình tĩnh xử lý thì sẽ xoay xở được.",
+        "role": "Lời khuyên về sự cố kết nối."
+      }
+    ],
+    "biggestTrap": "Mọi phương án đều là lời khuyên hữu ích nhưng câu hỏi yêu cầu 最も và quan điểm nữ sinh.",
+    "transferableRule": "Tìm 特に và truy ngược それ về hành vi nhìn màn hình thay vì camera."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "レポーターは先月発売されたスーツのどのような点が新しいと言っていますか？",
+      "vi": "Phóng viên nói điểm mới của bộ suit ra mắt tháng trước là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "型がくずれないこと",
+      "vi": "Không bị mất dáng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "水をはじく加工がしてあること",
+        "vi": "Được xử lý chống bám nước",
+        "analysis": "Tính năng của sản phẩm đã ra mắt trước đây."
+      },
+      {
+        "index": 2,
+        "ja": "においを消す加工がしてあること",
+        "vi": "Được xử lý khử mùi",
+        "analysis": "Tính năng đã có trước đây."
+      },
+      {
+        "index": 3,
+        "ja": "型がくずれないこと",
+        "vi": "Không bị mất dáng",
+        "analysis": "Đúng: dù gấp nhỏ vẫn giữ dáng."
+      },
+      {
+        "index": 4,
+        "ja": "衣服の中の温度を調節できること",
+        "vi": "Có thể điều chỉnh nhiệt độ bên trong quần áo",
+        "analysis": "Đang nghiên cứu phát triển, chưa phải điểm mới của sản phẩm tháng trước."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "男性用のスーツが小さく畳めて手のひらサイズの袋に入れられるんです。",
+        "highlight": "手のひらサイズ",
+        "vi": "Bộ suit nam có thể gấp nhỏ và cho vào túi cỡ lòng bàn tay.",
+        "analysis": "Giới thiệu khả năng gấp gọn."
+      },
+      {
+        "ja": "ミナミはこれまでにも水をはじく加工が施されたスーツや汗の匂いを消す消臭効果が高いスーツを発売して話題を呼びました。",
+        "highlight": "これまでにも",
+        "vi": "Minami trước đây từng ra mắt suit chống bám nước và suit khử mùi mồ hôi hiệu quả, gây chú ý.",
+        "analysis": "Hai tính năng cũ."
+      },
+      {
+        "ja": "今回はコンパクトに折りたたんでも、型が崩れることがないスーツです。",
+        "highlight": "型が崩れることがない",
+        "vi": "Lần này là bộ suit không mất dáng dù gấp gọn.",
+        "analysis": "Điểm mới trực tiếp."
+      },
+      {
+        "ja": "一年中快適に過ごせるスーツの開発にも取り組んでいるとのことです。",
+        "highlight": "開発にも取り組んでいる",
+        "vi": "Nghe nói hãng cũng đang phát triển suit giúp thoải mái quanh năm.",
+        "analysis": "Công nghệ điều nhiệt đang phát triển."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "紹介",
+        "meaning": "Giới thiệu khả năng gấp gọn.",
+        "ja": "男性用のスーツが小さく畳めて手のひらサイズの袋に入れられるんです。",
+        "vi": "Bộ suit nam có thể gấp nhỏ và cho vào túi cỡ lòng bàn tay.",
+        "key": false
+      },
+      {
+        "label": "過去",
+        "meaning": "Hai tính năng cũ.",
+        "ja": "ミナミはこれまでにも水をはじく加工が施されたスーツや汗の匂いを消す消臭効果が高いスーツを発売して話題を呼びました。",
+        "vi": "Minami trước đây từng ra mắt suit chống bám nước và suit khử mùi mồ hôi hiệu quả, gây chú ý.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Điểm mới trực tiếp.",
+        "ja": "今回はコンパクトに折りたたんでも、型が崩れることがないスーツです。",
+        "vi": "Lần này là bộ suit không mất dáng dù gấp gọn.",
+        "key": true
+      },
+      {
+        "label": "開発",
+        "meaning": "Công nghệ điều nhiệt đang phát triển.",
+        "ja": "一年中快適に過ごせるスーツの開発にも取り組んでいるとのことです。",
+        "vi": "Nghe nói hãng cũng đang phát triển suit giúp thoải mái quanh năm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "畳む",
+        "reading": "たたむ",
+        "vi": "Gấp"
+      },
+      {
+        "ja": "手のひら",
+        "reading": "てのひら",
+        "vi": "Lòng bàn tay"
+      },
+      {
+        "ja": "はじく",
+        "reading": "はじく",
+        "vi": "Đẩy, không thấm"
+      },
+      {
+        "ja": "施す",
+        "reading": "ほどこす",
+        "vi": "Thực hiện xử lý"
+      },
+      {
+        "ja": "消臭",
+        "reading": "しょうしゅう",
+        "vi": "Khử mùi"
+      },
+      {
+        "ja": "型崩れ",
+        "reading": "かたくずれ",
+        "vi": "Mất dáng"
+      },
+      {
+        "ja": "感知",
+        "reading": "かんち",
+        "vi": "Cảm nhận"
+      },
+      {
+        "ja": "取り組む",
+        "reading": "とりくむ",
+        "vi": "Nỗ lực thực hiện"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ても",
+        "vi": "Dù… vẫn…",
+        "connection": "Vて＋も",
+        "nuance": "Nhượng bộ, kết quả không đổi.",
+        "ja": "折りたたんでも、型が崩れることがない",
+        "translation": "Dù gấp vẫn không mất dáng.",
+        "example": "洗っても色が落ちない。",
+        "exampleVi": "Dù giặt vẫn không phai màu."
+      },
+      {
+        "pattern": "～とのことだ",
+        "vi": "Nghe nói rằng…",
+        "connection": "Thể thường＋とのことだ",
+        "nuance": "Truyền đạt thông tin nhận được.",
+        "ja": "取り組んでいるとのことです",
+        "translation": "Nghe nói đang triển khai.",
+        "example": "新製品を開発中とのことです。",
+        "exampleVi": "Nghe nói đang phát triển sản phẩm mới."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "手のひらサイズ",
+        "vi": "Bộ suit nam có thể gấp nhỏ và cho vào túi cỡ lòng bàn tay.",
+        "role": "Giới thiệu khả năng gấp gọn."
+      },
+      {
+        "ja": "これまでにも",
+        "vi": "Minami trước đây từng ra mắt suit chống bám nước và suit khử mùi mồ hôi hiệu quả, gây chú ý.",
+        "role": "Hai tính năng cũ."
+      },
+      {
+        "ja": "型が崩れることがない",
+        "vi": "Lần này là bộ suit không mất dáng dù gấp gọn.",
+        "role": "Điểm mới trực tiếp."
+      },
+      {
+        "ja": "開発にも取り組んでいる",
+        "vi": "Nghe nói hãng cũng đang phát triển suit giúp thoải mái quanh năm.",
+        "role": "Công nghệ điều nhiệt đang phát triển."
+      }
+    ],
+    "biggestTrap": "Chọn công nghệ điều nhiệt vì nghe mới lạ nhất, dù chưa ra mắt.",
+    "transferableRule": "Chia thông tin theo これまでにも・今回は・開発に取り組む để xác định đúng sản phẩm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はどうして出張することになったと言っていますか？",
+      "vi": "Người nam nói vì sao anh phải đi công tác?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "製品の検査スタッフを指導するため",
+      "vi": "Để hướng dẫn nhân viên kiểm tra sản phẩm"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "製品の検査スタッフを採用するため",
+        "vi": "Để tuyển nhân viên kiểm tra sản phẩm",
+        "analysis": "Đã tuyển số lượng lớn vài tháng trước."
+      },
+      {
+        "index": 2,
+        "ja": "製品の検査スタッフを指導するため",
+        "vi": "Để hướng dẫn nhân viên kiểm tra sản phẩm",
+        "analysis": "Đúng: cần đào tạo lại để nâng kỹ năng đồng đều trước khi nhà máy vận hành."
+      },
+      {
+        "index": 3,
+        "ja": "本社の専門家の品質検査を受けるため",
+        "vi": "Để tiếp nhận kiểm tra chất lượng của chuyên gia trụ sở",
+        "analysis": "Đây là mốc cần chuẩn bị trước, không phải nhiệm vụ trực tiếp của nam."
+      },
+      {
+        "index": 4,
+        "ja": "機械のトラブルに対応するため",
+        "vi": "Để xử lý sự cố máy móc",
+        "analysis": "Chỉ là tình huống giả định có thể làm chậm tiến độ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "京都に新しい工場ができて今稼働させる準備をしてるんだけど、その件で来週から出張に行ってこいって。",
+        "highlight": "稼働させる準備",
+        "vi": "Nhà máy mới ở Kyoto đang chuẩn bị vận hành, vì việc đó tôi được bảo đi công tác từ tuần sau.",
+        "analysis": "Bối cảnh chuyến công tác."
+      },
+      {
+        "ja": "数か月前に検査スタッフを大量に採用して、研修もやったんだけど理解に差があって",
+        "highlight": "理解に差があって",
+        "vi": "Vài tháng trước đã tuyển nhiều nhân viên kiểm tra và đào tạo, nhưng mức độ hiểu khác nhau.",
+        "analysis": "Tuyển dụng đã xong, đào tạo chưa hiệu quả."
+      },
+      {
+        "ja": "技術がみんなに均一に定着していないから、品質検査が決められた通りに出来てないことがあるみたいなんだ。",
+        "highlight": "均一に定着していない",
+        "vi": "Kỹ thuật chưa được mọi người nắm vững đồng đều nên có vẻ đôi lúc kiểm tra chất lượng không đúng quy định.",
+        "analysis": "Nguyên nhân cần đào tạo lại."
+      },
+      {
+        "ja": "それまでに研修、もう一回しっかりやって全体的にスタッフのスキルを上げてこなくちゃいけないんだ。",
+        "highlight": "スタッフのスキルを上げてこなくちゃいけない",
+        "vi": "Trước thời điểm đó tôi phải đào tạo lại kỹ lưỡng để nâng kỹ năng chung của nhân viên.",
+        "analysis": "Mục đích công tác."
+      },
+      {
+        "ja": "これで機械のトラブルでも起きたら最悪だよ。",
+        "highlight": "トラブルでも起きたら",
+        "vi": "Nếu lúc này còn xảy ra sự cố máy móc thì tệ nhất.",
+        "analysis": "Giả định, không phải sự cố đã xảy ra."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh chuyến công tác.",
+        "ja": "京都に新しい工場ができて今稼働させる準備をしてるんだけど、その件で来週から出張に行ってこいって。",
+        "vi": "Nhà máy mới ở Kyoto đang chuẩn bị vận hành, vì việc đó tôi được bảo đi công tác từ tuần sau.",
+        "key": false
+      },
+      {
+        "label": "問題",
+        "meaning": "Tuyển dụng đã xong, đào tạo chưa hiệu quả.",
+        "ja": "数か月前に検査スタッフを大量に採用して、研修もやったんだけど理解に差があって",
+        "vi": "Vài tháng trước đã tuyển nhiều nhân viên kiểm tra và đào tạo, nhưng mức độ hiểu khác nhau.",
+        "key": false
+      },
+      {
+        "label": "原因",
+        "meaning": "Nguyên nhân cần đào tạo lại.",
+        "ja": "技術がみんなに均一に定着していないから、品質検査が決められた通りに出来てないことがあるみたいなんだ。",
+        "vi": "Kỹ thuật chưa được mọi người nắm vững đồng đều nên có vẻ đôi lúc kiểm tra chất lượng không đúng quy định.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Mục đích công tác.",
+        "ja": "それまでに研修、もう一回しっかりやって全体的にスタッフのスキルを上げてこなくちゃいけないんだ。",
+        "vi": "Trước thời điểm đó tôi phải đào tạo lại kỹ lưỡng để nâng kỹ năng chung của nhân viên.",
+        "key": true
+      },
+      {
+        "label": "仮定",
+        "meaning": "Giả định, không phải sự cố đã xảy ra.",
+        "ja": "これで機械のトラブルでも起きたら最悪だよ。",
+        "vi": "Nếu lúc này còn xảy ra sự cố máy móc thì tệ nhất.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "稼働",
+        "reading": "かどう",
+        "vi": "Vận hành"
+      },
+      {
+        "ja": "均一",
+        "reading": "きんいつ",
+        "vi": "Đồng đều"
+      },
+      {
+        "ja": "定着",
+        "reading": "ていちゃく",
+        "vi": "Nắm vững, ổn định"
+      },
+      {
+        "ja": "品質検査",
+        "reading": "ひんしつけんさ",
+        "vi": "Kiểm tra chất lượng"
+      },
+      {
+        "ja": "作業効率",
+        "reading": "さぎょうこうりつ",
+        "vi": "Hiệu suất công việc"
+      },
+      {
+        "ja": "本格的",
+        "reading": "ほんかくてき",
+        "vi": "Chính thức, toàn diện"
+      },
+      {
+        "ja": "間に合う",
+        "reading": "まにあう",
+        "vi": "Kịp tiến độ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～通りに",
+        "vi": "Đúng theo…",
+        "connection": "Vた／Nの＋通りに",
+        "nuance": "Thực hiện theo chuẩn.",
+        "ja": "決められた通りに",
+        "translation": "Đúng như đã quy định.",
+        "example": "手順書の通りに検査する。",
+        "exampleVi": "Kiểm tra đúng theo hướng dẫn."
+      },
+      {
+        "pattern": "～までに",
+        "vi": "Trước hạn…",
+        "connection": "N／Vる＋までに",
+        "nuance": "Hạn hoàn thành hành động.",
+        "ja": "それまでに研修",
+        "translation": "Đào tạo trước thời điểm đó.",
+        "example": "稼働日までに研修を終える。",
+        "exampleVi": "Hoàn thành đào tạo trước ngày vận hành."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "出来てない",
+        "standard": "出来ていない",
+        "vi": "Chưa làm được"
+      },
+      {
+        "ja": "落ちてて",
+        "standard": "落ちていて",
+        "vi": "Đang giảm"
+      },
+      {
+        "ja": "こなくちゃいけない",
+        "standard": "こなくてはいけない",
+        "vi": "Phải đi làm rồi về"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "稼働させる準備",
+        "vi": "Nhà máy mới ở Kyoto đang chuẩn bị vận hành, vì việc đó tôi được bảo đi công tác từ tuần sau.",
+        "role": "Bối cảnh chuyến công tác."
+      },
+      {
+        "ja": "理解に差があって",
+        "vi": "Vài tháng trước đã tuyển nhiều nhân viên kiểm tra và đào tạo, nhưng mức độ hiểu khác nhau.",
+        "role": "Tuyển dụng đã xong, đào tạo chưa hiệu quả."
+      },
+      {
+        "ja": "均一に定着していない",
+        "vi": "Kỹ thuật chưa được mọi người nắm vững đồng đều nên có vẻ đôi lúc kiểm tra chất lượng không đúng quy định.",
+        "role": "Nguyên nhân cần đào tạo lại."
+      },
+      {
+        "ja": "スタッフのスキルを上げてこなくちゃいけない",
+        "vi": "Trước thời điểm đó tôi phải đào tạo lại kỹ lưỡng để nâng kỹ năng chung của nhân viên.",
+        "role": "Mục đích công tác."
+      },
+      {
+        "ja": "トラブルでも起きたら",
+        "vi": "Nếu lúc này còn xảy ra sự cố máy móc thì tệ nhất.",
+        "role": "Giả định, không phải sự cố đã xảy ra."
+      }
+    ],
+    "biggestTrap": "Nhầm mốc kiểm tra của trụ sở hoặc sự cố giả định với mục đích công tác.",
+    "transferableRule": "Nối vấn đề kỹ năng không đồng đều với hành động 研修もう一回 và スキルを上げる."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 2,
+    "questionId": "n1-2022-12-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2022-12-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は今、お客さんに畳の部屋が好まれるのはどうしてだと言っていますか？",
+      "vi": "Người nam nói vì sao hiện nay khách ưa chuộng phòng tatami?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "たたみの香りでリラックスできること",
+      "vi": "Có thể thư giãn nhờ hương tatami"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "たたみの香りでリラックスできること",
+        "vi": "Có thể thư giãn nhờ hương tatami",
+        "analysis": "Đúng: thay đổi sở thích gần đây gắn với hương thơm giúp thân tâm thư thái."
+      },
+      {
+        "index": 2,
+        "ja": "たたみが部屋の湿度を調整できること",
+        "vi": "Tatami điều chỉnh độ ẩm phòng",
+        "analysis": "Lợi ích vốn có được nêu sau もともと, không phải lý do xu hướng hiện nay."
+      },
+      {
+        "index": 3,
+        "ja": "たたみが空気中の有害物質を吸収すること",
+        "vi": "Tatami hấp thụ chất có hại trong không khí",
+        "analysis": "Lợi ích bổ sung theo lời người nói."
+      },
+      {
+        "index": 4,
+        "ja": "転んでもけがをしにくいこと",
+        "vi": "Ít bị thương khi ngã",
+        "analysis": "Lợi ích cho gia đình có trẻ nhỏ, không phải nguyên nhân tăng nhu cầu được nêu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "生活や建築の洋風化に伴って、畳の部屋が好まれない時期も長く続いたんですが",
+        "highlight": "洋風化に伴って",
+        "vi": "Cùng với việc Tây hóa đời sống và kiến trúc, từng có thời gian dài phòng tatami không được ưa chuộng.",
+        "analysis": "Bối cảnh quá khứ."
+      },
+      {
+        "ja": "ここ数年、お客様の好みが変化し、畳独特の香りが、体や心を安らかに、ゆったりした気分にしてくれるということで、畳の部屋にしてくれという依頼が増加傾向にあります。",
+        "highlight": "畳独特の香り",
+        "vi": "Vài năm gần đây sở thích khách thay đổi; vì hương tatami đặc trưng giúp thân tâm thư thái, yêu cầu làm phòng tatami có xu hướng tăng.",
+        "analysis": "Nguyên nhân trực tiếp của xu hướng hiện nay."
+      },
+      {
+        "ja": "もともと畳は湿気を吸収したり、放出したり、湿度を調節してくれるので、日本の気候には合っているんです。",
+        "highlight": "もともと",
+        "vi": "Vốn dĩ tatami hấp thụ và giải phóng hơi ẩm, điều chỉnh độ ẩm nên phù hợp khí hậu Nhật.",
+        "analysis": "Lợi ích vốn có."
+      },
+      {
+        "ja": "それに空気中の有害物質も吸収してくれますしね。",
+        "highlight": "それに",
+        "vi": "Ngoài ra còn hấp thụ chất có hại trong không khí.",
+        "analysis": "Lợi ích bổ sung theo lời kiến trúc sư."
+      },
+      {
+        "ja": "畳はクッション性があるので転倒してもケガをしにくく、小さなお子さんがいるご家庭にもご安心いただけます。",
+        "highlight": "転倒してもケガをしにくく",
+        "vi": "Tatami có độ đệm nên ít bị thương khi ngã, gia đình có trẻ nhỏ cũng có thể yên tâm.",
+        "analysis": "Lợi ích bổ sung cho gia đình."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "過去",
+        "meaning": "Bối cảnh quá khứ.",
+        "ja": "生活や建築の洋風化に伴って、畳の部屋が好まれない時期も長く続いたんですが",
+        "vi": "Cùng với việc Tây hóa đời sống và kiến trúc, từng có thời gian dài phòng tatami không được ưa chuộng.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Nguyên nhân trực tiếp của xu hướng hiện nay.",
+        "ja": "ここ数年、お客様の好みが変化し、畳独特の香りが、体や心を安らかに、ゆったりした気分にしてくれるということで、畳の部屋にしてくれという依頼が増加傾向にあります。",
+        "vi": "Vài năm gần đây sở thích khách thay đổi; vì hương tatami đặc trưng giúp thân tâm thư thái, yêu cầu làm phòng tatami có xu hướng tăng.",
+        "key": true
+      },
+      {
+        "label": "従来",
+        "meaning": "Lợi ích vốn có.",
+        "ja": "もともと畳は湿気を吸収したり、放出したり、湿度を調節してくれるので、日本の気候には合っているんです。",
+        "vi": "Vốn dĩ tatami hấp thụ và giải phóng hơi ẩm, điều chỉnh độ ẩm nên phù hợp khí hậu Nhật.",
+        "key": false
+      },
+      {
+        "label": "追加",
+        "meaning": "Lợi ích bổ sung theo lời kiến trúc sư.",
+        "ja": "それに空気中の有害物質も吸収してくれますしね。",
+        "vi": "Ngoài ra còn hấp thụ chất có hại trong không khí.",
+        "key": false
+      },
+      {
+        "label": "追加",
+        "meaning": "Lợi ích bổ sung cho gia đình.",
+        "ja": "畳はクッション性があるので転倒してもケガをしにくく、小さなお子さんがいるご家庭にもご安心いただけます。",
+        "vi": "Tatami có độ đệm nên ít bị thương khi ngã, gia đình có trẻ nhỏ cũng có thể yên tâm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "洋風化",
+        "reading": "ようふうか",
+        "vi": "Tây hóa"
+      },
+      {
+        "ja": "独特",
+        "reading": "どくとく",
+        "vi": "Đặc trưng"
+      },
+      {
+        "ja": "安らか",
+        "reading": "やすらか",
+        "vi": "Thư thái"
+      },
+      {
+        "ja": "依頼",
+        "reading": "いらい",
+        "vi": "Yêu cầu"
+      },
+      {
+        "ja": "増加傾向",
+        "reading": "ぞうかけいこう",
+        "vi": "Xu hướng tăng"
+      },
+      {
+        "ja": "湿気",
+        "reading": "しっけ",
+        "vi": "Hơi ẩm"
+      },
+      {
+        "ja": "放出",
+        "reading": "ほうしゅつ",
+        "vi": "Giải phóng"
+      },
+      {
+        "ja": "転倒",
+        "reading": "てんとう",
+        "vi": "Ngã"
+      },
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に伴って",
+        "vi": "Cùng với…",
+        "connection": "N／Vる＋に伴って",
+        "nuance": "Thay đổi đi kèm một biến chuyển.",
+        "ja": "洋風化に伴って",
+        "translation": "Cùng với sự Tây hóa.",
+        "example": "需要の増加に伴って客室を増やす。",
+        "exampleVi": "Tăng phòng cùng với nhu cầu tăng."
+      },
+      {
+        "pattern": "～傾向にある",
+        "vi": "Có xu hướng…",
+        "connection": "N＋傾向にある",
+        "nuance": "Diễn tả xu thế.",
+        "ja": "増加傾向にあります",
+        "translation": "Có xu hướng tăng.",
+        "example": "予約は増加傾向にある。",
+        "exampleVi": "Đặt phòng có xu hướng tăng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "洋風化に伴って",
+        "vi": "Cùng với việc Tây hóa đời sống và kiến trúc, từng có thời gian dài phòng tatami không được ưa chuộng.",
+        "role": "Bối cảnh quá khứ."
+      },
+      {
+        "ja": "畳独特の香り",
+        "vi": "Vài năm gần đây sở thích khách thay đổi; vì hương tatami đặc trưng giúp thân tâm thư thái, yêu cầu làm phòng tatami có xu hướng tăng.",
+        "role": "Nguyên nhân trực tiếp của xu hướng hiện nay."
+      },
+      {
+        "ja": "もともと",
+        "vi": "Vốn dĩ tatami hấp thụ và giải phóng hơi ẩm, điều chỉnh độ ẩm nên phù hợp khí hậu Nhật.",
+        "role": "Lợi ích vốn có."
+      },
+      {
+        "ja": "それに",
+        "vi": "Ngoài ra còn hấp thụ chất có hại trong không khí.",
+        "role": "Lợi ích bổ sung theo lời kiến trúc sư."
+      },
+      {
+        "ja": "転倒してもケガをしにくく",
+        "vi": "Tatami có độ đệm nên ít bị thương khi ngã, gia đình có trẻ nhỏ cũng có thể yên tâm.",
+        "role": "Lợi ích bổ sung cho gia đình."
+      }
+    ],
+    "biggestTrap": "Chọn lợi ích vật lý được giải thích chi tiết hơn thay vì nguyên nhân thay đổi sở thích gần đây.",
+    "transferableRule": "Bám 今・ここ数年 và quan hệ ということで; もともと báo hiệu lợi ích vốn có."
   }
 ]
