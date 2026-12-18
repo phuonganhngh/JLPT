@@ -31684,5 +31684,973 @@
     ],
     "biggestTrap": "Nhầm 否めない thành phủ nhận nội dung 劣っている.",
     "transferableRule": "Phân tích phủ định kép: không thể phủ nhận X tức là thừa nhận X."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 5,
+    "questionId": "n1-2023-07-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m05-q1-4-printed.webp",
+      "public/choukai/source/n1-2023-07-m05-q1-5-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "このレストランではどうすることにしましたか？",
+      "vi": "Nhà hàng đã quyết định làm gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "サラダバーに出すサラダを一部変える。",
+      "vi": "Thay đổi một phần salad tại salad bar."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "サラダバーに出すサラダを一部変える。",
+        "vi": "Thay đổi một phần salad tại salad bar.",
+        "analysis": "Đúng: giảm rau tươi, cân nhắc salad mới dùng rau đông lạnh hoặc đậu; quản lý chốt nhờ bếp nghĩ thực đơn mới."
+      },
+      {
+        "index": 2,
+        "ja": "サラダバーを廃止する。",
+        "vi": "Bỏ salad bar.",
+        "analysis": "Nam 2 đề xuất vì giá rau bất ổn; nữ phản đối vì khách trưa chủ yếu đến vì salad, nam 1 muốn giữ."
+      },
+      {
+        "index": 3,
+        "ja": "サラダバーを値上げする。",
+        "vi": "Tăng giá salad bar.",
+        "analysis": "Nữ đề xuất để duy trì, nhưng nam 1 do dự về tăng giá trong tình hình hiện tại."
+      },
+      {
+        "index": 4,
+        "ja": "メニュー全体を値上げする。",
+        "vi": "Tăng giá toàn bộ thực đơn.",
+        "analysis": "Nam 2 đề xuất tăng nhẹ; nam 1 nói giá đã cao hơn đối thủ, nữ lo mất khách, nam 1 muốn tránh."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ここ最近野菜の値段が高騰していて、サラダバーを続けていくのは厳しいんだ。",
+        "highlight": "野菜の値段が高騰",
+        "vi": "Gần đây giá rau tăng mạnh, duy trì salad bar rất khó.",
+        "analysis": "Nam 1 · Quản lý: Vấn đề chi phí cần giải quyết."
+      },
+      {
+        "ja": "それを減らして比較的価格が安定している冷凍野菜や豆などを使った新しいサラダを出せば話題性もあると思います。",
+        "highlight": "冷凍野菜や豆などを使った新しいサラダ",
+        "vi": "Nếu giảm phần đó và phục vụ salad mới dùng rau đông lạnh hoặc đậu có giá tương đối ổn định thì cũng tạo được sự chú ý.",
+        "analysis": "Nữ · Nhân viên: Đề xuất thay một phần salad, không bỏ salad bar."
+      },
+      {
+        "ja": "ここは思い切ってサラダバーを止めることを考えてもいいかもしれません。",
+        "highlight": "サラダバーを止める",
+        "vi": "Có lẽ cũng nên cân nhắc mạnh dạn dừng salad bar.",
+        "analysis": "Nam 2 · Nhân viên: Đề xuất 2, chưa được chấp nhận."
+      },
+      {
+        "ja": "でもランチは特にサラダバーを目当てに来店されるお客様がほとんどですから無くすべきではないと思います。",
+        "highlight": "無くすべきではない",
+        "vi": "Nhưng phần lớn khách, nhất là khách trưa, đến vì salad bar nên tôi nghĩ không nên bỏ.",
+        "analysis": "Nữ · Nhân viên: Bác bỏ phương án 2."
+      },
+      {
+        "ja": "サラダバーの値上げは難しいですか？値上げしてでも継続していくべきだと思いますが。",
+        "highlight": "値上げしてでも継続",
+        "vi": "Tăng giá salad bar có khó không? Tôi nghĩ nên duy trì dù phải tăng giá.",
+        "analysis": "Nữ · Nhân viên: Đề xuất 3 nhằm giữ salad bar."
+      },
+      {
+        "ja": "私もできれば続けていきたいとは思うよ。ただこのご時世に値上げをするというのねぇ。",
+        "highlight": "ただこのご時世に値上げ",
+        "vi": "Tôi cũng muốn duy trì nếu được. Nhưng tăng giá trong thời buổi này thì…",
+        "analysis": "Nam 1 · Quản lý: Do dự về tăng giá."
+      },
+      {
+        "ja": "サラダバーだけでなくメニュー全体を少しずつ値上げするというのはどうでしょうか？",
+        "highlight": "メニュー全体を少しずつ値上げ",
+        "vi": "Thay vì chỉ salad bar, tăng nhẹ toàn bộ thực đơn thì sao?",
+        "analysis": "Nam 2 · Nhân viên: Đề xuất 4."
+      },
+      {
+        "ja": "うちはただでさえ競合店より高めの価格帯でやっているから、メニュー全体の値上げは…",
+        "highlight": "競合店より高めの価格帯",
+        "vi": "Quán mình vốn đã có mức giá cao hơn đối thủ, nên tăng giá toàn bộ thì…",
+        "analysis": "Nam 1 · Quản lý: Ràng buộc cạnh tranh."
+      },
+      {
+        "ja": "客離れにつながりますよね。",
+        "highlight": "客離れにつながります",
+        "vi": "Sẽ dẫn đến mất khách nhỉ.",
+        "analysis": "Nữ · Nhân viên: Lý do loại phương án 4."
+      },
+      {
+        "ja": "それは極力避けたいね。うーん、じゃあ調理の人に新しいメニューを考えてもらうことにしよう。大変な時こそ工夫して乗り切るのが大事だね。",
+        "highlight": "新しいメニューを考えてもらうことにしよう",
+        "vi": "Muốn tránh điều đó hết mức. Vậy nhờ bếp nghĩ thực đơn mới nhé. Chính lúc khó khăn càng cần sáng tạo để vượt qua.",
+        "analysis": "Nam 1 · Quản lý: Quyết định cuối quay lại hướng thay đổi salad."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "Nam 1 · Quản lý",
+        "meaning": "Vấn đề chi phí cần giải quyết.",
+        "ja": "ここ最近野菜の値段が高騰していて、サラダバーを続けていくのは厳しいんだ。",
+        "vi": "Gần đây giá rau tăng mạnh, duy trì salad bar rất khó.",
+        "key": false
+      },
+      {
+        "label": "Nữ · Nhân viên",
+        "meaning": "Đề xuất thay một phần salad, không bỏ salad bar.",
+        "ja": "それを減らして比較的価格が安定している冷凍野菜や豆などを使った新しいサラダを出せば話題性もあると思います。",
+        "vi": "Nếu giảm phần đó và phục vụ salad mới dùng rau đông lạnh hoặc đậu có giá tương đối ổn định thì cũng tạo được sự chú ý.",
+        "key": false
+      },
+      {
+        "label": "Nam 2 · Nhân viên",
+        "meaning": "Đề xuất 2, chưa được chấp nhận.",
+        "ja": "ここは思い切ってサラダバーを止めることを考えてもいいかもしれません。",
+        "vi": "Có lẽ cũng nên cân nhắc mạnh dạn dừng salad bar.",
+        "key": false
+      },
+      {
+        "label": "Nữ · Nhân viên",
+        "meaning": "Bác bỏ phương án 2.",
+        "ja": "でもランチは特にサラダバーを目当てに来店されるお客様がほとんどですから無くすべきではないと思います。",
+        "vi": "Nhưng phần lớn khách, nhất là khách trưa, đến vì salad bar nên tôi nghĩ không nên bỏ.",
+        "key": false
+      },
+      {
+        "label": "Nữ · Nhân viên",
+        "meaning": "Đề xuất 3 nhằm giữ salad bar.",
+        "ja": "サラダバーの値上げは難しいですか？値上げしてでも継続していくべきだと思いますが。",
+        "vi": "Tăng giá salad bar có khó không? Tôi nghĩ nên duy trì dù phải tăng giá.",
+        "key": false
+      },
+      {
+        "label": "Nam 1 · Quản lý",
+        "meaning": "Do dự về tăng giá.",
+        "ja": "私もできれば続けていきたいとは思うよ。ただこのご時世に値上げをするというのねぇ。",
+        "vi": "Tôi cũng muốn duy trì nếu được. Nhưng tăng giá trong thời buổi này thì…",
+        "key": false
+      },
+      {
+        "label": "Nam 2 · Nhân viên",
+        "meaning": "Đề xuất 4.",
+        "ja": "サラダバーだけでなくメニュー全体を少しずつ値上げするというのはどうでしょうか？",
+        "vi": "Thay vì chỉ salad bar, tăng nhẹ toàn bộ thực đơn thì sao?",
+        "key": false
+      },
+      {
+        "label": "Nam 1 · Quản lý",
+        "meaning": "Ràng buộc cạnh tranh.",
+        "ja": "うちはただでさえ競合店より高めの価格帯でやっているから、メニュー全体の値上げは…",
+        "vi": "Quán mình vốn đã có mức giá cao hơn đối thủ, nên tăng giá toàn bộ thì…",
+        "key": false
+      },
+      {
+        "label": "Nữ · Nhân viên",
+        "meaning": "Lý do loại phương án 4.",
+        "ja": "客離れにつながりますよね。",
+        "vi": "Sẽ dẫn đến mất khách nhỉ.",
+        "key": false
+      },
+      {
+        "label": "Nam 1 · Quản lý",
+        "meaning": "Quyết định cuối quay lại hướng thay đổi salad.",
+        "ja": "それは極力避けたいね。うーん、じゃあ調理の人に新しいメニューを考えてもらうことにしよう。大変な時こそ工夫して乗り切るのが大事だね。",
+        "vi": "Muốn tránh điều đó hết mức. Vậy nhờ bếp nghĩ thực đơn mới nhé. Chính lúc khó khăn càng cần sáng tạo để vượt qua.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "高騰",
+        "reading": "こうとう",
+        "vi": "Tăng giá mạnh"
+      },
+      {
+        "ja": "話題性",
+        "reading": "わだいせい",
+        "vi": "Khả năng tạo chú ý"
+      },
+      {
+        "ja": "思い切って",
+        "reading": "おもいきって",
+        "vi": "Mạnh dạn"
+      },
+      {
+        "ja": "目当て",
+        "reading": "めあて",
+        "vi": "Mục đích tìm đến"
+      },
+      {
+        "ja": "ご時世",
+        "reading": "ごじせい",
+        "vi": "Thời buổi"
+      },
+      {
+        "ja": "競合店",
+        "reading": "きょうごうてん",
+        "vi": "Cửa hàng cạnh tranh"
+      },
+      {
+        "ja": "客離れ",
+        "reading": "きゃくばなれ",
+        "vi": "Mất khách"
+      },
+      {
+        "ja": "極力",
+        "reading": "きょくりょく",
+        "vi": "Hết mức có thể"
+      },
+      {
+        "ja": "乗り切る",
+        "reading": "のりきる",
+        "vi": "Vượt qua"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～してでも",
+        "vi": "Dù phải… cũng…",
+        "connection": "Vて＋でも",
+        "nuance": "Chấp nhận đánh đổi để đạt mục tiêu.",
+        "ja": "値上げしてでも継続",
+        "translation": "Duy trì dù phải tăng giá.",
+        "example": "費用をかけてでも品質を守る。",
+        "exampleVi": "Dù phải tốn chi phí cũng giữ chất lượng."
+      },
+      {
+        "pattern": "ただでさえ",
+        "vi": "Vốn đã…",
+        "connection": "ただでさえ＋mệnh đề",
+        "nuance": "Nhấn mạnh bất lợi có sẵn.",
+        "ja": "ただでさえ競合店より高め",
+        "translation": "Vốn đã đắt hơn đối thủ.",
+        "example": "ただでさえ忙しいのに仕事が増えた。",
+        "exampleVi": "Vốn đã bận mà việc còn tăng."
+      },
+      {
+        "pattern": "～ことにしよう",
+        "vi": "Quyết định làm… nhé",
+        "connection": "V thường＋ことにしよう",
+        "nuance": "Chốt phương án sau thảo luận.",
+        "ja": "考えてもらうことにしよう",
+        "translation": "Quyết định nhờ họ nghĩ phương án.",
+        "example": "新しい企画を検討することにしよう。",
+        "exampleVi": "Quyết định xem xét kế hoạch mới nhé."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "というのねぇ",
+        "standard": "というのはねえ",
+        "vi": "Nói đến chuyện đó thì…; ngập ngừng"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "野菜の値段が高騰",
+        "vi": "Gần đây giá rau tăng mạnh, duy trì salad bar rất khó.",
+        "role": "Nam 1 · Quản lý: Vấn đề chi phí cần giải quyết."
+      },
+      {
+        "ja": "冷凍野菜や豆などを使った新しいサラダ",
+        "vi": "Nếu giảm phần đó và phục vụ salad mới dùng rau đông lạnh hoặc đậu có giá tương đối ổn định thì cũng tạo được sự chú ý.",
+        "role": "Nữ · Nhân viên: Đề xuất thay một phần salad, không bỏ salad bar."
+      },
+      {
+        "ja": "サラダバーを止める",
+        "vi": "Có lẽ cũng nên cân nhắc mạnh dạn dừng salad bar.",
+        "role": "Nam 2 · Nhân viên: Đề xuất 2, chưa được chấp nhận."
+      },
+      {
+        "ja": "無くすべきではない",
+        "vi": "Nhưng phần lớn khách, nhất là khách trưa, đến vì salad bar nên tôi nghĩ không nên bỏ.",
+        "role": "Nữ · Nhân viên: Bác bỏ phương án 2."
+      },
+      {
+        "ja": "値上げしてでも継続",
+        "vi": "Tăng giá salad bar có khó không? Tôi nghĩ nên duy trì dù phải tăng giá.",
+        "role": "Nữ · Nhân viên: Đề xuất 3 nhằm giữ salad bar."
+      },
+      {
+        "ja": "ただこのご時世に値上げ",
+        "vi": "Tôi cũng muốn duy trì nếu được. Nhưng tăng giá trong thời buổi này thì…",
+        "role": "Nam 1 · Quản lý: Do dự về tăng giá."
+      },
+      {
+        "ja": "メニュー全体を少しずつ値上げ",
+        "vi": "Thay vì chỉ salad bar, tăng nhẹ toàn bộ thực đơn thì sao?",
+        "role": "Nam 2 · Nhân viên: Đề xuất 4."
+      },
+      {
+        "ja": "競合店より高めの価格帯",
+        "vi": "Quán mình vốn đã có mức giá cao hơn đối thủ, nên tăng giá toàn bộ thì…",
+        "role": "Nam 1 · Quản lý: Ràng buộc cạnh tranh."
+      },
+      {
+        "ja": "客離れにつながります",
+        "vi": "Sẽ dẫn đến mất khách nhỉ.",
+        "role": "Nữ · Nhân viên: Lý do loại phương án 4."
+      },
+      {
+        "ja": "新しいメニューを考えてもらうことにしよう",
+        "vi": "Muốn tránh điều đó hết mức. Vậy nhờ bếp nghĩ thực đơn mới nhé. Chính lúc khó khăn càng cần sáng tạo để vượt qua.",
+        "role": "Nam 1 · Quản lý: Quyết định cuối quay lại hướng thay đổi salad."
+      }
+    ],
+    "biggestTrap": "Chọn phương án được nhắc nhiều hoặc đề xuất gần cuối, bỏ qua việc quản lý bác tăng giá và chốt nhờ bếp.",
+    "transferableRule": "Lập bảng đề xuất – phản đối – quyết định; chỉ chọn hành động được người có quyền quyết định chốt bằng じゃあ～ことにしよう."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 5,
+    "questionId": "n1-2023-07-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m05-q2-1-booklet.webp",
+      "public/choukai/source/n1-2023-07-m05-g2-6-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の学生はどの店に行きたいと言っていますか？",
+      "vi": "Nam sinh nói muốn đến cửa hàng nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "島田書店",
+      "vi": "Hiệu sách Shimada"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "島田書店",
+        "vi": "Hiệu sách Shimada",
+        "analysis": "Đúng: chuyên động thực vật, có sách minh họa cổ đúng loại nam đang tìm."
+      },
+      {
+        "index": 2,
+        "ja": "森山書店",
+        "vi": "Hiệu sách Moriyama",
+        "analysis": "Nữ từng đến xem sách thiếu nhi; không phải mục tiêu nam."
+      },
+      {
+        "index": 3,
+        "ja": "ミナミブックス",
+        "vi": "Minami Books",
+        "analysis": "Nam đồng ý ghé cùng nữ, nhưng đây là nguyện vọng của nữ, không phải lựa chọn ban đầu của nam."
+      },
+      {
+        "index": 4,
+        "ja": "北川ブックス",
+        "vi": "Kitagawa Books",
+        "analysis": "Nữ đoán nam tìm sách nghệ thuật; nam làm rõ sách chuyên cây cỏ, dù tranh có giá trị nghệ thuật."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まずは島田書店、動物や植物に関する本を扱う店です。200年も前にヨーロッパで印刷された貴重な図鑑もあるそうですよ。",
+        "highlight": "動物や植物に関する本",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "analysis": "テレビ: Nối sách thực vật cổ với Shimada."
+      },
+      {
+        "ja": "森山書店は児童向けの書籍を扱う専門店です。",
+        "highlight": "児童向けの書籍",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "analysis": "テレビ: Phân biệt chuyến đi trước đây của nữ sinh."
+      },
+      {
+        "ja": "南ブックスは地図の専門店です。古い地図も扱っていて江戸時代の街並みを描いた歴史的に貴重な資料を最近入手したそうです。",
+        "highlight": "江戸時代の街並みを描いた",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "analysis": "テレビ: Nối tài liệu Edo với Minami."
+      },
+      {
+        "ja": "芸術、ファッション、写真などアートに関する書籍を販売していて、とりわけ海外の書籍の品ぞろえは抜群です。",
+        "highlight": "アートに関する書籍",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "analysis": "テレビ: Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet."
+      },
+      {
+        "ja": "鈴木さんが探してる本ってアートの本？",
+        "highlight": "アートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "analysis": "Nữ sinh: Phỏng đoán của nữ, chưa phải lựa chọn của nam."
+      },
+      {
+        "ja": "今探してるのは草花の専門書なんだ。まだ写真がなかった時代に作られたもので、草花の絵がアートとしても評価されてるんだよ。",
+        "highlight": "草花の専門書",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "analysis": "Nam sinh: Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung."
+      },
+      {
+        "ja": "古い図鑑があるって言ってたしその店に行ってみたいと思うね。",
+        "highlight": "古い図鑑がある",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "analysis": "Nam sinh: Chốt nguyện vọng của nam: Shimada."
+      },
+      {
+        "ja": "つい最近児童図書を見に東町まで行ったんだけど、その時は地図の店に江戸時代の資料が入ったなんて知らなかったからさっきの紹介聞いてそっちにも寄ればよかったって思ったんだ。",
+        "highlight": "地図の店に江戸時代の資料が入った",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "analysis": "Nữ sinh: Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ."
+      },
+      {
+        "ja": "そうなんだ？いいよ。",
+        "highlight": "いいよ",
+        "vi": "Vậy à? Được thôi.",
+        "analysis": "Nam sinh: Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "テレビ",
+        "meaning": "Nối sách thực vật cổ với Shimada.",
+        "ja": "まずは島田書店、動物や植物に関する本を扱う店です。200年も前にヨーロッパで印刷された貴重な図鑑もあるそうですよ。",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Phân biệt chuyến đi trước đây của nữ sinh.",
+        "ja": "森山書店は児童向けの書籍を扱う専門店です。",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Nối tài liệu Edo với Minami.",
+        "ja": "南ブックスは地図の専門店です。古い地図も扱っていて江戸時代の街並みを描いた歴史的に貴重な資料を最近入手したそうです。",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet.",
+        "ja": "芸術、ファッション、写真などアートに関する書籍を販売していて、とりわけ海外の書籍の品ぞろえは抜群です。",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "key": false
+      },
+      {
+        "label": "Nữ sinh",
+        "meaning": "Phỏng đoán của nữ, chưa phải lựa chọn của nam.",
+        "ja": "鈴木さんが探してる本ってアートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "key": false
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung.",
+        "ja": "今探してるのは草花の専門書なんだ。まだ写真がなかった時代に作られたもので、草花の絵がアートとしても評価されてるんだよ。",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "key": true
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Chốt nguyện vọng của nam: Shimada.",
+        "ja": "古い図鑑があるって言ってたしその店に行ってみたいと思うね。",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "key": true
+      },
+      {
+        "label": "Nữ sinh",
+        "meaning": "Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ.",
+        "ja": "つい最近児童図書を見に東町まで行ったんだけど、その時は地図の店に江戸時代の資料が入ったなんて知らなかったからさっきの紹介聞いてそっちにも寄ればよかったって思ったんだ。",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "key": false
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến.",
+        "ja": "そうなんだ？いいよ。",
+        "vi": "Vậy à? Được thôi.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "図鑑",
+        "reading": "ずかん",
+        "vi": "Sách minh họa, bách khoa hình ảnh"
+      },
+      {
+        "ja": "貴重",
+        "reading": "きちょう",
+        "vi": "Quý giá"
+      },
+      {
+        "ja": "児童図書",
+        "reading": "じどうとしょ",
+        "vi": "Sách thiếu nhi"
+      },
+      {
+        "ja": "街並み",
+        "reading": "まちなみ",
+        "vi": "Cảnh phố xá"
+      },
+      {
+        "ja": "入手",
+        "reading": "にゅうしゅ",
+        "vi": "Có được"
+      },
+      {
+        "ja": "品ぞろえ",
+        "reading": "しなぞろえ",
+        "vi": "Danh mục hàng hóa"
+      },
+      {
+        "ja": "抜群",
+        "reading": "ばつぐん",
+        "vi": "Nổi trội"
+      },
+      {
+        "ja": "草花",
+        "reading": "くさばな",
+        "vi": "Cây cỏ, hoa"
+      },
+      {
+        "ja": "寄る",
+        "reading": "よる",
+        "vi": "Ghé qua"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～としても",
+        "vi": "Cũng với tư cách là…",
+        "connection": "N＋としても",
+        "nuance": "も bổ sung một phương diện đánh giá; không phải giả định nhượng bộ trong câu này.",
+        "ja": "アートとしても評価されてる",
+        "translation": "Cũng được đánh giá như nghệ thuật.",
+        "example": "資料としても価値がある。",
+        "exampleVi": "Cũng có giá trị như tư liệu."
+      },
+      {
+        "pattern": "～って言ってた",
+        "vi": "Đã nói rằng…",
+        "connection": "Thể thường＋って言っていた",
+        "nuance": "Dẫn lại thông tin vừa nghe để xác định cửa hàng.",
+        "ja": "古い図鑑があるって言ってた",
+        "translation": "Họ nói có sách minh họa cổ.",
+        "example": "専門書があるって言ってた。",
+        "exampleVi": "Họ nói có sách chuyên ngành."
+      },
+      {
+        "pattern": "～ばよかった",
+        "vi": "Giá mà đã…",
+        "connection": "Vば＋よかった",
+        "nuance": "Tiếc vì hành động trong quá khứ chưa thực hiện.",
+        "ja": "そっちにも寄ればよかった",
+        "translation": "Giá mà đã ghé cả chỗ đó.",
+        "example": "早く調べればよかった。",
+        "exampleVi": "Giá mà đã tìm hiểu sớm."
+      },
+      {
+        "pattern": "～なんて知らなかった",
+        "vi": "Không hề biết rằng…",
+        "connection": "Thể thường＋なんて知らなかった",
+        "nuance": "Bất ngờ khi biết thông tin mới, giải thích lý do bỏ lỡ.",
+        "ja": "資料が入ったなんて知らなかった",
+        "translation": "Không biết tài liệu đã được nhập về.",
+        "example": "新しい店ができたなんて知らなかった。",
+        "exampleVi": "Không biết có cửa hàng mới mở."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "探してる",
+        "standard": "探している",
+        "vi": "Đang tìm"
+      },
+      {
+        "ja": "評価されてる",
+        "standard": "評価されている",
+        "vi": "Được đánh giá"
+      },
+      {
+        "ja": "言ってた",
+        "standard": "言っていた",
+        "vi": "Đã nói"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "動物や植物に関する本",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "role": "テレビ: Nối sách thực vật cổ với Shimada."
+      },
+      {
+        "ja": "児童向けの書籍",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "role": "テレビ: Phân biệt chuyến đi trước đây của nữ sinh."
+      },
+      {
+        "ja": "江戸時代の街並みを描いた",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "role": "テレビ: Nối tài liệu Edo với Minami."
+      },
+      {
+        "ja": "アートに関する書籍",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "role": "テレビ: Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet."
+      },
+      {
+        "ja": "アートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "role": "Nữ sinh: Phỏng đoán của nữ, chưa phải lựa chọn của nam."
+      },
+      {
+        "ja": "草花の専門書",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "role": "Nam sinh: Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung."
+      },
+      {
+        "ja": "古い図鑑がある",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "role": "Nam sinh: Chốt nguyện vọng của nam: Shimada."
+      },
+      {
+        "ja": "地図の店に江戸時代の資料が入った",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "role": "Nữ sinh: Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ."
+      },
+      {
+        "ja": "いいよ",
+        "vi": "Vậy à? Được thôi.",
+        "role": "Nam sinh: Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến."
+      }
+    ],
+    "biggestTrap": "Nghe アート hoặc lời đồng ý cuối cùng rồi chọn Kitagawa hay Minami thay vì cửa hàng có sách thực vật cổ.",
+    "transferableRule": "Tách nguyện vọng từng người; nối 草花の専門書 và 古い図鑑 với cửa hàng chuyên động thực vật. Lời đồng ý đi cùng không đổi mục tiêu cá nhân."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 5,
+    "questionId": "n1-2023-07-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m05-q2-2-booklet.webp",
+      "public/choukai/source/n1-2023-07-m05-g2-6-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生はどの店に行きたいと言っていますか？",
+      "vi": "Nữ sinh nói muốn đến cửa hàng nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "ミナミブックス",
+      "vi": "Minami Books"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "島田書店",
+        "vi": "Hiệu sách Shimada",
+        "analysis": "Là cửa hàng nam muốn đến vì sách thực vật cổ."
+      },
+      {
+        "index": 2,
+        "ja": "森山書店",
+        "vi": "Hiệu sách Moriyama",
+        "analysis": "Nữ từng đến xem sách thiếu nhi, không phải nguyện vọng mới."
+      },
+      {
+        "index": 3,
+        "ja": "ミナミブックス",
+        "vi": "Minami Books",
+        "analysis": "Đúng: nữ vừa biết tiệm bản đồ có tư liệu phố xá thời Edo, tiếc đã không ghé và muốn đến."
+      },
+      {
+        "index": 4,
+        "ja": "北川ブックス",
+        "vi": "Kitagawa Books",
+        "analysis": "Chỉ xuất hiện trong giới thiệu và suy đoán về sách nam tìm; không phải mục tiêu nữ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まずは島田書店、動物や植物に関する本を扱う店です。200年も前にヨーロッパで印刷された貴重な図鑑もあるそうですよ。",
+        "highlight": "動物や植物に関する本",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "analysis": "テレビ: Nối sách thực vật cổ với Shimada."
+      },
+      {
+        "ja": "森山書店は児童向けの書籍を扱う専門店です。",
+        "highlight": "児童向けの書籍",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "analysis": "テレビ: Phân biệt chuyến đi trước đây của nữ sinh."
+      },
+      {
+        "ja": "南ブックスは地図の専門店です。古い地図も扱っていて江戸時代の街並みを描いた歴史的に貴重な資料を最近入手したそうです。",
+        "highlight": "江戸時代の街並みを描いた",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "analysis": "テレビ: Nối tài liệu Edo với Minami."
+      },
+      {
+        "ja": "芸術、ファッション、写真などアートに関する書籍を販売していて、とりわけ海外の書籍の品ぞろえは抜群です。",
+        "highlight": "アートに関する書籍",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "analysis": "テレビ: Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet."
+      },
+      {
+        "ja": "鈴木さんが探してる本ってアートの本？",
+        "highlight": "アートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "analysis": "Nữ sinh: Phỏng đoán của nữ, chưa phải lựa chọn của nam."
+      },
+      {
+        "ja": "今探してるのは草花の専門書なんだ。まだ写真がなかった時代に作られたもので、草花の絵がアートとしても評価されてるんだよ。",
+        "highlight": "草花の専門書",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "analysis": "Nam sinh: Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung."
+      },
+      {
+        "ja": "古い図鑑があるって言ってたしその店に行ってみたいと思うね。",
+        "highlight": "古い図鑑がある",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "analysis": "Nam sinh: Chốt nguyện vọng của nam: Shimada."
+      },
+      {
+        "ja": "つい最近児童図書を見に東町まで行ったんだけど、その時は地図の店に江戸時代の資料が入ったなんて知らなかったからさっきの紹介聞いてそっちにも寄ればよかったって思ったんだ。",
+        "highlight": "地図の店に江戸時代の資料が入った",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "analysis": "Nữ sinh: Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ."
+      },
+      {
+        "ja": "そうなんだ？いいよ。",
+        "highlight": "いいよ",
+        "vi": "Vậy à? Được thôi.",
+        "analysis": "Nam sinh: Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "テレビ",
+        "meaning": "Nối sách thực vật cổ với Shimada.",
+        "ja": "まずは島田書店、動物や植物に関する本を扱う店です。200年も前にヨーロッパで印刷された貴重な図鑑もあるそうですよ。",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Phân biệt chuyến đi trước đây của nữ sinh.",
+        "ja": "森山書店は児童向けの書籍を扱う専門店です。",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Nối tài liệu Edo với Minami.",
+        "ja": "南ブックスは地図の専門店です。古い地図も扱っていて江戸時代の街並みを描いた歴史的に貴重な資料を最近入手したそうです。",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "key": false
+      },
+      {
+        "label": "テレビ",
+        "meaning": "Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet.",
+        "ja": "芸術、ファッション、写真などアートに関する書籍を販売していて、とりわけ海外の書籍の品ぞろえは抜群です。",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "key": false
+      },
+      {
+        "label": "Nữ sinh",
+        "meaning": "Phỏng đoán của nữ, chưa phải lựa chọn của nam.",
+        "ja": "鈴木さんが探してる本ってアートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "key": false
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung.",
+        "ja": "今探してるのは草花の専門書なんだ。まだ写真がなかった時代に作られたもので、草花の絵がアートとしても評価されてるんだよ。",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "key": false
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Chốt nguyện vọng của nam: Shimada.",
+        "ja": "古い図鑑があるって言ってたしその店に行ってみたいと思うね。",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "key": false
+      },
+      {
+        "label": "Nữ sinh",
+        "meaning": "Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ.",
+        "ja": "つい最近児童図書を見に東町まで行ったんだけど、その時は地図の店に江戸時代の資料が入ったなんて知らなかったからさっきの紹介聞いてそっちにも寄ればよかったって思ったんだ。",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "key": true
+      },
+      {
+        "label": "Nam sinh",
+        "meaning": "Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến.",
+        "ja": "そうなんだ？いいよ。",
+        "vi": "Vậy à? Được thôi.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "図鑑",
+        "reading": "ずかん",
+        "vi": "Sách minh họa, bách khoa hình ảnh"
+      },
+      {
+        "ja": "貴重",
+        "reading": "きちょう",
+        "vi": "Quý giá"
+      },
+      {
+        "ja": "児童図書",
+        "reading": "じどうとしょ",
+        "vi": "Sách thiếu nhi"
+      },
+      {
+        "ja": "街並み",
+        "reading": "まちなみ",
+        "vi": "Cảnh phố xá"
+      },
+      {
+        "ja": "入手",
+        "reading": "にゅうしゅ",
+        "vi": "Có được"
+      },
+      {
+        "ja": "品ぞろえ",
+        "reading": "しなぞろえ",
+        "vi": "Danh mục hàng hóa"
+      },
+      {
+        "ja": "抜群",
+        "reading": "ばつぐん",
+        "vi": "Nổi trội"
+      },
+      {
+        "ja": "草花",
+        "reading": "くさばな",
+        "vi": "Cây cỏ, hoa"
+      },
+      {
+        "ja": "寄る",
+        "reading": "よる",
+        "vi": "Ghé qua"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～としても",
+        "vi": "Cũng với tư cách là…",
+        "connection": "N＋としても",
+        "nuance": "も bổ sung một phương diện đánh giá; không phải giả định nhượng bộ trong câu này.",
+        "ja": "アートとしても評価されてる",
+        "translation": "Cũng được đánh giá như nghệ thuật.",
+        "example": "資料としても価値がある。",
+        "exampleVi": "Cũng có giá trị như tư liệu."
+      },
+      {
+        "pattern": "～って言ってた",
+        "vi": "Đã nói rằng…",
+        "connection": "Thể thường＋って言っていた",
+        "nuance": "Dẫn lại thông tin vừa nghe để xác định cửa hàng.",
+        "ja": "古い図鑑があるって言ってた",
+        "translation": "Họ nói có sách minh họa cổ.",
+        "example": "専門書があるって言ってた。",
+        "exampleVi": "Họ nói có sách chuyên ngành."
+      },
+      {
+        "pattern": "～ばよかった",
+        "vi": "Giá mà đã…",
+        "connection": "Vば＋よかった",
+        "nuance": "Tiếc vì hành động trong quá khứ chưa thực hiện.",
+        "ja": "そっちにも寄ればよかった",
+        "translation": "Giá mà đã ghé cả chỗ đó.",
+        "example": "早く調べればよかった。",
+        "exampleVi": "Giá mà đã tìm hiểu sớm."
+      },
+      {
+        "pattern": "～なんて知らなかった",
+        "vi": "Không hề biết rằng…",
+        "connection": "Thể thường＋なんて知らなかった",
+        "nuance": "Bất ngờ khi biết thông tin mới, giải thích lý do bỏ lỡ.",
+        "ja": "資料が入ったなんて知らなかった",
+        "translation": "Không biết tài liệu đã được nhập về.",
+        "example": "新しい店ができたなんて知らなかった。",
+        "exampleVi": "Không biết có cửa hàng mới mở."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "探してる",
+        "standard": "探している",
+        "vi": "Đang tìm"
+      },
+      {
+        "ja": "行ったんだけど",
+        "standard": "行ったのだけれど",
+        "vi": "Đã đi nhưng…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "動物や植物に関する本",
+        "vi": "Đầu tiên là Shimada, chuyên sách động thực vật, nghe nói có cả sách minh họa quý in tại châu Âu từ 200 năm trước.",
+        "role": "テレビ: Nối sách thực vật cổ với Shimada."
+      },
+      {
+        "ja": "児童向けの書籍",
+        "vi": "Moriyama chuyên sách dành cho trẻ em.",
+        "role": "テレビ: Phân biệt chuyến đi trước đây của nữ sinh."
+      },
+      {
+        "ja": "江戸時代の街並みを描いた",
+        "vi": "Minami chuyên bản đồ, gần đây có được tài liệu lịch sử quý mô tả phố xá thời Edo.",
+        "role": "テレビ: Nối tài liệu Edo với Minami."
+      },
+      {
+        "ja": "アートに関する書籍",
+        "vi": "Bán sách nghệ thuật, thời trang, nhiếp ảnh; đặc biệt có danh mục sách nước ngoài rất phong phú.",
+        "role": "テレビ: Hiệu sách thứ tư theo thứ tự giới thiệu; tên trên guide không nhất quán với booklet."
+      },
+      {
+        "ja": "アートの本？",
+        "vi": "Sách Suzuki đang tìm là sách nghệ thuật à?",
+        "role": "Nữ sinh: Phỏng đoán của nữ, chưa phải lựa chọn của nam."
+      },
+      {
+        "ja": "草花の専門書",
+        "vi": "Tôi đang tìm sách chuyên về cây cỏ, được làm thời chưa có ảnh; hình vẽ cây cỏ cũng được đánh giá như nghệ thuật.",
+        "role": "Nam sinh: Làm rõ đối tượng tìm kiếm là sách thực vật, không phải sách nghệ thuật nói chung."
+      },
+      {
+        "ja": "古い図鑑がある",
+        "vi": "Họ nói có sách minh họa cổ, nên tôi muốn thử đến cửa hàng đó.",
+        "role": "Nam sinh: Chốt nguyện vọng của nam: Shimada."
+      },
+      {
+        "ja": "地図の店に江戸時代の資料が入った",
+        "vi": "Mới đây tôi đến khu sách xem sách thiếu nhi, lúc đó không biết tiệm bản đồ có tài liệu Edo; nghe giới thiệu vừa rồi mới nghĩ giá mà đã ghé cả chỗ đó.",
+        "role": "Nữ sinh: Chuyến đi cũ là sách thiếu nhi; nguyện vọng mới là tiệm bản đồ."
+      },
+      {
+        "ja": "いいよ",
+        "vi": "Vậy à? Được thôi.",
+        "role": "Nam sinh: Đồng ý đi cùng nữ; không thay đổi cửa hàng nam muốn đến."
+      }
+    ],
+    "biggestTrap": "Chọn Moriyama vì nghe 児童図書, bỏ qua mốc quá khứ và thông tin mới về tiệm bản đồ.",
+    "transferableRule": "Theo dõi つい最近・その時・さっき để phân biệt chuyến đi trước và nguyện vọng hiện tại; nối 江戸時代の資料 với Minami."
   }
 ]
