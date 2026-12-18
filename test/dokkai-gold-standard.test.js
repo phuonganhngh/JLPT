@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { answerResult, moveReading, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
@@ -28,15 +29,54 @@ test('Q45 approved chunks reconstruct the six original sentences and the origina
   assert.equal(sentences.map(s => s.text).join(''), originalBody)
 })
 
-test('optional syntax presentation validates alongside seven legacy analyses', () => {
-  const items = ['2026-07','2025-12'].flatMap(period => validateExam(exam(period), period).items)
+function snapshot(value) {
+  return createHash('sha256').update(JSON.stringify(value)).digest('hex')
+}
+
+test('Gold Standard presentations cover Batch 01 and legacy data still validates', () => {
+  const july = validateExam(exam('2026-07'))
+  const december = validateExam(exam('2025-12'))
+  const items = [...july.items, ...december.items]
   assert.equal(items.length, 8)
   assert.equal(items.filter(item => item.analysis.status === 'complete').length, 8)
-  assert.equal(items.slice(1).filter(item => item.analysis.syntax.some(entry => entry.presentation)).length, 0)
   const sentences = items.flatMap(item => item.analysis.sentences)
   assert.equal(sentences.length, 37)
-  assert.equal(sentences.flatMap(s => s.chunks).length, 84)
-  const q45 = exam('2026-07').items[0]
+  for (const sentence of sentences) {
+    assert(sentence.chunks.length > 0)
+    assert.equal(sentence.chunks.map(chunk => chunk.text).join(''), sentence.text)
+  }
+
+  assert.equal(july.items.length, 4)
+  assert.equal(snapshot(december), 'a4c60a6d228519f6321c8c98c25f8b8587de787b641b6774e9ff6598178f1222')
+  let covered = 0
+  for (const { analysis } of july.items) {
+    assert.equal(analysis.syntax.length, analysis.sentences.length)
+    for (const [index, { sentence, presentation }] of analysis.syntax.entries()) {
+      assert.equal(sentence, index + 1)
+      assert(presentation)
+      const { skeleton, components, structureMap } = presentation
+      assert.match(skeleton, /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u)
+      assert(components.length > 0)
+      assert(structureMap.nodes.length > 0 && structureMap.edges.length > 0)
+      const nodeIds = new Set(structureMap.nodes.map(node => node.id))
+      assert.equal(nodeIds.size, structureMap.nodes.length)
+      for (const edge of structureMap.edges) {
+        assert(nodeIds.has(edge.from) && nodeIds.has(edge.to))
+      }
+      covered++
+    }
+  }
+  assert.equal(covered, 21)
+
+  const legacy = structuredClone(july)
+  for (const { analysis } of legacy.items.slice(1)) {
+    for (const entry of analysis.syntax) delete entry.presentation
+  }
+  assert.equal(validateExam(legacy), legacy)
+
+  const [q45] = july.items
+  // Approved Q45 object at the released navigation checkpoint.
+  assert.equal(snapshot(q45), 'ac8f8270259d1400048dda92be83e6f57fe7338042719a98a7fb7e1f395482c0')
   const presentations = q45.analysis.syntax.map(s => s.presentation)
   assert.deepEqual(presentations.map(p => p.skeleton), [
     '我々は ～ことを 良しとしません。', '～していては、～に対応できません。', '頼りになるのが、Aであり、Bです。',
