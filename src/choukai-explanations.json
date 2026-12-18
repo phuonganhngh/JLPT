@@ -37219,5 +37219,1104 @@
     ],
     "biggestTrap": "Nhầm tiến độ không thuận lợi với không tìm được bất kỳ tài liệu nào.",
     "transferableRule": "Phân biệt mức độ phủ định; 割には nối công sức với kết quả không tương xứng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 5,
+    "questionId": "n1-2022-12-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m05-q1-1-printed.webp",
+      "public/choukai/source/n1-2022-12-m05-q1-2-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ボランティアを増やすために何をすることにしましたか？",
+      "vi": "Họ quyết định làm gì để tăng số tình nguyện viên?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "市内の大学に募集のポスターを貼る。",
+      "vi": "Dán poster tuyển tại các trường đại học trong thành phố."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "市の広報誌で募集する回数を増やす。",
+        "vi": "Tăng số lần đăng tuyển trên bản tin thành phố.",
+        "analysis": "Đã đăng định kỳ; không quyết định tăng tần suất."
+      },
+      {
+        "index": 2,
+        "ja": "教え方のマニュアルを作る。",
+        "vi": "Làm cẩm nang hướng dẫn dạy.",
+        "analysis": "Nam B đề xuất nhưng nữ phản đối vì học viên đa dạng; nam A đồng ý."
+      },
+      {
+        "index": 3,
+        "ja": "ボランティアの種類を分けて募集する。",
+        "vi": "Chia loại tình nguyện viên để tuyển.",
+        "analysis": "Nam B đề xuất nhưng nam A chốt 分けずに募集."
+      },
+      {
+        "index": 4,
+        "ja": "市内の大学に募集のポスターを貼る。",
+        "vi": "Dán poster tuyển tại các trường đại học trong thành phố.",
+        "analysis": "Đúng: nữ đề xuất, nam A chấp nhận vì dễ thu hút chú ý hơn bản tin."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "教室で日本語を教えるボランティアがなかなか増えませんね。市の広報誌に定期的にボランティア募集の案内を載せてるんですが。",
+        "highlight": "定期的に",
+        "vi": "Tình nguyện viên dạy tiếng Nhật mãi không tăng, dù đã đăng thông báo tuyển định kỳ trên bản tin thành phố.",
+        "analysis": "男性A: Kênh hiện tại, không phải quyết định tăng tần suất."
+      },
+      {
+        "ja": "少し前に一人見学に来ましたけど、入ってもらえなかったんですよね。",
+        "highlight": "入ってもらえなかった",
+        "vi": "Mới đây có một người đến tham quan nhưng không tham gia.",
+        "analysis": "女性: Vấn đề chuyển đổi người quan tâm thành tình nguyện viên."
+      },
+      {
+        "ja": "自分には難しそうって尻込みしちゃったみたいです。",
+        "highlight": "尻込みしちゃった",
+        "vi": "Có vẻ người đó chùn bước vì nghĩ quá khó với mình.",
+        "analysis": "男性A: Nguyên nhân: một tình nguyện viên phải hỗ trợ nhiều học viên khác trình độ."
+      },
+      {
+        "ja": "じゃあ、教え方のマニュアルでも作りましょうか？",
+        "highlight": "マニュアルでも作りましょうか",
+        "vi": "Vậy hay làm cẩm nang hướng dẫn dạy?",
+        "analysis": "男性B: Đề xuất phương án 2."
+      },
+      {
+        "ja": "マニュアルを作って対応できる問題じゃないですよね。学習者のレベルも目的もいろいろだから。",
+        "highlight": "対応できる問題じゃない",
+        "vi": "Đây không phải vấn đề có thể giải quyết bằng cẩm nang vì trình độ và mục tiêu học viên rất đa dạng.",
+        "analysis": "女性: Bác bỏ phương án 2; nam A đồng ý."
+      },
+      {
+        "ja": "じゃあ、ボランティアの種類を分けて募集するのはどうですか？",
+        "highlight": "種類を分けて募集",
+        "vi": "Vậy tuyển riêng theo từng loại tình nguyện viên thì sao?",
+        "analysis": "男性B: Đề xuất phương án 3: dạy tiếng Nhật và dạy hội thoại."
+      },
+      {
+        "ja": "どちらかというと、教えられる人に来てもらえるといいんですけどねぇ。",
+        "highlight": "教えられる人に来てもらえるといい",
+        "vi": "Tôi thiên về mong những người có thể dạy đến tham gia hơn.",
+        "analysis": "男性A: Ưu tiên người có năng lực giảng dạy."
+      },
+      {
+        "ja": "市内の大学に募集のポスターを貼らせてもらいましょうか？",
+        "highlight": "市内の大学に募集のポスター",
+        "vi": "Hay xin phép dán poster tuyển tại các trường đại học trong thành phố?",
+        "analysis": "女性: Đề xuất phương án 4 sau khi nhắc sinh viên từng dạy tốt."
+      },
+      {
+        "ja": "大学生だと、また就職とかで辞めちゃうんじゃないですか？",
+        "highlight": "就職とかで辞めちゃう",
+        "vi": "Nếu là sinh viên thì chẳng phải họ lại nghỉ khi đi làm sao?",
+        "analysis": "男性B: Lo ngại về duy trì nhân lực, chưa phải quyết định bác bỏ."
+      },
+      {
+        "ja": "まぁ、まずは応募してもらわないとね。市の広報誌よりも目に留まりそうだし。やってみましょうか。今回はボランティアの種類は分けずに募集してみましょう。",
+        "highlight": "やってみましょうか",
+        "vi": "Trước hết phải có người ứng tuyển đã. Có vẻ dễ được chú ý hơn bản tin thành phố. Thử làm nhé. Lần này tuyển mà không chia loại tình nguyện viên.",
+        "analysis": "男性A: Chấp nhận poster, đồng thời loại phương án chia loại."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "男性A",
+        "meaning": "Kênh hiện tại, không phải quyết định tăng tần suất.",
+        "ja": "教室で日本語を教えるボランティアがなかなか増えませんね。市の広報誌に定期的にボランティア募集の案内を載せてるんですが。",
+        "vi": "Tình nguyện viên dạy tiếng Nhật mãi không tăng, dù đã đăng thông báo tuyển định kỳ trên bản tin thành phố.",
+        "key": false
+      },
+      {
+        "label": "女性",
+        "meaning": "Vấn đề chuyển đổi người quan tâm thành tình nguyện viên.",
+        "ja": "少し前に一人見学に来ましたけど、入ってもらえなかったんですよね。",
+        "vi": "Mới đây có một người đến tham quan nhưng không tham gia.",
+        "key": false
+      },
+      {
+        "label": "男性A",
+        "meaning": "Nguyên nhân: một tình nguyện viên phải hỗ trợ nhiều học viên khác trình độ.",
+        "ja": "自分には難しそうって尻込みしちゃったみたいです。",
+        "vi": "Có vẻ người đó chùn bước vì nghĩ quá khó với mình.",
+        "key": false
+      },
+      {
+        "label": "男性B",
+        "meaning": "Đề xuất phương án 2.",
+        "ja": "じゃあ、教え方のマニュアルでも作りましょうか？",
+        "vi": "Vậy hay làm cẩm nang hướng dẫn dạy?",
+        "key": false
+      },
+      {
+        "label": "女性",
+        "meaning": "Bác bỏ phương án 2; nam A đồng ý.",
+        "ja": "マニュアルを作って対応できる問題じゃないですよね。学習者のレベルも目的もいろいろだから。",
+        "vi": "Đây không phải vấn đề có thể giải quyết bằng cẩm nang vì trình độ và mục tiêu học viên rất đa dạng.",
+        "key": false
+      },
+      {
+        "label": "男性B",
+        "meaning": "Đề xuất phương án 3: dạy tiếng Nhật và dạy hội thoại.",
+        "ja": "じゃあ、ボランティアの種類を分けて募集するのはどうですか？",
+        "vi": "Vậy tuyển riêng theo từng loại tình nguyện viên thì sao?",
+        "key": false
+      },
+      {
+        "label": "男性A",
+        "meaning": "Ưu tiên người có năng lực giảng dạy.",
+        "ja": "どちらかというと、教えられる人に来てもらえるといいんですけどねぇ。",
+        "vi": "Tôi thiên về mong những người có thể dạy đến tham gia hơn.",
+        "key": false
+      },
+      {
+        "label": "女性",
+        "meaning": "Đề xuất phương án 4 sau khi nhắc sinh viên từng dạy tốt.",
+        "ja": "市内の大学に募集のポスターを貼らせてもらいましょうか？",
+        "vi": "Hay xin phép dán poster tuyển tại các trường đại học trong thành phố?",
+        "key": true
+      },
+      {
+        "label": "男性B",
+        "meaning": "Lo ngại về duy trì nhân lực, chưa phải quyết định bác bỏ.",
+        "ja": "大学生だと、また就職とかで辞めちゃうんじゃないですか？",
+        "vi": "Nếu là sinh viên thì chẳng phải họ lại nghỉ khi đi làm sao?",
+        "key": false
+      },
+      {
+        "label": "男性A",
+        "meaning": "Chấp nhận poster, đồng thời loại phương án chia loại.",
+        "ja": "まぁ、まずは応募してもらわないとね。市の広報誌よりも目に留まりそうだし。やってみましょうか。今回はボランティアの種類は分けずに募集してみましょう。",
+        "vi": "Trước hết phải có người ứng tuyển đã. Có vẻ dễ được chú ý hơn bản tin thành phố. Thử làm nhé. Lần này tuyển mà không chia loại tình nguyện viên.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "広報誌",
+        "reading": "こうほうし",
+        "vi": "Bản tin chính quyền"
+      },
+      {
+        "ja": "見学",
+        "reading": "けんがく",
+        "vi": "Tham quan tìm hiểu"
+      },
+      {
+        "ja": "尻込みする",
+        "reading": "しりごみする",
+        "vi": "Chùn bước"
+      },
+      {
+        "ja": "募集",
+        "reading": "ぼしゅう",
+        "vi": "Tuyển"
+      },
+      {
+        "ja": "就職を機に",
+        "reading": "しゅうしょくをきに",
+        "vi": "Nhân dịp đi làm"
+      },
+      {
+        "ja": "抜ける",
+        "reading": "ぬける",
+        "vi": "Rời nhóm"
+      },
+      {
+        "ja": "応募",
+        "reading": "おうぼ",
+        "vi": "Ứng tuyển"
+      },
+      {
+        "ja": "目に留まる",
+        "reading": "めにとまる",
+        "vi": "Được chú ý"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を機に",
+        "vi": "Nhân dịp…",
+        "connection": "N＋を機に",
+        "nuance": "Mốc dẫn đến thay đổi.",
+        "ja": "就職を機に何人か抜けちゃった",
+        "translation": "Một số người rời nhóm khi đi làm.",
+        "example": "転職を機に引っ越した。",
+        "exampleVi": "Nhân dịp đổi việc tôi chuyển nhà."
+      },
+      {
+        "pattern": "～てもらう",
+        "vi": "Được ai làm cho…",
+        "connection": "Vて＋もらう",
+        "nuance": "Nhận hành động từ người khác.",
+        "ja": "まずは応募してもらわないとね",
+        "translation": "Trước hết phải có người ứng tuyển đã.",
+        "example": "専門家に確認してもらう。",
+        "exampleVi": "Nhờ chuyên gia kiểm tra."
+      },
+      {
+        "pattern": "～ずに",
+        "vi": "Không làm… mà…",
+        "connection": "Vない bỏ ない＋ずに (する→せずに)",
+        "nuance": "Không thực hiện hành động trước.",
+        "ja": "種類は分けずに募集してみましょう",
+        "translation": "Thử tuyển mà không chia loại.",
+        "example": "条件を変えずに募集する。",
+        "exampleVi": "Tuyển mà không đổi điều kiện."
+      },
+      {
+        "pattern": "～させてもらう",
+        "vi": "Xin phép được làm…",
+        "connection": "V使役て＋もらう",
+        "nuance": "Nhận sự cho phép.",
+        "ja": "ポスターを貼らせてもらいましょうか",
+        "translation": "Hay xin phép dán poster?",
+        "example": "会場を使わせてもらう。",
+        "exampleVi": "Xin phép sử dụng hội trường."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "載せてる",
+        "standard": "載せている",
+        "vi": "Đang đăng"
+      },
+      {
+        "ja": "尻込みしちゃった",
+        "standard": "尻込みしてしまった",
+        "vi": "Đã chùn bước"
+      },
+      {
+        "ja": "学んでた",
+        "standard": "学んでいた",
+        "vi": "Đã học"
+      },
+      {
+        "ja": "辞めちゃう",
+        "standard": "辞めてしまう",
+        "vi": "Sẽ nghỉ mất"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "定期的に",
+        "vi": "Tình nguyện viên dạy tiếng Nhật mãi không tăng, dù đã đăng thông báo tuyển định kỳ trên bản tin thành phố.",
+        "role": "男性A: Kênh hiện tại, không phải quyết định tăng tần suất."
+      },
+      {
+        "ja": "入ってもらえなかった",
+        "vi": "Mới đây có một người đến tham quan nhưng không tham gia.",
+        "role": "女性: Vấn đề chuyển đổi người quan tâm thành tình nguyện viên."
+      },
+      {
+        "ja": "尻込みしちゃった",
+        "vi": "Có vẻ người đó chùn bước vì nghĩ quá khó với mình.",
+        "role": "男性A: Nguyên nhân: một tình nguyện viên phải hỗ trợ nhiều học viên khác trình độ."
+      },
+      {
+        "ja": "マニュアルでも作りましょうか",
+        "vi": "Vậy hay làm cẩm nang hướng dẫn dạy?",
+        "role": "男性B: Đề xuất phương án 2."
+      },
+      {
+        "ja": "対応できる問題じゃない",
+        "vi": "Đây không phải vấn đề có thể giải quyết bằng cẩm nang vì trình độ và mục tiêu học viên rất đa dạng.",
+        "role": "女性: Bác bỏ phương án 2; nam A đồng ý."
+      },
+      {
+        "ja": "種類を分けて募集",
+        "vi": "Vậy tuyển riêng theo từng loại tình nguyện viên thì sao?",
+        "role": "男性B: Đề xuất phương án 3: dạy tiếng Nhật và dạy hội thoại."
+      },
+      {
+        "ja": "教えられる人に来てもらえるといい",
+        "vi": "Tôi thiên về mong những người có thể dạy đến tham gia hơn.",
+        "role": "男性A: Ưu tiên người có năng lực giảng dạy."
+      },
+      {
+        "ja": "市内の大学に募集のポスター",
+        "vi": "Hay xin phép dán poster tuyển tại các trường đại học trong thành phố?",
+        "role": "女性: Đề xuất phương án 4 sau khi nhắc sinh viên từng dạy tốt."
+      },
+      {
+        "ja": "就職とかで辞めちゃう",
+        "vi": "Nếu là sinh viên thì chẳng phải họ lại nghỉ khi đi làm sao?",
+        "role": "男性B: Lo ngại về duy trì nhân lực, chưa phải quyết định bác bỏ."
+      },
+      {
+        "ja": "やってみましょうか",
+        "vi": "Trước hết phải có người ứng tuyển đã. Có vẻ dễ được chú ý hơn bản tin thành phố. Thử làm nhé. Lần này tuyển mà không chia loại tình nguyện viên.",
+        "role": "男性A: Chấp nhận poster, đồng thời loại phương án chia loại."
+      }
+    ],
+    "biggestTrap": "Chọn đề xuất nghe rõ ở giữa hội thoại mà không theo dõi phản đối và quyết định cuối.",
+    "transferableRule": "Ghi đề xuất theo người nói, đánh dấu chấp nhận/bác bỏ; やってみましょうか và 今回は chốt hành động."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 5,
+    "questionId": "n1-2022-12-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m05-q2-1-1-printed.webp",
+      "public/choukai/source/n1-2022-12-m05-g2-3-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はどの農作物の説明を聞きたいと言っていますか？",
+      "vi": "Người nữ nói muốn nghe giải thích về nông sản nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "いちご",
+      "vi": "Dâu tây"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "キャベツ",
+        "vi": "Bắp cải",
+        "analysis": "Tốn công từ gieo đến thu hoạch, không hợp tiêu chí thể lực của nữ."
+      },
+      {
+        "index": 2,
+        "ja": "きのこ",
+        "vi": "Nấm",
+        "analysis": "Ít việc nặng nhưng chỉ nêu nhu cầu ổn định, không nêu cơ hội phục vụ khách."
+      },
+      {
+        "index": 3,
+        "ja": "いちご",
+        "vi": "Dâu tây",
+        "analysis": "Đúng: ít việc nặng, có tour trải nghiệm thu hoạch và quán cà phê, phù hợp cả hai tiêu chí."
+      },
+      {
+        "index": 4,
+        "ja": "米",
+        "vi": "Gạo",
+        "analysis": "Đầu tư lớn, nổi tiếng lâu đời; không có thông tin phù hợp tiêu chí giao tiếp khách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まずは、高原の涼しい気候を利用したキャベツ栽培。種まきから収穫まで手がかかりますが、近年産地として評価されるようになり、収益性が高いのも特徴です。",
+        "highlight": "近年産地として評価されるようになり",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "analysis": "役所の人: Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao."
+      },
+      {
+        "ja": "次に、キノコとイチゴ。どちらもハウス栽培で管理は大変ですが、田んぼや畑よりは力仕事が少ないです。",
+        "highlight": "力仕事が少ない",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "analysis": "役所の人: Cả hai đáp ứng tiêu chí thể lực."
+      },
+      {
+        "ja": "キノコは栄養が豊富で健康にいいということで安定した需要があります。",
+        "highlight": "安定した需要",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "analysis": "役所の人: Nấm: nhu cầu ổn định, không nêu dịch vụ khách."
+      },
+      {
+        "ja": "イチゴは観光客向けの収穫体験ツアーにも協力していて、農園の一部をカフェにしているところもあります。",
+        "highlight": "観光客向けの収穫体験ツアー",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "analysis": "役所の人: Dâu tây: ít việc nặng và có cơ hội phục vụ khách."
+      },
+      {
+        "ja": "この町の米は味が良いことで昔から知られています。設備投資は大掛かりになりますが、農家と行政が一体となって美味しい米作りに取り組んでいます。",
+        "highlight": "昔から知られています",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "analysis": "役所の人: Gạo: danh tiếng lâu đời, không phải đặc sản mới."
+      },
+      {
+        "ja": "農業に関わりたいなと思って来たんです。体力にそう自信があるわけじゃないんですけどね。",
+        "highlight": "体力にそう自信があるわけじゃない",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "analysis": "女の人: Tiêu chí thứ nhất của nữ: ít việc nặng."
+      },
+      {
+        "ja": "力仕事が比較的少ないっていうのもあるみたいですね。",
+        "highlight": "力仕事が比較的少ない",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "analysis": "男の人: Gợi lại nấm và dâu tây."
+      },
+      {
+        "ja": "ええ。私、人と接するのも好きなので、農作業だけじゃなくお客さんの対応もするのが向いてるかなと思って、その説明を聞きたいと思ってます。",
+        "highlight": "お客さんの対応もするのが向いてる",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "analysis": "女の人: Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây."
+      },
+      {
+        "ja": "私は農業で生計を立てていきたいのでやっぱり収入を重視しますね。",
+        "highlight": "収入を重視します",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "analysis": "男の人: Tiêu chí thứ nhất của nam: thu nhập."
+      },
+      {
+        "ja": "実は私、この町出身なので、伝統的に作られてきたものにも思い入れがあるんですけど…それより、新しい地域の名産として評価され始めたものをこれからもっと売り出す方に興味があって、その説明を聞きに行こうと思ってます。",
+        "highlight": "新しい地域の名産として評価され始めたもの",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "analysis": "男の人: Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "役所の人",
+        "meaning": "Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao.",
+        "ja": "まずは、高原の涼しい気候を利用したキャベツ栽培。種まきから収穫まで手がかかりますが、近年産地として評価されるようになり、収益性が高いのも特徴です。",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "key": false
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Cả hai đáp ứng tiêu chí thể lực.",
+        "ja": "次に、キノコとイチゴ。どちらもハウス栽培で管理は大変ですが、田んぼや畑よりは力仕事が少ないです。",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "key": true
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Nấm: nhu cầu ổn định, không nêu dịch vụ khách.",
+        "ja": "キノコは栄養が豊富で健康にいいということで安定した需要があります。",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "key": false
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Dâu tây: ít việc nặng và có cơ hội phục vụ khách.",
+        "ja": "イチゴは観光客向けの収穫体験ツアーにも協力していて、農園の一部をカフェにしているところもあります。",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "key": true
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Gạo: danh tiếng lâu đời, không phải đặc sản mới.",
+        "ja": "この町の米は味が良いことで昔から知られています。設備投資は大掛かりになりますが、農家と行政が一体となって美味しい米作りに取り組んでいます。",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "key": false
+      },
+      {
+        "label": "女の人",
+        "meaning": "Tiêu chí thứ nhất của nữ: ít việc nặng.",
+        "ja": "農業に関わりたいなと思って来たんです。体力にそう自信があるわけじゃないんですけどね。",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "key": true
+      },
+      {
+        "label": "男の人",
+        "meaning": "Gợi lại nấm và dâu tây.",
+        "ja": "力仕事が比較的少ないっていうのもあるみたいですね。",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "key": false
+      },
+      {
+        "label": "女の人",
+        "meaning": "Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây.",
+        "ja": "ええ。私、人と接するのも好きなので、農作業だけじゃなくお客さんの対応もするのが向いてるかなと思って、その説明を聞きたいと思ってます。",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "key": true
+      },
+      {
+        "label": "男の人",
+        "meaning": "Tiêu chí thứ nhất của nam: thu nhập.",
+        "ja": "私は農業で生計を立てていきたいのでやっぱり収入を重視しますね。",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "key": false
+      },
+      {
+        "label": "男の人",
+        "meaning": "Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải.",
+        "ja": "実は私、この町出身なので、伝統的に作られてきたものにも思い入れがあるんですけど…それより、新しい地域の名産として評価され始めたものをこれからもっと売り出す方に興味があって、その説明を聞きに行こうと思ってます。",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "農作物",
+        "reading": "のうさくもつ",
+        "vi": "Nông sản"
+      },
+      {
+        "ja": "高原",
+        "reading": "こうげん",
+        "vi": "Cao nguyên"
+      },
+      {
+        "ja": "種まき",
+        "reading": "たねまき",
+        "vi": "Gieo hạt"
+      },
+      {
+        "ja": "収穫",
+        "reading": "しゅうかく",
+        "vi": "Thu hoạch"
+      },
+      {
+        "ja": "手がかかる",
+        "reading": "てがかかる",
+        "vi": "Tốn công"
+      },
+      {
+        "ja": "収益性",
+        "reading": "しゅうえきせい",
+        "vi": "Khả năng sinh lời"
+      },
+      {
+        "ja": "力仕事",
+        "reading": "ちからしごと",
+        "vi": "Việc nặng"
+      },
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      },
+      {
+        "ja": "接する",
+        "reading": "せっする",
+        "vi": "Tiếp xúc"
+      },
+      {
+        "ja": "生計を立てる",
+        "reading": "せいけいをたてる",
+        "vi": "Kiếm sống"
+      },
+      {
+        "ja": "思い入れ",
+        "reading": "おもいいれ",
+        "vi": "Tình cảm gắn bó"
+      },
+      {
+        "ja": "名産",
+        "reading": "めいさん",
+        "vi": "Đặc sản"
+      },
+      {
+        "ja": "売り出す",
+        "reading": "うりだす",
+        "vi": "Đẩy mạnh bán, quảng bá"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～わけじゃない",
+        "vi": "Không hẳn là…",
+        "connection": "Thể thường＋わけではない",
+        "nuance": "Phủ định một phần, không tuyệt đối.",
+        "ja": "体力にそう自信があるわけじゃない",
+        "translation": "Không hẳn tự tin về thể lực.",
+        "example": "経験がないわけではない。",
+        "exampleVi": "Không phải là không có kinh nghiệm."
+      },
+      {
+        "pattern": "～だけじゃなく",
+        "vi": "Không chỉ… mà còn…",
+        "connection": "N／thể thường＋だけではなく",
+        "nuance": "Bổ sung điều kiện phân biệt.",
+        "ja": "農作業だけじゃなくお客さんの対応もする",
+        "translation": "Không chỉ làm nông mà còn phục vụ khách.",
+        "example": "販売だけでなく接客も担当する。",
+        "exampleVi": "Phụ trách cả bán hàng lẫn phục vụ khách."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Trở nên…",
+        "connection": "Vる／V khả năng＋ようになる",
+        "nuance": "Diễn tả sự thay đổi theo thời gian.",
+        "ja": "産地として評価されるようになり",
+        "translation": "Trở nên được đánh giá là vùng sản xuất.",
+        "example": "海外でも知られるようになった。",
+        "exampleVi": "Trở nên nổi tiếng cả ở nước ngoài."
+      },
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách là…",
+        "connection": "N＋として",
+        "nuance": "Nêu phương diện đánh giá.",
+        "ja": "地域の名産として評価され始めた",
+        "translation": "Bắt đầu được đánh giá là đặc sản địa phương.",
+        "example": "観光地として注目される。",
+        "exampleVi": "Được chú ý với tư cách điểm du lịch."
+      },
+      {
+        "pattern": "～方に興味がある",
+        "vi": "Quan tâm hơn đến việc…",
+        "connection": "Vる＋方に興味がある",
+        "nuance": "Nêu hướng lựa chọn ưu tiên khi so sánh.",
+        "ja": "もっと売り出す方に興味があって",
+        "translation": "Quan tâm hơn đến việc đẩy mạnh quảng bá.",
+        "example": "新規市場を開拓する方に興味がある。",
+        "exampleVi": "Quan tâm hơn đến việc khai thác thị trường mới."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "わけじゃない",
+        "standard": "わけではない",
+        "vi": "Không hẳn là"
+      },
+      {
+        "ja": "っていう",
+        "standard": "という",
+        "vi": "Nói là"
+      },
+      {
+        "ja": "だけじゃなく",
+        "standard": "だけではなく",
+        "vi": "Không chỉ"
+      },
+      {
+        "ja": "向いてる",
+        "standard": "向いている",
+        "vi": "Phù hợp"
+      },
+      {
+        "ja": "思ってます",
+        "standard": "思っています",
+        "vi": "Đang nghĩ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "近年産地として評価されるようになり",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "role": "役所の人: Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao."
+      },
+      {
+        "ja": "力仕事が少ない",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "role": "役所の人: Cả hai đáp ứng tiêu chí thể lực."
+      },
+      {
+        "ja": "安定した需要",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "role": "役所の人: Nấm: nhu cầu ổn định, không nêu dịch vụ khách."
+      },
+      {
+        "ja": "観光客向けの収穫体験ツアー",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "role": "役所の人: Dâu tây: ít việc nặng và có cơ hội phục vụ khách."
+      },
+      {
+        "ja": "昔から知られています",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "role": "役所の人: Gạo: danh tiếng lâu đời, không phải đặc sản mới."
+      },
+      {
+        "ja": "体力にそう自信があるわけじゃない",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "role": "女の人: Tiêu chí thứ nhất của nữ: ít việc nặng."
+      },
+      {
+        "ja": "力仕事が比較的少ない",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "role": "男の人: Gợi lại nấm và dâu tây."
+      },
+      {
+        "ja": "お客さんの対応もするのが向いてる",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "role": "女の人: Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây."
+      },
+      {
+        "ja": "収入を重視します",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "role": "男の人: Tiêu chí thứ nhất của nam: thu nhập."
+      },
+      {
+        "ja": "新しい地域の名産として評価され始めたもの",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "role": "男の人: Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải."
+      }
+    ],
+    "biggestTrap": "Chọn nấm ngay khi nghe ít việc nặng, bỏ qua điều kiện bổ sung là phục vụ khách.",
+    "transferableRule": "Lọc theo giao của hai tiêu chí: 力仕事が少ない và お客さんの対応. Nối dịch vụ du lịch với dâu tây."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 5,
+    "questionId": "n1-2022-12-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m05-q2-2-1-printed.webp",
+      "public/choukai/source/n1-2022-12-m05-g2-3-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はどの農作物の説明を聞きたいと言っていますか？",
+      "vi": "Người nam nói muốn nghe giải thích về nông sản nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "キャベツ",
+      "vi": "Bắp cải"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "キャベツ",
+        "vi": "Bắp cải",
+        "analysis": "Đúng: lợi nhuận cao và gần đây được đánh giá là vùng sản xuất, khớp cả thu nhập và đặc sản mới."
+      },
+      {
+        "index": 2,
+        "ja": "きのこ",
+        "vi": "Nấm",
+        "analysis": "Nhu cầu ổn định nhưng không nêu danh tiếng mới nổi hoặc khả năng sinh lời cao."
+      },
+      {
+        "index": 3,
+        "ja": "いちご",
+        "vi": "Dâu tây",
+        "analysis": "Có dịch vụ khách du lịch, là lựa chọn của nữ; không khớp tiêu chí đặc sản mới của nam."
+      },
+      {
+        "index": 4,
+        "ja": "米",
+        "vi": "Gạo",
+        "analysis": "Nam có tình cảm với sản phẩm truyền thống nhưng chuyển hướng bằng それより; gạo nổi tiếng từ lâu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まずは、高原の涼しい気候を利用したキャベツ栽培。種まきから収穫まで手がかかりますが、近年産地として評価されるようになり、収益性が高いのも特徴です。",
+        "highlight": "近年産地として評価されるようになり",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "analysis": "役所の人: Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao."
+      },
+      {
+        "ja": "次に、キノコとイチゴ。どちらもハウス栽培で管理は大変ですが、田んぼや畑よりは力仕事が少ないです。",
+        "highlight": "力仕事が少ない",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "analysis": "役所の人: Cả hai đáp ứng tiêu chí thể lực."
+      },
+      {
+        "ja": "キノコは栄養が豊富で健康にいいということで安定した需要があります。",
+        "highlight": "安定した需要",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "analysis": "役所の人: Nấm: nhu cầu ổn định, không nêu dịch vụ khách."
+      },
+      {
+        "ja": "イチゴは観光客向けの収穫体験ツアーにも協力していて、農園の一部をカフェにしているところもあります。",
+        "highlight": "観光客向けの収穫体験ツアー",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "analysis": "役所の人: Dâu tây: ít việc nặng và có cơ hội phục vụ khách."
+      },
+      {
+        "ja": "この町の米は味が良いことで昔から知られています。設備投資は大掛かりになりますが、農家と行政が一体となって美味しい米作りに取り組んでいます。",
+        "highlight": "昔から知られています",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "analysis": "役所の人: Gạo: danh tiếng lâu đời, không phải đặc sản mới."
+      },
+      {
+        "ja": "農業に関わりたいなと思って来たんです。体力にそう自信があるわけじゃないんですけどね。",
+        "highlight": "体力にそう自信があるわけじゃない",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "analysis": "女の人: Tiêu chí thứ nhất của nữ: ít việc nặng."
+      },
+      {
+        "ja": "力仕事が比較的少ないっていうのもあるみたいですね。",
+        "highlight": "力仕事が比較的少ない",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "analysis": "男の人: Gợi lại nấm và dâu tây."
+      },
+      {
+        "ja": "ええ。私、人と接するのも好きなので、農作業だけじゃなくお客さんの対応もするのが向いてるかなと思って、その説明を聞きたいと思ってます。",
+        "highlight": "お客さんの対応もするのが向いてる",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "analysis": "女の人: Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây."
+      },
+      {
+        "ja": "私は農業で生計を立てていきたいのでやっぱり収入を重視しますね。",
+        "highlight": "収入を重視します",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "analysis": "男の人: Tiêu chí thứ nhất của nam: thu nhập."
+      },
+      {
+        "ja": "実は私、この町出身なので、伝統的に作られてきたものにも思い入れがあるんですけど…それより、新しい地域の名産として評価され始めたものをこれからもっと売り出す方に興味があって、その説明を聞きに行こうと思ってます。",
+        "highlight": "新しい地域の名産として評価され始めたもの",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "analysis": "男の人: Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "役所の人",
+        "meaning": "Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao.",
+        "ja": "まずは、高原の涼しい気候を利用したキャベツ栽培。種まきから収穫まで手がかかりますが、近年産地として評価されるようになり、収益性が高いのも特徴です。",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "key": true
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Cả hai đáp ứng tiêu chí thể lực.",
+        "ja": "次に、キノコとイチゴ。どちらもハウス栽培で管理は大変ですが、田んぼや畑よりは力仕事が少ないです。",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "key": false
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Nấm: nhu cầu ổn định, không nêu dịch vụ khách.",
+        "ja": "キノコは栄養が豊富で健康にいいということで安定した需要があります。",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "key": false
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Dâu tây: ít việc nặng và có cơ hội phục vụ khách.",
+        "ja": "イチゴは観光客向けの収穫体験ツアーにも協力していて、農園の一部をカフェにしているところもあります。",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "key": false
+      },
+      {
+        "label": "役所の人",
+        "meaning": "Gạo: danh tiếng lâu đời, không phải đặc sản mới.",
+        "ja": "この町の米は味が良いことで昔から知られています。設備投資は大掛かりになりますが、農家と行政が一体となって美味しい米作りに取り組んでいます。",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "key": true
+      },
+      {
+        "label": "女の人",
+        "meaning": "Tiêu chí thứ nhất của nữ: ít việc nặng.",
+        "ja": "農業に関わりたいなと思って来たんです。体力にそう自信があるわけじゃないんですけどね。",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "key": false
+      },
+      {
+        "label": "男の人",
+        "meaning": "Gợi lại nấm và dâu tây.",
+        "ja": "力仕事が比較的少ないっていうのもあるみたいですね。",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "key": false
+      },
+      {
+        "label": "女の人",
+        "meaning": "Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây.",
+        "ja": "ええ。私、人と接するのも好きなので、農作業だけじゃなくお客さんの対応もするのが向いてるかなと思って、その説明を聞きたいと思ってます。",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "key": false
+      },
+      {
+        "label": "男の人",
+        "meaning": "Tiêu chí thứ nhất của nam: thu nhập.",
+        "ja": "私は農業で生計を立てていきたいのでやっぱり収入を重視しますね。",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "key": true
+      },
+      {
+        "label": "男の人",
+        "meaning": "Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải.",
+        "ja": "実は私、この町出身なので、伝統的に作られてきたものにも思い入れがあるんですけど…それより、新しい地域の名産として評価され始めたものをこれからもっと売り出す方に興味があって、その説明を聞きに行こうと思ってます。",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "農作物",
+        "reading": "のうさくもつ",
+        "vi": "Nông sản"
+      },
+      {
+        "ja": "高原",
+        "reading": "こうげん",
+        "vi": "Cao nguyên"
+      },
+      {
+        "ja": "種まき",
+        "reading": "たねまき",
+        "vi": "Gieo hạt"
+      },
+      {
+        "ja": "収穫",
+        "reading": "しゅうかく",
+        "vi": "Thu hoạch"
+      },
+      {
+        "ja": "手がかかる",
+        "reading": "てがかかる",
+        "vi": "Tốn công"
+      },
+      {
+        "ja": "収益性",
+        "reading": "しゅうえきせい",
+        "vi": "Khả năng sinh lời"
+      },
+      {
+        "ja": "力仕事",
+        "reading": "ちからしごと",
+        "vi": "Việc nặng"
+      },
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      },
+      {
+        "ja": "接する",
+        "reading": "せっする",
+        "vi": "Tiếp xúc"
+      },
+      {
+        "ja": "生計を立てる",
+        "reading": "せいけいをたてる",
+        "vi": "Kiếm sống"
+      },
+      {
+        "ja": "思い入れ",
+        "reading": "おもいいれ",
+        "vi": "Tình cảm gắn bó"
+      },
+      {
+        "ja": "名産",
+        "reading": "めいさん",
+        "vi": "Đặc sản"
+      },
+      {
+        "ja": "売り出す",
+        "reading": "うりだす",
+        "vi": "Đẩy mạnh bán, quảng bá"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～わけじゃない",
+        "vi": "Không hẳn là…",
+        "connection": "Thể thường＋わけではない",
+        "nuance": "Phủ định một phần, không tuyệt đối.",
+        "ja": "体力にそう自信があるわけじゃない",
+        "translation": "Không hẳn tự tin về thể lực.",
+        "example": "経験がないわけではない。",
+        "exampleVi": "Không phải là không có kinh nghiệm."
+      },
+      {
+        "pattern": "～だけじゃなく",
+        "vi": "Không chỉ… mà còn…",
+        "connection": "N／thể thường＋だけではなく",
+        "nuance": "Bổ sung điều kiện phân biệt.",
+        "ja": "農作業だけじゃなくお客さんの対応もする",
+        "translation": "Không chỉ làm nông mà còn phục vụ khách.",
+        "example": "販売だけでなく接客も担当する。",
+        "exampleVi": "Phụ trách cả bán hàng lẫn phục vụ khách."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Trở nên…",
+        "connection": "Vる／V khả năng＋ようになる",
+        "nuance": "Diễn tả sự thay đổi theo thời gian.",
+        "ja": "産地として評価されるようになり",
+        "translation": "Trở nên được đánh giá là vùng sản xuất.",
+        "example": "海外でも知られるようになった。",
+        "exampleVi": "Trở nên nổi tiếng cả ở nước ngoài."
+      },
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách là…",
+        "connection": "N＋として",
+        "nuance": "Nêu phương diện đánh giá.",
+        "ja": "地域の名産として評価され始めた",
+        "translation": "Bắt đầu được đánh giá là đặc sản địa phương.",
+        "example": "観光地として注目される。",
+        "exampleVi": "Được chú ý với tư cách điểm du lịch."
+      },
+      {
+        "pattern": "～方に興味がある",
+        "vi": "Quan tâm hơn đến việc…",
+        "connection": "Vる＋方に興味がある",
+        "nuance": "Nêu hướng lựa chọn ưu tiên khi so sánh.",
+        "ja": "もっと売り出す方に興味があって",
+        "translation": "Quan tâm hơn đến việc đẩy mạnh quảng bá.",
+        "example": "新規市場を開拓する方に興味がある。",
+        "exampleVi": "Quan tâm hơn đến việc khai thác thị trường mới."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "あるんですけど",
+        "standard": "あるのですけれど",
+        "vi": "Có… nhưng"
+      },
+      {
+        "ja": "っていう",
+        "standard": "という",
+        "vi": "Nói là"
+      },
+      {
+        "ja": "思ってます",
+        "standard": "思っています",
+        "vi": "Đang nghĩ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "近年産地として評価されるようになり",
+        "vi": "Đầu tiên là bắp cải tận dụng khí hậu mát vùng cao. Tốn công từ gieo đến thu hoạch nhưng gần đây được đánh giá là vùng sản xuất và có khả năng sinh lời cao.",
+        "role": "役所の人: Bắp cải: tốn công, danh tiếng mới và lợi nhuận cao."
+      },
+      {
+        "ja": "力仕事が少ない",
+        "vi": "Tiếp theo là nấm và dâu tây. Cả hai trồng trong nhà kính, quản lý vất vả nhưng ít việc nặng hơn ruộng đồng.",
+        "role": "役所の人: Cả hai đáp ứng tiêu chí thể lực."
+      },
+      {
+        "ja": "安定した需要",
+        "vi": "Nấm giàu dinh dưỡng, tốt cho sức khỏe nên có nhu cầu ổn định.",
+        "role": "役所の人: Nấm: nhu cầu ổn định, không nêu dịch vụ khách."
+      },
+      {
+        "ja": "観光客向けの収穫体験ツアー",
+        "vi": "Dâu tây còn tham gia tour trải nghiệm thu hoạch cho khách du lịch; một số nông trại dành một phần làm quán cà phê.",
+        "role": "役所の人: Dâu tây: ít việc nặng và có cơ hội phục vụ khách."
+      },
+      {
+        "ja": "昔から知られています",
+        "vi": "Gạo thị trấn nổi tiếng ngon từ lâu. Đầu tư thiết bị quy mô lớn nhưng nông dân và chính quyền cùng sản xuất gạo ngon.",
+        "role": "役所の人: Gạo: danh tiếng lâu đời, không phải đặc sản mới."
+      },
+      {
+        "ja": "体力にそう自信があるわけじゃない",
+        "vi": "Tôi đến vì muốn tham gia nông nghiệp, nhưng không hẳn tự tin về thể lực.",
+        "role": "女の人: Tiêu chí thứ nhất của nữ: ít việc nặng."
+      },
+      {
+        "ja": "力仕事が比較的少ない",
+        "vi": "Có vẻ cũng có loại tương đối ít việc nặng nhỉ.",
+        "role": "男の人: Gợi lại nấm và dâu tây."
+      },
+      {
+        "ja": "お客さんの対応もするのが向いてる",
+        "vi": "Vâng. Tôi thích tiếp xúc với người khác nên nghĩ mình hợp với việc vừa làm nông vừa phục vụ khách và muốn nghe phần giải thích đó.",
+        "role": "女の人: Tiêu chí phân biệt của nữ: giao tiếp khách hàng, khớp dâu tây."
+      },
+      {
+        "ja": "収入を重視します",
+        "vi": "Tôi muốn sống bằng nghề nông nên vẫn coi trọng thu nhập.",
+        "role": "男の人: Tiêu chí thứ nhất của nam: thu nhập."
+      },
+      {
+        "ja": "新しい地域の名産として評価され始めたもの",
+        "vi": "Tôi quê ở đây nên cũng có tình cảm với sản phẩm truyền thống, nhưng hơn thế tôi quan tâm đến việc quảng bá mạnh hơn sản phẩm mới bắt đầu được đánh giá là đặc sản địa phương, nên định đi nghe giải thích về nó.",
+        "role": "男の人: Tiêu chí quyết định của nam: đặc sản mới nổi, khớp bắp cải."
+      }
+    ],
+    "biggestTrap": "Chọn gạo vì nam quê ở thị trấn và có tình cảm với sản phẩm truyền thống, bỏ qua それより.",
+    "transferableRule": "Tách tình cảm khỏi ưu tiên thực tế. Nối 収入を重視 và 新しい地域の名産 với 収益性が高い・近年評価される của bắp cải."
   }
 ]
