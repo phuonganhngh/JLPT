@@ -192,6 +192,8 @@ export function mountDokkaiTraining(host, lookupDictionary) {
   function paint(focus) {
     body.innerHTML = `<div class="dt-tabs" role="tablist" aria-label="練習内容">${tabs.map((label,i) =>
       `<button type="button" class="button ${i===state.tab?'primary':'secondary'}" id="dt-tab-${i}" data-dt="tab" data-index="${i}"
+      role="tab" aria-controls="dt-panel" aria-selected="${i===state.tab}" tabindex="${i===state.tab?0:-1}">${numerals[i]} ${label}</button>`).join('')}</div>
+      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}${state.tab !== 4 || state.checked ? frameworkGuide(state.tab) : ''}${evidenceGuide(current(),state)}</div>`
     if (focus) body.querySelector(focus)?.focus()
     for (const reading of body.querySelectorAll('[data-dt-reading]')) {
       void reviewReading(reading.dataset.dtReading).then(kana => {
