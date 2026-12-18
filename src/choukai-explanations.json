@@ -28636,5 +28636,1144 @@
     ],
     "biggestTrap": "Chọn bước đầu của quy trình thay vì việc chuẩn bị trước quy trình.",
     "transferableRule": "Nghe 事前に và 次第 để xác định thứ tự thực tế."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はこの観賞会について何が心配だと言っていますか？",
+      "vi": "Người nam lo lắng điều gì về buổi quan sát sao?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "機材の数を十分にそろえられるか",
+      "vi": "Có chuẩn bị đủ số thiết bị không"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "広い場所が確保できるか",
+        "vi": "Có bảo đảm địa điểm rộng không",
+        "analysis": "Công viên đã khá rộng (割と広い)."
+      },
+      {
+        "index": 2,
+        "ja": "機材の数を十分にそろえられるか",
+        "vi": "Có chuẩn bị đủ số thiết bị không",
+        "analysis": "Đúng: có hai kính, muốn thêm một nhưng chưa nhận phản hồi."
+      },
+      {
+        "index": 3,
+        "ja": "新しいぼうえんきょうを使いこなせるか",
+        "vi": "Có sử dụng thành thạo kính mới không",
+        "analysis": "Đã từng lo, nhưng thao tác gần như không khác kính cũ."
+      },
+      {
+        "index": 4,
+        "ja": "星座をわかりやすく解説できるか",
+        "vi": "Có giải thích chòm sao dễ hiểu không",
+        "analysis": "Chỉ là dự định giải thích cho trẻ, không phải nỗi lo."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "うん、割と広いよ。",
+        "highlight": "割と広い",
+        "vi": "Ừ, khá rộng.",
+        "analysis": "Loại vấn đề địa điểm."
+      },
+      {
+        "ja": "もう一台欲しいから仲間に頼んでるんだけど、まだ返事が来なくてハラハラしてるんだ。",
+        "highlight": "まだ返事が来なくてハラハラしてる",
+        "vi": "Muốn thêm một chiếc nên đã nhờ bạn, nhưng chưa có phản hồi nên đang thấp thỏm.",
+        "analysis": "Nỗi lo hiện tại."
+      },
+      {
+        "ja": "使いこなせるようになるか、心配してたんだけど、操作自体は前から持ってるのとほぼ変わりなかったよ。",
+        "highlight": "心配してたんだけど",
+        "vi": "Từng lo có dùng thành thạo không, nhưng thao tác gần như không khác chiếc cũ.",
+        "analysis": "Nỗi lo đã được giải tỏa."
+      },
+      {
+        "ja": "子供にも分かるように解説するね。",
+        "highlight": "分かるように",
+        "vi": "Sẽ giải thích để trẻ cũng hiểu.",
+        "analysis": "Dự định, không phải lo lắng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Loại vấn đề địa điểm.",
+        "ja": "うん、割と広いよ。",
+        "vi": "Ừ, khá rộng.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Nỗi lo hiện tại.",
+        "ja": "もう一台欲しいから仲間に頼んでるんだけど、まだ返事が来なくてハラハラしてるんだ。",
+        "vi": "Muốn thêm một chiếc nên đã nhờ bạn, nhưng chưa có phản hồi nên đang thấp thỏm.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Nỗi lo đã được giải tỏa.",
+        "ja": "使いこなせるようになるか、心配してたんだけど、操作自体は前から持ってるのとほぼ変わりなかったよ。",
+        "vi": "Từng lo có dùng thành thạo không, nhưng thao tác gần như không khác chiếc cũ.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Dự định, không phải lo lắng.",
+        "ja": "子供にも分かるように解説するね。",
+        "vi": "Sẽ giải thích để trẻ cũng hiểu.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "天体望遠鏡",
+        "reading": "てんたいぼうえんきょう",
+        "vi": "Kính thiên văn"
+      },
+      {
+        "ja": "公平",
+        "reading": "こうへい",
+        "vi": "Công bằng"
+      },
+      {
+        "ja": "覗く",
+        "reading": "のぞく",
+        "vi": "Nhìn qua"
+      },
+      {
+        "ja": "ハラハラする",
+        "reading": "はらはらする",
+        "vi": "Thấp thỏm"
+      },
+      {
+        "ja": "使いこなす",
+        "reading": "つかいこなす",
+        "vi": "Sử dụng thành thạo"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ように",
+        "vi": "Để…",
+        "connection": "V thể khả năng／V thường＋ように",
+        "nuance": "Mục đích hướng tới trạng thái.",
+        "ja": "みんなが公平に覗けるように",
+        "translation": "Để mọi người đều có cơ hội nhìn qua kính.",
+        "example": "誰でも使えるように説明する。",
+        "exampleVi": "Giải thích để ai cũng dùng được."
+      },
+      {
+        "pattern": "～んだけど",
+        "vi": "… nhưng…",
+        "connection": "Thể thường＋んだけど",
+        "nuance": "Đưa bối cảnh rồi chuyển sang vấn đề.",
+        "ja": "仲間に頼んでるんだけど",
+        "translation": "Đã nhờ bạn nhưng…",
+        "example": "予約したんだけど、返事がない。",
+        "exampleVi": "Đã đặt nhưng chưa có phản hồi."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "頼んでる",
+        "standard": "頼んでいる",
+        "vi": "Đã nhờ và đang chờ"
+      },
+      {
+        "ja": "心配してた",
+        "standard": "心配していた",
+        "vi": "Đã từng lo"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "割と広い",
+        "vi": "Ừ, khá rộng.",
+        "role": "Loại vấn đề địa điểm."
+      },
+      {
+        "ja": "まだ返事が来なくてハラハラしてる",
+        "vi": "Muốn thêm một chiếc nên đã nhờ bạn, nhưng chưa có phản hồi nên đang thấp thỏm.",
+        "role": "Nỗi lo hiện tại."
+      },
+      {
+        "ja": "心配してたんだけど",
+        "vi": "Từng lo có dùng thành thạo không, nhưng thao tác gần như không khác chiếc cũ.",
+        "role": "Nỗi lo đã được giải tỏa."
+      },
+      {
+        "ja": "分かるように",
+        "vi": "Sẽ giải thích để trẻ cũng hiểu.",
+        "role": "Dự định, không phải lo lắng."
+      }
+    ],
+    "biggestTrap": "Nghe chữ 心配 ở lựa chọn 3 rồi bỏ qua quá khứ và lời giải tỏa.",
+    "transferableRule": "Phân biệt lo hiện tại (まだ・ハラハラ) với lo trước đây (～てたんだけど)."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何をしたことで若い職人の意欲を引き出せたと言っていますか？",
+      "vi": "Người nam đã làm gì để khơi dậy động lực của thợ trẻ?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "商品の開発を任せたこと",
+      "vi": "Giao quyền phát triển sản phẩm"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "商品の開発を任せたこと",
+        "vi": "Giao quyền phát triển sản phẩm",
+        "analysis": "Đúng: giao từ lên ý tưởng, nhập nguyên liệu đến sản xuất."
+      },
+      {
+        "index": 2,
+        "ja": "基本的な仕事の大切さを理解してもらったこと",
+        "vi": "Giúp hiểu tầm quan trọng của công việc cơ bản",
+        "analysis": "Là kết quả sau khi giao phát triển; không phải nguyên nhân. Booklet ghi 基本的, script phần lựa chọn ghi 具体的."
+      },
+      {
+        "index": 3,
+        "ja": "せんぱいとチームを組ませたこと",
+        "vi": "Cho lập nhóm với tiền bối",
+        "analysis": "Chỉ nhận lời khuyên, không nói lập nhóm."
+      },
+      {
+        "index": 4,
+        "ja": "給料を上げたこと",
+        "vi": "Tăng lương",
+        "analysis": "Mới đang cân nhắc phản ánh doanh thu vào lương."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "アイデア出すところから、仕入れ、製造まで全部若手のスタッフにやってもらうようにしたんです。",
+        "highlight": "全部若手のスタッフに",
+        "vi": "Đã giao toàn bộ từ lên ý tưởng, nhập hàng đến sản xuất cho nhân viên trẻ.",
+        "analysis": "Biện pháp tạo động lực."
+      },
+      {
+        "ja": "それが励みになったみたいでね。",
+        "highlight": "それが励みになった",
+        "vi": "Có vẻ điều đó đã trở thành động lực.",
+        "analysis": "Xác nhận quan hệ nguyên nhân."
+      },
+      {
+        "ja": "基本的なことも以前より丁寧にやるようになりましたよ。",
+        "highlight": "以前より丁寧に",
+        "vi": "Công việc cơ bản cũng được làm cẩn thận hơn trước.",
+        "analysis": "Kết quả của việc giao trách nhiệm."
+      },
+      {
+        "ja": "分からないことは先輩の職人にアドバイスもらったりしながら。",
+        "highlight": "アドバイスもらったり",
+        "vi": "Vừa làm vừa xin lời khuyên của thợ đi trước khi không hiểu.",
+        "analysis": "Hỗ trợ, không phải lập đội."
+      },
+      {
+        "ja": "みんなの給料にも反映してあげないとって考えている所です。",
+        "highlight": "考えている所",
+        "vi": "Đang nghĩ phải phản ánh vào lương mọi người.",
+        "analysis": "Chưa thực hiện."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Biện pháp tạo động lực.",
+        "ja": "アイデア出すところから、仕入れ、製造まで全部若手のスタッフにやってもらうようにしたんです。",
+        "vi": "Đã giao toàn bộ từ lên ý tưởng, nhập hàng đến sản xuất cho nhân viên trẻ.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Xác nhận quan hệ nguyên nhân.",
+        "ja": "それが励みになったみたいでね。",
+        "vi": "Có vẻ điều đó đã trở thành động lực.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Kết quả của việc giao trách nhiệm.",
+        "ja": "基本的なことも以前より丁寧にやるようになりましたよ。",
+        "vi": "Công việc cơ bản cũng được làm cẩn thận hơn trước.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Hỗ trợ, không phải lập đội.",
+        "ja": "分からないことは先輩の職人にアドバイスもらったりしながら。",
+        "vi": "Vừa làm vừa xin lời khuyên của thợ đi trước khi không hiểu.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Chưa thực hiện.",
+        "ja": "みんなの給料にも反映してあげないとって考えている所です。",
+        "vi": "Đang nghĩ phải phản ánh vào lương mọi người.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "意欲を引き出す",
+        "reading": "いよくをひきだす",
+        "vi": "Khơi dậy động lực"
+      },
+      {
+        "ja": "仕入れ",
+        "reading": "しいれ",
+        "vi": "Nhập hàng"
+      },
+      {
+        "ja": "励み",
+        "reading": "はげみ",
+        "vi": "Nguồn động viên"
+      },
+      {
+        "ja": "単調",
+        "reading": "たんちょう",
+        "vi": "Đơn điệu"
+      },
+      {
+        "ja": "やりがい",
+        "reading": "やりがい",
+        "vi": "Ý nghĩa, sự đáng làm"
+      },
+      {
+        "ja": "反映",
+        "reading": "はんえい",
+        "vi": "Phản ánh"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てもらうようにする",
+        "vi": "Sắp xếp để người khác làm",
+        "connection": "Vて＋もらうようにする",
+        "nuance": "Chủ động thay đổi cách phân công.",
+        "ja": "やってもらうようにした",
+        "translation": "Đã giao cho họ làm.",
+        "example": "新人に企画を考えてもらうようにした。",
+        "exampleVi": "Đã giao người mới nghĩ ý tưởng."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Bắt đầu trở nên…",
+        "connection": "V thường＋ようになる",
+        "nuance": "Thay đổi hành vi theo thời gian.",
+        "ja": "丁寧にやるようになりました",
+        "translation": "Đã bắt đầu làm cẩn thận.",
+        "example": "自分で判断するようになった。",
+        "exampleVi": "Đã bắt đầu tự quyết định."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "してもらってた",
+        "standard": "してもらっていた",
+        "vi": "Trước đây vẫn giao làm"
+      },
+      {
+        "ja": "伸びてきてる",
+        "standard": "伸びてきている",
+        "vi": "Đang dần tăng"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "全部若手のスタッフに",
+        "vi": "Đã giao toàn bộ từ lên ý tưởng, nhập hàng đến sản xuất cho nhân viên trẻ.",
+        "role": "Biện pháp tạo động lực."
+      },
+      {
+        "ja": "それが励みになった",
+        "vi": "Có vẻ điều đó đã trở thành động lực.",
+        "role": "Xác nhận quan hệ nguyên nhân."
+      },
+      {
+        "ja": "以前より丁寧に",
+        "vi": "Công việc cơ bản cũng được làm cẩn thận hơn trước.",
+        "role": "Kết quả của việc giao trách nhiệm."
+      },
+      {
+        "ja": "アドバイスもらったり",
+        "vi": "Vừa làm vừa xin lời khuyên của thợ đi trước khi không hiểu.",
+        "role": "Hỗ trợ, không phải lập đội."
+      },
+      {
+        "ja": "考えている所",
+        "vi": "Đang nghĩ phải phản ánh vào lương mọi người.",
+        "role": "Chưa thực hiện."
+      }
+    ],
+    "biggestTrap": "Đảo nguyên nhân và kết quả; chọn tăng lương dù mới dự định.",
+    "transferableRule": "Với 何をしたことで, tìm hành động đã thực hiện và dấu hiệu kết quả như それが励みになった."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は子供へのスポーツの指導で大切なことは何だと言っていますか？",
+      "vi": "Chuyên gia nói điều gì quan trọng khi hướng dẫn trẻ chơi thể thao?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "体の発達に合った練習をさせること",
+      "vi": "Cho tập phù hợp phát triển cơ thể"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "なるべく小さいときから始めさせること",
+        "vi": "Cho bắt đầu càng nhỏ càng tốt",
+        "analysis": "Chỉ mô tả nhiều vận động viên bắt đầu sớm."
+      },
+      {
+        "index": 2,
+        "ja": "憧れの選手を目標とさせること",
+        "vi": "Cho lấy vận động viên ngưỡng mộ làm mục tiêu",
+        "analysis": "Mô tả động cơ của trẻ, không phải lời khuyên chính."
+      },
+      {
+        "index": 3,
+        "ja": "けがを乗り越えさせること",
+        "vi": "Cho vượt qua chấn thương",
+        "analysis": "Bài nói vượt qua luyện tập nghiêm khắc, không phải chấn thương."
+      },
+      {
+        "index": 4,
+        "ja": "体の発達に合った練習をさせること",
+        "vi": "Cho tập phù hợp phát triển cơ thể",
+        "analysis": "Đúng: luyện tập phải tương ứng với sự trưởng thành."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "幼少の頃からスポーツに打ち込んできたと言う人が少なくありません。",
+        "highlight": "少なくありません",
+        "vi": "Không ít người đã chuyên tâm thể thao từ nhỏ.",
+        "analysis": "Thông tin mở đầu, không phải khuyến nghị."
+      },
+      {
+        "ja": "体が未発達の段階で過度な練習を行うことでケガをし、苦しむ子供も多いんです。",
+        "highlight": "未発達の段階で過度な練習",
+        "vi": "Nhiều trẻ bị thương và khổ sở do tập quá mức khi cơ thể chưa phát triển.",
+        "analysis": "Nêu rủi ro."
+      },
+      {
+        "ja": "厳しい練習を乗り越えてこそ、栄冠を得られるのも確かですが、その練習は成長に応じたものでなければなりません。",
+        "highlight": "成長に応じたものでなければなりません",
+        "vi": "Đúng là vượt qua luyện tập nghiêm khắc mới đạt vinh quang, nhưng bài tập phải phù hợp sự phát triển.",
+        "analysis": "Luận điểm chính sau nhượng bộ."
+      },
+      {
+        "ja": "指導者や周囲の大人たちがそれをよく理解することが求められています。",
+        "highlight": "理解することが求められています",
+        "vi": "Người hướng dẫn và người lớn cần hiểu rõ điều đó.",
+        "analysis": "Nhấn mạnh trách nhiệm người lớn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Thông tin mở đầu, không phải khuyến nghị.",
+        "ja": "幼少の頃からスポーツに打ち込んできたと言う人が少なくありません。",
+        "vi": "Không ít người đã chuyên tâm thể thao từ nhỏ.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Nêu rủi ro.",
+        "ja": "体が未発達の段階で過度な練習を行うことでケガをし、苦しむ子供も多いんです。",
+        "vi": "Nhiều trẻ bị thương và khổ sở do tập quá mức khi cơ thể chưa phát triển.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Luận điểm chính sau nhượng bộ.",
+        "ja": "厳しい練習を乗り越えてこそ、栄冠を得られるのも確かですが、その練習は成長に応じたものでなければなりません。",
+        "vi": "Đúng là vượt qua luyện tập nghiêm khắc mới đạt vinh quang, nhưng bài tập phải phù hợp sự phát triển.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Nhấn mạnh trách nhiệm người lớn.",
+        "ja": "指導者や周囲の大人たちがそれをよく理解することが求められています。",
+        "vi": "Người hướng dẫn và người lớn cần hiểu rõ điều đó.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "打ち込む",
+        "reading": "うちこむ",
+        "vi": "Dốc sức"
+      },
+      {
+        "ja": "未発達",
+        "reading": "みはったつ",
+        "vi": "Chưa phát triển"
+      },
+      {
+        "ja": "過度",
+        "reading": "かど",
+        "vi": "Quá mức"
+      },
+      {
+        "ja": "乗り越える",
+        "reading": "のりこえる",
+        "vi": "Vượt qua"
+      },
+      {
+        "ja": "栄冠",
+        "reading": "えいかん",
+        "vi": "Vinh quang"
+      },
+      {
+        "ja": "成長に応じる",
+        "reading": "せいちょうにおうじる",
+        "vi": "Phù hợp sự phát triển"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てこそ",
+        "vi": "Chỉ khi… mới…",
+        "connection": "Vて＋こそ",
+        "nuance": "Nhấn mạnh điều kiện thiết yếu.",
+        "ja": "厳しい練習を乗り越えてこそ",
+        "translation": "Chỉ khi vượt qua luyện tập nghiêm khắc.",
+        "example": "実践してこそ身につく。",
+        "exampleVi": "Chỉ thực hành mới thành thạo."
+      },
+      {
+        "pattern": "～に応じた",
+        "vi": "Phù hợp với…",
+        "connection": "N＋に応じた＋N",
+        "nuance": "Điều chỉnh theo đối tượng.",
+        "ja": "成長に応じたもの",
+        "translation": "Điều phù hợp sự phát triển.",
+        "example": "能力に応じた研修を行う。",
+        "exampleVi": "Đào tạo phù hợp năng lực."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "少なくありません",
+        "vi": "Không ít người đã chuyên tâm thể thao từ nhỏ.",
+        "role": "Thông tin mở đầu, không phải khuyến nghị."
+      },
+      {
+        "ja": "未発達の段階で過度な練習",
+        "vi": "Nhiều trẻ bị thương và khổ sở do tập quá mức khi cơ thể chưa phát triển.",
+        "role": "Nêu rủi ro."
+      },
+      {
+        "ja": "成長に応じたものでなければなりません",
+        "vi": "Đúng là vượt qua luyện tập nghiêm khắc mới đạt vinh quang, nhưng bài tập phải phù hợp sự phát triển.",
+        "role": "Luận điểm chính sau nhượng bộ."
+      },
+      {
+        "ja": "理解することが求められています",
+        "vi": "Người hướng dẫn và người lớn cần hiểu rõ điều đó.",
+        "role": "Nhấn mạnh trách nhiệm người lớn."
+      }
+    ],
+    "biggestTrap": "Ghép từ けが với 乗り越える dù hai từ chỉ hai nội dung khác nhau.",
+    "transferableRule": "Nghe ですが và ～なければなりません để xác định khuyến nghị sau phần nhượng bộ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "館長はこの図書館にしかない特徴は何だと言っていますか？",
+      "vi": "Giám đốc nói đặc điểm chỉ thư viện này có là gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "歴史のある建物の活用",
+      "vi": "Tận dụng công trình có lịch sử"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "歴史のある建物の活用",
+        "vi": "Tận dụng công trình có lịch sử",
+        "analysis": "Đúng: dùng tường công trình lịch sử cho thư viện mới, chưa nơi nào khác có."
+      },
+      {
+        "index": 2,
+        "ja": "最新の自動貸し出しシステム",
+        "vi": "Hệ thống cho mượn tự động mới nhất",
+        "analysis": "Nhiều thư viện đã triển khai."
+      },
+      {
+        "index": 3,
+        "ja": "外の光を広く取り入れられる窓",
+        "vi": "Cửa sổ đón ánh sáng bên ngoài rộng khắp",
+        "analysis": "Tham khảo thư viện ở vùng nhiều tuyết khác."
+      },
+      {
+        "index": 4,
+        "ja": "段差がない設計",
+        "vi": "Thiết kế không chênh cốt",
+        "analysis": "Giống các thư viện khác trong thành phố."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "新しい図書館に古い建物の一部を使うというのはこれまで他にはない特色なんですよ。",
+        "highlight": "これまで他にはない特色",
+        "vi": "Dùng một phần công trình cũ trong thư viện mới là đặc trưng chưa nơi nào khác có.",
+        "analysis": "Đáp án duy nhất."
+      },
+      {
+        "ja": "最近導入している図書館も多いですが、当館でも最新のものを導入しました。",
+        "highlight": "図書館も多い",
+        "vi": "Gần đây nhiều thư viện đã triển khai, thư viện chúng tôi cũng lắp loại mới nhất.",
+        "analysis": "Không độc quyền."
+      },
+      {
+        "ja": "この窓の仕組みは他の雪の多い地域の図書館を参考にしました。",
+        "highlight": "他の雪の多い地域の図書館を参考に",
+        "vi": "Cơ chế cửa sổ tham khảo thư viện vùng nhiều tuyết khác.",
+        "analysis": "Có tiền lệ."
+      },
+      {
+        "ja": "市内の他の図書館と同様",
+        "highlight": "他の図書館と同様",
+        "vi": "Tương tự các thư viện khác trong thành phố.",
+        "analysis": "Loại thiết kế không bậc."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Đáp án duy nhất.",
+        "ja": "新しい図書館に古い建物の一部を使うというのはこれまで他にはない特色なんですよ。",
+        "vi": "Dùng một phần công trình cũ trong thư viện mới là đặc trưng chưa nơi nào khác có.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Không độc quyền.",
+        "ja": "最近導入している図書館も多いですが、当館でも最新のものを導入しました。",
+        "vi": "Gần đây nhiều thư viện đã triển khai, thư viện chúng tôi cũng lắp loại mới nhất.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Có tiền lệ.",
+        "ja": "この窓の仕組みは他の雪の多い地域の図書館を参考にしました。",
+        "vi": "Cơ chế cửa sổ tham khảo thư viện vùng nhiều tuyết khác.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Loại thiết kế không bậc.",
+        "ja": "市内の他の図書館と同様",
+        "vi": "Tương tự các thư viện khác trong thành phố.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "特色",
+        "reading": "とくしょく",
+        "vi": "Đặc trưng"
+      },
+      {
+        "ja": "尊重",
+        "reading": "そんちょう",
+        "vi": "Tôn trọng"
+      },
+      {
+        "ja": "導入",
+        "reading": "どうにゅう",
+        "vi": "Triển khai"
+      },
+      {
+        "ja": "返却",
+        "reading": "へんきゃく",
+        "vi": "Trả lại"
+      },
+      {
+        "ja": "段差",
+        "reading": "だんさ",
+        "vi": "Chênh lệch độ cao"
+      },
+      {
+        "ja": "仕組み",
+        "reading": "しくみ",
+        "vi": "Cơ chế"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にしかない",
+        "vi": "Chỉ có ở…",
+        "connection": "N＋にしかない",
+        "nuance": "Giới hạn tính duy nhất.",
+        "ja": "この図書館にしかない特徴",
+        "translation": "Đặc điểm chỉ thư viện này có.",
+        "example": "この地域にしかない文化だ。",
+        "exampleVi": "Văn hóa chỉ có ở vùng này."
+      },
+      {
+        "pattern": "～がち",
+        "vi": "Có xu hướng…",
+        "connection": "Vます bỏ ます＋がち",
+        "nuance": "Xu hướng thường không mong muốn.",
+        "ja": "室内が暗くなりがち",
+        "translation": "Trong nhà thường dễ tối.",
+        "example": "冬は運動不足になりがちだ。",
+        "exampleVi": "Mùa đông dễ thiếu vận động."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "これまで他にはない特色",
+        "vi": "Dùng một phần công trình cũ trong thư viện mới là đặc trưng chưa nơi nào khác có.",
+        "role": "Đáp án duy nhất."
+      },
+      {
+        "ja": "図書館も多い",
+        "vi": "Gần đây nhiều thư viện đã triển khai, thư viện chúng tôi cũng lắp loại mới nhất.",
+        "role": "Không độc quyền."
+      },
+      {
+        "ja": "他の雪の多い地域の図書館を参考に",
+        "vi": "Cơ chế cửa sổ tham khảo thư viện vùng nhiều tuyết khác.",
+        "role": "Có tiền lệ."
+      },
+      {
+        "ja": "他の図書館と同様",
+        "vi": "Tương tự các thư viện khác trong thành phố.",
+        "role": "Loại thiết kế không bậc."
+      }
+    ],
+    "biggestTrap": "Chọn tiện ích hiện đại hoặc hữu ích thay vì đặc điểm độc nhất.",
+    "transferableRule": "Với しかない, loại ngay các đặc điểm có dấu hiệu 他にも・参考に・同様."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何を提案していますか？",
+      "vi": "Người nam đang đề xuất điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "商品名を考え直すこと",
+      "vi": "Cân nhắc lại tên sản phẩm"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "甘さを抑えた味に変えること",
+        "vi": "Đổi sang vị ít ngọt hơn",
+        "analysis": "Độ ngọt là đặc trưng; ý kiến trái chiều có thể tạo chú ý."
+      },
+      {
+        "index": 2,
+        "ja": "価格を下げること",
+        "vi": "Giảm giá",
+        "analysis": "Người đánh giá vị cao cho là hợp lý; xét giá vốn cũng phù hợp."
+      },
+      {
+        "index": 3,
+        "ja": "商品名を考え直すこと",
+        "vi": "Cân nhắc lại tên sản phẩm",
+        "analysis": "Đúng: tên khó nhớ nên đề xuất xem xét đổi. Script lựa chọn ghi 教え直す, booklet ghi 考え直す."
+      },
+      {
+        "index": 4,
+        "ja": "せんでんのしかたを変えること",
+        "vi": "Thay đổi cách quảng bá",
+        "analysis": "Chỉ nêu yếu tố phụ thuộc, không trực tiếp đề xuất đổi quảng bá."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "甘さが特徴の商品ですし、賛否が拮抗するくらいの方が話題にはなるのかなと思います。",
+        "highlight": "賛否が拮抗する",
+        "vi": "Độ ngọt là đặc trưng, ý kiến khen chê cân bằng có thể tạo chủ đề bàn luận.",
+        "analysis": "Không đề xuất giảm ngọt."
+      },
+      {
+        "ja": "原価も考えると、適当だと思います。",
+        "highlight": "適当だと思います",
+        "vi": "Xét cả giá vốn thì tôi nghĩ mức giá phù hợp.",
+        "analysis": "Không đề xuất giảm giá."
+      },
+      {
+        "ja": "商品名の「アーマン」は記憶に残りにくいという声がありました。",
+        "highlight": "記憶に残りにくい",
+        "vi": "Có ý kiến rằng tên sản phẩm Aaman khó đọng lại trong trí nhớ.",
+        "analysis": "Vấn đề cần xử lý."
+      },
+      {
+        "ja": "宣伝の仕方次第ではありますが、変更を検討した方がよさそうです。",
+        "highlight": "変更を検討した方がよさそう",
+        "vi": "Dù còn tùy cách quảng bá, có vẻ nên xem xét thay đổi.",
+        "analysis": "Đề xuất đổi tên, nối với chủ đề câu trước."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Không đề xuất giảm ngọt.",
+        "ja": "甘さが特徴の商品ですし、賛否が拮抗するくらいの方が話題にはなるのかなと思います。",
+        "vi": "Độ ngọt là đặc trưng, ý kiến khen chê cân bằng có thể tạo chủ đề bàn luận.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Không đề xuất giảm giá.",
+        "ja": "原価も考えると、適当だと思います。",
+        "vi": "Xét cả giá vốn thì tôi nghĩ mức giá phù hợp.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Vấn đề cần xử lý.",
+        "ja": "商品名の「アーマン」は記憶に残りにくいという声がありました。",
+        "vi": "Có ý kiến rằng tên sản phẩm Aaman khó đọng lại trong trí nhớ.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Đề xuất đổi tên, nối với chủ đề câu trước.",
+        "ja": "宣伝の仕方次第ではありますが、変更を検討した方がよさそうです。",
+        "vi": "Dù còn tùy cách quảng bá, có vẻ nên xem xét thay đổi.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "試作品",
+        "reading": "しさくひん",
+        "vi": "Sản phẩm thử"
+      },
+      {
+        "ja": "試食",
+        "reading": "ししょく",
+        "vi": "Ăn thử"
+      },
+      {
+        "ja": "賛否",
+        "reading": "さんぴ",
+        "vi": "Tán thành và phản đối"
+      },
+      {
+        "ja": "拮抗",
+        "reading": "きっこう",
+        "vi": "Ngang sức"
+      },
+      {
+        "ja": "妥当",
+        "reading": "だとう",
+        "vi": "Hợp lý"
+      },
+      {
+        "ja": "原価",
+        "reading": "げんか",
+        "vi": "Giá vốn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～次第",
+        "vi": "Tùy thuộc vào…",
+        "connection": "N＋次第",
+        "nuance": "Kết quả phụ thuộc yếu tố.",
+        "ja": "宣伝の仕方次第",
+        "translation": "Tùy cách quảng bá.",
+        "example": "成果は準備次第だ。",
+        "exampleVi": "Kết quả tùy sự chuẩn bị."
+      },
+      {
+        "pattern": "～た方がよさそう",
+        "vi": "Có vẻ nên…",
+        "connection": "Vた＋方がよさそう",
+        "nuance": "Đề xuất mềm, chưa quyết định.",
+        "ja": "変更を検討した方がよさそうです",
+        "translation": "Có vẻ nên xem xét thay đổi.",
+        "example": "名称を見直した方がよさそうだ。",
+        "exampleVi": "Có vẻ nên xem lại tên."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "賛否が拮抗する",
+        "vi": "Độ ngọt là đặc trưng, ý kiến khen chê cân bằng có thể tạo chủ đề bàn luận.",
+        "role": "Không đề xuất giảm ngọt."
+      },
+      {
+        "ja": "適当だと思います",
+        "vi": "Xét cả giá vốn thì tôi nghĩ mức giá phù hợp.",
+        "role": "Không đề xuất giảm giá."
+      },
+      {
+        "ja": "記憶に残りにくい",
+        "vi": "Có ý kiến rằng tên sản phẩm Aaman khó đọng lại trong trí nhớ.",
+        "role": "Vấn đề cần xử lý."
+      },
+      {
+        "ja": "変更を検討した方がよさそう",
+        "vi": "Dù còn tùy cách quảng bá, có vẻ nên xem xét thay đổi.",
+        "role": "Đề xuất đổi tên, nối với chủ đề câu trước."
+      }
+    ],
+    "biggestTrap": "Nhầm từ 宣伝 ngay trước 変更 là đối tượng cần thay đổi.",
+    "transferableRule": "Theo dõi chủ đề đang bàn (商品名), phân biệt điều kiện 次第 với đề xuất ～た方がよさそう."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 2,
+    "questionId": "n1-2023-07-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2023-07-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "先生はこの授業で何を学ぶと言っていますか？",
+      "vi": "Giảng viên nói sẽ học gì trong môn này?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "人の心理が消費活動に与える影響",
+      "vi": "Ảnh hưởng tâm lý con người lên hoạt động tiêu dùng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "かへいの役割の変化",
+        "vi": "Sự thay đổi vai trò tiền tệ",
+        "analysis": "Mở đầu nói biến động giá trị tiền tệ, không phải trọng tâm môn."
+      },
+      {
+        "index": 2,
+        "ja": "世界全体の経済の動き",
+        "vi": "Diễn biến kinh tế toàn cầu",
+        "analysis": "Chỉ là bối cảnh rộng; không phải chủ đề được chọn."
+      },
+      {
+        "index": 3,
+        "ja": "国の政治的判断と経済の関係",
+        "vi": "Quan hệ quyết định chính trị quốc gia và kinh tế",
+        "analysis": "Được đánh giá quan trọng trong kinh tế học nói chung, sau đó chuyển trọng tâm."
+      },
+      {
+        "index": 4,
+        "ja": "人の心理が消費活動に与える影響",
+        "vi": "Ảnh hưởng tâm lý con người lên hoạt động tiêu dùng",
+        "analysis": "Đúng: động cơ, nhu cầu, mong muốn và giá trị quan liên quan kinh tế."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "特に世界情勢や政治的な判断はその国の経済に大きな影響を与えるため、とても重要なテーマです。",
+        "highlight": "重要なテーマ",
+        "vi": "Tình hình thế giới và quyết định chính trị tác động lớn đến kinh tế quốc gia nên là chủ đề quan trọng.",
+        "analysis": "Bối cảnh chung, chưa phải mục tiêu môn."
+      },
+      {
+        "ja": "その一方で、個人の行動が経済に及ぼす影響についても注目されるようになってきました。",
+        "highlight": "その一方で",
+        "vi": "Mặt khác, ảnh hưởng hành vi cá nhân tới kinh tế cũng ngày càng được chú ý.",
+        "analysis": "Chuyển trọng tâm."
+      },
+      {
+        "ja": "行動の根源的な動機となる欲求や願望、価値観といった心の動きが経済にどう関わるか考える必要があります。",
+        "highlight": "欲求や願望、価値観といった心の動き",
+        "vi": "Cần xem xét nhu cầu, mong muốn, giá trị quan và các chuyển động tâm lý làm động cơ hành vi liên quan thế nào tới kinh tế.",
+        "analysis": "Nội dung cụ thể."
+      },
+      {
+        "ja": "この授業では、その点に着目し、勉強していきたいと思います。",
+        "highlight": "この授業では、その点に着目し",
+        "vi": "Trong môn này, chúng ta sẽ tập trung vào điểm đó để học.",
+        "analysis": "Xác nhận phạm vi môn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Bối cảnh chung, chưa phải mục tiêu môn.",
+        "ja": "特に世界情勢や政治的な判断はその国の経済に大きな影響を与えるため、とても重要なテーマです。",
+        "vi": "Tình hình thế giới và quyết định chính trị tác động lớn đến kinh tế quốc gia nên là chủ đề quan trọng.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Chuyển trọng tâm.",
+        "ja": "その一方で、個人の行動が経済に及ぼす影響についても注目されるようになってきました。",
+        "vi": "Mặt khác, ảnh hưởng hành vi cá nhân tới kinh tế cũng ngày càng được chú ý.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Nội dung cụ thể.",
+        "ja": "行動の根源的な動機となる欲求や願望、価値観といった心の動きが経済にどう関わるか考える必要があります。",
+        "vi": "Cần xem xét nhu cầu, mong muốn, giá trị quan và các chuyển động tâm lý làm động cơ hành vi liên quan thế nào tới kinh tế.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Xác nhận phạm vi môn.",
+        "ja": "この授業では、その点に着目し、勉強していきたいと思います。",
+        "vi": "Trong môn này, chúng ta sẽ tập trung vào điểm đó để học.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      },
+      {
+        "ja": "供給",
+        "reading": "きょうきゅう",
+        "vi": "Cung"
+      },
+      {
+        "ja": "貨幣価値",
+        "reading": "かへいかち",
+        "vi": "Giá trị tiền tệ"
+      },
+      {
+        "ja": "及ぼす",
+        "reading": "およぼす",
+        "vi": "Gây ảnh hưởng"
+      },
+      {
+        "ja": "根源的",
+        "reading": "こんげんてき",
+        "vi": "Mang tính căn nguyên"
+      },
+      {
+        "ja": "着目",
+        "reading": "ちゃくもく",
+        "vi": "Tập trung chú ý"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～における",
+        "vi": "Trong…",
+        "connection": "N＋における＋N",
+        "nuance": "Giới hạn phạm vi.",
+        "ja": "需要と供給における貨幣価値の変化",
+        "translation": "Biến động giá trị tiền tệ trong cung cầu.",
+        "example": "市場における競争を分析する。",
+        "exampleVi": "Phân tích cạnh tranh trên thị trường."
+      },
+      {
+        "pattern": "～といった",
+        "vi": "Những… như…",
+        "connection": "N＋といった＋N",
+        "nuance": "Nêu ví dụ đại diện.",
+        "ja": "欲求や願望、価値観といった心の動き",
+        "translation": "Các chuyển động tâm lý như nhu cầu, mong muốn, giá trị quan.",
+        "example": "価格や品質といった要因を調べる。",
+        "exampleVi": "Khảo sát yếu tố như giá và chất lượng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "重要なテーマ",
+        "vi": "Tình hình thế giới và quyết định chính trị tác động lớn đến kinh tế quốc gia nên là chủ đề quan trọng.",
+        "role": "Bối cảnh chung, chưa phải mục tiêu môn."
+      },
+      {
+        "ja": "その一方で",
+        "vi": "Mặt khác, ảnh hưởng hành vi cá nhân tới kinh tế cũng ngày càng được chú ý.",
+        "role": "Chuyển trọng tâm."
+      },
+      {
+        "ja": "欲求や願望、価値観といった心の動き",
+        "vi": "Cần xem xét nhu cầu, mong muốn, giá trị quan và các chuyển động tâm lý làm động cơ hành vi liên quan thế nào tới kinh tế.",
+        "role": "Nội dung cụ thể."
+      },
+      {
+        "ja": "この授業では、その点に着目し",
+        "vi": "Trong môn này, chúng ta sẽ tập trung vào điểm đó để học.",
+        "role": "Xác nhận phạm vi môn."
+      }
+    ],
+    "biggestTrap": "Chọn chủ đề được gọi là quan trọng ở đầu bài thay vì nội dung môn học.",
+    "transferableRule": "Nghe その一方で để nhận diện chuyển ý và truy ngược その点 sau この授業では."
   }
 ]
