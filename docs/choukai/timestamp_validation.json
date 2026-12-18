@@ -1,0 +1,1152 @@
+{
+  "total_expected_questions": 1101,
+  "total_extracted_timestamps": 1101,
+  "total_verified": 1101,
+  "total_unverified": 0,
+  "missing_question_ids": [],
+  "duplicate_question_ids": [],
+  "invalid_timestamps": [],
+  "unresolved_cases": [],
+  "known_exceptions": [
+    {
+      "exam_period": "2013-12",
+      "mondai": 1,
+      "question_ids": [
+        "n1-2013-12-m01-q1",
+        "n1-2013-12-m01-q2"
+      ],
+      "status": "resolved_in_original_mp3",
+      "local_asr_evidence": [
+        {
+          "start": 3.32,
+          "end": 8.08,
+          "text": "1番 男の学生と女の学生が話しています"
+        },
+        {
+          "start": 8.92,
+          "end": 12.58,
+          "text": "男の学生はこの後まずどうしますか"
+        },
+        {
+          "start": 64.0,
+          "end": 64.32,
+          "text": "見てみる"
+        },
+        {
+          "start": 69.82,
+          "end": 73.7,
+          "text": "男の学生はこの後まずどうしますか"
+        },
+        {
+          "start": 87.9,
+          "end": 94.84,
+          "text": "2番 会社で男の人と課長が新商品のパンフレットについて話しています"
+        },
+        {
+          "start": 95.86,
+          "end": 98.98,
+          "text": "男の人はこの後まず何をしなき"
+        },
+        {
+          "start": 149.0,
+          "end": 149.48,
+          "text": "わかりました"
+        },
+        {
+          "start": 155.4,
+          "end": 159.58,
+          "text": "男の人はこの後まず何をしなければなりませんか"
+        },
+        {
+          "start": 173.32,
+          "end": 174.06,
+          "text": "3番"
+        },
+        {
+          "start": 174.96,
+          "end": 178.98,
+          "text": "夏祭りのミーティングで男の学生と女の学生"
+        }
+      ],
+      "note": "No interpolation. The TXT-to-audio offset changes at Q3 because Q1 is truncated and Q2 is absent from the TXT."
+    },
+    {
+      "exam_period": "2016-07",
+      "mondai": 5,
+      "question_ids": [
+        "n1-2016-07-m05-q3-1",
+        "n1-2016-07-m05-q3-2"
+      ],
+      "status": "first_play_only",
+      "repeat_delay_seconds": 177.006,
+      "second_play_cue_seconds": 469.566
+    },
+    {
+      "exam_period": "2017-07",
+      "mondai": 5,
+      "question_ids": [
+        "n1-2017-07-m05-q3-1",
+        "n1-2017-07-m05-q3-2"
+      ],
+      "status": "accepted_limitation",
+      "note": "Both questions and the complete shared dialogue are audible. The interval ends at decoded EOF, with the previously accepted short final answer wait."
+    },
+    {
+      "exam_period": "2025-07",
+      "mondai": 5,
+      "question_ids": [
+        "n1-2025-07-m05-q2-1",
+        "n1-2025-07-m05-q2-2"
+      ],
+      "status": "verified_in_original_mp3",
+      "note": "The tail does not share the Sequence offset. Targeted local Japanese ASR located both closing questions on the published MP3."
+    }
+  ],
+  "source_commit_sha": "d37ed3a941359021e210b1f322cd1322a7e70a99",
+  "counts_by_mondai": {
+    "1": {
+      "verified": 184
+    },
+    "2": {
+      "verified": 209
+    },
+    "3": {
+      "verified": 181
+    },
+    "4": {
+      "verified": 411
+    },
+    "5": {
+      "verified": 116
+    }
+  },
+  "frame_rate": {
+    "sequence_interpretation": "30000/1001 drop-frame (inferred from Premiere semicolons, 0 forbidden dropped timecode labels, and timing agreement with independent audio anchors; project metadata unavailable)",
+    "rollover_days": 1,
+    "frame_rate_crosscheck": "230 independent Mondai 4 intervals had median 0.047 s absolute drift with this interpretation versus 0.279 s at 29.97 non-drop."
+  },
+  "validation_method": {
+    "published_tracks_validated": 160,
+    "duration_source": "Actual decoded timeline capped by the matching manifest duration; FFprobe stream/container estimates overstate some VBR files.",
+    "new_boundary_convention": "Start at the matching pause end with 0.15 s cue pre-roll where supported. End at the next question boundary or at the decoded Mondai end, except confirmed overrides. Shared Mondai 5 subquestions use one interval.",
+    "verified_meaning": "Previously verified repository interval, or a supported independent combination of content matching, original acoustic boundary, verified section index, or targeted local Japanese speech recognition. Candidate intervals are clearly marked.",
+    "inherited_minor_overlaps": [
+      {
+        "question_ids": [
+          "n1-2015-12-m04-q1",
+          "n1-2015-12-m04-q2"
+        ],
+        "overlap_seconds": 0.01,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2016-07-m04-q3",
+          "n1-2016-07-m04-q4"
+        ],
+        "overlap_seconds": 0.002,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2017-07-m03-q1",
+          "n1-2017-07-m03-q2"
+        ],
+        "overlap_seconds": 0.038,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2021-12-m04-q6",
+          "n1-2021-12-m04-q7"
+        ],
+        "overlap_seconds": 0.002,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2021-12-m04-q11",
+          "n1-2021-12-m04-q12"
+        ],
+        "overlap_seconds": 0.002,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2025-12-m03-q1",
+          "n1-2025-12-m03-q2"
+        ],
+        "overlap_seconds": 0.004,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      },
+      {
+        "question_ids": [
+          "n1-2025-12-m03-q3",
+          "n1-2025-12-m03-q4"
+        ],
+        "overlap_seconds": 0.002,
+        "reason": "Preserved a sub-50-ms overlap of two already verified source intervals."
+      }
+    ]
+  },
+  "calibration_by_track": {
+    "N1_2010-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 85.314333,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 689.58
+    },
+    "N1_2010-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 774.916967,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 962.9
+    },
+    "N1_2010-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 1777.384467,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 714.202
+    },
+    "N1_2010-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 2491.598267,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 549.604
+    },
+    "N1_2010-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 3041.251067,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 461.18
+    },
+    "N1_2010-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 3512.842667,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 479.7
+    },
+    "N1_2010-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 3992.504567,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 887.76
+    },
+    "N1_2010-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 4916.383133,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 5,
+      "decoded_duration_seconds": 594.991
+    },
+    "N1_2010-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 5511.367467,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 506.395
+    },
+    "N1_2010-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 6017.832533,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 459.775
+    },
+    "N1_2011-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 6488.655533,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 568.869
+    },
+    "N1_2011-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 7057.564533,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 799.582
+    },
+    "N1_2011-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 7896.813333,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 608.223
+    },
+    "N1_2011-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 8505.047067,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 442.032
+    },
+    "N1_2011-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 8947.108867,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 456.53
+    },
+    "N1_2011-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 9416.039967,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 575.242
+    },
+    "N1_2011-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 9991.272367,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 997.329
+    },
+    "N1_2011-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 11028.132233,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 815.035
+    },
+    "N1_2011-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 11843.1658,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 524.422
+    },
+    "N1_2011-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 12367.556467,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 521.052
+    },
+    "N1_2012-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 12901.4085,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 585.587
+    },
+    "N1_2012-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 13487.075367,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 949.708
+    },
+    "N1_2012-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 14476.304567,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 659.475
+    },
+    "N1_2012-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 15135.876867,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 550.519
+    },
+    "N1_2012-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 15686.2876,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 507.495
+    },
+    "N1_2012-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 16214.892067,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 547.161
+    },
+    "N1_2012-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 16762.112033,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 734.067
+    },
+    "N1_2012-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 17496.091967,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 5,
+      "decoded_duration_seconds": 573.297
+    },
+    "N1_2012-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 18069.424767,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 12,
+      "decoded_duration_seconds": 375.707
+    },
+    "N1_2012-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 18445.133433,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 422.362
+    },
+    "N1_2014-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 18877.592067,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 585.378
+    },
+    "N1_2014-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 19462.9435,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 815.229
+    },
+    "N1_2014-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 20278.0771,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 605.115
+    },
+    "N1_2014-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 20883.289133,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 478.76
+    },
+    "N1_2014-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 21362.033967,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 3,
+      "decoded_duration_seconds": 480.406
+    },
+    "N1_2013-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 22332.643667,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 836.833
+    },
+    "N1_2013-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 23169.399667,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 4,
+      "decoded_duration_seconds": 475.835
+    },
+    "N1_2013-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 23645.3117,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 475.443
+    },
+    "N1_2013-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 24120.7367,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 467.11
+    },
+    "N1_2013-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 24661.5689,
+      "matching_pause_count": 0,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 507.533
+    },
+    "N1_2013-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 25169.0446,
+      "matching_pause_count": 1,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 651.651
+    },
+    "N1_2013-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 25829.176267,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 676.455
+    },
+    "N1_2013-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 26496.985133,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 415.204
+    },
+    "N1_2013-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 26915.877367,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 538.398
+    },
+    "N1_2014-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 27464.367,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 588.121
+    },
+    "N1_2014-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 28052.491133,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 820.506
+    },
+    "N1_2014-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 28873.010833,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 573.036
+    },
+    "N1_2014-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 29446.0667,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 471.838
+    },
+    "N1_2014-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 29917.888,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 442.189
+    },
+    "N1_2015-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 30378.414433,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 622.655
+    },
+    "N1_2015-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 31001.146833,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 848.353
+    },
+    "N1_2015-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 31849.4277,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 647.433
+    },
+    "N1_2015-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 32496.9245,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 491.639
+    },
+    "N1_2015-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 32988.588967,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 521.601
+    },
+    "N1_2015-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 33581.160767,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 759.168
+    },
+    "N1_2015-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 34340.228433,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 7,
+      "decoded_duration_seconds": 981.252
+    },
+    "N1_2015-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 35360.463,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 688.123
+    },
+    "N1_2015-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 36048.608767,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 553.339
+    },
+    "N1_2015-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 36601.9323,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 559.135
+    },
+    "N1_2016-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 37171.020633,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 666.305
+    },
+    "N1_2016-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 37837.3396,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 878.132
+    },
+    "N1_2016-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 38715.439467,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 603.756
+    },
+    "N1_2016-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 39319.29,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 14,
+      "decoded_duration_seconds": 502.688
+    },
+    "N1_2016-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 39821.9722,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 646.388
+    },
+    "N1_2016-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 40540.926533,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 675.448
+    },
+    "N1_2016-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 41216.3422,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 921.365
+    },
+    "N1_2016-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 42178.318033,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 639.753
+    },
+    "N1_2016-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 42818.107533,
+      "matching_pause_count": 14,
+      "verified_alignment_anchor_count": 8,
+      "decoded_duration_seconds": 513.32
+    },
+    "N1_2016-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 43331.445867,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 572.409
+    },
+    "N1_2017-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 43976.257933,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 722.26
+    },
+    "N1_2017-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 44698.477367,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 809.77
+    },
+    "N1_2017-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 45547.901067,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 687.4
+    },
+    "N1_2017-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 46235.321033,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 12,
+      "decoded_duration_seconds": 485.657
+    },
+    "N1_2017-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 46751.202267,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 551.825
+    },
+    "N1_2017-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 47375.4727,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 581.878
+    },
+    "N1_2017-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 47957.3741,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 747.05
+    },
+    "N1_2017-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 48744.029267,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 647.903
+    },
+    "N1_2017-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 49391.969733,
+      "matching_pause_count": 12,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 481.738
+    },
+    "N1_2017-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 49878.169833,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 513.242
+    },
+    "N1_2018-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 50466.492933,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 610.128
+    },
+    "N1_2018-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 51076.5333,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 695.7
+    },
+    "N1_2018-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 51811.871133,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 641.215
+    },
+    "N1_2018-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 52453.1056,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 12,
+      "decoded_duration_seconds": 488.575
+    },
+    "N1_2018-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 52941.686867,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 545.347
+    },
+    "N1_2018-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 53552.2278,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 607.53
+    },
+    "N1_2018-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 54159.768933,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 769.855
+    },
+    "N1_2018-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 54969.3061,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 647.381
+    },
+    "N1_2018-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 55616.7333,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 11,
+      "decoded_duration_seconds": 470.14
+    },
+    "N1_2018-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 56086.8788,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 565.017
+    },
+    "N1_2019-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 56733.652133,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 606.198
+    },
+    "N1_2019-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 57339.853467,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 750.054
+    },
+    "N1_2019-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 58129.511167,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 676.377
+    },
+    "N1_2019-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 58805.898533,
+      "matching_pause_count": 12,
+      "verified_alignment_anchor_count": 12,
+      "decoded_duration_seconds": 496.079
+    },
+    "N1_2019-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 59302.034433,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 540.54
+    },
+    "N1_2019-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 59843.970233,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 578.904
+    },
+    "N1_2019-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 60422.949333,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 743.88
+    },
+    "N1_2019-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 61166.8658,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 610.549
+    },
+    "N1_2019-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 61777.4157,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 449.749
+    },
+    "N1_2019-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 62227.098167,
+      "matching_pause_count": 3,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 514.453
+    },
+    "N1_2020-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 62748.9063,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 586.68
+    },
+    "N1_2020-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 63335.5824,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 851.232
+    },
+    "N1_2020-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 64186.856067,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 611.389
+    },
+    "N1_2020-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 64798.236867,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 467.029
+    },
+    "N1_2020-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 65265.263467,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 345.517
+    },
+    "N1_2021-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 65685.3482,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 598.282
+    },
+    "N1_2021-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 66283.577667,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 883.722
+    },
+    "N1_2021-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 67206.927567,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 697.666
+    },
+    "N1_2021-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 67904.6515,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 5,
+      "decoded_duration_seconds": 467.423
+    },
+    "N1_2021-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 68372.132067,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 400.576
+    },
+    "N1_2021-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 68840.8427,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 680.124
+    },
+    "N1_2021-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 69520.9688,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 1031.68
+    },
+    "N1_2021-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 70592.2898,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 6,
+      "decoded_duration_seconds": 734.186
+    },
+    "N1_2021-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 71326.482367,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 13,
+      "decoded_duration_seconds": 514.235
+    },
+    "N1_2021-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 71840.8142,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 397.728
+    },
+    "N1_2022-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 72312.2187,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 581.486
+    },
+    "N1_2022-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 72893.6761,
+      "matching_pause_count": 7,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 948.323
+    },
+    "N1_2022-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 73881.746133,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 678.519
+    },
+    "N1_2022-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 74560.273333,
+      "matching_pause_count": 13,
+      "verified_alignment_anchor_count": 12,
+      "decoded_duration_seconds": 485.735
+    },
+    "N1_2022-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 75046.096367,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 386.444
+    },
+    "N1_2022-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 75500.542233,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 604.944
+    },
+    "N1_2022-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 76105.446,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 887.301
+    },
+    "N1_2022-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 77032.419033,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 5,
+      "decoded_duration_seconds": 659.084
+    },
+    "N1_2022-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 77691.523233,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 11,
+      "decoded_duration_seconds": 457.81
+    },
+    "N1_2022-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 78149.312833,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 399.27
+    },
+    "N1_2023-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 78556.9687,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 469.29
+    },
+    "N1_2023-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 79026.244033,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 719.673
+    },
+    "N1_2023-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 79745.4659,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 4,
+      "decoded_duration_seconds": 484.951
+    },
+    "N1_2023-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 80230.8208,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 344.595
+    },
+    "N1_2023-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 80574.9551,
+      "matching_pause_count": 1,
+      "verified_alignment_anchor_count": 2,
+      "decoded_duration_seconds": 307.057
+    },
+    "N1_2023-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 80948.0316,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 577.698
+    },
+    "N1_2023-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 81525.7254,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 901.904
+    },
+    "N1_2023-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 82463.0138,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 650.855
+    },
+    "N1_2023-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 83113.745133,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 434.901
+    },
+    "N1_2023-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 83548.1474,
+      "matching_pause_count": 1,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 374.427
+    },
+    "N1_2026-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 83995.842633,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 564.611
+    },
+    "N1_2026-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 84560.523233,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 833.567
+    },
+    "N1_2026-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 85429.3267,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 578.847
+    },
+    "N1_2026-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 86008.166233,
+      "matching_pause_count": 10,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 430.811
+    },
+    "N1_2026-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 86440.181233,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 382.328
+    },
+    "N1_2025-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 86916.32,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 594.991
+    },
+    "N1_2025-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 87511.294367,
+      "matching_pause_count": 6,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 901.251
+    },
+    "N1_2025-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 88452.2018,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 5,
+      "decoded_duration_seconds": 649.418
+    },
+    "N1_2025-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 89101.649667,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 11,
+      "decoded_duration_seconds": 476.488
+    },
+    "N1_2025-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 89578.220533,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 382.604
+    },
+    "N1_2025-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 90031.118467,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 547.5
+    },
+    "N1_2025-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 90578.601967,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 785.58
+    },
+    "N1_2025-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 91399.377433,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 4,
+      "decoded_duration_seconds": 557.337
+    },
+    "N1_2025-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 91956.738833,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 417.738
+    },
+    "N1_2024-07_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 92807.271867,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 594.913
+    },
+    "N1_2024-07_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 93402.1794,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 856.581
+    },
+    "N1_2024-07_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 94293.999133,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 616.06
+    },
+    "N1_2024-07_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 94909.989133,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 414.186
+    },
+    "N1_2024-07_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 95325.464367,
+      "matching_pause_count": 2,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 394.829
+    },
+    "N1_2024-12_M01.mp3": {
+      "sequence_to_mp3_offset_seconds": 95789.2075,
+      "matching_pause_count": 4,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 564.144
+    },
+    "N1_2024-12_M02.mp3": {
+      "sequence_to_mp3_offset_seconds": 96353.330967,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 0,
+      "decoded_duration_seconds": 857.928
+    },
+    "N1_2024-12_M03.mp3": {
+      "sequence_to_mp3_offset_seconds": 97273.415633,
+      "matching_pause_count": 5,
+      "verified_alignment_anchor_count": 4,
+      "decoded_duration_seconds": 641.893
+    },
+    "N1_2024-12_M04.mp3": {
+      "sequence_to_mp3_offset_seconds": 97915.328167,
+      "matching_pause_count": 11,
+      "verified_alignment_anchor_count": 10,
+      "decoded_duration_seconds": 451.909
+    },
+    "N1_2024-12_M05.mp3": {
+      "sequence_to_mp3_offset_seconds": 98366.664367,
+      "matching_pause_count": 1,
+      "verified_alignment_anchor_count": 1,
+      "decoded_duration_seconds": 401.629
+    }
+  },
+  "piecewise_calibration": {
+    "N1_2013-12_M01.mp3": {
+      "from_question_3_offset_seconds": 21742.993733,
+      "question_1_question_2": "Targeted original audio rather than projecting compressed Sequence text."
+    },
+    "N1_2025-07_M05.mp3": {
+      "before_shared_group_offset_seconds": 92375.767467,
+      "shared_group": "Closing questions verified on original audio; no single offset claimed for the tail."
+    }
+  }
+}
