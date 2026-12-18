@@ -34956,5 +34956,1064 @@
     ],
     "biggestTrap": "Chọn lợi ích vật lý được giải thích chi tiết hơn thay vì nguyên nhân thay đổi sở thích gần đây.",
     "transferableRule": "Bám 今・ここ数年 và quan hệ ということで; もともと báo hiệu lợi ích vốn có."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 3,
+    "questionId": "n1-2022-12-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m03-q1-1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長が言いたいことはなんですか。",
+      "vi": "Giám đốc muốn truyền đạt điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "新しいアイディアを出してほしい。",
+      "vi": "Muốn đưa ra ý tưởng mới"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "会社の業績を回復させてほしい。",
+        "vi": "Muốn nhân viên khôi phục kết quả kinh doanh",
+        "analysis": "Doanh số sản phẩm hiện có vẫn tốt; không phải yêu cầu phục hồi."
+      },
+      {
+        "index": 2,
+        "ja": "会社の伝統を大事にしてほしい。",
+        "vi": "Muốn coi trọng truyền thống công ty",
+        "analysis": "Ngược lại, giám đốc yêu cầu không bám víu truyền thống."
+      },
+      {
+        "index": 3,
+        "ja": "新しいアイディアを出してほしい。",
+        "vi": "Muốn đưa ra ý tưởng mới",
+        "analysis": "Đúng: khuyến khích đề xuất cái chưa từng có và không sợ phê bình."
+      },
+      {
+        "index": 4,
+        "ja": "新しく開発した商品をヒットさせてほしい。",
+        "vi": "Muốn biến sản phẩm mới phát triển thành sản phẩm ăn khách",
+        "analysis": "Việc thiếu sản phẩm ăn khách là bối cảnh; không yêu cầu quảng bá một sản phẩm đã phát triển."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "このところ新たなヒット商品が出せていません。",
+        "highlight": "新たなヒット商品が出せていません",
+        "vi": "Gần đây chưa tạo được sản phẩm ăn khách mới.",
+        "analysis": "Nêu vấn đề mở đầu."
+      },
+      {
+        "ja": "既存の商品の売り上げは順調ですが、会社が飛躍するためには、新しいものを生み出す必要があります。",
+        "highlight": "新しいものを生み出す必要があります",
+        "vi": "Doanh số sản phẩm hiện có vẫn tốt, nhưng để công ty phát triển vượt bậc cần tạo ra cái mới.",
+        "analysis": "Chuyển từ hiện trạng sang yêu cầu đổi mới."
+      },
+      {
+        "ja": "伝統にしがみつかず、これまでにないものを提案することは新しい文化の創造だと言っても過言ではありません。",
+        "highlight": "これまでにないものを提案する",
+        "vi": "Không bám víu truyền thống, đề xuất cái chưa từng có có thể gọi là sáng tạo văn hóa mới mà không hề quá lời.",
+        "analysis": "Khẳng định giá trị của ý tưởng mới."
+      },
+      {
+        "ja": "みなさん、批判を恐れずにどんどん挑戦してください。",
+        "highlight": "批判を恐れずに",
+        "vi": "Mọi người hãy mạnh dạn thử thách mà không sợ phê bình.",
+        "analysis": "Lời kêu gọi trực tiếp."
+      },
+      {
+        "ja": "周囲に驚かれるようなものこそ、会社にとっては宝なのです。",
+        "highlight": "ものこそ",
+        "vi": "Chính những thứ khiến người xung quanh ngạc nhiên mới là báu vật đối với công ty.",
+        "analysis": "Ví dụ máy tính và chữ viết tay dẫn đến kết luận về đổi mới."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Nêu vấn đề mở đầu.",
+        "ja": "このところ新たなヒット商品が出せていません。",
+        "vi": "Gần đây chưa tạo được sản phẩm ăn khách mới.",
+        "key": false
+      },
+      {
+        "label": "展開",
+        "meaning": "Chuyển từ hiện trạng sang yêu cầu đổi mới.",
+        "ja": "既存の商品の売り上げは順調ですが、会社が飛躍するためには、新しいものを生み出す必要があります。",
+        "vi": "Doanh số sản phẩm hiện có vẫn tốt, nhưng để công ty phát triển vượt bậc cần tạo ra cái mới.",
+        "key": true
+      },
+      {
+        "label": "要旨",
+        "meaning": "Khẳng định giá trị của ý tưởng mới.",
+        "ja": "伝統にしがみつかず、これまでにないものを提案することは新しい文化の創造だと言っても過言ではありません。",
+        "vi": "Không bám víu truyền thống, đề xuất cái chưa từng có có thể gọi là sáng tạo văn hóa mới mà không hề quá lời.",
+        "key": true
+      },
+      {
+        "label": "要旨",
+        "meaning": "Lời kêu gọi trực tiếp.",
+        "ja": "みなさん、批判を恐れずにどんどん挑戦してください。",
+        "vi": "Mọi người hãy mạnh dạn thử thách mà không sợ phê bình.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Ví dụ máy tính và chữ viết tay dẫn đến kết luận về đổi mới.",
+        "ja": "周囲に驚かれるようなものこそ、会社にとっては宝なのです。",
+        "vi": "Chính những thứ khiến người xung quanh ngạc nhiên mới là báu vật đối với công ty.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "既存",
+        "reading": "きそん",
+        "vi": "Hiện có"
+      },
+      {
+        "ja": "順調",
+        "reading": "じゅんちょう",
+        "vi": "Thuận lợi"
+      },
+      {
+        "ja": "飛躍",
+        "reading": "ひやく",
+        "vi": "Phát triển vượt bậc"
+      },
+      {
+        "ja": "生み出す",
+        "reading": "うみだす",
+        "vi": "Tạo ra"
+      },
+      {
+        "ja": "しがみつく",
+        "reading": "しがみつく",
+        "vi": "Bám víu"
+      },
+      {
+        "ja": "過言",
+        "reading": "かごん",
+        "vi": "Lời nói quá"
+      },
+      {
+        "ja": "奇抜",
+        "reading": "きばつ",
+        "vi": "Độc đáo, khác thường"
+      },
+      {
+        "ja": "批判",
+        "reading": "ひはん",
+        "vi": "Phê bình"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～と言っても過言ではない",
+        "vi": "Nói rằng… cũng không quá",
+        "connection": "Thể thường＋と言っても過言ではない",
+        "nuance": "Khẳng định mạnh một nhận định.",
+        "ja": "新しい文化の創造だと言っても過言ではありません",
+        "translation": "Gọi là sáng tạo văn hóa mới cũng không quá.",
+        "example": "画期的な改革だと言っても過言ではない。",
+        "exampleVi": "Gọi là cải cách đột phá cũng không quá."
+      },
+      {
+        "pattern": "～こそ",
+        "vi": "Chính… mới…",
+        "connection": "N＋こそ",
+        "nuance": "Nhấn mạnh đối tượng trọng tâm.",
+        "ja": "周囲に驚かれるようなものこそ",
+        "translation": "Chính những thứ khiến người xung quanh ngạc nhiên.",
+        "example": "失敗こそ成長のきっかけだ。",
+        "exampleVi": "Chính thất bại là cơ hội trưởng thành."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "新たなヒット商品が出せていません",
+        "vi": "Gần đây chưa tạo được sản phẩm ăn khách mới.",
+        "role": "Nêu vấn đề mở đầu."
+      },
+      {
+        "ja": "新しいものを生み出す必要があります",
+        "vi": "Doanh số sản phẩm hiện có vẫn tốt, nhưng để công ty phát triển vượt bậc cần tạo ra cái mới.",
+        "role": "Chuyển từ hiện trạng sang yêu cầu đổi mới."
+      },
+      {
+        "ja": "これまでにないものを提案する",
+        "vi": "Không bám víu truyền thống, đề xuất cái chưa từng có có thể gọi là sáng tạo văn hóa mới mà không hề quá lời.",
+        "role": "Khẳng định giá trị của ý tưởng mới."
+      },
+      {
+        "ja": "批判を恐れずに",
+        "vi": "Mọi người hãy mạnh dạn thử thách mà không sợ phê bình.",
+        "role": "Lời kêu gọi trực tiếp."
+      },
+      {
+        "ja": "ものこそ",
+        "vi": "Chính những thứ khiến người xung quanh ngạc nhiên mới là báu vật đối với công ty.",
+        "role": "Ví dụ máy tính và chữ viết tay dẫn đến kết luận về đổi mới."
+      }
+    ],
+    "biggestTrap": "Bám từ ヒット商品 ở đầu bài rồi chọn mục tiêu bán hàng thay vì thông điệp sáng tạo.",
+    "transferableRule": "Nghe が để nhận diện chuyển ý, sau đó tìm lời kêu gọi và kết luận có こそ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 3,
+    "questionId": "n1-2022-12-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m03-q2-2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "俳優は何について話していますか。",
+      "vi": "Diễn viên đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "役を演じる上で気をつけたこと。",
+      "vi": "Những điều chú ý khi diễn vai"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "今回の役を引き受けた経緯。",
+        "vi": "Quá trình nhận vai diễn lần này",
+        "analysis": "Chỉ nhắc lúc nhận lời đã mong chờ quay trên núi, không kể quá trình nhận vai."
+      },
+      {
+        "index": 2,
+        "ja": "役を演じる上で気をつけたこと。",
+        "vi": "Những điều chú ý khi diễn vai",
+        "analysis": "Đúng: quản lý sức khỏe khi quay, diễn tự nhiên như người chưa quen núi và truyền tải sức hấp dẫn của leo núi."
+      },
+      {
+        "index": 3,
+        "ja": "山での撮影の面白さ。",
+        "vi": "Điều thú vị khi quay trên núi",
+        "analysis": "Sở thích leo núi là bối cảnh giải thích khó khăn khi diễn, không phải chủ đề chính."
+      },
+      {
+        "index": 4,
+        "ja": "登山家との交流の思い出。",
+        "vi": "Kỷ niệm giao lưu với người leo núi",
+        "analysis": "Các câu chuyện được tham khảo để diễn tốt, không kể kỷ niệm giao lưu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "標高の高い場所での撮影ということで、体調管理には気を遣いましたね。",
+        "highlight": "体調管理には気を遣いました",
+        "vi": "Vì quay ở nơi có độ cao lớn nên tôi chú ý quản lý sức khỏe.",
+        "analysis": "Điểm chú ý trong quá trình quay."
+      },
+      {
+        "ja": "この役は、始めは山の知識がほとんどない設定なんですが、実は僕自身は登山が大好きで。",
+        "highlight": "実は僕自身は登山が大好き",
+        "vi": "Vai này ban đầu gần như không biết gì về núi, nhưng bản thân tôi lại rất thích leo núi.",
+        "analysis": "Mâu thuẫn giữa nhân vật và diễn viên."
+      },
+      {
+        "ja": "なので、山に慣れていないように振る舞うところは不自然にならないように特に意識しました。",
+        "highlight": "不自然にならないように特に意識しました",
+        "vi": "Vì vậy tôi đặc biệt chú ý để cách thể hiện người chưa quen núi không trở nên gượng gạo.",
+        "analysis": "Điểm chú ý khi diễn."
+      },
+      {
+        "ja": "それから登山家の方々に伺った話も参考にして、登山の魅力が伝わるように、ということを心がけました。",
+        "highlight": "登山の魅力が伝わるように",
+        "vi": "Ngoài ra tôi tham khảo chuyện nghe từ những người leo núi và cố gắng truyền tải sức hấp dẫn của leo núi.",
+        "analysis": "Điểm chú ý thứ hai, cùng hướng về cách diễn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Điểm chú ý trong quá trình quay.",
+        "ja": "標高の高い場所での撮影ということで、体調管理には気を遣いましたね。",
+        "vi": "Vì quay ở nơi có độ cao lớn nên tôi chú ý quản lý sức khỏe.",
+        "key": false
+      },
+      {
+        "label": "対比",
+        "meaning": "Mâu thuẫn giữa nhân vật và diễn viên.",
+        "ja": "この役は、始めは山の知識がほとんどない設定なんですが、実は僕自身は登山が大好きで。",
+        "vi": "Vai này ban đầu gần như không biết gì về núi, nhưng bản thân tôi lại rất thích leo núi.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Điểm chú ý khi diễn.",
+        "ja": "なので、山に慣れていないように振る舞うところは不自然にならないように特に意識しました。",
+        "vi": "Vì vậy tôi đặc biệt chú ý để cách thể hiện người chưa quen núi không trở nên gượng gạo.",
+        "key": true
+      },
+      {
+        "label": "要旨",
+        "meaning": "Điểm chú ý thứ hai, cùng hướng về cách diễn.",
+        "ja": "それから登山家の方々に伺った話も参考にして、登山の魅力が伝わるように、ということを心がけました。",
+        "vi": "Ngoài ra tôi tham khảo chuyện nghe từ những người leo núi và cố gắng truyền tải sức hấp dẫn của leo núi.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "標高",
+        "reading": "ひょうこう",
+        "vi": "Độ cao so với mực nước biển"
+      },
+      {
+        "ja": "気を遣う",
+        "reading": "きをつかう",
+        "vi": "Chú ý, cẩn trọng"
+      },
+      {
+        "ja": "取材",
+        "reading": "しゅざい",
+        "vi": "Thu thập tư liệu"
+      },
+      {
+        "ja": "設定",
+        "reading": "せってい",
+        "vi": "Thiết lập nhân vật"
+      },
+      {
+        "ja": "振る舞う",
+        "reading": "ふるまう",
+        "vi": "Cư xử, thể hiện"
+      },
+      {
+        "ja": "不自然",
+        "reading": "ふしぜん",
+        "vi": "Thiếu tự nhiên"
+      },
+      {
+        "ja": "心がける",
+        "reading": "こころがける",
+        "vi": "Luôn chú tâm cố gắng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～上で",
+        "vi": "Khi… / trong quá trình…",
+        "connection": "Vる＋上で",
+        "nuance": "Nêu phương diện cần lưu ý.",
+        "ja": "役を演じる上で",
+        "translation": "Trong quá trình diễn vai.",
+        "example": "仕事を進める上で注意する。",
+        "exampleVi": "Chú ý khi triển khai công việc."
+      },
+      {
+        "pattern": "～ように",
+        "vi": "Để…",
+        "connection": "V thường＋ように",
+        "nuance": "Chỉ mục tiêu cần đạt hoặc tránh.",
+        "ja": "不自然にならないように",
+        "translation": "Để không trở nên gượng gạo.",
+        "example": "誤解が生じないように説明する。",
+        "exampleVi": "Giải thích để không phát sinh hiểu nhầm."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "体調管理には気を遣いました",
+        "vi": "Vì quay ở nơi có độ cao lớn nên tôi chú ý quản lý sức khỏe.",
+        "role": "Điểm chú ý trong quá trình quay."
+      },
+      {
+        "ja": "実は僕自身は登山が大好き",
+        "vi": "Vai này ban đầu gần như không biết gì về núi, nhưng bản thân tôi lại rất thích leo núi.",
+        "role": "Mâu thuẫn giữa nhân vật và diễn viên."
+      },
+      {
+        "ja": "不自然にならないように特に意識しました",
+        "vi": "Vì vậy tôi đặc biệt chú ý để cách thể hiện người chưa quen núi không trở nên gượng gạo.",
+        "role": "Điểm chú ý khi diễn."
+      },
+      {
+        "ja": "登山の魅力が伝わるように",
+        "vi": "Ngoài ra tôi tham khảo chuyện nghe từ những người leo núi và cố gắng truyền tải sức hấp dẫn của leo núi.",
+        "role": "Điểm chú ý thứ hai, cùng hướng về cách diễn."
+      }
+    ],
+    "biggestTrap": "Chọn sở thích leo núi hoặc chuyện gặp người leo núi vì chi tiết dễ nhớ.",
+    "transferableRule": "Gom các cụm 気を遣う・意識する・心がける thành chủ đề chung: điều chú ý khi diễn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 3,
+    "questionId": "n1-2022-12-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m03-q3-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この選手は何について話していますか。",
+      "vi": "Vận động viên này đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "ピアノ演奏がスポーツと共通する点。",
+      "vi": "Điểm chung giữa chơi piano và thể thao"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "スポーツ選手に人気の趣味。",
+        "vi": "Sở thích phổ biến của vận động viên",
+        "analysis": "Chỉ kể sở thích cá nhân và một ví dụ vận động viên bóng chày, không nói mức độ phổ biến."
+      },
+      {
+        "index": 2,
+        "ja": "ピアノを習い始めたきっかけ。",
+        "vi": "Cơ duyên bắt đầu học piano",
+        "analysis": "Nêu đã học từ nhỏ nhưng không giải thích lý do bắt đầu."
+      },
+      {
+        "index": 3,
+        "ja": "ピアノが上達する練習方法。",
+        "vi": "Cách luyện tập để chơi piano tiến bộ",
+        "analysis": "Việc suy nghĩ cách tiến bộ là một điểm tương đồng, không trình bày phương pháp luyện cụ thể."
+      },
+      {
+        "index": 4,
+        "ja": "ピアノ演奏がスポーツと共通する点。",
+        "vi": "Điểm chung giữa chơi piano và thể thao",
+        "analysis": "Đúng: tập trung, nhịp điệu, biểu đạt bằng cơ thể và tư duy cải thiện đều liên hệ thể thao."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ピアノを弾くのが趣味だっていうと驚かれるんですが",
+        "highlight": "ピアノを弾くのが趣味",
+        "vi": "Mọi người ngạc nhiên khi tôi nói sở thích là chơi piano.",
+        "analysis": "Giới thiệu sở thích."
+      },
+      {
+        "ja": "ピアノを引くのって意外に運動に通じるところがあるんです。",
+        "highlight": "運動に通じるところ",
+        "vi": "Chơi piano bất ngờ có những điểm tương thông với vận động.",
+        "analysis": "Câu chủ đề; ảnh nguồn ghi 引く, theo ngữ cảnh là 弾く."
+      },
+      {
+        "ja": "集中力が求められますし、リズム感とか体全体で表現する感覚みたいなものが活性化されるというか",
+        "highlight": "集中力が求められます",
+        "vi": "Cần khả năng tập trung, cảm nhận nhịp điệu và biểu đạt bằng toàn thân cũng được kích hoạt.",
+        "analysis": "Các điểm tương đồng cụ thể."
+      },
+      {
+        "ja": "その点でもサッカーと通じるところがあるなと思います。",
+        "highlight": "サッカーと通じるところ",
+        "vi": "Tôi nghĩ ở điểm đó cũng có sự tương đồng với bóng đá.",
+        "analysis": "Lặp lại chủ đề tương đồng khi nói về tư duy tiến bộ."
+      },
+      {
+        "ja": "野球選手にもピアノ習ってることがプレーに役立ってるって言ってる方がいましたね。",
+        "highlight": "プレーに役立ってる",
+        "vi": "Cũng có vận động viên bóng chày nói việc học piano có ích cho thi đấu.",
+        "analysis": "Ví dụ củng cố liên hệ với thể thao."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Giới thiệu sở thích.",
+        "ja": "ピアノを弾くのが趣味だっていうと驚かれるんですが",
+        "vi": "Mọi người ngạc nhiên khi tôi nói sở thích là chơi piano.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Câu chủ đề; ảnh nguồn ghi 引く, theo ngữ cảnh là 弾く.",
+        "ja": "ピアノを引くのって意外に運動に通じるところがあるんです。",
+        "vi": "Chơi piano bất ngờ có những điểm tương thông với vận động.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Các điểm tương đồng cụ thể.",
+        "ja": "集中力が求められますし、リズム感とか体全体で表現する感覚みたいなものが活性化されるというか",
+        "vi": "Cần khả năng tập trung, cảm nhận nhịp điệu và biểu đạt bằng toàn thân cũng được kích hoạt.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Lặp lại chủ đề tương đồng khi nói về tư duy tiến bộ.",
+        "ja": "その点でもサッカーと通じるところがあるなと思います。",
+        "vi": "Tôi nghĩ ở điểm đó cũng có sự tương đồng với bóng đá.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Ví dụ củng cố liên hệ với thể thao.",
+        "ja": "野球選手にもピアノ習ってることがプレーに役立ってるって言ってる方がいましたね。",
+        "vi": "Cũng có vận động viên bóng chày nói việc học piano có ích cho thi đấu.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "通じる",
+        "reading": "つうじる",
+        "vi": "Có điểm tương thông"
+      },
+      {
+        "ja": "集中力",
+        "reading": "しゅうちゅうりょく",
+        "vi": "Khả năng tập trung"
+      },
+      {
+        "ja": "リズム感",
+        "reading": "リズムかん",
+        "vi": "Cảm nhận nhịp điệu"
+      },
+      {
+        "ja": "活性化",
+        "reading": "かっせいか",
+        "vi": "Kích hoạt"
+      },
+      {
+        "ja": "上達",
+        "reading": "じょうたつ",
+        "vi": "Tiến bộ kỹ năng"
+      },
+      {
+        "ja": "共通",
+        "reading": "きょうつう",
+        "vi": "Chung, tương đồng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に通じるところがある",
+        "vi": "Có điểm tương đồng với…",
+        "connection": "N＋に通じるところがある",
+        "nuance": "Liên hệ bản chất giữa hai lĩnh vực.",
+        "ja": "運動に通じるところがある",
+        "translation": "Có điểm tương đồng với vận động.",
+        "example": "接客には教育に通じるところがある。",
+        "exampleVi": "Phục vụ khách có điểm tương đồng với giáo dục."
+      },
+      {
+        "pattern": "～ながら",
+        "vi": "Vừa… vừa…",
+        "connection": "Vます bỏ ます＋ながら",
+        "nuance": "Hai hành động đồng thời.",
+        "ja": "考えながらやっていて",
+        "translation": "Vừa làm vừa suy nghĩ.",
+        "example": "改善点を考えながら練習する。",
+        "exampleVi": "Vừa luyện tập vừa suy nghĩ điểm cần cải thiện."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "習ってて",
+        "standard": "習っていて",
+        "vi": "Đã học"
+      },
+      {
+        "ja": "役立ってる",
+        "standard": "役立っている",
+        "vi": "Có ích"
+      },
+      {
+        "ja": "って言ってる",
+        "standard": "と言っている",
+        "vi": "Nói rằng"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "ピアノを弾くのが趣味",
+        "vi": "Mọi người ngạc nhiên khi tôi nói sở thích là chơi piano.",
+        "role": "Giới thiệu sở thích."
+      },
+      {
+        "ja": "運動に通じるところ",
+        "vi": "Chơi piano bất ngờ có những điểm tương thông với vận động.",
+        "role": "Câu chủ đề; ảnh nguồn ghi 引く, theo ngữ cảnh là 弾く."
+      },
+      {
+        "ja": "集中力が求められます",
+        "vi": "Cần khả năng tập trung, cảm nhận nhịp điệu và biểu đạt bằng toàn thân cũng được kích hoạt.",
+        "role": "Các điểm tương đồng cụ thể."
+      },
+      {
+        "ja": "サッカーと通じるところ",
+        "vi": "Tôi nghĩ ở điểm đó cũng có sự tương đồng với bóng đá.",
+        "role": "Lặp lại chủ đề tương đồng khi nói về tư duy tiến bộ."
+      },
+      {
+        "ja": "プレーに役立ってる",
+        "vi": "Cũng có vận động viên bóng chày nói việc học piano có ích cho thi đấu.",
+        "role": "Ví dụ củng cố liên hệ với thể thao."
+      }
+    ],
+    "biggestTrap": "Nhầm chi tiết học piano từ nhỏ hoặc cách tiến bộ với chủ đề bao quát.",
+    "transferableRule": "Tìm cụm lặp 通じるところ và xem các ví dụ có cùng minh họa quan hệ giữa hai lĩnh vực không."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 3,
+    "questionId": "n1-2022-12-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m03-q4-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "医者は何について話していますか。",
+      "vi": "Bác sĩ đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "健康法を取り入れる際の注意点。",
+      "vi": "Điểm cần lưu ý khi áp dụng phương pháp sức khỏe"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "テレビで紹介された健康法の効果。",
+        "vi": "Hiệu quả của phương pháp sức khỏe giới thiệu trên TV",
+        "analysis": "Không đánh giá hiệu quả cụ thể của một phương pháp."
+      },
+      {
+        "index": 2,
+        "ja": "誰にでも効果のある健康法。",
+        "vi": "Phương pháp hiệu quả với mọi người",
+        "analysis": "Đây là quan niệm bác sĩ cảnh báo, không phải khẳng định."
+      },
+      {
+        "index": 3,
+        "ja": "健康法を取り入れる際の注意点。",
+        "vi": "Điểm cần lưu ý khi áp dụng phương pháp sức khỏe",
+        "analysis": "Đúng: cần xem xét phương pháp có phù hợp tình trạng cá nhân hay không."
+      },
+      {
+        "index": 4,
+        "ja": "長生きしている人の体の特徴。",
+        "vi": "Đặc điểm cơ thể của người sống thọ",
+        "analysis": "Chỉ nhắc bí quyết sống lâu ở phần mở đầu, không phân tích người sống thọ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "試すこと自体は悪くありません。",
+        "highlight": "自体は悪くありません",
+        "vi": "Bản thân việc thử không có gì xấu.",
+        "analysis": "Thừa nhận trước khi cảnh báo."
+      },
+      {
+        "ja": "ただ、患者さんと話してるとそういった健康法が誰にでも効果があると思ってる方が多いと感じます。",
+        "highlight": "ただ",
+        "vi": "Tuy nhiên khi nói chuyện với bệnh nhân, tôi thấy nhiều người nghĩ những phương pháp đó hiệu quả với mọi người.",
+        "analysis": "Nêu quan niệm cần xem xét lại."
+      },
+      {
+        "ja": "栄養の偏りや運動不足、あるいは元々の体質など、健康を損なう原因は人によって違います。",
+        "highlight": "人によって違います",
+        "vi": "Nguyên nhân ảnh hưởng xấu đến sức khỏe như mất cân bằng dinh dưỡng, thiếu vận động hay thể chất vốn có khác nhau tùy người.",
+        "analysis": "Căn cứ cho việc cá nhân hóa."
+      },
+      {
+        "ja": "すでに十分に足りてる栄養だったら取る必要はないわけです。",
+        "highlight": "取る必要はない",
+        "vi": "Nếu chất dinh dưỡng đã đủ thì không cần bổ sung.",
+        "analysis": "Ví dụ minh họa, không phải chủ đề riêng."
+      },
+      {
+        "ja": "自分の状態に合ったものかどうかを見極めることが健康への第一歩なんです。",
+        "highlight": "自分の状態に合ったものかどうかを見極める",
+        "vi": "Xác định phương pháp có phù hợp tình trạng bản thân hay không là bước đầu hướng tới sức khỏe.",
+        "analysis": "Thông điệp cuối cùng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "Thừa nhận trước khi cảnh báo.",
+        "ja": "試すこと自体は悪くありません。",
+        "vi": "Bản thân việc thử không có gì xấu.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "Nêu quan niệm cần xem xét lại.",
+        "ja": "ただ、患者さんと話してるとそういった健康法が誰にでも効果があると思ってる方が多いと感じます。",
+        "vi": "Tuy nhiên khi nói chuyện với bệnh nhân, tôi thấy nhiều người nghĩ những phương pháp đó hiệu quả với mọi người.",
+        "key": false
+      },
+      {
+        "label": "理由",
+        "meaning": "Căn cứ cho việc cá nhân hóa.",
+        "ja": "栄養の偏りや運動不足、あるいは元々の体質など、健康を損なう原因は人によって違います。",
+        "vi": "Nguyên nhân ảnh hưởng xấu đến sức khỏe như mất cân bằng dinh dưỡng, thiếu vận động hay thể chất vốn có khác nhau tùy người.",
+        "key": true
+      },
+      {
+        "label": "例",
+        "meaning": "Ví dụ minh họa, không phải chủ đề riêng.",
+        "ja": "すでに十分に足りてる栄養だったら取る必要はないわけです。",
+        "vi": "Nếu chất dinh dưỡng đã đủ thì không cần bổ sung.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Thông điệp cuối cùng.",
+        "ja": "自分の状態に合ったものかどうかを見極めることが健康への第一歩なんです。",
+        "vi": "Xác định phương pháp có phù hợp tình trạng bản thân hay không là bước đầu hướng tới sức khỏe.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "秘訣",
+        "reading": "ひけつ",
+        "vi": "Bí quyết"
+      },
+      {
+        "ja": "偏り",
+        "reading": "かたより",
+        "vi": "Mất cân bằng"
+      },
+      {
+        "ja": "体質",
+        "reading": "たいしつ",
+        "vi": "Thể chất"
+      },
+      {
+        "ja": "損なう",
+        "reading": "そこなう",
+        "vi": "Làm tổn hại"
+      },
+      {
+        "ja": "取り上げる",
+        "reading": "とりあげる",
+        "vi": "Đề cập, giới thiệu"
+      },
+      {
+        "ja": "見極める",
+        "reading": "みきわめる",
+        "vi": "Xác định chính xác"
+      },
+      {
+        "ja": "取り入れる",
+        "reading": "とりいれる",
+        "vi": "Tiếp nhận, áp dụng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～自体",
+        "vi": "Bản thân…",
+        "connection": "N／Vること＋自体",
+        "nuance": "Giới hạn đối tượng đánh giá.",
+        "ja": "試すこと自体は悪くありません",
+        "translation": "Bản thân việc thử không xấu.",
+        "example": "計画自体に問題はない。",
+        "exampleVi": "Bản thân kế hoạch không có vấn đề."
+      },
+      {
+        "pattern": "～かどうか",
+        "vi": "Có… hay không",
+        "connection": "Thể thường＋かどうか",
+        "nuance": "Đưa hai khả năng vào nội dung cần xác định.",
+        "ja": "自分の状態に合ったものかどうか",
+        "translation": "Có phù hợp tình trạng bản thân hay không.",
+        "example": "条件に合うかどうか確認する。",
+        "exampleVi": "Kiểm tra có phù hợp điều kiện hay không."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "話してる",
+        "standard": "話している",
+        "vi": "Đang nói chuyện"
+      },
+      {
+        "ja": "思ってる",
+        "standard": "思っている",
+        "vi": "Đang nghĩ"
+      },
+      {
+        "ja": "足りてる",
+        "standard": "足りている",
+        "vi": "Đã đủ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "自体は悪くありません",
+        "vi": "Bản thân việc thử không có gì xấu.",
+        "role": "Thừa nhận trước khi cảnh báo."
+      },
+      {
+        "ja": "ただ",
+        "vi": "Tuy nhiên khi nói chuyện với bệnh nhân, tôi thấy nhiều người nghĩ những phương pháp đó hiệu quả với mọi người.",
+        "role": "Nêu quan niệm cần xem xét lại."
+      },
+      {
+        "ja": "人によって違います",
+        "vi": "Nguyên nhân ảnh hưởng xấu đến sức khỏe như mất cân bằng dinh dưỡng, thiếu vận động hay thể chất vốn có khác nhau tùy người.",
+        "role": "Căn cứ cho việc cá nhân hóa."
+      },
+      {
+        "ja": "取る必要はない",
+        "vi": "Nếu chất dinh dưỡng đã đủ thì không cần bổ sung.",
+        "role": "Ví dụ minh họa, không phải chủ đề riêng."
+      },
+      {
+        "ja": "自分の状態に合ったものかどうかを見極める",
+        "vi": "Xác định phương pháp có phù hợp tình trạng bản thân hay không là bước đầu hướng tới sức khỏe.",
+        "role": "Thông điệp cuối cùng."
+      }
+    ],
+    "biggestTrap": "Chọn quan điểm 誰にでも効果がある dù đó là điều bác sĩ muốn người nghe xem xét lại.",
+    "transferableRule": "Nghe ただ để tách quan điểm phổ biến khỏi lập luận của người nói; lấy kết luận 見極める làm ý chính."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 3,
+    "questionId": "n1-2022-12-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m03-q5-4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "議員が言いたいことはなんですか。",
+      "vi": "Nghị viên muốn nói điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "東小学校を建て替えるべきだ。",
+      "vi": "Nên xây lại trường tiểu học Higashi"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "東地区の将来の子どもの数を予測するべきだ。",
+        "vi": "Nên dự báo số trẻ em tương lai ở khu Đông",
+        "analysis": "Dự báo tăng trẻ em đã được nêu làm căn cứ, không phải đề xuất chính."
+      },
+      {
+        "index": 2,
+        "ja": "東小学校を建て替えるべきだ。",
+        "vi": "Nên xây lại trường tiểu học Higashi",
+        "analysis": "Đúng: thiếu phòng học, trường cũ, an toàn và thiết bị chưa đủ nên cần xây lại sớm."
+      },
+      {
+        "index": 3,
+        "ja": "教育内容を改革するべきだ。",
+        "vi": "Nên cải cách nội dung giáo dục",
+        "analysis": "Nêu nhu cầu mở rộng cơ sở vật chất, không đề xuất cải cách chương trình."
+      },
+      {
+        "index": 4,
+        "ja": "市の予算を削減するべきだ",
+        "vi": "Nên cắt giảm ngân sách thành phố",
+        "analysis": "Dù tài chính hạn chế, nghị viên đề xuất đưa chi phí xây lại vào ngân sách năm sau."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "東地区では高層マンションの建設が計画されており、それに伴って、今後、学齢期の子どもが増えることが見込まれます。",
+        "highlight": "学齢期の子どもが増える",
+        "vi": "Khu Đông có kế hoạch xây chung cư cao tầng, dự kiến số trẻ tuổi đi học sẽ tăng theo.",
+        "analysis": "Căn cứ về nhu cầu."
+      },
+      {
+        "ja": "現在の教室数では対応できなくなると予想されています。",
+        "highlight": "対応できなくなる",
+        "vi": "Dự kiến số phòng học hiện tại sẽ không còn đáp ứng được.",
+        "analysis": "Vấn đề sức chứa."
+      },
+      {
+        "ja": "校舎が築50年を経過しており、地震対策など必ずしも万全とはいえません。",
+        "highlight": "必ずしも万全とはいえません",
+        "vi": "Tòa nhà trường đã qua 50 năm, biện pháp chống động đất không hẳn đầy đủ.",
+        "analysis": "Vấn đề cơ sở vật chất và an toàn; ảnh cũng nêu nhu cầu mở rộng thiết bị IT."
+      },
+      {
+        "ja": "こうした点を踏まえ、早急に建て直すことが求められます。",
+        "highlight": "早急に建て直すことが求められます",
+        "vi": "Dựa trên các điểm này, cần sớm xây lại trường.",
+        "analysis": "Đề xuất chính."
+      },
+      {
+        "ja": "未来を担う子どもたちの教育は最優先課題と考え、関係費用を来年度予算に計上することを提案する次第です。",
+        "highlight": "来年度予算に計上することを提案",
+        "vi": "Coi giáo dục trẻ em gánh vác tương lai là ưu tiên hàng đầu, tôi đề xuất đưa chi phí liên quan vào ngân sách năm tới.",
+        "analysis": "Cụ thể hóa đề xuất bằng ngân sách."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Căn cứ về nhu cầu.",
+        "ja": "東地区では高層マンションの建設が計画されており、それに伴って、今後、学齢期の子どもが増えることが見込まれます。",
+        "vi": "Khu Đông có kế hoạch xây chung cư cao tầng, dự kiến số trẻ tuổi đi học sẽ tăng theo.",
+        "key": false
+      },
+      {
+        "label": "問題",
+        "meaning": "Vấn đề sức chứa.",
+        "ja": "現在の教室数では対応できなくなると予想されています。",
+        "vi": "Dự kiến số phòng học hiện tại sẽ không còn đáp ứng được.",
+        "key": false
+      },
+      {
+        "label": "問題",
+        "meaning": "Vấn đề cơ sở vật chất và an toàn; ảnh cũng nêu nhu cầu mở rộng thiết bị IT.",
+        "ja": "校舎が築50年を経過しており、地震対策など必ずしも万全とはいえません。",
+        "vi": "Tòa nhà trường đã qua 50 năm, biện pháp chống động đất không hẳn đầy đủ.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Đề xuất chính.",
+        "ja": "こうした点を踏まえ、早急に建て直すことが求められます。",
+        "vi": "Dựa trên các điểm này, cần sớm xây lại trường.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Cụ thể hóa đề xuất bằng ngân sách.",
+        "ja": "未来を担う子どもたちの教育は最優先課題と考え、関係費用を来年度予算に計上することを提案する次第です。",
+        "vi": "Coi giáo dục trẻ em gánh vác tương lai là ưu tiên hàng đầu, tôi đề xuất đưa chi phí liên quan vào ngân sách năm tới.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "学齢期",
+        "reading": "がくれいき",
+        "vi": "Tuổi đi học"
+      },
+      {
+        "ja": "見込む",
+        "reading": "みこむ",
+        "vi": "Dự kiến"
+      },
+      {
+        "ja": "校舎",
+        "reading": "こうしゃ",
+        "vi": "Tòa nhà trường học"
+      },
+      {
+        "ja": "万全",
+        "reading": "ばんぜん",
+        "vi": "Hoàn toàn đầy đủ"
+      },
+      {
+        "ja": "拡充",
+        "reading": "かくじゅう",
+        "vi": "Mở rộng, tăng cường"
+      },
+      {
+        "ja": "早急",
+        "reading": "さっきゅう",
+        "vi": "Khẩn trương"
+      },
+      {
+        "ja": "潤沢",
+        "reading": "じゅんたく",
+        "vi": "Dồi dào"
+      },
+      {
+        "ja": "計上",
+        "reading": "けいじょう",
+        "vi": "Đưa vào ngân sách, hạch toán"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を踏まえ",
+        "vi": "Dựa trên…",
+        "connection": "N＋を踏まえ（て）",
+        "nuance": "Tổng hợp căn cứ để đưa ra quyết định.",
+        "ja": "こうした点を踏まえ",
+        "translation": "Dựa trên những điểm này.",
+        "example": "調査結果を踏まえて計画を見直す。",
+        "exampleVi": "Rà soát kế hoạch dựa trên kết quả khảo sát."
+      },
+      {
+        "pattern": "必ずしも～とはいえない",
+        "vi": "Không hẳn có thể nói là…",
+        "connection": "必ずしも＋thể thường＋とはいえない",
+        "nuance": "Phủ định một phần, đánh giá thận trọng.",
+        "ja": "必ずしも万全とはいえません",
+        "translation": "Không hẳn có thể nói là đầy đủ.",
+        "example": "必ずしも十分とはいえない。",
+        "exampleVi": "Không hẳn là đủ."
+      },
+      {
+        "pattern": "～次第です",
+        "vi": "Vì vậy tôi… / sự tình là…",
+        "connection": "Vる＋次第です",
+        "nuance": "Cách trình bày trang trọng lý do dẫn đến hành động.",
+        "ja": "提案する次第です",
+        "translation": "Vì vậy tôi xin đề xuất.",
+        "example": "以上の理由から申請する次第です。",
+        "exampleVi": "Vì các lý do trên tôi xin nộp đơn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "学齢期の子どもが増える",
+        "vi": "Khu Đông có kế hoạch xây chung cư cao tầng, dự kiến số trẻ tuổi đi học sẽ tăng theo.",
+        "role": "Căn cứ về nhu cầu."
+      },
+      {
+        "ja": "対応できなくなる",
+        "vi": "Dự kiến số phòng học hiện tại sẽ không còn đáp ứng được.",
+        "role": "Vấn đề sức chứa."
+      },
+      {
+        "ja": "必ずしも万全とはいえません",
+        "vi": "Tòa nhà trường đã qua 50 năm, biện pháp chống động đất không hẳn đầy đủ.",
+        "role": "Vấn đề cơ sở vật chất và an toàn; ảnh cũng nêu nhu cầu mở rộng thiết bị IT."
+      },
+      {
+        "ja": "早急に建て直すことが求められます",
+        "vi": "Dựa trên các điểm này, cần sớm xây lại trường.",
+        "role": "Đề xuất chính."
+      },
+      {
+        "ja": "来年度予算に計上することを提案",
+        "vi": "Coi giáo dục trẻ em gánh vác tương lai là ưu tiên hàng đầu, tôi đề xuất đưa chi phí liên quan vào ngân sách năm tới.",
+        "role": "Cụ thể hóa đề xuất bằng ngân sách."
+      }
+    ],
+    "biggestTrap": "Chọn một căn cứ như dự báo dân số hoặc nghe tài chính hạn chế rồi suy ra cắt ngân sách.",
+    "transferableRule": "Tìm こうした点を踏まえ để gom các căn cứ và 提案 để nhận diện kết luận hành động."
   }
 ]
