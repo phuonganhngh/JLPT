@@ -39382,7 +39382,7 @@
     "mondai": 1,
     "questionId": "n1-2022-07-m01-q6",
     "questionNumber": 6,
-    "status": "reviewed",
+    "status": "verified",
     "sources": [
       "public/choukai/source/n1-2022-07-m01-q6-booklet.webp",
       "public/choukai/source/n1-2022-07-m01-q6-script.webp",
@@ -39393,9 +39393,9 @@
       "vi": "Nam sinh hôm nay phải làm những việc gì?"
     },
     "correctAnswer": {
-      "index": 3,
-      "ja": "イ ウ",
-      "vi": "I: bày bữa trưa; U: sấy tóc"
+      "index": 2,
+      "ja": "ア ウ",
+      "vi": "A: tập thể dục; U: sấy tóc"
     },
     "optionAnalysis": [
       {
@@ -39408,13 +39408,13 @@
         "index": 2,
         "ja": "ア ウ",
         "vi": "A: tập thể dục; U: sấy tóc",
-        "analysis": "Phù hợp nội dung hội thoại và đáp án 2 in trên script: nam tiếp tục tập thể dục và hôm nay lại sấy tóc."
+        "analysis": "Đúng: nam tiếp tục tập thể dục với người cao tuổi và hôm nay lại sấy tóc. Khớp đáp án 2 in trên script và hình đề thi."
       },
       {
         "index": 3,
         "ja": "イ ウ",
         "vi": "I: bày bữa trưa; U: sấy tóc",
-        "analysis": "Đáp án đăng ký của hệ thống là 3, nhưng không phù hợp hội thoại: I do nữ nhân viên thực hiện, nam được giao A. Không coi đây là đáp án đúng về ngữ nghĩa."
+        "analysis": "Sai: I là việc nữ nhân viên thực hiện, còn nam tiếp tục tập thể dục (A). U đúng nhưng thiếu A. Bảng đáp án tổng hợp từng ghi 3, đã đối chiếu và sửa dữ liệu chấm điểm thành 2."
       },
       {
         "index": 4,
@@ -39452,7 +39452,7 @@
         "ja": "今日も皆さんの反応を見ながらやってみて",
         "highlight": "今日も",
         "vi": "Hôm nay cũng thử làm trong khi quan sát phản ứng mọi người.",
-        "analysis": "U tiếp tục hôm nay. Script ghi 2; đáp án đăng ký 3 là ngoại lệ chưa được giải quyết."
+        "analysis": "U tiếp tục hôm nay. Kết hợp A và U, khớp đáp án 2 in trên script."
       }
     ],
     "conversationFlow": [
@@ -39486,7 +39486,7 @@
       },
       {
         "label": "継続",
-        "meaning": "U tiếp tục hôm nay. Script ghi 2; đáp án đăng ký 3 là ngoại lệ chưa được giải quyết.",
+        "meaning": "U tiếp tục hôm nay. Kết hợp A và U, khớp đáp án 2 in trên script.",
         "ja": "今日も皆さんの反応を見ながらやってみて",
         "vi": "Hôm nay cũng thử làm trong khi quan sát phản ứng mọi người.",
         "key": true
@@ -39597,11 +39597,11 @@
       {
         "ja": "今日も",
         "vi": "Hôm nay cũng thử làm trong khi quan sát phản ứng mọi người.",
-        "role": "U tiếp tục hôm nay. Script ghi 2; đáp án đăng ký 3 là ngoại lệ chưa được giải quyết."
+        "role": "U tiếp tục hôm nay. Kết hợp A và U, khớp đáp án 2 in trên script."
       }
     ],
-    "biggestTrap": "Không nhầm chủ thể 私 với 山田さん. Ngoại lệ nguồn: đáp án đăng ký 3 trái với script và hình; đáp án theo hội thoại là 2.",
-    "transferableRule": "Gắn từng nhiệm vụ với đúng người và thời điểm; khi đáp án nguồn xung đột, giữ riêng đáp án chấm điểm và kết luận ngữ nghĩa."
+    "biggestTrap": "Nhầm chủ thể 私 với 山田さん, hoặc nhầm nhiệm vụ hôm qua với hôm nay. Đáp án 3 từng được đăng ký nhưng đã được sửa thành 2 sau khi đối chiếu đề in và script.",
+    "transferableRule": "Gắn từng nhiệm vụ với đúng người và thời điểm. 私は chỉ nhiệm vụ của nữ; そのまま続けて và 今日も xác nhận nam tiếp tục A và U."
   },
   {
     "schemaVersion": "1.0",
