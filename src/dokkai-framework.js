@@ -16,3 +16,25 @@ export function validateRegistry(r) {
   return r
 }
 export const framework = validateRegistry(registry)
+
+export function validateEvidence(data, registry = framework) {
+  const assert = (ok, message) => { if (!ok) throw new Error('Evidence: '+message) }
+  assert(data.frameworkVersion === registry.version, 'version')
+  assert(data.items.length === 22, 'count')
+  const units = new Set(registry.layers.flatMap(l => l.units.map(u => u.id)))
+  const refs = {unit:units, operator:new Set(registry.logicalOperators), nagare:new Set(registry.nagarePatterns)}
+  const traps = new Set(registry.answerTraps.map(t => t.id))
+  const answers = '4213123443212234213424'
+  data.items.forEach((q,i) => {
+    assert(q.questionId === 'n1-2026-07-q'+(45+i), 'question ID')
+    assert(q.sourcePath && q.sourcePages.length && q.passageId, 'source pointer')
+    assert(['mapped','pending'].includes(q.status), 'row status')
+    assert(q.targets.length && q.targets.every(t => refs[t.targetType]?.has(t.targetId) && ['verified','pending'].includes(t.status)), 'target reference')
+    assert(new Set(q.targets.map(t => t.targetType+':'+t.targetId)).size === q.targets.length, 'duplicate target')
+    assert(q.nagareStatus === (i>=20?'not_applicable':'verified'), 'nagare status')
+    assert(q.targets.some(t=>t.targetType==='nagare') === (i<20), 'nagare target')
+    assert(q.distractors.length === 3 && new Set(q.distractors.map(t=>t.optionId)).size === 3, 'distractor count')
+    assert(q.distractors.every(t => /^[1-4]$/.test(t.optionId) && t.optionId !== answers[i] && (t.status==='verified' ? traps.has(t.targetId) : t.status==='pending' && t.targetId===null)), 'distractor reference')
+  })
+  return data
+}
