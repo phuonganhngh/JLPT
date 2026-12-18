@@ -44973,5 +44973,1337 @@
     ],
     "biggestTrap": "Chọn phòng 4 vì nghe 頭痛・病院・検査 mà bỏ qua kết quả không có bất thường và mục tiêu phòng bệnh.",
     "transferableRule": "Phân biệt nguyên nhân kể chuyện với mục tiêu lựa chọn. 未然に防ぐ và 睡眠・生活習慣 khớp 予防医学, không phải 治療法."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q1-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は最初に何をしなければなりませんか。",
+      "vi": "Người nữ phải làm gì đầu tiên?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "課長への連絡",
+      "vi": "Liên hệ trưởng phòng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "相手の会社への連絡",
+        "vi": "Liên hệ công ty đối tác",
+        "analysis": "Sai: nữ đề xuất nhưng nam bác vì không còn kịp."
+      },
+      {
+        "index": 2,
+        "ja": "課長への連絡",
+        "vi": "Liên hệ trưởng phòng",
+        "analysis": "Đúng: まず chỉ việc đầu tiên, yêu cầu trưởng phòng báo cáo kết quả khảo sát."
+      },
+      {
+        "index": 3,
+        "ja": "資料のコピー",
+        "vi": "Sao chép tài liệu",
+        "analysis": "Sai: phải nhận tài liệu từ trưởng phòng sau khi liên hệ."
+      },
+      {
+        "index": 4,
+        "ja": "会議室の延長手続き",
+        "vi": "Thủ tục gia hạn phòng họp",
+        "analysis": "Sai: chỉ được yêu cầu kiểm tra phòng trống sau khi sao chép, chưa yêu cầu làm thủ tục."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "１時間ほど遅れるそうなんだよ。",
+        "highlight": "遅れるそう",
+        "vi": "Nghe nói sẽ muộn khoảng một giờ.",
+        "analysis": "Giám đốc đến muộn, cần điều chỉnh nội dung họp."
+      },
+      {
+        "ja": "いや、もう間に合わないだろう。",
+        "highlight": "間に合わない",
+        "vi": "Không, chắc không còn kịp.",
+        "analysis": "Bác đề xuất liên hệ đối tác."
+      },
+      {
+        "ja": "まず課長に急いで連絡して",
+        "highlight": "まず課長に",
+        "vi": "Trước tiên hãy nhanh chóng liên hệ trưởng phòng.",
+        "analysis": "Xác định hành động đầu tiên."
+      },
+      {
+        "ja": "君はその資料を課長からもらって急いでコピーしてくれるかな？",
+        "highlight": "課長からもらって",
+        "vi": "Em nhận tài liệu từ trưởng phòng rồi nhanh chóng sao chép giúp nhé?",
+        "analysis": "Sao chép phụ thuộc vào việc liên hệ."
+      },
+      {
+        "ja": "コピーが終わってからでいいよ。",
+        "highlight": "終わってから",
+        "vi": "Sau khi sao chép xong cũng được.",
+        "analysis": "Kiểm tra phòng họp sau cùng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "状況",
+        "meaning": "Giám đốc đến muộn, cần điều chỉnh nội dung họp.",
+        "ja": "１時間ほど遅れるそうなんだよ。",
+        "vi": "Nghe nói sẽ muộn khoảng một giờ.",
+        "key": false
+      },
+      {
+        "label": "却下",
+        "meaning": "Bác đề xuất liên hệ đối tác.",
+        "ja": "いや、もう間に合わないだろう。",
+        "vi": "Không, chắc không còn kịp.",
+        "key": true
+      },
+      {
+        "label": "最優先",
+        "meaning": "Xác định hành động đầu tiên.",
+        "ja": "まず課長に急いで連絡して",
+        "vi": "Trước tiên hãy nhanh chóng liên hệ trưởng phòng.",
+        "key": true
+      },
+      {
+        "label": "次の作業",
+        "meaning": "Sao chép phụ thuộc vào việc liên hệ.",
+        "ja": "君はその資料を課長からもらって急いでコピーしてくれるかな？",
+        "vi": "Em nhận tài liệu từ trưởng phòng rồi nhanh chóng sao chép giúp nhé?",
+        "key": false
+      },
+      {
+        "label": "後回し",
+        "meaning": "Kiểm tra phòng họp sau cùng.",
+        "ja": "コピーが終わってからでいいよ。",
+        "vi": "Sau khi sao chép xong cũng được.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "先方",
+        "reading": "せんぽう",
+        "vi": "Phía đối tác"
+      },
+      {
+        "ja": "間に合う",
+        "reading": "まにあう",
+        "vi": "Kịp"
+      },
+      {
+        "ja": "時間つなぎ",
+        "reading": "じかんつなぎ",
+        "vi": "Lấp thời gian chờ"
+      },
+      {
+        "ja": "課長",
+        "reading": "かちょう",
+        "vi": "Trưởng phòng"
+      },
+      {
+        "ja": "延長",
+        "reading": "えんちょう",
+        "vi": "Gia hạn"
+      },
+      {
+        "ja": "念のため",
+        "reading": "ねんのため",
+        "vi": "Để chắc chắn"
+      },
+      {
+        "ja": "空き状況",
+        "reading": "あきじょうきょう",
+        "vi": "Tình trạng còn trống"
+      },
+      {
+        "ja": "手配が整う",
+        "reading": "てはいがととのう",
+        "vi": "Việc sắp xếp hoàn tất"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～そうだ",
+        "vi": "Nghe nói…",
+        "connection": "Thể thường＋そうだ",
+        "nuance": "Truyền đạt thông tin nhận được.",
+        "ja": "遅れるそうなんだよ",
+        "translation": "Nghe nói sẽ đến muộn.",
+        "example": "会議は延期されるそうです。",
+        "exampleVi": "Nghe nói cuộc họp sẽ hoãn."
+      },
+      {
+        "pattern": "～てからでいい",
+        "vi": "Sau khi… cũng được",
+        "connection": "Vて＋からでいい",
+        "nuance": "Cho phép trì hoãn đến sau một việc.",
+        "ja": "コピーが終わってからでいいよ",
+        "translation": "Sau khi sao chép xong cũng được.",
+        "example": "確認してからでいいです。",
+        "exampleVi": "Sau khi kiểm tra cũng được."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "チェックしといて",
+        "standard": "チェックしておいて",
+        "vi": "Kiểm tra trước"
+      },
+      {
+        "ja": "なんだけどね",
+        "standard": "なのだけれどね",
+        "vi": "Là chuyện… nhưng"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "遅れるそう",
+        "vi": "Nghe nói sẽ muộn khoảng một giờ.",
+        "role": "Giám đốc đến muộn, cần điều chỉnh nội dung họp."
+      },
+      {
+        "ja": "間に合わない",
+        "vi": "Không, chắc không còn kịp.",
+        "role": "Bác đề xuất liên hệ đối tác."
+      },
+      {
+        "ja": "まず課長に",
+        "vi": "Trước tiên hãy nhanh chóng liên hệ trưởng phòng.",
+        "role": "Xác định hành động đầu tiên."
+      },
+      {
+        "ja": "課長からもらって",
+        "vi": "Em nhận tài liệu từ trưởng phòng rồi nhanh chóng sao chép giúp nhé?",
+        "role": "Sao chép phụ thuộc vào việc liên hệ."
+      },
+      {
+        "ja": "終わってから",
+        "vi": "Sau khi sao chép xong cũng được.",
+        "role": "Kiểm tra phòng họp sau cùng."
+      }
+    ],
+    "biggestTrap": "Nghe thấy đề xuất đầu tiên của nữ hoặc việc sao chép khẩn cấp rồi chọn ngay.",
+    "transferableRule": "Theo dõi まず và ～てから; loại đề xuất bị bác và xếp việc theo quan hệ phụ thuộc."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q2-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の学生は研究計画書の何を直しますか。",
+      "vi": "Nữ sinh sẽ sửa phần nào trong kế hoạch nghiên cứu?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "研究の背景・目的",
+      "vi": "Bối cảnh và mục đích nghiên cứu"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "研究の背景・目的",
+        "vi": "Bối cảnh và mục đích nghiên cứu",
+        "analysis": "Đúng: bối cảnh đã rõ nhưng mục đích xuất hiện quá muộn, cần đưa lên đầu."
+      },
+      {
+        "index": 2,
+        "ja": "先行研究",
+        "vi": "Nghiên cứu đi trước",
+        "analysis": "Sai: phần nghiên cứu cần thiết được đánh giá đã nắm chắc."
+      },
+      {
+        "index": 3,
+        "ja": "研究の方法",
+        "vi": "Phương pháp nghiên cứu",
+        "analysis": "Sai: được khen cụ thể, dễ hiểu."
+      },
+      {
+        "index": 4,
+        "ja": "予測される成果",
+        "vi": "Kết quả dự kiến",
+        "analysis": "Sai: cách ứng dụng kết quả vào giáo dục đã được trình bày rõ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "この計画書なかなかよくかけてたよ。",
+        "highlight": "よくかけてた",
+        "vi": "Kế hoạch này viết khá tốt.",
+        "analysis": "Đánh giá tổng thể tích cực."
+      },
+      {
+        "ja": "研究の成果を教育の現場にどう生かしたいかもきちんと述べられていたし。",
+        "highlight": "きちんと述べられていた",
+        "vi": "Cách muốn áp dụng kết quả vào thực tế giáo dục cũng được trình bày đầy đủ.",
+        "analysis": "Không yêu cầu sửa kết quả."
+      },
+      {
+        "ja": "研究の方法も具体的で分かりやすかったよ。",
+        "highlight": "具体的で分かりやすかった",
+        "vi": "Phương pháp nghiên cứu cũng cụ thể và dễ hiểu.",
+        "analysis": "Loại phương pháp."
+      },
+      {
+        "ja": "目的がなかなか出てこないから分かりにくかったんだよね。",
+        "highlight": "目的がなかなか出てこない",
+        "vi": "Mục đích mãi không xuất hiện nên khó hiểu.",
+        "analysis": "Vấn đề nằm ở vị trí trình bày mục đích."
+      },
+      {
+        "ja": "最初に書いた方が明確に示せるんじゃないかなあ。",
+        "highlight": "最初に書いた方が",
+        "vi": "Có lẽ viết ngay đầu sẽ thể hiện rõ hơn.",
+        "analysis": "Đề xuất sửa phần đầu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "評価",
+        "meaning": "Đánh giá tổng thể tích cực.",
+        "ja": "この計画書なかなかよくかけてたよ。",
+        "vi": "Kế hoạch này viết khá tốt.",
+        "key": false
+      },
+      {
+        "label": "成果",
+        "meaning": "Không yêu cầu sửa kết quả.",
+        "ja": "研究の成果を教育の現場にどう生かしたいかもきちんと述べられていたし。",
+        "vi": "Cách muốn áp dụng kết quả vào thực tế giáo dục cũng được trình bày đầy đủ.",
+        "key": false
+      },
+      {
+        "label": "方法",
+        "meaning": "Loại phương pháp.",
+        "ja": "研究の方法も具体的で分かりやすかったよ。",
+        "vi": "Phương pháp nghiên cứu cũng cụ thể và dễ hiểu.",
+        "key": false
+      },
+      {
+        "label": "問題",
+        "meaning": "Vấn đề nằm ở vị trí trình bày mục đích.",
+        "ja": "目的がなかなか出てこないから分かりにくかったんだよね。",
+        "vi": "Mục đích mãi không xuất hiện nên khó hiểu.",
+        "key": true
+      },
+      {
+        "label": "提案",
+        "meaning": "Đề xuất sửa phần đầu.",
+        "ja": "最初に書いた方が明確に示せるんじゃないかなあ。",
+        "vi": "Có lẽ viết ngay đầu sẽ thể hiện rõ hơn.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "大学院受験",
+        "reading": "だいがくいんじゅけん",
+        "vi": "Thi vào cao học"
+      },
+      {
+        "ja": "研究計画書",
+        "reading": "けんきゅうけいかくしょ",
+        "vi": "Kế hoạch nghiên cứu"
+      },
+      {
+        "ja": "修士",
+        "reading": "しゅうし",
+        "vi": "Thạc sĩ"
+      },
+      {
+        "ja": "押さえる",
+        "reading": "おさえる",
+        "vi": "Nắm vững"
+      },
+      {
+        "ja": "生かす",
+        "reading": "いかす",
+        "vi": "Vận dụng"
+      },
+      {
+        "ja": "冒頭",
+        "reading": "ぼうとう",
+        "vi": "Phần mở đầu"
+      },
+      {
+        "ja": "動機",
+        "reading": "どうき",
+        "vi": "Động cơ"
+      },
+      {
+        "ja": "明確",
+        "reading": "めいかく",
+        "vi": "Rõ ràng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～なかなか～ない",
+        "vi": "Mãi không…",
+        "connection": "なかなか＋Vない",
+        "nuance": "Không dễ hoặc không sớm đạt điều mong đợi.",
+        "ja": "目的がなかなか出てこない",
+        "translation": "Mục đích mãi không xuất hiện.",
+        "example": "答えがなかなか見つからない。",
+        "exampleVi": "Mãi không tìm thấy đáp án."
+      },
+      {
+        "pattern": "～た方がいい",
+        "vi": "Nên…",
+        "connection": "Vた＋方がいい",
+        "nuance": "Đề xuất cách tốt hơn; ở đây diễn đạt mềm bằng câu hỏi.",
+        "ja": "最初に書いた方が明確に示せる",
+        "translation": "Viết đầu tiên sẽ thể hiện rõ hơn.",
+        "example": "先に結論を書いた方がいい。",
+        "exampleVi": "Nên viết kết luận trước."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "かけてた",
+        "standard": "かけていた",
+        "vi": "Đã viết được"
+      },
+      {
+        "ja": "書かれてる",
+        "standard": "書かれている",
+        "vi": "Được viết"
+      },
+      {
+        "ja": "んじゃないかなあ",
+        "standard": "のではないかな",
+        "vi": "Có lẽ… nhỉ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "よくかけてた",
+        "vi": "Kế hoạch này viết khá tốt.",
+        "role": "Đánh giá tổng thể tích cực."
+      },
+      {
+        "ja": "きちんと述べられていた",
+        "vi": "Cách muốn áp dụng kết quả vào thực tế giáo dục cũng được trình bày đầy đủ.",
+        "role": "Không yêu cầu sửa kết quả."
+      },
+      {
+        "ja": "具体的で分かりやすかった",
+        "vi": "Phương pháp nghiên cứu cũng cụ thể và dễ hiểu.",
+        "role": "Loại phương pháp."
+      },
+      {
+        "ja": "目的がなかなか出てこない",
+        "vi": "Mục đích mãi không xuất hiện nên khó hiểu.",
+        "role": "Vấn đề nằm ở vị trí trình bày mục đích."
+      },
+      {
+        "ja": "最初に書いた方が",
+        "vi": "Có lẽ viết ngay đầu sẽ thể hiện rõ hơn.",
+        "role": "Đề xuất sửa phần đầu."
+      }
+    ],
+    "biggestTrap": "Nhầm những phần được khen với phần cần sửa; bối cảnh không sai nhưng mục đích đặt quá muộn.",
+    "transferableRule": "Trong feedback, đánh dấu ただ và nội dung sau けど; tìm hành động sửa cụ thể thay vì chủ đề được nhắc nhiều."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q3-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "研究員は洗剤をどのように改良しますか。",
+      "vi": "Nhân viên nghiên cứu sẽ cải tiến chất giặt tẩy như thế nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "香りを弱める",
+      "vi": "Giảm mùi hương"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "香りを弱める",
+        "vi": "Giảm mùi hương",
+        "analysis": "Đúng: phản hồi mùi quá mạnh vẫn còn nhiều sau điều chỉnh."
+      },
+      {
+        "index": 2,
+        "ja": "水に溶けやすくする",
+        "vi": "Làm dễ hòa tan trong nước",
+        "analysis": "Sai: lần này không còn phản ánh không tan."
+      },
+      {
+        "index": 3,
+        "ja": "汚れを落とす成分を増やす",
+        "vi": "Tăng thành phần loại bỏ vết bẩn",
+        "analysis": "Sai: không còn phản ánh khả năng giặt yếu."
+      },
+      {
+        "index": 4,
+        "ja": "柔らかく仕上がる成分を増やす",
+        "vi": "Tăng thành phần làm mềm",
+        "analysis": "Sai: độ mềm đã nhận phản hồi tích cực."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "前回は香りが強すぎる、洗剤が溶けずに残った。",
+        "highlight": "前回",
+        "vi": "Lần trước mùi quá mạnh, chất giặt không tan hết.",
+        "analysis": "Vấn đề lịch sử, chưa phải kết luận."
+      },
+      {
+        "ja": "香りについては強いというコメントがまだ多くついてしまいました。",
+        "highlight": "まだ多く",
+        "vi": "Vẫn có nhiều nhận xét rằng mùi hương mạnh.",
+        "analysis": "Vấn đề duy nhất còn tồn tại."
+      },
+      {
+        "ja": "洗剤が溶けない、洗浄力が弱いという指摘は今回はなかったです。",
+        "highlight": "今回はなかった",
+        "vi": "Lần này không có phản ánh chất giặt không tan hay khả năng giặt yếu.",
+        "analysis": "Loại lựa chọn 2 và 3."
+      },
+      {
+        "ja": "仕上がりの柔らかさについては肯定的な意見をもらうことができました。",
+        "highlight": "肯定的な意見",
+        "vi": "Đã nhận được ý kiến tích cực về độ mềm sau giặt.",
+        "analysis": "Loại lựa chọn 4."
+      },
+      {
+        "ja": "引き続き改良が必要なの１点のみに絞られました。",
+        "highlight": "１点のみに絞られました",
+        "vi": "Việc cần tiếp tục cải tiến đã thu hẹp còn một điểm.",
+        "analysis": "Chỉ còn mùi hương; giữ cách diễn đạt như ảnh nguồn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "前回",
+        "meaning": "Vấn đề lịch sử, chưa phải kết luận.",
+        "ja": "前回は香りが強すぎる、洗剤が溶けずに残った。",
+        "vi": "Lần trước mùi quá mạnh, chất giặt không tan hết.",
+        "key": false
+      },
+      {
+        "label": "残存",
+        "meaning": "Vấn đề duy nhất còn tồn tại.",
+        "ja": "香りについては強いというコメントがまだ多くついてしまいました。",
+        "vi": "Vẫn có nhiều nhận xét rằng mùi hương mạnh.",
+        "key": true
+      },
+      {
+        "label": "解消",
+        "meaning": "Loại lựa chọn 2 và 3.",
+        "ja": "洗剤が溶けない、洗浄力が弱いという指摘は今回はなかったです。",
+        "vi": "Lần này không có phản ánh chất giặt không tan hay khả năng giặt yếu.",
+        "key": true
+      },
+      {
+        "label": "肯定",
+        "meaning": "Loại lựa chọn 4.",
+        "ja": "仕上がりの柔らかさについては肯定的な意見をもらうことができました。",
+        "vi": "Đã nhận được ý kiến tích cực về độ mềm sau giặt.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Chỉ còn mùi hương; giữ cách diễn đạt như ảnh nguồn.",
+        "ja": "引き続き改良が必要なの１点のみに絞られました。",
+        "vi": "Việc cần tiếp tục cải tiến đã thu hẹp còn một điểm.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "粉末洗濯洗剤",
+        "reading": "ふんまつせんたくせんざい",
+        "vi": "Bột giặt"
+      },
+      {
+        "ja": "試作品",
+        "reading": "しさくひん",
+        "vi": "Sản phẩm thử"
+      },
+      {
+        "ja": "洗浄力",
+        "reading": "せんじょうりょく",
+        "vi": "Khả năng làm sạch"
+      },
+      {
+        "ja": "指摘",
+        "reading": "してき",
+        "vi": "Chỉ ra vấn đề"
+      },
+      {
+        "ja": "成分",
+        "reading": "せいぶん",
+        "vi": "Thành phần"
+      },
+      {
+        "ja": "調整",
+        "reading": "ちょうせい",
+        "vi": "Điều chỉnh"
+      },
+      {
+        "ja": "仕上がり",
+        "reading": "しあがり",
+        "vi": "Kết quả hoàn thiện"
+      },
+      {
+        "ja": "改良",
+        "reading": "かいりょう",
+        "vi": "Cải tiến"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ずに",
+        "vi": "Không… mà…",
+        "connection": "Vない bỏ ない＋ずに (する→せずに)",
+        "nuance": "Hành động không xảy ra.",
+        "ja": "洗剤が溶けずに残った",
+        "translation": "Chất giặt không tan mà còn sót lại.",
+        "example": "確認せずに提出した。",
+        "exampleVi": "Nộp mà không kiểm tra."
+      },
+      {
+        "pattern": "～のみに絞る",
+        "vi": "Thu hẹp chỉ còn…",
+        "connection": "N＋のみに絞る",
+        "nuance": "Giới hạn phạm vi.",
+        "ja": "１点のみに絞られました",
+        "translation": "Đã thu hẹp chỉ còn một điểm.",
+        "example": "対象を一項目のみに絞る。",
+        "exampleVi": "Thu hẹp đối tượng còn một mục."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "前回",
+        "vi": "Lần trước mùi quá mạnh, chất giặt không tan hết.",
+        "role": "Vấn đề lịch sử, chưa phải kết luận."
+      },
+      {
+        "ja": "まだ多く",
+        "vi": "Vẫn có nhiều nhận xét rằng mùi hương mạnh.",
+        "role": "Vấn đề duy nhất còn tồn tại."
+      },
+      {
+        "ja": "今回はなかった",
+        "vi": "Lần này không có phản ánh chất giặt không tan hay khả năng giặt yếu.",
+        "role": "Loại lựa chọn 2 và 3."
+      },
+      {
+        "ja": "肯定的な意見",
+        "vi": "Đã nhận được ý kiến tích cực về độ mềm sau giặt.",
+        "role": "Loại lựa chọn 4."
+      },
+      {
+        "ja": "１点のみに絞られました",
+        "vi": "Việc cần tiếp tục cải tiến đã thu hẹp còn một điểm.",
+        "role": "Chỉ còn mùi hương; giữ cách diễn đạt như ảnh nguồn."
+      }
+    ],
+    "biggestTrap": "Chọn lỗi của lần thử trước mà không kiểm tra phản hồi lần này.",
+    "transferableRule": "Lập bảng 前回／今回／残存; chỉ chọn vấn đề vẫn còn sau điều chỉnh."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q4-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はこの後まず何をしなければなりませんか。",
+      "vi": "Sau đây người nữ phải làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "けいやくしょに署名して送り返す",
+      "vi": "Ký hợp đồng và gửi trả"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "けいやくしょに署名して送り返す",
+        "vi": "Ký hợp đồng và gửi trả",
+        "analysis": "Đúng: ký rồi gửi lại cả hai bản ngay, không phụ thuộc địa chỉ mới."
+      },
+      {
+        "index": 2,
+        "ja": "新しい銀行口座を開設する",
+        "vi": "Mở tài khoản ngân hàng mới",
+        "analysis": "Sai: tài khoản chính chủ ở bất kỳ ngân hàng nào đều được."
+      },
+      {
+        "index": 3,
+        "ja": "交通費の申請用紙をていしゅつする",
+        "vi": "Nộp đơn xin trợ cấp đi lại",
+        "analysis": "Sai: chờ xác định địa chỉ mới."
+      },
+      {
+        "index": 4,
+        "ja": "住所届けをていしゅつする",
+        "vi": "Nộp thông báo địa chỉ",
+        "analysis": "Sai: cũng chờ địa chỉ mới được quyết định."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "受け取った封筒に契約書が２部入っていたんですが。",
+        "highlight": "契約書が２部",
+        "vi": "Trong phong bì nhận được có hai bản hợp đồng.",
+        "analysis": "Nêu giấy tờ cần xử lý."
+      },
+      {
+        "ja": "それはサインした後両方返送してください。",
+        "highlight": "両方返送してください",
+        "vi": "Hãy ký rồi gửi trả cả hai bản.",
+        "analysis": "Việc phải làm ngay."
+      },
+      {
+        "ja": "口座はご本人名義のものならどこでも結構ですよ。",
+        "highlight": "どこでも結構",
+        "vi": "Tài khoản đứng tên chính bạn thì ngân hàng nào cũng được.",
+        "analysis": "Không cần mở tài khoản mới."
+      },
+      {
+        "ja": "実は近々引っ越しを予定してるんです。",
+        "highlight": "引っ越しを予定",
+        "vi": "Thực ra tôi dự định sắp chuyển nhà.",
+        "analysis": "Địa chỉ chưa xác định."
+      },
+      {
+        "ja": "では新しい住所が決まり次第すぐにご提出ください。",
+        "highlight": "決まり次第",
+        "vi": "Vậy ngay khi xác định địa chỉ mới hãy nộp.",
+        "analysis": "Hai giấy tờ còn lại phải chờ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "契約",
+        "meaning": "Nêu giấy tờ cần xử lý.",
+        "ja": "受け取った封筒に契約書が２部入っていたんですが。",
+        "vi": "Trong phong bì nhận được có hai bản hợp đồng.",
+        "key": false
+      },
+      {
+        "label": "指示",
+        "meaning": "Việc phải làm ngay.",
+        "ja": "それはサインした後両方返送してください。",
+        "vi": "Hãy ký rồi gửi trả cả hai bản.",
+        "key": true
+      },
+      {
+        "label": "口座",
+        "meaning": "Không cần mở tài khoản mới.",
+        "ja": "口座はご本人名義のものならどこでも結構ですよ。",
+        "vi": "Tài khoản đứng tên chính bạn thì ngân hàng nào cũng được.",
+        "key": true
+      },
+      {
+        "label": "事情",
+        "meaning": "Địa chỉ chưa xác định.",
+        "ja": "実は近々引っ越しを予定してるんです。",
+        "vi": "Thực ra tôi dự định sắp chuyển nhà.",
+        "key": false
+      },
+      {
+        "label": "条件",
+        "meaning": "Hai giấy tờ còn lại phải chờ.",
+        "ja": "では新しい住所が決まり次第すぐにご提出ください。",
+        "vi": "Vậy ngay khi xác định địa chỉ mới hãy nộp.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "御社",
+        "reading": "おんしゃ",
+        "vi": "Quý công ty"
+      },
+      {
+        "ja": "封筒",
+        "reading": "ふうとう",
+        "vi": "Phong bì"
+      },
+      {
+        "ja": "契約書",
+        "reading": "けいやくしょ",
+        "vi": "Hợp đồng"
+      },
+      {
+        "ja": "返送",
+        "reading": "へんそう",
+        "vi": "Gửi trả"
+      },
+      {
+        "ja": "振込先",
+        "reading": "ふりこみさき",
+        "vi": "Tài khoản nhận chuyển khoản"
+      },
+      {
+        "ja": "本人名義",
+        "reading": "ほんにんめいぎ",
+        "vi": "Đứng tên chính chủ"
+      },
+      {
+        "ja": "申請用紙",
+        "reading": "しんせいようし",
+        "vi": "Mẫu đơn"
+      },
+      {
+        "ja": "住所届け",
+        "reading": "じゅうしょとどけ",
+        "vi": "Thông báo địa chỉ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～なら",
+        "vi": "Nếu là…",
+        "connection": "N＋なら",
+        "nuance": "Nêu điều kiện chấp nhận.",
+        "ja": "ご本人名義のものなら",
+        "translation": "Nếu là tài khoản chính chủ.",
+        "example": "本人名義なら利用できます。",
+        "exampleVi": "Nếu chính chủ thì dùng được."
+      },
+      {
+        "pattern": "～次第",
+        "vi": "Ngay khi…",
+        "connection": "V masu bỏ ます＋次第",
+        "nuance": "Thực hiện ngay sau khi điều kiện hoàn tất.",
+        "ja": "住所が決まり次第",
+        "translation": "Ngay khi xác định địa chỉ.",
+        "example": "準備が整い次第ご連絡します。",
+        "exampleVi": "Ngay khi chuẩn bị xong tôi sẽ liên hệ."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "持ってない",
+        "standard": "持っていない",
+        "vi": "Không có"
+      },
+      {
+        "ja": "予定してるんです",
+        "standard": "予定しているのです",
+        "vi": "Đang dự định"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "契約書が２部",
+        "vi": "Trong phong bì nhận được có hai bản hợp đồng.",
+        "role": "Nêu giấy tờ cần xử lý."
+      },
+      {
+        "ja": "両方返送してください",
+        "vi": "Hãy ký rồi gửi trả cả hai bản.",
+        "role": "Việc phải làm ngay."
+      },
+      {
+        "ja": "どこでも結構",
+        "vi": "Tài khoản đứng tên chính bạn thì ngân hàng nào cũng được.",
+        "role": "Không cần mở tài khoản mới."
+      },
+      {
+        "ja": "引っ越しを予定",
+        "vi": "Thực ra tôi dự định sắp chuyển nhà.",
+        "role": "Địa chỉ chưa xác định."
+      },
+      {
+        "ja": "決まり次第",
+        "vi": "Vậy ngay khi xác định địa chỉ mới hãy nộp.",
+        "role": "Hai giấy tờ còn lại phải chờ."
+      }
+    ],
+    "biggestTrap": "Nghe すぐに ở cuối rồi chọn nộp địa chỉ ngay, bỏ qua điều kiện 決まり次第.",
+    "transferableRule": "Phân biệt việc có thể làm ngay với việc phải chờ điều kiện; ～次第 không đồng nghĩa làm ngay bây giờ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q5-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人は引っ越しの日までに何をしておかなければなりませんか。",
+      "vi": "Người nữ phải chuẩn bị gì trước ngày chuyển nhà?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "洋服を箱に入れる",
+      "vi": "Cho quần áo vào hộp"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "お皿を包む",
+        "vi": "Bọc đĩa",
+        "analysis": "Sai: công ty chuyển nhà bọc và đóng hộp."
+      },
+      {
+        "index": 2,
+        "ja": "洋服を箱に入れる",
+        "vi": "Cho quần áo vào hộp",
+        "analysis": "Đúng: công ty đã mang hộp đến, khách phải chuyển quần áo vào trước."
+      },
+      {
+        "index": 3,
+        "ja": "パソコンを箱に入れる",
+        "vi": "Cho máy tính vào hộp",
+        "analysis": "Sai: nhân viên chuyên môn đóng gói vào ngày chuyển nhà."
+      },
+      {
+        "index": 4,
+        "ja": "パソコンのデータのバックアップを取る",
+        "vi": "Sao lưu dữ liệu máy tính",
+        "analysis": "Sai: công ty thực hiện dưới sự chứng kiến của khách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "家具は当日丸ごと梱包いたしまして運ばせていただきますね。",
+        "highlight": "当日丸ごと梱包",
+        "vi": "Đồ nội thất sẽ được chúng tôi đóng gói nguyên khối và vận chuyển trong ngày.",
+        "analysis": "Công ty phụ trách."
+      },
+      {
+        "ja": "私どもの方でシートに包んで箱に詰めさせていただきます。",
+        "highlight": "私どもの方で",
+        "vi": "Phía chúng tôi sẽ bọc bằng tấm bảo vệ và cho vào hộp.",
+        "analysis": "Đĩa do công ty xử lý."
+      },
+      {
+        "ja": "衣類の方は本日箱をお持ちしましたので、あらかじめそちらに移しておいてください。",
+        "highlight": "あらかじめそちらに移しておいてください",
+        "vi": "Về quần áo, hôm nay chúng tôi đã mang hộp đến, xin chuyển vào đó trước.",
+        "analysis": "Nhiệm vụ chuẩn bị của nữ."
+      },
+      {
+        "ja": "当日専門スタッフがしっかり梱包いたします。",
+        "highlight": "当日専門スタッフが",
+        "vi": "Nhân viên chuyên môn sẽ đóng gói cẩn thận trong ngày.",
+        "analysis": "Máy tính do công ty xử lý."
+      },
+      {
+        "ja": "お客様の立ち合いのもと取らせていただきます。",
+        "highlight": "立ち合いのもと",
+        "vi": "Chúng tôi sẽ thực hiện dưới sự chứng kiến của quý khách.",
+        "analysis": "Khách chỉ chứng kiến, không tự sao lưu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "家具",
+        "meaning": "Công ty phụ trách.",
+        "ja": "家具は当日丸ごと梱包いたしまして運ばせていただきますね。",
+        "vi": "Đồ nội thất sẽ được chúng tôi đóng gói nguyên khối và vận chuyển trong ngày.",
+        "key": false
+      },
+      {
+        "label": "食器",
+        "meaning": "Đĩa do công ty xử lý.",
+        "ja": "私どもの方でシートに包んで箱に詰めさせていただきます。",
+        "vi": "Phía chúng tôi sẽ bọc bằng tấm bảo vệ và cho vào hộp.",
+        "key": true
+      },
+      {
+        "label": "衣類",
+        "meaning": "Nhiệm vụ chuẩn bị của nữ.",
+        "ja": "衣類の方は本日箱をお持ちしましたので、あらかじめそちらに移しておいてください。",
+        "vi": "Về quần áo, hôm nay chúng tôi đã mang hộp đến, xin chuyển vào đó trước.",
+        "key": true
+      },
+      {
+        "label": "パソコン",
+        "meaning": "Máy tính do công ty xử lý.",
+        "ja": "当日専門スタッフがしっかり梱包いたします。",
+        "vi": "Nhân viên chuyên môn sẽ đóng gói cẩn thận trong ngày.",
+        "key": true
+      },
+      {
+        "label": "バックアップ",
+        "meaning": "Khách chỉ chứng kiến, không tự sao lưu.",
+        "ja": "お客様の立ち合いのもと取らせていただきます。",
+        "vi": "Chúng tôi sẽ thực hiện dưới sự chứng kiến của quý khách.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "引っ越し",
+        "reading": "ひっこし",
+        "vi": "Chuyển nhà"
+      },
+      {
+        "ja": "食器棚",
+        "reading": "しょっきだな",
+        "vi": "Tủ bát đĩa"
+      },
+      {
+        "ja": "丸ごと",
+        "reading": "まるごと",
+        "vi": "Nguyên khối"
+      },
+      {
+        "ja": "梱包",
+        "reading": "こんぽう",
+        "vi": "Đóng gói"
+      },
+      {
+        "ja": "詰める",
+        "reading": "つめる",
+        "vi": "Cho đầy vào"
+      },
+      {
+        "ja": "衣類",
+        "reading": "いるい",
+        "vi": "Quần áo"
+      },
+      {
+        "ja": "あらかじめ",
+        "reading": "あらかじめ",
+        "vi": "Trước"
+      },
+      {
+        "ja": "立ち合い",
+        "reading": "たちあい",
+        "vi": "Có mặt chứng kiến"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ておく",
+        "vi": "Làm sẵn…",
+        "connection": "Vて＋おく",
+        "nuance": "Chuẩn bị trước cho việc sau.",
+        "ja": "移しておいてください",
+        "translation": "Xin chuyển vào trước.",
+        "example": "資料を印刷しておいてください。",
+        "exampleVi": "Xin in tài liệu trước."
+      },
+      {
+        "pattern": "～させていただく",
+        "vi": "Xin phép được làm…",
+        "connection": "V使役て＋いただく",
+        "nuance": "Khiêm nhường về hành động phía người nói.",
+        "ja": "詰めさせていただきます",
+        "translation": "Chúng tôi xin phép đóng vào hộp.",
+        "example": "確認させていただきます。",
+        "exampleVi": "Tôi xin phép kiểm tra."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "入ってる",
+        "standard": "入っている",
+        "vi": "Đang ở bên trong"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "当日丸ごと梱包",
+        "vi": "Đồ nội thất sẽ được chúng tôi đóng gói nguyên khối và vận chuyển trong ngày.",
+        "role": "Công ty phụ trách."
+      },
+      {
+        "ja": "私どもの方で",
+        "vi": "Phía chúng tôi sẽ bọc bằng tấm bảo vệ và cho vào hộp.",
+        "role": "Đĩa do công ty xử lý."
+      },
+      {
+        "ja": "あらかじめそちらに移しておいてください",
+        "vi": "Về quần áo, hôm nay chúng tôi đã mang hộp đến, xin chuyển vào đó trước.",
+        "role": "Nhiệm vụ chuẩn bị của nữ."
+      },
+      {
+        "ja": "当日専門スタッフが",
+        "vi": "Nhân viên chuyên môn sẽ đóng gói cẩn thận trong ngày.",
+        "role": "Máy tính do công ty xử lý."
+      },
+      {
+        "ja": "立ち合いのもと",
+        "vi": "Chúng tôi sẽ thực hiện dưới sự chứng kiến của quý khách.",
+        "role": "Khách chỉ chứng kiến, không tự sao lưu."
+      }
+    ],
+    "biggestTrap": "Nhầm hành động công ty cam kết thực hiện với việc khách phải chuẩn bị.",
+    "transferableRule": "Gắn từng động từ với chủ thể 私ども／専門スタッフ／お客様 và mốc 当日／あらかじめ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2021-12",
+    "mondai": 1,
+    "questionId": "n1-2021-12-m01-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2021-12-m01-q6-booklet.webp",
+      "public/choukai/source/n1-2021-12-m01-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は新製品の提案書をどのように直しますか。",
+      "vi": "Người nam sẽ chỉnh sửa bản đề xuất sản phẩm mới như thế nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "性能の説明を削る",
+      "vi": "Cắt bớt phần giải thích tính năng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "性能の説明を削る",
+        "vi": "Cắt bớt phần giải thích tính năng",
+        "analysis": "Đúng: nội dung trùng với brochure nên trưởng phòng yêu cầu xóa phần trùng."
+      },
+      {
+        "index": 2,
+        "ja": "他社の製品との違いを示す",
+        "vi": "Thể hiện khác biệt với sản phẩm đối thủ",
+        "analysis": "Sai: dữ liệu hiện tại đã giải thích tốt."
+      },
+      {
+        "index": 3,
+        "ja": "サポート体制について補足する",
+        "vi": "Bổ sung hệ thống hỗ trợ",
+        "analysis": "Sai: đã thể hiện được điểm mạnh hỗ trợ sau mua."
+      },
+      {
+        "index": 4,
+        "ja": "費用の内訳を細かく書く",
+        "vi": "Viết chi tiết cơ cấu chi phí",
+        "analysis": "Sai: đã viết chi tiết và được yêu cầu giữ nguyên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "これはパンフレットにも同じ内容が書かれていますよね？",
+        "highlight": "同じ内容",
+        "vi": "Nội dung tương tự cũng được viết trong brochure đúng không?",
+        "analysis": "Xác định phần tính năng bị trùng."
+      },
+      {
+        "ja": "重複する部分は削除しましょう。",
+        "highlight": "削除しましょう",
+        "vi": "Hãy xóa phần trùng lặp.",
+        "analysis": "Chỉ thị chỉnh sửa duy nhất."
+      },
+      {
+        "ja": "そこのところはデータを使ってうまく説明できているからいいと思いますよ。",
+        "highlight": "うまく説明できている",
+        "vi": "Phần đó đã giải thích tốt bằng dữ liệu nên tôi thấy ổn.",
+        "analysis": "Không cần sửa khác biệt cạnh tranh."
+      },
+      {
+        "ja": "購入後のサポート体制についてもアピールできてますね。",
+        "highlight": "アピールできてます",
+        "vi": "Cũng đã làm nổi bật hệ thống hỗ trợ sau mua.",
+        "analysis": "Không cần bổ sung hỗ trợ."
+      },
+      {
+        "ja": "必要な情報だからこのままで行きましょう。",
+        "highlight": "このままで",
+        "vi": "Vì là thông tin cần thiết nên cứ giữ nguyên.",
+        "analysis": "Giữ nguyên chi tiết chi phí."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "重複",
+        "meaning": "Xác định phần tính năng bị trùng.",
+        "ja": "これはパンフレットにも同じ内容が書かれていますよね？",
+        "vi": "Nội dung tương tự cũng được viết trong brochure đúng không?",
+        "key": false
+      },
+      {
+        "label": "修正",
+        "meaning": "Chỉ thị chỉnh sửa duy nhất.",
+        "ja": "重複する部分は削除しましょう。",
+        "vi": "Hãy xóa phần trùng lặp.",
+        "key": true
+      },
+      {
+        "label": "差別化",
+        "meaning": "Không cần sửa khác biệt cạnh tranh.",
+        "ja": "そこのところはデータを使ってうまく説明できているからいいと思いますよ。",
+        "vi": "Phần đó đã giải thích tốt bằng dữ liệu nên tôi thấy ổn.",
+        "key": true
+      },
+      {
+        "label": "サポート",
+        "meaning": "Không cần bổ sung hỗ trợ.",
+        "ja": "購入後のサポート体制についてもアピールできてますね。",
+        "vi": "Cũng đã làm nổi bật hệ thống hỗ trợ sau mua.",
+        "key": false
+      },
+      {
+        "label": "費用",
+        "meaning": "Giữ nguyên chi tiết chi phí.",
+        "ja": "必要な情報だからこのままで行きましょう。",
+        "vi": "Vì là thông tin cần thiết nên cứ giữ nguyên.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "提案書",
+        "reading": "ていあんしょ",
+        "vi": "Bản đề xuất"
+      },
+      {
+        "ja": "目を通す",
+        "reading": "めをとおす",
+        "vi": "Đọc qua"
+      },
+      {
+        "ja": "売り込む",
+        "reading": "うりこむ",
+        "vi": "Chào bán"
+      },
+      {
+        "ja": "性能",
+        "reading": "せいのう",
+        "vi": "Tính năng, hiệu năng"
+      },
+      {
+        "ja": "重複",
+        "reading": "ちょうふく",
+        "vi": "Trùng lặp"
+      },
+      {
+        "ja": "削除",
+        "reading": "さくじょ",
+        "vi": "Xóa bỏ"
+      },
+      {
+        "ja": "導入",
+        "reading": "どうにゅう",
+        "vi": "Đưa vào sử dụng"
+      },
+      {
+        "ja": "内訳",
+        "reading": "うちわけ",
+        "vi": "Chi tiết cấu thành"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～際に",
+        "vi": "Khi…",
+        "connection": "Vる／Vた＋際に",
+        "nuance": "Cách nói trang trọng về thời điểm.",
+        "ja": "売り込む際に",
+        "translation": "Khi chào bán.",
+        "example": "契約する際に確認する。",
+        "exampleVi": "Kiểm tra khi ký hợp đồng."
+      },
+      {
+        "pattern": "～に伴う",
+        "vi": "Đi kèm với…",
+        "connection": "N＋に伴う＋N",
+        "nuance": "Chỉ hệ quả hoặc yếu tố đi kèm.",
+        "ja": "導入に伴う費用",
+        "translation": "Chi phí đi kèm triển khai.",
+        "example": "移転に伴う費用を計算する。",
+        "exampleVi": "Tính chi phí đi kèm việc di dời."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "書かれてる",
+        "standard": "書かれている",
+        "vi": "Được viết"
+      },
+      {
+        "ja": "示せてる",
+        "standard": "示せている",
+        "vi": "Đã thể hiện được"
+      },
+      {
+        "ja": "できてます",
+        "standard": "できています",
+        "vi": "Đã làm được"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "同じ内容",
+        "vi": "Nội dung tương tự cũng được viết trong brochure đúng không?",
+        "role": "Xác định phần tính năng bị trùng."
+      },
+      {
+        "ja": "削除しましょう",
+        "vi": "Hãy xóa phần trùng lặp.",
+        "role": "Chỉ thị chỉnh sửa duy nhất."
+      },
+      {
+        "ja": "うまく説明できている",
+        "vi": "Phần đó đã giải thích tốt bằng dữ liệu nên tôi thấy ổn.",
+        "role": "Không cần sửa khác biệt cạnh tranh."
+      },
+      {
+        "ja": "アピールできてます",
+        "vi": "Cũng đã làm nổi bật hệ thống hỗ trợ sau mua.",
+        "role": "Không cần bổ sung hỗ trợ."
+      },
+      {
+        "ja": "このままで",
+        "vi": "Vì là thông tin cần thiết nên cứ giữ nguyên.",
+        "role": "Giữ nguyên chi tiết chi phí."
+      }
+    ],
+    "biggestTrap": "Chọn nội dung nam lo lắng thay vì quyết định của trưởng phòng; nhầm xóa phần trùng với xóa toàn bộ tính năng.",
+    "transferableRule": "Phân loại từng phần thành 修正／現状維持; chỉ chọn nội dung có chỉ thị thay đổi rõ ràng."
   }
 ]
