@@ -30694,5 +30694,995 @@
     ],
     "biggestTrap": "Chọn chi tiết kiến thức và kinh nghiệm ở câu cuối vì hiệu ứng ghi nhớ gần nhất.",
     "transferableRule": "Nghe các mốc 当時・以降・今では để nhận diện diễn tiến lịch sử; に加えて đánh dấu phần bổ sung."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q1-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "あの～山田さん、来週の花見行くにせよ行かないにせよ連絡してくださいね。",
+      "vi": "Anh/chị Yamada, dù có đi ngắm hoa tuần tới hay không thì hãy báo nhé."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "決まったらお知らせしますね。",
+      "vi": "Khi quyết định xong tôi sẽ báo nhé."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "行く場合にだけ連絡するんですね。",
+        "vi": "Chỉ báo khi đi đúng không?",
+        "analysis": "Sai: だけ thu hẹp điều kiện, trái với cả hai trường hợp."
+      },
+      {
+        "index": 2,
+        "ja": "決まったらお知らせしますね。",
+        "vi": "Khi quyết định xong tôi sẽ báo nhé.",
+        "analysis": "Đúng: cam kết thông báo khi có quyết định, không phụ thuộc đi hay không."
+      },
+      {
+        "index": 3,
+        "ja": "参加しない方がいいってことですか？",
+        "vi": "Ý là tốt hơn không nên tham gia à?",
+        "analysis": "Sai: người nói không khuyên từ chối tham gia."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "あの～山田さん、来週の花見行くにせよ行かないにせよ連絡してくださいね。",
+        "highlight": "行くにせよ行かないにせよ",
+        "vi": "Anh/chị Yamada, dù có đi ngắm hoa tuần tới hay không thì hãy báo nhé.",
+        "analysis": "Yêu cầu báo lại bất kể quyết định tham gia; giọng nhắc nhở lịch sự."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "花見",
+        "reading": "はなみ",
+        "vi": "Ngắm hoa"
+      },
+      {
+        "ja": "連絡",
+        "reading": "れんらく",
+        "vi": "Liên lạc"
+      },
+      {
+        "ja": "知らせる",
+        "reading": "しらせる",
+        "vi": "Thông báo"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にせよ～にせよ",
+        "vi": "Dù… hay… thì…",
+        "connection": "Thể thường＋にせよ＋thể thường＋にせよ",
+        "nuance": "Hai khả năng đều dẫn đến cùng yêu cầu.",
+        "ja": "行くにせよ行かないにせよ",
+        "translation": "Dù đi hay không.",
+        "example": "賛成するにせよ反対するにせよ、理由を述べてください。",
+        "exampleVi": "Dù đồng ý hay phản đối, hãy nêu lý do."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "行くにせよ行かないにせよ",
+        "vi": "Dù… hay… thì…",
+        "role": "Yêu cầu báo lại bất kể quyết định tham gia; giọng nhắc nhở lịch sự."
+      }
+    ],
+    "biggestTrap": "Nghe 行く rồi chọn chỉ báo khi đi.",
+    "transferableRule": "Nhận diện cặp にせよ lặp lại: phản hồi phải bao quát cả hai khả năng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q2-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ホクメイ君、料理の腕が上がったんじゃない？",
+      "vi": "Hokumei, tay nghề nấu ăn của cậu tiến bộ rồi nhỉ?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "分かる？自分でもそう思う。",
+      "vi": "Cậu nhận ra à? Tớ cũng nghĩ vậy."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "分かる？自分でもそう思う。",
+        "vi": "Cậu nhận ra à? Tớ cũng nghĩ vậy.",
+        "analysis": "Đúng: vui vẻ tiếp nhận lời khen và đồng tình."
+      },
+      {
+        "index": 2,
+        "ja": "全然上達してない？",
+        "vi": "Tớ chẳng tiến bộ chút nào à?",
+        "analysis": "Sai: đảo nghĩa lời khen thành nhận xét tiêu cực."
+      },
+      {
+        "index": 3,
+        "ja": "どうしたら上手になると思う？",
+        "vi": "Cậu nghĩ làm sao để giỏi hơn?",
+        "analysis": "Không phù hợp nhất: chuyển sang xin lời khuyên thay vì đáp lại nhận xét đã tiến bộ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ホクメイ君、料理の腕が上がったんじゃない？",
+        "highlight": "料理の腕が上がったんじゃない",
+        "vi": "Hokumei, tay nghề nấu ăn của cậu tiến bộ rồi nhỉ?",
+        "analysis": "Lời khen dưới dạng câu hỏi xác nhận thân mật, không phải phủ định."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "腕",
+        "reading": "うで",
+        "vi": "Tay nghề"
+      },
+      {
+        "ja": "腕が上がる",
+        "reading": "うでがあがる",
+        "vi": "Tay nghề tiến bộ"
+      },
+      {
+        "ja": "上達",
+        "reading": "じょうたつ",
+        "vi": "Tiến bộ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～んじゃない？",
+        "vi": "Chẳng phải… sao? / … rồi nhỉ?",
+        "connection": "Thể thường＋んじゃない？",
+        "nuance": "Xác nhận nhận định tích cực theo ngữ cảnh.",
+        "ja": "腕が上がったんじゃない？",
+        "translation": "Tay nghề tiến bộ rồi nhỉ?",
+        "example": "日本語が上手になったんじゃない？",
+        "exampleVi": "Tiếng Nhật giỏi hơn rồi nhỉ?"
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "料理の腕が上がったんじゃない",
+        "vi": "Chẳng phải… sao? / … rồi nhỉ?",
+        "role": "Lời khen dưới dạng câu hỏi xác nhận thân mật, không phải phủ định."
+      }
+    ],
+    "biggestTrap": "Nhầm じゃない với phủ định đơn thuần.",
+    "transferableRule": "Nghe toàn bộ mệnh đề trước んじゃない？ và xác định sắc thái khen hay chê."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q3-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "佐藤さん、新商品のポスター案見たんですが、うちの会社のイメージにそぐわないんじゃないでしょうか？",
+      "vi": "Anh/chị Sato, tôi đã xem bản đề xuất poster sản phẩm mới, có vẻ không phù hợp hình ảnh công ty nhỉ?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "どのあたりを直せばいいでしょうか？",
+      "vi": "Tôi nên sửa những phần nào?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "イメージに合ってるってことで安心しました。",
+        "vi": "Tôi yên tâm vì phù hợp hình ảnh công ty.",
+        "analysis": "Sai: そぐわない nghĩa là không phù hợp."
+      },
+      {
+        "index": 2,
+        "ja": "どのあたりを直せばいいでしょうか？",
+        "vi": "Tôi nên sửa những phần nào?",
+        "analysis": "Đúng: tiếp nhận góp ý và hỏi cụ thể cách sửa."
+      },
+      {
+        "index": 3,
+        "ja": "うちの会社らしいポスターですよね。",
+        "vi": "Poster rất đúng chất công ty mình nhỉ.",
+        "analysis": "Sai: đồng tình với đánh giá tích cực không hề được đưa ra."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "佐藤さん、新商品のポスター案見たんですが、うちの会社のイメージにそぐわないんじゃないでしょうか？",
+        "highlight": "イメージにそぐわない",
+        "vi": "Anh/chị Sato, tôi đã xem bản đề xuất poster sản phẩm mới, có vẻ không phù hợp hình ảnh công ty nhỉ?",
+        "analysis": "Góp ý tiêu cực được nói giảm bằng câu hỏi lịch sự; ngầm yêu cầu xem lại thiết kế."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "ポスター案",
+        "reading": "ポスターあん",
+        "vi": "Phương án poster"
+      },
+      {
+        "ja": "そぐう",
+        "reading": "そぐう",
+        "vi": "Phù hợp"
+      },
+      {
+        "ja": "直す",
+        "reading": "なおす",
+        "vi": "Sửa"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にそぐわない",
+        "vi": "Không phù hợp với…",
+        "connection": "N＋にそぐわない",
+        "nuance": "Đánh giá không tương xứng với tiêu chuẩn hoặc hình ảnh.",
+        "ja": "会社のイメージにそぐわない",
+        "translation": "Không phù hợp hình ảnh công ty.",
+        "example": "ブランドの方針にそぐわない表現だ。",
+        "exampleVi": "Cách diễn đạt không phù hợp định hướng thương hiệu."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "イメージにそぐわない",
+        "vi": "Không phù hợp với…",
+        "role": "Góp ý tiêu cực được nói giảm bằng câu hỏi lịch sự; ngầm yêu cầu xem lại thiết kế."
+      }
+    ],
+    "biggestTrap": "Bỏ qua phủ định trong そぐわない vì đuôi câu mềm.",
+    "transferableRule": "Tách nội dung đánh giá khỏi hình thức lịch sự んじゃないでしょうか; chọn phản hồi xử lý góp ý."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q4-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "内田さん、青山さんが作ったサークルのチラシ、イラストが趣味ってだけあるよね。",
+      "vi": "Uchida, tờ rơi câu lạc bộ Aoyama làm ấy, quả không hổ là người thích vẽ minh họa nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "うん、さすがだね！",
+      "vi": "Ừ, quả không hổ danh!"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "そう？他の人にお願いしてみる？",
+        "vi": "Thế à? Thử nhờ người khác nhé?",
+        "analysis": "Sai: không có ý chê hoặc muốn đổi người."
+      },
+      {
+        "index": 2,
+        "ja": "趣味程度じゃだめか。",
+        "vi": "Chỉ ở mức sở thích thì không được à?",
+        "analysis": "Sai: だけある công nhận năng lực, không hạ thấp sở thích."
+      },
+      {
+        "index": 3,
+        "ja": "うん、さすがだね！",
+        "vi": "Ừ, quả không hổ danh!",
+        "analysis": "Đúng: hưởng ứng lời khen bằng さすが."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "内田さん、青山さんが作ったサークルのチラシ、イラストが趣味ってだけあるよね。",
+        "highlight": "イラストが趣味ってだけある",
+        "vi": "Uchida, tờ rơi câu lạc bộ Aoyama làm ấy, quả không hổ là người thích vẽ minh họa nhỉ.",
+        "analysis": "Khen chất lượng sản phẩm tương xứng với sở thích và kỹ năng."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "チラシ",
+        "reading": "ちらし",
+        "vi": "Tờ rơi"
+      },
+      {
+        "ja": "趣味",
+        "reading": "しゅみ",
+        "vi": "Sở thích"
+      },
+      {
+        "ja": "さすが",
+        "reading": "さすが",
+        "vi": "Quả không hổ danh"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～だけある",
+        "vi": "Quả không hổ là…",
+        "connection": "Thể thường／N＋だけある",
+        "nuance": "Đánh giá kết quả xứng với năng lực hoặc kinh nghiệm.",
+        "ja": "イラストが趣味ってだけある",
+        "translation": "Quả không hổ là người thích vẽ.",
+        "example": "経験が豊富なだけある。",
+        "exampleVi": "Quả không hổ là người giàu kinh nghiệm."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "イラストが趣味ってだけある",
+        "vi": "Quả không hổ là…",
+        "role": "Khen chất lượng sản phẩm tương xứng với sở thích và kỹ năng."
+      }
+    ],
+    "biggestTrap": "Nhầm だけある với だけ mang nghĩa chỉ có.",
+    "transferableRule": "Ghép だけある với さすが: cả hai đều biểu thị sự công nhận."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q5-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ジョジョさん、来週の出張、私の代理で行ってもらうわけにいかないかな？",
+      "vi": "Jojo, chuyến công tác tuần tới, liệu bạn có thể đi thay tôi được không?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "来週ですね。可能です。",
+      "vi": "Tuần tới đúng không? Tôi có thể đi."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "私、行かせてもらえないんですか？",
+        "vi": "Tôi không được phép đi sao?",
+        "analysis": "Sai: nhầm lời nhờ đi thay với việc bị cấm đi."
+      },
+      {
+        "index": 2,
+        "ja": "では、気をつけて行ってきてください。",
+        "vi": "Vậy anh/chị đi cẩn thận nhé.",
+        "analysis": "Sai: đảo người thực hiện; người nghe được nhờ đi."
+      },
+      {
+        "index": 3,
+        "ja": "来週ですね。可能です。",
+        "vi": "Tuần tới đúng không? Tôi có thể đi.",
+        "analysis": "Đúng: xác nhận thời gian và chấp nhận lời nhờ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ジョジョさん、来週の出張、私の代理で行ってもらうわけにいかないかな？",
+        "highlight": "行ってもらうわけにいかないかな",
+        "vi": "Jojo, chuyến công tác tuần tới, liệu bạn có thể đi thay tôi được không?",
+        "analysis": "Lời nhờ vả gián tiếp, cân nhắc khả năng người nghe nhận việc thay."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "出張",
+        "reading": "しゅっちょう",
+        "vi": "Công tác"
+      },
+      {
+        "ja": "代理",
+        "reading": "だいり",
+        "vi": "Thay mặt"
+      },
+      {
+        "ja": "可能",
+        "reading": "かのう",
+        "vi": "Có thể"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てもらうわけにいかないかな",
+        "vi": "Liệu có thể nhờ… được không?",
+        "connection": "Vて＋もらう＋わけにいかないかな",
+        "nuance": "Câu hỏi phủ định mềm nhằm thăm dò khả năng nhờ vả.",
+        "ja": "行ってもらうわけにいかないかな",
+        "translation": "Liệu có thể nhờ bạn đi được không?",
+        "example": "代わりに説明してもらうわけにいかないかな。",
+        "exampleVi": "Liệu có thể nhờ bạn giải thích thay không?"
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "行ってもらうわけにいかないかな",
+        "vi": "Liệu có thể nhờ… được không?",
+        "role": "Lời nhờ vả gián tiếp, cân nhắc khả năng người nghe nhận việc thay."
+      }
+    ],
+    "biggestTrap": "Nghe いかない rồi hiểu là không thể đi hoặc cấm đi.",
+    "transferableRule": "Xác định người thực hiện qua てもらう và 代理; nhận diện lời nhờ gián tiếp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q6-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "ここの料理は本当に美味しいね。どれも本田シェフならではのアイデアがつまってるよね。",
+      "vi": "Món ăn ở đây thật ngon. Món nào cũng chứa đầy ý tưởng độc đáo riêng của đầu bếp Honda nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "本田シェフじゃなきゃ、思いつかないね。",
+      "vi": "Không phải đầu bếp Honda thì khó nghĩ ra nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "本田シェフじゃなきゃ、思いつかないね。",
+        "vi": "Không phải đầu bếp Honda thì khó nghĩ ra nhỉ.",
+        "analysis": "Đúng: diễn đạt lại tính độc đáo của ならでは."
+      },
+      {
+        "index": 2,
+        "ja": "本田シェフには考えられそうにないね。",
+        "vi": "Có vẻ đầu bếp Honda không thể nghĩ ra nhỉ.",
+        "analysis": "Sai: phủ nhận khả năng của chính người được khen."
+      },
+      {
+        "index": 3,
+        "ja": "本田シェフでも出せないアイデアだね。",
+        "vi": "Ý tưởng mà ngay cả đầu bếp Honda cũng không nghĩ ra được nhỉ.",
+        "analysis": "Sai: でも phủ định năng lực của Honda, trái ý gốc."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ここの料理は本当に美味しいね。どれも本田シェフならではのアイデアがつまってるよね。",
+        "highlight": "本田シェフならでは",
+        "vi": "Món ăn ở đây thật ngon. Món nào cũng chứa đầy ý tưởng độc đáo riêng của đầu bếp Honda nhỉ.",
+        "analysis": "Khen tính sáng tạo đặc trưng mà người khác khó có được."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "ならでは",
+        "reading": "ならでは",
+        "vi": "Độc đáo riêng có"
+      },
+      {
+        "ja": "詰まる",
+        "reading": "つまる",
+        "vi": "Chứa đầy"
+      },
+      {
+        "ja": "思いつく",
+        "reading": "おもいつく",
+        "vi": "Nghĩ ra"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "NならではのN",
+        "vi": "N đặc trưng chỉ có ở…",
+        "connection": "N＋ならではの＋N",
+        "nuance": "Nhấn mạnh giá trị riêng biệt.",
+        "ja": "本田シェフならではのアイデア",
+        "translation": "Ý tưởng riêng có của đầu bếp Honda.",
+        "example": "北海道ならではの体験を提供する。",
+        "exampleVi": "Cung cấp trải nghiệm đặc trưng riêng của Hokkaido."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "本田シェフならでは",
+        "vi": "N đặc trưng chỉ có ở…",
+        "role": "Khen tính sáng tạo đặc trưng mà người khác khó có được."
+      }
+    ],
+    "biggestTrap": "Nhầm phủ định điều kiện じゃなきゃ với phủ định năng lực Honda.",
+    "transferableRule": "Diễn giải Aならでは thành Aでなければできない: chỉ A mới làm được."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q7",
+    "questionNumber": 7,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q7-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "昨日の天気予報で大雪って言ってくれていたなら今日のイベント中止したんだけど。",
+      "vi": "Nếu dự báo hôm qua đã báo tuyết lớn thì tôi đã hủy sự kiện hôm nay rồi."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "ここまで降るって言ってませんでしたよね。",
+      "vi": "Họ đâu có nói tuyết sẽ rơi nhiều đến mức này nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ここまで降るって言ってませんでしたよね。",
+        "vi": "Họ đâu có nói tuyết sẽ rơi nhiều đến mức này nhỉ.",
+        "analysis": "Đúng: đồng tình với việc dự báo không báo mức độ thực tế."
+      },
+      {
+        "index": 2,
+        "ja": "天気予報が当たって大雪でしたね。",
+        "vi": "Dự báo đúng, tuyết lớn thật nhỉ.",
+        "analysis": "Sai: trái với hàm ý dự báo không báo trước tuyết lớn."
+      },
+      {
+        "index": 3,
+        "ja": "言ってた通り、降りませんでしたね。",
+        "vi": "Đúng như họ nói, tuyết không rơi nhỉ.",
+        "analysis": "Sai: trái với tình huống tuyết rơi nhiều."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "昨日の天気予報で大雪って言ってくれていたなら今日のイベント中止したんだけど。",
+        "highlight": "言ってくれていたなら",
+        "vi": "Nếu dự báo hôm qua đã báo tuyết lớn thì tôi đã hủy sự kiện hôm nay rồi.",
+        "analysis": "Tiếc nuối vì dự báo không báo trước mức tuyết lớn; giả định trái với thực tế."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "大雪",
+        "reading": "おおゆき",
+        "vi": "Tuyết lớn"
+      },
+      {
+        "ja": "中止",
+        "reading": "ちゅうし",
+        "vi": "Hủy"
+      },
+      {
+        "ja": "予報が当たる",
+        "reading": "よほうがあたる",
+        "vi": "Dự báo chính xác"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ていたなら",
+        "vi": "Nếu trước đó đã…",
+        "connection": "Vていた＋なら",
+        "nuance": "Giả định quá khứ, trong ngữ cảnh này thể hiện tiếc nuối.",
+        "ja": "言ってくれていたなら",
+        "translation": "Nếu đã báo trước cho tôi.",
+        "example": "知っていたなら、予定を変えたんだけど。",
+        "exampleVi": "Nếu biết trước thì tôi đã đổi kế hoạch rồi."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "言ってくれていたなら",
+        "vi": "Nếu trước đó đã…",
+        "role": "Tiếc nuối vì dự báo không báo trước mức tuyết lớn; giả định trái với thực tế."
+      }
+    ],
+    "biggestTrap": "Chọn dự báo đúng vì nghe 大雪 mà bỏ qua điều kiện quá khứ.",
+    "transferableRule": "Đảo giả định để suy ra hàm ý thực tế: không được báo trước mức tuyết lớn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q8",
+    "questionNumber": 8,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q8-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "北冥大学との共同研究の話、進展がないようだね。",
+      "vi": "Chuyện nghiên cứu chung với Đại học Hokumei có vẻ không tiến triển nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "全く意見が合わなくて。",
+      "vi": "Vì ý kiến hoàn toàn không thống nhất…"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "確かにスムーズに話が進んでいます。",
+        "vi": "Đúng là trao đổi đang tiến triển thuận lợi.",
+        "analysis": "Sai: スムーズ trái với 進展がない."
+      },
+      {
+        "index": 2,
+        "ja": "全て終わってよかったです。",
+        "vi": "May quá, mọi việc đã xong.",
+        "analysis": "Sai: không có thông tin hoàn thành."
+      },
+      {
+        "index": 3,
+        "ja": "全く意見が合わなくて。",
+        "vi": "Vì ý kiến hoàn toàn không thống nhất…",
+        "analysis": "Đúng: giải thích nguyên nhân đình trệ, câu kết て bỏ lửng tự nhiên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "北冥大学との共同研究の話、進展がないようだね。",
+        "highlight": "進展がないようだ",
+        "vi": "Chuyện nghiên cứu chung với Đại học Hokumei có vẻ không tiến triển nhỉ.",
+        "analysis": "Nhận xét dè dặt về sự đình trệ, tạo cơ hội giải thích nguyên nhân."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "共同研究",
+        "reading": "きょうどうけんきゅう",
+        "vi": "Nghiên cứu chung"
+      },
+      {
+        "ja": "進展",
+        "reading": "しんてん",
+        "vi": "Tiến triển"
+      },
+      {
+        "ja": "意見が合う",
+        "reading": "いけんがあう",
+        "vi": "Thống nhất ý kiến"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようだ",
+        "vi": "Có vẻ…",
+        "connection": "Thể thường＋ようだ",
+        "nuance": "Suy đoán dựa trên tình hình quan sát.",
+        "ja": "進展がないようだ",
+        "translation": "Có vẻ không tiến triển.",
+        "example": "交渉が難航しているようだ。",
+        "exampleVi": "Có vẻ đàm phán đang gặp khó khăn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "進展がないようだ",
+        "vi": "Có vẻ…",
+        "role": "Nhận xét dè dặt về sự đình trệ, tạo cơ hội giải thích nguyên nhân."
+      }
+    ],
+    "biggestTrap": "Chỉ nghe 進展 mà bỏ qua ない.",
+    "transferableRule": "Xác định cực tính phủ định và chọn lời giải thích tương thích với đình trệ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q9",
+    "questionNumber": 9,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q9-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "部長がOKを出さない限り海外での商品販売は許可されないんだって。",
+      "vi": "Nghe nói nếu trưởng bộ phận chưa đồng ý thì việc bán sản phẩm ở nước ngoài sẽ không được phép."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "部長次第だってこと？",
+      "vi": "Ý là tùy vào trưởng bộ phận à?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "部長OKしてくれたんだ。",
+        "vi": "Trưởng bộ phận đã đồng ý rồi à.",
+        "analysis": "Sai: câu chỉ nêu điều kiện, chưa xác nhận đã đồng ý."
+      },
+      {
+        "index": 2,
+        "ja": "部長次第だってこと？",
+        "vi": "Ý là tùy vào trưởng bộ phận à?",
+        "analysis": "Đúng: diễn đạt lại quyền quyết định phụ thuộc phê duyệt."
+      },
+      {
+        "index": 3,
+        "ja": "部長の許可は要らないんだね。",
+        "vi": "Không cần trưởng bộ phận cho phép nhỉ.",
+        "analysis": "Sai: đảo ngược điều kiện bắt buộc."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "部長がOKを出さない限り海外での商品販売は許可されないんだって。",
+        "highlight": "OKを出さない限り",
+        "vi": "Nghe nói nếu trưởng bộ phận chưa đồng ý thì việc bán sản phẩm ở nước ngoài sẽ không được phép.",
+        "analysis": "Truyền đạt điều kiện cần để được phép bán hàng."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "許可",
+        "reading": "きょか",
+        "vi": "Cho phép"
+      },
+      {
+        "ja": "販売",
+        "reading": "はんばい",
+        "vi": "Bán hàng"
+      },
+      {
+        "ja": "次第",
+        "reading": "しだい",
+        "vi": "Tùy thuộc"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ない限り",
+        "vi": "Chừng nào chưa… thì không…",
+        "connection": "Vない＋限り",
+        "nuance": "Nêu điều kiện cần, không khẳng định điều kiện đã được đáp ứng.",
+        "ja": "OKを出さない限り",
+        "translation": "Chừng nào chưa đồng ý.",
+        "example": "承認されない限り、実施できない。",
+        "exampleVi": "Chừng nào chưa được duyệt thì không thể thực hiện."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "OKを出さない限り",
+        "vi": "Chừng nào chưa… thì không…",
+        "role": "Truyền đạt điều kiện cần để được phép bán hàng."
+      }
+    ],
+    "biggestTrap": "Nhầm điều kiện cần với sự kiện phê duyệt đã xảy ra.",
+    "transferableRule": "Aない限りBない: muốn B phải có A; không suy ra A đã xảy ra."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q10",
+    "questionNumber": 10,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q10-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "村田さん、手袋せずに作業するなんて危険極まりないよ。",
+      "vi": "Murata, làm việc không đeo găng tay thì cực kỳ nguy hiểm đấy."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "すぐにします。不注意でした。",
+      "vi": "Tôi sẽ đeo ngay. Tôi đã bất cẩn."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "しなくても大丈夫ってことですか？",
+        "vi": "Ý là không đeo cũng không sao à?",
+        "analysis": "Sai: đảo ngược cảnh báo."
+      },
+      {
+        "index": 2,
+        "ja": "すぐにします。不注意でした。",
+        "vi": "Tôi sẽ đeo ngay. Tôi đã bất cẩn.",
+        "analysis": "Đúng: nhận lỗi và khắc phục ngay."
+      },
+      {
+        "index": 3,
+        "ja": "それほど危険じゃないんですね。",
+        "vi": "Không nguy hiểm đến thế nhỉ.",
+        "analysis": "Sai: 極まりない nhấn mạnh mức độ cực cao."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "村田さん、手袋せずに作業するなんて危険極まりないよ。",
+        "highlight": "危険極まりない",
+        "vi": "Murata, làm việc không đeo găng tay thì cực kỳ nguy hiểm đấy.",
+        "analysis": "Cảnh báo và phê bình mạnh hành vi thiếu an toàn."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "手袋",
+        "reading": "てぶくろ",
+        "vi": "Găng tay"
+      },
+      {
+        "ja": "危険",
+        "reading": "きけん",
+        "vi": "Nguy hiểm"
+      },
+      {
+        "ja": "不注意",
+        "reading": "ふちゅうい",
+        "vi": "Bất cẩn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～極まりない",
+        "vi": "Cực kỳ… / vô cùng…",
+        "connection": "N／tính từ な (bỏ な)＋極まりない",
+        "nuance": "Nhấn mạnh mức độ cực đoan, thường dùng đánh giá tiêu cực.",
+        "ja": "危険極まりない",
+        "translation": "Cực kỳ nguy hiểm.",
+        "example": "失礼極まりない発言だ。",
+        "exampleVi": "Phát ngôn cực kỳ thất lễ."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "危険極まりない",
+        "vi": "Cực kỳ… / vô cùng…",
+        "role": "Cảnh báo và phê bình mạnh hành vi thiếu an toàn."
+      }
+    ],
+    "biggestTrap": "Nhầm ない trong 極まりない thành phủ định nguy hiểm.",
+    "transferableRule": "Học 極まりない như một cụm tăng cường mức độ; phản hồi cảnh báo bằng nhận lỗi và sửa ngay."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 4,
+    "questionId": "n1-2023-07-m04-q11",
+    "questionNumber": 11,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m04-full-script.webp",
+      "public/choukai/source/n1-2023-07-m04-q11-4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "展示会で製品が並ぶとわが社のバイクが他社のバイクより劣っているのは否めないね。",
+      "vi": "Khi sản phẩm được bày cạnh nhau tại triển lãm, không thể phủ nhận xe máy công ty ta kém hơn xe của hãng khác nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "品質の差が表れてしまいましたね。",
+      "vi": "Chênh lệch chất lượng đã lộ ra mất rồi nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "品質の差が表れてしまいましたね。",
+        "vi": "Chênh lệch chất lượng đã lộ ra mất rồi nhỉ.",
+        "analysis": "Đúng: đồng tình với đánh giá bất lợi."
+      },
+      {
+        "index": 2,
+        "ja": "改良を重ねた甲斐がありましたね。",
+        "vi": "Công sức cải tiến nhiều lần đã được đền đáp nhỉ.",
+        "analysis": "Sai: sắc thái thành công trái với nhận xét kém hơn."
+      },
+      {
+        "index": 3,
+        "ja": "ええ、どこの製品にも負けてないですね。",
+        "vi": "Vâng, không thua sản phẩm hãng nào nhỉ.",
+        "analysis": "Sai: phủ nhận sự thua kém mà người nói vừa thừa nhận."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "展示会で製品が並ぶとわが社のバイクが他社のバイクより劣っているのは否めないね。",
+        "highlight": "劣っているのは否めない",
+        "vi": "Khi sản phẩm được bày cạnh nhau tại triển lãm, không thể phủ nhận xe máy công ty ta kém hơn xe của hãng khác nhỉ.",
+        "analysis": "Thừa nhận một điểm yếu khó phủ nhận khi so sánh với đối thủ."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "劣る",
+        "reading": "おとる",
+        "vi": "Kém hơn"
+      },
+      {
+        "ja": "否めない",
+        "reading": "いなめない",
+        "vi": "Không thể phủ nhận"
+      },
+      {
+        "ja": "甲斐",
+        "reading": "かい",
+        "vi": "Giá trị, công sức được đền đáp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のは否めない",
+        "vi": "Không thể phủ nhận rằng…",
+        "connection": "Thể thường＋のは否めない",
+        "nuance": "Thừa nhận thực tế, thường là điểm bất lợi.",
+        "ja": "劣っているのは否めない",
+        "translation": "Không thể phủ nhận là kém hơn.",
+        "example": "準備が不足していたのは否めない。",
+        "exampleVi": "Không thể phủ nhận việc chuẩn bị còn thiếu."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "劣っているのは否めない",
+        "vi": "Không thể phủ nhận rằng…",
+        "role": "Thừa nhận một điểm yếu khó phủ nhận khi so sánh với đối thủ."
+      }
+    ],
+    "biggestTrap": "Nhầm 否めない thành phủ nhận nội dung 劣っている.",
+    "transferableRule": "Phân tích phủ định kép: không thể phủ nhận X tức là thừa nhận X."
   }
 ]
