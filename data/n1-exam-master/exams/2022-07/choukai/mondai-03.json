@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2022-07",
+  "level": "N1",
+  "year": 2022,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2022-07-m03-q1",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q1-11-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウンサーの男の人が文具メーカーの女の人にインタビューしています。\n\n男 : 文具メーカーの競争が激しい中、こちらの会社の文具はユニークで人気があるそ うです\nね。\n\n女 : おかげさまで。 特にノートやペンの開発に力を入れています。ベテラン社員が中心 になっ\nて商品の企画と開発を行っていた時期が長かったんですが、5 年前から入社間 もない社員の\nアイデアも積極的に取り入れようということになりました。そこで開発 チームに新入社員を\n入れ、新入社員に企画案を出してもらうことにしました。 経験が 浅いため、発起するものの\n中には実現不可能だったり、一見くだらないと思えるもの も多いんですが、その発想に対し\nて、みんなで一緒に意見を出し合うことによって良いものに発展することもあります。\n\n文具メーカーの女の人は何について話していますか?\n\n1. 今後開発予定の商品\n\n2. ベテラン社員の企画力の高さ\n\n3. 売れる文具に必要な条件\n\n4. 新商品を生み出す方法"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2022-07-m03-q2",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q2-12-script.webp",
+          "alt": "教材原本",
+          "text": "会社で部長が話しています。\n\n部長 : この度、わが社では本の要約サイトが利用できるように法人契約を結ぶことになりまし\nた。これは本の内容を短く要約して提供してくれるサービスです。 社員のみ なさんはサ\nイト内の本の要約が読み放題となるわけです。サービスの対象となる本は、主にビジネ\nスや政治経済関連のもので、1 冊分の内容が、4 千字程度にまとめられて います。つまり\n1 過につき、10 分ほどで概要が分かります。営業先でお客様からの ご要望を伺う際に、\nビジネスに関する知識や、最新の情報が不足していると、せっかくのビジネスチャンス\nを逃すばかりか、お客様の信頼まで失いかねません。幅広い意 識は武器だとこころえ、\n活用しましょう。\n\n部長は何について話していますが?\n\n1. 人気がある本の要約サイト\n\n2. 客へ提供する新しいサービス\n\n3. 効率的に仕事を進める方法\n\n4. 要約サービスの利用の勧め"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2022-07-m03-q3",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q3-13-script.webp",
+          "alt": "教材原本",
+          "text": "大学の就職説明会で、大学の女の職員がある会社の人事担当の人にイソタビューしています。\n\n女 : 森川産業、人事課の中山さんにお話を伺います。さっそくですが採用試験のグルー プディ\nスカッションについてお話を伺いたいと思います。\n\n男 : 弊社ではチームで仕事を進めることが多く、チームワークが大事になってくるため、二次\n試験でグループディスカッションを行っています。\n\n女 : 二次試験では具体的に学生のどのような点を見ているのでしょうか。\n\n男 : 一次試験の書類選考では分かりにくい集団の中でどんな役割を果たす人なのかを 見ていま\nす。人間性やリーダーシップ、協調性などです。\n\n女 : そうですか。\n\n男 : グループディスカツションでは自分にとって詳しくない分野のテーマに当たることもあるか\nと思います。でも、私たちは学生の知識や専門性より、集団で結論を出す までの過程を重視\nしています。\n\n女 : では、テーマについて詳しくなくても心配する必要はないと。\n\n男 : そうですね。たとえ自分が詳しくない分野でも、グループとして最高の結果を出す ために\n自分には何ができるのかを考えてほしいと思っています。\n\n女 : 自分の役割を考えて、チームに頁献する姿勢というのは社会に出てから大切ですからね。今\n日は貴重なお話、ありがとうございました。\n\n人事担当の人は何について話していますか?\n\n1. 採用選考の過程で重視していること\n\n2. 入社前に勉強してほしいこと\n\n3. 最近の就職希望者の傾向\n\n4. チームでの結果の出し方"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2022-07-m03-q4",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q4-14-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で消費者問題の専門家が話しています。\n\n男 : 近年、日本でもインターネット上で不用品などの売買取引をするオークションサイトが普及\nしています。一般の人も気軽に出品でき、定価よりも安い値段で手に 入れられることが多い\nためです。その一方で、人気のある商品を買い占めて、高額で 別の人に売るという転売を行\nったりする場合があります。特に高額転売に関しては、 一部の商品以外は現在取り締まる法\n律がありません。サイト側の自主規制に朗ねられ ていますが、十分とは言えません。他に\nも、出品に関するガイドラインが十分整備さ れていないことや、受け渡し方法の取り決めな\nど、早急な改善が必要です。\n\n専門家はオークショソサイトの何について話していますかが?\n\n1. 買い手にとってのメリット\n\n2. 売買における禁止事項\n\n3. 新しくなったガイドライン\n\n4. 運営上の課題"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2022-07-m03-q5",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q5-14-script.webp",
+          "alt": "教材原本",
+          "text": "ガラス瓶の製造業のシンポジウムで、 ある会社の女の社員が話しています。\n\n女 : ガラス覆は近年消費者の需要が低下し、30 年前と比較するとほぼ半減しています。 現在で\nもシニア世代は食品や化粧品の容器としてガラス械の高級感を重視する傾向 がありますが、\n若い世代はプラスチック素材より高価で扱いこくいガラス瓶を敬遠しがちです。こうしたガ\nラス瓶に触れる機会が少ない世代がシニアになると、需要は更 に落ち込むと予想されます。\nこの年代にも魅力を知ってもらえるよう、これからはガラス瓶をインテリアとして用いるな\nど、容器以外の用途で楽しむ方法を提案し、新しい価値を持つ商品作りに挑戦していくべき\nではないでしょうか>?\n\n女の社員はガラス瓶についてどんな話をしていますか?\n\n1. 今の若者に対する需要の開拓\n\n2. 素材自体の利点\n\n3. 容器としての利用価値の高さ\n\n4. 現在のシニア世代のニーズの拡大"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2022-07-m03-q6",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 11
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 15
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2022-07-m03-q6-15-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n\n先生 : 今日は地球温暖化、特に日本の気温上昇と気候の変化について考えます。大気中 に含ま\nれる水蒸気量は、気温の上昇とともに増加します。近頃では、温暖化の影響によって、水\n蒸気を多く含む湿った大気が発生しやすくなっています。この湿った大気が極端にに冷た\nい所に流れ込むと、大雪が起こりやすくなります。この現象が起こるのは、一部の山岳地\n域や内陸部に限られているのですが、それによる被害が出ており、 近々政府もその対策\nに乗り出すとのことです。\n\n先生は、何について話していますか。\n\n1. 温暖化の原因が分かったこと\n\n2. 温暖化によって雪が降らなくなること\n\n3. 温暖化で雪の量が増えるメカニズム\n\n4. 温暖化に対する政府の対策"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2022,
+        "month": 7,
+        "exam_period": "2022-07",
+        "question_id": "n1-2022-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            25
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 11
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 15
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

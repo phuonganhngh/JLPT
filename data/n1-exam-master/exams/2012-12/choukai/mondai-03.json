@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2012-12",
+  "level": "N1",
+  "year": 2012,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2012-12-m03-q1",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-12-m03-q1-10-script.webp",
+          "alt": "教材原本",
+          "text": "会社の会議で男の人が話しています。\n男 : 昨日午後四時十分、当社のオンラインショップがダウンしました、原因は新たに取り扱い\nを始めた有名店の隙定チョコレートの販売開始直後、予想以上の人気で、処理能 力を超え\nるアクセスが集 中 したためです。通常、お客様は商品を選択した後、配送先を指定する\nのですが、この配送先の画面にアクセスできない。または、画面が表示されるまでに時間\nがかかるなどの陳守が発生しました。五時半には復旧しましたが、これまでに 5件強\nの普情がありました。辛い、注文作数には大きな影響はありませんでしたが、販売方法の\n改善が必要かどうかについては現在検対申です。\n 男の人はオツソライツショップの何について報告していますか。\n1 売り上げが下がったこと。          2 販売システムで問題が起きたこと。\n3 取り扱い商品の在庫が不足したこと。          4 肖送方法の改善が必要なこと。"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 12,
+        "exam_period": "2012-12",
+        "question_id": "n1-2012-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            7
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-12-m03-q2",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-12-m03-q2-11-script.webp",
+          "alt": "教材原本",
+          "text": "駅前で市議会議員が演説をしています。\n\n男 : 皆さん、佐含市の公園についてどのようにお考えでしょうか。緑ある公園は子供の健全な\n遊び場、市民の天いの場として必要不可欠です。町の中に緑を配置することで生活も TY\nいます。これらは小規模公園でも周うことができますが、者市環境の向上を考えた場合、\n小学校の校庭程度の大規模公園が必要です。大規模公園はそれだけではなく、炎害時の\n雇場所として、また、町の資産価値をる高めるためにも欠かすことはできないのです。し\nかし、残念ながら、わが佐倉市にはこのような役割を担う公園がありません。駅前の\n〒場中地は絶好の場所だと考えます。\n\n  議員は何を主張していますか。\n1 今ある公園の価値を高めること。       2 小さい公園を増やすこと。\n3 大きい公園を作ること。           4 小学校の校庭を広くすること。"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 12,
+        "exam_period": "2012-12",
+        "question_id": "n1-2012-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            7
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-12-m03-q3",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-12-m03-q3-11-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で女の人が話しています。\n女:これは私の知人のアメリカ人の話なんですが、彼はラジオを聞いて、あの司会者はいい人\nだとか、このタレントは美しい日本語を話すとか言って、何人かの話し手をひいきにして\nいます。ところが、実は日本語がほとんどわからないんです。 通常私たちが誰かの話を聞\nくときは、相手が話したことの意味を把握することに集中しますが、単語や文法から意味\nを見いだせない彼にしてみれば、話す声こそが唯一の情報源なのです。そして、これは話\nされている内容を普段、私達が単語とか文法から考えてしまい、話している声に含まれて\nいる情報をあまり意識していないということを、改めて考えさせてくれているように思え\nます。\n 女の人は何について話していますか。\n1 声の出し方と職業の関係。         2 声が持つ情報の大切さ。\n3 美しい言楽遣いの必要性。             4 発言内容を理解することの重要性。"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 12,
+        "exam_period": "2012-12",
+        "question_id": "n1-2012-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            7
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-12-m03-q4",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-12-m03-q4-12-script.webp",
+          "alt": "教材原本",
+          "text": "新商品の企画会議で、部長が話しています。\n男 : 売れる商品を開発するにはね、経験とか技術力とか、そういったものだけじゃ十分じゃな\nいんだよ。いい商品が生み出せるかどうかは、お客様をいかによく見ているかってことに\n\nかかってるといっても財詩じゃない。ええ、例えば、招鑑やスタンプ、これにはどっちが\n上か目印がついてるけど、もし目印がなかったら、印鑑を押す時、向きがわかんないでし\nょう。これはほとんどの人が印鑑やスタンプを押す時、 必ず向きを確かめるっていう行動\nを見て開発したそうなんだ。こんなとこに開発のヒントは転がってるんだよ。つねにこう\nいう捉坊を頭に置いて、商品開発ってのをすすめていきたいよね。\n\n 部長は何について話していますか。\n\n1 消費者の意見を聞くことの大切さ。      2 商品開発の経験を積やことの大切さ。\n\n3 技術力を上げることの大切き 。       4 消費者の行動を観察することの大切さ。"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 12,
+        "exam_period": "2012-12",
+        "question_id": "n1-2012-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            7
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-12-m03-q5",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-12-m03-q5-13-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女のアナウンサーが会社の経営について社長にイツタビューしています。\n\n女 : 今日は、株式会社コヤマの小山社長にお越しいただき、お話を伺います。社長、よろしく\nお願い致します。\n\n男: こちらこそ、よろしくお願い致します。\n\n女 : 社長は大学を卒業すると同時に、この会社を立ち上げられたそうですね。この不況の中でも、\n売上げをどんどん伸ばしていらっしゃいますが、会社が成功するためには、何が必要なんで\nしょうか。\n\n男 : そうですね。チャンスを逃さない努力(いったところでしょうか。こう言うと、よく誤解さ\nれるのですが、チャンスがあれば、思い切って突っ走れと言っているのではありません。何\nがチャンスであるかをしっかりと見極め、実行に移すべきか、的確に判断しなければならず、\nそのためには、日頃から、つねに情報を収集、分析する必要があるのです。また、リスクも\nしっかりと考慮しなければなりません。\n\n女 : なるほど。日頃から、努力されているんですね。\n\n男 : 念入りの調査に基づいて、現状を客観的に見ることが出来れば、大きなチャンスをものにで\nきるのです。思いつきと思い切りのよさだけでは、会社の経営というものはいずれ行き詰ま\nるのではないでしょうか。もちろん、条件によっては、どんなにすばらしいアイデアでゃ実\n行に移さないという決断をすることもあります。そういう意味での思い切りのよさは必要か\nもしれませんね。\n\n問い| 社長は会社の経営について、何が重要だと言っていますか。\n\n1 失敗を麗れないこと。         2 状況を客観的に分析すること 。\n\n3 すばやく決断すること。        4 いいアイディアを生み出すこと。"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 12,
+        "exam_period": "2012-12",
+        "question_id": "n1-2012-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            7
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

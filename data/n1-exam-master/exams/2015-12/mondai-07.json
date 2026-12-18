@@ -1,0 +1,300 @@
+{
+  "level": "N1",
+  "year": 2015,
+  "month": 12,
+  "exam_period": "2015-12",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7     次の文章を読んで、文章全体の内容を考えて、「41」から「45」の中に入る最も よいもの\n         を、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "6. N1 12-2015.pdf",
+    "pages": [
+      7,
+      8
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2015-12-s07-p01",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "ずっと刻まれる『母の愛』\n 友人からの深夜の電話。彼女は息子の小 1 のときのクラスメートの母親で、いわゆるママ友である。お\n寿司屋さんの彼女とは家族ぐるみのつき合いで、もう 20 年以上が経つ。仕事を持つ私たちが自分の時間を\n持てるのは、決まって深夜。いつも真夜中にいろいろなことを話し、助け合いながら生きてきた。\n （41）息子が一人暮らしを始めた。お祝いを兼ねてアパートを訪ね、夕食を作り、洗濯をし、汗だくに\nなって真新しいカーテンをつけ終えたという。そして帰る母親に彼は一言「じゃあね」。その「じゃあ\nね」に頭にきたと。なぜ、『お母さんありがとう』と言えないのだ。（42）と、寂しくなったという。彼\n女自身は幼い頃に両親が離婚し、父親の元で育ち、中学から家事一切を任されていた。彼女の洗濯物のた\nたみ方は今でも見ていて美しく、気持ちがいい。子供たちにはできる限りのことをしてあげたいと、いつ\nも一生懸命やってきたという。『それでいいんだよ』。そう答えながら、私には突然、自分が 7 歳のとき\nの光景が蘇った。\n （43）、私の母も働いていた。ある日、初めて友人が家に遊びに来ることになり、前の晩一緒にお風呂\nに入りながら、母にそのことを告げた。『明日ね、○○チャンと○○チャンと…』。母は黙って（44）。\n翌日帰宅すると、テーブルの上の紙冊に、人数分の数種類のお菓子がきれいに並べられていた。手作りの\nケーキや高価なお菓子でもなんでもないけれど、私は自慢げにみなに言った。\n 『さあ、おやつですよー』\n そうなのだ。愛情は突然蘇り、胸いっぱいに広がり、生き続けるものなのだ。彼女の息子への愛も、こ\nれからず一つと彼の心で（45）。\n\n\n                                 (大竹しのぶ朝日新聞 2013 年 7 月 19 日付夕刊による)",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "question_ids": [
+        "n1-2015-12-q41",
+        "n1-2015-12-q42",
+        "n1-2015-12-q43",
+        "n1-2015-12-q44",
+        "n1-2015-12-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2015-12-q41",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "私の"
+        },
+        {
+          "id": "2",
+          "text": "そんな彼女の"
+        },
+        {
+          "id": "3",
+          "text": "クラスメートだった"
+        },
+        {
+          "id": "4",
+          "text": "その友人だった"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2015-12-s07-p01",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          13
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2015-12-q42",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "「じゃあね」はないだろう"
+        },
+        {
+          "id": "2",
+          "text": "『じゃあね』も言えないのか"
+        },
+        {
+          "id": "3",
+          "text": "『じゃあね』とは言っただろう"
+        },
+        {
+          "id": "4",
+          "text": "『じゃあね』じゃなかったのか"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2015-12-s07-p01",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          13
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2015-12-q43",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "また"
+        },
+        {
+          "id": "2",
+          "text": "例えば"
+        },
+        {
+          "id": "3",
+          "text": "当時"
+        },
+        {
+          "id": "4",
+          "text": "今度は"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2015-12-s07-p01",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          13
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2015-12-q44",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "聞くだけだった"
+        },
+        {
+          "id": "2",
+          "text": "聞きたそうだった"
+        },
+        {
+          "id": "3",
+          "text": "聞くようになった"
+        },
+        {
+          "id": "4",
+          "text": "聞くかと思った"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2015-12-s07-p01",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          13
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2015-12-q45",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "育ち続けるのだそうだ"
+        },
+        {
+          "id": "2",
+          "text": "育ち続けるというのだ"
+        },
+        {
+          "id": "3",
+          "text": "育ち続けるからかもしれない"
+        },
+        {
+          "id": "4",
+          "text": "育ち続けるに違いない"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2015-12-s07-p01",
+      "source": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2015-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          13
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

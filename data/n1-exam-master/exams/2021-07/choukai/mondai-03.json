@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "exam_period": "2021-07",
+  "level": "N1",
+  "year": 2021,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2021-07-m03-q1",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q1-2-script.webp",
+          "alt": "教材原本",
+          "text": "建筑事務所で男の人と女の人が話しています。\n\n男 : 小株さん、どう ? この 間 契約したお客 さんの家の設計、 進んでる ?\n\n女 : それが、困ってるんです。家のイメージがまだ固まっていらっしゃらないみたい\nで・・・。 黄体的に決めようとしてもなかなか話が進まなくて・・・\n\n男: ふーん。ん一、じゃ例えば、小林さんはどんな朝ご飯を食べたい ? 普段食べているのじ\nゃなくて、理想の朝ご飯。\n\n女: え? 笑然ですね。そうですね、和信がいいです。自いご飯と味噌汁に焼き 魚 とか。\n\n男 : それをどんな部屋で食べたい ?\n\n女 : んー、朝日をたっぷり浴びながら食べたいですね。 食卓は犬きな窓に面した場所にある\nといいですね。緑 も見えると最高だな。あ、そうか。\n\n男 : うん、ちょっと角度を変えた質問を投げかけてみると、もっと黄体的に考えやすくなる\nんじゃないかな。\n\n女 : なるほど、ありがとうございます。\n\n男の人は何について話していますか。\n\n1. 客の希望を聞き出す方法           2. 理想の家の条作\n\n3. 食事をする部屋の設計            4. 新しい家で食べたい朝ご飯"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-07-m03-q2",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女のアナウソンサーがりんご農園の男の人にインタビューしています。\n女 : こちらの農開のりんごは品質の高さに定評があり、生産量も変定していると 伺いまし\nたが、休か特別なことがあるんですか。\n\n男 : やっぱり 1 番は天候でしょうね。 1 年の平均気温が 10 度前後、年間降水量が少ないと\nいったりんご栽語に適した条伴を満たしてるんですよ。\n\n女 : なるほど。でもそういった天候の場所は他にもあると思うんですが・・・\n\n男 : あとはここの土地ですね。砂利や砂の混じった土壌なので、りんご我培に向いているん\nです。うちはそういう条伴が整った山の和斜面を広い面積で持ってるっていうのはありま\nすね。\n\n女 : なるほど。\n\n男 : りんごは作り過ぎると個格が下がるし、量が少ないと需要に応えられない。ビジネスと\nして考えると、なかなか計画道りこいかないのが難しいところです。うちでは拉生技術の\n改良にも取り組み、更に安定した 量 が出荷できるようになってきました。\n\n男の人は何について話していますか。\n\n1. colitis                         2. この農周の将来の経営プラン\n3. りんご栽合の新しい技術        4. りんご栽科がうまくいっている襲困"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-07-m03-q3",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q3-4-script.webp",
+          "alt": "教材原本",
+          "text": "テレビの情報番組で女の人が話しています。\n\n女 : 骨隊は記憶に似ているとよく言われます。覚えていなければならないことはすぐ忘れて\nしまうのに忘れたいことはなかなか忘れられない。 眠ってはいけない時には居民りしそう\nになるのに眠らなくてはいけないと思うと、どんどん目が注えてくる。こういうことはよ\nくあることです。でも実は目を閉じて静かにしていれば、それだけで体を休めることがで\nきるのです。ですから、ことさら脱る必要はないのだと気持ちを楽にすることが重要なの\nです。そうしていると不思議と眠くなるものなんですよね。\n\n女の人はどんなことについて話していますか。\n\n1. 記憶力を高める方法について              2. 記境力と睡眠の違いについて\n\n3. 睡眠を代す工夫について                4. Wie i 2B cout"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-07-m03-q4",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q4-4-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで大学の先生が話しています。\n\n女 : 私は海治いのカニがよく捕れる町で生まれ痛ちました。カニの生態にも興味を持ちまし\nteas, WORE LCR 量に廃棄されるカニの毅を見て、有効利用できないかと考え\nるようになりました。カニの毅の王成分には傷を治したり、皮膚を健康に保ったりする\n効用があります。ただ、水に溶けにくいことが難訪で、楽 などへの和科3実現されてぃ\nませんでした。私は試行錯誤の未、 殻を煮て、不要な成分を取り除き、細かく粉娠するこ\nとで加工できるようにしました。 現征は企業と 協 力 して、楽や化粧品など、様々な\n製品への利用法を研究しています。今年はカニの収稚 量 も多いので研究も進みそうで\nす。\n\n先生は何について話していますか。\n\n1. カニの営語を作る技術         2. カニの索の成分の活用\n\n3. カニの生態を調査する ELS     4. カニの収 He HED HE"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-07-m03-q5",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q5-5-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでサッカー選手が話しています。\n\n男 : えー、私はこの度、現役生活に終止符を打つことにいたしました。 昨年、 試合中に質慢し\nてしまい、天きな手 術を受けました。 必死のりリハビリが実って、今シーズン終盤には何\nEMMA HL 場することができ、最後はチーム順の優勝を果たすことができました。\nチームとしては最高の結果を得て、この上ない感動を味わいましたが、個人的に満足のぃ\nくプレーができたかといえば、そうではありません。自身が納得のいくプレーができなく\nなった以上、今後継続していくことは難しいと感じました。 怪我をして辛かった肝に受え\nてくれたファンやスタッフの方々、チームメイト、そして家族には感謝の気持ちでいっぱ\nいです。\n\nサッカー選手は主に何について話していますか。\n\n1. 怪我が治って復帰できた喜び              2. 優勝した時の感動\n\n3. 引骨を決意した経線          4. BFe¥2skeokus"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-07-m03-q6",
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-07-m03-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "ホテルの経営会議で女の人が経営の改善について話しています。\n\n女: 宿消客が北少し、業袖が落ち込んでいる今、経堂の改善が必要です。そこで提寄し\nたいのがホテル内にある直営レストランの見直しです。このレストランは朝供計以外は、\nほとんど客の利用がなく、維持費ばかりかかり、経営の錦揚になっております。レストラ\nン改炎などによる客の区加に期待するよりゃ飲食専門の会社と提携し、 経賞を抑える方\nが得策だと考えます。例えば、1 階のレストランをファミリーレストランに和託し、\n宿泊客には朝食クーポンを渡して、そこを利用してもらうというのはどうでしょうか。\nこれなら直営レストランがなくともサービスの低下にはなりませんし、 委託先にとって\nもホテルの利用客が誰実に自分の店の客になるので、奴方にメリットがあると言えます。\n\n女の人は何を提業していますか。\n\n1. レストランの改装             2. HEL Abs youtit\n\n3. 飲食再問の会社への業務委託           4. 宿泊客へのサービスの改善"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 7,
+        "exam_period": "2021-07",
+        "question_id": "n1-2021-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            23
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

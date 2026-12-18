@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2010-07",
+  "level": "N1",
+  "year": 2010,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2010-07-m03-q1",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "留守番電話のメッセージを聞いています。\n女 : 田中です、明日のことでお電話したんですけど。あのう、大変申し訳ないんですが、父が\nちょっと具合が悪くなりまして、あっ、父は今大阪にいるんですけど、姉が大阪に行くこと\nになったんです。それで、姉の子供たちの面倒を私が見ることになりまして、大変申し訳な\nいんで すが、明日のお約東別の日にしていただければと思いまして、またこちらからお電\n話いたします。失礼します。\n留守番電話の内容はどのようなことですか。\n1. 子供の世話をしてほしい          2. 約束を変更したい。\n3 一緒に大阪に行きたい          4会う場所を決めたい。"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m03-q2",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q2-2-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女の人が話しています。\n女 : 母がピアノの先生だったので、子どものころから、楽器や歌を習ったりしていました。で\nも、父は普通の会社員でしたし、女優になるなんて、夢にも思っていませんでした。 大学の\nときの友達に演劇に夢中の子がいて、一緒によく劇を見に行っていたんですが、あるとき、\n彼女の 所属する劇団で、頼まれて、ちょっとした役をやったんです。それをある喘画剛選\nがたまたま見ていて、声をかけてくださったんです。それで、 この道に入りました。\n女の人の話のテーマは何ですか。\n1. 子どもの頃の思い出            2. 大学時代の友人との思い出\n3. 女優になったきっかけ            4映画監督になったきっかけ"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m03-q3",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q3-2-script.webp",
+          "alt": "教材原本",
+          "text": "食品会社の社長がラジオで話しています。\n\n男 : 最近は食べ物にいろいろな工夫がされていて、においが強いもゃのや、酸っぱすぎたり、辛す\nぎたりする物は子どもや若い人でも食べやすいように変えて売られているようです。一方、\n昔からの味が懐かしいという方からの意見も多く、わが社では、味を伝えることは文化を伝\nえること、と考え、子どものころに食べた味を思い出すような商品を作るようにしています。\n\n社長は自分の会社の商品についてどう考えていますか。\n\n1. いままでにない味を開発したい       2. 昔からの味を大切にしたい。\n3. 若い人向けの商品を作りたい。        4, 刺激の少ない商品を作りたい。"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m03-q4",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q4-2-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n女 : 最近見本でよく使われているものに、リネンという布があります。リネンは丈夫で肌にもやさ\nしい性質のため、昔からいろいろなものに利用されてきました。 代表的なものに、シーツや\n 桃カバーと言った紛具、タオル、食事用のナプキンなどがあります。また、西洋では古くか\nらリネン素材で下着を作ってきました。最近、日本でもリネン素材が婦人服にも使われるよう\nになっています。リネンはさまざまな製品に形を変え、人々の暮らしに役立っているのです。\n先生はどのようなテーマで話していますか。\n1. リネンの作り方                 2. リネンの性質\n3. リネンの使われ方                               4. リネンの流行"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m03-q5",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "大学の卒業式で学長が話しています。\n\n男 : これから社会に出て行くみなさんは、諸先輩方から社会人としての自覚と次任をもとう、時\n間を守るのが、社会人のルールだ、などいろ いろな助言を受けていることと思います。和は\n皆さんにはぜひ強い心を持った人になってほしいと思います。本当に強い人というのは他人\nにや さしくできるものです。困難の多いこんな時代だからこそ、人と争うのではなく、人を\nいたわることのできる、人の痛みのわかる人間になって ほしいと願っています。\n\n学長が言いたいのはどのようなことですか。\n\n1. 社会人としての貢任感を持ってほしい 2. 社会のシールを守る人になってほしい\n3. 意志を曲げない強い人になってほしい 4. 思いやりの心を持ってほしい"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m03-q6",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m03-q6-3-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女の人が話しています。\n\n女 : 最近、青少年の犯罪のニュースが急増しています。子どもを取り巻く環境の変化も一因として\n考えられるでしょう。では、今後、どのように対策を計じにたらよいのでしょうか。日本には犯\n罪を犯した未成年者を保護する法律がありますが、たとえ林成年者といえども、犯した罪の重\nさは同じだという考え方もあります。私は個人的には犯した罪の貢任を取らせるようにしない\nかぎりは、このような旬罪は浅らないんじゃないかと思っています。こういうことをしたらこ\nういう宮があるということを毅然とした態度で示す必要があるのではないでしょ うか\n\n女の人の話しのテーマは何ですか。\n\nL 子どもを取り巻く環境の変化 2. FHS LCHate os HEHE\n\n3. 青少年による犯罪の増加     4青少年の犯罪への対応策"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

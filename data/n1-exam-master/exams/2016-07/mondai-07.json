@@ -1,0 +1,300 @@
+{
+  "level": "N1",
+  "year": 2016,
+  "month": 7,
+  "exam_period": "2016-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題７ 次の文章を読んで、文章全体の内容を考えて、「41」から「45」の中に入る最もよいものを、１・２・３・４から\n\n       一つ選びなさい。",
+  "source": {
+    "pdf": "7. N1  7-2016.pdf",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2016-07-s07-p01",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "近くの商店街を歩いていたら、新しい店ができていた。お好み焼き屋のようだ。さりげなく覗くと、客\nはまばらで、 しらじらとした灯りがテーブルに反射している。一緒にいた友人と「大丈夫なのかな、こう\nいう店」などと言いながら通り過ぎようとしたら、突然ドアが開いてエプロンをした若者が飛び出してき\nた。「よろしくお願いしますッ!」と店のカードを差し出す。勢いにのまれて受け取ると、ぺこりと一礼し\nて戻っていった。店を覗いていた私たちに気がつい て、反射的に店から 41 。\n  「やるねえ、あの子」と友人。彼女は企業の管理職である。理屈ばかりで身体が動かない若者が多いと\nぼやき(注 1) 「ああいうのが一人、部下に 42 」と言った。「ほんとほんと」と私。\n\n      43 だって若いころは、考えることと身体が動くことの間に時差がなかった。駆け出しの編集者時代、\nロケやスタジオ撮影の現場では、指示されるより先に走りだしたものだ――。友人に向かって自画自賛し\nながら、頭の隅で思っていた。本当は今だって、そうじゃなきゃマズイんじゃないか、と。\n  フリーランサー(注 2)の私は、一生、管理職になることはない。アルバイトか店主かは知らないが、あの若\n者と同じ立場なのだ。 44 いつの間にか、ひどく腰が重くなっている(注 3)。\n\n  よし、明日からは臨戦態勢(注 4)でいくぞ。見習うべきは 45 。思わず苦笑した。しかし気分は悪くない。\n若者よ、ありがとう。\n                  (日本エッセイスト・クラブ編『散歩とカツ丼ー10 年版ベスト・エッセイ集』による)\n\n      (注 1) ぼやく:不満に思っていることを独り言のように言う\n      (注 2) フリーランサー: 組織に所属せず個人で仕事をしている人\n      (注 3) 腰が重くなっている: 行動を起こすのが遅くなっている\n      (注 4) 臨戦態勢: ここでは、いつでも動けるように準備ができている状態",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p005.webp"
+      ],
+      "question_ids": [
+        "n1-2016-07-q41",
+        "n1-2016-07-q42",
+        "n1-2016-07-q43",
+        "n1-2016-07-q44",
+        "n1-2016-07-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2016-07-q41",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "飛び出してくることもあった"
+        },
+        {
+          "id": "2",
+          "text": "飛び出してくるかもしれなかった"
+        },
+        {
+          "id": "3",
+          "text": "飛び出してきたほどだ"
+        },
+        {
+          "id": "4",
+          "text": "飛び出してきただろう"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2016-07-s07-p01",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          14
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2016-07-q42",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "いたとしてもね"
+        },
+        {
+          "id": "2",
+          "text": "いたらなあ"
+        },
+        {
+          "id": "3",
+          "text": "いたとはなあ"
+        },
+        {
+          "id": "4",
+          "text": "いたんだけどね"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2016-07-s07-p01",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          14
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2016-07-q43",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "彼女"
+        },
+        {
+          "id": "2",
+          "text": "部下"
+        },
+        {
+          "id": "3",
+          "text": "私"
+        },
+        {
+          "id": "4",
+          "text": "あの子"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2016-07-s07-p01",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          14
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2016-07-q44",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "すると"
+        },
+        {
+          "id": "2",
+          "text": "なのに"
+        },
+        {
+          "id": "3",
+          "text": "こうして"
+        },
+        {
+          "id": "4",
+          "text": "それどころか"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2016-07-s07-p01",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          14
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2016-07-q45",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "あの若者だ"
+        },
+        {
+          "id": "2",
+          "text": "あの若者だからか"
+        },
+        {
+          "id": "3",
+          "text": "あの若者だそうだ"
+        },
+        {
+          "id": "4",
+          "text": "あの若者だと思っていた"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2016-07-s07-p01",
+      "source": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2016-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          14
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

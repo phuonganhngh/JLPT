@@ -1,0 +1,252 @@
+{
+  "level": "N1",
+  "year": 2026,
+  "month": 7,
+  "exam_period": "2026-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7    次の文章を読んで、文章全体の内容を考えて、 41 から 44 の中に入る最も\n        よいものを、1・2・3・4 から一つ選びなさい。",
+  "source": {
+    "pdf": "18. N1 - 7.2026.pdf",
+    "pages": [
+      9,
+      10,
+      11
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2026-07-s07-p01",
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "以下は、教育学者が書いた文章である。\n\n  学校には、言語、数学、音楽、運動といった分野や、記憶力、創造性などに関する\n突出した才能を持つ子どもたちがいる。その中には、学校の授業のレベルが合わず苦痛\nだったり、別の教科では学習困難を抱えていたりと、つらい思いを抱える子どもも多\nい。\n  こうした現状 【41】\n            、文部科学省は支援について有識者会議を設けた。7 月に発表された\n審議まとめには、理解のための周知や研修の促進、多様な学習の場の充実などの提言が\n盛り込まれた。\n  2 点、私見を 【42】。\n  まず、今回の提言は、英才教育 （注） を目的とするものではなく、すべての子どもの\n学習権を保障するという文脈で理解されるべきものである。教育基本法には「すべて\n国民は、ひとしく、その能力に応じた教育を受ける機会を与えられなければならない」\nとある。「特異な才能」を持った子どもたちが、どうしても横並び主義に 【43】 学校の中\nでその機会を十分に得られていないのだとすれば、それを保障することは国の使命なの\nである。\n  次に、今回の提言は、教育システム全体を長い目で変えていくための一つのステップ\nとして捉えられる必要がある。「特異な才能」を持った子どもに限らず、授業について\nいけない子どもや不登校等を生み出してしまっている一つの大きな要因も、何でも「みんな\nで一緒」を過度に求める学校システムに 【44】。\n  皆で同じことを、同じペースで、ではなく、仲間や先生との協働に支えられながら、\n子どもたちが自分のペースで、自分にあったやり方で学びを進められること。それを\n通じて、すべての子どもの学習権を保障すること。そのようなシステムの転換をこそ、\n私たちは実現させていく必要があるのだ。\n\n       えいさい\n（注）英才教育：優れた才能を持つ者に対する特別な教育",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2026-07/p009.webp",
+        "images/2026-07/p010.webp"
+      ],
+      "question_ids": [
+        "n1-2026-07-q41",
+        "n1-2026-07-q42",
+        "n1-2026-07-q43",
+        "n1-2026-07-q44"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2026-07-q41",
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "a",
+      "options": [
+        {
+          "id": "1",
+          "text": "はともかく"
+        },
+        {
+          "id": "2",
+          "text": "を受けて"
+        },
+        {
+          "id": "3",
+          "text": "にあったも"
+        },
+        {
+          "id": "4",
+          "text": "に反して"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2026-07-s07-p01",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2026-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          33
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2026-07-q42",
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "a",
+      "options": [
+        {
+          "id": "1",
+          "text": "述べると思う"
+        },
+        {
+          "id": "2",
+          "text": "述べるようにする"
+        },
+        {
+          "id": "3",
+          "text": "述べていただく"
+        },
+        {
+          "id": "4",
+          "text": "述べたい"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2026-07-s07-p01",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2026-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          33
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2026-07-q43",
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "a",
+      "options": [
+        {
+          "id": "1",
+          "text": "なりきれない"
+        },
+        {
+          "id": "2",
+          "text": "なりようがない"
+        },
+        {
+          "id": "3",
+          "text": "ならざるを得ない"
+        },
+        {
+          "id": "4",
+          "text": "なるわけにはいかない"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2026-07-s07-p01",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2026-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          33
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2026-07-q44",
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "a",
+      "options": [
+        {
+          "id": "1",
+          "text": "あるからだ"
+        },
+        {
+          "id": "2",
+          "text": "あるだけだ"
+        },
+        {
+          "id": "3",
+          "text": "あるほど"
+        },
+        {
+          "id": "4",
+          "text": "ある点だ"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2026-07-s07-p01",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2026-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          33
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

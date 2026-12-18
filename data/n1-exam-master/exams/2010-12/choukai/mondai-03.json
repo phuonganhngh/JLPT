@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2010-12",
+  "level": "N1",
+  "year": 2010,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2010-12-m03-q1",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m03-q1-4-script.webp",
+          "alt": "教材原本",
+          "text": "ボラソティアグループの会長が話しています。\n\n女 : 私はこのボランティアグループの会長しています。私たちのグループは 10 年くらい前に\n5人の学生がボランティアサークルとして活動したのが始まりです。発足当時は近隣の小\n学校や病院に行って活動していたのですが、その後地域の方と協力するようになり、\n実績を積んできま した。 市から依頼を受けるようになったのを機により規模の大きい活\n動をするようになり、今に至っているというわけです。\n\n会長の話のテーマは何ですか。\n\n1. グループの目的                       2. グループの歴史\n3. グループのメンバー                     4. グループの現在の活動内容"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m03-q2",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m03-q2-5-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで栄養学の専門家が話しています。\n女 : コーヒーは体に悪いというイメージを持つ人もいるようですが、病気を予防する効果もあ\nることが報告されています。ええ、ある調査で はコーヒーを一日三倍以上飲む人は、\n精尿病を発症する可能性が、ほとんど飲まない人より 40パーセント少ないという結果\nBUCORT. HE OMID PORES WRI S LOS MASSOES, -L-eMK\nむと胃が荒れるという話があるかもしれませんが、それは過剰な摂取によ るものと思わ\nれます。まあ、コーヒーに限らずなんでも過剰な摂取はよくありません。\nこの専門家は何の話をしていますか。\n1. コーヒーを飲む人の割合                 2. コーヒーの効果\n3. コーヒーの成分                4. コーヒーの消費量"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m03-q3",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m03-q3-5-script.webp",
+          "alt": "教材原本",
+          "text": "留守番電話のメッセージを聞いています。\n男 : お世話になっております。朝日商事の佐藤です。あの、先日ご注文いただいた商品の件な\nんですが、ご依頼の 100 個は入手できませんで したが、80 個はなんとか確保いたしまし\nた。で、この 80 個でよろしいかどうか、お教えください。 商品の価格はご希望の範囲に\n抑えられそう ですし、お届けの日も先日お伝えしたとおりで変更はありません。後ほど\nこちらからお電話いたしますので、ご指示お願いいたします。 それで は失礼致します。\n何についてのメッセージですか。\n1. 商品の数の確認                        2. 価格の交渉\n3. 配達日の変更                          4. 注文方法の変更"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m03-q4",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m03-q4-6-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで作家がイソタビューに答えます。\n女 : 先生は世界各地を回られて旅行の本をたくさん書かれていますが、海外旅行を計画してい\nる人たちに一言お願いします。\n男 : そうですね、有名な道跡などに行く人も多いと思うんですが、僕は誰も住んでいない半中\nを目の前にしても自分の部屋でガイドブックを 眺めているような感じを受けてしまうんで\nす。普通の人が暮らす町に行ったほうが興国へ来たことを肌で感じることが出来ます。\n人々が住んで いるところを散策してみてはどうでしょうか。生活から生まれる音やざわめ\nき人匂い、そういうものほど五感を刺激するものはないと思うんです。 これはその国の歴史\nを学ぶだけでは得られないものです。\n作家が伝えたいことは何ですか。\n1. 旅行の本を読んでおいた方がいい 。          2. 道跡を訪れた方がいい\n3. 人々の生活に触れた方がいい。                4. その国の歴史を学ぶべきだ"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m03-q5",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m03-q5-6-script.webp",
+          "alt": "教材原本",
+          "text": "社長が新入社員に話しています。\n\n男 : 新入社員の皆さん、皆さんは昨今の競争社会を生き抜くためには誰にも負けない何かを一\nつ持っていることが大切だと思っているかもしれません。ですが、この不礁かな時代いつ\nどんな経験がどんな場面で役立つかは誰にもわかりません。ですから始めから一つのこと\nに的を絞るのは視野が狭くなり得策とは言えないでしょう。自分には専門外だと思っても\nそれに全力で取り組みその経験を重ねていくことは後々その人の 宝になります。何事にも\n挑戦する気持ちを忘れず、自分に向いていないと思ったことにも前向きに取り組んでい\nくことが誕奨だと考えます。\n\n社長が伝えたいことは何ですか。\n\n1. 得意分野を持ってほしい。                      2. さまざまな経験をつんでほしい。\n3. 自分の専門をれいかしてほしい。               4. 競争心を持ってほしい。"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "exam_period": "2023-07",
+  "level": "N1",
+  "year": 2023,
+  "month": 7,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-07-m05-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "1",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m05-q1-5-guide.webp",
+          "alt": "教材原本",
+          "text": "Ý kiến / người nói\nPhản hồi / người nói\nNhân viên nữ: giảm rau tươi, thêm món dùng rau đông\nlạnh hoặc đậu có giá ổn định.\nNgười điều hành (nam 1): cuối cùng nhờ bếp nghĩ món\nsalad mới theo hướng này.\nNhân viên nam 2: dừng salad bar vì giá rau không ổn\nđịnh.\nNgười nữ: khách đến trưa chủ yếu vì salad; nam 1 cũng\nmuốn giữ.\nNgười nữ: tăng giá riêng salad bar để tiếp tục.\nNam 1: hiện tại chưa muốn tăng giá.\nNam 2: tăng nhẹ toàn bộ thực đơn.\nNam 1: quán đã đắt hơn đối thủ; người nữ lo khách bỏ\nđi."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m05-q1-4-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m05-q2-1",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "2.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "14. N1 7-2023.pdf",
+          "page": 24
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2023-07-m05-g2",
+      "correct_answer": "1",
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m05-q2-1-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m05-q2-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.1",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "14. N1 7-2023.pdf",
+            "page": 24
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m05-q2-2",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "2.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "14. N1 7-2023.pdf",
+          "page": 24
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2023-07-m05-g2",
+      "correct_answer": "3",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m05-q2-2-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m05-q2-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.2",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 4
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "14. N1 7-2023.pdf",
+            "page": 24
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2023-07-m05-g2",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 6
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m05-g2-6-guide.webp",
+          "alt": "教材原本",
+          "text": "Cửa hàng · chưa xác\nminh số\nNam sinh\nNữ sinh\nShimada: sách động\nthực vật\nTìm sách về cây cỏ; muốn đến vì bộ hình\nthực vật cổ được đánh giá như nghệ\nthuật.\nMoriyama: sách thiếu nhi\nĐã đến xem sách thiếu nhi, nhưng lúc đó\nchưa biết tư liệu ở tiệm bản đồ.\nSouth Books: bản đồ\nĐồng ý cùng ghé theo gợi ý của nữ.\nMuốn xem tài liệu về cảnh phố thời Edo\nmới nhập; chọn cửa hàng này.\nNorth Books: nghệ thuật\nvà nhiếp ảnh\nNữ tưởng nam tìm sách nghệ thuật,\nnhưng nam làm rõ đang tìm sách cây cỏ."
+        }
+      ]
+    }
+  ]
+}

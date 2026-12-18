@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "exam_period": "2020-12",
+  "level": "N1",
+  "year": 2020,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2020-12-m04-q1",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q1-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 木村さん。この資料、 会議までに目を通しといてね。\n1. あ、読んでおきます"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q2",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q2-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 駅前にできたレストラン行ってみたけど二度と行くもんかって思った。\n3. なんで ? サービスがひどかったの?"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q3",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q3-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 会議中に居虐りして、もう君くらいだよ。\n3. すみません。以後、気をつけます"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q4",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q4-5-script.webp",
+          "alt": "教材原本",
+          "text": "女 : お客様、ずいぶん髪伸びましたね。 今日はどのようになさいますか ?\n3. 後を少し短 めでお願いします"
+        }
+      ],
+      "question_number": 4,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q5",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q5-5-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 今日が締め切りの心理学のしポート、まとめるの難しかったよ。 出す事は出したんだけどね。\n2. とりあえず出せたんだからよかったんじゃない?"
+        }
+      ],
+      "question_number": 5,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q6",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 鈴木くん、このケーキ食べてみて。これ砂糖を一切使わずに作ったんだよ。\n3. 全く入ってないの?"
+        }
+      ],
+      "question_number": 6,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q7",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q7-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 先生。僕、絶対第一志望の大学に合格してみせます。\n2. 頑張ってください。 応援してますよ"
+        }
+      ],
+      "question_number": 7,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q8",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q8-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 野原さん。今月の売り上げ目禁の建成は野属さんの活躍によるものだと言っても過言じゃないよ。\n1. お筐めいただき B Hct"
+        }
+      ],
+      "question_number": 8,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q9",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q9-5-script.webp",
+          "alt": "教材原本",
+          "text": "男 : ねぇ、妹の誕生日プレゼント、市販のクッキーじゃ味気ないかな?\n1. じゃ、可愛いカードでも添えたら?"
+        }
+      ],
+      "question_number": 9,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q10",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q10-6-script.webp",
+          "alt": "教材原本",
+          "text": "男 : あの-、次回の御社との打ち合わせですが、時間の変更ができないものかと思いまして.…\n3. はぁ、そうしますといつをご和希望ですか?"
+        }
+      ],
+      "question_number": 10,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q11",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q11-6-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 新人の中田さんなんだけど、 私が仕事を教えてる時、メモを取ろうともしないんだよ。\n2. そっか。メモぐらい取ってほしいよね"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 11,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q12",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "12",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q12-6-script.webp",
+          "alt": "教材原本",
+          "text": "男 : いや-僕、全国大会で優勝できて、これ以上の廷成態はないよ\n1. 本当によかったね。 努力してたもんね"
+        }
+      ],
+      "question_number": 12,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q12",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "12",
+        "question_number": 12,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m04-q13",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "13",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m04-q13-6-script.webp",
+          "alt": "教材原本",
+          "text": "女 : ねぇ、日曜のキャツプ、雨が降っても大雨にならない限り予定通りでいいよね ?\n1. うん。 大雨だったらやめるしかないけどね"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 13,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m04-q13",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "13",
+        "question_number": 13,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

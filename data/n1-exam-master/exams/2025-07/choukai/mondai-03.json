@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2025-07",
+  "level": "N1",
+  "year": 2025,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2025-07-m03-q1",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-07-m03-q1-7-script.webp",
+          "alt": "教材原本",
+          "text": "自然公園の入り口でガイドが話をしています。\n\nこんにちは、ガイドの森田です。よろしくお願いします。え一、この自然公園では珍しい動物\nや植物に出会うことができます。特に冬の今の時期は木々の葉が落ちているので、野鳥を探し\nやすいです。散策しながら、野生の小鳥たちのさえずりに耳を傾けてみましょう。 これから雑\n木林の中に整備された遊歩道を進みますが、双眼鏡がなくても肉眼で可愛い姿を見つけられま\nFo 種類を見分けるには羽や叶がそれぞれ特徴的なので、様子を眺めてみてください。運が良\nければ保護の対象になっている貴重な野鳥にも巡り会えるかもしれません。\nガイドは何かについて話していますか。\n1 野鳥の観察の楽しみ方            2 自然保険で育つ植物\n3 自然公園を歩く時の注意点          4 野鳥の保護の必要性"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 7,
+        "exam_period": "2025-07",
+        "question_id": "n1-2025-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            31
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-07-m03-q2",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-07-m03-q2-8-script.webp",
+          "alt": "教材原本",
+          "text": "市民講座で講師が空飛ぶ車について話しています。\n\n空飛ぶ車は新たな交通手段として期待されており、開発が進んでいます。デザインも各社、\n競争が加速しています。ただ、都市部では墜落したら大きな被害につながると心配する人々も\nいます。しかし、一部の地方では鉄道もなくなり、交通手段の確保が問題になっていて、空飛\nぶ車を求める声が多いんです。 空飛ぶ車の普及で点在する民家と医療機関や商業施設を結ぶこ\nとができれば、ずっと便利になるでしょう。\n講師は主に空飛ぶ車の何について話していますか。\n\n1 デザインの特徴            2 技術改善の難しさ\n\n3 重大な事故の危険性      4 地方での活用への期待"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 7,
+        "exam_period": "2025-07",
+        "question_id": "n1-2025-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            31
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-07-m03-q3",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-07-m03-q3-8-script.webp",
+          "alt": "教材原本",
+          "text": "市民講座で料理研究家が話しています。\n\n醤油の主な原料は大豆と小麦、それから塩です。原料の配合、割合、作り方や熟成期間は作\nられる地方によって異なります。例えば、日本の南の地方では甘味料が入っている甘めのもの\nが作られ、西の方では塩分が濃いしょっぱいものが作られています。それぞれの地方の風土や\n嗜好などに深く根ざし、様々な味が生まれます。どこの醤油を用いるかで、料理の味も様々に\n変わります。いろんな醤油を試してみてください。\n料理研究家は何について話していますか。\n1 醤油の作り方                 2 醤油の製造に適した地方\n3 地方によって異なる醤油の味        4 醤油の上手な選び方"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 7,
+        "exam_period": "2025-07",
+        "question_id": "n1-2025-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            31
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-07-m03-q4",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-07-m03-q4-8-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオでアナウンサーが家具を作る職人にインタビューしています。\n今日は家具職人の山下さんにお話を伺います。\n山下です。私は家具を手作りで作っています。木材は時間が経つにつれて変化するので、木の\n家具は年月が経つと色や質感にいい味が出てくるんです。私は木材それぞれの特徴を常々勉強\nし、木材の変化を見越して、最適なものを選ぶことが大切だと思っています。数十年後の色に\n深みが増し、木目が様々な美しい模様に変化する密をイメージし、一つーつ作っています。\n家具を作る職人は何について話していますか。\n1 家具職人としてのこだわり           2 家具に使用される木の種類\n3 木の家具の手入れの仕方            4 家具職人の大変さ"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 7,
+        "exam_period": "2025-07",
+        "question_id": "n1-2025-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            31
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-07-m03-q5",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-07-m03-q5-9-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で専門家が話しています。\n\n公衆電話の数は携帯電話の普及に伴い、減少する一方です。このまますっかり消えてしまうの\nでしょうか ? 実は公衆電話は一定区域につは設置するよう、国の規則で決められています\nというのも公衆電話は災害時の最も有効な通信手段だからです。 停電時であっても使用が可能\nで、電話回線が混み合っても、通信制限の対象になりません。このようなことから一定数設置\nされています。\n\n専門家は何について話していますか。\n\n1 今後の公衆電話に必要な機能      2 災害時の公衆電話をかけ方\n\n3 公衆電話を利用する時の注意点     4 公衆電話が完全に無くならない理由"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 7,
+        "exam_period": "2025-07",
+        "question_id": "n1-2025-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            31
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

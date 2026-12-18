@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "exam_period": "2014-12",
+  "level": "N1",
+  "year": 2014,
+  "month": 12,
+  "section": "聴解",
+  "type": "課題理解",
+  "mondai": 1,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2014-12-m01-q1",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 1,
+      "question_label": "1",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q1-booklet.webp",
+          "alt": "問題1 1番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "2",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q1-script.webp",
+          "alt": "問題1 1番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 135
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q1",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2014-12-m01-q2",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 2,
+      "question_label": "2",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q2-booklet.webp",
+          "alt": "問題1 2番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "1",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q2-script.webp",
+          "alt": "問題1 2番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 135
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q2",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2014-12-m01-q3",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 3,
+      "question_label": "3",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q3-booklet.webp",
+          "alt": "問題1 3番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "2",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q3-script.webp",
+          "alt": "問題1 3番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 136
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q3",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2014-12-m01-q4",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 4,
+      "question_label": "4",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q4-booklet.webp",
+          "alt": "問題1 4番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "3",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q4-script.webp",
+          "alt": "問題1 4番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 136
+            },
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 137
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q4",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2014-12-m01-q5",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 5,
+      "question_label": "5",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q5-booklet.webp",
+          "alt": "問題1 5番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "1",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q5-script.webp",
+          "alt": "問題1 5番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 137
+            },
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 138
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q5",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2014-12-m01-q6",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "mondai": 1,
+      "question_number": 6,
+      "question_label": "6",
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q6-booklet.webp",
+          "alt": "問題1 6番 問題用紙の選択肢",
+          "source": [
+            {
+              "pdf": "5. N1 12-2014.pdf",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1",
+          "text": ""
+        },
+        {
+          "id": "2",
+          "text": ""
+        },
+        {
+          "id": "3",
+          "text": ""
+        },
+        {
+          "id": "4",
+          "text": ""
+        }
+      ],
+      "choice_presentation": "printed",
+      "correct_answer": "4",
+      "source": [
+        {
+          "pdf": "5. N1 12-2014.pdf",
+          "page": 22
+        },
+        {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2014-12-m01-q6-script.webp",
+          "alt": "問題1 6番 スクリプト",
+          "source": [
+            {
+              "pdf": "N1 Choukai (2010-2025).pdf",
+              "page": 138
+            }
+          ]
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2014,
+        "month": 12,
+        "exam_period": "2014-12",
+        "question_id": "n1-2014-12-m01-q6",
+        "section": "聴解",
+        "type": "課題理解",
+        "mondai": 1,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            11
+          ]
+        },
+        "source": [
+          {
+            "pdf": "5. N1 12-2014.pdf",
+            "page": 22
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

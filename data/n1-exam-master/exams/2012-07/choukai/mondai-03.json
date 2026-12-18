@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2012-07",
+  "level": "N1",
+  "year": 2012,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2012-07-m03-q1",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q1-6-script.webp",
+          "alt": "教材原本",
+          "text": "電気屋の店員が新しい掃除機について説明しています。\n店員: えー、この掃除機は駄韻が小さく、テレビを見ている部屋で使っても落魔になりませ\nん。それにとても軽く、階段でも楽に持ち運べます。 さらに、この商品の一番素晴らしい点は\nですね、部屋の空気を汚さないことです。汚れは掃除機の中でこのようにゴミとき\nれいな空気に分け られ、外には張肛な空気しか出ていきません。うーん、今までのもの\nより価格は少し高めですが、ボちゃんがいるご家庭にちぜひおすすめしたい商品です。\n電気屋の店員は主に何について話していましたか。\n1. 掃除機の人性能                  2. 掃除機の価格\n3. 掃除機の使い方                 4. 坪除機を買う人"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m03-q2",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q2-7-script.webp",
+          "alt": "教材原本",
+          "text": "男の学生が女の学生に電話をかけています。\n\n男: もしもし、高橋だけど、今いい?\n\n女: DA. fil?\n\n男: あのさ、俺、コンビニでバイトやってるのを知ってるよね。最近卒業でやめる人が多くて\nね。人手足りなくて困ってるんだよ。俺も最近授業のレポートとかで忙しいし。\n\n女: レポートならいつも手伝ってあげてるでしょう?\n\n男: あ、それは感謝していますよ。\n\n女: あっ、そう?\n\n男: で、もうすぐ四年だから、仕事探さなきゃならないし、これ以上バイトいれらんないんだ\nよね。で、店長が誰かいないかって探してんだよ。\n\n女: えー。私、もう目一杯バイトしてるからね。\n\n男: うん、それは分かってる。じゃなくて、心当たりないかな。\n\n女: ふうん。分かった。じゃ、ちょっと考えてみるね。\n\n男の学生は女の学生に何を頼んでいますか。\n\n1. レポートを手伝ってほしい            2. 新しい仕事を紹介してほしい\n\n3. アルバイトをしてほしい。           4. アルバイトができる人を紹介してほしい。"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m03-q3",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q3-7-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオを聞いています。\n\n男: こんにちは、ふじ町夏祭り実行委員会からのお知らせです。八月八日から十日まで恒例の\n夏祭りが開催されます。今年は五十周年に当たるため、花火大会る同時開催され、例年を\n上回る来場者数が見込まれます。そこで、夏祭り開催中来場される方々に気持ち良く過\nごしていただ くため、ボランティアによる清掃活動を行いたいと思います。時間は午前上\n時より約一時間程度で、集合場所は中央公園の駐車場です。皆様、是非ご協 力 ください\nますよう、お願い申し上げます。\n\n男の人は何を呼びかけていますか。\n\n1. 夏祭りへの参加       2. 実行委員会への参加\n\n3. 花火大会への参加      4. 清掃ボランティアへの参加"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m03-q4",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q4-8-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n\n先生 : 部市部は地面がアスファルトでわれていますから、雨水は地面に染み込まないで、下\n水道に流れるようになっています。ところが、 近年、増加している集中寮雨では想定を\n超える量の雨水が一気に下水に流れ込むために、あふれ出してしまいます。これが都市\n部で浸水の被害が起こる原因です。で、その対策として、地上にタンクを設置する取り\n込みが広がっています。タンクに雨水を貯めることで下水道の負担を減らし、 被害を抑\nえます。\n\n先生は何について話していますか。\n\n1. SRR DERE CS BE           2. 雨水を下水道に流す仕組み\n\n3. 浸水被害の原因と対策           4. 雨水を利用する取組み"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m03-q5",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q5-8-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで女の人が話しています。\n\n女 : みなさん、こんにちは、お昼の一時、如何お過ごしですか。 今日は私の学生時代の話をし\nたいと思うんですけど。私学生時代、バスケットボールをやってたんですね。で、ある日、\n大阪出身の先輩に、これ直しといてってボールを渡されたことがあったんです。あ、私生\nまれも育 ちゃ東京なんですけどね。で、私、ボールを見ながら、修理するところなんかな\nいのにおかしいなあって思ってたんですよ。そうしたら、先輩 に「あ、ごめん。分からな\nかったよね。片付けておいてって意味だったの」って言われて、びっくりしたことがあり\nました。私は引っ越した経験もないので、本当びっくりしました。みなさんもこんな経験\nありませんか。\n\n女の人は主に何について話していますか。\n\n1. バスケットボールの練習           2. ボールの修理方法\n\n3. 言葉の地域差                   4. 先輩に対する言葉遣い"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m03-q6",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m03-q6-9-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女の人が話しています。\n\n女: えー、最近こう して農業の楽しさや失敗談なんかをお話しする機会が増えたのですが、  R\nは私も良家としてはまだまだかけだしです。10 年前までは、ごく普通のOL でした。そん\nな私が農業に目覚めたのは子供の存在が大きいです。子育てをするようになったら、子供\nDAK るものが気になってきたんですね。例えば、野菜一つ取っても、生産階段でどん\nな農薬が使われているか、正確には分かりませんよね。でも、 親としては、やっぱり安全\nなものを子供に食べさせたいと思ったんです。それで、じゃ自分でできる限り安全なもの\nを作ろうって思って、この 世界に入りました。\n\n女の人は何について話していますか。\n\n1. 農業の楽しさや失敗                   2. 子育てと農業の両立\n\n3. 農薬を使わない農業                 邊農業を始めた理由"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2013-12",
+  "level": "N1",
+  "year": 2013,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2013-12-m03-q1",
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2013-12-m03-q1-6-script.webp",
+          "alt": "教材原本",
+          "text": "会社の会議で男の人が話しています。\n\n本社ビルの屋上で木や花を育てはじめて 5 年がたちました。 都会の小さなオアシスとして、\n社員だけでなく、お客さまや近隣の方にも喜ばれています。このたび、この屋上の一部をレンタ\nル謀園として近隣任民の方々に貸し出すというアイディアが出て、話が進んでいます。つきま\nしては、まずは社員で実験的に野菜を育ててみようと思っておりまして、今日からメンバーを募\nります。農業の経験がある人も、尋味はあるけど という初心者も歓迎です。\n\n男の人は何について話していますか。\n1. ビルの屋上を利用する際の規則        2. レンタル農園の貸し出し方法\n3. 野菜を作る社員の募集                  4 農業について掌ぶ祈修"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2013,
+        "month": 12,
+        "exam_period": "2013-12",
+        "question_id": "n1-2013-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            9
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2013-12-m03-q2",
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2013-12-m03-q2-7-script.webp",
+          "alt": "教材原本",
+          "text": "ホテルの経営会議で、女の人が経営の改善について話しています。\n\n宿泊客が減少し、業釧が落ち込んでいる今、経営の改善が必要です。そこで、提案した\nいのが、ホテル内にある直営レストランの見直しです。 このレストランは、朝人時以外はほと\nんど客の利用がなく、維持費ばかりかかり、経営の貨揚になっております。レストラン改装など\nによる客の増加に期待するよりも、飲食専門の会社と提携し、経費を抑えるほうが得策だと考え\nます。たとえば、1 階のレストランをファミリーレスト ランに委託し、和宿泊客には朝食クーポン\nを渡して、そこを利用してもらうというのはどうでしょうか。これなら、直営レストランがなく\nとも、 サービスの低下にはなりませんし、委託先にとっても、ホテルの利用客が確実に自分の\n店の客になるので、双方にメリットがあるといえます。\nKOA. 何を提案していますか。\n1. レストランの改装               2. 直営レストランの設置\n3. 飲食専門の会社への業務委託                 4. 宿泊客へのサービスの改善"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2013,
+        "month": 12,
+        "exam_period": "2013-12",
+        "question_id": "n1-2013-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            9
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2013-12-m03-q3",
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2013-12-m03-q3-7-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で、男の人が話しています。\n\nええ、山川村で行われている山符りは鎌倉時代に始まった伝統的なお祭りですが、ここ何年\nかは、つねに存続の危機が 噛 かれてきました。その主な原因として、指摘されてきたのは、\n資金不足と人手不足です。資金のほうは、ここ数年で観光業が加韻に乗ってきたことなどもあ\nり、めどが立っているようですが、村の過疎化はいっこうに歯止めがかからず、祭りの次の担い\n手となる若者が不足しています。このような状況だと、 5 ER 10 年後の存続が難しいというの\nが塊状です。\n男の人は主に何について話していますか。\n1. fetes > OME                               2. 祭りの存続にかかわる問題上\n3. 祭りを利用した観光客の誘致        4. 祭りを中止した理由"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2013,
+        "month": 12,
+        "exam_period": "2013-12",
+        "question_id": "n1-2013-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            9
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2013-12-m03-q4",
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2013-12-m03-q4-8-script.webp",
+          "alt": "教材原本",
+          "text": "テレビの経済番組で、 レポーターが話しています。\n\n今話題のこちらの店では、コーヒーや紅茶を飲みながら、本をじっくり選び、購入するこ\nとができます。店内の客の大半は女性です。実はにちらでは、店内の本棒やテーブルなどにも\n側札がついていて、インテリアを購入することもできます。まるで家具の販売店のようです。イ\nンターネットが普及し、小説や漫画もインターネットで購入できてしまう現在、町の書店は生き\n残りをかけ、様々な工夫を余儀なくされています。 こちらでは、女性にターゲットを絞り、お\n茶を飲みながら本を選べるという新しい売り方を打ち出し、少しでも店に足を運んでほしいと努\n力をしているわけです。\nレポボーターは何について話していますか。\n1. 女性向けの家具の売り方                 2. 女性が購入する本の傾向\n3. インターネットで本を売るための工夫      4. ある書店の販売戦略"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2013,
+        "month": 12,
+        "exam_period": "2013-12",
+        "question_id": "n1-2013-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            9
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2013-12-m03-q5",
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2013-12-m03-q5-8-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで男の人が話しています。\n\n項消休値の高い釜届を希少金属といいますが、現在新たな鉱山開発に頼らずに、希少金届を\n確保する方法が模索されています。その中でも、 特に注目されているのが、廃棄された携帯電\n話などから回収する方法です。 実は、携帯電話などの電子機器には希少金属が多く含まれている\nのです。専門家の試算によると、日本国内にある電子機器などに使われている着少傘属の中には、\n世界の地蔵 量の 1 割を超えるものもあるそうです。 電子機器からの再利用はコストが非常に高\nいのですが、 天然資源には限りがあるわけで、積極的にこうした取り組みを進めていくべきだ\nと思います。\n\n男の人は何について話していますか。\n1. 希少金属のリサイクル              2. 希少金属の鉱山開発\n3. 世界の希少金属の氏蔵量            4. 希少金属の府開処理"
+        }
+      ],
+      "question_number": 5,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2013,
+        "month": 12,
+        "exam_period": "2013-12",
+        "question_id": "n1-2013-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            9
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom03_T7-2013_T12-2013_T7-2014.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

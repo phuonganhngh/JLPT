@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "exam_period": "2019-12",
+  "level": "N1",
+  "year": 2019,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2019-12-m04-q1",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q1-3-script.webp",
+          "alt": "教材原本",
+          "text": "Ki : コーチ、この雨じゃ、 試合中止もやむを得ないでしょうね。\n2. これじゃ、無理ですね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q2",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : さっき作ってくれたこの見本書合計交額が抜けてるよ。\n3. すみません、書き入れて出し直します。"
+        }
+      ],
+      "question_number": 2,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q3",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : このお菓子、材料にこだわってるからっていい値段したけど、 それだけのことはあるよね。\nL 期待を裏切らないね。"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q4",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : あ、山下さん、こんなところでお会いするなんて。\n2. 本当、思いもしませんでした。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q5",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 木村さん、今日のプレゼンもまったく危なげない出来でしたね。\n1. そんなことないです。 緊張しちゃって。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q6",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q6-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 田中さん、部長今海外出張から戻ったと思ったら出てったけど、なに ?\n2. トラブルがあって、その対具みたい。"
+        }
+      ],
+      "question_number": 6,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q7",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q7-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : この海の絵、子供ならではの感性で描かれてて面白いですね。\n2. 子どもの発想って本当に素晴らしいですね。"
+        }
+      ],
+      "question_number": 7,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q8",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q8-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 山田さん、君、新しい企画の担当、 買って出たんだって。\n2. ぜひやってみたいと思いまして。"
+        }
+      ],
+      "question_number": 8,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q9",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q9-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : ゼミの加隊さんと郊木さん、 最近ぎくしゃくしてない ?\n1. 何かもやめたのかな。"
+        }
+      ],
+      "question_number": 9,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q10",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q10-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 昨日出してくれた新商品の企画書、よかったよ。 まあ、 商品名はありきたりと言えなくもないけど。\n3. 商品名もう一度考え直します。"
+        }
+      ],
+      "question_number": 10,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q11",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q11-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 初めて登山で寺山に登るなんて、 田中君の挑戦、おちゃにもほどがあるよね。\n1. いったい何考えてるんだろうね。"
+        }
+      ],
+      "question_number": 11,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q12",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "12",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q12-4-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 森さん、森さんたちが作ったソフトウエア、発発前なのに、 問い合わせひっきりなしだって。\n3. なんだかものすごい反 BRAK Ke"
+        }
+      ],
+      "question_number": 12,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q12",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "12",
+        "question_number": 12,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-12-m04-q13",
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "13",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-12-m04-q13-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 今日って、何か急ぎの案件抱えてたりする ?\n2. 特にないですが、何でしょうか。"
+        }
+      ],
+      "question_number": 13,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 12,
+        "exam_period": "2019-12",
+        "question_id": "n1-2019-12-m04-q13",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "13",
+        "question_number": 13,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            21
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2023-07",
+  "level": "N1",
+  "year": 2023,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-07-m03-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m03-q1-5-script.webp",
+          "alt": "教材原本",
+          "text": "女の人と男の人が話しています。\n\n女 : 中田さん、今年町内会の役員をやってるんですか ? この間の街の夏祭りで係用をやっていまし\nたよね。\n\n男: うん、そう、街のゴミ拾い活動とか防災訓練とか、他の役員のみんなと協力して進めているよ。\n街について新しい発見があるし、それまで知らなかったような人とも話せるようになるから、\nいい刺激になってるよ。\n\n女 : そうですか。\n\n男 : 新しいマンションが増える地域なんかでは前より近所付き合いはへっちゃたって聞くけどね。こ\nの辺は皆町内会の活動にも協力的だよ。夏祭り、木村さん家族で来ただよね。\n\n女 : はい、にぎわってましたね。\n\n男 : あれもポスター貼ったり会場の準備したり、いろいろ町内会でやって、まあ苦労することもあ\nるんだけど来てくれた人たちが喜んでくれるとやっぱり嬉しいんだよね。\n\n男の人は何について話してますか ?\n\n1 町内会の役員のやりがい               2 町内会の祭りの面白さ\n\n3 町内の人々の交流の減少              4 町内会での新しい取り組み"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m03-q2",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m03-q2-6-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでホクメイ旅館の社長が話しています。\n\n地方によっていろいろな方言が話されています。しかし、和観光業、特に地元以外のお客様が多い旅\n館やホテルなどでは方言の使用を控えるというところも多いです。私どもの旅館では、以前から接客\n時に、お客様に楽しんでいただくために、この地方の方言を使っていますが、方言は暖かい感じがす\nると好評です。ただ方言だと、お客様に通じない時もるあり、言い換えたりするなど工夫が必要ですが、\n様々な方に方言を楽ししんでいただきたいですね。\n社長は方言についてどのように考えていますか ?\n\n1 方言の使用は客てのもてなしの一つだ      2 和客に対して方言の使用は控えるべきだ\n\n3 和客の出身地の方言で話したい            4 客にこの地方の方言を使ってもらいたい"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m03-q3",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m03-q3-6-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウンサーの女がボクシッグの選手にイソタビューしています。\n\n女 : ボクシングの山下選手に伺います。昨日の試合は残念でしたが、ご本人としてはいかがでしたか。\n\n男 : そうですね。 初めは相手選手からの連続のバパンチがすごかったんですけど、応援してくれてい\nるみんなに自分の倒れる姿を絶対見せたくないと思って、頑張りました。\n\n女 : 最後までよく耐えましたね。\n\n男 : 結果審判の判定で敗れはしましたけど、いくつかいいパンチもあたりましたし、最後まで攻め\nる姿勢は質けたんじゃないかと思っています。\n\n女 : 地元やジムの練習仲間もる、たくさん応援に来ていました。山下選手の戦う姿をみて男気や希望\nをもらったという方も多いと思います。\n\n男 : はい、次の試合も粘り強くさらに勝ちにつながるよう頑張りたいと思います。皆さん応援あり\nがとうございました。\n\n選手は昨日の試合についてどうだったと言っていますか ?\n\n1 まったく攻めることが出来なかった         2 最後は諦めてしまった\n\n3 結果を含めすべてうまくいった                4 諦めずに戦い抜いた"
+        }
+      ],
+      "correct_answer": "4",
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m03-q4",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m03-q4-7-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで農家の人が話しています。\n\nうちは梨農家です。この地域で栽培されている梨の品種はどれも甘くてみずみずしいのに加え\nて、大きさゃ一般の梨の二倍ぐらいあります。この地域ではどの農園でも土づくりにはこだわって\nいます。うちの土づくりにもこだわっていますが、それだけでなく、実のひとつひとつに栄養が上\n分行き渡るように育てています。梨の花が咲いた後、幹から伸びる枝を整えて、枝の先が上向きに\nなるようにしていくんです。そうすると、力の養分が上に向かって上がっていくようになって一つ\n\nayes\n\n-つの実が多く甘く育つんです。お陰様で消費者の皆様に喜んでいただいています。\n農家の人は何について話していますか ?\n1 梨を作るようになったきっかけ            2 品種ごとの梨の特徴\n3 梨を栽培しながら感じる楽しさ            4 いい梨を作るための栽培の工夫"
+        }
+      ],
+      "correct_answer": "4",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m03-q5",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m03-q5-7-script.webp",
+          "alt": "教材原本",
+          "text": "市民講座で気象予報士の人が話しています。\n\n日本初の天気予報が発表されたのは、1884 年、現在に比べると、当時の観測データが限られたも\nので、予報もかなり大まかなものでした。日本の天気予報が進化したのは 1950 年以降で、54 年に\nは気象レーダーが初めて日本でも完成し、59 年にはコンビューターが導入されました。1970 年代\nになると、日本全国約 1300 カ所に降水量を計測する機器が設置され、気象衛星を打ち上げられて、\n多くのデータが集まるようになりました。今ではスーパーコンピュータが活躍し、予報の精度も上\nがりました。それらデータに加えて、経験豊かな予報士が過去に得た知識を踏まえ、予報を出して\nいます。\n気象予報士は主に何について話していますか ?\n\n1 天気予報の重要性                    2 天気予報の発展\n3 天気予報の活用                      4 天気予報に必要な知識と経験"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

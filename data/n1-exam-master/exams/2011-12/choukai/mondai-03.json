@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2011-12",
+  "level": "N1",
+  "year": 2011,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2011-12-m03-q1",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオのニュースでアナウソサーが社会人の進学について話しています。\n\n男 : 社会に出た後で、大学院に進学する人が増加傾向にあります。 学問を追求することを目的と\nする人もいれば、資格取得を目指す人もいま す。中でも、専門的な知識を身につけて、転\n職をしたり、会社を立ち上げたりする、という目標を持つ人が目立ちます。社会的には、雇\n用が減 っているなどの経済的な問題や、より高度なキャリアを要求する時代的背景がある\nようです。また、少子化の影響を受け、学生数を確保したい という大学側の狙いもあると\nいうことです。\n\nアナウンサーは社会人の進学について、 何を話していますか。\n\n1. 進学する人が増えている理由         2. 進学に必要な資格\n3. 進学が大学に与える影響                4. 進学のための経済的支援"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m03-q2",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q2-2-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で男の人が話しています。\n男 : ええ、私は紙創りの仕事をしています。紙は紙でも、日本の伝統的な紙、和紙です。和紙に\nは、 独特の柔らかい質感があって、手に取る となんとも言えない暖かさを感じます。 保存\n性も非常に高いんで、長く使い続けることができます。 原料は主に、(こうぞ)っていう、ニ\nメートルから五メートルぐらいの高さの木です。この木は、二酸化良素の 吸 収 が良く、\n早く大きくなるので、和効率的に我培できるんです。それに、 和紙は科学的な薬品も大掛か\nりな機械も使わずに作ることができて、非常に環境にやさしいんですね。こういったこと\nも和紙の価値を高めてい ると思います。\n男の人は何について話していますか。\n1. 和紙の種類            2. 和紙の魅力\n3. 和紙の使われ方        4. 和紙を作る技術"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m03-q3",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q3-2-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオの育児相談の番組で、専門家が話しています。\n女: チョコレート、館、アイスクリーム、子供は甘いおやつが大好きです。 子供は一回の食事の\n量が少ないので、おやつは栄養面からいって も必要ですが、甘いおやつは中歯の原因にも\nなります。甘いものを食べた後に歯磨きの習慣がつけばいいんですが、子供は箱の思うよう\nに歯磨きをしてくれません。 子供に歯磨きの習慣をつけさせたいばかりに、親がストレスを\n感じてもよくありません。そこでおすすめなのが、甘いも のを食べた後に、水やお茶を飲\nむ習慣をつけることです。甘いものを食べると、口の中の酸性度が高まって、歯に悪い影響\nを与えます。歯の衛生面からいって完璧ではありませんが、水やお茶やその酸性度を下げる\n働きがあります。\n専門家は主に何について話していますか。\n1. 子供のおやつ必要性          2. 正しい歯磨きの仕方\n3. 育児ストレスの対処潜       4 子供の虫歯の予防法"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m03-q4",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "大学で先生が話しています。\n男 : ええ、二十二世紀までに起りうる間題は多岐にわたっていますが、まず、人口増加について\n考えましょう。まあ、一部の国では、少子化 によって、人口が減少してますが、ああ、地\n球規模では著しい増加を続けていると言えます。 人口が増えた場合、一番に考えられる問題\nはですね、食料危機です。食糧の不足は、社会全体に混乱を招く恐れがあるんです。次に、\nもう一つ起ってくるのが住宅不足ですね。住むところを確保するために、自然環境はますま\nす破壊されていくでしょう。それにですね、人口が増えても、それに見合った雇用が生まれ\nるとは限りませ んし、深刻な失業率の上昇が社会問題化することも考えられます。\n先生は何について話していますか。\n1. 人口増加が招く問題        2. 食糧不足の解決法\n3. 少子化と雇用問題の関係     4. 人口が増えている原因"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m03-q5",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q5-4-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで、 男のアナウンサーと経済の専門家が話しています。\n男 : 高齢化が進み、医療や年金など、国の支出が増えており、それを補うために、消費税をあげ\nることが議論されています。消費税が上がった場合、私たちの生活はどうなっていくのでし\nょうか。\n女 : そうですね、現在は食品などの生活必需品から、高級車や宝石などの偽沢品まで、すべての\nものに対して同じ税率が課せられています。このままでさらに税率をあげると、低取得者居\nの負担が相対的に増えると考えられます。\n男 : それは、どういうことですか。\n女 : ええ、所得にかかわらず、食品などの生活必需品には一定のお金がかかります。ということ\nは、低所得者のほうが、収入に占める消費の割合は高いんです。すべてのもので、一律に消\n費税を増税することになれば、結果的に、低取得者の相対的な負担がますます大きくなるこ\nとになります。\n男: そうですか。それは大きな問題ですね。\n女 : はい。福祉を充実させるために消費税をあげることはやむを得ないかもしれませんが、低取\n得者層の負担を軽減するためには、従来の方法については見直すべきでしょう。\n専門家は消費税についてどう考えていますか。\n1. 税率を上げるべきではない。          2. 税率はすべてのもので同じにするべきだ。\n3. 税率は物によって差をつけるべきだ。            4. 税率は所得によって差をつけるべきだ。"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m03-q6",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m03-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女のアナウンサーと映画監督が話しています。\n女 : 今回の映画を拝見して感じたことなんですが。 映画の中で使わている日常の生活音がと\nてる印象的でした。\n男 : はい、その点は全体を通してこだわったところです。僕もこの映画の主人公のように十\n八のときに田舎から東京に出てきたんですけど。はじめて家族から離れて周りに誰しゃ\nべる人がいない邊しさに敵われたんです。そんなとき、近所の人たちの笑い声や、子ど\nもの遊んでいる声とかに、すごく癒されたんですよ。\n女 : 都会で一人暮らしをしていると、どうしても孤独になりがちですよね。\n男 : そうなんです。そういう時に聞こえてくる人の血が通った音っていうのは、開く側を療\nしてくる力があると思うんです。\n女 : 一方で、現実では、隣の家の騒音がトラブルになることもありますよね。\n男 : ええ、自分の気持ちが落ち込んでるときは、隣から聞こえてくる掃除機の音とか、うる\nさいなあと思うこともあります。だから、意図的にをういうシーンも入れました。\n女 : それはまたリアルで、生きている人間がうまく表現されているところですね。\n男 : そう評価していただいて、ありがたいです。生活音なんて、革細なものだけど、それに\nよって人と人が繋がっているんですよね。まあ、この映画を見終わった後、音の先に誰か\nが生きているんだなあと、なんとなく感じてもらえたら、それで満足です。\n映画監督人何について話していますか。\n1. 映画の効果音の作り方        2. 映画作りでこだわったところ\n3登場人物の人間関係         4, 映画のあらすじ"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

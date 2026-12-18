@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2018-07",
+  "level": "N1",
+  "year": 2018,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2018-07-m03-q1",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q1-5-script.webp",
+          "alt": "教材原本",
+          "text": "会社で女の人と男の人が話しています。\n女: 見て見て。昨日新しいスカーフを買ったの。\n男: おお、きれいな色だね。\n女: ありがとう。週末に街を歩いてて見つけて、つい買っちゃった。\n男: 衝動買いしたのか。 要らないもの買って、後悔したりしたことない?\n女: うん、実は、直感で選んだ服ほど長く着てるんだよね。いろいろ考えてから買うこともあ\nるんだけど、そういうのはそこまで愛着がわかないっていうか。\n男: そういわれると、ぼくも思い当たることあるなあ。\n女: その場で即断できちゃうものって、それだけひきつけるパワーがあるんじゃない。人にも\n一目まれというか、会った瞬間に何か感じみ人っているでしょう。それと同じ。\n女の人が言いたいことは何ですか。\n1.必要がないものを買うと後悔する\n2. 急いで買うと失敗する\n3. 迷わずに買ったものは飽きない\n邊よく考えて買ったものは長く使える"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-07-m03-q2",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q2-6-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウソンサーが話しています。\n\n女: トラックに生鮮食料品や雑貨などを昔せて移動しながら販売する移動式サービスがありま\nすね。 買い物に不便な場所などで非常に喜ばれていますが。 実はいくつかの銀行でも同様\nのサービスを始めています。トラックにATMの機械を積んで窓口業務をする人もいっしょ\nに移動するのです。 もともとは災害時の対応として始められたものでしたが、 銀行のない\n地域に住んをでいる人の不便だという声を受けて、 災害時以外にも、 銀行のない地域を回る\nようにしたとのことです。今はまだ限られた地域での運用ですが、これらの銀行としては、\nサービスを向上させ、ほかの銀行との差別化を図りたいと考えているそうです。\n\nアナウンサーは何について話していますか。\n\n1.いろいろな移動式サービスの種類\n2. 災害に備えた地域の取り組み\n3. 銀行が移動式サービスを始めたこと\n4. 銀行同士の競争が激しくなっていること"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-07-m03-q3",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q3-6-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでみどり市の市長が話しています。\n男: わがみどり市の桜並木は多くの観光客が訪れる大切な観光資源です。ところが、昨年の春\nより、一部の桜に病気が発生しています。何とか伐採せずにすむ方法を模索しておりまし\nたが、ほかの木への感染が予想以上にはやく、対応が後手に回ってしまいました。毎年開\n催している桜察りも、今年は中止を検討しています。新しく木を梓えるためにも、木を切\nることは避けられないと考えております。\n市長は何について話していますか。\n1.桜祭りに来る客を増やすための対策\n2. 桜の木の病気に対する対応\n3桜の木を切ることに反対する運動\n4. 桜の木を新たに植える取り組み"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-07-m03-q4",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q4-7-script.webp",
+          "alt": "教材原本",
+          "text": "大学で先生が話しています。\n男: 麦は昔から世界各地で様々な食品の原料として使われてきました。 最近ある研究チームが\n世界各地の野生の考と匠培されている導の DNA の配列を比較しました。その結果現在世界\nで栽培されている麦だがヨーロッパとアフリカに挟まれた地域の野生の品種に近いことを突\nき止めました。もともと野生の才は実が落ちやすく栽培には向かないのですが、実が落ち\nにくい笑欠変貴の宏がこの地域で生まれ、それが世界各地で我培されるようになったと考\nえられます。\n先生は何について話していますか。\n1.現在殺培されている邦の始まり\n2. 麦に関する研究の展虹\n3. 麦を分類する方潜\n4, 麦の突然変異の仕組み"
+        }
+      ],
+      "question_number": 4,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-07-m03-q5",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q5-7-script.webp",
+          "alt": "教材原本",
+          "text": "取引先の会社で広告代理店の女の人がプレゼソテーショソンをしています。\n\n女: このたびは御社の広告キャンペンをお任せいただきまして、ありがとうございます。 来期\nはウェブを中心に行う方向でお考えとのことでしたが、私どもとしましては、この商品の\n購入者が多く利用するメディアを中心にしたキャンペーンをご提案したいと思います。ウ\nェプは、またはテレビコマーシャルる効果的な広告媒休ではあります。ただ御社の商品を\n利用している方の多くは高齢の方です。ほかの世代に比べて、新聞をよく読んでいます。\nもちろん予算を分配してウェブやテレビコマーシャルを製作することも考えられますが、\n限られた予算を集中させたほうが効果を期待できると思います。\n\n女の人は広告についてどのようにすべきだと言っていますか。\n\n1.ウェブを中心に行うべきだ\n\n2. ウェブとテレビで行うべきだ\n\n3.新聞とウェブとテレビで行うべきだ\n4.新聞に絞って行うべきだ"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-07-m03-q6",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-07-m03-q6-8-script.webp",
+          "alt": "教材原本",
+          "text": "動物保護団体のイベントで男の人が話しています。\n\n男: 犬を引き取りたいけど、自分が年をとっていて、いつまで面倒を見られるかわからないか\nら無理だと、映くのを半きますが、そんなことはないと思うのです。私は犬が大好きで、\nこれまでこちらの団体から十匹以上を引き取ってきました。皆捨てられて保護された犬た\nちです。私も 70 をすぎ、何匹も面倒を見ることはできませんから、いつも一匹ずっ向き合\nっています。なのに、なぜ 10 匹もと思われますよね。それは高齢や病気の犬を選んで引き\n取っているからです。もちろんかわいい子犬を見て引き取りたいと思ったことはあります。\nでも、70 をすぎた私が子犬を引き取ったら、その犬がまた一人ぼっちになる可能性もあり\nますからね。そんな無走任なことはできません。それなら、私でもしっかりと役割を果た\nせる犬をもらいたい、そういうことです。\n\n男の人が言いたいことは何ですか。\n\n1. 無責任に犬を捨ててはいけない\n\n2.高齢者に合った動物保護の仕方がある\n3. FRB RDA FDU RMT ARIE\n4. 犬は高齢者に癒しを与えてくれる"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 7,
+        "exam_period": "2018-07",
+        "question_id": "n1-2018-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            18
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

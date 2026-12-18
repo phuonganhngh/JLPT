@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "exam_period": "2024-12",
+  "level": "N1",
+  "year": 2024,
+  "month": 12,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2024-12-m05-q1",
+      "level": "N1",
+      "year": 2024,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-12-m05-q1-6-guide.webp",
+          "alt": "教材原本",
+          "text": "Ý kiến / người nói\nPhản hồi / người nói\nNhân viên nữ: đưa sách bán chạy đến gần quầy thu\nngân.\nQuản lý nam 1: gắn thẻ giới thiệu của nhân viên vào\nsách thiết kế.\nSau cùng để theo dõi tình hình rồi mới gắn thẻ.\nNhân viên nữ: tăng tạp chí để thu hút khách mới.\nNhân viên nam 2: nên giữ khách hiện tại bằng thế mạnh\nvề sách thiết kế.\nNam 2: gom sách thiết kế thuộc nhiều thể loại vào một\ngóc.\nNữ hỏi vị trí; quản lý chọn thêm kệ ở khu có sofa để làm\nngay."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-12-m05-q1-5-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 12,
+        "exam_period": "2024-12",
+        "question_id": "n1-2024-12-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            30
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-12-m05-q2-1",
+      "level": "N1",
+      "year": 2024,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "15. N1 12.2024 (update 260601).pdf",
+          "page": 39
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2024-12-m05-g2",
+      "correct_answer": "1",
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-12-m05-q2-1-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 12,
+        "exam_period": "2024-12",
+        "question_id": "n1-2024-12-m05-q2-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.1",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            30
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "15. N1 12.2024 (update 260601).pdf",
+            "page": 39
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-12-m05-q2-2",
+      "level": "N1",
+      "year": 2024,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "15. N1 12.2024 (update 260601).pdf",
+          "page": 39
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2024-12-m05-g2",
+      "correct_answer": "3",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-12-m05-q2-2-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 12,
+        "exam_period": "2024-12",
+        "question_id": "n1-2024-12-m05-q2-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.2",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            30
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "15. N1 12.2024 (update 260601).pdf",
+            "page": 39
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2024-12-m05-g2",
+      "level": "N1",
+      "year": 2024,
+      "month": 12,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-12-m05-g2-7-guide.webp",
+          "alt": "教材原本",
+          "text": "Nhà máy · chưa xác\nminh số\nNgười chồng\nNgười vợ (nữ 2)\nMì ly\nQuan tâm kiểm tra vị bằng người ở nhà\nmáy sữa, nhưng vì đi cùng con nên chọn\ntrải nghiệm sờ, tự làm cốc mì; vẫn muốn\nnghe ý con.\nSữa\nBan đầu thấy hệ thống người kiểm vị thú\nvị, rồi đổi sang mì ly.\nBóng thể thao\nNữ ban đầu đoán nam muốn làm bóng.\nMuốn có sản phẩm tự làm mang về,\nkhông bị buộc mua đồ; chọn nhà máy\nbóng.\nĐồ chơi\nNếu con thích tàu xe có thể quan tâm,\nnhưng lo phải mua sản phẩm độc quyền."
+        }
+      ]
+    }
+  ]
+}

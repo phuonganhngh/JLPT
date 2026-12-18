@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "exam_period": "2010-12",
+  "level": "N1",
+  "year": 2010,
+  "month": 12,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2010-12-m05-q1",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "1",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q1-6-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nNgười nam\nNgười nữ\n1 · Nhà thiết kế thứ nhất\nƯu tiên chi phí thấp và đúng hạn; cuối\ncùng chọn người này.\nCó triển vọng; đôi lúc sát hạn nhưng luôn\nhoàn thành kịp.\n2 · Người thứ hai\nThiết kế được đánh giá tốt nhưng tiến độ\ncó vấn đề.\n3 · Người thứ ba\nTác phẩm khá tốt nhưng có lúc quá hạn.\n4 · Người thứ tư\nKhông thể chi quá nhiều.\nĐúng hạn nhưng tăng phí thiết kế sau khi\nnhận giải."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q1-5-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m05-q2",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q2-7-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nNgười chị\nNgười em trai\n1 · Trang phục đen\nBan đầu thích màu đen vì hợp xu hướng.\nMẹ thường thích và mặc màu hồng.\n2 · Trang phục hồng\nLo mẹ có thể đã có màu khác; sau khi cân\nnhắc vẫn chọn áo.\nCuối cùng đồng ý chọn trang phục có\nmàu mẹ thích.\n3 · Giày đen\nThấy giày đẹp, từng muốn chuyển sang\nchọn giày.\nHỏi mẹ đã có giày tennis chưa; do dự.\n4 · Giày hồng\nCũng cân nhắc giày được giới thiệu.\nSau đó đổi ý: nên chọn món phù hợp sở\nthích của mẹ."
+        }
+      ],
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q2-5-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m05-q2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m05-q3-1",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "3.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "question_group_id": "n1-2010-12-m05-g3",
+      "correct_answer": "2",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q3-1-5-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m05-q3-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.1",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-12-m05-q3-2",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "3.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "question_group_id": "n1-2010-12-m05-g3",
+      "correct_answer": "4",
+      "question_number": 4,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-q3-2-5-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 12,
+        "exam_period": "2010-12",
+        "question_id": "n1-2010-12-m05-q3-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.2",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            3
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 5
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2010-12-m05-g3",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 8
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-12-m05-g3-8-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nNgười nam\nNgười nữ\n1 · Khóa tổng hợp hai\nngày\nMuốn ôn phép tắc kinh doanh nhưng\nkhông muốn học hai ngày liền.\n2 · Khóa làm việc nhóm\nMuốn học giao tiếp để làm việc theo\nnhóm; chọn khóa này.\n3 · Khóa nghe điện thoại\n4 · Khóa thuyết trình\nMuốn luyện điểm yếu; chọn khóa này sau\nkhi được nhắc ưu tiên khóa một ngày."
+        }
+      ]
+    }
+  ]
+}

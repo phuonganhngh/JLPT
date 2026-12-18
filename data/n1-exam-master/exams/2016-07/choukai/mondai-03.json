@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "exam_period": "2016-07",
+  "level": "N1",
+  "year": 2016,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2016-07-m03-q1",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q1-2-script.webp",
+          "alt": "教材原本",
+          "text": "女の学生と男の学生が話しています。\n\n女:ねえ、中山くん、大学の近くの一時家に住んでるんだってね。 実家じゃなかったよね。\n\n男 : うん。 石田さんという人のところなんだけどね。 「異世代ホームシェア」 っていって、\n一人暮らしのお年寄りが学生向けに部屋を安く提供 してくれてるんだ。 いわゆる「下宿」\nだね。\n\n女 : へぇー。 お年震りのところに下宿ってどんな感じ?\n\n男: うん、生活リズムが違うし、 お風呂に入る時間が遅いとか、 電気はこまめに消してほしい\nとか、 いろいろうるさく注意されることもあるけど。\n\n女 : へええ。\n\n男 : でも石田さん多趣味で障学だから、いろんなこと知ってて、話聞いてると気がついたら深\n夜になってるってこともあるんだ。 追届しないよ。\n\n女 : ふんー、私だったら他人と生活するのは気をつかっちゃうなあ。\n\n男 : まあ、それなりにね。でも、石田さんにしても、他人のぼくが入ってきたわけだし、お\nい様だから。\n\n女 : そっか。\n\n男の学生は、今住んでいる家での生活について、 どう思っていますか。\n\n1. 気をつかってばかりで選心地がよくない    2. 気をつかうこともあるが悪くはない\n\n3. 気をつかうこともなく満足している      4, 気をつかうことはないが退屈だ"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-07-m03-q2",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでスポーツコメソテーターが話しています。\nBs プロのスポーツ選手は日頃からパランスのよい食事を意識し、 なみなみならめ努力とトレ\nーニングを重ねることで、強くしなやかな肉体 を手に入れていますが、中でもトップクラス\nの選手は内体面に加え、「ここぞ」という緊追した場画で平静を保のりことができる強さをも\nっています。 観客がかたずをのんで見守るような場面でも動じることなく本来のが発控で\nきる内面の強さ、試合でよい結果を出すにはこの点に特化したトレーニングが不可欠です。\nこれは試合の結果を大きく左右する胡素だといえるでしょう。\nスポーツコメソテーターは主に何について話していますか。\n1.日々の食事内容が試合に与える影響        2. 強くしなやかな体の作り方\nBHM eS 5 co LOR BEE           4, Wie ee RDO bU-aY HK"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-07-m03-q3",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "会社で社長が話しています。\nわが社は加工食品メーカーとして、 開業以来、お客様に喜んでいただける商品作りに取り\n\n組んでいますが、さらに広く多くの方にわが社の味を知っていただくため、海外に進出する構想\nを長年持ち続けてきました。\n一時期業績が振るわず実現が危ぶまれたこともありましたが、ようやく来年度、海外工場建設\nに着手できる見込みとなりました。 現地での人貝の確保や教育、販路の新規開拓など課題は山積\nしていますが、現地工場でも品質を損なうことのないよう、これまでどおり質の高い商品を生産\nし、販売していきたいと思います。\n社長は主に何について話していますか。\n\n1. 新たに展開する海外事業                    2.質の高い商品の開発\n\n3.来年度発売する新商品                             4.来年度の業績見込み"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-07-m03-q4",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q4-4-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで女の人が話しています。\n\n女 : みなさんは、 日々の生活の中で才張っていることはありますか。 和勉独や仕事、あるいは貯\n金などさまざまだと思います。 何事も高い血標 を掲げ、謗めることなく、それに向かって\n協力すれば、それだけ自分にかえってくるものも大きいのは確かです。 反面、追度に行う\nと、視時が狭くなったり、パランスを月すこともあります。 たとえば、 貯金するために、\n日々頑張って館約をしているという方がいらっしゃるかもしれませんが、行き過ぎると、\n周りからけちで付き合いにくい人だと思われてしまうこともあります。 このような点を\nBBLS, 目標に向かって頑張ることで、よりよい生活が送れるのだと思います。\n\n女の人が言いたいことは何ですか。\n\n1.何をやるにも全力で取り組むべきだ     2.何をやるにも目標を高めにしたほうがいい\n3.何をやるにも行き通ぎないことが大切だ 4.何をやるにも HH DAMP"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-07-m03-q5",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q5-4-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでコメソテーターが国立公園について話しています。\n\n女 : 国立公園に指定されている桜高原が今、危機に直面してています。 これまで、自然保護の観\n\n点から、地元の西山市によって、立ち入り人数 や時間の規制がなされてきましたが、その\n制約の厳しきから、訪れる人がか激蔵し、それによって、 地元の人々の関心までもが消れてき\nているの です。 桜高原では、これまで地元の非営利団体がボランティアを募って、\n消提活動を行うなど、柄李的に保護活動に取り組んできましたが、ここ数年は、人が集ま\nSF, 以前のような活動ができなくなっているそうです。 保護か公開か、二者択一ではな\nく、 何のための公開か、その目 的を再稚認し、管理、人営のあり方を見直すことか怠務で\nはないでしょうか。 自治体の対応が期待されます。\n\nコメソテーターが言いたいことは何ですか。\n\n1. 乱れる人を増やすために宣伝をするべきだ 2.現在の購制内容を再考するべきだ\n3.自然保護の規制を厳格にするべきだ         4. 自名護活動は自治体に任せるべきだ"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-07-m03-q6",
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-07-m03-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで労働問題の専門家が話しています。\n男 : 働く人にとって、 労働時間と日常生消のバランスを保つことは大切で、これを健康維持に\nも不可欠ですが、 現実はなかなか思うようにいか ないようです。 そこで、 MMAR RIG\nの取得を促進する方針を打ち出しました。 有給の取得率は恒常的に低く推移していて、こ\nこを何とかすることが、現 状の改善に向けた大きな一歩だと考えているからです。 とはい\nえ、 長年続いてきた働き方の習償を変えるのは容易なことではありません。 政府は、事業\n者に対して、一斉価業日を設けることや、 従業員に一年間の休暇取得計画を提出させるこ\nとを奨須しています。\n専門家は主に何について話していますか。\n1. SiH HERO HR                  2.働く人の健康意識を高める方法\n3. ARR MORRO RE           4. HB RMON Be By BOON HA"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 7,
+        "exam_period": "2016-07",
+        "question_id": "n1-2016-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            14
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

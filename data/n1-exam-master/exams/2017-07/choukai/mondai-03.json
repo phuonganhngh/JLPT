@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "exam_period": "2017-07",
+  "level": "N1",
+  "year": 2017,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2017-07-m03-q1",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q1-11-script.webp",
+          "alt": "教材原本",
+          "text": "大学で、女の学生と男の学生が話しています。\n女: テレビで見たんだけどね、変わった病院があるみたいだよ。美術館みたいに、廊下にも病\n室にも絵がかけてあって、病室の壁もる白じゃなくて、オレンジやピンクなんだって。\n男: へえ、そんな病院があるんだ。\n女: うん。職員からは、そんなことに使うお金があったら、医療機器をもっと充実させてほし\nいって声もあるらしいけど、愚者さんからの評判はいいみたいで。 確かに、映像を見てる\nと、表情がいきいきしてるなあって思った。\n男: へえ。\n女: ほかにもね、院内で、加者も参加して、演奏会やファッションショーを開いたり、医療行\n為以外の形で、患者さんたちが元気になるようないろんな活動をしてるらしいよ。\n男: えっ。 患者も出るわけ?僕だったら、それがストレスになりそう。\n女: はじめは尻ごみしてた人も心待ちにするようになるんだって。\n女の学生はこの病院の取り組みについて、 どのように言っていますか。\n1. 加者の気持ちが明るくなってよい\n2. 医療機器の充実につながってよい\n3. 加者参加型の治療は逆効果だ\n4. 治療としての効果は期待できない"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-07-m03-q2",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q2-12-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで男の人が話しています。\n\n男: よく行くすし屋の主人が言ってたんですけど、あっ、この店は仕事帰りのサラリーマンで\nいつもにぎわってるんですけどね。お店に来る 最近の若い人たちは仕事以外で上司と付き\n合いたくないっていう人が多いらしいんですよ。まあ、仕事の後で食事などに一緒に行き\nたくないってことですよね。あと、年賀状のやり取りなんかも、極力したくないらしいで\nすよ。プライベートな話をすることもないようで、私もその店で、 上司と部下らしき人が\n一緒に来ているのを見たことがありますけど、あの人たちゃ、言葉は悪いですけど、上司\nとしぶしぶ付き合ってるってこ となんですかね。\n\n男の人は何について話していますか。\n\n1. サラリーマンに人気のお店\n\n2. 退社後のサラリーマンの時間の使い方\n\n3. 職場におけるコミュニケーションの大切さ\n\n4. 今の若者の上司との付き合い方"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-07-m03-q3",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q3-12-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで専門家が話しています。\n女: 日本には、農村地域などに屋敷林といって、家の周りに植えられた人工的な林があります。\n強い季節風から家屋を守ったり、枝や幹を木材として、生活の中で使ったりという機能が\nありました。しかし、人々の暮らしが近代化するのに伴い、その必要性は徐々に薄れ、町\nの開発などによって、減少してきました。各地に残っている屋敷林は、現代では、緑の豊\nかさやその地域の代表的な景観として価値のあるものとなっています。\n専門家は何について話していますか。\n1. 屋敷林の役割の変化\n2. 屋敷林を保存する活動\n3. 地域による屋敷林の特徴\n4. 屋敷林の跡地の利用法"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-07-m03-q4",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q4-13-script.webp",
+          "alt": "教材原本",
+          "text": "会社の会議で、 女の人と部長が話しています。\n女: 今度出す清涼飲料水の宣伝用ポスターの案は今お話ししたとおりなんですが、部長いかが\nでしょうか。\n男: このポスターの言葉、広告としてはおもしろいし、若者の心もつかむだろうけどね。確か\nに、今回の新商品は若者を意識して、ラベルも開 発してきたんだけど、ポスターをここま\nで若者寄りにしていいんだろうか。\n女: はあ。\n男: 売り上げを考えると、若者に寄りすぎず、広告はもう少し幅広い層を意識した表現のほう\nがいいんじゃないかな。そうしないと、売り上げ目標の達成は難しいと思うんだ。\n女: そうですか。\n男: 商品のラベルとも印象が違いすぎるしね。もしこの表現にするなら、商品のラベルなんか\nも、もっと若者向けにかえていくぐらいじゃないとだめだと思うけど。今からそれが可能\nかというとね。\n女: 確かに、そうですね。\n部長はどのような意見ですか。\n1. ポスターと商品のラベルを変更する\n2. ポスターも商品のラベルも変更しない\n3. ポスターは変更するが、商品のラベルは変更しない\n4. ポスターは変更しないが、商品のラベルは変更する"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-07-m03-q5",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q5-14-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオでアナウソンサーが話しています。\n\n女: ペットを飼う一人暮らしの高齢者が増えており、家族のように頼りしこしている人も多いよ\nうです。一方で、飼い主が急に入院などをしな ければならなくなった場合、預け先などに\n困るというようなケースも増えています。このような事情を背景に、現在様々な取り組み\nが始まって います。ある地域では、ボランティアが散歩や餌やりを代行したり、獣医がペ\nットを飼う高齢者世帯を定期的に訪問し、ペットの診察を行ったりしているそうです。\n\nアナウソサーは何について話していますか。\n\n1. ペットを飼う高齢者の割合\n\n2. ペットを長生きさせる工夫\n\n3. 獣医が不足している地域の状況\n4. ペットを飼う高齢者への支援体制"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-07-m03-q6",
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-07-m03-q6-14-script.webp",
+          "alt": "教材原本",
+          "text": "テレビである会社の人事部長が話しています 。\n女: 日本では正規雇用の場合、副業を禁止している会社が多いんですが、わが社では、社員に\n多角的な視点を持ってもらおうと、2 年前から 本業以外に仕事を持つことを推奨していま\nす。今や社員の三分の二が、退社後や週末になんらかの仕事にかかわっています。多様な\n経験をして いることで、以前と比較して、会議で自発的かつ活発に意見が出されるように\nなり、業績の向上にもつながっていると思います。また個人個人が時間というものの価値\nを自覚したことで、残業時間も削減されました。\n部長は何について話していますか。\n1. 副業を禁止する理由\n2. 副業が本業にもたらす効果\n3. 労働者の権利を守る取り組み\n4. 労働時間を削減する努力"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 7,
+        "exam_period": "2017-07",
+        "question_id": "n1-2017-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            16
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

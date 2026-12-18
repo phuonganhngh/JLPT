@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "exam_period": "2023-12",
+  "level": "N1",
+  "year": 2023,
+  "month": 12,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-12-m05-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m05-q1-8-guide.webp",
+          "alt": "教材原本",
+          "text": "Ý kiến / người nói\nPhản hồi / người nói\nNam 2: học cận đại, nối tiếp lớp cổ đại được người cao\ntuổi yêu thích.\nNgười nữ: vẫn chủ yếu thu hút người già, muốn nhiều\nlứa tuổi hơn.\nNgười nữ: trải nghiệm nghề, tìm hiểu ngành nghề địa\nphương cùng trẻ và cha mẹ.\nNam 1: có vẻ đông người tham gia; cuối cùng chọn.\nNam 2: thảo luận vấn đề xã hội gần gũi thay lớp lịch sử.\nNgười nữ: có quan tâm vẫn khó tham gia thảo luận; trải\nnghiệm với trẻ dễ đến hơn.\nNgười nữ: không chỉ cha mẹ, ông bà cũng có thể đưa\ncháu.\nNam 1: đồng ý; chốt lớp tìm hiểu ngành nghề địa\nphương."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m05-q1-7-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m05-q2-1",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "14. N1 12-2023.pdf",
+          "page": 37
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2023-12-m05-g2",
+      "correct_answer": "1",
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m05-q2-1-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m05-q2-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.1",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "14. N1 12-2023.pdf",
+            "page": 37
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m05-q2-2",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "14. N1 12-2023.pdf",
+          "page": 37
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2023-12-m05-g2",
+      "correct_answer": "3",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m05-q2-2-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m05-q2-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2.2",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "14. N1 12-2023.pdf",
+            "page": 37
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2023-12-m05-g2",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 9
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m05-g2-9-guide.webp",
+          "alt": "教材原本",
+          "text": "Giống lê · chưa xác\nminh số\nNgười nữ 2\nNgười nam\nHikari: ngọt đậm\nThích vị ngọt nên chọn giống này, không\nchọn giống có vị thanh.\nTsuki: nhiều nước, vị\nthanh\nKhông ưu tiên vì muốn ngọt đậm.\nBan đầu đề xuất cho nữ vì nhiều nước,\nhợp trời nóng.\nHoshizora: quả lớn, làm\nquà\nBan đầu quan tâm loại ăn dịp Tết; sau đổi\nsang giống làm quà, thấy đặt để tự ăn là\nxa xỉ thú vị.\nAsahi: giữ được đến Tết\nBan đầu quan tâm vì ăn dịp Tết, rồi\nchuyển sang quả lớn."
+        }
+      ]
+    }
+  ]
+}

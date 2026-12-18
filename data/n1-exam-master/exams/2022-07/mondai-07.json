@@ -1,0 +1,251 @@
+{
+  "level": "N1",
+  "year": 2022,
+  "month": 7,
+  "exam_period": "2022-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題７ 次の文章を読んで、「41」から「44」の中に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "13. N1 7- 2022.pdf",
+    "pages": [
+      6,
+      7
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2022-07-s07-p01",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "以下では、作家が書いた文章です。\n\n  立場が人をつくる。とはよく言ったものだと思います。これは主にビジネスの世界で使われている\n ことばだと思うのですが、子供の社会でも同じようなことを感じることが多々あります。\n  ここ十数年、私は毎月、保育園の取材を行っていました。今多くの保育園では 0 歳から 5 歳（就学\n 前まで）の子供を受け入れていますが、なかには 0 歳から 2 歳児までの低年齢児を対象にした保育園も\n あります。 41 、に行って驚くのは、2 歳児の姿です。 5 歳児までいる保育園の 2 歳児や、園に通って\n いない 2 歳児と比べると、とにかくしっかりして見えるのです。\n   どちらがいいとか、悪い、という話ではありません。 42      、「自分は小さい子」という環境で生\n 活をするのと「自分は一番大きい子」という環境で過ごすのでは、やはり行動や意識に違いが出てく\n ると思うのです。\n  それが顕著に表れていると思うのは、小学校一年生へと進学したときの子供たちです。\n  入学前、保育園や幼稚園に年長児だったときは、小さなお友達の着替えを手伝ったり、給食や掃除\n などのお当番活動を行ったり、おあそびを通して様々な活動の中で、いろいろな体験を積み重ねてい\n きます。\n  年長児は、なんでもできるかっこういいお兄ちゃん、お姉ちゃんだったのです。\n  ところが、小学校に     43   、一年生は面倒を見てもらう、小さくてかわいい存在になります。立\n 場が一転するのです。\n  六年生に手を握られ、トイレに連れて行ってもらっている一年生の中には、案外まんざらでもない\n 顔で、その状況に順応している子もいます。それはそれでかわいいのですが…\n  けれど、いるのです。いえ、実はたくさんの一年生が、お世話されることに対して、なんで？どう\n して？と感じていると思うのです。\n  「僕は私は大きくなったのに！」と\n  そんな不満顔の一年生が、なんとも       44 。\n  子供は、自分の明日に大きな期待をしている。その期待が、子供のたくましさなのではないかと思\n うのです。",
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p006.webp",
+        "images/2022-07/p007.webp"
+      ],
+      "question_ids": [
+        "n1-2022-07-q41",
+        "n1-2022-07-q42",
+        "n1-2022-07-q43",
+        "n1-2022-07-q44"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2022-07-q41",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "保育園"
+        },
+        {
+          "id": "2",
+          "text": "ある保育園"
+        },
+        {
+          "id": "3",
+          "text": "そうした保育園"
+        },
+        {
+          "id": "4",
+          "text": "それ以外の保育園"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2022-07-s07-p01",
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q42",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "なお"
+        },
+        {
+          "id": "2",
+          "text": "ただ"
+        },
+        {
+          "id": "3",
+          "text": "ゆえに"
+        },
+        {
+          "id": "4",
+          "text": "それなのに"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2022-07-s07-p01",
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q43",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "入学したとたん"
+        },
+        {
+          "id": "2",
+          "text": "入学しておきながら"
+        },
+        {
+          "id": "3",
+          "text": "入学したとしても"
+        },
+        {
+          "id": "4",
+          "text": "入学してはじめて"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2022-07-s07-p01",
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q44",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "たくましく思えます"
+        },
+        {
+          "id": "2",
+          "text": "たくましいとされています"
+        },
+        {
+          "id": "3",
+          "text": "たくましかったはずです"
+        },
+        {
+          "id": "4",
+          "text": "たくましくなったものです"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2022-07-s07-p01",
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

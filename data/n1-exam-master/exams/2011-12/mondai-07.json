@@ -1,0 +1,303 @@
+{
+  "level": "N1",
+  "year": 2011,
+  "month": 12,
+  "exam_period": "2011-12",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7 次の文章を読んで、文章全体の内容を考えて、「41」から「５」の中に入る最も よいものを、\n\n  １・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "2. N1 12-2011.pdf",
+    "pages": [
+      9,
+      10,
+      11
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2011-12-s07-p01",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "以下は、作家の有栖川氏が友人の野間氏にあてて書いた手紙である。\n\n\n (前略) ご無沙汰していますが、お変わりありませんか。\n\n こちらは元気でやっています。\n\n 先にハガキでお知らせしたとおり、三月に引っ越しをしました。大阪にくることがあれ\n\nばぜひ立ち寄ってください。積もる話もあるので、泊まりがけできてもらえるなら、なお\n\n歓迎します。\n\n さて、お送りしたアモン・デュールⅡの「ウルフ・シティ」は、大学時代に (41) 借り\n\nたもののはずです。長い間、どうもありがとう。 二十年以上も借りてしまって、申し訳\n\nない。\n\n 「なくしたと思って CD で買い直した」 ということのありませんように。\n\n 引っ越し後に整理をしていたら、人様 (注 1) から借りたままの本やレコードがぼろぼ\n\nろと出てきて猛省 (注 2) し、順に持ち主へ返還していっているのです。\n\n (42) 、「あるはずなのに見当たらない本」 が少なからずあって、それを誰に貸したか\n\nを思い出すのに一苦労しています。君のように、 借りた本をきちんと返す人は珍しいわ\n\nけです。\n\n 君に (43) 、たった一つ。五年ほど前、神戸で会った時、「ホテルに財布を忘れてき\n\nた」と言うから貸した一万円だけか。(44) 、会っていないんですね。 年をとると、時間\n\nがたつのが早くて驚きます。\n\nともあれ、遠からぬ来訪 (注 3)を待っています。 神戸で盛り上がった話の続きでも(45)。\n\nではまた連絡ください。 奥さんによろしく。\n\n                                    草々    二〇〇四年五月十六日\n                                         野間亜門様         有栖川\n                        (北方謙三 ・小池真理子   他『作家の手紙』による)\n(注 1) 人様 (ひとさま); ほかの人        (注 2) 猛者 (もうせい) :強く反省する\n\n(注 3) 来訪 (らいほう)：訪ねてくること",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p009.webp",
+        "images/2011-12/p010.webp"
+      ],
+      "question_ids": [
+        "n1-2011-12-q41",
+        "n1-2011-12-q42",
+        "n1-2011-12-q43",
+        "n1-2011-12-q44",
+        "n1-2011-12-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2011-12-q41",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "君から"
+        },
+        {
+          "id": "2",
+          "text": "他の人から"
+        },
+        {
+          "id": "3",
+          "text": "友人に"
+        },
+        {
+          "id": "4",
+          "text": "確かに"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2011-12-s07-p01",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q42",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "即ち"
+        },
+        {
+          "id": "2",
+          "text": "一方"
+        },
+        {
+          "id": "3",
+          "text": "あるいは"
+        },
+        {
+          "id": "4",
+          "text": "といっても"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2011-12-s07-p01",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q43",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "借りているのは"
+        },
+        {
+          "id": "2",
+          "text": "貸したままなのは"
+        },
+        {
+          "id": "3",
+          "text": "借りなくてはいけないのは"
+        },
+        {
+          "id": "4",
+          "text": "貸すことができるのは"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2011-12-s07-p01",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q44",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "その際"
+        },
+        {
+          "id": "2",
+          "text": "それ以前"
+        },
+        {
+          "id": "3",
+          "text": "あの時"
+        },
+        {
+          "id": "4",
+          "text": "あれ以来"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2011-12-s07-p01",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q45",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "してみます"
+        },
+        {
+          "id": "2",
+          "text": "するようです"
+        },
+        {
+          "id": "3",
+          "text": "しましょうか"
+        },
+        {
+          "id": "4",
+          "text": "するのですか"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2011-12-s07-p01",
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

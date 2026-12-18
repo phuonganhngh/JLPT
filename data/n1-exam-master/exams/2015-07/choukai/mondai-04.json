@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "exam_period": "2015-07",
+  "level": "N1",
+  "year": 2015,
+  "month": 7,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2015-07-m04-q1",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q1-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 先輩、 コーヒーでも入れようかと思うんですけど、 ちょうどミルク切らしてて。\n2 あ、ミルク抜きでも構わないよ。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q2",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 聞いた? 東京支店のイベット、 人の集まり今一つだったんだって。\n1 どうやら、日程がまずかったらしいよ。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q3",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : あ、高橋さん、こんなところでお目にかかれるなんて思いもよりませんでした。\n1 あら、本当、個然ですね。"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q4",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : あ、雨、天気予報最近当てにならないね。\n3 しょっちゅう外れてるね。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q5",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 君が作った会議の予定表見たんだけど、 開始時間もう少し早くできないものかな。\n2 あいにく、会議室があいてなかったものですから。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q6",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q6-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 田中君、今度のサークルの旅行、乗り気じやないんじゃない ?.\n1 いや、行きたいって思ってるよ。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q7",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q7-3-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 佐藤半、さっきの会議の配布資料、助かったよ。 急かしちゃって、わるかったね。\n2 何とか間に合ってよかったです。"
+        }
+      ],
+      "question_number": 7,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q8",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q8-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 銘木先生、ゴミの減量化について、ご意見をお聞かせ願えますか。\n3 それでは、私の考えを。"
+        }
+      ],
+      "question_number": 8,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q9",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q9-3-script.webp",
+          "alt": "教材原本",
+          "text": "女 : ねえ、新人の山本君ってビジネスマナーを知らないにもほどがあると思わない ?\n2 彼なりに頑張ってるようだけどね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 9,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q10",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q10-4-script.webp",
+          "alt": "教材原本",
+          "text": "女 先輩、 私が長年取り組んできた研究ですが、とうとう実用化の自処が立ったんです。\n3 努力が実ってよかったね。"
+        }
+      ],
+      "question_number": 10,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q11",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q11-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 新商品のプレゼン、新人の佐藤着に任せたんだけど、荷が重いかな。\n1 かえってチャンスってとらえてるみたいよ。"
+        }
+      ],
+      "question_number": 11,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q12",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "12",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q12-4-script.webp",
+          "alt": "教材原本",
+          "text": "女 : 部長、さしでがましいようですが、この不況の中、 あえて新しい設備にお金をかけるというのは。\n2 どうして反対するのか聞かせてくれる。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 12,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q12",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "12",
+        "question_number": 12,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q13",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "13",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q13-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 今朝の電車、もう込んでるなんてもんじゃなくて、 参ったよ。\n2 朝からそれだと、どっと疲れが出そうね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 13,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q13",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "13",
+        "question_number": 13,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-07-m04-q14",
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "14",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-07-m04-q14-4-script.webp",
+          "alt": "教材原本",
+          "text": "男 : 山田薬品との共同開発の話、 危うく流れるところだったね。\n3 一時はどうなることかと思ったけどね。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 14,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 7,
+        "exam_period": "2015-07",
+        "question_id": "n1-2015-07-m04-q14",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "14",
+        "question_number": 14,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            12
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,322 @@
+{
+  "level": "N1",
+  "year": 2011,
+  "month": 12,
+  "exam_period": "2011-12",
+  "section": "文字・語彙",
+  "type": "用法",
+  "mondai": 4,
+  "instructions": "問題 4      次の言葉の使い方として最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "2. N1 12-2011.pdf",
+    "pages": [
+      4,
+      5,
+      6
+    ]
+  },
+  "printed_mondai": 4,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2011-12-q20",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 20,
+      "printed_question_number": 20,
+      "question_text": "とっくに",
+      "options": [
+        {
+          "id": "1",
+          "text": "このへんには、とっくに大きいお寺があった。"
+        },
+        {
+          "id": "2",
+          "text": "山田さんならとっくに帰りましたよ。"
+        },
+        {
+          "id": "3",
+          "text": "あのときのことを今ごろ謝ってもとっくに遅いよ。"
+        },
+        {
+          "id": "4",
+          "text": "さっきから電話がとっくに鳥りっぱなしだ。"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q21",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 21,
+      "printed_question_number": 21,
+      "question_text": "まちまち",
+      "options": [
+        {
+          "id": "1",
+          "text": "うちの家族は夕食をとる時間がみんなまちまちだ。"
+        },
+        {
+          "id": "2",
+          "text": "自分用と贈り物用をまちまちに包んでもらった。"
+        },
+        {
+          "id": "3",
+          "text": "この花束はまちまちな色が混ざっていてきれいだね。"
+        },
+        {
+          "id": "4",
+          "text": "営業時間や定休日は、まちまちの店舗で異なります。"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q22",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 22,
+      "printed_question_number": 22,
+      "question_text": "ゆとり",
+      "options": [
+        {
+          "id": "1",
+          "text": "参加者が多かったので、資料のゆとりはあと 1 枚だけです。"
+        },
+        {
+          "id": "2",
+          "text": "子どもが生まれてからは経済的にゆとりがなくなった。"
+        },
+        {
+          "id": "3",
+          "text": "レポート提出まで、あと一日だけゆとりをください。"
+        },
+        {
+          "id": "4",
+          "text": "すでにかなり譲歩したので、これ以上交渉のゆとりはない。"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q23",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 23,
+      "printed_question_number": 23,
+      "question_text": "配布",
+      "options": [
+        {
+          "id": "1",
+          "text": "インターネットでは、最新のニュースがすぐに配布される。"
+        },
+        {
+          "id": "2",
+          "text": "携帯電話の電波は、どこにいても配布される。"
+        },
+        {
+          "id": "3",
+          "text": "ご購入いただいた商品は、ご自宅まで配布いたします。"
+        },
+        {
+          "id": "4",
+          "text": "あの店では今、化粧品の無料サンプルを配布している。"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q24",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 24,
+      "printed_question_number": 24,
+      "question_text": "質素",
+      "options": [
+        {
+          "id": "1",
+          "text": "この文章は質素で、 とてもわかりやすい。"
+        },
+        {
+          "id": "2",
+          "text": "もう少し値段の質素なツアーはありませんか。"
+        },
+        {
+          "id": "3",
+          "text": "経験は質素でも、やる気のある人を採用したい。"
+        },
+        {
+          "id": "4",
+          "text": "無駄なものは買わずに、 質素な生活を送っている。"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-12-q25",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 25,
+      "printed_question_number": 25,
+      "question_text": "見失う",
+      "options": [
+        {
+          "id": "1",
+          "text": "相手チームのわずかなすきを見失わず、点を取った。"
+        },
+        {
+          "id": "2",
+          "text": "何度もチェックしたはずなのに、 間違いを見失っていた。"
+        },
+        {
+          "id": "3",
+          "text": "先生は、 最後まで私たちを見失わずに指導してくれた。"
+        },
+        {
+          "id": "4",
+          "text": "よそ見をしながら歩いていたら、友達を見失ってしまった。"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2011-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          5
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

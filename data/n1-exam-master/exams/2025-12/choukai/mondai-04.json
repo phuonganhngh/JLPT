@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "exam_period": "2025-12",
+  "level": "N1",
+  "year": 2025,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2025-12-m04-q1",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q1-7-script.webp",
+          "alt": "教材原本",
+          "text": "小野くん。昨日、小野くんが出たサッカー部の試合観たけど、チームがまとまってたね。\n2 ありがとう。お互いのプレイを信頼しているからね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 1,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q2",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q2-7-script.webp",
+          "alt": "教材原本",
+          "text": "課長、来月からカメラの部品の値上げをすること、あおば社にお話し願えますか。\n2 わかりました。任せておいてください。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 2,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q3",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q3-7-script.webp",
+          "alt": "教材原本",
+          "text": "来週のグループ発表の準備、ぐずぐずしてはいられないね。\n1 急いでまとめないとね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q4",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q4-7-script.webp",
+          "alt": "教材原本",
+          "text": "さっき見た映画の主役、あの迫力ある演技は彼ならではだよね。\n3 あれは彼にしかできないよね。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 4,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q5",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q5-7-script.webp",
+          "alt": "教材原本",
+          "text": "昼に駅前の店で食べてきたけど、「昼の営業は本日をもって終了」 って書いてあったよ。\n1 本当?明日から尽はやらないのか。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q6",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q6-7-script.webp",
+          "alt": "教材原本",
+          "text": "佐藤くんの誕生日会、本人に内緒のはずが、バレてたよ。\n3 えー、どうしてわかっちゃったの?"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 6,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q7",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q7-7-script.webp",
+          "alt": "教材原本",
+          "text": "うちの 1 年生、次の大会で期待できそうなのは林さんぐらいだよね。\n1 他の1 年生のレベル上げなきゃね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 7,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q8",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q8-7-script.webp",
+          "alt": "教材原本",
+          "text": "今の会議、私が最後に質問したばっかりに長引いちゃったね。\n2 聞きたいことあったんだから、いいんじゃない?"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 8,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q9",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q9-7-script.webp",
+          "alt": "教材原本",
+          "text": "田中さん、新商品の発表会、「前倒しでやれないか」 って、社長が…。\n3 え、どのくらい早めたいんでしょうか?"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 9,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q10",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q10-7-script.webp",
+          "alt": "教材原本",
+          "text": "サッカーの森監督、来年はチームの監督を務めると同時に会長にも就くんだってね。\n3 両方なんて大変そうだね。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 10,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m04-q11",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m04-q11-8-script.webp",
+          "alt": "教材原本",
+          "text": "さっき言ってた奨学金の申請、先輩に聞いた限りでは学年の条件はないって。\n2 じゃ、僕も申し込めるかも。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 11,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

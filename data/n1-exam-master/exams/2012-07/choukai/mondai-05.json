@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "exam_period": "2012-07",
+  "level": "N1",
+  "year": 2012,
+  "month": 7,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2012-07-m05-q1",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "1",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q1-7-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nKhách nữ\nNhân viên\n1 · Chó màu nâu\nChấp nhận cố gắng huấn luyện; chọn con\nđược nhiều người thích.\nChó nhỏ nhưng là đực; thường trông nhà;\nkhông dễ huấn luyện.\n2 · Chó màu trắng\nThường ở nhà nên có thể chăm sóc.\nChó cái cỡ vừa, rất quấn người; không\nhợp ở một mình.\n3 · Chó màu đen\nLo phải dọn lông rụng.\nChó cái nhỏ; có mùa thay lông.\n4 · Chó màu xám\nCó con nhỏ nên phải cân nhắc.\nChó đực dễ huấn luyện nhưng có thể\nnhảy vào trẻ nhỏ."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q1-6-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m05-q2",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q2-8-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nNgười chồng\nNgười vợ\n1 · Hai cửa, đã qua sử\ndụng\nÍt đi xe nên không cần xe mới.\nBan đầu không yên tâm về xe cũ.\n2 · Hai cửa, xe mới\nĐược giảm thuế nhưng vẫn đắt hơn xe\ncũ.\nBan đầu thích xe hai cửa rẻ hơn, muốn xe\nmới có bảo hành.\n3 · Bốn cửa, đã qua sử\ndụng\nMuốn bốn cửa để mọi người lên xuống\ndễ; đồng ý xe cũ được bảo dưỡng.\nSau giải thích giá, chuyển sang bốn cửa\nđể tiện khi con về; đồng ý quyết định của\nchồng.\n4 · Bốn cửa, xe mới"
+        }
+      ],
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q2-6-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m05-q2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m05-q3-1",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "3.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "question_group_id": "n1-2012-07-m05-g3",
+      "correct_answer": "3",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q3-1-6-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m05-q3-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.1",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2012-07-m05-q3-2",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "3.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "question_group_id": "n1-2012-07-m05-g3",
+      "correct_answer": "2",
+      "question_number": 4,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-q3-2-6-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2012,
+        "month": 7,
+        "exam_period": "2012-07",
+        "question_id": "n1-2012-07-m05-q3-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.2",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            6
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2012-07-m05-g3",
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 9
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2012-07-m05-g3-9-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nBé gái\nBé trai\n1 · Robot mèo lau nhà\nNhắc bà thích mèo.\n2 · Robot lau cửa sổ\nLo bà lau cửa sổ trên cao nguy hiểm.\nĐồng ý chọn robot lau thay bà.\n3 · Robot dạng quần\nGợi ý hỗ trợ chân ông vì đường có nhiều\ndốc.\nNói ông thường đau chân; đồng ý chọn.\n4 · Robot chim trò\nchuyện / báo khẩn cấp"
+        }
+      ]
+    }
+  ]
+}

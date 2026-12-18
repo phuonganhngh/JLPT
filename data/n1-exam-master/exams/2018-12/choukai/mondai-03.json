@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2018-12",
+  "level": "N1",
+  "year": 2018,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2018-12-m03-q1",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q1-9-script.webp",
+          "alt": "教材原本",
+          "text": "旅行関連のイベントで旅行会社の男の人が話しています。\n\n男 : 空港や旅先での人荷物の紛失・深難、不安ですよね。 我が社では新たに携帯電話と連動した\n旅行用かばんを開発しました。携帯から 3 0 m苑れると双方で警告音が共り、事態を知らせ\nます。万が一、紛究もしくは持ち去られたとしても GPS 発信機が搭載されているので携帯\nから位置を把握追跡できます。ただ、盗難の際は危険を 伴 うこともあるので自力での無\n理な追跡はくれぐれもなさらないように。\n\n男の人は主に何について話していますか。\n\n1. 新しく開発された製品の機能\n\n2. 空港でよく起きている事件\n\n3. かばんの安全な持ち方\n\n4. 旅先でトラブルから身を守る方法"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-12-m03-q2",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q2-10-script.webp",
+          "alt": "教材原本",
+          "text": "会社で男の人と在宅勤務を体験した女の人が話しています。\n\n男 : 前田さん。人事部が募集してた在宅勤務体験やってみたんだって ?制度を取り入れるかど\nうかの試験的なものだって聞いたけど。\n\n女 : うん。たった1週間だけどね。いつも高齢の父を一人家に財いて仕事に出るのは気掛かり\nだったんだけど、それがなくて仕事に打ち込めた。早く制度化されないかな。\n\n男 : 働きやすくなる人いるだろうね。\n\n女 : だけど体験してみて、そう簡単に避 入ってわけにはって思ったのも事実かな。\n\nBir, FIBRO?\n\nKAT 4 ABGMM ECE T CHEDICAPRCIMO ED CEST & ? 家でとなると、いち\nいちメールや電話で聞くの億られて、他の体験者あいいことばかり報告したわけじゃなさそ\nうだし。まずはそういうのを1つずつクリアしていかないとってこと。\n\n男 : 体験した人じゃないとわからないことってあるもんだよね。\n\n征宅勤務制度の導入について、女の人はどう考えていますか。\n\n1. 問題点はなく、早く末入した方がいい\n\n2. 問題点はないが、導入しなくてもいい\n\n3. 問題点を改善してから導入 したほうがいい\n\n4. 問題点があり、導入自体をやめた方がいい"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-12-m03-q3",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q3-11-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で建築家が話しています。\n\n男 : 物を作るのに大切なことは入 恋な計画と準備であると言った人がいます。私も大いに人同\nします。ただし、それは近造的なものでない場合に限ります。 発想を形にするには何度も壁\nにぶつかって、失敗してはやり直す。その過程が栄状となり、アイディアを発展させるので\nす。 現代人はとかく 入念な準備に重きを置き、それが不完全なまま、次の工程に進むこと\nを諸路しがちですが、失敗は物作りにおける必要な過程なのですから玖れることはないのです。\n\n守築家は何について話していますか。\n\n1. 物作りの準備でやっておくべきこと\n\n2. 物作りで個性を生かすことの必要株\n\n3. 計画的に物を作ることの重要性\n\n4. ALES O€ (ES OAM TL"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-12-m03-q4",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q4-11-script.webp",
+          "alt": "教材原本",
+          "text": "会社で社長が新たに管理温になった人たちに話しています。\n\n男 : みなさん。 管理職になると今まで同 僚だった仲間が部下に、友人、ライバルが自分の管理\n下に入るわけです。厳しく注意をしたり、組織の側に立ってものを言わなければならなかっ\nたりと、これまで通りの付き合いとはいかないこともあるでしょう。そういった中でも、管\n理職というのは部下を 導き、しっかり結果を出さなくてはなりません。部下一人ひとりの\nやる気を引き出し、公平にかっ適正に評価するよう務めること。今、私が話したことは、し\nっかり肝に銘じておいてください。\n\n社長は何について話していますか。\n\n1. 部下との上手な付き合い方\n\n2. 部下との間で起きやすいトラブル\n\n3. 部下のやる気を引き出す方渡\n\n4. 部下を持つにあたっての心構え"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-12-m03-q5",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q5-12-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女の人が話しています。\n\n女 : キャッチポールには必ず相手が必要ですね。相手が上手にボールを受け取ってくれると投\nげる方も気持ちよく投げられるものです。会話もこれと同様で、受け取る人がうまく受け答\nえしなければギクシャクしてしまいます。受け答えには、うんうん、それで、など信号の\nようにそのまま話を続けてという意味のものもあれば、どういう意味?、ちょっと待って\nなど途中で相手の話を止める黄色や赤の信号の役割を果たすものもあります。 話している人\nに対して、いつも青信号がいいかというと、そうではありません。いいひ加減な相棚や\n調子の対応では話す人も話す意欲を失ってしまいます。普色や赤の信号もうまく利用し\nて、話の交通整理をしていくと恒手も気持ちよく話せるでしょう。\n\n女の人は何について話していますか。\n\n1. スポーツにおけるコミュニケーションの重要性\n\n2. いい聞き手になる方法\n\n3. 交通ルールの果たす役割\n\n4. 人前でわかりやすく話をする方法"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2018-12-m03-q6",
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 9
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2018-12-m03-q6-13-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで専門家が車の自動走行について話しています。\n\n女 : 近年、高齢者による自動車運転の誤操作、例えばアクセルとプレーキの購み間違いなどが\n多発しています。こうした中、自動走行への期待が高まり、開発が進んでいるわけですが、\n何が自動で出来て、何が出来ないのかなど、不導明なところがあり、多くの人が自動走行と\nいうものを正確には捉えていないようです。現 状では完全に自動で走あというところまで\nは行っておらず、あくまでも運転手の補助にすぎないのですが、そうとは思っていない方も\n多いんじゃないでしょうか。正しい情報、知識の共 有が待たれます。\n\n専門家は車の自動走行についてどんな意見を丸べていますか。\n\n1. 高齢者の利用は危ないので制限すべきだ\n\n2. 一部安全性に信用できないところがある\n\n3. 人々の認識にずれがあり、是正が必要だ\n\n4. 実現に向けては技術に多くの課題が残る"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2018,
+        "month": 12,
+        "exam_period": "2018-12",
+        "question_id": "n1-2018-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            19
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 9
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,250 @@
+{
+  "level": "N1",
+  "year": 2025,
+  "month": 12,
+  "exam_period": "2025-12",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7        次の文章を読んで、文章全体の内容を考えて、 41 から 44 の中に入る最も\n            よいものを、1・2・3・4 から一つ選びなさい。",
+  "source": {
+    "pdf": "17.N1 12-2025 (260414).pdf",
+    "pages": [
+      9,
+      10,
+      11
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2025-12-s07-p01",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "ネコの目の前に指先を出すと、必ずクンクンにおいをかぎますね。じつは、これは\nネコ同士のあいさつに由来するしぐさです。\n    私たち人間はおじぎをしたり握手をしてあいさつをしますが、ネコたちにとって\nは、鼻と鼻を近づけてお互いのにおいをかぐのがあいさつです。ネコの口のまわりに\n    しゅうせん\n\nは 臭 腺といって、特別なにおいを出す器官があります。そのにおいはネコによって\n異なるため、鼻を近づけると相手がどこの誰か、そして敵か味方かなどの情報を知る\nことができるのです。\n    このようにネコがにおいで相手を確認するのは、目があまり（             41   ）。ネコは肉\n食のハンターですから抜群の視力をもっていそうですが、人間にたとえると 0.3 程度\nの近眼だとされています。つまりかなり近づかないと相手の顔を確認できないという\nこと。\n    だから、人間の指先を見ても、ネコは鼻を近づけられたと勘違いして同じ反応を\n（     42    ）。指先だとわかっていても、習慣的に「とりあえず、あいさつだけはして\nおこう」と考えるのでしょう。おきまりのクンクンが始まります。\n                                                  かわい\n\n    この習慣を（       43   ）、初対面のネコとも仲よくできます。いくら可愛 いネコで\nも、いきなりなでたり抱っこしようとすれば嫌がります。それは、あなたが何者かわ\nからないからです。（            44   ）、まずは指先をネコの鼻に近づけてみます。ひととおり\n相手のにおいをかいだ後でネコが逃げなければ、それはあなたに好意をもったという\n証拠ですから、そっと触れても嫌がらないはずです。",
+      "source": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [
+          9
+        ]
+      },
+      "image_refs": [
+        "images/2025-12/p009.webp"
+      ],
+      "question_ids": [
+        "n1-2025-12-q41",
+        "n1-2025-12-q42",
+        "n1-2025-12-q43",
+        "n1-2025-12-q44"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2025-12-q41",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "よくないせいだとします"
+        },
+        {
+          "id": "2",
+          "text": "よくないことにもあります"
+        },
+        {
+          "id": "3",
+          "text": "よくないときだといえます"
+        },
+        {
+          "id": "4",
+          "text": "よくないからでもあります"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2025-12-s07-p01",
+      "source": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [
+          9
+        ]
+      },
+      "image_refs": [
+        "images/2025-12/p009.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          32
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-12-q42",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "示すのです"
+        },
+        {
+          "id": "2",
+          "text": "示しそうです"
+        },
+        {
+          "id": "3",
+          "text": "示してばかります"
+        },
+        {
+          "id": "4",
+          "text": "示したものです"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2025-12-s07-p01",
+      "source": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          32
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-12-q43",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "利用させずに"
+        },
+        {
+          "id": "2",
+          "text": "利用すれば"
+        },
+        {
+          "id": "3",
+          "text": "利用させることで"
+        },
+        {
+          "id": "4",
+          "text": "利用するまでもなく"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2025-12-s07-p01",
+      "source": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          32
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-12-q44",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "あるいは"
+        },
+        {
+          "id": "2",
+          "text": "ちなみに"
+        },
+        {
+          "id": "3",
+          "text": "そこで"
+        },
+        {
+          "id": "4",
+          "text": "すなわち"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2025-12-s07-p01",
+      "source": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-12/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          32
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2017-12",
+  "level": "N1",
+  "year": 2017,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2017-12-m03-q1",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで緑市の職員が話しています。\n女: 緑市ではここ数年、伝統的な入筑技法で作られた十い民家を購入 したり、借りたりする人\nが急増しています。家の外観や構造を維持しつつ、中を改築して、住居や刷舘などにする\nんですね。二い建築物には独特な味がありますし、放置されていた空き家が再生すること\nで、防犯上の不安る解消されます。また将米的には、そのような民家が多い地域で、昔の\n町六みを復元し、それを観光資源として、町を活性化させることも検討しています。 改築\nにはそれなりに手間もかかりますが、それを上回るるのがあると言えそうです。\n市の職員は、何について話していますか。\n1 十い民家を改築しないで保存する意義\n2 天い民家の住みやすさ\n3 吉い民家を再利用するメリット\n4 天い民家を再生することの難しさ"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-12-m03-q2",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q2-2-script.webp",
+          "alt": "教材原本",
+          "text": "電話で女の人と男の人が話しています。\n女 : はい。青空自動車の伊藤です。\n男: もしもし、いつもお世話になっております。 太陽製作所の渡辺です。\n女 : あ、渡和辺さん、お世話になっております。\n男 : 昨日ご注文いただきました部品の納期と価格の件でご連絡しました。実は、このところの原\n材料や原油価格の高騰で、部品の生産が難航していまして。大変中し訳ありませんが、今\n月中名という納期のご希望にはお応えできそうにないんですが。\n女 : そうですか。\n男 : ただ、めどは立ちつつありますので、今月末にはお届けできそうです。それから、取引価格\nの値引きのご要望ですが。\n女 : はい。\n男 : こちらも、原材料費が値上がりしているため、大変厳しい状況ではございますが、納期の件\nご了承いただけましたら、ご項望通りお取引させていただきます。\n女 : わかりました。では社内で検討して、後ほどご連絡いたします。\n男の人は、部品の納期と価格について、 何と言っていますか。\n] WU MS MMA BNS\n2 納期ぉ価格も希望に応えられない\n3 納期だけ希望に応えられる\n4 価格だけ希望に応えられる"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-12-m03-q3",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで女の人が話しています。\n女 : 日本では十くから「ツバメが低く飛ぶと雨が降る」と言われてきました。今でこそ、これは\n科学的に明らかになっていますが、あっ、つまり、 雨雲が近づき、湿度が上がると。ツバ\nメのえさとなる麗虫が高く飛べなくなるためなんですね。でも、まだ気象学もない時代に、\n目の前の自然現象から一定の法則を見出す当時の人のには、感心させられます。昔は\n天候や天気が人におよぼす影響が今より大きかったことも理由なのでしょうが。微かな変\n調から真実を発見する能力の高さは現代の私たちとは大違いですね。\n女の人が伝えたいことは何ですか。\n1 気象学の進歩の速さ\n2 昔の人の観察力の鋭さ\n3 気候や天気が生物に与える影響\n4 言い伝えを検証することの大切さ"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-12-m03-q4",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "大学で先生が話しています。\n\n男 : 尼虫の中には、例えば、蝶 や妖、など、幼虫のころと成長した後で、その形態が大き\nく異なるものがいます。これらの昆虫は、幼虫の時は、くびれのない長い胴体に短い足と\nいった原始的で単純な外見をしているのですが、これは、成長するための栄養を体内にで\nきるだけ多く取り込み、普えるのにとても適した形なのです。しかし、いったん成長し、\n生殖能力が備わると、今度は筆 殖が生存の目的となるため、交配相手を有利に探せるよう、\nより広い秀半を移動することができる装を手に入れるというわけです。\n\n先生の話のテーマはなんですか。\n\n] 昆虫の種類による移動分囲の違い\n\n2 昆虫の成長に必要な近養\n\n3 星虫の繁殖の仕方\n\n4 昆虫の形の変化とその理由"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-12-m03-q5",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q5-4-script.webp",
+          "alt": "教材原本",
+          "text": "新入社員の研修会で、講師が話しています。\n\n女 : 小売店の多くでは、客が店の中をどのように歩くかを意識して、店内のレイアウトを決めて\nいます。例えば、スーパーの多くでは、客に店内を一周歩かせるために、入りロから壁ぞ\nいにぐるっと峡擬が高い食品を陳列しています。そうすることで、客は自然と長い距了\nを歩くことになり、目的以外の商品も目にしたり手に取ったりする機会が増え、それが購\n入の促進につながるのです。これはスーパーに限ったことではなく、えー、例えば、家電\n販売店でも同様のことが言えますが、家電販売店の場合は、、スーパーとは多少異なり、客\nの関心が高い商品を店の入り口から遠い奥に置くことで、売り上げアッ プを図っている と\nころが多く見受けられます。\n\n講師の話のテーマはなんですか。\n\n1 収益を上げるための商品の配置\n\n2 買い物をしやすくするための店の工夫\n3 購買率が高い商品の見分け方\n\n4 スーパーと家電販売店の接客の違い"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2017-12-m03-q6",
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2017-12-m03-q6-4-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n\n男 : ええ、生活排水などによって海に過度な栄養成分が流入すると、微生物の理 殖が進み、海\n水の汚染が進行します。そこで、微生物増殖の抑制が重要なんですが、その助けとなって\nいるのが、かきという貝です。フライにしたり、鍋料理に入れるとおいしいですよね。か\nきは海中の微生物を主な個としていて、海水を体内に取り込んでは、餌を濾しとり、澄ん\nだ水を吐き出すんです。一匹につき、一日 200 リットルもの海水を濾過するので、 漁った\n海水の掃除屋としてかきを養殖している地域もあります。まあ、こういう環境で肥ったか\nきは、食用には向かないそうですがね。\n\n先生は、何について話していますか。\n\n1 かきの成育に適した水質\n\n2 PRICES KAGE EN\n\n3 かきの養殖に必要な水の量\n\n4 BEM OIC KS De OF"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2017,
+        "month": 12,
+        "exam_period": "2017-12",
+        "question_id": "n1-2017-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            17
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom06_T12-2017_T7-2018_T12-2018.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

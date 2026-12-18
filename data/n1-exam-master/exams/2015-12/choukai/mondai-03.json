@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2015-12",
+  "level": "N1",
+  "year": 2015,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2015-12-m03-q1",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q1-10-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで女の人が話しています。\n女 : 最近、家やオフィスに防災用ヘルメットを置くところが増えていますが、保管場所に困って\nいる人も多いのではないでしょうか。そん な中、人気を集めている商品があります。ある\n乱用品メーカーが開発した折りたたみ式のヘルメットです。独自に開発した樹脂素材が\n使われ ていて、絢度はそのままで、折り営みが可能となっています。 軽くて組み立てるの\nも簡単です。昨年は作万個以上も売れたそうです。\n女の人は何について話していますか。\n1. 防災用品の適切な保管場所            2. 新しい防災用品の開発の茜労\n3. 新しいヘルメットの販売方法               4. ある防災用ヘルメットの特徴"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-12-m03-q2",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q2-11-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウソサーが話しています。\n\n男 : この十年、海外に留学する日本人学生が減少しています。若者が海外との交流に消 MT\nなっているからだという声も聞かれます。しかし、これには、学質の値上げをする留学先\nが増えたことや、就隊活動を開始する時期に問に合わず、留学が就職活動において不利に\nなる場合もあることも影響しています。また、採用の際、海外経験の有無を重視しない企\n業が少なくないことなどもあるようです。となれば、一概に若者が消極的になったせいだ\nとも言えません。こうした実情もあるのです。\n\nアナウンサーは、 何について話していますか。\n\n1. 留学する日本人学生が減っている原因     2日本への留学生を増やす計画\n3. 若者に留学に興味を持たせる方法        4海外で就職することの難しさ"
+        }
+      ],
+      "question_number": 2,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-12-m03-q3",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q3-11-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオでアナウソサーが話しています。\n\n男 : 夏は海や山といった行楽地にお出かけになる機会も多いと思いますが、雷に注意することが\n必要な季節です。ごろごろといった音が聞こえたら、いかに小さい音であれ、まだ大丈夫\nだと過信せず、すぐに避難する必要があります。え、雷は高いビルや木などに落ちる性質\nがあるので、木などへは近寄らず、すぐに屋内に入るようにします。もし、海や山などに\nいて、適切な人避難場所がない場合には、高い木などのそばから離れて低い次勢を取ること\nが大切です。\n\nアナウンサーは何について話していますか。\n\n1. 雷が発生しやすい地域        2. MC k owe\n\n3. 雷が発生する仕組み         4 雷が発生した場合の対処法"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-12-m03-q4",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q4-12-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n\n女 : 皆さんは、人と会話をしているときに、思わず相手と同時に話をし始めてしまった経験はあ\nりませんか。そんなとき、皆さんはすぐに話を止めて、「どうぞ」と謀り合うのではない\nでしょうか。しかし、どの社会にでもいえることでしょうか。とある少数民族はこのよう\nなとき、話を止めず、お互いに廷々としゃべり続けるといいます。それでは、会話は成り\n立っていないと考える人も多くいるでしょう。しかし、その少数民族の社会においては、\n互いに同時に話し続けることが当たり前の日常なのです。\n\n先生が伝えたいことは何ですか。\n\n1. 会話のトラブルは避けたほうがいい             2. ある少数民族の会話の仕方はすばらしい\n\n3, 会話の仕方は社会によって異なるものだ          4, 会話では相手の話を聞くべきだ"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-12-m03-q5",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q5-12-script.webp",
+          "alt": "教材原本",
+          "text": "テレビのニュース番組でアナウンサーが話しています。\n\n男 : 桜町といえば、山の衝曽に加が広がるのどかな風景が有名です。しかし農家は後継者不足で\n高齢化が進み、この傾終地での作業は負担が大きいため、雑草が伸びたまま、手入れされな\nい畑も多く見られました。そこで桜町では、近くの無人島のヤギを連れてきて畑に放牧し、\n雑草を除夫することにしました。このヤギは、島に人がいなくなった後、野生化して、島の\n貴重な植物を食べ、 生態系を破壊する才れがあったため、いい機会ったというわけです\n桜町では、野生のいのししによる農作物の被害も増えていましたが、草むらがなくなったこ\nとで、警葉心の強いいのししは身を隠す場所を失って、寄り付かなくなったそうです。\n\n何についてのニュースですか。\n\n1. 農家の後継者不足を解消する方法 2. 農家の作業にヤギを活用している例\n\n3, 家畜による農作物宙害の増加     4いのししによる生態系の破赤"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2015-12-m03-q6",
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2015-12-m03-q6-13-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで女の人が話しています。\n女 : 日本では、雪が多いいくつかの地域で、春先のよく晴れた日に、長く愛用した着物の生地を\n雪の上にさらすということが百年ほど前まで行われていました。大陽の熱で溶け出した雪\nが水共気になり、それが大陽の日差しに当ることにより化学反応が起こって、洋の系みな\nどが消え、染められた布の色が A るんだそうです。昔、洗測などがまだない頃、着物を\n親冊にするすべがないかと工夫を重ねた人々が、 自然員境を活かして生み出したものです。\n着物を着ることが少なくなった現在でも、一部の人によって行われているそうです。着物\nを着るという習 慣の中で培われてきた知恵を感じあことができます。\n女の人は何について話していますか。\n1. 着物の染みを取る伝統的な方法 2.雪の日に着物が汚れないための工夫\n3. 伝統的な着物の本の美しさ            4. 着物を綺麗に保存することの難しさ"
+        }
+      ],
+      "question_number": 6,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2015,
+        "month": 12,
+        "exam_period": "2015-12",
+        "question_id": "n1-2015-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            13
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom04_T12-2014_T7-2015_T12-2015.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

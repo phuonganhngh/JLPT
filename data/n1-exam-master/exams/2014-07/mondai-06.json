@@ -1,0 +1,289 @@
+{
+  "level": "N1",
+  "year": 2014,
+  "month": 7,
+  "exam_period": "2014-07",
+  "section": "文法",
+  "type": "文の文法2",
+  "mondai": 6,
+  "instructions": "問題６ 次の文の      ★   に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "5. N1 7-2014.pdf",
+    "pages": [
+      5
+    ]
+  },
+  "printed_mondai": 6,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2014-07-q36",
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 36,
+      "printed_question_number": 37,
+      "question_text": "A「おとといは大雨、昨日は車のパンク。旅行に来てからトラブル続きで嫌になるよね。」\n\n      B「本当だよ。最終日の                       ★         。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "何も"
+        },
+        {
+          "id": "2",
+          "text": "今日こそ"
+        },
+        {
+          "id": "3",
+          "text": "ように"
+        },
+        {
+          "id": "4",
+          "text": "起きません"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2014-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "status": "printed_numbering_reviewed",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "5. N1 7-2014.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2014-07-q37",
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 37,
+      "printed_question_number": 37,
+      "question_text": "うちの娘は、なぜあんなに買い物に時間がかかるのか。ブラウス                                  ★\n            、全くあきれてしまった。",
+      "options": [
+        {
+          "id": "1",
+          "text": "4 時間もかかる"
+        },
+        {
+          "id": "2",
+          "text": "だけのことなのに"
+        },
+        {
+          "id": "3",
+          "text": "1 枚選ぶ"
+        },
+        {
+          "id": "4",
+          "text": "とは"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2014-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-07-q38",
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 38,
+      "printed_question_number": 38,
+      "question_text": "この仕事をすべて                   ★            無理だ。",
+      "options": [
+        {
+          "id": "1",
+          "text": "一人でやる"
+        },
+        {
+          "id": "2",
+          "text": "新入社員の田中さん"
+        },
+        {
+          "id": "3",
+          "text": "には"
+        },
+        {
+          "id": "4",
+          "text": "のは"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2014-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-07-q39",
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 39,
+      "printed_question_number": 39,
+      "question_text": "最近、運動不足だ。何しろ外出                         ★          、あとは朝から晩まで家に\n      いるという生活なのだ。",
+      "options": [
+        {
+          "id": "1",
+          "text": "もので"
+        },
+        {
+          "id": "2",
+          "text": "近所のスーパーに行く"
+        },
+        {
+          "id": "3",
+          "text": "程度の"
+        },
+        {
+          "id": "4",
+          "text": "といったら"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2014-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-07-q40",
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 40,
+      "printed_question_number": 40,
+      "question_text": "Ｘ交通のバス路線が一部廃止される問題で、会社側から地域住民に対し、路線を廃止する\n\n                    ★          について、説明がなされた。",
+      "options": [
+        {
+          "id": "1",
+          "text": "及び"
+        },
+        {
+          "id": "2",
+          "text": "に至った"
+        },
+        {
+          "id": "3",
+          "text": "経緯"
+        },
+        {
+          "id": "4",
+          "text": "今後の対応"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2014-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

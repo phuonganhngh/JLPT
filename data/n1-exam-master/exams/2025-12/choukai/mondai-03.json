@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2025-12",
+  "level": "N1",
+  "year": 2025,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2025-12-m03-q1",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m03-q1-10-script.webp",
+          "alt": "教材原本",
+          "text": "日本茶の専門店で男の人がお茶の説明をしています。\n男 : 近年、海外でも人気がある日本茶ですが、お茶の葉は日本各地で栽培されています。大\n\nきく分けると、平地で育てられたものと山間部で育てられたものがあります。 平地は遮\nるものがないので、日の光を長時間浴びますからお茶の葉がよく育ち、葉っぱに厚みが\n出て渋みが増すんです。 平地に比べて日の当たる時間が短いのが山と山に挟まれた山間\n部です。一日の気温差が大きく、それがお茶の葉の甘みと香りを引き出すことがわかっ\n\nて\nいます。 どうぞ、いろいろな種類のお茶を試してみてください。\n\n 男の人は何について話していますか。\n\n1 栽培地の地形によるお茶の味の違い  2 お茶の葉を育てるのが難しい気修\n\n3 海外で人気がある日本茶の種類     4 香りを引き出す、お茶の入れ方"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m03-q2",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m03-q2-11-script.webp",
+          "alt": "教材原本",
+          "text": "地域のテレビ番組でレポーターが話しています。\n\n女 : 今、私がいるのは桜川の西にある竹林です。こちらの竹の林、数年前まで手入れされず\n竹が密集してでも薄暗い雰囲気でした。そこで地元の有志が協力して、竹を切って、\n地元の見どころとなるよう整備したんです。まず、林を整備する費用を得るために切っ\nた竹を土 壌 改良 剤やかごなどの竹細工の製品にして販売しました。その売り上げで遊\n歩道を設置し、イベントを行ったり、夜間にライトアップしたりして、SNS にも投稿し\nました。幻想的な風景が受け、今では海外からも多くの人が訪れるようになったとのこ\nとです。\n\n問い レポーターはこの林の何について話していますか。\n1 環境に負担をかけない開発      2 整備に必要な条件\n3 竹を使った新製品の郊力       4 観光地化されるまでの過程"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m03-q3",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m03-q3-11-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウンサーが話しています。\n女: 北山駅の改札口の脇に設置されている犬型ロボットが話題になっています。人が触ると、\n\n頭に埋め込まれたセンサーで触った人の力の強さを読み取ると同時に内哉されたカメラ\nとマイクで声や表情を認識します。人工知能が受け取った情報を分析し、触った人の和気\n持ちを推測した上で、それに合うように鳴き声やしっぽの振り方を決めます。そしてう\nれしい、驚いたなどの感情を表現してくれます。皆さんも 1 度行って触ってみてくださ\nい。\n\n アナウンサーは北山駅にある犬型のロボットの何について話していますか。\n\n1 外った人に友応を返す仕組み      2 駅に設置されたきっかけ\n\n3 人の下情表現を真似する能力     4 駅の利用者を見守る機能"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m03-q4",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m03-q4-12-script.webp",
+          "alt": "教材原本",
+          "text": "起業を考えている人向けのセミナーで男の人が話しています。\n男 : 私は東京から車で3 時間ほどの若菜市で起業しました。地方都市って事務所を構える場\n\n合でも家賃や初期賀用がかなり抑えられるんですよ。低コストだから失敗を恐れずにや\nってみようという気持ちで挑戦できたんです。自治体によっては補助金だが出るところも\nありますよ。それに競合する相手が少ない分、地元の会社にも覚えてもらえて、共同で\n仕事をする機会が増えんです。また地方には特有の人脈というか、ネットワークがあ\nりますよね。これも起業する上ではプラスに働くことが多いんです。皆さんも地方を拠\n点とすることをぜひ検討してみてください。\n\n問い| 男の人は何について話していますか。\n\n1 地方で起業するための手続き       2 地方での起業に適した仕事の分野\n\n3 地元の会社との協力の仕方              4 地方で起業するメリット"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2025-12-m03-q5",
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2025-12-m03-q5-12-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで心理カウンセラーが話しています。\nKI 日常生活の中で門りを感じることってありますよね。そんな時は深呼吸するとか数字を\n\n数えるのが効果的だと言われています。先日、ある研究グレループによって門りを感じた\n時の行動について実験が行われました。 実験では参加者に色りを感じきせる状況を作り、\nその後で全員にどのように多りを感じたかを紙に書いてもらいました。書いた紙をその\nまま持っていた人たちは交りの程度があまり変わらなかったそうです。一方、紙を丸め\nて捨てたり、シュレッダーで裁過した人たちは門りが軽減したそうです。皆さんも参考\nにしてみてくださいね。\n\n  心理カウンセラーは何について話していますか。\n\n1 交りの気持ちの伝え方       2 BYSMASCLOAME\n\n3 感じた怒りに対如する方法     4 怒りを感じた時にとりがちな行動"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2025,
+        "month": 12,
+        "exam_period": "2025-12",
+        "question_id": "n1-2025-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            32
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

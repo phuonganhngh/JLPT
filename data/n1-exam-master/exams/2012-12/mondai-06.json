@@ -1,0 +1,290 @@
+{
+  "level": "N1",
+  "year": 2012,
+  "month": 12,
+  "exam_period": "2012-12",
+  "section": "文法",
+  "type": "文の文法2",
+  "mondai": 6,
+  "instructions": "問題６ 次の文の      ★   に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "3. N1 12-2012.pdf",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  "printed_mondai": 6,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2012-12-q36",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 36,
+      "printed_question_number": 37,
+      "question_text": "勉強に専念するためにアルバイトをすぐにでも                            ★            困っている。",
+      "options": [
+        {
+          "id": "1",
+          "text": "やめられず"
+        },
+        {
+          "id": "2",
+          "text": "スタッフ不足から"
+        },
+        {
+          "id": "3",
+          "text": "やめるに"
+        },
+        {
+          "id": "4",
+          "text": "やめたいが"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "printed_numbering_reviewed",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "3. N1 12-2012.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2012-12-q37",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 37,
+      "printed_question_number": 37,
+      "question_text": "昨日、息子が近所の公園で捕まえてきた昆虫を見て驚いた。\n\n     虫について                    ★           あんな虫は見たことがなかった。",
+      "options": [
+        {
+          "id": "1",
+          "text": "だったら"
+        },
+        {
+          "id": "2",
+          "text": "知っているつもりの"
+        },
+        {
+          "id": "3",
+          "text": "人よりも詳しく"
+        },
+        {
+          "id": "4",
+          "text": "私でも"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q38",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 38,
+      "printed_question_number": 38,
+      "question_text": "将棋は好きなら上達する。将棋が好きだということ                       ★            強くなれるのだ。",
+      "options": [
+        {
+          "id": "1",
+          "text": "すでに才能なのであって"
+        },
+        {
+          "id": "2",
+          "text": "あればこそ"
+        },
+        {
+          "id": "3",
+          "text": "自体が"
+        },
+        {
+          "id": "4",
+          "text": "好きだという気持ちが"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q39",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 39,
+      "printed_question_number": 39,
+      "question_text": "動物園のゴリラが、私のことをずっと見ていた。私を仲間                             ★             だろうか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "と"
+        },
+        {
+          "id": "2",
+          "text": "だ"
+        },
+        {
+          "id": "3",
+          "text": "でも"
+        },
+        {
+          "id": "4",
+          "text": "思っていたの"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q40",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 40,
+      "printed_question_number": 40,
+      "question_text": "★          姿勢を持つことが重要である。",
+      "options": [
+        {
+          "id": "1",
+          "text": "これまでの考え方にこたわらず"
+        },
+        {
+          "id": "2",
+          "text": "情報技術や交通手段の発達などで"
+        },
+        {
+          "id": "3",
+          "text": "異なる価値観を理解しょうとする"
+        },
+        {
+          "id": "4",
+          "text": "異文化間の交流が活発化した現代にあっては"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

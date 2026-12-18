@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2023-12",
+  "level": "N1",
+  "year": 2023,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-12-m03-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m03-q1-8-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで男の人が話しています。\n\n男 : レストランではよく BGM がかかっていますよね。BGM は店の雰囲気を演出する\nという役割を果たしてるだけじゃないんです。ある実験では異なるジャンルの BGM が\n流れる部屋で客に様々な料理を食べてもらったところ、スパイスの効いた料理はジャズ\nよりロックの方が辛く感じる。テンポが速い音楽の中で食べると酸味を強く感じるなど、\nBGM によって料理の味の感じ方が変わるという結果が出ました。また、和食の場合、\nジャズを流すとおいしく感じられるという報告もあるそうです。レストランに行った時、\nどんな曲がかかっているのか気にかけてみるのも面白いかもしれませんね。\n\n男の人は何について話していますか。正解:1\n\n1.音楽が味覚に与える影響\n\n2.料理をおいしく感じる音楽の音量\n\n3.どんな料理にも合う音楽\n\n4.レストランで客に好まれる音楽"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m03-q2",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m03-q2-9-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウンサーの女の人と専門家がについて話しています。\n\n女 : 今日は私たちの身近にいる昆虫、アチリについてお話を伺います。\n\n男 : えー、アリの巣の中には大量のアリが住んをでいます。アリというと朝から晩まきでせ\nっせと働く、働きアリをイメージされる方が多いと思いますが、実はアリがみんな働き\n者というわけではないんです。\n\n女 : とおっしゃいますと?\n\n男 : 本来は巣の中で集団で子供を育て、エサを運んだり、敵の侵入に備えたりしている\nんですが、それは多くの働きアリのことで、中には働かずにエサだけ食べているアリも\nいるんです。\n\n女 : はぁ、そんなアリもいるんですか。\n\n男 : ええ、ところがですね、アリの巣から働きアリを除去すると、怠けていたアリが働\nきアリになって働き出すんです。彼らがいるおかげで働いているアリが大量に死ぬよう\nなことが起こっても$、アリの巣の機能が停止せずにいられるんです。\n\n女 : なるほど。\n\n男 :働かないアリがいるのにゃ意味があるんですね。\n\n専門家は何について話していますか。正解:3\n\n1. アリが働かなくなるタイミング\n\n2. 働くアリの割合が増える理由\n\n3. アリが巣の機能を維持する仕組み\n\n4. 働くアリと働かないアリの強さの違い"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m03-q3",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m03-q3-10-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでレポーターが話しています。\n\n男 : 私は今、文房具の展示会会場に来ています。会場の特設コーナーに並んでいる色と\nりどりの紙、触った感じ、ザラっとしていて独特の風合いがあるんです。この紙、原料\nは何だと思いますか?野菜をすり沖してその繊維で作られたものなんです。 野菜は規格\n外などの理由で約 209%が廃棄処分となるそうです。そこで桜市で食品廃棄の削減に取\nり組む NGO と製紙会社、地元の農家さんがこれを何とか使えをないかということてで共同\nで商品化されたそ う です。当初はいろいろとうまくいかないこともあったそうですが、\n試行錯誤を重ね、今回の商品化に至ったということです。\n\nレポーターは何について話していますか。 正解:3\n\n1. 原料によって紙の色が異なる理由              2. 紙をリサイクルする方法\n\n3. 廃棄野菜を利用した紙作り              4. 野菜が規格外となる基準"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m03-q4",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m03-q4-10-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で宇宙科学の専門家が話しています。\n\n現在、気象衛星や通信衛星など、たくさんの人工衛星が地球の周りをまわっていますが\n役目を終えた人工衛星やロケットの機体の一部なども地球の周りをたくさん漂っていま\nす。これらは人工衛星に衝突する事故もゃ起きていて、人類の宇宙での活動に支障をきた\nすことが今後ますます危慣されます。宇宙というと人工衛星やロケットの打ち上げが注\n目されがちですが、地球の周りにあるこれらのものをいかに除去するか、ということもゃ\n近年の課題となっています。\n\n専門家は何について話していますか。正解:4\n\n1. 人工衛星の役割                     2. 宇宙で起きる事故の頻度\n\n3. ロケット開発技術の進歩              4. 宇宙に漂う不要な物体への懸念"
+        }
+      ],
+      "correct_answer": "4",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m03-q5",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 8
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m03-q5-11-script.webp",
+          "alt": "教材原本",
+          "text": "テレビのニュース番組でアナウンサーが話しています。\n\n男 : 過疎化による児童数の減少で 3 年前に閉校した青村の小学校の校舎が先月、和宿泊施設\nとしてよみがえりました。 建物を改修して温泉施設も造り、人気となっています。かつて\nの教室には畳が入れられ、研修や会議に使用できる部屋ゃ備えられています。運営を担う\n村は、「宿泊だけでなく村にある滝や渓谷へハイキングに来た人の休憩場所など、多様な\n目的で利用してほしい、地元住民と外部から訪れた人との交流拠点としての役割も期待し\nている」 と話しています。また、村では都会からの移住者を受け入れる政策も進める予定\nで、この施設の利用を通して移住希望者が増えればと願っているとのことです。\n\nアナウンサーはこの村の何について話していますか。 正解:2\n\n1. 小学校の新しい校舎の建設          2. 廃止された学校の校舎の活用\n\n3. 住民と観光客の交流イベント        4. 移住の希望者が増えた理由"
+        }
+      ],
+      "question_number": 5,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 8
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

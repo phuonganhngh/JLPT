@@ -1,0 +1,961 @@
+{
+  "version": 1,
+  "exam_period": "2016-12",
+  "level": "N1",
+  "year": 2016,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2016-12-m04-q1",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q1-3-script.webp",
+          "alt": "教材原本",
+          "text": "経理部の森田さんって、 仕事の憎5天学院に行ってるんですって。\n2. へえ、両立してるなんてすごいね。"
+        }
+      ],
+      "question_number": 1,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q2",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "リーさん、 リーさんのレポート、 結論のとこ、もっとすっきりできないものかな?\n3. もう一度見直して、修正します。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 2,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q3",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "新人の伊藤君が、クレーム処理一人でやったって、 頼もしいね。\n2. 新人といってもしっかりしてますよ。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 3,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q4",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "ねえ、 結婚式を間近に控えた今の心境はどう?\n3. SSTCOMELTETE"
+        }
+      ],
+      "question_number": 4,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q5",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "山本くん、 プレゼン聞いたよ。 やるじゃない?\n1. 褒められると、てれるなあ。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q6",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q6-3-script.webp",
+          "alt": "教材原本",
+          "text": "初めての会識の司会じやあるまいし、 そんなにかたくならなくても。\n3. 何回やってもなれないんだよ。"
+        }
+      ],
+      "question_number": 6,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q7",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q7-3-script.webp",
+          "alt": "教材原本",
+          "text": "第一ビルの工事の見積書、作成して、 前例を踏まえてね。\n3. はい、前のを参考にします。"
+        }
+      ],
+      "question_number": 7,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q8",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q8-3-script.webp",
+          "alt": "教材原本",
+          "text": "COR, 初めてサーフィンやったんだけど、もうやるもんかって思ったよ。\n2. 一回で懲りちゃった?"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 8,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q9",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q9-3-script.webp",
+          "alt": "教材原本",
+          "text": "ねえ、さっき会議で僕が言ったこと、気に障ったんじゃない?\n1. えっ、別にそんなことないよ。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 9,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q10",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q10-4-script.webp",
+          "alt": "教材原本",
+          "text": "武田くん、頼んだ書類の整理、そっちのけで、 何やってるの ?\n2. あっ、すみません、すぐやります。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 10,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q11",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q11-4-script.webp",
+          "alt": "教材原本",
+          "text": "りんさん、プロジェクトがうまく行った暁には昇進だよ。\n3. 必ず成功させて見せます。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 11,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q12",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "12",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q12-4-script.webp",
+          "alt": "教材原本",
+          "text": "この雨じゃ、イベントに来てくれる方も少ないと思いきや、 完全に読みが外れましたね。\n1. うれしい誤算でしたね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 12,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q12",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "12",
+        "question_number": 12,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q13",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "13",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q13-4-script.webp",
+          "alt": "教材原本",
+          "text": "新年会、 サッカー部の山田さん来なかったら、 盛り上がらなかっただろうね。\n2. 山田さんが来ててくれてよかったよね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 13,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q13",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "13",
+        "question_number": 13,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2016-12-m04-q14",
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "14",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2016-12-m04-q14-4-script.webp",
+          "alt": "教材原本",
+          "text": "昨日、八歳の孫とアニメ見たんだけど、大人の鑑賞にも十分堪えるもんでしたよ。\n3. アニメはもはや子供のものとは言えないらしいですよ。"
+        }
+      ],
+      "question_number": 14,
+      "correct_answer": "3",
+      "answer_key": {
+        "level": "N1",
+        "year": 2016,
+        "month": 12,
+        "exam_period": "2016-12",
+        "question_id": "n1-2016-12-m04-q14",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "14",
+        "question_number": 14,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            15
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom05_T7-2016_T12-2016_T7-2017.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

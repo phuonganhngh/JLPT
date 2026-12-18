@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "exam_period": "2024-07",
+  "level": "N1",
+  "year": 2024,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2024-07-m03-q1",
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-07-m03-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオでアナウソンサーが話しています。\n\n女 : 大学生の学生寮に注目が再び集まっています。40 年前は学生寮に入る人が大半でしたが\nだんだんとルールが厳しく、息苦しいという理由で避けられ、一人暮らしのアパートの人\n気が高まりました。しかし、最近の察は楽器練習用の部屋など共用施設を充実させたりと\n打力的になっています。寮に入りたいという人が定員を超え、抽選までしている寮もあり\nます。また、食事付き、職員が常駐の寮もあり、初めて一人暮らしをする学生にとっては\nいつも頼れる大人がいるという安全面の利点、食事の提供があることも安心感に緊がって\nいるようです。\n\nアナウンサーは主に何について話していますか。\n\n1 学生寮のルールの変化                     2 学生察の人気が復活した理由\n\n3 一人暮らしの学生が心配していること 4 一人暮らしの学生に人気がある食事"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 7,
+        "exam_period": "2024-07",
+        "question_id": "n1-2024-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            29
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-07-m03-q2",
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-07-m03-q2-2-script.webp",
+          "alt": "教材原本",
+          "text": "ビジネスセミナーで社長が話しています。\n\n女 : えー、私は種を時くという言葉が好きです。「大きな花を咲かせたいと思うならまず、種\nを時くことだ。そして芽が出るまで待つことも楽しめ」と会社経営をしていた亡き父が教\nえてくれました。普段は無口でほとんど話さない人だったんですが、私が最初の事業でつ\nまずいた時、そう声をかけてくれました。 私は学生時代からいくつもの事業を手掛けてい\nますが、リスクもありますし、うまくいかないこともあります。そんな時、いつも父の言\n葉に励まされてきました。これからも新たな土地を耕し、種を時き続けていこうと思って\nいます。\n\n社長は何について話していますか。\n\n1 自分にとっての心の支え          2 父から引き継いだ事業\n3 起業する時のリスク               4 会社を始めたきっかけ"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 7,
+        "exam_period": "2024-07",
+        "question_id": "n1-2024-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            29
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-07-m03-q3",
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-07-m03-q3-2-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオでカーテンのメーカーの人が話しています。\n\n女 : 日光が部屋を入るのを遮ったり、外から見えないようにするためにカーテンは欠かせませ\nんよね。日本では古くから安く手軽に手に入れられる木や紙で作ったふすまや障子をカー\nテンのように用いてきました。カーテンが日本で広く使われるようになったのは、西洋的\nなライフスタイルが始まった昭和 30 年代以降です。時の日本は急激な経済成長に伴っ\nて、団地やアパートなどが次々と建てられるようになり、洋風にデザインされた住まいが\n一気に増えたからです。それ以降、カーテンは私たちの生活に浸透しました。\n\nカーテンのメーカーの人は何について話していますか。\n\n1 カーテンの素材の発展                     2 日本ちらしいカーテンのデザイン\n\n3 カーテンの値段の変化                           4 日本におけるカーテンの普及"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 7,
+        "exam_period": "2024-07",
+        "question_id": "n1-2024-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            29
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-07-m03-q4",
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-07-m03-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで男の人が話しています。\n\n女 : 私にとって桜町は第二の故郷です。私の小説の舞台としてこの町の商店街やお寺、坂道を\nしばしば登場させていますが、実は私がここで過ごしたのは学生時代の4年にすぎま\nせん。 親元を離れて暮らした 4 年間は実に渡く、青春そのものでした。思い出深い場所が\n数えきれほどあります。10 代、20 代を主人公に物語を書く時、その背景には自然とこの\n町が存在しているんです。\n\n作家は何について話していますか。\n\n1 自分にとって特別な町                  2 学生時代の経験\n\n3 自分が生まれた故郷                   4 桜町の美しさ"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 7,
+        "exam_period": "2024-07",
+        "question_id": "n1-2024-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            29
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2024-07-m03-q5",
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2024-07-m03-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "科学館で恐竜の研究者が話しています。\n\n女 : 10 年前、みどり市で恐竜の化石が発見されましたが、「この恐竜が何を食べていたのか」と\nいうことはこれまでわかっていませんでした。 仮に植物を食べる植物食だとして、どうい\nう植物を食べていたのか、私たち研究グループはこの恐竜の歯の化石の表面の微かな凹凸\nを最新の技術で分析しました。そして、腫虫類の歯と上比べたのです。例えば、春虫類の動\n物に虫、植物などを食べさせた時、歯に付く細かい傷は食べたものによって異なります。\nその違いを分析し、この恐竜の歯の化石の表面に当てはめて考えることで、恐竜がどうい\nったものを食べていたのかを具体的に推測できるようになったのです。\n\n研究者はこの恐竜の何について話していますか。\n\n1 食べ物の食べ方                2 食事をしていた場所の特徴\n\n3 生きていた時代の環境            4 食べていたものの調査方法"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2024,
+        "month": 7,
+        "exam_period": "2024-07",
+        "question_id": "n1-2024-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            29
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom10_T7-2024_T12-2024_T7-2025_T12-2025.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,418 @@
+{
+  "version": 1,
+  "exam_period": "2011-12",
+  "level": "N1",
+  "year": 2011,
+  "month": 12,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2011-12-m05-q1",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q1-2-guide.webp",
+          "alt": "教材原本"
+        },
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q1-3-continued.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q1-1-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m05-q2",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 3
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q2-3-guide.webp",
+          "alt": "教材原本"
+        },
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q2-4-continued.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q2-1-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m05-q2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 3
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m05-q3-1",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "3.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "2. N1 12-2011.pdf",
+          "page": 35
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2011-12-m05-g3",
+      "correct_answer": "3",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q3-1-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m05-q3-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.1",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "2. N1 12-2011.pdf",
+            "page": 35
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m05-q3-2",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 5,
+      "question_label": "3.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "2. N1 12-2011.pdf",
+          "page": 35
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2011-12-m05-g3",
+      "correct_answer": "2",
+      "question_number": 4,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-q3-2-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m05-q3-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.2",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "2. N1 12-2011.pdf",
+            "page": 35
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2011-12-m05-g3",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 5
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-g3-4-guide.webp",
+          "alt": "教材原本"
+        },
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m05-g3-5-continued.webp",
+          "alt": "教材原本"
+        }
+      ]
+    }
+  ]
+}

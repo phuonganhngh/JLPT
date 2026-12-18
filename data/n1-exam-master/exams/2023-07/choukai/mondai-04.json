@@ -1,0 +1,751 @@
+{
+  "version": 1,
+  "exam_period": "2023-07",
+  "level": "N1",
+  "year": 2023,
+  "month": 7,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-07-m04-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q1-3-script.webp",
+          "alt": "教材原本",
+          "text": "あの一山田さん、来週の花見行くにせよ行かかいにせよ連絡してくださいね。\n2 決まったらお知らせしますね。"
+        }
+      ],
+      "question_number": 1,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q2",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q2-3-script.webp",
+          "alt": "教材原本",
+          "text": "ホクメイ君、料理の腕が上がったんじゃない?\n1 分かる? 自分でもそう思う。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q3",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "佐藤さん、新商品のポスター案見たんですが、 うちの会社のイメージにそぐわないんじゃないでしょうか ?\n2 どのあたりを直せばいいでしょうか?"
+        }
+      ],
+      "question_number": 3,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q4",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q4-3-script.webp",
+          "alt": "教材原本",
+          "text": "ASA, 青山さんが作ったサークルのチラシ、 イラストが趣味ってだけあるよね。\n3 うん、さすがだね!"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q5",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q5-3-script.webp",
+          "alt": "教材原本",
+          "text": "ジョジョさん、来週の出張、 私の代理で行ってもらうわけにいかないかな ?\n3 来週ですね。可能です。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q6",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q6-3-script.webp",
+          "alt": "教材原本",
+          "text": "ここの料理は本当に美味しいね。 どれも本田シェフならではのアイデアがつまってるよね。\n1 本田シェフじゃなきゃ、思いつかないね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q7",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q7-3-script.webp",
+          "alt": "教材原本",
+          "text": "昨日の天気予報で大雪って言ってくれていたなら今日のイベット中止したんだけど。\n1 ここまで降るって言ってませんでしたよね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 7,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q8",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q8-3-script.webp",
+          "alt": "教材原本",
+          "text": "北混大学との共同研究の話、進展がないようだね。\n3 全く意見が合わなくて。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 8,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q9",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q9-3-script.webp",
+          "alt": "教材原本",
+          "text": "部長が OK を出さない限り海外での商品販売は許可されないんだって。\n2 部長次第だってこと?"
+        }
+      ],
+      "question_number": 9,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q10",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q10-3-script.webp",
+          "alt": "教材原本",
+          "text": "村田さん、手袋せずに作業するなんて危険極まりないよ。\n2 すぐにします。不注意でした。"
+        }
+      ],
+      "question_number": 10,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-07-m04-q11",
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-07-m04-q11-4-script.webp",
+          "alt": "教材原本",
+          "text": "展示会で製品が並ぶとわが社のバイクが他社のバイクより劣っているのは否めないね。\n1 品質の差が表れてしまいましたね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 11,
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 7,
+        "exam_period": "2023-07",
+        "question_id": "n1-2023-07-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            27
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,263 @@
+{
+  "result": "passed_structural_validation",
+  "exam_count": 32,
+  "question_count": 3303,
+  "questions_by_section": {
+    "文字・語彙": 800,
+    "文法": 628,
+    "読解": 774,
+    "聴解": 1101
+  },
+  "question_statuses": {
+    "text_extracted": 2193,
+    "reference_only": 1100,
+    "verified_source": 4,
+    "printed_numbering_reviewed": 5,
+    "source_conflict_reviewed": 1
+  },
+  "passages_by_type": {
+    "文法": 32,
+    "短文": 128,
+    "中文": 104,
+    "長文": 32,
+    "統合理解": 32,
+    "主張理解": 32,
+    "情報検索": 32
+  },
+  "image_count": 758,
+  "source_answer_pdf": {
+    "filename": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+    "sha256": "a8ff2def2e9cf314b7196dad763923fd099f99354ad0867ab9ba6634c3700845"
+  },
+  "issue_counts": {
+    "duplicate_printed_question_number": 3,
+    "duplicate_printed_option_label": 2,
+    "choukai_answer_disagreement_or_mapping": 1
+  },
+  "issues": [
+    {
+      "question_id": "n1-2010-12-q36",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "1. N1 12-2010.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2012-12-q36",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "3. N1 12-2012.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2013-07-q59",
+      "issues": [
+        "duplicate_printed_option_label"
+      ],
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "4. N1 7-2013.pdf",
+            "pages": [
+              13
+            ]
+          }
+        ],
+        "printed_option_sequence": [
+          "1",
+          "2",
+          "3",
+          "3"
+        ],
+        "normalized_position": 4
+      }
+    },
+    {
+      "question_id": "n1-2014-07-q36",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "5. N1 7-2014.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2014-07-m05-q3-1",
+      "issues": [
+        "choukai_answer_disagreement_or_mapping"
+      ],
+      "source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          10
+        ]
+      },
+      "source_review": {
+        "outcome": "source_conflict_reviewed",
+        "answer_key_value": "3",
+        "reviewed_correct_answer": "4",
+        "evidence": [
+          {
+            "pdf": "5. N1 7-2014(script).pdf",
+            "pages": [
+              15,
+              16
+            ]
+          },
+          {
+            "pdf": "5. N1 7-2014.pdf",
+            "pages": [
+              24
+            ]
+          },
+          {
+            "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+            "pages": [
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "n1-2022-07-q37",
+      "issues": [
+        "duplicate_printed_option_label"
+      ],
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "13. N1 7- 2022.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_option_sequence": [
+          "1",
+          "2",
+          "3",
+          "3"
+        ],
+        "normalized_position": 4
+      }
+    }
+  ],
+  "pilot": {
+    "period": "2026-07",
+    "type": "短文",
+    "question_ids": [
+      "n1-2026-07-q45",
+      "n1-2026-07-q46",
+      "n1-2026-07-q47",
+      "n1-2026-07-q48"
+    ]
+  },
+  "source_document_notes": [
+    {
+      "period": "2026-07",
+      "type": "短文",
+      "pdf_page": 11,
+      "note": "The instruction says (1)–(5). Booklet pages 11–14 and the separate answer table list four short passages and questions 45–48; page 15 starts 問題9."
+    },
+    {
+      "period": "2024-07",
+      "type": "情報検索",
+      "pdf_page": 31,
+      "note": "The booklet prints 問題14. The answer table classifies those two questions under 問題13."
+    },
+    {
+      "period": "2014-07",
+      "question_id": "n1-2014-07-m05-q3-1",
+      "note": "The consolidated key lists 3. The session script marks 4 and the booklet identifies option 4 as course 4. The raw key is retained; the reviewed grading value is in source_review.reviewed_correct_answer."
+    }
+  ],
+  "exception_review": {
+    "reviewed": 6,
+    "unreviewed": 0
+  },
+  "git_delivery": {
+    "choukai_questions_included": 1101,
+    "original_pdfs_included": 0,
+    "priority_exams": 11,
+    "priority_reading_questions": 250
+  }
+}

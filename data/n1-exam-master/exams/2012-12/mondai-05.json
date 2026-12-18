@@ -1,0 +1,523 @@
+{
+  "level": "N1",
+  "year": 2012,
+  "month": 12,
+  "exam_period": "2012-12",
+  "section": "文法",
+  "type": "文の文法1",
+  "mondai": 5,
+  "instructions": "問題５ 次の文の（      ）に入れるのに最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "3. N1 12-2012.pdf",
+    "pages": [
+      4,
+      5
+    ]
+  },
+  "printed_mondai": 5,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2012-12-q26",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 26,
+      "printed_question_number": 26,
+      "question_text": "A 国では、急激な経済成長（       ）、エネルギー消費量がこの 10 年で約 3 倍に増加している。",
+      "options": [
+        {
+          "id": "1",
+          "text": "に沿って"
+        },
+        {
+          "id": "2",
+          "text": "に基づき"
+        },
+        {
+          "id": "3",
+          "text": "にともない"
+        },
+        {
+          "id": "4",
+          "text": "にこたえて"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q27",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 27,
+      "printed_question_number": 27,
+      "question_text": "（電話で）\n      A 「ご注文の品をお届けに（          ）たいのですが、明日のご都合はいかがでしょうか。」\n      B 「そうですね。3 時以降なら家にいます。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "上がり"
+        },
+        {
+          "id": "2",
+          "text": "差しあげ"
+        },
+        {
+          "id": "3",
+          "text": "願い"
+        },
+        {
+          "id": "4",
+          "text": "見え"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q28",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 28,
+      "printed_question_number": 28,
+      "question_text": "「なるほど。それでけんかになったのか。もちろん悪いのは冗談を言った彼だけど、それくらいの\n      ことで怒った君（     ）君だよ。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "も"
+        },
+        {
+          "id": "2",
+          "text": "で"
+        },
+        {
+          "id": "3",
+          "text": "でも"
+        },
+        {
+          "id": "4",
+          "text": "まで"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q29",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 29,
+      "printed_question_number": 29,
+      "question_text": "デートの約束がある日は、急いで（          ）業務をこなしていても、なぜか急な会議が入ったりし\n      て、結局残業で遅れてしまう。",
+      "options": [
+        {
+          "id": "1",
+          "text": "帰るべし"
+        },
+        {
+          "id": "2",
+          "text": "帰るべき"
+        },
+        {
+          "id": "3",
+          "text": "帰るべく"
+        },
+        {
+          "id": "4",
+          "text": "帰るべからず"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q30",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 30,
+      "printed_question_number": 30,
+      "question_text": "彼は自転車がよほど好きらしい。（          ）、毎日楽しそうに自転車で通勤してくる。",
+      "options": [
+        {
+          "id": "1",
+          "text": "雨とも雪とも"
+        },
+        {
+          "id": "2",
+          "text": "雨てもなく雪でもなく"
+        },
+        {
+          "id": "3",
+          "text": "雨というか雪というか"
+        },
+        {
+          "id": "4",
+          "text": "雨だろうと雪だろうと"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q31",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 31,
+      "printed_question_number": 31,
+      "question_text": "親が子供を注意するのは、子供のため（          ）のことなのだが、その気持ちはなかなか\n      伝わらない。",
+      "options": [
+        {
+          "id": "1",
+          "text": "に思って"
+        },
+        {
+          "id": "2",
+          "text": "を思って"
+        },
+        {
+          "id": "3",
+          "text": "に思っても"
+        },
+        {
+          "id": "4",
+          "text": "を思っても"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q32",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 32,
+      "printed_question_number": 32,
+      "question_text": "彼の政治家としての能力は（        ）、首相になるにはまだ早い。",
+      "options": [
+        {
+          "id": "1",
+          "text": "疑いようがないものを"
+        },
+        {
+          "id": "2",
+          "text": "疑いようがないものの"
+        },
+        {
+          "id": "3",
+          "text": "疑わないことはないものを"
+        },
+        {
+          "id": "4",
+          "text": "疑わないことはないものの"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q33",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 33,
+      "printed_question_number": 33,
+      "question_text": "(会議で)\n      部長「この方針について意見のある人はいますか。あ、田村さん、どうぞ。」\n      田村「はい。そのような対応は確かに必要だとは思います。しかし、私たち営業の立場（                          ）、\n      現在の状況でそこまでやるのは厳しいです。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "に言わせていれば"
+        },
+        {
+          "id": "2",
+          "text": "から言わせてやれば"
+        },
+        {
+          "id": "3",
+          "text": "に言わせてあげれば"
+        },
+        {
+          "id": "4",
+          "text": "から言わせてもらえば"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q34",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 34,
+      "printed_question_number": 34,
+      "question_text": "（携帯電話で）\n      夏子「もしもし、友子？ごめん、電車が遅れてて。」\n      友子「え、そうなの？映画、7 時からだけど。」\n      夏子「うん。（     ）、また連絡するね。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "間に合いそうになかったら"
+        },
+        {
+          "id": "2",
+          "text": "間に合いそうになかったから"
+        },
+        {
+          "id": "3",
+          "text": "間に合っていなかったのだから"
+        },
+        {
+          "id": "4",
+          "text": "間に合っていなかったのだったら"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p004.webp",
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2012-12-q35",
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "section": "文法",
+      "type": "文の文法1",
+      "mondai": 5,
+      "question_number": 35,
+      "printed_question_number": 35,
+      "question_text": "A「西川先生のデザインは、どういうところが魅力ですか。」\n      B 「そうですね。私にとって先生のデザインは、見ているだけでほっとする（                       ）、そんな温かい\n      雰囲気があって、好きなんです。」",
+      "options": [
+        {
+          "id": "1",
+          "text": "というでしょうから"
+        },
+        {
+          "id": "2",
+          "text": "といいませんか"
+        },
+        {
+          "id": "3",
+          "text": "というでしょうが"
+        },
+        {
+          "id": "4",
+          "text": "といいましょうか"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2012-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          7
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

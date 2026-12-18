@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "exam_period": "2020-12",
+  "level": "N1",
+  "year": 2020,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2020-12-m03-q1",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 11
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q1-11-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで男のアナウンサーと教育評論家が話しています。\n\n男 : 本日は教育評論家の河村さんにお話を伺います。 河村さん先日、大学生の生活時間調査の\n箱森が発家されましたね。\n\n女 : えぇ。調査結果の中で電子書籍を含む読書時間が 1 日に 全くないと答えた大学生が5割に\n上ったという報告がありましたね。 読書離れが加速していると言えます。\n\n男 : そうですか。\n\n女 : 読革はしたいが時間がないと答えた学生が多かったようですね。 最近の学生はサークルやア\nルバイトで人忙しくなっているようです。 生洛費や交際費がかさむと言うことでアルバイトの\nHie AML CORT,\n\n男 se sy av oie W# Ucosocl 23m,\n\n女 : そのような意見もよく聞かれますね。まぁ、今回の調査からは明稚な関係は見られませんで\nしたが。\n\n男: そうですか。\n\n女 : 本が売れなくなり、骸央業具も普纏しているようです。思倒力を針えるためにも学生のう\nちに白学苦や長編の支学作品など読んで欲しいですけどね。\n\n教育評論家は何について話していますか。\n\n1. 大学生の経済的状況\n\n2. KOM TNR ORR\n\n3. 大学生の読書の目的\n\n4. EAE AOI"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 11
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m03-q2",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 12
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q2-12-script.webp",
+          "alt": "教材原本",
+          "text": "会社で男の人と女の人が話しています。\n\n男 : うちの部暫、毎月全体会議があるんだけど、 毎回長くてまいっちゃうよ。\n\n女 : そっか。 仕切る人の手際の問題?\n\n男 : んー、それは.…。 要領よく進めるために壮奨メンバーの人たちが前もって打ち合わせをし\nてるんだ。だから手際は悪くないんだけど、会議になると結局議論が紛 紀しちゃうん\nだ。\n\n女 : そうなんだ。意見がいろいろ出て、まとまらないってこと?\n\n男 : んー、って言うより、典議を唱える人たちがただ反訟するばっかりで、じゃ実際にどうした\nらいいかって言うとこまで言わないから話が集 約されていかない感じかな。\n\n女 : なるほどね。それだとなかなか結論が出ないかもね\n\n男 : そうなんだよ。 正論を言いたいだけの人もいて、緒 局 収 捨がつかなくなるんだよね。\n\n女 : そうなんだ。\n\n男の人は何について話していますか。\n\n1. 自分の部帳の会議の問題点\n\n2. 理想的な会議の進め方\n\n3. 会議の前の打ち合わせの必要性\n\n4. 会議における自分の役割"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 12
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m03-q3",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q3-13-script.webp",
+          "alt": "教材原本",
+          "text": "ラジオで作詞家が話しています。\n\n男 : 皆さんはせっかく沼かんだアイデアを忘れてしまって悔しい思いをした事はありませんか。\n僕なんかしょっちゅうなんですが、でも最近、それを起服しつつあるんです。僕は作調する\n時、目意の申でふと言葉が出てくるタイプなんですが、そういう障間を淡さないようにす\nるためにいつも小さいノートを持ち歩くようにしたんですよ。その時の思いつきが後々役立\nつかもしれませんからね。最初は作詞のためのノートだったんですけど、最近はそれだけじ\nゃなくて、やってみたいこととか今月の目標とか思いついたことを何でも書き留めておく\nノートとして使っています。皆さんも LEBEL (EEO.\n\n作請家が伝えたいことは何ですか。\n\n1. 忘れ物をなくす方潜\n\n2. 作詞をする方法\n\n3. アイディアを思いつく方法\n\n4. アイディアを忘れない方法"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m03-q4",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 13
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q4-13-script.webp",
+          "alt": "教材原本",
+          "text": "和食のセミナーで食品会社の社員が話しています。\n\n女 : 味貴は味暗汁をはじめ、和食に欠かせない調味 料ですね。味噌には大豆味噌、米味哨、\n秦際といくつか種類がありますが、どの味噌も味噌汁などに使う場合は加鍵しすぎないよ\nうにすると香り良く作れます。 味噌は発栗食品ですが、発本の過程で 生 じる稚りの成分は\nHs oc ecRIMEL, enasbhicik< coc ELT ONS ACH. iit S\n沸騰させてしまうとその成分が飛んでしまい、おいしさを感じさせなくなってしまいます。\n\n社員は何について話していますか。\n\n1. 和食における味噌汁の役割\n\n2. 味哨の種類による香りの違い\n\n3. 味噌の発行のさせ方\n\n4. 味噌の香りの成分の特性"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 13
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m03-q5",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q5-14-script.webp",
+          "alt": "教材原本",
+          "text": "テレビである病院の院長が話しています。\n\n男: うちの病院は廊下や病室に約 300 点の絵画を飾っています。 昨年購入しましたが、賀用\nもかかりましたので計画の彼階では内部関係者から絵より医療機器を購入すべきと言う意\n見もありました。ただ今年行ったアンケートでは、便者や家族の癒しになっているなど表定\n的な肥記が大半でした。職 員にも心のゆとりが生まれています。さらに最近では近くの\n美術大学と巡携したプロジェクトも始めています。例えば職員参加して待合室の窓ガラス\nを装飾したり、量者さん向けのアート教室や作品の屋賢会を開催したりしています。\n\n院長は何について話していますか。\n\n1. 病院で芸術に触れる機会を作る 試 み\n\n2. 病院の経営を改善する方策\n\n3. 医療設備を充実させる必要作\n\n4. 著術を利用した病気の治導記法"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2020-12-m03-q6",
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 14
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2020-12-m03-q6-14-script.webp",
+          "alt": "教材原本",
+          "text": "大学の考古学の授業で先生が話しています。\n\n女 : 皆さんは半中発掘の現場を見たことがありますか。 発掘は地道な作業の繰り退しですが、\n全旨の大発多ふぁあった時にはニュースでも大きく取り上げられます。 店い書物の記述があ\nっても実生したかどうかその真理が 定 かではないものがたくさんあります。しかし土の中\nに埋もれていた由跡が新たに発掘されることで、ある館が証明されたり、導に否定され\nたりします。歴史が書き換えられると言ってもいいでしょう。例えば、私が小学校の時に\n替った時代区分と最新の時代区分とは異なっているものもあるんですよ。 hare BOR\nDoli» HO のことがわかるなんて面白いと思いませんか。\n\n先生は何について話していますか。\n\n1. ia KO HEH ROBE\n\n2. 苦い書物の保存技術の進歩\n\n3. URED ILO HEHE\n\n4. 遺跡の発掘の意義"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2020,
+        "month": 12,
+        "exam_period": "2020-12",
+        "question_id": "n1-2020-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            22
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 10
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 14
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,300 @@
+{
+  "level": "N1",
+  "year": 2010,
+  "month": 7,
+  "exam_period": "2010-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7 次の文章を読んで、文章全体の内容を考えて、「41」から「５」の中に入る最も よいものを、１・\n      ２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "1. N1 7-2010.pdf",
+    "pages": [
+      6,
+      7
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2010-07-s07-p01",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "父が父でなくなっている。家族を統合し、理念を掲げ、文化を伝え、社会のルールを教え\nるという父の役割が消えかけている。41 、家族はバラバラになって、善悪の感覚のない人\n間が成長し、全体的視点のない人間や無気力な人間が増えている。\n 父としての役割は立派な父でないと果たすことができない。立派でない父が家族を統合し\nようとし、理念を掲げても、家族から無視されるだけである。立派な父が必要とされている\nのに、その立派な父が育ちにくいのが現代社会である。そもそも「立派」 などというものが\n流行らない世の中なのだ。全体の将来を考えてリーダーシップをとり、取りまとめ、ルール\nを教えるという「立派な」人格は、尊敬の対象にはなりにくい。あまり立派でない、むしろ\nだらしのないくらいの父親のほうが        42 。\n 父でなくなった父の典型が「友たちのような父親」である。彼らは上下の関係を意識的に\n捨ててしまった。価値観を押しつけることは絶対にしない。何をするのも自由放任である。\nしかし 43 は「自由な意志」を持つようにはなるが、「よい意志」を持つようにはならない。\n 「友だちのような父親」はじつは        44   。父とは子どもに文化を伝える者である。伝える\nとはある意味では価値観を押しつけることである。上下の関係があり、権威を持っていて初\nめてそれができる。しかし      45 の関係では、文化を伝えることも、生活規則、社会規範を\n教えることもできない。「もの分かりのいい父親」は父の役割を果たすことのできなくなった\n父と言うべきである。",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "question_ids": [
+        "n1-2010-07-q41",
+        "n1-2010-07-q42",
+        "n1-2010-07-q43",
+        "n1-2010-07-q44",
+        "n1-2010-07-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2010-07-q41",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "ところで"
+        },
+        {
+          "id": "2",
+          "text": "とはいえ"
+        },
+        {
+          "id": "3",
+          "text": "その結果"
+        },
+        {
+          "id": "4",
+          "text": "それでも"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2010-07-s07-p01",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          2
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-07-q42",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "親しまれることになる"
+        },
+        {
+          "id": "2",
+          "text": "親しみやすくさえあった"
+        },
+        {
+          "id": "3",
+          "text": "親しくなるだけのことだ"
+        },
+        {
+          "id": "4",
+          "text": "親しめるのではなかったか"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2010-07-s07-p01",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          2
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-07-q43",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "子どもの父"
+        },
+        {
+          "id": "2",
+          "text": "父の子ども"
+        },
+        {
+          "id": "3",
+          "text": "このような子どもの父親"
+        },
+        {
+          "id": "4",
+          "text": "そういう父親の子ども"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2010-07-s07-p01",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          2
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-07-q44",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "父である"
+        },
+        {
+          "id": "2",
+          "text": "父ではない"
+        },
+        {
+          "id": "3",
+          "text": "父だったのだ"
+        },
+        {
+          "id": "4",
+          "text": "父ではないのか"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2010-07-s07-p01",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          2
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-07-q45",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "対等"
+        },
+        {
+          "id": "2",
+          "text": "上下"
+        },
+        {
+          "id": "3",
+          "text": "他人"
+        },
+        {
+          "id": "4",
+          "text": "家族"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2010-07-s07-p01",
+      "source": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2010-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          2
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

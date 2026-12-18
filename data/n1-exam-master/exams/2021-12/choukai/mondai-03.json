@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2021-12",
+  "level": "N1",
+  "year": 2021,
+  "month": 12,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2021-12-m03-q1",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q1-6-script.webp",
+          "alt": "教材原本",
+          "text": "大学院の授業で先生が話しています。\n\n男 : 今、宇宙で科学の実験をする技術者を募集しています。採用されたら、宇筆に滞邊し、\n実験なとを担当する予定です。応募書は大学院を 修 了 していて、訓練に必要な科学知識\nと技術力があり、他のメンバーとのコミュニケーション能力が高く、チームと して仕事\nを行うために、協 調 性と適応性が必要とのことです。\n\n先生は何について話しましたか。\n\n1 実験の内容について              2 訓練の内容について\n\n3 宇宙に滞在する期間について        4 応募者に求められる能力について"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-12-m03-q2",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q2-7-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウソサーが話しています。\n\n女 : 山川市は、近年、チレビアニメの畠台となったことで、県外から訪れる人が増えています。\n観光窒の数はこの一年で 5 倍にもなりました。 地域に大きな経済効果をもたらしましたが、\n一方で、 週末は観光客で市内の路線バスは満員となり、道路も渋滞という状況が長く\n続いています。また、 中には、アニメのモデルとなった美しい川を HAT, TREO\n場所で泳ぐ、 河原で花火やバー ベキューをしてゴミを片付けずに帰るといった人がいます。\nこのような状況に対し、市民から普情 の声が寄せられ、市としても、 頭を抱えていると\nいうことです。\n\nアナウンサーは何について話していますか。\n\n1 観光客の増加で生じた問題             2 失光客を呼び込むための試み\n3 観光客と市民の交流                   4 観光客から寄せられた苦情"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-12-m03-q3",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q3-7-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で建築家が話しています。\n\n男 : 昔は、個人の家にも親成や地域の集まりを行えるような広い部屋がよくありました。 Lil\nを入っ てすぐの場所に、客 を敵す部屋があることも一般約でした。その後生活様式や\n社会の変化に伴っ て、新築の際に、そのような部尾を設けることはかなり少なくなりま\nした。最近は、同じ家に住む 家族の 絆 を大切にしたいと考える人が大きくなり、 部屋と\n部屋の仕切りがない間取りにすることが 増えています。お互いの時間を尊重しつつも、\n家族の気配を感じながら、過ごせるような住宅が多くなっています。\n\n建築家は何について話していますか。\n\n1 地域による住宅の違い                           2 客を迎える部屋の造り\n\n3 人々が家で過ごす時間の増加                     4 家の間取りの変化"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-12-m03-q4",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q4-8-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで男の人が話しています。\n\n男: 害やこんこ、犬は喜 び、歴かけ回る。猫はこたつで志くなる。と歌にも歌われています\nが、犬はどうして雪が降ると、大喜びしてかけ回るんでしょう。実は、犬は蛍だけじゃ\nなくて、家にお 客 さんが来てもはしゃぎますし。 長く雨の日が続いてようやく哨れた日\nにも大はしゃぎします。つ まり、環境が変わった時や、何か新しいできごとが起きた\n時、気分がこうようするのです。 犬は私 たちから見て、ちょっとしたことにもオーバー\nに反応すると言えるでしょう。\n\n男の人は主に何について話しましたか。\n\n1 犬と猫の歌                             2 ROD)\n\n3 犬と人の関係                           4 犬と天気の関係"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-12-m03-q5",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q5-9-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで女のアナウンサーと映画監督が話しています。\n\n女 今回の映画を拝見して感じたことなんですが、映画の中で使われている日常の生活音がとて\nも 印象的でした。\n\n男 : はい、その点は全体を通してこだわったところです。僕もこの映画の主人公のように、18\nの時 に、田舎から東 京に出てきたんですけど。初めて家族から離れて、周りにだれも ME\nり人がいない寂 しさに関われたんです。そんな時、近所の人たちの笑い声や、子どもの遊\nんでる声とかにすごく癒されたんですよ。\n\n女 : 都会で人暮らしをしていると、どうしても撤独になりがちですよね。\n\n男 : そうなんです。そういう時に聞こてくる人の血が通った音っていうのは聞く側を癒してくれ\nる 力があると思うんです。\n\n女 : 一方で現実では隣の家の騒音がトラブルになることもありますよね。\n\n男 : ええ。 自分の気持ちあが落ち込んでる時は、隣 から聞こえてくる皇除機の音とか、いなと\n思うこともあります。だから、意図的にそういうシーンも入れました。\n\n女 : それもまたリアルで生きている人間がうまく表現されているところですね。\n\n男 : そう評価していただいてありがたいです。 生活音なんて勤細なものだけど、それによって、\n人 と人がつながっているんですよね。まあ、この映画を見終わった後、音の移にだれかが\n生きているんだなと、なんとなく感じてもらえたら、それで満足です。\n\n映画監督は何について話していますか。\n\n1 映画の効果音の作り方         2 映画作りでこだわったところ\n\n3 登場人物の人間関係                     4 映画のあらすじ"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2021-12-m03-q6",
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2021-12-m03-q6-10-script.webp",
+          "alt": "教材原本",
+          "text": "会社の会議で社長が社員に話しています。\n\n女 : 今日は全国の支店長の皆さんに集まっていただきました。えー、最近の経済不況の中、我\nが社は安定した売り上げを維持していて、商品開発に力を注いできた成果が出ていると言\nえます。しか しながら、少高齢化が進んでいる現状では、今後、国内市場が縮小する\nことは回避しがたいと考えられます。実際、今年度の売り上げが予想したほどには伸びな\nかったことにその兆しが現れたと 言えます。さらなる成長には市場の開拓が急務であ\nると 考え、 海外展開を行うことにしました。そ のための新しいチーム$発足させます。\nそれについては、この後説明があります。各支店の人員体 制にも関わりますのでよろし\nくお願いします。\n\n社長は何について話していますか。\n\n1 経営が悪化した原因。      2 国内向けの商品の開発\n\n3 今年の売り上げの予想      4 今後の授業展開の方針"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2021,
+        "month": 12,
+        "exam_period": "2021-12",
+        "question_id": "n1-2021-12-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            24
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 6
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom08_T7-2021_T12-2021_T7-2022.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

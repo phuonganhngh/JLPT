@@ -1,0 +1,898 @@
+{
+  "version": 1,
+  "exam_period": "2011-12",
+  "level": "N1",
+  "year": 2011,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2011-12-m04-q1",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "あのう、 恐れ入りますが、こちら人への駐車はご遠慮いただいております。\n2 あっ、気が付かなくて。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 1,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q2",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q2-1-script.webp",
+          "alt": "教材原本",
+          "text": "アルバイトさえなければ、 昨日のコツサート行ったんだけどなあ。\n3 アルバイト、なんとかならなかったの2"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 2,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q3",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q3-1-script.webp",
+          "alt": "教材原本",
+          "text": "この書類、昨日までに前方にお届けするように言ったはずでしょう。\n2 申し訳ありません。至急送ります。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 3,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q4",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q4-1-script.webp",
+          "alt": "教材原本",
+          "text": "もし保険の加入をお考えでしたら、ご自宅に案内を送らせて頂きたいのですが。\n2 いえ、特に関心がありませんので。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 4,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q5",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q5-1-script.webp",
+          "alt": "教材原本",
+          "text": "あ-あ、やってらんないよなあ。 今週でプロジェクト打ち切りだなんて。\n1 後すこしで結果出せたのにね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 5,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q6",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q6-1-script.webp",
+          "alt": "教材原本",
+          "text": "この料理、 二人分にしちゃ物足りないよね。\n1 うん、食べた気がしないね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 6,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q7",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q7-1-script.webp",
+          "alt": "教材原本",
+          "text": "君がしたことは社会人としてあるまじき行為ですよ。\n1 責任を痛感しております。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 7,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q8",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q8-1-script.webp",
+          "alt": "教材原本",
+          "text": "部長にしてみれば、 今月のうちの部の営業成績は今ひとつなのかなあ。\n2 納得してない感じだったね。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 8,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q9",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q9-1-script.webp",
+          "alt": "教材原本",
+          "text": "この分なら、 今日残業しなくて済みそうだね。\n1 思ったよりスムーズに進んだもんね。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 9,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q10",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q10-2-script.webp",
+          "alt": "教材原本",
+          "text": "では、 そろそろ新年会もこの辺でお開きにしましょうか。\n2 そうですね。もう遅いですし。"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 10,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q11",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q11-2-script.webp",
+          "alt": "教材原本",
+          "text": "味もさることながら、 店の雰囲気作りにも気を違いました。\n3 本当に素敵なインテリアですね。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 11,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q12",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "12",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q12-2-script.webp",
+          "alt": "教材原本",
+          "text": "あのう、予算案提出の締切すこし延ばしてもらえないものかと。\n3 この日を過ぎると、難しいものですから。"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 12,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q12",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "12",
+        "question_number": 12,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-12-m04-q13",
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "13",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-12-m04-q13-2-script.webp",
+          "alt": "教材原本",
+          "text": "コーヒー、 どうぞ。 せっがかく来ていただいたのに、 何もなくて。 。\n1 いえいえ、急におじゃましてしまって。"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 13,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 12,
+        "exam_period": "2011-12",
+        "question_id": "n1-2011-12-m04-q13",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "13",
+        "question_number": 13,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            5
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom02_T12-2011_T7-2012_T12-2012.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

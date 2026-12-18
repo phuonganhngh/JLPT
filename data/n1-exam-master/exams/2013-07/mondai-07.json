@@ -1,0 +1,303 @@
+{
+  "level": "N1",
+  "year": 2013,
+  "month": 7,
+  "exam_period": "2013-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7    次の文章を読んで、      4１   から   4５   の中に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "4. N1 7-2013.pdf",
+    "pages": [
+      5,
+      6,
+      7
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2013-07-s07-p01",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "銀杏（注１）が衣を脱ぐ時\n\n            毎年、秋も深まって朝夕の冷え込みが厳しさを増す今時分になると、北の郷里の菩提寺の境内（注\n\n       2）にある銀杏の巨木のことが気にかかる。\n\n            （４１）、その銀杏が老木だから、台風でもきたら大枝が折れやしないかと心配するのではな\n       い。今年落葉はもう終わったかどうか。まだなら、落葉するまでにあと何日ぐらい間があるだろう\n       か。そう思って（４２）。\n\n            その銀杏は大木だから、葉を厚く繁らせていて、秋の黄葉はまことに見事である。それに、落葉\n       の光景も思わず息を呑むほどのものであるらしい。私はまだ見たことがないから、予定が立つよう\n       なら、いちど出かけてみてもいいと思っている。けれども、銀杏としても落葉の予測などつくわけ\n       がないだろう。\n\n            一枚や二枚の落葉なら話は別だが、この銀杏の葉は、短時間で一枚残らず落ちてしまうのだから。\n\n            霜が降りたのではないかと思われるほど冷え込みのきつい、かんと晴れ渡った（４３）。裏山か\n       ら昇る朝日の光芒が、庫裏（注 3）の屋根を乗り越えて境内へ降りてくる。\n\n            まず、銀杏の一番てっぺんに朝日が当たる。（４４）、暖められた葉が一枚、ひらと枝先を離れて、\n       舞い落ちる。それを合図に、陽を浴びた葉が次から次へと落ち始める。ひっきりなしに落ちる。\n\n            銀杏は、しばしさわさわという落葉の音に包まれる。まるで分厚いこがね色の衣を足元へ脱ぎ落\n       とすかのように、銀杏はみるみる裸になっていく。\n\n            銀杏に訊きたい。今年の落葉は（４５）。\n\n       （注1）     銀杏：イチョウ科の落葉高木。中国原産\n\n     （注2）   境内：社寺の境域の内\n     （注3）   庫裏：寺の台所。転じて、住職や家族の居間",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p005.webp",
+        "images/2013-07/p006.webp"
+      ],
+      "question_ids": [
+        "n1-2013-07-q41",
+        "n1-2013-07-q42",
+        "n1-2013-07-q43",
+        "n1-2013-07-q44",
+        "n1-2013-07-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2013-07-q41",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "気にかかるだろうが"
+        },
+        {
+          "id": "2",
+          "text": "気にかかるわけがないし"
+        },
+        {
+          "id": "3",
+          "text": "気にかかるといっても"
+        },
+        {
+          "id": "4",
+          "text": "気にかかるかはともかく"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2013-07-s07-p01",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          8
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2013-07-q42",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "気が揉めるのである"
+        },
+        {
+          "id": "2",
+          "text": "気が揉めそうだから"
+        },
+        {
+          "id": "3",
+          "text": "気を揉むとか"
+        },
+        {
+          "id": "4",
+          "text": "気を揉むようなものだ"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2013-07-s07-p01",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          8
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2013-07-q43",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "朝だとは思いのはずだ"
+        },
+        {
+          "id": "2",
+          "text": "朝だと思って頂きたい"
+        },
+        {
+          "id": "3",
+          "text": "朝だったとは思いも寄らなかった"
+        },
+        {
+          "id": "4",
+          "text": "朝だったと思いのようだ"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2013-07-s07-p01",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          8
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2013-07-q44",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "かえって"
+        },
+        {
+          "id": "2",
+          "text": "かわりに"
+        },
+        {
+          "id": "3",
+          "text": "ただし"
+        },
+        {
+          "id": "4",
+          "text": "すると"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2013-07-s07-p01",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          8
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2013-07-q45",
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "いつがよかったのか"
+        },
+        {
+          "id": "2",
+          "text": "どうにかできなかったのか"
+        },
+        {
+          "id": "3",
+          "text": "いつごろになろうか"
+        },
+        {
+          "id": "4",
+          "text": "どうにかなろうか"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2013-07-s07-p01",
+      "source": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "image_refs": [
+        "images/2013-07/p006.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          8
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

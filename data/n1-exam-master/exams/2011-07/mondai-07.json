@@ -1,0 +1,303 @@
+{
+  "level": "N1",
+  "year": 2011,
+  "month": 7,
+  "exam_period": "2011-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7 次の文章を読んで、文章全体の内容を考えて、「41」から「５」の中に入る最も よいものを、１・\n\n    ２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "2. N1 7-2011 ok.pdf",
+    "pages": [
+      9,
+      10,
+      11
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2011-07-s07-p01",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "広告主の品位\n\n きょうは CM の中身ではなく、 CM の出し方について、広告主の人たちにお願いをしたい。\n\n 番組の途中に CM が (41) 。が、モンダイはその入り方のタイミングだ。たとえば、歌やも\n\nのまねのうまさを競い合う番組の中で、いざ、審査員の点数が出ようとするその直前に、ポン\n\nと CM が割って入る。 あるいは、クイズ番組の中で正解が発表されようとするその瞬間に、サ\n\nッと画面が CM に入れ替わる。ああいうせこい (注 1) ことは (42)。\n\n あれは広告主がやっているわけでなく、番組を作っているテレビ局の人の考えでやっている\n\nんだろう。が、それだったら、 そういういやらしい CM の入れ方はしないでほしいと、テレビ\n\n局の人に注文をつけてもらいたい。\n\n (43‐a) みんながテレビの前で身を乗り出している瞬間に CM を入れれば、見られる(43‐\n\nb) 。が、わざわざ番組の流れを断ち切り、視聴者の感興 (注 2)をそいでまで強引に CM を見せ\n\nようとするやり方って、さもしくないだろうか。みっともなくないだろうか。\n\n CM のセンスは、企業のセンスのあらわれである。それは CM の中身だけでなく、CM の出\n\nし方にも言えることだ。せっかくいい CM を作っても、ああいう出し方をされると、なんと視\n\n聴者をバカにした企業だろうと思われてしまう。いやおうなしに (44) ああいうやり方は、極端\n\nに言えば暴力みたいなものであって、消費者を大切に思う企業のやることじゃない。\n\n 近ごろハヤリの言葉で言えば、これは企業の「品位」にかかわるモンダイである。(45‐a)\n\nだけじゃない、 (45‐b) だいぶ前から、「品がねえぞ」と怒ってるよ。\n\n                         天野祐吉 朝日新聞 2008 年 1 月 15 日付朝刊による\n\n（注 1）せこい：ずるい\n\n（注 2）感興をそぐ：何かについて持っている興味をなくさせる",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p009.webp",
+        "images/2011-07/p010.webp"
+      ],
+      "question_ids": [
+        "n1-2011-07-q41",
+        "n1-2011-07-q42",
+        "n1-2011-07-q43",
+        "n1-2011-07-q44",
+        "n1-2011-07-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2011-07-q41",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "入るのにいい"
+        },
+        {
+          "id": "2",
+          "text": "入るのがいいか"
+        },
+        {
+          "id": "3",
+          "text": "入るのはいい"
+        },
+        {
+          "id": "4",
+          "text": "入るのでいいのか"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2011-07-s07-p01",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          4
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-07-q42",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "やめようと思う"
+        },
+        {
+          "id": "2",
+          "text": "やめてほしいのだ"
+        },
+        {
+          "id": "3",
+          "text": "やめるのだろうか"
+        },
+        {
+          "id": "4",
+          "text": "やめられるものではない"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2011-07-s07-p01",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          4
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-07-q43",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "（a）やはり     /（ｂ）ところだった"
+        },
+        {
+          "id": "2",
+          "text": "（a）いったい   /（ｂ）のか"
+        },
+        {
+          "id": "3",
+          "text": "（a）といっても     /（ｂ）わけでもない"
+        },
+        {
+          "id": "4",
+          "text": "（a）たしかに   /（ｂ）ことは間違いない"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2011-07-s07-p01",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          4
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-07-q44",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "見させてしまう"
+        },
+        {
+          "id": "2",
+          "text": "身を乗り出させる"
+        },
+        {
+          "id": "3",
+          "text": "見られてしまう"
+        },
+        {
+          "id": "4",
+          "text": "身を乗り出される"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2011-07-s07-p01",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          4
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2011-07-q45",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "（a）ぼく   /（ｂ）みんな"
+        },
+        {
+          "id": "2",
+          "text": "（a）広告主   /（ｂ）みんな"
+        },
+        {
+          "id": "3",
+          "text": "（a）広告主    /（ｂ）ぼくも"
+        },
+        {
+          "id": "4",
+          "text": "（a）ぼく   /（ｂ）広告主も"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2011-07-s07-p01",
+      "source": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2011-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          4
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

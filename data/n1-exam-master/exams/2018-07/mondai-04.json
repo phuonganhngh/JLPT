@@ -1,0 +1,322 @@
+{
+  "level": "N1",
+  "year": 2018,
+  "month": 7,
+  "exam_period": "2018-07",
+  "section": "文字・語彙",
+  "type": "用法",
+  "mondai": 4,
+  "instructions": "間題４      次の言葉の使い方として最もよいものを、1・2・3・4 から一つ選びなさい。",
+  "source": {
+    "pdf": "9. N1 7-2018.pdf",
+    "pages": [
+      2,
+      3,
+      4
+    ]
+  },
+  "printed_mondai": 4,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2018-07-q20",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 20,
+      "printed_question_number": 20,
+      "question_text": "巧み",
+      "options": [
+        {
+          "id": "1",
+          "text": "山本さんは観察力が巧みで、小さな違いも見逃さない。"
+        },
+        {
+          "id": "2",
+          "text": "社員全員に意見を募ったところ、巧みなアイディアが寄せられた。"
+        },
+        {
+          "id": "3",
+          "text": "中島さんは計算が早くて、算数が巧みなんです。"
+        },
+        {
+          "id": "4",
+          "text": "職人の巧みな技術によって、この器は作り出される。"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p002.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2018-07-q21",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 21,
+      "printed_question_number": 21,
+      "question_text": "配属",
+      "options": [
+        {
+          "id": "1",
+          "text": "夜間は患者 10 人に対して看護師一人を配属している。"
+        },
+        {
+          "id": "2",
+          "text": "新入社員の全員が希望の部署に配属されるわけではない。"
+        },
+        {
+          "id": "3",
+          "text": "要請に応じて、毎年日本語講師を海外に配属している。"
+        },
+        {
+          "id": "4",
+          "text": "営業部の石川部長が次期社長に配属された。"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p002.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2018-07-q22",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 22,
+      "printed_question_number": 22,
+      "question_text": "乗り出す",
+      "options": [
+        {
+          "id": "1",
+          "text": "息子は学生から社会人へと新たな道に乗り出した。"
+        },
+        {
+          "id": "2",
+          "text": "法律の改正に協力してくれるよう、関係者に乗り出している。"
+        },
+        {
+          "id": "3",
+          "text": "労働者不足が深刻化し、政府が調査に乗り出した。"
+        },
+        {
+          "id": "4",
+          "text": "母は買い物から戻ると、すぐに料理に乗り出した。"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p003.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2018-07-q23",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 23,
+      "printed_question_number": 23,
+      "question_text": "面識",
+      "options": [
+        {
+          "id": "1",
+          "text": "A 大学の松本先生は、名前は以前からよく知っているが、 面識はない。"
+        },
+        {
+          "id": "2",
+          "text": "このあたりの土地は面識がないので、 地図がないとどこにも行けない。"
+        },
+        {
+          "id": "3",
+          "text": "好きな画家の展示会に行ったら、 面識がない新しい絵が展示されていた。"
+        },
+        {
+          "id": "4",
+          "text": "海外旅行中の友人から届いた絵はがきには、 面識のない文字が写っていた。"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p003.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2018-07-q24",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 24,
+      "printed_question_number": 24,
+      "question_text": "抜粋",
+      "options": [
+        {
+          "id": "1",
+          "text": "このシャンプーは、植物から抜粋された天然成分だけで作られています。"
+        },
+        {
+          "id": "2",
+          "text": "アンケートによって抜粋した消費者の不満の声を今後の商品開発に生かしたい。"
+        },
+        {
+          "id": "3",
+          "text": "多数の応募者の中から厳正に抜粋した 10 名に賞品を送った。"
+        },
+        {
+          "id": "4",
+          "text": "お渡しした資料は、私の論文の一部分を抜粋したものです。"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p003.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2018-07-q25",
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "section": "文字・語彙",
+      "type": "用法",
+      "mondai": 4,
+      "question_number": 25,
+      "printed_question_number": 25,
+      "question_text": "心当たり",
+      "options": [
+        {
+          "id": "1",
+          "text": "なぜ木村さんが私のことを嫌っているのか、 私には心当たりがない。"
+        },
+        {
+          "id": "2",
+          "text": "このカメラを買ったのは 10 年も前なので、いくらで買ったか心当たりがない。"
+        },
+        {
+          "id": "3",
+          "text": "今日は仕事が忙しいので、何時ごろ帰れるか心当たりがない。"
+        },
+        {
+          "id": "4",
+          "text": "何かいい解決方法がないか考えているが、 まだ心当たりがない。"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "image_refs": [
+        "images/2018-07/p003.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          18
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

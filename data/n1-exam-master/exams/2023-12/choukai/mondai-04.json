@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "exam_period": "2023-12",
+  "level": "N1",
+  "year": 2023,
+  "month": 12,
+  "section": "聴解",
+  "type": "即時応答",
+  "mondai": 4,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2023-12-m04-q1",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q1-5-script.webp",
+          "alt": "教材原本",
+          "text": "先月バイトで入った小野さん、うちのチームに馴染んでますね。\n2.いつの間にか溶け込んでますね"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 1,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q1",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q2",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q2-5-script.webp",
+          "alt": "教材原本",
+          "text": "昨日見たミュージカル、最後のダンスシーンが見られただけでも見に行った甲斐びがあったね。\n3.あのシーン最高に盛り上がったよね"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 2,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q2",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q3",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q3-5-script.webp",
+          "alt": "教材原本",
+          "text": "うちの会社、アオバ電機と合併するか否かで役員が揉めてるみたいだね。\n1.う一ん、決まるまでは落ち着かないね"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 3,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q3",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q4",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q4-5-script.webp",
+          "alt": "教材原本",
+          "text": "知ってた?このお寺、釘は一切使われていないんだって。\n3.ヘぇー、一本も使わずに?"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 4,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q4",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q5",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q5-5-script.webp",
+          "alt": "教材原本",
+          "text": "駅前にできたラーメン屋に行ったけど、1 時間並んでまで食べるほどじゃなかったよ。\n3.期待外れだったんだね"
+        }
+      ],
+      "correct_answer": "3",
+      "question_number": 5,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q5",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q6",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "昨日カラオケで森さんが歌うのを聞いたんですが、プロ顔負けでしたよ。\n1.ヘぇー、そんなに上手なんですか?"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 6,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q6",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q7",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "7",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q7-5-script.webp",
+          "alt": "教材原本",
+          "text": "ミドリ電機に新事業の提案書を持ってったけど、目を通そうともしてくれなくて・・・。\n2.ヘぇー、まったく読んでもらえなかったんだ"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 7,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q7",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "7",
+        "question_number": 7,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q8",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "8",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q8-5-script.webp",
+          "alt": "教材原本",
+          "text": "今日の美術展、すごい人だったね。 前もってチケット買っておかなかったら、入れなか\nったよね。\n1.事前に買っておいてよかった"
+        }
+      ],
+      "question_number": 8,
+      "correct_answer": "1",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q8",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "8",
+        "question_number": 8,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q9",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "9",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q9-5-script.webp",
+          "alt": "教材原本",
+          "text": "今の村田監督の映画、僕たちファンの期待を裏切らない出来だったね。\n1.やっぱり村田監督だよね"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 9,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q9",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "9",
+        "question_number": 9,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q10",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "10",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q10-6-script.webp",
+          "alt": "教材原本",
+          "text": "演劇の舞台裏を扱った番組を見たんだけど、製作スタッフあっての舞台なんだと思ったよ\n2.裏で支えた人の力が大切なんだね"
+        }
+      ],
+      "correct_answer": "2",
+      "question_number": 10,
+      "options_verification_status": "verified",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q10",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "10",
+        "question_number": 10,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2023-12-m04-q11",
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "mondai": 4,
+      "question_label": "11",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+          "page": 6
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2023-12-m04-q11-6-script.webp",
+          "alt": "教材原本",
+          "text": "うちの会社、最近経理のツソフトウェアを変えたんだけど、使い方がややこしくて先が思\nいやられるよ。\n2.そのうち慣れるんじゃない?"
+        }
+      ],
+      "question_number": 11,
+      "correct_answer": "2",
+      "answer_key": {
+        "level": "N1",
+        "year": 2023,
+        "month": 12,
+        "exam_period": "2023-12",
+        "question_id": "n1-2023-12-m04-q11",
+        "section": "聴解",
+        "type": "即時応答",
+        "mondai": 4,
+        "question_label": "11",
+        "question_number": 11,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            28
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai4_Nhom09_T12-2022_T7-2023_T12-2023.pdf",
+            "page": 6
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2011-07",
+  "level": "N1",
+  "year": 2011,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2011-07-m03-q1",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q1-7-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでレポーターが話しています。\n\n女 : はい。こちら、レポーターの山本です。今、私が来ているこの地域には、桜歌押伎という伝\n統芸能があります。300 年以上の歴史があり、 長く人々に親しまれてきたのですが、実は、\nこの伝統芸能、後継者不足で、一度存続が危ぶままれたことがあるんです。そのとき立ち上が\nったのが、なんと、この町の高校に通う高校生たなちだったのです。 伝統芸能を継 誠 し、歴史\nを受け続いでいこうと、放課後、練習を重ねています。 HSMED WE L < ode,\nこの高校生の蒼闘ぶりに、町でも、これが町の活性化に繋がらないか考え始めたようです。\n\nレポーターは主に何について伝えていますか。\n\n1. 伝統芸能の区                  2. 伝統芸能の継承\n3. 地域の歴                     4 地域の活性化"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-07-m03-q2",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q2-8-script.webp",
+          "alt": "教材原本",
+          "text": "大学で先生がある国について話しています。\n男 : この国は、今、経済の転換期を遂えています。この国の経済発展を支えているのは、地下に\n理大されている豊富な天然資源です。しかし、埋蔵されている資源には限りがあります。ま\nた、このまま資源の輸出だけに依存していると、資源価格の変動によって、経済情勢が大き\nく左有されてしまいます。そこで政府は、資源の輸出で得られた農賞な外貨をもとに、新し\nい産業を育成する計画を立てています。\n先生はこの国の何について話していますか。\n1. 今後の経済政策            2. 資源価格の変動\n3. 地下資源の埋蔵量              4. 資源の輸出促進"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-07-m03-q3",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 8
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q3-8-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで男の人が話しています。\n男 : 私たちの周りには、好日、いろんな音が溢れていますが、スーパーや飲食店に行ったとき、\n店の中に流れている音楽を意識したことがあり ますか?ほとんどの人は特に気にしていない\nと思います。ある調査によると、ゆっくりした音楽を流した場合、、テンポの速い音楽を流\nした場合とでは、客の行動に差があることがわかりました。スーパーなどでは、ゆっくりし\nた音楽を流したときのほうが、客が店の中にいる時間が長 くなり、売上が伸びるんだそうで\nす。反対に、行列ができるような混んでいる飲食店では、テンポの逮い音楽を流すことで、\n客の回転を速くす ることができるんだそうです。\n男の人はどのようなテーマで話をしていますか。\n1. 生活の中の騒音                       2. 騒音と音楽の違い\n3. 音楽と客の行動の関係                      4. 店の雰囲気と音楽"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 8
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-07-m03-q4",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q4-9-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで農業の専門家がキノコについて話しています。\n女: キノコにはたくさんの種類がありますが、今日はその代表格であるシイタケについてお話し\nしたいと思います。シイタケは炒め物や負物など、様々な料理に使われていますが、どのよ\nうに殺培するかは、あまり知られていないかもしれません。質の良いシイタケを収穫するに\nは木を使う方法が良いでしょう。えー、シイタケはシイタケ菌を木に植えつけ、乾燥を避け、\n十分な湿度を保つと生えてきます。生育には 10 度から 30 度の問を保つことが必要とされる\nので、春か秋が適した季節と言えます。生えてから 2 週間程度で収穫できる大きさになるで\nしょう。\n専門家の話のテーマはなんですか。\n1. 質のいいシイタケの選び方            2. シイタケの育て方\n3. シイタケの調理方法                      4. シイタケの保存方法"
+        }
+      ],
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-07-m03-q5",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 9
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q5-9-script.webp",
+          "alt": "教材原本",
+          "text": "大学の授業で先生が話しています。\n\n男 : ええ、今日は初回なので、今学期の授業内容について簡単に説明します。この授業では最新\nの科学技術に注目します。と言っても、科学技術を難しくとらえるのではなく、生活の中で\nどのように役立っているか見ていきます。例えば、 最近ニュースなどで高齢化社会の問題が\n取り上げられていますね。日本の場合、2055 年には65 歳以上の高齢者が人口の 40%を超え\nると予測されていますが、その時に、介護や福祉を担う労働力をどう確保するかが問題です。\nえー、そこで、高齢者の暮らしを支えると期待されているのが現在開発中の介護ロボットで\nす。最新の科学技術は、私たちの生活に深く結びついているのです。えー、では今日は、こ\nのようなロボットに使われている技術について見てみたいと思い ます。\n\n今学期の授業のテーマはどのようなことですか。\n\n1. 科学の最新理論                2. 生活に役立つ科学技術\n3. 高齢化社会の問題                 4. 介護ロボットの開発の課題"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 9
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2011-07-m03-q6",
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 7
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 10
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2011-07-m03-q6-10-script.webp",
+          "alt": "教材原本",
+          "text": "会議で女の人が男の人に意見を聞いています。\n女 : では、新しい店舗の設置とメニュー価格の値上げについてご意見をお願いします。\n男 ES HEM ORC OCCT, NAMIC AT CABREL BRET. COMICS\n合するレストランがいくつもあるので、避けた ほうがいいという考え方もできると思いま\nすが、駅前の開発事業なども進んでいますので、メニューやサービスで差別化を図れば、\nお客の獲得は見込める地域だと考えます。で、もう一つの議題の、コストの上昇によるメ\nニュー価格の値上げについては、昨今の景気の動向を考慮すれば、 むしろ価格を抑えて、\nほかの会社の店舗との差別化を図るべきだと思います。\n男の人はどう考えていますか。\n1. 店舗の新設にも値上げには貸成        2. 店舗の新設にも値上げにも反対。\n3. 店舗の新設は符成、値上げは反対。       4店舗の新設は反対、値上げは符成。"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2011,
+        "month": 7,
+        "exam_period": "2011-07",
+        "question_id": "n1-2011-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            4
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 7
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 10
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

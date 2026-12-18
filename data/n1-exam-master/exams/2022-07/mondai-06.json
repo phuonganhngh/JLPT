@@ -1,0 +1,291 @@
+{
+  "level": "N1",
+  "year": 2022,
+  "month": 7,
+  "exam_period": "2022-07",
+  "section": "文法",
+  "type": "文の文法2",
+  "mondai": 6,
+  "instructions": "問題６ 次の文の       ★   に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "13. N1 7- 2022.pdf",
+    "pages": [
+      5
+    ]
+  },
+  "printed_mondai": 6,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2022-07-q36",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 36,
+      "printed_question_number": 36,
+      "question_text": "（インタビューで）\n\n\n     私が 30 年間歌手を続けてこられたのは、ファンの方の支えがあったからです。\n\n\n                   ★           、歌い続けたいと思っています。",
+      "options": [
+        {
+          "id": "1",
+          "text": "限り"
+        },
+        {
+          "id": "2",
+          "text": "ファンの皆さんが"
+        },
+        {
+          "id": "3",
+          "text": "応援してくれる"
+        },
+        {
+          "id": "4",
+          "text": "いる"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q37",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 37,
+      "printed_question_number": 37,
+      "question_text": "S 市が 18 歳以上の                 ★        運動不足を感じていることがわかった。",
+      "options": [
+        {
+          "id": "1",
+          "text": "意識調査を行ったところ"
+        },
+        {
+          "id": "2",
+          "text": "市民を対象に"
+        },
+        {
+          "id": "3",
+          "text": "多くの人が"
+        },
+        {
+          "id": "4",
+          "text": "運動に関する",
+          "printed_label": "3"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "printed_numbering_reviewed",
+      "issues": [
+        "duplicate_printed_option_label"
+      ],
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "13. N1 7- 2022.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_option_sequence": [
+          "1",
+          "2",
+          "3",
+          "3"
+        ],
+        "normalized_position": 4
+      }
+    },
+    {
+      "question_id": "n1-2022-07-q38",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 38,
+      "printed_question_number": 38,
+      "question_text": "子供のころ、母はしつけに厳しくて、私はそれが嫌だった。しかし、母が\n\n                       ★        今ならわかる。",
+      "options": [
+        {
+          "id": "1",
+          "text": "親になった"
+        },
+        {
+          "id": "2",
+          "text": "私のことを"
+        },
+        {
+          "id": "3",
+          "text": "思えばこそだったのだと"
+        },
+        {
+          "id": "4",
+          "text": "厳しかったのは、"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q39",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 39,
+      "printed_question_number": 39,
+      "question_text": "去年                    ★     、若者の間で流行している。",
+      "options": [
+        {
+          "id": "1",
+          "text": "レインコートは"
+        },
+        {
+          "id": "2",
+          "text": "機能性もさることながら"
+        },
+        {
+          "id": "3",
+          "text": "M 社から発売された"
+        },
+        {
+          "id": "4",
+          "text": "そのかわいらしいデザインが話題となり"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2022-07-q40",
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 40,
+      "printed_question_number": 40,
+      "question_text": "「未来のもの作りコンテスト」は、                        ★      、今年で 20 回目を迎える。",
+      "options": [
+        {
+          "id": "1",
+          "text": "子供たちに"
+        },
+        {
+          "id": "2",
+          "text": "コンテストで"
+        },
+        {
+          "id": "3",
+          "text": "物づくりの面白さをかんじてもらおうと"
+        },
+        {
+          "id": "4",
+          "text": "ABC 社が創立 50 周年を機に始めた"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2022-07/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          25
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

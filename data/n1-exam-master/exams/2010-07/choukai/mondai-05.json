@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "exam_period": "2010-07",
+  "level": "N1",
+  "year": 2010,
+  "month": 7,
+  "section": "聴解",
+  "type": "統合理解",
+  "mondai": 5,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2010-07-m05-q1",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q1-2-guide.webp",
+          "alt": "教材原本",
+          "text": "Phương án\nKhách nữ\nNhân viên nam\n1 · Máy ảnh Sakura\nKhông muốn vượt ngân sách 30.000 yên.\nNhỏ, đang giảm giá nhưng vẫn 32.000\nyên.\n2 · Máy ảnh Green\nKhông cần quà tặng hoặc nhiều chức\nnăng.\n30.000 yên; tặng kèm máy in.\n3 · Máy ảnh Star\nChọn máy cơ bản, nhỏ và nhẹ; không cần\ntính năng thừa.\n23.000 yên; nhỏ, nhẹ, có chức năng cơ\nbản.\n4 · Máy ảnh Hikari\nKhông chọn vì quá ngân sách.\nNhiều chức năng; giá khuyến mãi 34.000\nyên."
+        }
+      ],
+      "question_number": 1,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q1-1-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m05-q1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m05-q2",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "correct_answer": "4",
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q2-3-guide.webp",
+          "alt": "教材原本",
+          "text": "Ý kiến / người nói\nPhản hồi / người nói\nNgười nữ: muốn xe lớn để đi trượt tuyết.\nNgười nữ 2: đặt câu hỏi có thực sự cần xe không.\nNgười nam: lo tiền xăng, bảo hiểm và bảo dưỡng.\nNgười nữ 2: bỏ xe, biến chỗ đỗ thành vườn; đi bộ\nđường dài thay đi xe.\nNgười nữ: lo không còn những chuyến lái xe gia đình.\nNgười nữ: cần xe đưa bà đi viện khi bị thương.\nNgười nam: đây là việc ưu tiên nhất. Người nữ 2 đồng ý."
+        }
+      ],
+      "question_number": 2,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q2-1-printed.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m05-q2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m05-q3-1",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "3.1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "1. N1 7-2010.pdf",
+          "page": 24
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2010-07-m05-g3",
+      "correct_answer": "4",
+      "question_number": 3,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q3-1-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m05-q3-1",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.1",
+        "question_number": 3,
+        "correct_answer": "4",
+        "existing_correct_answer": "4",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "1. N1 7-2010.pdf",
+            "page": 24
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2010-07-m05-q3-2",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 5,
+      "question_label": "3.2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "1. N1 7-2010.pdf",
+          "page": 24
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "verified",
+      "verification_status": "verified",
+      "question_group_id": "n1-2010-07-m05-g3",
+      "correct_answer": "2",
+      "question_number": 4,
+      "question_text": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-q3-2-booklet.webp",
+          "alt": "教材原本"
+        }
+      ],
+      "answer_key": {
+        "level": "N1",
+        "year": 2010,
+        "month": 7,
+        "exam_period": "2010-07",
+        "question_id": "n1-2010-07-m05-q3-2",
+        "section": "聴解",
+        "type": "統合理解",
+        "mondai": 5,
+        "question_label": "3.2",
+        "question_number": 4,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            2
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+            "page": 2
+          },
+          {
+            "pdf": "1. N1 7-2010.pdf",
+            "page": 24
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "question_group_id": "n1-2010-07-m05-g3",
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "mondai": 5,
+      "source": [
+        {
+          "pdf": "N1_Mondai5_Nhom01_T7-2010_T12-2010_T7-2011.pdf",
+          "page": 4
+        }
+      ],
+      "explanation": [
+        {
+          "type": "image",
+          "src": "source/n1-2010-07-m05-g3-4-guide.webp",
+          "alt": "教材原本",
+          "text": "Tác phẩm · chưa xác\nminh số\nNgười nữ\nNgười nam\nTiểu thuyết lịch sử\nKhông thích tình yêu hoặc lịch sử.\nThường đọc mọi thể loại; đã đọc tác\nphẩm này.\nTiểu thuyết trinh thám\nbán chạy\nChưa đọc cuốn được giới thiệu là bán\nchạy nhất.\nTiểu thuyết tình yêu\nKhông thích thể loại này.\nĐã đọc.\nTiểu thuyết kinh doanh\nThấy có ích cho công việc; quyết định\nmua đọc.\nĐã đọc."
+        }
+      ]
+    }
+  ]
+}

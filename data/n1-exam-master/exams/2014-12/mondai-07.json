@@ -1,0 +1,302 @@
+{
+  "level": "N1",
+  "year": 2014,
+  "month": 12,
+  "exam_period": "2014-12",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題７ 次の文章を読んで、文章全体の趣旨を踏まえて、 41 から 45 の中に入る最もよいものを、１・２・３・４\n\n    から一つ選びなさい。",
+  "source": {
+    "pdf": "5. N1 12-2014.pdf",
+    "pages": [
+      6,
+      7
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2014-12-s07-p01",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "以下は、丑年の 2009 年 1 月 7 日に新聞に掲載された文章である。\n\n                           牛の気持ち\n  子供の頃、十二支の民話（注 1・2）を聞いたとき、私が気になったのは、とにかく牛のことだった。\n 牛は、「自分は歩くのが遅いから、早めに出発しよう」とずいぶん早いうちから出発した。そして、一着\n でゴールする寸前であったにもかかわらず、自分の背中に乗っていた鼠に先を越されてしまう。\n  牛がどんな気分だったか、と考えると切なくて仕方がない｡自分の地道な努力が利用されることは、さ\n ぞかし悔しかったはずだ、と（41）。が、そのことを話すと、母は、「牛はあまり気にしなかったんだ\n よ。十二支には入れたし。『モーいいか』と思ったくらい」と答えた。少しほっとした。確かに、十二支\n の一番目が、二番目に比べて特典があるとも思えない。怒るほどのことでも（42）。\n  さて先日、子供が指を怪我した。軽い打撲だとは思ったものの、小心者の私はすぐに整形外科へ向かっ\n た。車を走らせ、医院に辿り着くと駐車場がいっぱいで、これは混んでいるな、と焦った。エレベーター\n に乗ると、向こうから走ってくる男性がいる。閉まりかけの扉を開くが、相手は礼も言わずに乗り込んで\n きて、目的階に到着すると当然のように先に降り、さっさと受付へと向かってしまった。\n  「こちらのほうが先に来ていたではないか！」と言葉が出かかった。（43）頭を過ぎったのが、牛の\n ことだ。「ゴール寸前で追い抜かれた牛は、この程度のことは気にかけなかったはずだ。ここは、 『モ\n ーいいか』の精神だ」と思えたのだ。なるほど、牛のおかげで（44）、と私は気を良くし（注 3）、その\n 後、「十二支の民話」の本を探した。\n  読んでみると、追い抜かれた牛の場面には、「とても悔しがり、『モーモー」と怒りました」と書いて\n ある。何と、牛（45）怒ったのだ。そのことにショックは受けた。が、怒るべき時は怒る、これも大事\n なことだな、と私は調子よく考える。\n  今年の私の目標は、「モーいいか」と「もう怒りました」をバランス良く使い分けることだ。\n                            （伊坂幸太郎『3652―伊坂幸太郎エッセイ集』による）\n\n\n\n   （注 1）十二支：十二年で一回りする暦。一年ずつを異なる動物で表す\n\n   （注 2）十二支の民話：十二支の動物を競争で決めたという話。一番目が鼠で、二番目が牛になった\n\n   （注 3）気を良くする：いい気分になる",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p006.webp",
+        "images/2014-12/p007.webp"
+      ],
+      "question_ids": [
+        "n1-2014-12-q41",
+        "n1-2014-12-q42",
+        "n1-2014-12-q43",
+        "n1-2014-12-q44",
+        "n1-2014-12-q45"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2014-12-q41",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "子供から感じられた"
+        },
+        {
+          "id": "2",
+          "text": "子供のことで感じていた"
+        },
+        {
+          "id": "3",
+          "text": "子供ながらに感じた"
+        },
+        {
+          "id": "4",
+          "text": "子供だったら感じただろう"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2014-12-s07-p01",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          11
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-12-q42",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "ないのかもしれない"
+        },
+        {
+          "id": "2",
+          "text": "ないからだという"
+        },
+        {
+          "id": "3",
+          "text": "ないと思わせたい"
+        },
+        {
+          "id": "4",
+          "text": "ないとしなかったか"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2014-12-s07-p01",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          11
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-12-q43",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "一度"
+        },
+        {
+          "id": "2",
+          "text": "そこで"
+        },
+        {
+          "id": "3",
+          "text": "さっき"
+        },
+        {
+          "id": "4",
+          "text": "必ず\n                                       ２   助かっていったわけだ"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2014-12-s07-p01",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          11
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-12-q44",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "助かってきた"
+        },
+        {
+          "id": "2",
+          "text": "助かっていったわけだ"
+        },
+        {
+          "id": "3",
+          "text": "助かっていたかなんだ"
+        },
+        {
+          "id": "4",
+          "text": "助かった"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2014-12-s07-p01",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          11
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2014-12-q45",
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 45,
+      "printed_question_number": 45,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "も"
+        },
+        {
+          "id": "2",
+          "text": "に"
+        },
+        {
+          "id": "3",
+          "text": "より"
+        },
+        {
+          "id": "4",
+          "text": "ぐらい"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2014-12-s07-p01",
+      "source": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "image_refs": [
+        "images/2014-12/p007.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          11
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

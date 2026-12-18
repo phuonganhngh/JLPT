@@ -1,0 +1,252 @@
+{
+  "level": "N1",
+  "year": 2025,
+  "month": 7,
+  "exam_period": "2025-07",
+  "section": "文法",
+  "type": "文章の文法",
+  "mondai": 7,
+  "instructions": "問題 7   次の文章を読んで、文章全体の内容を考えて、 41 から 44 の中に入る最も\n       よいものを、1・2・3・4 から一つ選びなさい。",
+  "source": {
+    "pdf": "16. N1 07.2025.pdf",
+    "pages": [
+      9,
+      10,
+      11
+    ]
+  },
+  "printed_mondai": 7,
+  "passages": [
+    {
+      "passage_id": "n1-2025-07-s07-p01",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "text": "以下は、元アナウンサーがコミュニケーションのあり方について書いた文章である。\n\n\n  元アナウンサーなのでよく「失敗しないコミュニケーション術を教えてください」と\n訊かれます。失敗しないコミュニケーションとはなんでしょう。ニュースキャスターの\nように滑らかに喋れるようになること? ひな壇トークの真似事（注 1）が上手になること?\n私はどちらも違うと思います。\n  そもそも、コミュニケーションの目的はなんでしょうか。誰からも嫌われないこと?\n注目されること？ほめられること？賢そうに見せること？相手を思い通りに動かすこ\nと？なるほど、どれも就活の面接や仕事のプレゼンでは役に立ちそうですね。でも、それ\n[ 41 ] 人との関わりではありません。\n  私は、今でも人と関わることが苦手です。もっと人の気持ちをわかるようになりたいと\n悔いることばかりです。でも、みんな脳みそが違うからどうしたってわからないのです。\nそれなりに考えて言った言葉に対して予期せぬ反応が返ってくることも珍しくありませ\nん。迂闊なミスもあります。相手の心のコンディションにもよります。人とのやりとり\nは、しょっちゅう[ 42 ]。\n  相手の反応が予測と違った時は、関係を変化させる好機でもあります。ずれの修正の\n過程で以前より親しくなることも。誤解を[ 43 ] 長い話し合いが必要になるでしょう。\nそれにちゃんと取り組むのはなかなか胆力がいります。このめんどくさいやりとりこそ\nが、人との関わりの醍醐味です。摩擦を回避するために「失敗しない会話」をマスターし\nようとするのは、むしろコミュニケーションからの[ 44 ]。\n  そつなく（注 2）話す人が増えるよりも、めんどくさくても時間がかかっても、なんと\nかして伝えられないかと悩む人、つまり諦めが悪く懲りない人が増える方が、世の中は寛\n容で豊かになるでしょう。失敗万歳です。\n\n\n(注 1) ひな壇トークの真似事：テレビに出るタレントのように、テンポよく話すこと\n(注 2)そつなく：要領よく",
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-07/p009.webp",
+        "images/2025-07/p010.webp"
+      ],
+      "question_ids": [
+        "n1-2025-07-q41",
+        "n1-2025-07-q42",
+        "n1-2025-07-q43",
+        "n1-2025-07-q44"
+      ],
+      "status": "text_extracted"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "n1-2025-07-q41",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 41,
+      "printed_question_number": 41,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "しか"
+        },
+        {
+          "id": "2",
+          "text": "なら"
+        },
+        {
+          "id": "3",
+          "text": "すらも"
+        },
+        {
+          "id": "4",
+          "text": "だけが"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": "n1-2025-07-s07-p01",
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          31
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-07-q42",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 42,
+      "printed_question_number": 42,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "失敗するに越したことはありません"
+        },
+        {
+          "id": "2",
+          "text": "失敗するわけにはいきません"
+        },
+        {
+          "id": "3",
+          "text": "失敗するものなのです"
+        },
+        {
+          "id": "4",
+          "text": "失敗するほどです"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": "n1-2025-07-s07-p01",
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          31
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-07-q43",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 43,
+      "printed_question_number": 43,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "解くためには"
+        },
+        {
+          "id": "2",
+          "text": "解かなければ"
+        },
+        {
+          "id": "3",
+          "text": "解いたうえで"
+        },
+        {
+          "id": "4",
+          "text": "解いたからこそ"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": "n1-2025-07-s07-p01",
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          31
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2025-07-q44",
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "section": "文法",
+      "type": "文章の文法",
+      "mondai": 7,
+      "question_number": 44,
+      "printed_question_number": 44,
+      "question_text": "",
+      "options": [
+        {
+          "id": "1",
+          "text": "逃避だと思うでしょう"
+        },
+        {
+          "id": "2",
+          "text": "逃避でしょう"
+        },
+        {
+          "id": "3",
+          "text": "逃避だと思いがちです"
+        },
+        {
+          "id": "4",
+          "text": "逃避であるかのようです"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": "n1-2025-07-s07-p01",
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "image_refs": [
+        "images/2025-07/p010.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          31
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

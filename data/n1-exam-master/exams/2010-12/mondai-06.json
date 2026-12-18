@@ -1,0 +1,290 @@
+{
+  "level": "N1",
+  "year": 2010,
+  "month": 12,
+  "exam_period": "2010-12",
+  "section": "文法",
+  "type": "文の文法2",
+  "mondai": 6,
+  "instructions": "問題６ 次の文の      ★   に入る最もよいものを、１・２・３・４から一つ選びなさい。",
+  "source": {
+    "pdf": "1. N1 12-2010.pdf",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  "printed_mondai": 6,
+  "passages": [],
+  "questions": [
+    {
+      "question_id": "n1-2010-12-q36",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 36,
+      "printed_question_number": 37,
+      "question_text": "山田監督は私の恩人です。今の                        ★         ことです。",
+      "options": [
+        {
+          "id": "1",
+          "text": "あっての"
+        },
+        {
+          "id": "2",
+          "text": "あるのも"
+        },
+        {
+          "id": "3",
+          "text": "私が"
+        },
+        {
+          "id": "4",
+          "text": "監督"
+        }
+      ],
+      "correct_answer": "4",
+      "passage_id": null,
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2010-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          3
+        ]
+      },
+      "status": "printed_numbering_reviewed",
+      "issues": [
+        "duplicate_printed_question_number"
+      ],
+      "source_review": {
+        "outcome": "printed_numbering_reviewed",
+        "evidence": [
+          {
+            "pdf": "1. N1 12-2010.pdf",
+            "pages": [
+              5
+            ]
+          }
+        ],
+        "printed_question_sequence": [
+          37,
+          37,
+          38
+        ],
+        "normalized_position": 36
+      }
+    },
+    {
+      "question_id": "n1-2010-12-q37",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 37,
+      "printed_question_number": 37,
+      "question_text": "いったん仕事を引き受けた                   ★                最後までやり通すに違いない。",
+      "options": [
+        {
+          "id": "1",
+          "text": "彼の性格"
+        },
+        {
+          "id": "2",
+          "text": "からして"
+        },
+        {
+          "id": "3",
+          "text": "からには"
+        },
+        {
+          "id": "4",
+          "text": "責任感の強い"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2010-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          3
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-12-q38",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 38,
+      "printed_question_number": 38,
+      "question_text": "ちょっと考えれば、さっきの話が冗談                           ★        、単純な彼は簡単に信じて\n      しまった。",
+      "options": [
+        {
+          "id": "1",
+          "text": "わかるだろう"
+        },
+        {
+          "id": "2",
+          "text": "だって"
+        },
+        {
+          "id": "3",
+          "text": "に"
+        },
+        {
+          "id": "4",
+          "text": "ことくらい"
+        }
+      ],
+      "correct_answer": "1",
+      "passage_id": null,
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2010-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          3
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-12-q39",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 39,
+      "printed_question_number": 39,
+      "question_text": "かつて映画スターであった山田氏が初挑戦で知事選に勝利したのは、能力という\n                   ★         大きい。",
+      "options": [
+        {
+          "id": "1",
+          "text": "ところが"
+        },
+        {
+          "id": "2",
+          "text": "より"
+        },
+        {
+          "id": "3",
+          "text": "よる"
+        },
+        {
+          "id": "4",
+          "text": "人気と知名度に"
+        }
+      ],
+      "correct_answer": "3",
+      "passage_id": null,
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2010-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          3
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    },
+    {
+      "question_id": "n1-2010-12-q40",
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "section": "文法",
+      "type": "文の文法2",
+      "mondai": 6,
+      "question_number": 40,
+      "printed_question_number": 40,
+      "question_text": "この植物はとても強いので、                     ★            ちゃんと育ちますよ。",
+      "options": [
+        {
+          "id": "1",
+          "text": "水やりを"
+        },
+        {
+          "id": "2",
+          "text": "さえ"
+        },
+        {
+          "id": "3",
+          "text": "しなければ"
+        },
+        {
+          "id": "4",
+          "text": "忘れ"
+        }
+      ],
+      "correct_answer": "2",
+      "passage_id": null,
+      "source": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "image_refs": [
+        "images/2010-12/p005.webp"
+      ],
+      "answer_source": {
+        "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+        "pages": [
+          3
+        ]
+      },
+      "status": "text_extracted",
+      "issues": []
+    }
+  ]
+}

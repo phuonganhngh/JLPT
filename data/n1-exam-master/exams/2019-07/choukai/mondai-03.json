@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "exam_period": "2019-07",
+  "level": "N1",
+  "year": 2019,
+  "month": 7,
+  "section": "聴解",
+  "type": "概要理解",
+  "mondai": 3,
+  "image_base_path": "choukai",
+  "questions": [
+    {
+      "question_id": "n1-2019-07-m03-q1",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "1",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q1-1-script.webp",
+          "alt": "教材原本",
+          "text": "大学の先生が授業で話しています。\n\n女 : コンピューターが話し言葉を瞳時に他の言語に則説してくれる普声・翻訳技術が向上し、\n外国語ができなくても、異なる言語を話す人とのコミュニケーションが可能になってきまし\nた。では、こんな時代に外国語を学ぼうという人はいるでしょうか。他の言語を学ぶことは\nその文化を知ること。ひいては、自分の言葉や文化を捉え直すきっかけとも なります。 REM\nの言語に触れて初めて気づくことも多いでしょう。 機械住せにせず、学んだ言葉でコミュニ\nケーションが取れることは、喜びであり、人生を豊かにしてくれるものです。\n\n先生は何について話していますか。\n\n1. 音声翻訳技術の可能性\n\n2. コミュニケーション力の高め方\n\n3. 外国語を学ぶことの意味\n\n4. 自分の言葉を見直すことの凍斉任"
+        }
+      ],
+      "question_number": 1,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q1",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "1",
+        "question_number": 1,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-07-m03-q2",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "2",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 2
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q2-2-script.webp",
+          "alt": "教材原本",
+          "text": "留守番電話に、自動車の修理会社の人からメッセージが入っています。\n\n男 : 森田カーズの渡辺です。ご依明のあったお車のエアコンの修理の件でお電話しました。状\n態を能認しまして、やはり一部部品を取り替えることになりましたが。あいにく在庫を切ら\nしておりまして、メーカーから取り寄せております。ええ、お車の状態も人能認させていた\nだきま したが、エンジンやタイヤなどのコンディションは良好でした。先日、あさっての\n午前中にお引渡しとご案内しましたが、部品が届くまであと数日かかる見込みです。 改めて\nご連絡送し上げます。\n\nこのメッセージで言いたいことは何ですか。\n\n1. 車の修理が完了した\n\n2. 車に修理が必要なところが見つかった\n\n3. 車の修理完了が予定より遅れる\n\n4. 部品を交換してもいいか教えてほしい"
+        }
+      ],
+      "question_number": 2,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q2",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "2",
+        "question_number": 2,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 2
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-07-m03-q3",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "3",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 3
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q3-3-script.webp",
+          "alt": "教材原本",
+          "text": "テレビで、レポータが市役所の男の人にイツタビューしています。\n\n女 : 今日は川田市で移住者への支援を指当していらっしゃる鈴木さんにお話を伺います。川田\n市に移住してくる人が増えているそうですが。\n\n男 : ええ、人人唱比少の解決入として、十年前から、県外から川田市に移住してくる人を柄板前\nに支援しているんですが。 最近は、三十代から四丁代の方が、ご家族で移住してくるケース\nが 増えてきています。\n\n女: そうですか。\n\n男 : 以前は地方移住というと、 退職後、田舎でのんびり暮らしたいという人が多かったんです\nが。 FEM WSBT SIDS. 移住後の仕事を見つけられるかどうかが課題となって\nWET. 移住してよかったと思っていただくには、経済的に秋定した生活が必要ですから。\n\n女 : 確かにそうですね。\n\n男 : 市としても、さまざまな面からサポートをしています。川田市のような経済必村の小さい\nところでは、業 種や職種に限りはありますが、横極的に仕事を区旋しています。 飲食店\nなどご自身で起業するケースも少なくないです。そういう方には、地元の生産者や商店街\nの方を紹介したりすることもあります。\n\n女 : へえ、そうなんですか。地元の活性化にも繋がりそうですね。\n\n男の人は何について話していますか。\n\n1. 川田市の人口減少による経済への影響\n\n2. 川田市に移住する人のための支拉筑\n\n3. 川田市に移住する人の高過化\n\n4. 川田市への移住者に適した仕事"
+        }
+      ],
+      "question_number": 3,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q3",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "3",
+        "question_number": 3,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 3
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-07-m03-q4",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "4",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q4-4-script.webp",
+          "alt": "教材原本",
+          "text": "市諾講座で講師が話しています。\n\n女 : まだ食べられるのに捨てられてしまう食品を食品ロスといいます。流通プロセスや各家庭\nで大量に発生していて、今大きな問題となっています。食品メーカーやスーパーなども、こ\nの 問題に真剣に取り組んでいますが。その対策の二つが賞味期間の長期化です。 賞味期間が\nFv ために売れ残ったり、廃華されたりすることを防ごうというのです。メーカーは食品\nの劣化の宛 囚となる薩素を排除しようと、食品の製選工程に工夫をしたり、容回を改良し\nたりしています。また、スーパーなどでは、 賞味期限則近の商品を格災で販売し、発残りが\n出ないようにしているところも増えています。\n\n講師は何について話していますか。\n\n1. 食品ロスを防ぐための企業の努力\n\n2. 賞味期間に対する消費着の意識\n\n3. 酸素が食品を劣化させる仕組み\n\n4. 新しい食品容器の開発"
+        }
+      ],
+      "correct_answer": "1",
+      "question_number": 4,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q4",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "4",
+        "question_number": 4,
+        "correct_answer": "1",
+        "existing_correct_answer": "1",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-07-m03-q5",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "5",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 4
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "2",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q5-4-script.webp",
+          "alt": "教材原本",
+          "text": "講演会で男の人が話しています。\n\n男 : 山鬱ょ自然のまま放置するのではなく、木を遺切に伐採したり、保護したり、常時手入れ\nをする必要がありますが、近年林 業に従事する人が高齢化しています。林業の仕事は地道\nで危険も伴うイメージがあるため、後継者が見つからないという現状があり、このままで\nは在退していくことが懸念されます。林業のイメージを変え、魅力を広くアピールしていく\nことが今後 の課題でしょ う。林業を支える若者を増やし、青成していく必要があります。\n\n男の人は何について話していますか。\n\n1. 山林を構理する方潜\n\n2. 林業における人材確保の必要性\n\n3. 林業の後継育成の方法\n\n4. 若者にとっての林業の魅力"
+        }
+      ],
+      "question_number": 5,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q5",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "5",
+        "question_number": 5,
+        "correct_answer": "2",
+        "existing_correct_answer": "2",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 4
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    },
+    {
+      "question_id": "n1-2019-07-m03-q6",
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "mondai": 3,
+      "question_label": "6",
+      "options": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ],
+      "source": [
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+          "page": 5
+        }
+      ],
+      "data_status": "ready",
+      "answer_verification_status": "verified",
+      "timestamp_verification_status": "missing",
+      "verification_status": "verified",
+      "correct_answer": "3",
+      "script": [
+        {
+          "type": "image",
+          "src": "source/n1-2019-07-m03-q6-5-script.webp",
+          "alt": "教材原本",
+          "text": "テレビでアナウンサーが東電機という会社について話しています。\n\n女 : 電機メーカーの東電機がパソコン事業のすべてを業務提携している西山に移行する方針を打\nBLEUE. Haba, sy ay ofS CA 成 長 中の西山と業季抽的を開\n始しました。以来、パソコンの製造は西山の工場に委託してきましたが、今回、パソコンの\n経管戦略は西山のほうが僕れていると判断し、製溢だけでなく、新製品の企画から販売ま\nでのすべてを西山に委ねる方針です。東電機としては今まで憎点だった海外向けパソコン\nの開発も、西山のノウハウで加速したい考えです。\n\nアナウンサーは提幾の何について話していますか。\n\n1. Br oolieseiities\n\n2. SEBEL COs athe OAD\n\n3. xyar¥ltontia\n\n4. 海外でのパソコンの製造"
+        }
+      ],
+      "question_number": 6,
+      "answer_key": {
+        "level": "N1",
+        "year": 2019,
+        "month": 7,
+        "exam_period": "2019-07",
+        "question_id": "n1-2019-07-m03-q6",
+        "section": "聴解",
+        "type": "概要理解",
+        "mondai": 3,
+        "question_label": "6",
+        "question_number": 6,
+        "correct_answer": "3",
+        "existing_correct_answer": "3",
+        "answer_source": {
+          "pdf": "ĐÁP ÁN JLPT N1 (update 12.11.2026).pdf",
+          "pages": [
+            20
+          ]
+        },
+        "source": [
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 1
+          },
+          {
+            "pdf": "N1_Mondai3_Nhom07_T7-2019_T12-2019_T12-2020.pdf",
+            "page": 5
+          }
+        ],
+        "existing_status": "ready",
+        "status": "reference_only"
+      }
+    }
+  ],
+  "groups": []
+}

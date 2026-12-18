@@ -1,0 +1,7770 @@
+{
+  "schema_version": "1.0.0",
+  "source_inventory_sha": "e9e48e1925243b34b7db5e57b02f2c0045e41dc9",
+  "exams": [
+    {
+      "level": "N1",
+      "year": 2010,
+      "month": 7,
+      "exam_period": "2010-07",
+      "booklet": {
+        "pdf": "1. N1 7-2010.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2094890,
+        "sha256": "7d3c844d5b5d7d904bc8afd1d01d4ab5b46b438c618b07efd3474fb0b72bbe5b"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "聴解": [
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2010-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2010-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2010-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2010-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2010-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2010-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2010-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2010-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2010-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2010-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2010-07/mondai-11.json",
+            "mondai": 11,
+            "count": 3,
+            "source_pages": [
+              16,
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2010-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              18,
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2010-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              20,
+              21
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2010-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2010-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2010-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2010-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2010-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2010-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2010-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2010-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2010-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2010-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2010-07/answers.json",
+            "count": 108,
+            "source_pages": [
+              2
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2010-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2010,
+      "month": 12,
+      "exam_period": "2010-12",
+      "booklet": {
+        "pdf": "1. N1 12-2010.pdf",
+        "pages": [],
+        "page_count": 29,
+        "bytes": 2694342,
+        "sha256": "f0f5484aa3040c2180646a3b157b4ff3b0975fb3a5d5b0b4d81148b7b36b1535"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "聴解": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2010-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2010-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2010-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2010-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2010-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2010-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2010-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2010-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2010-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2010-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2010-12/mondai-11.json",
+            "mondai": 11,
+            "count": 3,
+            "source_pages": [
+              19,
+              20,
+              21
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2010-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              21,
+              22,
+              23
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2010-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              23,
+              24
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2010-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2010-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2010-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2010-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2010-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2010-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2010-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2010-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2010-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2010-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2010-12/answers.json",
+            "count": 107,
+            "source_pages": [
+              3
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2010-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2011,
+      "month": 7,
+      "exam_period": "2011-07",
+      "booklet": {
+        "pdf": "2. N1 7-2011 ok.pdf",
+        "pages": [],
+        "page_count": 34,
+        "bytes": 2182932,
+        "sha256": "e200b3b8a418544109c9022987e554f7fd18d29d65ac973cbd724871c84642ee"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "聴解": [
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2011-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2011-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2011-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2011-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2011-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2011-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2011-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2011-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2011-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2011-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              21,
+              22,
+              23
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2011-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              23,
+              24,
+              25
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2011-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              25,
+              26,
+              27,
+              28
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2011-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              28,
+              29,
+              30
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2011-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2011-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2011-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2011-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2011-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2011-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2011-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2011-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2011-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2011-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2011-07/answers.json",
+            "count": 106,
+            "source_pages": [
+              4
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2011-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2011,
+      "month": 12,
+      "exam_period": "2011-12",
+      "booklet": {
+        "pdf": "2. N1 12-2011.pdf",
+        "pages": [],
+        "page_count": 35,
+        "bytes": 2362006,
+        "sha256": "850b537a7045a715b60d048de42c81b579fcb9c826b29b5fea5c718be2a29011"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "聴解": [
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2011-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2011-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2011-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2011-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2011-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2011-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2011-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2011-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2011-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2011-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              21,
+              22,
+              23,
+              24
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2011-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              24,
+              25,
+              26
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2011-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              26,
+              27,
+              28,
+              29
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2011-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              29,
+              30,
+              31
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2011-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2011-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2011-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2011-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2011-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2011-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2011-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2011-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2011-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2011-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2011-12/answers.json",
+            "count": 106,
+            "source_pages": [
+              5
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2011-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2012,
+      "month": 7,
+      "exam_period": "2012-07",
+      "booklet": {
+        "pdf": "3. N1 7-2012.pdf",
+        "pages": [],
+        "page_count": 22,
+        "bytes": 2199634,
+        "sha256": "1a62677df2946a313d0ad19046fdb22e113aaa8d436eb4406f544ed65924bc6f"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "読解": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "聴解": [
+          20,
+          21,
+          22
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2012-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2012-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2012-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2012-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2012-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2012-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2012-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              5
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2012-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2012-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2012-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2012-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              15
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2012-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2012-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              18,
+              19
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2012-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2012-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2012-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2012-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2012-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2012-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2012-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2012-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2012-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2012-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2012-07/answers.json",
+            "count": 106,
+            "source_pages": [
+              6
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2012-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2012,
+      "month": 12,
+      "exam_period": "2012-12",
+      "booklet": {
+        "pdf": "3. N1 12-2012.pdf",
+        "pages": [],
+        "page_count": 29,
+        "bytes": 2479065,
+        "sha256": "0d8f1ef58624598c5a28597f7c032b5cb3e3db939efbb65fb92ba2530edb4625"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "聴解": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2012-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2012-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2012-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2012-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2012-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2012-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2012-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2012-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2012-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2012-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2012-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              19,
+              20,
+              21
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2012-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              21,
+              22,
+              23
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2012-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              23,
+              24
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2012-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2012-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2012-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2012-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2012-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2012-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2012-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2012-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2012-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2012-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2012-12/answers.json",
+            "count": 106,
+            "source_pages": [
+              7
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2012-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2013,
+      "month": 7,
+      "exam_period": "2013-07",
+      "booklet": {
+        "pdf": "4. N1 7-2013.pdf",
+        "pages": [],
+        "page_count": 23,
+        "bytes": 2265587,
+        "sha256": "c8031d5a170712a44f1fc893fa227b1f323918aeec80880ff045bde88f3a4b03"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "聴解": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2013-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2013-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2013-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2013-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2013-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2013-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2013-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              5,
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2013-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2013-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2013-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              12,
+              13
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2013-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              14
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2013-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2013-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2013-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2013-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2013-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2013-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2013-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2013-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2013-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2013-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2013-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2013-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2013-07/answers.json",
+            "count": 106,
+            "source_pages": [
+              8
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2013-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2013,
+      "month": 12,
+      "exam_period": "2013-12",
+      "booklet": {
+        "pdf": "4. N1 12-2013.pdf",
+        "pages": [],
+        "page_count": 28,
+        "bytes": 2025733,
+        "sha256": "dc1bf75ba6069a99b1c09bed671eae4d936180c4b7c0d3bfd78fc95264d9e104"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "聴解": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2013-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2013-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2013-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2013-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2013-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2013-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2013-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2013-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2013-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2013-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2013-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              19,
+              20,
+              21
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2013-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              21,
+              22,
+              23
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2013-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              23,
+              24
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2013-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2013-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2013-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2013-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2013-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2013-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2013-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2013-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2013-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2013-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2013-12/answers.json",
+            "count": 106,
+            "source_pages": [
+              9
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2013-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2014,
+      "month": 7,
+      "exam_period": "2014-07",
+      "booklet": {
+        "pdf": "5. N1 7-2014.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2647104,
+        "sha256": "59a1a2497a873583e7b47fd138143659ea48c065b0a73844aa8038ab8563c82e"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "聴解": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2014-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2014-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2014-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2014-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2014-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2014-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2014-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2014-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2014-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2014-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2014-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              15
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2014-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2014-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              18,
+              19
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2014-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2014-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2014-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2014-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2014-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2014-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2014-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2014-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2014-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2014-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2014-07/answers.json",
+            "count": 107,
+            "source_pages": [
+              10
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2014-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2014,
+      "month": 12,
+      "exam_period": "2014-12",
+      "booklet": {
+        "pdf": "5. N1 12-2014.pdf",
+        "pages": [],
+        "page_count": 25,
+        "bytes": 2502845,
+        "sha256": "06338a210ba9a8a60f314e7162eaf6683970ca3696058697d232ccb93290d462"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "聴解": [
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2014-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2014-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2014-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2014-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2014-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2014-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2014-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2014-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2014-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2014-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2014-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2014-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              18,
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2014-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              20,
+              21
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2014-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2014-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2014-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2014-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2014-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2014-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2014-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2014-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2014-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2014-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2014-12/answers.json",
+            "count": 107,
+            "source_pages": [
+              11
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2014-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2015,
+      "month": 7,
+      "exam_period": "2015-07",
+      "booklet": {
+        "pdf": "6. N1 tháng 7-2015.pdf",
+        "pages": [],
+        "page_count": 23,
+        "bytes": 2102121,
+        "sha256": "62644ca9e82ce6fd34ac39e1944a705c964a5a2bddcc1ca1c6e4c8bc477eca30"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "聴解": [
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2015-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2015-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2015-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2015-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2015-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2015-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2015-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2015-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2015-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2015-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              12,
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2015-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2015-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              16,
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2015-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              18,
+              19
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2015-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2015-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2015-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2015-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2015-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2015-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2015-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2015-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2015-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2015-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2015-07/answers.json",
+            "count": 107,
+            "source_pages": [
+              12
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2015-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2015,
+      "month": 12,
+      "exam_period": "2015-12",
+      "booklet": {
+        "pdf": "6. N1 12-2015.pdf",
+        "pages": [],
+        "page_count": 26,
+        "bytes": 2242239,
+        "sha256": "61cfbd2a2035ed36f917016efd6a07fe29f0aa39ea5ce9495440026792502244"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "聴解": [
+          24,
+          25,
+          26
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2015-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2015-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2015-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2015-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2015-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2015-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2015-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2015-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2015-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2015-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2015-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2015-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              20,
+              21,
+              22
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2015-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              22,
+              23
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2015-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2015-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2015-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2015-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2015-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2015-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2015-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2015-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2015-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2015-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2015-12/answers.json",
+            "count": 107,
+            "source_pages": [
+              13
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2015-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2016,
+      "month": 7,
+      "exam_period": "2016-07",
+      "booklet": {
+        "pdf": "7. N1  7-2016.pdf",
+        "pages": [],
+        "page_count": 23,
+        "bytes": 2418758,
+        "sha256": "fb5e48c0bbb2adac964702f422abb85a7eb2b42d4bf59d996087b423101d072d"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "読解": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2016-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2016-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2016-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2016-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2016-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2016-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2016-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2016-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2016-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2016-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2016-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2016-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2016-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2016-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2016-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2016-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2016-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2016-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2016-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2016-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2016-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2016-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2016-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2016-07/answers.json",
+            "count": 107,
+            "source_pages": [
+              14
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2016-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2016,
+      "month": 12,
+      "exam_period": "2016-12",
+      "booklet": {
+        "pdf": "7. N1 12-2016 (update 260511).pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2369985,
+        "sha256": "9750a1e00595ee5412baa4856b1cf5779334193092c293185871499b0e30350b"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "聴解": [
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2016-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2016-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2016-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2016-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2016-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2016-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2016-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2016-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2016-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2016-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2016-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2016-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              18,
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2016-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              20,
+              21
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2016-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2016-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2016-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2016-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2016-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2016-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2016-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 14,
+            "answer_reference_path": "exams/2016-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2016-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2016-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2016-12/answers.json",
+            "count": 107,
+            "source_pages": [
+              15
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2016-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2017,
+      "month": 7,
+      "exam_period": "2017-07",
+      "booklet": {
+        "pdf": "8.  N1 7-2017.pdf",
+        "pages": [],
+        "page_count": 26,
+        "bytes": 2375333,
+        "sha256": "ed8a99b87fd2a65a17d6780a8a9bd70486836a48ff7ce2517d86eaee1233ccfe"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "聴解": [
+          23,
+          24,
+          25,
+          26
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2017-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2017-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2017-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2017-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2017-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2017-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2017-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2017-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2017-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2017-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              14,
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2017-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2017-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              18,
+              19,
+              20,
+              21
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2017-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              21,
+              22
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2017-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2017-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2017-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2017-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2017-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2017-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2017-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2017-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2017-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2017-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2017-07/answers.json",
+            "count": 105,
+            "source_pages": [
+              16
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2017-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2017,
+      "month": 12,
+      "exam_period": "2017-12",
+      "booklet": {
+        "pdf": "8. N1 12-2017.pdf",
+        "pages": [],
+        "page_count": 21,
+        "bytes": 2040617,
+        "sha256": "6046983d9a851f30f9806e0521c0a1d1748987b76d71417ee3e74ef3de575f61"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "聴解": [
+          19,
+          20,
+          21
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2017-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2017-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2017-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2017-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2017-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2017-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2017-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2017-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2017-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2017-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              12,
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2017-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              14,
+              15
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2017-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2017-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2017-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2017-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2017-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2017-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2017-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2017-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2017-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2017-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2017-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2017-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2017-12/answers.json",
+            "count": 105,
+            "source_pages": [
+              17
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2017-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2018,
+      "month": 7,
+      "exam_period": "2018-07",
+      "booklet": {
+        "pdf": "9. N1 7-2018.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2285041,
+        "sha256": "ba7ff7b0b7abb2c193c17a963fdd79c02f0fd87a0e8dcfc5bf494a72e39f5435"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "聴解": [
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2018-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2018-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2018-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2018-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2018-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2018-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2018-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2018-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2018-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2018-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2018-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2018-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              18,
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2018-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              20,
+              21
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2018-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2018-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2018-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2018-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2018-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2018-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2018-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2018-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2018-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2018-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2018-07/answers.json",
+            "count": 105,
+            "source_pages": [
+              18
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2018-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2018,
+      "month": 12,
+      "exam_period": "2018-12",
+      "booklet": {
+        "pdf": "9. N1 12-2018.pdf",
+        "pages": [],
+        "page_count": 25,
+        "bytes": 2692101,
+        "sha256": "c75b3a328a66be68ffd4d70ce54792480910ce736930cadaecaa6666ac7fa7f9"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2018-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2018-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2018-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2018-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2018-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2018-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2018-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2018-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2018-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2018-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2018-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2018-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2018-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2018-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2018-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2018-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2018-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2018-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2018-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2018-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2018-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2018-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2018-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2018-12/answers.json",
+            "count": 105,
+            "source_pages": [
+              19
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2018-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2019,
+      "month": 7,
+      "exam_period": "2019-07",
+      "booklet": {
+        "pdf": "10. N1 7-2019.pdf",
+        "pages": [],
+        "page_count": 22,
+        "bytes": 2541065,
+        "sha256": "1134ff2d7646f1ef64376a75101271daa73a0f2927810d2d1b7a1aa7859fcfbe"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "聴解": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2019-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2019-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2019-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2019-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2019-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2019-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2019-07/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2019-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2019-07/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2019-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              12,
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2019-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              14,
+              15
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2019-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              15,
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2019-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2019-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2019-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2019-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2019-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2019-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2019-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2019-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2019-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2019-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2019-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2019-07/answers.json",
+            "count": 104,
+            "source_pages": [
+              20
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2019-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2019,
+      "month": 12,
+      "exam_period": "2019-12",
+      "booklet": {
+        "pdf": "10. N1 12-2019.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2424419,
+        "sha256": "4c1ebb7b70091d0d2e7664bd251797fb0544d5c8628946ce4d8255133199b8f6"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2019-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2019-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2019-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2019-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2019-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2019-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2019-12/mondai-07.json",
+            "mondai": 7,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2019-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2019-12/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2019-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2019-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2019-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2019-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2019-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2019-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2019-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2019-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2019-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2019-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2019-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2019-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2019-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 4,
+            "answer_reference_path": "exams/2019-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2019-12/answers.json",
+            "count": 104,
+            "source_pages": [
+              21
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2019-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2020,
+      "month": 12,
+      "exam_period": "2020-12",
+      "booklet": {
+        "pdf": "11. N1 12-2020 (update 260505).pdf",
+        "pages": [],
+        "page_count": 23,
+        "bytes": 6343218,
+        "sha256": "f7e0ebe389953d664e638c85a478af75d697d8c0832e2094025632e842da7a45"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "読解": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2020-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2020-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2020-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2020-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2020-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2020-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2020-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2020-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2020-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2020-12/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              14,
+              15
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2020-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              16
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2020-12/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2020-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2020-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2020-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2020-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2020-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2020-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2020-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2020-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2020-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2020-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2020-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2020-12/answers.json",
+            "count": 103,
+            "source_pages": [
+              22
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2020-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2021,
+      "month": 7,
+      "exam_period": "2021-07",
+      "booklet": {
+        "pdf": "12. N1 7-2021.pdf",
+        "pages": [],
+        "page_count": 20,
+        "bytes": 1958364,
+        "sha256": "141cdb389e5765f24b1de2fdc12528b66e240267478b1965fcb416c600184ef2"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3
+        ],
+        "文法": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "読解": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "聴解": [
+          18,
+          19,
+          20
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2021-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2021-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2021-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2021-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2021-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2021-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2021-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2021-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2021-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2021-07/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              11,
+              12
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2021-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              12,
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2021-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2021-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2021-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2021-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2021-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2021-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2021-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2021-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2021-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2021-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2021-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2021-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2021-07/answers.json",
+            "count": 104,
+            "source_pages": [
+              23
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2021-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2021,
+      "month": 12,
+      "exam_period": "2021-12",
+      "booklet": {
+        "pdf": "12. N1 12-2021.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2525109,
+        "sha256": "dd37ebebb9bba3d4d3a9621e90ef2420de439fa4c6d5c147f078430dc86d3320"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2021-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2021-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2021-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2021-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2021-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2021-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2021-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2021-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2021-12/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2021-12/mondai-10.json",
+            "mondai": 10,
+            "count": 4,
+            "source_pages": [
+              13,
+              14
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2021-12/mondai-11.json",
+            "mondai": 11,
+            "count": 3,
+            "source_pages": [
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2021-12/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2021-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2021-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2021-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2021-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2021-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2021-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2021-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2021-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2021-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2021-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2021-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2021-12/answers.json",
+            "count": 104,
+            "source_pages": [
+              24
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2021-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2022,
+      "month": 7,
+      "exam_period": "2022-07",
+      "booklet": {
+        "pdf": "13. N1 7- 2022.pdf",
+        "pages": [],
+        "page_count": 27,
+        "bytes": 2609041,
+        "sha256": "b553496d79abb1860cc1b0f5bdedc96e9c45b422344729d025ff13c155fdf7b8"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "文法": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "読解": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "聴解": [
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2022-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2022-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2022-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2022-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              2,
+              3,
+              4
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2022-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              4,
+              5
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2022-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              5
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2022-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2022-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              7,
+              8,
+              9
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2022-07/mondai-09.json",
+            "mondai": 9,
+            "count": 9,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 3
+          },
+          "長文": {
+            "path": "exams/2022-07/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2022-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              17,
+              18
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2022-07/mondai-12.json",
+            "mondai": 12,
+            "count": 4,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2022-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              21,
+              22
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2022-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "answer_reference_path": "exams/2022-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2022-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "answer_reference_path": "exams/2022-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2022-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "answer_reference_path": "exams/2022-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2022-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 13,
+            "answer_reference_path": "exams/2022-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2022-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2022-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2022-07/answers.json",
+            "count": 103,
+            "source_pages": [
+              25
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2022-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2022,
+      "month": 12,
+      "exam_period": "2022-12",
+      "booklet": {
+        "pdf": "13. N1 12-2022 (update 20260505).pdf",
+        "pages": [],
+        "page_count": 36,
+        "bytes": 2433416,
+        "sha256": "520ffdbd01930642acd106d9190f71338ae9c9d6b3d11a1dcf1570734ad504b5"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "文法": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "読解": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "聴解": [
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2022-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2022-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2022-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2022-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              3,
+              4,
+              5
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2022-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              5,
+              6,
+              7
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2022-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2022-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2022-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2022-12/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2022-12/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2022-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              25,
+              26,
+              27
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2022-12/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2022-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              30,
+              31,
+              32
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2022-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2022-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2022-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2022-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2022-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2022-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2022-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2022-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2022-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2022-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2022-12/answers.json",
+            "count": 96,
+            "source_pages": [
+              26
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2022-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2023,
+      "month": 7,
+      "exam_period": "2023-07",
+      "booklet": {
+        "pdf": "14. N1 7-2023.pdf",
+        "pages": [],
+        "page_count": 24,
+        "bytes": 2455546,
+        "sha256": "5eea3205148aa0017cd86bee1fed2d5afc367cf2acab26c4304399a0e21094a7"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "文法": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "読解": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "聴解": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2023-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2023-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2023-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2023-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              3,
+              4,
+              5
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2023-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              5,
+              6
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2023-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              6,
+              7
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2023-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              7,
+              8
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2023-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              8,
+              9,
+              10
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2023-07/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2023-07/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              14,
+              15,
+              16
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2023-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              16,
+              17
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2023-07/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              17,
+              18,
+              19
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2023-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              19,
+              20
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2023-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2023-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2023-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2023-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2023-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2023-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2023-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2023-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2023-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2023-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2023-07/answers.json",
+            "count": 96,
+            "source_pages": [
+              27
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2023-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2023,
+      "month": 12,
+      "exam_period": "2023-12",
+      "booklet": {
+        "pdf": "14. N1 12-2023.pdf",
+        "pages": [],
+        "page_count": 37,
+        "bytes": 1898599,
+        "sha256": "2ba2a45fe828fd8e6c2e7084476dc6ff6177809b4229f6f6998644502bfa3c3f"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "聴解": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2023-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2023-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2023-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2023-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2023-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2023-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2023-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2023-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2023-12/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2023-12/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2023-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              25,
+              26,
+              27
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2023-12/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              27,
+              28,
+              29
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2023-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              29,
+              30
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2023-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2023-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2023-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2023-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2023-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2023-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2023-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2023-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2023-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2023-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2023-12/answers.json",
+            "count": 96,
+            "source_pages": [
+              28
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2023-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2024,
+      "month": 7,
+      "exam_period": "2024-07",
+      "booklet": {
+        "pdf": "15. N1 7.2024.pdf",
+        "pages": [],
+        "page_count": 40,
+        "bytes": 1886890,
+        "sha256": "af5ec23122ead8ad10d0e6f1b887c205fbfa19c211add747d818b9d5a6cb17c5"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "聴解": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2024-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2024-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2024-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2024-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2024-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2024-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2024-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2024-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2024-07/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2024-07/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2024-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              26,
+              27,
+              28
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2024-07/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              28,
+              29,
+              30,
+              31
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2024-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              31,
+              32,
+              33
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2024-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2024-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2024-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2024-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2024-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2024-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2024-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2024-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2024-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2024-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2024-07/answers.json",
+            "count": 96,
+            "source_pages": [
+              29
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2024-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2024,
+      "month": 12,
+      "exam_period": "2024-12",
+      "booklet": {
+        "pdf": "15. N1 12.2024 (update 260601).pdf",
+        "pages": [],
+        "page_count": 39,
+        "bytes": 1938574,
+        "sha256": "3cc3b9800c18206c9c5459242bb30bb5594982ed258f1793bcaa56b8211c2be8"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "聴解": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2024-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2024-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2024-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2024-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2024-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2024-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2024-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2024-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2024-12/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2024-12/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2024-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              26,
+              27,
+              28
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2024-12/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              28,
+              29,
+              30,
+              31
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2024-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              31,
+              32,
+              33
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2024-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2024-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2024-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2024-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2024-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2024-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2024-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2024-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2024-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2024-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2024-12/answers.json",
+            "count": 96,
+            "source_pages": [
+              30
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2024-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2025,
+      "month": 7,
+      "exam_period": "2025-07",
+      "booklet": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [],
+        "page_count": 39,
+        "bytes": 1899224,
+        "sha256": "468a4b8aa9e0b0d1f985e0db0a09c5dbb99ea94cde8cc0052d5aa272d267326d"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "聴解": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2025-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2025-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2025-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2025-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2025-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2025-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2025-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2025-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2025-07/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2025-07/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2025-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              26,
+              27,
+              28
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2025-07/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              28,
+              29,
+              30,
+              31
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2025-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              31,
+              32,
+              33
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2025-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2025-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2025-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2025-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2025-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2025-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2025-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2025-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2025-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2025-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2025-07/answers.json",
+            "count": 96,
+            "source_pages": [
+              31
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2025-07/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2025,
+      "month": 12,
+      "exam_period": "2025-12",
+      "booklet": {
+        "pdf": "17.N1 12-2025 (260414).pdf",
+        "pages": [],
+        "page_count": 38,
+        "bytes": 2266893,
+        "sha256": "d70102b60acba724d6ee8f2e0e2e66529440b25963f25477a4adf7888aae5e35"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "聴解": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2025-12/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2025-12/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2025-12/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2025-12/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2025-12/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2025-12/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2025-12/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2025-12/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2025-12/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2025-12/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2025-12/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              25,
+              26,
+              27
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2025-12/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2025-12/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              30,
+              31,
+              32
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2025-12/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2025-12/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2025-12/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2025-12/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2025-12/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2025-12/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2025-12/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2025-12/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2025-12/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2025-12/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2025-12/answers.json",
+            "count": 96,
+            "source_pages": [
+              32
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2025-12/page-text.json"
+    },
+    {
+      "level": "N1",
+      "year": 2026,
+      "month": 7,
+      "exam_period": "2026-07",
+      "booklet": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [],
+        "page_count": 39,
+        "bytes": 2102646,
+        "sha256": "edbe93b2cec69291ecc536c9b54145b3bc8962504965647efa1b7370499167ae"
+      },
+      "section_pages": {
+        "文字・語彙": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "文法": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "読解": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "聴解": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      "sections": {
+        "文字・語彙": {
+          "漢字読み": {
+            "path": "exams/2026-07/mondai-01.json",
+            "mondai": 1,
+            "count": 6,
+            "source_pages": [
+              1,
+              2
+            ],
+            "passage_count": 0
+          },
+          "文脈規定": {
+            "path": "exams/2026-07/mondai-02.json",
+            "mondai": 2,
+            "count": 7,
+            "source_pages": [
+              2,
+              3
+            ],
+            "passage_count": 0
+          },
+          "言い換え類義": {
+            "path": "exams/2026-07/mondai-03.json",
+            "mondai": 3,
+            "count": 6,
+            "source_pages": [
+              3,
+              4
+            ],
+            "passage_count": 0
+          },
+          "用法": {
+            "path": "exams/2026-07/mondai-04.json",
+            "mondai": 4,
+            "count": 6,
+            "source_pages": [
+              4,
+              5,
+              6
+            ],
+            "passage_count": 0
+          }
+        },
+        "文法": {
+          "文の文法1": {
+            "path": "exams/2026-07/mondai-05.json",
+            "mondai": 5,
+            "count": 10,
+            "source_pages": [
+              6,
+              7,
+              8
+            ],
+            "passage_count": 0
+          },
+          "文の文法2": {
+            "path": "exams/2026-07/mondai-06.json",
+            "mondai": 6,
+            "count": 5,
+            "source_pages": [
+              8,
+              9
+            ],
+            "passage_count": 0
+          },
+          "文章の文法": {
+            "path": "exams/2026-07/mondai-07.json",
+            "mondai": 7,
+            "count": 4,
+            "source_pages": [
+              9,
+              10,
+              11
+            ],
+            "passage_count": 1
+          }
+        },
+        "読解": {
+          "短文": {
+            "path": "exams/2026-07/mondai-08.json",
+            "mondai": 8,
+            "count": 4,
+            "source_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "passage_count": 4
+          },
+          "中文": {
+            "path": "exams/2026-07/mondai-09.json",
+            "mondai": 9,
+            "count": 8,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "passage_count": 4
+          },
+          "長文": {
+            "path": "exams/2026-07/mondai-10.json",
+            "mondai": 10,
+            "count": 3,
+            "source_pages": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "passage_count": 1
+          },
+          "統合理解": {
+            "path": "exams/2026-07/mondai-11.json",
+            "mondai": 11,
+            "count": 2,
+            "source_pages": [
+              26,
+              27,
+              28
+            ],
+            "passage_count": 1
+          },
+          "主張理解": {
+            "path": "exams/2026-07/mondai-12.json",
+            "mondai": 12,
+            "count": 3,
+            "source_pages": [
+              28,
+              29,
+              30,
+              31
+            ],
+            "passage_count": 1
+          },
+          "情報検索": {
+            "path": "exams/2026-07/mondai-13.json",
+            "mondai": 13,
+            "count": 2,
+            "source_pages": [
+              31,
+              32,
+              33
+            ],
+            "passage_count": 1
+          }
+        },
+        "聴解": {
+          "課題理解": {
+            "path": "exams/2026-07/choukai/mondai-01.json",
+            "mondai": 1,
+            "count": 5,
+            "answer_reference_path": "exams/2026-07/listening.json"
+          },
+          "ポイント理解": {
+            "path": "exams/2026-07/choukai/mondai-02.json",
+            "mondai": 2,
+            "count": 6,
+            "answer_reference_path": "exams/2026-07/listening.json"
+          },
+          "概要理解": {
+            "path": "exams/2026-07/choukai/mondai-03.json",
+            "mondai": 3,
+            "count": 5,
+            "answer_reference_path": "exams/2026-07/listening.json"
+          },
+          "即時応答": {
+            "path": "exams/2026-07/choukai/mondai-04.json",
+            "mondai": 4,
+            "count": 11,
+            "answer_reference_path": "exams/2026-07/listening.json"
+          },
+          "統合理解": {
+            "path": "exams/2026-07/choukai/mondai-05.json",
+            "mondai": 5,
+            "count": 3,
+            "answer_reference_path": "exams/2026-07/listening.json"
+          }
+        },
+        "正解一覧": {
+          "正解一覧": {
+            "path": "exams/2026-07/answers.json",
+            "count": 96,
+            "source_pages": [
+              33
+            ]
+          }
+        }
+      },
+      "page_text_path": "exams/2026-07/page-text.json"
+    }
+  ],
+  "access": "git_files",
+  "choukai": {
+    "path_pattern": "exams/YYYY-MM/choukai/mondai-XX.json",
+    "answer_reference_pattern": "exams/YYYY-MM/listening.json",
+    "image_base_path": "choukai",
+    "join_field": "question_id"
+  },
+  "source_catalog": "sources.json",
+  "validation_report": "validation.json",
+  "repository": "phuonganhngh/JLPT",
+  "branch": "data/n1-exam-master",
+  "repository_path_prefix": "data/n1-exam-master",
+  "path_convention": "JSON and WebP paths are relative to the master index directory unless a different image_base_path is specified.",
+  "priority": {
+    "section": "読解",
+    "exam_periods": [
+      "2021-07",
+      "2021-12",
+      "2022-07",
+      "2022-12",
+      "2023-07",
+      "2023-12",
+      "2024-07",
+      "2024-12",
+      "2025-07",
+      "2025-12",
+      "2026-07"
+    ],
+    "question_count": 250,
+    "passage_count": 129,
+    "acceptance_example": {
+      "path": "exams/2026-07/mondai-08.json",
+      "question_ids": [
+        "n1-2026-07-q45",
+        "n1-2026-07-q46",
+        "n1-2026-07-q47",
+        "n1-2026-07-q48"
+      ],
+      "answer_path": "exams/2026-07/answers.json"
+    }
+  }
+}
