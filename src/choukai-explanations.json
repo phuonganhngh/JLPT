@@ -41126,5 +41126,1192 @@
     ],
     "biggestTrap": "Nhầm phương pháp thảo luận với mục tiêu môn học vì xuất hiện cuối bài.",
     "transferableRule": "Tìm 目指すところ để xác định mục tiêu, nhận ra そのためにも báo hiệu phương tiện."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q1-11-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "文具メーカーの女の人は何について話していますか？",
+      "vi": "Nữ nhân viên hãng văn phòng phẩm đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "新商品を生み出す方法",
+      "vi": "Phương pháp tạo ra sản phẩm mới"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "今後開発予定の商品",
+        "vi": "Sản phẩm dự định phát triển sắp tới",
+        "analysis": "Sổ và bút chỉ là lĩnh vực đang chú trọng; không giới thiệu sản phẩm tương lai cụ thể."
+      },
+      {
+        "index": 2,
+        "ja": "ベテラン社員の企画力の高さ",
+        "vi": "Năng lực lập kế hoạch cao của nhân viên kỳ cựu",
+        "analysis": "Đây là bối cảnh mô hình cũ; trọng tâm là mở rộng nguồn ý tưởng."
+      },
+      {
+        "index": 3,
+        "ja": "売れる文具に必要な条件",
+        "vi": "Điều kiện để văn phòng phẩm bán chạy",
+        "analysis": "Không liệt kê tiêu chí thị trường hay tính năng sản phẩm bán chạy."
+      },
+      {
+        "index": 4,
+        "ja": "新商品を生み出す方法",
+        "vi": "Phương pháp tạo ra sản phẩm mới",
+        "analysis": "Đúng: đưa nhân viên mới vào nhóm, tiếp nhận ý tưởng và cùng phát triển chúng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "特にノートやペンの開発に力を入れています。",
+        "highlight": "開発に力を入れています",
+        "vi": "Đặc biệt chú trọng phát triển sổ và bút.",
+        "analysis": "Giới thiệu lĩnh vực."
+      },
+      {
+        "ja": "入社間もない社員のアイデアも積極的に取り入れようということになりました。",
+        "highlight": "積極的に取り入れよう",
+        "vi": "Đã quyết định tích cực tiếp nhận ý tưởng của nhân viên mới vào công ty.",
+        "analysis": "Thay đổi phương pháp phát triển."
+      },
+      {
+        "ja": "新入社員に企画案を出してもらうことにしました。",
+        "highlight": "企画案を出してもらう",
+        "vi": "Quyết định nhờ nhân viên mới đưa ra đề án.",
+        "analysis": "Cách triển khai."
+      },
+      {
+        "ja": "みんなで一緒に意見を出し合うことによって良いものに発展することもあります。",
+        "highlight": "意見を出し合うことによって",
+        "vi": "Bằng cách cùng trao đổi ý kiến, đôi khi ý tưởng phát triển thành thứ tốt.",
+        "analysis": "Cơ chế tạo sản phẩm mới."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Giới thiệu lĩnh vực.",
+        "ja": "特にノートやペンの開発に力を入れています。",
+        "vi": "Đặc biệt chú trọng phát triển sổ và bút.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "Thay đổi phương pháp phát triển.",
+        "ja": "入社間もない社員のアイデアも積極的に取り入れようということになりました。",
+        "vi": "Đã quyết định tích cực tiếp nhận ý tưởng của nhân viên mới vào công ty.",
+        "key": true
+      },
+      {
+        "label": "実践",
+        "meaning": "Cách triển khai.",
+        "ja": "新入社員に企画案を出してもらうことにしました。",
+        "vi": "Quyết định nhờ nhân viên mới đưa ra đề án.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Cơ chế tạo sản phẩm mới.",
+        "ja": "みんなで一緒に意見を出し合うことによって良いものに発展することもあります。",
+        "vi": "Bằng cách cùng trao đổi ý kiến, đôi khi ý tưởng phát triển thành thứ tốt.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "文具",
+        "reading": "ぶんぐ",
+        "vi": "Văn phòng phẩm"
+      },
+      {
+        "ja": "企画案",
+        "reading": "きかくあん",
+        "vi": "Đề án"
+      },
+      {
+        "ja": "入社間もない",
+        "reading": "にゅうしゃまもない",
+        "vi": "Mới vào công ty"
+      },
+      {
+        "ja": "取り入れる",
+        "reading": "とりいれる",
+        "vi": "Tiếp nhận, áp dụng"
+      },
+      {
+        "ja": "発想",
+        "reading": "はっそう",
+        "vi": "Ý tưởng"
+      },
+      {
+        "ja": "一見",
+        "reading": "いっけん",
+        "vi": "Thoạt nhìn"
+      },
+      {
+        "ja": "くだらない",
+        "reading": "くだらない",
+        "vi": "Vô bổ"
+      },
+      {
+        "ja": "出し合う",
+        "reading": "だしあう",
+        "vi": "Cùng đưa ra"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようということになる",
+        "vi": "Đi đến quyết định sẽ…",
+        "connection": "V ý chí＋ということになる",
+        "nuance": "Quyết định chung của tổ chức.",
+        "ja": "取り入れようということになりました",
+        "translation": "Đã quyết định tiếp nhận.",
+        "example": "新制度を導入しようということになった。",
+        "exampleVi": "Đã thống nhất đưa chế độ mới vào."
+      },
+      {
+        "pattern": "～ことによって",
+        "vi": "Bằng cách…",
+        "connection": "V từ điển＋ことによって",
+        "nuance": "Phương tiện tạo kết quả.",
+        "ja": "意見を出し合うことによって",
+        "translation": "Bằng cách cùng đưa ý kiến.",
+        "example": "情報を共有することによって改善できる。",
+        "exampleVi": "Có thể cải thiện bằng cách chia sẻ thông tin."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "長かったんですが",
+        "standard": "長かったのですが",
+        "vi": "Đã kéo dài nhưng…"
+      },
+      {
+        "ja": "多いんですが",
+        "standard": "多いのですが",
+        "vi": "Có nhiều nhưng…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "開発に力を入れています",
+        "vi": "Đặc biệt chú trọng phát triển sổ và bút.",
+        "role": "Giới thiệu lĩnh vực."
+      },
+      {
+        "ja": "積極的に取り入れよう",
+        "vi": "Đã quyết định tích cực tiếp nhận ý tưởng của nhân viên mới vào công ty.",
+        "role": "Thay đổi phương pháp phát triển."
+      },
+      {
+        "ja": "企画案を出してもらう",
+        "vi": "Quyết định nhờ nhân viên mới đưa ra đề án.",
+        "role": "Cách triển khai."
+      },
+      {
+        "ja": "意見を出し合うことによって",
+        "vi": "Bằng cách cùng trao đổi ý kiến, đôi khi ý tưởng phát triển thành thứ tốt.",
+        "role": "Cơ chế tạo sản phẩm mới."
+      }
+    ],
+    "biggestTrap": "Chọn nhân viên kỳ cựu hoặc sổ bút vì được nhắc đầu bài.",
+    "transferableRule": "Tóm tắt chuỗi mô hình cũ → thay đổi nguồn ý tưởng → cộng tác phát triển; chọn phương án bao quát phương pháp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q2-12-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "部長は何について話していますか？",
+      "vi": "Trưởng phòng đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "要約サービスの利用の勧め",
+      "vi": "Khuyến khích sử dụng dịch vụ tóm tắt"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "人気がある本の要約サイト",
+        "vi": "Trang tóm tắt sách được ưa chuộng",
+        "analysis": "Không nói về mức độ phổ biến hay xếp hạng trang."
+      },
+      {
+        "index": 2,
+        "ja": "客へ提供する新しいサービス",
+        "vi": "Dịch vụ mới cung cấp cho khách",
+        "analysis": "Người sử dụng là nhân viên công ty, không phải khách hàng."
+      },
+      {
+        "index": 3,
+        "ja": "効率的に仕事を進める方法",
+        "vi": "Phương pháp làm việc hiệu quả",
+        "analysis": "Đọc nhanh là tính năng; mục đích bài nói là khuyến khích sử dụng dịch vụ để bổ sung kiến thức."
+      },
+      {
+        "index": 4,
+        "ja": "要約サービスの利用の勧め",
+        "vi": "Khuyến khích sử dụng dịch vụ tóm tắt",
+        "analysis": "Đúng: thông báo hợp đồng, giải thích lợi ích và kêu gọi nhân viên sử dụng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "法人契約を結ぶことになりました。",
+        "highlight": "法人契約",
+        "vi": "Đã quyết định ký hợp đồng doanh nghiệp.",
+        "analysis": "Thông báo dịch vụ nội bộ."
+      },
+      {
+        "ja": "1冊につき、10分ほどで概要が分かります。",
+        "highlight": "10分ほどで概要が分かります",
+        "vi": "Mỗi cuốn có thể nắm tổng quan trong khoảng 10 phút.",
+        "analysis": "Lý do dịch vụ tiện dụng."
+      },
+      {
+        "ja": "せっかくのビジネスチャンスを逃すばかりか、お客様の信頼まで失いかねません。",
+        "highlight": "信頼まで失いかねません",
+        "vi": "Không chỉ bỏ lỡ cơ hội kinh doanh mà còn có nguy cơ mất lòng tin khách hàng.",
+        "analysis": "Lý do cần cập nhật kiến thức."
+      },
+      {
+        "ja": "活用しましょう。",
+        "highlight": "活用しましょう",
+        "vi": "Hãy tận dụng dịch vụ.",
+        "analysis": "Mục đích giao tiếp: khuyến khích sử dụng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "告知",
+        "meaning": "Thông báo dịch vụ nội bộ.",
+        "ja": "法人契約を結ぶことになりました。",
+        "vi": "Đã quyết định ký hợp đồng doanh nghiệp.",
+        "key": false
+      },
+      {
+        "label": "利便性",
+        "meaning": "Lý do dịch vụ tiện dụng.",
+        "ja": "1冊につき、10分ほどで概要が分かります。",
+        "vi": "Mỗi cuốn có thể nắm tổng quan trong khoảng 10 phút.",
+        "key": false
+      },
+      {
+        "label": "必要性",
+        "meaning": "Lý do cần cập nhật kiến thức.",
+        "ja": "せっかくのビジネスチャンスを逃すばかりか、お客様の信頼まで失いかねません。",
+        "vi": "Không chỉ bỏ lỡ cơ hội kinh doanh mà còn có nguy cơ mất lòng tin khách hàng.",
+        "key": true
+      },
+      {
+        "label": "呼びかけ",
+        "meaning": "Mục đích giao tiếp: khuyến khích sử dụng.",
+        "ja": "活用しましょう。",
+        "vi": "Hãy tận dụng dịch vụ.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "要約",
+        "reading": "ようやく",
+        "vi": "Tóm tắt"
+      },
+      {
+        "ja": "法人契約",
+        "reading": "ほうじんけいやく",
+        "vi": "Hợp đồng doanh nghiệp"
+      },
+      {
+        "ja": "読み放題",
+        "reading": "よみほうだい",
+        "vi": "Đọc không giới hạn"
+      },
+      {
+        "ja": "概要",
+        "reading": "がいよう",
+        "vi": "Tổng quan"
+      },
+      {
+        "ja": "営業先",
+        "reading": "えいぎょうさき",
+        "vi": "Khách hàng/đối tác đến giao dịch"
+      },
+      {
+        "ja": "要望",
+        "reading": "ようぼう",
+        "vi": "Yêu cầu, mong muốn"
+      },
+      {
+        "ja": "逃す",
+        "reading": "のがす",
+        "vi": "Bỏ lỡ"
+      },
+      {
+        "ja": "心得る",
+        "reading": "こころえる",
+        "vi": "Ý thức, ghi nhớ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ばかりか",
+        "vi": "Không chỉ… mà còn…",
+        "connection": "Thể thường＋ばかりか",
+        "nuance": "Bổ sung hậu quả nghiêm trọng hơn.",
+        "ja": "ビジネスチャンスを逃すばかりか",
+        "translation": "Không chỉ bỏ lỡ cơ hội kinh doanh.",
+        "example": "時間ばかりか費用もかかる。",
+        "exampleVi": "Không chỉ tốn thời gian mà còn tốn chi phí."
+      },
+      {
+        "pattern": "～かねない",
+        "vi": "Có nguy cơ…",
+        "connection": "V masu bỏ ます＋かねない",
+        "nuance": "Khả năng xảy ra kết quả xấu.",
+        "ja": "信頼まで失いかねません",
+        "translation": "Có nguy cơ mất cả lòng tin.",
+        "example": "対応が遅れると信用を失いかねない。",
+        "exampleVi": "Nếu xử lý chậm có nguy cơ mất uy tín."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "法人契約",
+        "vi": "Đã quyết định ký hợp đồng doanh nghiệp.",
+        "role": "Thông báo dịch vụ nội bộ."
+      },
+      {
+        "ja": "10分ほどで概要が分かります",
+        "vi": "Mỗi cuốn có thể nắm tổng quan trong khoảng 10 phút.",
+        "role": "Lý do dịch vụ tiện dụng."
+      },
+      {
+        "ja": "信頼まで失いかねません",
+        "vi": "Không chỉ bỏ lỡ cơ hội kinh doanh mà còn có nguy cơ mất lòng tin khách hàng.",
+        "role": "Lý do cần cập nhật kiến thức."
+      },
+      {
+        "ja": "活用しましょう",
+        "vi": "Hãy tận dụng dịch vụ.",
+        "role": "Mục đích giao tiếp: khuyến khích sử dụng."
+      }
+    ],
+    "biggestTrap": "Nhầm tính năng đọc nhanh với chủ đề quản lý hiệu suất hoặc nhầm đối tượng sử dụng.",
+    "transferableRule": "Xác định mục đích giao tiếp từ thông báo → lợi ích → lời kêu gọi; chú ý 活用しましょう."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q3-13-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "人事担当の人は何について話していますか？",
+      "vi": "Người phụ trách nhân sự đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "採用選考の過程で重視していること",
+      "vi": "Điều được coi trọng trong quá trình tuyển chọn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "採用選考の過程で重視していること",
+        "vi": "Điều được coi trọng trong quá trình tuyển chọn",
+        "analysis": "Đúng: đánh giá vai trò, nhân cách, lãnh đạo, hợp tác và quá trình đạt kết luận trong thảo luận nhóm."
+      },
+      {
+        "index": 2,
+        "ja": "入社前に勉強してほしいこと",
+        "vi": "Điều muốn ứng viên học trước khi vào công ty",
+        "analysis": "Người nói không yêu cầu học kiến thức chuyên môn trước khi vào làm."
+      },
+      {
+        "index": 3,
+        "ja": "最近の就職希望者の傾向",
+        "vi": "Xu hướng gần đây của người tìm việc",
+        "analysis": "Không phân tích xu hướng ứng viên theo thời gian."
+      },
+      {
+        "index": 4,
+        "ja": "チームでの結果の出し方",
+        "vi": "Cách tạo kết quả trong nhóm",
+        "analysis": "Là bối cảnh đánh giá; không hướng dẫn quy trình làm việc nhóm nói chung."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "二次試験でグループディスカッションを行っています。",
+        "highlight": "二次試験",
+        "vi": "Tổ chức thảo luận nhóm ở vòng thi thứ hai.",
+        "analysis": "Phạm vi tuyển dụng."
+      },
+      {
+        "ja": "集団の中でどんな役割を果たす人なのかを見ています。",
+        "highlight": "どんな役割を果たす",
+        "vi": "Đánh giá người đó đảm nhận vai trò gì trong tập thể.",
+        "analysis": "Tiêu chí tuyển chọn."
+      },
+      {
+        "ja": "学生の知識や専門性より、集団で結論を出すまでの過程を重視しています。",
+        "highlight": "過程を重視しています",
+        "vi": "Coi trọng quá trình nhóm đi đến kết luận hơn kiến thức và chuyên môn.",
+        "analysis": "Trọng tâm đánh giá."
+      },
+      {
+        "ja": "自分には何ができるのかを考えてほしいと思っています。",
+        "highlight": "自分には何ができるのか",
+        "vi": "Mong ứng viên suy nghĩ bản thân có thể làm gì.",
+        "analysis": "Thái độ đóng góp được đánh giá."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Phạm vi tuyển dụng.",
+        "ja": "二次試験でグループディスカッションを行っています。",
+        "vi": "Tổ chức thảo luận nhóm ở vòng thi thứ hai.",
+        "key": false
+      },
+      {
+        "label": "評価",
+        "meaning": "Tiêu chí tuyển chọn.",
+        "ja": "集団の中でどんな役割を果たす人なのかを見ています。",
+        "vi": "Đánh giá người đó đảm nhận vai trò gì trong tập thể.",
+        "key": true
+      },
+      {
+        "label": "対比",
+        "meaning": "Trọng tâm đánh giá.",
+        "ja": "学生の知識や専門性より、集団で結論を出すまでの過程を重視しています。",
+        "vi": "Coi trọng quá trình nhóm đi đến kết luận hơn kiến thức và chuyên môn.",
+        "key": true
+      },
+      {
+        "label": "期待",
+        "meaning": "Thái độ đóng góp được đánh giá.",
+        "ja": "自分には何ができるのかを考えてほしいと思っています。",
+        "vi": "Mong ứng viên suy nghĩ bản thân có thể làm gì.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "採用選考",
+        "reading": "さいようせんこう",
+        "vi": "Tuyển chọn nhân sự"
+      },
+      {
+        "ja": "書類選考",
+        "reading": "しょるいせんこう",
+        "vi": "Sàng lọc hồ sơ"
+      },
+      {
+        "ja": "役割を果たす",
+        "reading": "やくわりをはたす",
+        "vi": "Thực hiện vai trò"
+      },
+      {
+        "ja": "人間性",
+        "reading": "にんげんせい",
+        "vi": "Nhân cách"
+      },
+      {
+        "ja": "協調性",
+        "reading": "きょうちょうせい",
+        "vi": "Khả năng hợp tác"
+      },
+      {
+        "ja": "専門性",
+        "reading": "せんもんせい",
+        "vi": "Tính chuyên môn"
+      },
+      {
+        "ja": "過程",
+        "reading": "かてい",
+        "vi": "Quá trình"
+      },
+      {
+        "ja": "貢献",
+        "reading": "こうけん",
+        "vi": "Đóng góp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "たとえ～ても",
+        "vi": "Cho dù… cũng…",
+        "connection": "たとえ＋Vても／Aくても／N・なAでも",
+        "nuance": "Không thay đổi kết luận dù điều kiện bất lợi.",
+        "ja": "たとえ自分が詳しくない分野でも",
+        "translation": "Cho dù là lĩnh vực mình không am hiểu.",
+        "example": "たとえ経験が少なくても挑戦できる。",
+        "exampleVi": "Dù ít kinh nghiệm vẫn có thể thử sức."
+      },
+      {
+        "pattern": "～より",
+        "vi": "Hơn so với…",
+        "connection": "N＋より",
+        "nuance": "Đối chiếu mức độ ưu tiên.",
+        "ja": "学生の知識や専門性より",
+        "translation": "Hơn kiến thức và chuyên môn của sinh viên.",
+        "example": "結果より過程を重視する。",
+        "exampleVi": "Coi trọng quá trình hơn kết quả."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "二次試験",
+        "vi": "Tổ chức thảo luận nhóm ở vòng thi thứ hai.",
+        "role": "Phạm vi tuyển dụng."
+      },
+      {
+        "ja": "どんな役割を果たす",
+        "vi": "Đánh giá người đó đảm nhận vai trò gì trong tập thể.",
+        "role": "Tiêu chí tuyển chọn."
+      },
+      {
+        "ja": "過程を重視しています",
+        "vi": "Coi trọng quá trình nhóm đi đến kết luận hơn kiến thức và chuyên môn.",
+        "role": "Trọng tâm đánh giá."
+      },
+      {
+        "ja": "自分には何ができるのか",
+        "vi": "Mong ứng viên suy nghĩ bản thân có thể làm gì.",
+        "role": "Thái độ đóng góp được đánh giá."
+      }
+    ],
+    "biggestTrap": "Chọn cách làm việc nhóm vì nghe チーム・結果 mà bỏ qua bối cảnh tuyển chọn.",
+    "transferableRule": "Giữ phạm vi câu hỏi: người HR đang giải thích tiêu chí đánh giá ứng viên, không dạy kỹ thuật làm nhóm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q4-14-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家はオークションサイトの何について話していますか？",
+      "vi": "Chuyên gia đang nói về khía cạnh nào của trang đấu giá?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "運営上の課題",
+      "vi": "Những vấn đề trong vận hành"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "買い手にとってのメリット",
+        "vi": "Lợi ích đối với người mua",
+        "analysis": "Giá rẻ là lý do phổ biến được nêu ở phần mở đầu."
+      },
+      {
+        "index": 2,
+        "ja": "売買における禁止事項",
+        "vi": "Những điều bị cấm trong mua bán",
+        "analysis": "Bài nói nhấn mạnh thiếu quy định, không liệt kê điều cấm hiện hành."
+      },
+      {
+        "index": 3,
+        "ja": "新しくなったガイドライン",
+        "vi": "Hướng dẫn mới được cập nhật",
+        "analysis": "Ngược lại, hướng dẫn chưa được hoàn thiện."
+      },
+      {
+        "index": 4,
+        "ja": "運営上の課題",
+        "vi": "Những vấn đề trong vận hành",
+        "analysis": "Đúng: bán lại giá cao, tự quản chưa đủ, hướng dẫn và quy tắc giao nhận cần cải thiện."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "オークションサイトが普及しています。",
+        "highlight": "普及しています",
+        "vi": "Các trang đấu giá đang phổ biến.",
+        "analysis": "Bối cảnh."
+      },
+      {
+        "ja": "その一方で、人気のある商品を買い占めて、高額で別の人に売るという転売を行ったりする場合があります。",
+        "highlight": "その一方で",
+        "vi": "Mặt khác, có trường hợp gom hàng được ưa chuộng rồi bán lại giá cao.",
+        "analysis": "Chuyển sang vấn đề."
+      },
+      {
+        "ja": "サイト側の自主規制に委ねられていますが、十分とは言えません。",
+        "highlight": "十分とは言えません",
+        "vi": "Phó thác cho tự quản của trang nhưng không thể nói là đủ.",
+        "analysis": "Hạn chế vận hành."
+      },
+      {
+        "ja": "早急な改善が必要です。",
+        "highlight": "早急な改善",
+        "vi": "Cần cải thiện khẩn trương.",
+        "analysis": "Kết luận bao quát các vấn đề."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Bối cảnh.",
+        "ja": "オークションサイトが普及しています。",
+        "vi": "Các trang đấu giá đang phổ biến.",
+        "key": false
+      },
+      {
+        "label": "問題提起",
+        "meaning": "Chuyển sang vấn đề.",
+        "ja": "その一方で、人気のある商品を買い占めて、高額で別の人に売るという転売を行ったりする場合があります。",
+        "vi": "Mặt khác, có trường hợp gom hàng được ưa chuộng rồi bán lại giá cao.",
+        "key": true
+      },
+      {
+        "label": "規制",
+        "meaning": "Hạn chế vận hành.",
+        "ja": "サイト側の自主規制に委ねられていますが、十分とは言えません。",
+        "vi": "Phó thác cho tự quản của trang nhưng không thể nói là đủ.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết luận bao quát các vấn đề.",
+        "ja": "早急な改善が必要です。",
+        "vi": "Cần cải thiện khẩn trương.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "不用品",
+        "reading": "ふようひん",
+        "vi": "Đồ không cần dùng"
+      },
+      {
+        "ja": "売買取引",
+        "reading": "ばいばいとりひき",
+        "vi": "Giao dịch mua bán"
+      },
+      {
+        "ja": "出品",
+        "reading": "しゅっぴん",
+        "vi": "Đăng bán"
+      },
+      {
+        "ja": "買い占める",
+        "reading": "かいしめる",
+        "vi": "Gom mua hết"
+      },
+      {
+        "ja": "転売",
+        "reading": "てんばい",
+        "vi": "Bán lại"
+      },
+      {
+        "ja": "自主規制",
+        "reading": "じしゅきせい",
+        "vi": "Tự quản, tự điều chỉnh"
+      },
+      {
+        "ja": "委ねる",
+        "reading": "ゆだねる",
+        "vi": "Giao phó"
+      },
+      {
+        "ja": "早急",
+        "reading": "さっきゅう",
+        "vi": "Khẩn trương"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に関して",
+        "vi": "Liên quan đến…",
+        "connection": "N＋に関して",
+        "nuance": "Giới hạn chủ đề đang bàn.",
+        "ja": "高額転売に関しては",
+        "translation": "Về bán lại giá cao.",
+        "example": "契約に関して説明する。",
+        "exampleVi": "Giải thích về hợp đồng."
+      },
+      {
+        "pattern": "～とは言えない",
+        "vi": "Không thể nói là…",
+        "connection": "Thể thường＋とは言えない",
+        "nuance": "Phủ định đánh giá một cách có mức độ.",
+        "ja": "十分とは言えません",
+        "translation": "Không thể nói là đầy đủ.",
+        "example": "安全だとは言えない。",
+        "exampleVi": "Không thể nói là an toàn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "普及しています",
+        "vi": "Các trang đấu giá đang phổ biến.",
+        "role": "Bối cảnh."
+      },
+      {
+        "ja": "その一方で",
+        "vi": "Mặt khác, có trường hợp gom hàng được ưa chuộng rồi bán lại giá cao.",
+        "role": "Chuyển sang vấn đề."
+      },
+      {
+        "ja": "十分とは言えません",
+        "vi": "Phó thác cho tự quản của trang nhưng không thể nói là đủ.",
+        "role": "Hạn chế vận hành."
+      },
+      {
+        "ja": "早急な改善",
+        "vi": "Cần cải thiện khẩn trương.",
+        "role": "Kết luận bao quát các vấn đề."
+      }
+    ],
+    "biggestTrap": "Chọn lợi ích mở đầu hoặc tưởng hướng dẫn đã được đổi mới.",
+    "transferableRule": "Sau その一方で, gom các vấn đề cùng kết luận 改善が必要; không chọn một ví dụ đơn lẻ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q5-14-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の社員はガラス瓶についてどんな話をしていますか？",
+      "vi": "Nữ nhân viên đang nói điều gì về chai lọ thủy tinh?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "今の若者に対する需要の開拓",
+      "vi": "Khai thác nhu cầu của giới trẻ hiện nay"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "今の若者に対する需要の開拓",
+        "vi": "Khai thác nhu cầu của giới trẻ hiện nay",
+        "analysis": "Đúng: đề xuất công dụng ngoài làm vật chứa để người trẻ biết sức hấp dẫn và tạo giá trị mới."
+      },
+      {
+        "index": 2,
+        "ja": "素材自体の利点",
+        "vi": "Ưu điểm của bản thân vật liệu",
+        "analysis": "Không phân tích tính chất kỹ thuật của thủy tinh."
+      },
+      {
+        "index": 3,
+        "ja": "容器としての利用価値の高さ",
+        "vi": "Giá trị sử dụng cao với tư cách vật chứa",
+        "analysis": "Vẻ cao cấp của vật chứa chỉ là sở thích nhóm lớn tuổi; đề xuất chính là ngoài công dụng đó."
+      },
+      {
+        "index": 4,
+        "ja": "現在のシニア世代のニーズの拡大",
+        "vi": "Mở rộng nhu cầu của nhóm cao tuổi hiện nay",
+        "analysis": "Nhóm mục tiêu là người trẻ hiện tại, không phải người cao tuổi hiện tại."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "30年前と比較するとほぼ半減しています。",
+        "highlight": "ほぼ半減",
+        "vi": "So với 30 năm trước, nhu cầu gần như giảm một nửa.",
+        "analysis": "Vấn đề thị trường."
+      },
+      {
+        "ja": "若い世代はプラスチック素材より高価で扱いにくいガラス瓶を敬遠しがちです。",
+        "highlight": "若い世代",
+        "vi": "Giới trẻ có xu hướng tránh chai thủy tinh đắt và khó sử dụng hơn nhựa.",
+        "analysis": "Xác định nhóm khách hàng cần khai thác."
+      },
+      {
+        "ja": "需要は更に落ち込むと予想されます。",
+        "highlight": "更に落ち込む",
+        "vi": "Dự đoán nhu cầu sẽ giảm sâu hơn.",
+        "analysis": "Lý do cần hành động."
+      },
+      {
+        "ja": "容器以外の用途で楽しむ方法を提案し、新しい価値を持つ商品作りに挑戦していくべきではないでしょうか？",
+        "highlight": "容器以外の用途",
+        "vi": "Nên đề xuất cách tận hưởng ngoài công dụng vật chứa và thử tạo sản phẩm có giá trị mới.",
+        "analysis": "Giải pháp khai thác nhu cầu giới trẻ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "現状",
+        "meaning": "Vấn đề thị trường.",
+        "ja": "30年前と比較するとほぼ半減しています。",
+        "vi": "So với 30 năm trước, nhu cầu gần như giảm một nửa.",
+        "key": false
+      },
+      {
+        "label": "世代差",
+        "meaning": "Xác định nhóm khách hàng cần khai thác.",
+        "ja": "若い世代はプラスチック素材より高価で扱いにくいガラス瓶を敬遠しがちです。",
+        "vi": "Giới trẻ có xu hướng tránh chai thủy tinh đắt và khó sử dụng hơn nhựa.",
+        "key": true
+      },
+      {
+        "label": "予測",
+        "meaning": "Lý do cần hành động.",
+        "ja": "需要は更に落ち込むと予想されます。",
+        "vi": "Dự đoán nhu cầu sẽ giảm sâu hơn.",
+        "key": false
+      },
+      {
+        "label": "提案",
+        "meaning": "Giải pháp khai thác nhu cầu giới trẻ.",
+        "ja": "容器以外の用途で楽しむ方法を提案し、新しい価値を持つ商品作りに挑戦していくべきではないでしょうか？",
+        "vi": "Nên đề xuất cách tận hưởng ngoài công dụng vật chứa và thử tạo sản phẩm có giá trị mới.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "需要",
+        "reading": "じゅよう",
+        "vi": "Nhu cầu"
+      },
+      {
+        "ja": "半減",
+        "reading": "はんげん",
+        "vi": "Giảm một nửa"
+      },
+      {
+        "ja": "高級感",
+        "reading": "こうきゅうかん",
+        "vi": "Cảm giác cao cấp"
+      },
+      {
+        "ja": "敬遠",
+        "reading": "けいえん",
+        "vi": "Né tránh"
+      },
+      {
+        "ja": "落ち込む",
+        "reading": "おちこむ",
+        "vi": "Sụt giảm"
+      },
+      {
+        "ja": "用途",
+        "reading": "ようと",
+        "vi": "Công dụng"
+      },
+      {
+        "ja": "開拓",
+        "reading": "かいたく",
+        "vi": "Khai phá"
+      },
+      {
+        "ja": "用いる",
+        "reading": "もちいる",
+        "vi": "Sử dụng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～がち",
+        "vi": "Có xu hướng…",
+        "connection": "V masu bỏ ます/N＋がち",
+        "nuance": "Xu hướng thường mang sắc thái không mong muốn.",
+        "ja": "敬遠しがちです",
+        "translation": "Có xu hướng né tránh.",
+        "example": "忙しいと運動不足になりがちだ。",
+        "exampleVi": "Khi bận dễ thiếu vận động."
+      },
+      {
+        "pattern": "～べきではないでしょうか",
+        "vi": "Chẳng phải nên… sao?",
+        "connection": "V từ điển＋べきではないでしょうか",
+        "nuance": "Đề xuất có tính lập luận.",
+        "ja": "挑戦していくべきではないでしょうか",
+        "translation": "Chẳng phải nên tiếp tục thử sức sao?",
+        "example": "新しい市場を開拓すべきではないでしょうか。",
+        "exampleVi": "Chẳng phải nên khai phá thị trường mới sao?"
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "ほぼ半減",
+        "vi": "So với 30 năm trước, nhu cầu gần như giảm một nửa.",
+        "role": "Vấn đề thị trường."
+      },
+      {
+        "ja": "若い世代",
+        "vi": "Giới trẻ có xu hướng tránh chai thủy tinh đắt và khó sử dụng hơn nhựa.",
+        "role": "Xác định nhóm khách hàng cần khai thác."
+      },
+      {
+        "ja": "更に落ち込む",
+        "vi": "Dự đoán nhu cầu sẽ giảm sâu hơn.",
+        "role": "Lý do cần hành động."
+      },
+      {
+        "ja": "容器以外の用途",
+        "vi": "Nên đề xuất cách tận hưởng ngoài công dụng vật chứa và thử tạo sản phẩm có giá trị mới.",
+        "role": "Giải pháp khai thác nhu cầu giới trẻ."
+      }
+    ],
+    "biggestTrap": "Nhầm nhóm cao tuổi đang mua với nhóm trẻ cần phát triển nhu cầu.",
+    "transferableRule": "Nhận diện hiện trạng → phân khúc có vấn đề → dự báo → đề xuất giá trị mới; chọn đúng nhóm mục tiêu."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 3,
+    "questionId": "n1-2022-07-m03-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m03-q6-15-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "先生は、何について話していますか。",
+      "vi": "Giảng viên đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "温暖化で雪の量が増えるメカニズム",
+      "vi": "Cơ chế lượng tuyết tăng do nóng lên"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "温暖化の原因が分かったこと",
+        "vi": "Đã tìm ra nguyên nhân nóng lên toàn cầu",
+        "analysis": "Bài giải thích hậu quả của nóng lên, không tìm nguyên nhân gây nóng lên."
+      },
+      {
+        "index": 2,
+        "ja": "温暖化によって雪が降らなくなること",
+        "vi": "Do nóng lên nên tuyết không còn rơi",
+        "analysis": "Trái với hiện tượng tuyết lớn tại một số vùng lạnh được giải thích."
+      },
+      {
+        "index": 3,
+        "ja": "温暖化で雪の量が増えるメカニズム",
+        "vi": "Cơ chế lượng tuyết tăng do nóng lên",
+        "analysis": "Đúng: nhiệt độ tăng làm tăng hơi nước, không khí ẩm gặp vùng cực lạnh có thể gây tuyết lớn."
+      },
+      {
+        "index": 4,
+        "ja": "温暖化に対する政府の対策",
+        "vi": "Biện pháp của chính phủ đối với nóng lên",
+        "analysis": "Chỉ nhắc chính phủ sắp hành động, không trình bày biện pháp cụ thể."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "大気中に含まれる水蒸気量は、気温の上昇とともに増加します。",
+        "highlight": "気温の上昇とともに増加",
+        "vi": "Lượng hơi nước trong khí quyển tăng cùng nhiệt độ.",
+        "analysis": "Mắt xích đầu."
+      },
+      {
+        "ja": "水蒸気を多く含む湿った大気が発生しやすくなっています。",
+        "highlight": "湿った大気",
+        "vi": "Không khí ẩm chứa nhiều hơi nước dễ hình thành hơn.",
+        "analysis": "Mắt xích thứ hai."
+      },
+      {
+        "ja": "大雪が起こりやすくなります。",
+        "highlight": "大雪が起こりやすく",
+        "vi": "Tuyết lớn dễ xảy ra hơn.",
+        "analysis": "Kết quả khi không khí ẩm đi vào nơi cực lạnh."
+      },
+      {
+        "ja": "一部の山岳地域や内陸部に限られている",
+        "highlight": "限られている",
+        "vi": "Chỉ giới hạn ở một số vùng núi và nội địa.",
+        "analysis": "Không khái quát cho mọi nơi."
+      },
+      {
+        "ja": "近々政府もその対策に乗り出すとのことです。",
+        "highlight": "対策に乗り出す",
+        "vi": "Nghe nói chính phủ cũng sắp bắt tay vào đối phó.",
+        "analysis": "Thông tin bổ sung, không phải trọng tâm."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "原理",
+        "meaning": "Mắt xích đầu.",
+        "ja": "大気中に含まれる水蒸気量は、気温の上昇とともに増加します。",
+        "vi": "Lượng hơi nước trong khí quyển tăng cùng nhiệt độ.",
+        "key": true
+      },
+      {
+        "label": "変化",
+        "meaning": "Mắt xích thứ hai.",
+        "ja": "水蒸気を多く含む湿った大気が発生しやすくなっています。",
+        "vi": "Không khí ẩm chứa nhiều hơi nước dễ hình thành hơn.",
+        "key": true
+      },
+      {
+        "label": "結果",
+        "meaning": "Kết quả khi không khí ẩm đi vào nơi cực lạnh.",
+        "ja": "大雪が起こりやすくなります。",
+        "vi": "Tuyết lớn dễ xảy ra hơn.",
+        "key": true
+      },
+      {
+        "label": "限定",
+        "meaning": "Không khái quát cho mọi nơi.",
+        "ja": "一部の山岳地域や内陸部に限られている",
+        "vi": "Chỉ giới hạn ở một số vùng núi và nội địa.",
+        "key": false
+      },
+      {
+        "label": "補足",
+        "meaning": "Thông tin bổ sung, không phải trọng tâm.",
+        "ja": "近々政府もその対策に乗り出すとのことです。",
+        "vi": "Nghe nói chính phủ cũng sắp bắt tay vào đối phó.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "地球温暖化",
+        "reading": "ちきゅうおんだんか",
+        "vi": "Nóng lên toàn cầu"
+      },
+      {
+        "ja": "大気",
+        "reading": "たいき",
+        "vi": "Khí quyển"
+      },
+      {
+        "ja": "水蒸気",
+        "reading": "すいじょうき",
+        "vi": "Hơi nước"
+      },
+      {
+        "ja": "湿る",
+        "reading": "しめる",
+        "vi": "Ẩm"
+      },
+      {
+        "ja": "流れ込む",
+        "reading": "ながれこむ",
+        "vi": "Tràn vào"
+      },
+      {
+        "ja": "山岳地域",
+        "reading": "さんがくちいき",
+        "vi": "Vùng núi"
+      },
+      {
+        "ja": "内陸部",
+        "reading": "ないりくぶ",
+        "vi": "Vùng nội địa"
+      },
+      {
+        "ja": "乗り出す",
+        "reading": "のりだす",
+        "vi": "Bắt tay vào"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～とともに",
+        "vi": "Cùng với…",
+        "connection": "N/V từ điển＋とともに",
+        "nuance": "Hai biến đổi diễn ra đồng thời.",
+        "ja": "気温の上昇とともに増加します",
+        "translation": "Tăng cùng với nhiệt độ.",
+        "example": "需要の増加とともに価格も上がる。",
+        "exampleVi": "Giá tăng cùng với nhu cầu."
+      },
+      {
+        "pattern": "～に限られる",
+        "vi": "Chỉ giới hạn ở…",
+        "connection": "N＋に限られる",
+        "nuance": "Giới hạn phạm vi hiện tượng.",
+        "ja": "一部の山岳地域や内陸部に限られている",
+        "translation": "Chỉ giới hạn ở một số vùng núi và nội địa.",
+        "example": "対象は一部の施設に限られる。",
+        "exampleVi": "Đối tượng chỉ giới hạn ở một số cơ sở."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "気温の上昇とともに増加",
+        "vi": "Lượng hơi nước trong khí quyển tăng cùng nhiệt độ.",
+        "role": "Mắt xích đầu."
+      },
+      {
+        "ja": "湿った大気",
+        "vi": "Không khí ẩm chứa nhiều hơi nước dễ hình thành hơn.",
+        "role": "Mắt xích thứ hai."
+      },
+      {
+        "ja": "大雪が起こりやすく",
+        "vi": "Tuyết lớn dễ xảy ra hơn.",
+        "role": "Kết quả khi không khí ẩm đi vào nơi cực lạnh."
+      },
+      {
+        "ja": "限られている",
+        "vi": "Chỉ giới hạn ở một số vùng núi và nội địa.",
+        "role": "Không khái quát cho mọi nơi."
+      },
+      {
+        "ja": "対策に乗り出す",
+        "vi": "Nghe nói chính phủ cũng sắp bắt tay vào đối phó.",
+        "role": "Thông tin bổ sung, không phải trọng tâm."
+      }
+    ],
+    "biggestTrap": "Chọn biện pháp chính phủ vì xuất hiện cuối hoặc suy luận nóng lên luôn làm giảm tuyết.",
+    "transferableRule": "Tóm tắt chuỗi nhân quả và điều kiện địa lý; phân biệt cơ chế được giải thích với thông tin bổ sung."
   }
 ]
