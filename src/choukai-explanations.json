@@ -27194,5 +27194,578 @@
     "listeningTechniques": [],
     "biggestTrap": "Trái sắc thái lo ngại. Không có thông tin ngừng sử dụng.",
     "transferableRule": "Thành ngữ dự báo khó khăn từ tình trạng hiện tại. Chọn phản hồi phù hợp: Than phiền và lo lắng về tương lai."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 5,
+    "questionId": "n1-2023-12-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m05-q1-7-printed.webp",
+      "public/choukai/source/n1-2023-12-m05-q1-8-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "来年度はどの講座を開くことになりましたか。",
+      "vi": "Năm tới quyết định mở lớp học nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "町の産業を知ろう",
+      "vi": "Tìm hiểu ngành nghề địa phương"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "古代史を学ぶ",
+        "vi": "Học lịch sử cổ đại",
+        "analysis": "Lớp năm nay được người cao tuổi yêu thích, không phải lớp mới."
+      },
+      {
+        "index": 2,
+        "ja": "近代史を学ぶ",
+        "vi": "Học lịch sử cận đại",
+        "analysis": "Nam 2 đề xuất nối tiếp lớp lịch sử; nữ phản đối vì vẫn chủ yếu thu hút người cao tuổi."
+      },
+      {
+        "index": 3,
+        "ja": "町の産業を知ろう",
+        "vi": "Tìm hiểu ngành nghề địa phương",
+        "analysis": "Nữ đề xuất trải nghiệm nghề cùng trẻ em; nam 1 nhận thấy có thể thu hút cả cha mẹ và ông bà, rồi chốt."
+      },
+      {
+        "index": 4,
+        "ja": "身近な社会問題を考えよう",
+        "vi": "Suy nghĩ về vấn đề xã hội gần gũi",
+        "analysis": "Nam 2 đề xuất thay thế; nữ cho rằng thảo luận khiến người quan tâm cũng khó tham gia."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "私は、今度はもっと幅広い世代に来ていただきたいと思って「町の産業を知ろう」という講座を考えてみました。",
+        "highlight": "幅広い世代",
+        "vi": "Tôi muốn nhiều thế hệ hơn tham gia nên nghĩ ra lớp tìm hiểu ngành nghề địa phương.",
+        "analysis": "Nữ: mục tiêu và đề xuất."
+      },
+      {
+        "ja": "子供と親がいろいろな職業を疑似体験して、身近なことから地元の産業について一緒に学んでいくものです。",
+        "highlight": "疑似体験",
+        "vi": "Trẻ em và cha mẹ trải nghiệm mô phỏng nhiều nghề và cùng học về ngành nghề địa phương.",
+        "analysis": "Nữ: phương thức dễ tiếp cận."
+      },
+      {
+        "ja": "でも、子供とその親だったら、そんなに幅広い年代ってわけじゃないですよね？",
+        "highlight": "幅広い年代ってわけじゃない",
+        "vi": "Nhưng nếu chỉ trẻ và cha mẹ thì đâu hẳn nhiều độ tuổi?",
+        "analysis": "Nam 2: phản biện phạm vi."
+      },
+      {
+        "ja": "そういうテーマに関心があっても、ディスカッションとなると人は集まらないと思いますけど",
+        "highlight": "ディスカッションとなると",
+        "vi": "Dù quan tâm chủ đề ấy, nếu phải thảo luận thì tôi nghĩ khó thu hút người.",
+        "analysis": "Nữ: loại phương án xã hội."
+      },
+      {
+        "ja": "別に親子じゃなくて、高齢の方がお孫さんも連れてきてもいいわけだしね。よし、それでいこう。",
+        "highlight": "それでいこう",
+        "vi": "Không nhất thiết là cha mẹ và con; người cao tuổi cũng có thể đưa cháu đến. Được, chọn phương án ấy.",
+        "analysis": "Nam 1: giải quyết phản biện và chốt lớp 3."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "Nữ",
+        "meaning": "mục tiêu và đề xuất.",
+        "ja": "私は、今度はもっと幅広い世代に来ていただきたいと思って「町の産業を知ろう」という講座を考えてみました。",
+        "vi": "Tôi muốn nhiều thế hệ hơn tham gia nên nghĩ ra lớp tìm hiểu ngành nghề địa phương.",
+        "key": false
+      },
+      {
+        "label": "Nữ",
+        "meaning": "phương thức dễ tiếp cận.",
+        "ja": "子供と親がいろいろな職業を疑似体験して、身近なことから地元の産業について一緒に学んでいくものです。",
+        "vi": "Trẻ em và cha mẹ trải nghiệm mô phỏng nhiều nghề và cùng học về ngành nghề địa phương.",
+        "key": false
+      },
+      {
+        "label": "Nam 2",
+        "meaning": "phản biện phạm vi.",
+        "ja": "でも、子供とその親だったら、そんなに幅広い年代ってわけじゃないですよね？",
+        "vi": "Nhưng nếu chỉ trẻ và cha mẹ thì đâu hẳn nhiều độ tuổi?",
+        "key": false
+      },
+      {
+        "label": "Nữ",
+        "meaning": "loại phương án xã hội.",
+        "ja": "そういうテーマに関心があっても、ディスカッションとなると人は集まらないと思いますけど",
+        "vi": "Dù quan tâm chủ đề ấy, nếu phải thảo luận thì tôi nghĩ khó thu hút người.",
+        "key": false
+      },
+      {
+        "label": "Nam 1",
+        "meaning": "giải quyết phản biện và chốt lớp 3.",
+        "ja": "別に親子じゃなくて、高齢の方がお孫さんも連れてきてもいいわけだしね。よし、それでいこう。",
+        "vi": "Không nhất thiết là cha mẹ và con; người cao tuổi cũng có thể đưa cháu đến. Được, chọn phương án ấy.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "知的好奇心",
+        "reading": "ちてきこうきしん",
+        "vi": "Tò mò trí tuệ"
+      },
+      {
+        "ja": "幅広い",
+        "reading": "はばひろい",
+        "vi": "Rộng, đa dạng"
+      },
+      {
+        "ja": "疑似体験",
+        "reading": "ぎじたいけん",
+        "vi": "Trải nghiệm mô phỏng"
+      },
+      {
+        "ja": "付き添う",
+        "reading": "つきそう",
+        "vi": "Đi cùng, hộ tống"
+      },
+      {
+        "ja": "さりげなく",
+        "reading": "さりげなく",
+        "vi": "Một cách tự nhiên"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～となると",
+        "vi": "Khi nói đến / nếu phải…",
+        "connection": "N＋となると",
+        "nuance": "Chuyển từ quan tâm sang điều kiện thực tế khó tham gia.",
+        "ja": "ディスカッションとなると",
+        "translation": "Nếu phải thảo luận.",
+        "example": "実行となると難しい。",
+        "exampleVi": "Khi thực hiện thì khó."
+      },
+      {
+        "pattern": "～わけではない",
+        "vi": "Không hẳn…",
+        "connection": "Thể thường＋わけではない",
+        "nuance": "Nam 2 phản biện độ rộng đối tượng.",
+        "ja": "幅広い年代ってわけじゃない",
+        "translation": "Không hẳn nhiều độ tuổi.",
+        "example": "全員が参加するわけではない。",
+        "exampleVi": "Không phải ai cũng tham gia."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "幅広い世代",
+        "vi": "Tôi muốn nhiều thế hệ hơn tham gia nên nghĩ ra lớp tìm hiểu ngành nghề địa phương.",
+        "role": "Nữ: mục tiêu và đề xuất."
+      },
+      {
+        "ja": "疑似体験",
+        "vi": "Trẻ em và cha mẹ trải nghiệm mô phỏng nhiều nghề và cùng học về ngành nghề địa phương.",
+        "role": "Nữ: phương thức dễ tiếp cận."
+      },
+      {
+        "ja": "幅広い年代ってわけじゃない",
+        "vi": "Nhưng nếu chỉ trẻ và cha mẹ thì đâu hẳn nhiều độ tuổi?",
+        "role": "Nam 2: phản biện phạm vi."
+      },
+      {
+        "ja": "ディスカッションとなると",
+        "vi": "Dù quan tâm chủ đề ấy, nếu phải thảo luận thì tôi nghĩ khó thu hút người.",
+        "role": "Nữ: loại phương án xã hội."
+      },
+      {
+        "ja": "それでいこう",
+        "vi": "Không nhất thiết là cha mẹ và con; người cao tuổi cũng có thể đưa cháu đến. Được, chọn phương án ấy.",
+        "role": "Nam 1: giải quyết phản biện và chốt lớp 3."
+      }
+    ],
+    "biggestTrap": "Nhầm lớp đang có hoặc đề xuất cuối của nam 2 với quyết định chung.",
+    "transferableRule": "Theo dõi mục tiêu đa thế hệ, phản biện và lời chốt それでいこう; ông bà đưa cháu là lập luận của nam 1."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 5,
+    "questionId": "n1-2023-12-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m05-q2-1-booklet.webp",
+      "public/choukai/source/n1-2023-12-m05-g2-9-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はどの梨を選びましたか。",
+      "vi": "Người nữ chọn giống lê nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "ひかり",
+      "vi": "Hikari"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ひかり",
+        "vi": "Hikari",
+        "analysis": "Ngọt đậm, thu hoạch từ tháng 7, cao điểm tháng 8; đúng sở thích nữ."
+      },
+      {
+        "index": 2,
+        "ja": "つき",
+        "vi": "Tsuki",
+        "analysis": "Tháng 9, nhiều nước, vị thanh; nam gợi ý cho nữ nhưng nữ thích ngọt đậm hơn."
+      },
+      {
+        "index": 3,
+        "ja": "ほしぞら",
+        "vi": "Hoshizora",
+        "analysis": "Quả lớn, đẹp, xuất hàng tháng 10–11; lựa chọn cuối của nam."
+      },
+      {
+        "index": 4,
+        "ja": "あさひ",
+        "vi": "Asahi",
+        "analysis": "Thu hoạch cuối tháng 11, bảo quản đến Tết; nam cân nhắc, không phải nữ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "甘みが強いのが特徴です。",
+        "highlight": "甘みが強い",
+        "vi": "Đặc điểm là vị ngọt đậm.",
+        "analysis": "Người giới thiệu: đặc điểm Hikari."
+      },
+      {
+        "ja": "みずみずしさが人気でさっぱりとした味わいです。",
+        "highlight": "さっぱりとした味わい",
+        "vi": "Được ưa thích vì mọng nước và vị thanh.",
+        "analysis": "Người giới thiệu: đặc điểm Tsuki."
+      },
+      {
+        "ja": "それなら「みずみずしい」って言うのがいいんじゃない？",
+        "highlight": "みずみずしい",
+        "vi": "Vậy loại được nói là mọng nước chẳng phải tốt sao?",
+        "analysis": "Nam: gợi ý Tsuki."
+      },
+      {
+        "ja": "うーん、私は甘みが強いって言ってたのがいいな。一つはそれにしようよ。",
+        "highlight": "甘みが強いって言ってたの",
+        "vi": "Ừm, tôi thích loại được nói là ngọt đậm. Một loại chọn cái đó nhé.",
+        "analysis": "Nữ: bác gợi ý và chọn Hikari."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "Người giới thiệu",
+        "meaning": "đặc điểm Hikari.",
+        "ja": "甘みが強いのが特徴です。",
+        "vi": "Đặc điểm là vị ngọt đậm.",
+        "key": false
+      },
+      {
+        "label": "Người giới thiệu",
+        "meaning": "đặc điểm Tsuki.",
+        "ja": "みずみずしさが人気でさっぱりとした味わいです。",
+        "vi": "Được ưa thích vì mọng nước và vị thanh.",
+        "key": false
+      },
+      {
+        "label": "Nam",
+        "meaning": "gợi ý Tsuki.",
+        "ja": "それなら「みずみずしい」って言うのがいいんじゃない？",
+        "vi": "Vậy loại được nói là mọng nước chẳng phải tốt sao?",
+        "key": false
+      },
+      {
+        "label": "Nữ",
+        "meaning": "bác gợi ý và chọn Hikari.",
+        "ja": "うーん、私は甘みが強いって言ってたのがいいな。一つはそれにしようよ。",
+        "vi": "Ừm, tôi thích loại được nói là ngọt đậm. Một loại chọn cái đó nhé.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "梨",
+        "reading": "なし",
+        "vi": "Lê"
+      },
+      {
+        "ja": "甘み",
+        "reading": "あまみ",
+        "vi": "Vị ngọt"
+      },
+      {
+        "ja": "みずみずしい",
+        "reading": "みずみずしい",
+        "vi": "Mọng nước"
+      },
+      {
+        "ja": "喉を潤す",
+        "reading": "のどをうるおす",
+        "vi": "Làm dịu cơn khát"
+      },
+      {
+        "ja": "最盛期",
+        "reading": "さいせいき",
+        "vi": "Thời kỳ cao điểm"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～って言ってた",
+        "vi": "Đã nói là…",
+        "connection": "Thể thường＋って言ってた",
+        "nuance": "Dẫn lại đặc điểm từ phần giới thiệu.",
+        "ja": "甘みが強いって言ってたの",
+        "translation": "Loại được nói là ngọt đậm.",
+        "example": "便利だって言ってた。",
+        "exampleVi": "Đã nói là tiện."
+      },
+      {
+        "pattern": "～にしよう",
+        "vi": "Chọn… nhé",
+        "connection": "N＋にしよう",
+        "nuance": "Chốt một trong hai giống cần đặt.",
+        "ja": "それにしようよ",
+        "translation": "Chọn cái đó nhé.",
+        "example": "これにしよう。",
+        "exampleVi": "Chọn cái này nhé."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "甘みが強い",
+        "vi": "Đặc điểm là vị ngọt đậm.",
+        "role": "Người giới thiệu: đặc điểm Hikari."
+      },
+      {
+        "ja": "さっぱりとした味わい",
+        "vi": "Được ưa thích vì mọng nước và vị thanh.",
+        "role": "Người giới thiệu: đặc điểm Tsuki."
+      },
+      {
+        "ja": "みずみずしい",
+        "vi": "Vậy loại được nói là mọng nước chẳng phải tốt sao?",
+        "role": "Nam: gợi ý Tsuki."
+      },
+      {
+        "ja": "甘みが強いって言ってたの",
+        "vi": "Ừm, tôi thích loại được nói là ngọt đậm. Một loại chọn cái đó nhé.",
+        "role": "Nữ: bác gợi ý và chọn Hikari."
+      }
+    ],
+    "biggestTrap": "Chọn Tsuki vì nam gợi ý phù hợp mùa nóng.",
+    "transferableRule": "Gắn đặc điểm với tên giống và phân biệt người gợi ý với người quyết định."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 5,
+    "questionId": "n1-2023-12-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m05-q2-2-booklet.webp",
+      "public/choukai/source/n1-2023-12-m05-g2-9-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はどの梨を選びましたか。",
+      "vi": "Người nam chọn giống lê nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "ほしぞら",
+      "vi": "Hoshizora"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ひかり",
+        "vi": "Hikari",
+        "analysis": "Ngọt đậm, nữ đã chọn."
+      },
+      {
+        "index": 2,
+        "ja": "つき",
+        "vi": "Tsuki",
+        "analysis": "Mọng nước, nam gợi ý cho nữ chứ không chọn cho mình."
+      },
+      {
+        "index": 3,
+        "ja": "ほしぞら",
+        "vi": "Hoshizora",
+        "analysis": "Quả lớn, đẹp, thường dùng làm quà; nam cuối cùng thích vẻ ngoài sang trọng."
+      },
+      {
+        "index": 4,
+        "ja": "あさひ",
+        "vi": "Asahi",
+        "analysis": "Bảo quản được đến Tết; nam cân nhắc ban đầu nhưng đổi ý."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "「星空」はかなり大きめの梨で、10月から11月まで出荷されます。",
+        "highlight": "かなり大きめ",
+        "vi": "Hoshizora là giống lê khá lớn, xuất hàng từ tháng 10 đến 11.",
+        "analysis": "Người giới thiệu: nhận diện giống."
+      },
+      {
+        "ja": "味はもちろん、見栄えの良さから贈答品としてもよく利用されています。",
+        "highlight": "贈答品として",
+        "vi": "Không chỉ ngon mà còn đẹp nên thường dùng làm quà.",
+        "analysis": "Người giới thiệu: đặc điểm quyết định."
+      },
+      {
+        "ja": "保存がきき、お正月にも楽しめるというので人気が出てきました。",
+        "highlight": "お正月にも楽しめる",
+        "vi": "Có thể bảo quản và thưởng thức dịp Tết nên ngày càng được ưa chuộng.",
+        "analysis": "Người giới thiệu: Asahi."
+      },
+      {
+        "ja": "僕はお正月に食べられるっていうのもいいけど。",
+        "highlight": "いいけど",
+        "vi": "Loại ăn được dịp Tết cũng hay nhưng…",
+        "analysis": "Nam: cân nhắc Asahi, chưa chốt."
+      },
+      {
+        "ja": "うーん、でも見た目にも立派っていうのがやっぱりいいな。贈り物にするようなものを自分で注文するって何だか贅沢でいいよね。",
+        "highlight": "見た目にも立派",
+        "vi": "Nhưng tôi vẫn thích loại có vẻ ngoài đẹp. Tự đặt thứ thường dùng làm quà thấy thật sang trọng.",
+        "analysis": "Nam: đổi sang Hoshizora."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "Người giới thiệu",
+        "meaning": "nhận diện giống.",
+        "ja": "「星空」はかなり大きめの梨で、10月から11月まで出荷されます。",
+        "vi": "Hoshizora là giống lê khá lớn, xuất hàng từ tháng 10 đến 11.",
+        "key": false
+      },
+      {
+        "label": "Người giới thiệu",
+        "meaning": "đặc điểm quyết định.",
+        "ja": "味はもちろん、見栄えの良さから贈答品としてもよく利用されています。",
+        "vi": "Không chỉ ngon mà còn đẹp nên thường dùng làm quà.",
+        "key": false
+      },
+      {
+        "label": "Người giới thiệu",
+        "meaning": "Asahi.",
+        "ja": "保存がきき、お正月にも楽しめるというので人気が出てきました。",
+        "vi": "Có thể bảo quản và thưởng thức dịp Tết nên ngày càng được ưa chuộng.",
+        "key": false
+      },
+      {
+        "label": "Nam",
+        "meaning": "cân nhắc Asahi, chưa chốt.",
+        "ja": "僕はお正月に食べられるっていうのもいいけど。",
+        "vi": "Loại ăn được dịp Tết cũng hay nhưng…",
+        "key": false
+      },
+      {
+        "label": "Nam",
+        "meaning": "đổi sang Hoshizora.",
+        "ja": "うーん、でも見た目にも立派っていうのがやっぱりいいな。贈り物にするようなものを自分で注文するって何だか贅沢でいいよね。",
+        "vi": "Nhưng tôi vẫn thích loại có vẻ ngoài đẹp. Tự đặt thứ thường dùng làm quà thấy thật sang trọng.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "見栄え",
+        "reading": "みばえ",
+        "vi": "Vẻ ngoài bắt mắt"
+      },
+      {
+        "ja": "贈答品",
+        "reading": "ぞうとうひん",
+        "vi": "Quà biếu"
+      },
+      {
+        "ja": "保存がきく",
+        "reading": "ほぞんがきく",
+        "vi": "Bảo quản được lâu"
+      },
+      {
+        "ja": "立派",
+        "reading": "りっぱ",
+        "vi": "Đẹp, ấn tượng"
+      },
+      {
+        "ja": "贅沢",
+        "reading": "ぜいたく",
+        "vi": "Sang trọng, xa xỉ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～はもちろん",
+        "vi": "Không chỉ…",
+        "connection": "N＋はもちろん",
+        "nuance": "Bổ sung ưu điểm ngoại hình ngoài hương vị.",
+        "ja": "味はもちろん",
+        "translation": "Hương vị thì khỏi nói.",
+        "example": "品質はもちろん、価格も重要だ。",
+        "exampleVi": "Không chỉ chất lượng, giá cũng quan trọng."
+      },
+      {
+        "pattern": "～もいいけど",
+        "vi": "… cũng hay nhưng…",
+        "connection": "N／thể thường＋もいいけど",
+        "nuance": "Báo hiệu cân nhắc rồi chuyển lựa chọn.",
+        "ja": "お正月に食べられるっていうのもいいけど",
+        "translation": "Ăn được dịp Tết cũng hay nhưng…",
+        "example": "電車もいいけど、バスにしよう。",
+        "exampleVi": "Tàu cũng hay nhưng chọn xe buýt nhé."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "かなり大きめ",
+        "vi": "Hoshizora là giống lê khá lớn, xuất hàng từ tháng 10 đến 11.",
+        "role": "Người giới thiệu: nhận diện giống."
+      },
+      {
+        "ja": "贈答品として",
+        "vi": "Không chỉ ngon mà còn đẹp nên thường dùng làm quà.",
+        "role": "Người giới thiệu: đặc điểm quyết định."
+      },
+      {
+        "ja": "お正月にも楽しめる",
+        "vi": "Có thể bảo quản và thưởng thức dịp Tết nên ngày càng được ưa chuộng.",
+        "role": "Người giới thiệu: Asahi."
+      },
+      {
+        "ja": "いいけど",
+        "vi": "Loại ăn được dịp Tết cũng hay nhưng…",
+        "role": "Nam: cân nhắc Asahi, chưa chốt."
+      },
+      {
+        "ja": "見た目にも立派",
+        "vi": "Nhưng tôi vẫn thích loại có vẻ ngoài đẹp. Tự đặt thứ thường dùng làm quà thấy thật sang trọng.",
+        "role": "Nam: đổi sang Hoshizora."
+      }
+    ],
+    "biggestTrap": "Chọn Asahi vì nghe nam nhắc Tết trước.",
+    "transferableRule": "Theo dõi けど、でも、やっぱり và nối đặc điểm làm quà với Hoshizora."
   }
 ]
