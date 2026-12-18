@@ -36,6 +36,7 @@ import { addChoukaiFlashcard, choukaiFlashcard, choukaiFlashcardFields } from '.
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
 import { dokkaiTrainingShell, mountDokkaiTraining } from './dokkai-training.js'
+import { practiceDestination, practiceHashForLevel } from './dokkai-training-route.js'
 
 import { attachDictionary, dictionaryDeckView, dictionaryRoute } from './dictionary-ui.js'
 import { createDictionarySupplement, createJMdict, dictionaryKey } from './shared-dictionary.js'
@@ -50,10 +51,12 @@ const pet = createPetPlayer(root)
 const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
-function readingRoute(ctx) {
-  if (ctx.level === 'N2') return dokkaiReading(ctx)
-  const normal = views.reading(ctx)
-  return ctx.level === 'N1' && !ctx.needsUnlock ? dokkaiTrainingShell(normal) : normal
+function practiceRoute(ctx) {
+  switch (practiceDestination(ctx)) {
+    case 'training': return dokkaiTrainingShell()
+    case 'unlock': return views.unlock(ctx)
+    default: return views.practiceView(ctx)
+  }
 }
 
 const routes = {
@@ -61,11 +64,11 @@ const routes = {
   media: mediaView,
   flashcard: () => '<section class="flashcard" data-flashcard><p data-fc-status role="status">読み込み中…</p></section>',
   kanji: netKanjiView,
-  today: views.today, adventure: adventureView, learn: views.learn, practice: views.practiceView, library: views.library,
+  today: views.today, adventure: adventureView, learn: views.learn, practice: practiceRoute, library: views.library,
   progress: views.progress, review: views.review,
   'my-dictionary': ctx => dictionaryDeckView(ctx, dictionarySessions.get(ctx.level)),
   'dictionary-detail': dictionaryDetailView,
-  reading: readingRoute, settings: views.settings,
+  reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
   choukai: choukaiView,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
@@ -223,6 +226,8 @@ function render(petEvent) {
   if (route() === 'choukai') level = choukaiRoute(location.hash).level ?? level
   if (dokkaiLocation(location.hash)) level = 'N2'
   if (route() === 'adventure' || /^#review\/n3(?:\/|$)/.test(location.hash)) level = 'N3'
+  const practiceHash = practiceHashForLevel(location.hash, level)
+  if (practiceHash !== location.hash) history.replaceState(history.state, '', practiceHash)
   try { sessionStorage.setItem(levelStorageKey, level) } catch { /* Storage may be unavailable. */ }
   const ctx = context()
   unmountAdventure?.()
