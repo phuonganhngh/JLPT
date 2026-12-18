@@ -39602,5 +39602,1529 @@
     ],
     "biggestTrap": "Không nhầm chủ thể 私 với 山田さん. Ngoại lệ nguồn: đáp án đăng ký 3 trái với script và hình; đáp án theo hội thoại là 2.",
     "transferableRule": "Gắn từng nhiệm vụ với đúng người và thời điểm; khi đáp án nguồn xung đột, giữ riêng đáp án chấm điểm và kết luận ngữ nghĩa."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長は取り組みの意外な効果はなんだと言っていますか。",
+      "vi": "Giám đốc nói hiệu quả bất ngờ của sáng kiến là gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "業務の効率化が進んだ",
+      "vi": "Hiệu suất công việc được cải thiện"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "仕事のオンとオフが切り替えやすくなった",
+        "vi": "Dễ chuyển giữa trạng thái làm việc và nghỉ ngơi",
+        "analysis": "Đây là mục đích ban đầu, không phải hiệu quả bất ngờ."
+      },
+      {
+        "index": 2,
+        "ja": "業務の効率化が進んだ",
+        "vi": "Hiệu suất công việc được cải thiện",
+        "analysis": "Đúng: tập trung hơn, hiệu suất tăng và làm thêm giảm; được gọi là ảnh hưởng ngoài dự kiến."
+      },
+      {
+        "index": 3,
+        "ja": "社員の健康が促進された",
+        "vi": "Sức khỏe nhân viên được cải thiện",
+        "analysis": "Mới là triển vọng, chưa được khẳng định đã xảy ra."
+      },
+      {
+        "index": 4,
+        "ja": "よりよい人材の確保につながった",
+        "vi": "Dẫn đến tuyển được nhân lực tốt hơn",
+        "analysis": "Mới là kỳ vọng từ danh tiếng bên ngoài."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "オンとオフを切り替えることが当初の目的でした。",
+        "highlight": "当初の目的",
+        "vi": "Chuyển giữa trạng thái làm việc và nghỉ ngơi là mục đích ban đầu.",
+        "analysis": "Loại phương án 1."
+      },
+      {
+        "ja": "業務の効率化が進み、残業も減るなど、思いがけない影響がありました。",
+        "highlight": "思いがけない影響",
+        "vi": "Hiệu suất công việc tăng, làm thêm giảm, tạo ra ảnh hưởng ngoài dự kiến.",
+        "analysis": "Kết quả thực tế, đáp án 2."
+      },
+      {
+        "ja": "社員の健康の促進も望めるのではないかと思っています。",
+        "highlight": "望めるのではないか",
+        "vi": "Tôi nghĩ có thể kỳ vọng cải thiện sức khỏe nhân viên.",
+        "analysis": "Chưa xác nhận kết quả."
+      },
+      {
+        "ja": "よりよい人材の確保につながるとよいなと期待しています。",
+        "highlight": "期待しています",
+        "vi": "Tôi kỳ vọng điều đó sẽ giúp thu hút nhân lực tốt hơn.",
+        "analysis": "Kỳ vọng tương lai."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "目的",
+        "meaning": "Loại phương án 1.",
+        "ja": "オンとオフを切り替えることが当初の目的でした。",
+        "vi": "Chuyển giữa trạng thái làm việc và nghỉ ngơi là mục đích ban đầu.",
+        "key": false
+      },
+      {
+        "label": "結果",
+        "meaning": "Kết quả thực tế, đáp án 2.",
+        "ja": "業務の効率化が進み、残業も減るなど、思いがけない影響がありました。",
+        "vi": "Hiệu suất công việc tăng, làm thêm giảm, tạo ra ảnh hưởng ngoài dự kiến.",
+        "key": true
+      },
+      {
+        "label": "見込み",
+        "meaning": "Chưa xác nhận kết quả.",
+        "ja": "社員の健康の促進も望めるのではないかと思っています。",
+        "vi": "Tôi nghĩ có thể kỳ vọng cải thiện sức khỏe nhân viên.",
+        "key": false
+      },
+      {
+        "label": "期待",
+        "meaning": "Kỳ vọng tương lai.",
+        "ja": "よりよい人材の確保につながるとよいなと期待しています。",
+        "vi": "Tôi kỳ vọng điều đó sẽ giúp thu hút nhân lực tốt hơn.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "座禅",
+        "reading": "ざぜん",
+        "vi": "Thiền tọa"
+      },
+      {
+        "ja": "導入",
+        "reading": "どうにゅう",
+        "vi": "Đưa vào áp dụng"
+      },
+      {
+        "ja": "静寂",
+        "reading": "せいじゃく",
+        "vi": "Sự tĩnh lặng"
+      },
+      {
+        "ja": "当初",
+        "reading": "とうしょ",
+        "vi": "Ban đầu"
+      },
+      {
+        "ja": "効率化",
+        "reading": "こうりつか",
+        "vi": "Nâng cao hiệu suất"
+      },
+      {
+        "ja": "残業",
+        "reading": "ざんぎょう",
+        "vi": "Làm thêm giờ"
+      },
+      {
+        "ja": "思いがけない",
+        "reading": "おもいがけない",
+        "vi": "Ngoài dự kiến"
+      },
+      {
+        "ja": "人材の確保",
+        "reading": "じんざいのかくほ",
+        "vi": "Đảm bảo nguồn nhân lực"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～うちに",
+        "vi": "Trong quá trình…",
+        "connection": "V thường＋うちに",
+        "nuance": "Thay đổi phát sinh khi tiếp tục hành động.",
+        "ja": "朝の座禅を続けていくうちに",
+        "translation": "Trong quá trình duy trì thiền buổi sáng.",
+        "example": "練習を続けるうちに慣れた。",
+        "exampleVi": "Dần quen trong quá trình luyện tập."
+      },
+      {
+        "pattern": "～にまして",
+        "vi": "Hơn cả…",
+        "connection": "N＋にまして",
+        "nuance": "So sánh mức độ tăng so với trước.",
+        "ja": "以前にまして",
+        "translation": "Hơn trước.",
+        "example": "以前にまして需要が高まった。",
+        "exampleVi": "Nhu cầu tăng hơn trước."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "あったんですね",
+        "standard": "あったのですね",
+        "vi": "Thì ra đã có…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "当初の目的",
+        "vi": "Chuyển giữa trạng thái làm việc và nghỉ ngơi là mục đích ban đầu.",
+        "role": "Loại phương án 1."
+      },
+      {
+        "ja": "思いがけない影響",
+        "vi": "Hiệu suất công việc tăng, làm thêm giảm, tạo ra ảnh hưởng ngoài dự kiến.",
+        "role": "Kết quả thực tế, đáp án 2."
+      },
+      {
+        "ja": "望めるのではないか",
+        "vi": "Tôi nghĩ có thể kỳ vọng cải thiện sức khỏe nhân viên.",
+        "role": "Chưa xác nhận kết quả."
+      },
+      {
+        "ja": "期待しています",
+        "vi": "Tôi kỳ vọng điều đó sẽ giúp thu hút nhân lực tốt hơn.",
+        "role": "Kỳ vọng tương lai."
+      }
+    ],
+    "biggestTrap": "Nhầm mục tiêu ban đầu hoặc kỳ vọng tương lai với kết quả đã xảy ra.",
+    "transferableRule": "Khi hỏi 意外な効果, tìm kết quả thực tế đi cùng 思いがけない・予想外, loại 期待 và 望める."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は引っ越し料金を抑えるためにどうしたと言っていますか。",
+      "vi": "Người nam nói đã làm gì để giảm chi phí chuyển nhà?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "荷造りをすべて自分でした",
+      "vi": "Tự đóng gói toàn bộ đồ đạc"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "安いと評判の業者に頼んだ",
+        "vi": "Thuê đơn vị nổi tiếng giá rẻ",
+        "analysis": "Định thuê nhưng bỏ ý định vì đánh giá công việc cẩu thả."
+      },
+      {
+        "index": 2,
+        "ja": "平日に引っ越しをした",
+        "vi": "Chuyển nhà ngày thường",
+        "analysis": "Ngày thường rẻ hơn nhưng thực tế chuyển cuối tuần."
+      },
+      {
+        "index": 3,
+        "ja": "荷造りをすべて自分でした",
+        "vi": "Tự đóng gói toàn bộ đồ đạc",
+        "analysis": "Đúng: từ bỏ dịch vụ đóng gói để tiết kiệm."
+      },
+      {
+        "index": 4,
+        "ja": "いらない家電を自分で処分した",
+        "vi": "Tự xử lý đồ điện gia dụng không cần",
+        "analysis": "Chỉ là lời khuyên cho người khác; bản thân không có đồ cần bỏ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "前に頼んだことのある業者にお願いしました。",
+        "highlight": "前に頼んだことのある業者",
+        "vi": "Tôi thuê đơn vị từng sử dụng trước đây.",
+        "analysis": "Không chọn đơn vị giá rẻ mới."
+      },
+      {
+        "ja": "今回はどうしても引っ越しの日が週末になっちゃって",
+        "highlight": "週末になっちゃって",
+        "vi": "Lần này bất đắc dĩ phải chuyển vào cuối tuần.",
+        "analysis": "Loại ngày thường."
+      },
+      {
+        "ja": "荷造りを頼めるサービスもあって、頼みたかったんですけど、やめました。",
+        "highlight": "やめました",
+        "vi": "Có dịch vụ đóng gói, tôi muốn thuê nhưng đã thôi.",
+        "analysis": "Tự đóng gói là cách tiết kiệm."
+      },
+      {
+        "ja": "僕はなかったんですけど",
+        "highlight": "僕はなかった",
+        "vi": "Riêng tôi thì không có.",
+        "analysis": "Việc bỏ đồ điện chỉ là lời khuyên."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "断念",
+        "meaning": "Không chọn đơn vị giá rẻ mới.",
+        "ja": "前に頼んだことのある業者にお願いしました。",
+        "vi": "Tôi thuê đơn vị từng sử dụng trước đây.",
+        "key": false
+      },
+      {
+        "label": "制約",
+        "meaning": "Loại ngày thường.",
+        "ja": "今回はどうしても引っ越しの日が週末になっちゃって",
+        "vi": "Lần này bất đắc dĩ phải chuyển vào cuối tuần.",
+        "key": false
+      },
+      {
+        "label": "節約",
+        "meaning": "Tự đóng gói là cách tiết kiệm.",
+        "ja": "荷造りを頼めるサービスもあって、頼みたかったんですけど、やめました。",
+        "vi": "Có dịch vụ đóng gói, tôi muốn thuê nhưng đã thôi.",
+        "key": true
+      },
+      {
+        "label": "助言",
+        "meaning": "Việc bỏ đồ điện chỉ là lời khuyên.",
+        "ja": "僕はなかったんですけど",
+        "vi": "Riêng tôi thì không có.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "引っ越し",
+        "reading": "ひっこし",
+        "vi": "Chuyển nhà"
+      },
+      {
+        "ja": "料金を抑える",
+        "reading": "りょうきんをおさえる",
+        "vi": "Kiềm chế chi phí"
+      },
+      {
+        "ja": "業者",
+        "reading": "ぎょうしゃ",
+        "vi": "Đơn vị cung cấp dịch vụ"
+      },
+      {
+        "ja": "口コミ",
+        "reading": "くちコミ",
+        "vi": "Đánh giá truyền miệng"
+      },
+      {
+        "ja": "雑",
+        "reading": "ざつ",
+        "vi": "Cẩu thả"
+      },
+      {
+        "ja": "荷造り",
+        "reading": "にづくり",
+        "vi": "Đóng gói hành lý"
+      },
+      {
+        "ja": "処分",
+        "reading": "しょぶん",
+        "vi": "Xử lý, bỏ đi"
+      },
+      {
+        "ja": "高くつく",
+        "reading": "たかくつく",
+        "vi": "Tốn kém"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようと思った",
+        "vi": "Đã định làm…",
+        "connection": "V ý chí＋と思った",
+        "nuance": "Ý định quá khứ, chưa chắc thực hiện.",
+        "ja": "業者に頼もうと思ったんですが",
+        "translation": "Đã định thuê đơn vị nhưng…",
+        "example": "電話しようと思ったが、やめた。",
+        "exampleVi": "Định gọi nhưng thôi."
+      },
+      {
+        "pattern": "～た方がいい",
+        "vi": "Nên làm…",
+        "connection": "Vた＋方がいい",
+        "nuance": "Lời khuyên, không chứng minh đã làm.",
+        "ja": "自分で処分の手続きをした方がいい",
+        "translation": "Nên tự làm thủ tục xử lý.",
+        "example": "早めに予約した方がいい。",
+        "exampleVi": "Nên đặt trước."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "なっちゃって",
+        "standard": "なってしまって",
+        "vi": "Đành thành…"
+      },
+      {
+        "ja": "あったんで",
+        "standard": "あったので",
+        "vi": "Vì có…"
+      },
+      {
+        "ja": "高くついちゃう",
+        "standard": "高くついてしまう",
+        "vi": "Thành ra tốn kém"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "前に頼んだことのある業者",
+        "vi": "Tôi thuê đơn vị từng sử dụng trước đây.",
+        "role": "Không chọn đơn vị giá rẻ mới."
+      },
+      {
+        "ja": "週末になっちゃって",
+        "vi": "Lần này bất đắc dĩ phải chuyển vào cuối tuần.",
+        "role": "Loại ngày thường."
+      },
+      {
+        "ja": "やめました",
+        "vi": "Có dịch vụ đóng gói, tôi muốn thuê nhưng đã thôi.",
+        "role": "Tự đóng gói là cách tiết kiệm."
+      },
+      {
+        "ja": "僕はなかった",
+        "vi": "Riêng tôi thì không có.",
+        "role": "Việc bỏ đồ điện chỉ là lời khuyên."
+      }
+    ],
+    "biggestTrap": "Ba phương án sai đều được nhắc đến như dự định, điều kiện hoặc lời khuyên.",
+    "transferableRule": "Hỏi どうした thì theo dõi hành động thực tế sau けど・が, không chọn ý định bị hủy."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "館長はこの美術館を建てた目的は何だと言っていますか。",
+      "vi": "Giám đốc bảo tàng nói mục đích xây bảo tàng này là gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "原稿の保存場所を確保するため",
+      "vi": "Đảm bảo nơi lưu giữ bản thảo"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "漫画のファンを観光客として集めるため",
+        "vi": "Thu hút fan manga làm khách du lịch",
+        "analysis": "Được fan quan tâm là bối cảnh hiện tại, không phải mục đích xây dựng."
+      },
+      {
+        "index": 2,
+        "ja": "原稿の保存場所を確保するため",
+        "vi": "Đảm bảo nơi lưu giữ bản thảo",
+        "analysis": "Đúng: lo bản thảo có giá trị bị đánh cắp nếu không bảo quản."
+      },
+      {
+        "index": 3,
+        "ja": "手書きの原稿の魅力を伝えるため",
+        "vi": "Truyền tải sức hấp dẫn của bản thảo viết tay",
+        "analysis": "Giá trị được công nhận là nguyên nhân dẫn đến nhu cầu bảo quản, không phải mục đích truyền bá."
+      },
+      {
+        "index": 4,
+        "ja": "漫画の文化的価値を高めるため",
+        "vi": "Nâng cao giá trị văn hóa manga",
+        "analysis": "Đóng góp văn hóa là lý do được trợ cấp, không phải mục đích trực tiếp của người sáng lập."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "紙屑も同然の扱いだったそうです。",
+        "highlight": "紙屑も同然",
+        "vi": "Nghe nói từng bị đối xử như giấy vụn.",
+        "analysis": "Giá trị bản thảo trước đây thấp."
+      },
+      {
+        "ja": "高額で取引きされるようになりました。",
+        "highlight": "高額で取引き",
+        "vi": "Bắt đầu được giao dịch với giá cao.",
+        "analysis": "Phát sinh nguy cơ bảo quản."
+      },
+      {
+        "ja": "きちんと保管する場所がないと、盗まれたりするなんてこともあるんじゃないか",
+        "highlight": "保管する場所がないと",
+        "vi": "Nếu không có nơi bảo quản tử tế thì có thể bị đánh cắp.",
+        "analysis": "Vấn đề cần giải quyết."
+      },
+      {
+        "ja": "美術館を設立し、保管することにしました。",
+        "highlight": "設立し、保管する",
+        "vi": "Đã quyết định thành lập bảo tàng và lưu giữ.",
+        "analysis": "Mục đích trực tiếp."
+      },
+      {
+        "ja": "日本の漫画文化に貢献するものとして",
+        "highlight": "漫画文化に貢献",
+        "vi": "Với tư cách hoạt động đóng góp cho văn hóa manga Nhật.",
+        "analysis": "Cơ sở nhận trợ cấp."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "背景",
+        "meaning": "Giá trị bản thảo trước đây thấp.",
+        "ja": "紙屑も同然の扱いだったそうです。",
+        "vi": "Nghe nói từng bị đối xử như giấy vụn.",
+        "key": false
+      },
+      {
+        "label": "変化",
+        "meaning": "Phát sinh nguy cơ bảo quản.",
+        "ja": "高額で取引きされるようになりました。",
+        "vi": "Bắt đầu được giao dịch với giá cao.",
+        "key": false
+      },
+      {
+        "label": "危機",
+        "meaning": "Vấn đề cần giải quyết.",
+        "ja": "きちんと保管する場所がないと、盗まれたりするなんてこともあるんじゃないか",
+        "vi": "Nếu không có nơi bảo quản tử tế thì có thể bị đánh cắp.",
+        "key": true
+      },
+      {
+        "label": "目的",
+        "meaning": "Mục đích trực tiếp.",
+        "ja": "美術館を設立し、保管することにしました。",
+        "vi": "Đã quyết định thành lập bảo tàng và lưu giữ.",
+        "key": true
+      },
+      {
+        "label": "支援",
+        "meaning": "Cơ sở nhận trợ cấp.",
+        "ja": "日本の漫画文化に貢献するものとして",
+        "vi": "Với tư cách hoạt động đóng góp cho văn hóa manga Nhật.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "原稿",
+        "reading": "げんこう",
+        "vi": "Bản thảo"
+      },
+      {
+        "ja": "紙屑",
+        "reading": "かみくず",
+        "vi": "Giấy vụn"
+      },
+      {
+        "ja": "手書き",
+        "reading": "てがき",
+        "vi": "Viết/vẽ tay"
+      },
+      {
+        "ja": "高額",
+        "reading": "こうがく",
+        "vi": "Giá trị cao"
+      },
+      {
+        "ja": "保管",
+        "reading": "ほかん",
+        "vi": "Bảo quản"
+      },
+      {
+        "ja": "危機感",
+        "reading": "ききかん",
+        "vi": "Cảm giác nguy cơ"
+      },
+      {
+        "ja": "賛同",
+        "reading": "さんどう",
+        "vi": "Đồng tình"
+      },
+      {
+        "ja": "寄贈",
+        "reading": "きぞう",
+        "vi": "Hiến tặng"
+      },
+      {
+        "ja": "助成",
+        "reading": "じょせい",
+        "vi": "Trợ cấp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～も同然",
+        "vi": "Chẳng khác gì…",
+        "connection": "N＋も同然",
+        "nuance": "Nhấn mạnh gần như tương đương.",
+        "ja": "紙屑も同然の扱い",
+        "translation": "Bị đối xử như giấy vụn.",
+        "example": "失敗も同然だ。",
+        "exampleVi": "Gần như thất bại."
+      },
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách…",
+        "connection": "N＋として",
+        "nuance": "Nêu vai trò hoặc cơ sở đánh giá.",
+        "ja": "貢献するものとして",
+        "translation": "Với tư cách hoạt động đóng góp.",
+        "example": "文化施設として認められた。",
+        "exampleVi": "Được công nhận là cơ sở văn hóa."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "あるんじゃないか",
+        "standard": "あるのではないか",
+        "vi": "Có lẽ có khả năng…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "紙屑も同然",
+        "vi": "Nghe nói từng bị đối xử như giấy vụn.",
+        "role": "Giá trị bản thảo trước đây thấp."
+      },
+      {
+        "ja": "高額で取引き",
+        "vi": "Bắt đầu được giao dịch với giá cao.",
+        "role": "Phát sinh nguy cơ bảo quản."
+      },
+      {
+        "ja": "保管する場所がないと",
+        "vi": "Nếu không có nơi bảo quản tử tế thì có thể bị đánh cắp.",
+        "role": "Vấn đề cần giải quyết."
+      },
+      {
+        "ja": "設立し、保管する",
+        "vi": "Đã quyết định thành lập bảo tàng và lưu giữ.",
+        "role": "Mục đích trực tiếp."
+      },
+      {
+        "ja": "漫画文化に貢献",
+        "vi": "Với tư cách hoạt động đóng góp cho văn hóa manga Nhật.",
+        "role": "Cơ sở nhận trợ cấp."
+      }
+    ],
+    "biggestTrap": "Chọn giá trị văn hóa vì được nhắc cuối, dù đó là căn cứ hỗ trợ.",
+    "transferableRule": "Tìm vấn đề dẫn đến quyết định thành lập, phân biệt mục đích trực tiếp và lợi ích xã hội."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長は客に何が一番喜ばれていると言っていますか。",
+      "vi": "Giám đốc nói khách hàng hài lòng nhất về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "利益が増えたこと",
+      "vi": "Lợi nhuận tăng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "氷を積む作業の負担がなくなったこと",
+        "vi": "Không còn gánh nặng chất đá lên tàu",
+        "analysis": "Là lợi ích vận hành và nguyên nhân giảm chi phí, nhưng không phải điểm được nhấn mạnh nhất."
+      },
+      {
+        "index": 2,
+        "ja": "利益が増えたこと",
+        "vi": "Lợi nhuận tăng",
+        "analysis": "Đúng: cùng lượng cá nhưng giảm chi phí nên kỳ vọng lợi nhuận cao hơn; được đánh giá tốt nhất."
+      },
+      {
+        "index": 3,
+        "ja": "海水から質のよい氷が作れること",
+        "vi": "Tạo đá chất lượng tốt từ nước biển",
+        "analysis": "Đặc tính sản phẩm, không phải điểm được khách đánh giá cao nhất."
+      },
+      {
+        "index": 4,
+        "ja": "魚に傷がつかなくなったこと",
+        "vi": "Cá không còn bị trầy xước",
+        "analysis": "Script chỉ nói cá ít bị hư hại hơn, không khẳng định hoàn toàn không bị thương."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "手ごろな価格で小型の船にも設置できるサイズが最大の特徴です。",
+        "highlight": "最大の特徴",
+        "vi": "Đặc điểm lớn nhất là giá hợp lý và kích thước lắp được trên tàu nhỏ.",
+        "analysis": "Đặc điểm sản phẩm khác lợi ích khách hàng."
+      },
+      {
+        "ja": "燃料費などのコストが削減できます。",
+        "highlight": "コストが削減",
+        "vi": "Có thể giảm chi phí như nhiên liệu.",
+        "analysis": "Nguyên nhân tăng lợi nhuận."
+      },
+      {
+        "ja": "取れる魚の量は同じでも、高い利益が見込めるわけです。",
+        "highlight": "高い利益が見込める",
+        "vi": "Dù lượng cá đánh bắt không đổi, có thể kỳ vọng lợi nhuận cao.",
+        "analysis": "Đáp án 2."
+      },
+      {
+        "ja": "何より、この点が好評を得ています。",
+        "highlight": "何より、この点",
+        "vi": "Trên hết, điểm này được đánh giá cao.",
+        "analysis": "Chỉ lợi nhuận ở câu trước."
+      },
+      {
+        "ja": "痛むことも少ないんですよ。",
+        "highlight": "少ない",
+        "vi": "Cá cũng ít bị hư hại hơn.",
+        "analysis": "Lợi ích bổ sung, không tuyệt đối."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "特徴",
+        "meaning": "Đặc điểm sản phẩm khác lợi ích khách hàng.",
+        "ja": "手ごろな価格で小型の船にも設置できるサイズが最大の特徴です。",
+        "vi": "Đặc điểm lớn nhất là giá hợp lý và kích thước lắp được trên tàu nhỏ.",
+        "key": false
+      },
+      {
+        "label": "削減",
+        "meaning": "Nguyên nhân tăng lợi nhuận.",
+        "ja": "燃料費などのコストが削減できます。",
+        "vi": "Có thể giảm chi phí như nhiên liệu.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "Đáp án 2.",
+        "ja": "取れる魚の量は同じでも、高い利益が見込めるわけです。",
+        "vi": "Dù lượng cá đánh bắt không đổi, có thể kỳ vọng lợi nhuận cao.",
+        "key": true
+      },
+      {
+        "label": "強調",
+        "meaning": "Chỉ lợi nhuận ở câu trước.",
+        "ja": "何より、この点が好評を得ています。",
+        "vi": "Trên hết, điểm này được đánh giá cao.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Lợi ích bổ sung, không tuyệt đối.",
+        "ja": "痛むことも少ないんですよ。",
+        "vi": "Cá cũng ít bị hư hại hơn.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "製氷機",
+        "reading": "せいひょうき",
+        "vi": "Máy làm đá"
+      },
+      {
+        "ja": "殺到",
+        "reading": "さっとう",
+        "vi": "Đổ dồn"
+      },
+      {
+        "ja": "手ごろ",
+        "reading": "てごろ",
+        "vi": "Vừa phải, hợp lý"
+      },
+      {
+        "ja": "鮮度保持",
+        "reading": "せんどほじ",
+        "vi": "Giữ độ tươi"
+      },
+      {
+        "ja": "従来",
+        "reading": "じゅうらい",
+        "vi": "Trước đây"
+      },
+      {
+        "ja": "削減",
+        "reading": "さくげん",
+        "vi": "Cắt giảm"
+      },
+      {
+        "ja": "見込む",
+        "reading": "みこむ",
+        "vi": "Dự kiến"
+      },
+      {
+        "ja": "好評",
+        "reading": "こうひょう",
+        "vi": "Đánh giá tốt"
+      },
+      {
+        "ja": "隙間",
+        "reading": "すきま",
+        "vi": "Khe hở"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～なくて済む",
+        "vi": "Không cần phải…",
+        "connection": "Vない bỏ い＋くて済む",
+        "nuance": "Tránh được công việc hoặc gánh nặng.",
+        "ja": "氷を積まなくて済む",
+        "translation": "Không cần chất đá.",
+        "example": "出張しなくて済む。",
+        "exampleVi": "Không cần đi công tác."
+      },
+      {
+        "pattern": "～わけだ",
+        "vi": "Vì vậy có thể hiểu rằng…",
+        "connection": "Thể thường＋わけだ",
+        "nuance": "Kết luận logic từ nguyên nhân.",
+        "ja": "高い利益が見込めるわけです",
+        "translation": "Vì vậy có thể kỳ vọng lợi nhuận cao.",
+        "example": "費用が減るので利益が増えるわけだ。",
+        "exampleVi": "Chi phí giảm nên lợi nhuận tăng."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "やっぱり",
+        "standard": "やはり",
+        "vi": "Quả nhiên, vẫn là"
+      },
+      {
+        "ja": "んですよ",
+        "standard": "のですよ",
+        "vi": "Đấy, giải thích"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "最大の特徴",
+        "vi": "Đặc điểm lớn nhất là giá hợp lý và kích thước lắp được trên tàu nhỏ.",
+        "role": "Đặc điểm sản phẩm khác lợi ích khách hàng."
+      },
+      {
+        "ja": "コストが削減",
+        "vi": "Có thể giảm chi phí như nhiên liệu.",
+        "role": "Nguyên nhân tăng lợi nhuận."
+      },
+      {
+        "ja": "高い利益が見込める",
+        "vi": "Dù lượng cá đánh bắt không đổi, có thể kỳ vọng lợi nhuận cao.",
+        "role": "Đáp án 2."
+      },
+      {
+        "ja": "何より、この点",
+        "vi": "Trên hết, điểm này được đánh giá cao.",
+        "role": "Chỉ lợi nhuận ở câu trước."
+      },
+      {
+        "ja": "少ない",
+        "vi": "Cá cũng ít bị hư hại hơn.",
+        "role": "Lợi ích bổ sung, không tuyệt đối."
+      }
+    ],
+    "biggestTrap": "Nhầm 最大の特徴 với 一番喜ばれている hoặc chọn lợi ích kỹ thuật thay cho giá trị thương mại.",
+    "transferableRule": "Nghe つまり・何より・この点 để nối nguyên nhân giảm chi phí với kết quả lợi nhuận."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "高校生は優勝できた理由は何だと言っていますか。",
+      "vi": "Học sinh nói lý do có thể giành chiến thắng là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "子供たちの意見を基に改良したこと",
+      "vi": "Cải tiến dựa trên ý kiến trẻ em"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "虫好きの人が何が欲しいか調べたこと",
+        "vi": "Khảo sát người yêu côn trùng muốn gì",
+        "analysis": "Mong giúp họ quan sát thú vị hơn là ý tưởng ban đầu; không nói đã khảo sát nhu cầu đó."
+      },
+      {
+        "index": 2,
+        "ja": "自分たちの興味を追求したこと",
+        "vi": "Theo đuổi sở thích của nhóm",
+        "analysis": "Giải thích động lực làm việc, không phải yếu tố quyết định chiến thắng."
+      },
+      {
+        "index": 3,
+        "ja": "子供たちの意見を基に改良したこと",
+        "vi": "Cải tiến dựa trên ý kiến trẻ em",
+        "analysis": "Đúng: cho học sinh tiểu học dùng thử, lặp lại cải tiến theo phản hồi."
+      },
+      {
+        "index": 4,
+        "ja": "価値観の近い友人とチームを組んだこと",
+        "vi": "Lập nhóm với bạn có giá trị quan tương đồng",
+        "analysis": "Lý do làm việc vui vẻ, không được xác định là nguyên nhân thắng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "虫の観察をより楽しめたらいいなぁと思ったのがきっかけ",
+        "highlight": "きっかけ",
+        "vi": "Mong việc quan sát côn trùng thú vị hơn là khởi nguồn.",
+        "analysis": "Ý tưởng sản phẩm."
+      },
+      {
+        "ja": "自分たちが興味があることだったので夢中になってやりました。",
+        "highlight": "夢中になって",
+        "vi": "Vì là điều nhóm quan tâm nên làm rất say mê.",
+        "analysis": "Động lực, không phải đáp án."
+      },
+      {
+        "ja": "勝利の決め手は何でしょうか。",
+        "highlight": "勝利の決め手",
+        "vi": "Yếu tố quyết định chiến thắng là gì?",
+        "analysis": "Đánh dấu câu trả lời cần nghe."
+      },
+      {
+        "ja": "試作品ができた段階で小学生に頼んで実際に使ってもらい",
+        "highlight": "実際に使ってもらい",
+        "vi": "Khi có nguyên mẫu, nhờ học sinh tiểu học dùng thực tế.",
+        "analysis": "Thử nghiệm người dùng."
+      },
+      {
+        "ja": "その声を基に改良を重ねたことが結果に結びついたのかなと思います。",
+        "highlight": "改良を重ねたことが結果に結びついた",
+        "vi": "Tôi nghĩ việc cải tiến nhiều lần dựa trên phản hồi đã dẫn đến kết quả.",
+        "analysis": "Nguyên nhân thắng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "きっかけ",
+        "meaning": "Ý tưởng sản phẩm.",
+        "ja": "虫の観察をより楽しめたらいいなぁと思ったのがきっかけ",
+        "vi": "Mong việc quan sát côn trùng thú vị hơn là khởi nguồn.",
+        "key": false
+      },
+      {
+        "label": "動機",
+        "meaning": "Động lực, không phải đáp án.",
+        "ja": "自分たちが興味があることだったので夢中になってやりました。",
+        "vi": "Vì là điều nhóm quan tâm nên làm rất say mê.",
+        "key": false
+      },
+      {
+        "label": "質問",
+        "meaning": "Đánh dấu câu trả lời cần nghe.",
+        "ja": "勝利の決め手は何でしょうか。",
+        "vi": "Yếu tố quyết định chiến thắng là gì?",
+        "key": true
+      },
+      {
+        "label": "検証",
+        "meaning": "Thử nghiệm người dùng.",
+        "ja": "試作品ができた段階で小学生に頼んで実際に使ってもらい",
+        "vi": "Khi có nguyên mẫu, nhờ học sinh tiểu học dùng thực tế.",
+        "key": true
+      },
+      {
+        "label": "結果",
+        "meaning": "Nguyên nhân thắng.",
+        "ja": "その声を基に改良を重ねたことが結果に結びついたのかなと思います。",
+        "vi": "Tôi nghĩ việc cải tiến nhiều lần dựa trên phản hồi đã dẫn đến kết quả.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "優勝",
+        "reading": "ゆうしょう",
+        "vi": "Vô địch"
+      },
+      {
+        "ja": "きっかけ",
+        "reading": "きっかけ",
+        "vi": "Cơ duyên, khởi nguồn"
+      },
+      {
+        "ja": "携帯機器",
+        "reading": "けいたいきき",
+        "vi": "Thiết bị di động"
+      },
+      {
+        "ja": "夢中",
+        "reading": "むちゅう",
+        "vi": "Say mê"
+      },
+      {
+        "ja": "決め手",
+        "reading": "きめて",
+        "vi": "Yếu tố quyết định"
+      },
+      {
+        "ja": "試作品",
+        "reading": "しさくひん",
+        "vi": "Nguyên mẫu"
+      },
+      {
+        "ja": "改良",
+        "reading": "かいりょう",
+        "vi": "Cải tiến"
+      },
+      {
+        "ja": "結びつく",
+        "reading": "むすびつく",
+        "vi": "Dẫn đến"
+      },
+      {
+        "ja": "価値観",
+        "reading": "かちかん",
+        "vi": "Hệ giá trị"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を基に",
+        "vi": "Dựa trên…",
+        "connection": "N＋を基に",
+        "nuance": "Căn cứ để phát triển hoặc cải tiến.",
+        "ja": "その声を基に改良を重ねた",
+        "translation": "Cải tiến nhiều lần dựa trên phản hồi.",
+        "example": "調査結果を基に改善する。",
+        "exampleVi": "Cải thiện dựa trên kết quả khảo sát."
+      },
+      {
+        "pattern": "～たらいいな",
+        "vi": "Mong rằng…",
+        "connection": "Vた＋らいいな",
+        "nuance": "Mong muốn, không phải kết quả thực tế.",
+        "ja": "楽しめたらいいなぁ",
+        "translation": "Mong có thể tận hưởng hơn.",
+        "example": "もっと便利になったらいいな。",
+        "exampleVi": "Mong trở nên tiện hơn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "いいなぁ",
+        "standard": "いいな",
+        "vi": "Mong rằng…"
+      },
+      {
+        "ja": "かなと思います",
+        "standard": "かと思います",
+        "vi": "Tôi nghĩ có lẽ…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "きっかけ",
+        "vi": "Mong việc quan sát côn trùng thú vị hơn là khởi nguồn.",
+        "role": "Ý tưởng sản phẩm."
+      },
+      {
+        "ja": "夢中になって",
+        "vi": "Vì là điều nhóm quan tâm nên làm rất say mê.",
+        "role": "Động lực, không phải đáp án."
+      },
+      {
+        "ja": "勝利の決め手",
+        "vi": "Yếu tố quyết định chiến thắng là gì?",
+        "role": "Đánh dấu câu trả lời cần nghe."
+      },
+      {
+        "ja": "実際に使ってもらい",
+        "vi": "Khi có nguyên mẫu, nhờ học sinh tiểu học dùng thực tế.",
+        "role": "Thử nghiệm người dùng."
+      },
+      {
+        "ja": "改良を重ねたことが結果に結びついた",
+        "vi": "Tôi nghĩ việc cải tiến nhiều lần dựa trên phản hồi đã dẫn đến kết quả.",
+        "role": "Nguyên nhân thắng."
+      }
+    ],
+    "biggestTrap": "Nhầm động lực phát triển và sự vui vẻ khi làm nhóm với yếu tố quyết định thành công.",
+    "transferableRule": "Khi nghe 決め手, tìm quan hệ nguyên nhân–kết quả trực tiếp, ở đây là thử nghiệm và cải tiến theo phản hồi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長がレストラン経営で一番大切にしていることは何ですか。",
+      "vi": "Điều giám đốc coi trọng nhất trong quản trị nhà hàng là gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "負担のない働き方をすること",
+      "vi": "Làm việc theo cách không quá sức"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "負担のない働き方をすること",
+        "vi": "Làm việc theo cách không quá sức",
+        "analysis": "Đúng: giới hạn suất ăn và chỉ mở trưa để chủ và nhân viên làm việc bền vững; là trụ cột quản trị."
+      },
+      {
+        "index": 2,
+        "ja": "食品ロスを減らすこと",
+        "vi": "Giảm lãng phí thực phẩm",
+        "analysis": "Lợi ích phát sinh từ mục tiêu bán hết, không phải ưu tiên cao nhất."
+      },
+      {
+        "index": 3,
+        "ja": "売り上げを伸ばすこと",
+        "vi": "Tăng doanh thu",
+        "analysis": "Mở buổi tối có thể tăng doanh thu nhưng chủ vẫn chọn chỉ mở trưa."
+      },
+      {
+        "index": 4,
+        "ja": "客に満足してもらうこと",
+        "vi": "Làm khách hàng hài lòng",
+        "analysis": "Được quan tâm thông qua chất lượng và dịch vụ, nhưng không phải trụ cột được nêu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "従業員が働く意欲を維持するためです。",
+        "highlight": "働く意欲を維持",
+        "vi": "Để duy trì động lực làm việc của nhân viên.",
+        "analysis": "Mục đích giới hạn suất."
+      },
+      {
+        "ja": "食品ロスはほぼ無い、と言えますね。",
+        "highlight": "食品ロスはほぼ無い",
+        "vi": "Có thể nói hầu như không lãng phí thực phẩm.",
+        "analysis": "Lợi ích phụ."
+      },
+      {
+        "ja": "確かにその通りです。ただ、ランチだけにしているのは",
+        "highlight": "ただ",
+        "vi": "Đúng là vậy. Tuy nhiên, lý do chỉ phục vụ trưa là…",
+        "analysis": "Chuyển từ doanh thu sang ưu tiên thật."
+      },
+      {
+        "ja": "何より私と従業員のみんなが無理なく働くためで、経営の柱なんです。",
+        "highlight": "無理なく働くためで、経営の柱",
+        "vi": "Trên hết để tôi và nhân viên làm việc không quá sức; đó là trụ cột quản trị.",
+        "analysis": "Đáp án 1."
+      },
+      {
+        "ja": "妥協しない商品の提供とサービスを心がけているので",
+        "highlight": "妥協しない",
+        "vi": "Vì chú trọng cung cấp sản phẩm và dịch vụ không thỏa hiệp về chất lượng.",
+        "analysis": "Cách duy trì hài lòng khách."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "目的",
+        "meaning": "Mục đích giới hạn suất.",
+        "ja": "従業員が働く意欲を維持するためです。",
+        "vi": "Để duy trì động lực làm việc của nhân viên.",
+        "key": true
+      },
+      {
+        "label": "副次効果",
+        "meaning": "Lợi ích phụ.",
+        "ja": "食品ロスはほぼ無い、と言えますね。",
+        "vi": "Có thể nói hầu như không lãng phí thực phẩm.",
+        "key": false
+      },
+      {
+        "label": "対比",
+        "meaning": "Chuyển từ doanh thu sang ưu tiên thật.",
+        "ja": "確かにその通りです。ただ、ランチだけにしているのは",
+        "vi": "Đúng là vậy. Tuy nhiên, lý do chỉ phục vụ trưa là…",
+        "key": false
+      },
+      {
+        "label": "最優先",
+        "meaning": "Đáp án 1.",
+        "ja": "何より私と従業員のみんなが無理なく働くためで、経営の柱なんです。",
+        "vi": "Trên hết để tôi và nhân viên làm việc không quá sức; đó là trụ cột quản trị.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Cách duy trì hài lòng khách.",
+        "ja": "妥協しない商品の提供とサービスを心がけているので",
+        "vi": "Vì chú trọng cung cấp sản phẩm và dịch vụ không thỏa hiệp về chất lượng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "経営方針",
+        "reading": "けいえいほうしん",
+        "vi": "Chính sách quản trị"
+      },
+      {
+        "ja": "意欲",
+        "reading": "いよく",
+        "vi": "Động lực"
+      },
+      {
+        "ja": "維持",
+        "reading": "いじ",
+        "vi": "Duy trì"
+      },
+      {
+        "ja": "上限",
+        "reading": "じょうげん",
+        "vi": "Giới hạn trên"
+      },
+      {
+        "ja": "食品ロス",
+        "reading": "しょくひんロス",
+        "vi": "Lãng phí thực phẩm"
+      },
+      {
+        "ja": "売り上げ",
+        "reading": "うりあげ",
+        "vi": "Doanh thu"
+      },
+      {
+        "ja": "仕込み",
+        "reading": "しこみ",
+        "vi": "Chuẩn bị nguyên liệu"
+      },
+      {
+        "ja": "妥協",
+        "reading": "だきょう",
+        "vi": "Thỏa hiệp"
+      },
+      {
+        "ja": "心がける",
+        "reading": "こころがける",
+        "vi": "Luôn chú trọng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ば～ほど",
+        "vi": "Càng… càng…",
+        "connection": "Vば＋V từ điển＋ほど / Aければ＋Aい＋ほど",
+        "nuance": "Mức độ tăng tương ứng.",
+        "ja": "お客様が多ければ多いほど大変に感じます",
+        "translation": "Càng đông khách càng thấy vất vả.",
+        "example": "忙しければ忙しいほど休憩が大切だ。",
+        "exampleVi": "Càng bận càng cần nghỉ."
+      },
+      {
+        "pattern": "～といっても",
+        "vi": "Tuy nói là… nhưng…",
+        "connection": "Thể thường＋といっても",
+        "nuance": "Điều chỉnh cách hiểu quá đơn giản.",
+        "ja": "昼だけ開けているといっても",
+        "translation": "Tuy nói chỉ mở buổi trưa…",
+        "example": "短時間といっても準備が必要だ。",
+        "exampleVi": "Tuy thời gian ngắn vẫn cần chuẩn bị."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "なんです",
+        "standard": "なのです",
+        "vi": "Chính là… (giải thích)"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "働く意欲を維持",
+        "vi": "Để duy trì động lực làm việc của nhân viên.",
+        "role": "Mục đích giới hạn suất."
+      },
+      {
+        "ja": "食品ロスはほぼ無い",
+        "vi": "Có thể nói hầu như không lãng phí thực phẩm.",
+        "role": "Lợi ích phụ."
+      },
+      {
+        "ja": "ただ",
+        "vi": "Đúng là vậy. Tuy nhiên, lý do chỉ phục vụ trưa là…",
+        "role": "Chuyển từ doanh thu sang ưu tiên thật."
+      },
+      {
+        "ja": "無理なく働くためで、経営の柱",
+        "vi": "Trên hết để tôi và nhân viên làm việc không quá sức; đó là trụ cột quản trị.",
+        "role": "Đáp án 1."
+      },
+      {
+        "ja": "妥協しない",
+        "vi": "Vì chú trọng cung cấp sản phẩm và dịch vụ không thỏa hiệp về chất lượng.",
+        "role": "Cách duy trì hài lòng khách."
+      }
+    ],
+    "biggestTrap": "Chọn doanh thu, lợi nhuận hoặc hài lòng khách vì quen với mục tiêu kinh doanh.",
+    "transferableRule": "Khi hỏi 一番大切, ưu tiên tín hiệu 何より・経営の柱 hơn các lợi ích phụ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 2,
+    "questionId": "n1-2022-07-m02-q7",
+    "questionNumber": 7,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m02-q7-booklet.webp",
+      "public/choukai/source/n1-2022-07-m02-q7-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "先生は、この授業の一番の目的は何だと言っていますか。",
+      "vi": "Giảng viên nói mục đích quan trọng nhất của môn học là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "社会と自分を関連させて考えること",
+      "vi": "Suy nghĩ về xã hội trong mối liên hệ với bản thân"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "様々な文化を比較すること",
+        "vi": "So sánh nhiều nền văn hóa",
+        "analysis": "Môn học có nhiều chủ đề nhưng không nêu so sánh văn hóa là mục đích chính."
+      },
+      {
+        "index": 2,
+        "ja": "社会を文化を分けて考えること",
+        "vi": "Xem xã hội và văn hóa tách biệt",
+        "analysis": "Giảng viên muốn hiểu chúng có liên hệ, trái với phương án này; giữ nguyên chữ in nguồn."
+      },
+      {
+        "index": 3,
+        "ja": "社会と自分を関連させて考えること",
+        "vi": "Suy nghĩ về xã hội trong mối liên hệ với bản thân",
+        "analysis": "Đúng: xem những gì xảy ra trong xã hội là chuyện gần gũi với mình."
+      },
+      {
+        "index": 4,
+        "ja": "建設的な議論の方法を学ぶこと",
+        "vi": "Học phương pháp thảo luận mang tính xây dựng",
+        "analysis": "Thảo luận là phương tiện để đạt mục tiêu, không phải mục tiêu cao nhất."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "毎回社会と文化に関連する様々なテーマを扱っていきます。",
+        "highlight": "様々なテーマ",
+        "vi": "Mỗi buổi sẽ đề cập nhiều chủ đề liên quan xã hội và văn hóa.",
+        "analysis": "Phạm vi môn học."
+      },
+      {
+        "ja": "それらは繋がりがあることを理解していくことが大切です。",
+        "highlight": "繋がりがある",
+        "vi": "Điều quan trọng là hiểu chúng có liên hệ.",
+        "analysis": "Không tách biệt xã hội và văn hóa."
+      },
+      {
+        "ja": "授業は講義と討論の組み合わせで行います。",
+        "highlight": "講義と討論",
+        "vi": "Môn học kết hợp giảng bài và thảo luận.",
+        "analysis": "Phương pháp học."
+      },
+      {
+        "ja": "現在、社会で起きていることを自分の身近なこととして捉えることがこの授業の目指すところです。",
+        "highlight": "自分の身近なこととして捉える",
+        "vi": "Mục tiêu môn học là nhìn nhận sự việc đang xảy ra trong xã hội như điều gần gũi với mình.",
+        "analysis": "Đáp án 3."
+      },
+      {
+        "ja": "そのためにも、それぞれのテーマに基づいて建設的な議論を進めていきましょう。",
+        "highlight": "そのためにも",
+        "vi": "Để đạt điều đó, hãy thảo luận xây dựng dựa trên từng chủ đề.",
+        "analysis": "Phương tiện phục vụ mục tiêu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "テーマ",
+        "meaning": "Phạm vi môn học.",
+        "ja": "毎回社会と文化に関連する様々なテーマを扱っていきます。",
+        "vi": "Mỗi buổi sẽ đề cập nhiều chủ đề liên quan xã hội và văn hóa.",
+        "key": false
+      },
+      {
+        "label": "前提",
+        "meaning": "Không tách biệt xã hội và văn hóa.",
+        "ja": "それらは繋がりがあることを理解していくことが大切です。",
+        "vi": "Điều quan trọng là hiểu chúng có liên hệ.",
+        "key": false
+      },
+      {
+        "label": "手段",
+        "meaning": "Phương pháp học.",
+        "ja": "授業は講義と討論の組み合わせで行います。",
+        "vi": "Môn học kết hợp giảng bài và thảo luận.",
+        "key": false
+      },
+      {
+        "label": "目的",
+        "meaning": "Đáp án 3.",
+        "ja": "現在、社会で起きていることを自分の身近なこととして捉えることがこの授業の目指すところです。",
+        "vi": "Mục tiêu môn học là nhìn nhận sự việc đang xảy ra trong xã hội như điều gần gũi với mình.",
+        "key": true
+      },
+      {
+        "label": "手段",
+        "meaning": "Phương tiện phục vụ mục tiêu.",
+        "ja": "そのためにも、それぞれのテーマに基づいて建設的な議論を進めていきましょう。",
+        "vi": "Để đạt điều đó, hãy thảo luận xây dựng dựa trên từng chủ đề.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "概論",
+        "reading": "がいろん",
+        "vi": "Tổng luận"
+      },
+      {
+        "ja": "関連",
+        "reading": "かんれん",
+        "vi": "Liên quan"
+      },
+      {
+        "ja": "繋がり",
+        "reading": "つながり",
+        "vi": "Mối liên hệ"
+      },
+      {
+        "ja": "講義",
+        "reading": "こうぎ",
+        "vi": "Bài giảng"
+      },
+      {
+        "ja": "討論",
+        "reading": "とうろん",
+        "vi": "Thảo luận"
+      },
+      {
+        "ja": "身近",
+        "reading": "みぢか",
+        "vi": "Gần gũi"
+      },
+      {
+        "ja": "捉える",
+        "reading": "とらえる",
+        "vi": "Nhìn nhận"
+      },
+      {
+        "ja": "建設的",
+        "reading": "けんせつてき",
+        "vi": "Mang tính xây dựng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～た上で",
+        "vi": "Sau khi… rồi…",
+        "connection": "Vた＋上で",
+        "nuance": "Bước nền tảng trước hành động chính.",
+        "ja": "文化と社会との繋がりを考えた上で",
+        "translation": "Sau khi suy nghĩ về liên hệ văn hóa và xã hội.",
+        "example": "資料を確認した上で判断する。",
+        "exampleVi": "Sau khi xem tài liệu mới quyết định."
+      },
+      {
+        "pattern": "～に基づいて",
+        "vi": "Dựa trên…",
+        "connection": "N＋に基づいて",
+        "nuance": "Căn cứ để hành động.",
+        "ja": "それぞれのテーマに基づいて",
+        "translation": "Dựa trên từng chủ đề.",
+        "example": "事実に基づいて議論する。",
+        "exampleVi": "Thảo luận dựa trên sự thật."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "様々なテーマ",
+        "vi": "Mỗi buổi sẽ đề cập nhiều chủ đề liên quan xã hội và văn hóa.",
+        "role": "Phạm vi môn học."
+      },
+      {
+        "ja": "繋がりがある",
+        "vi": "Điều quan trọng là hiểu chúng có liên hệ.",
+        "role": "Không tách biệt xã hội và văn hóa."
+      },
+      {
+        "ja": "講義と討論",
+        "vi": "Môn học kết hợp giảng bài và thảo luận.",
+        "role": "Phương pháp học."
+      },
+      {
+        "ja": "自分の身近なこととして捉える",
+        "vi": "Mục tiêu môn học là nhìn nhận sự việc đang xảy ra trong xã hội như điều gần gũi với mình.",
+        "role": "Đáp án 3."
+      },
+      {
+        "ja": "そのためにも",
+        "vi": "Để đạt điều đó, hãy thảo luận xây dựng dựa trên từng chủ đề.",
+        "role": "Phương tiện phục vụ mục tiêu."
+      }
+    ],
+    "biggestTrap": "Nhầm phương pháp thảo luận với mục tiêu môn học vì xuất hiện cuối bài.",
+    "transferableRule": "Tìm 目指すところ để xác định mục tiêu, nhận ra そのためにも báo hiệu phương tiện."
   }
 ]
