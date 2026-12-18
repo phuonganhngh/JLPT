@@ -3494,17 +3494,78 @@
         "ja": "参加するにせよしないにせよ",
         "translation": "Dù tham gia hay không.",
         "example": "採用するにせよしないにせよ、結果を連絡します。",
-        "exampleVi": "Dù tuyển hay không, chúng tôi sẽ thông báo kết quả."
+        "exampleVi": "Dù tuyển hay không, chúng tôi sẽ thông báo kết quả.",
+        "parts": [
+          {
+            "ja": "参加するにせよ",
+            "vi": "Dù tham gia"
+          },
+          {
+            "ja": "しないにせよ",
+            "vi": "Hay không tham gia"
+          }
+        ],
+        "similar": [
+          {
+            "ja": "AにしろBにしろ",
+            "vi": "Dù A hay B"
+          },
+          {
+            "ja": "AにしてもBにしても",
+            "vi": "Cho dù A hay B"
+          },
+          {
+            "ja": "AであれBであれ",
+            "vi": "Bất kể A hay B"
+          }
+        ],
+        "displayExample": "採用するにせよしないにせよ、応募者に結果を通知する必要があります。",
+        "displayExampleVi": "Dù tuyển dụng hay không, vẫn cần thông báo kết quả cho ứng viên."
       },
       {
         "pattern": "いずれにしても",
-        "vi": "Dù thế nào đi nữa / Bất kể trường hợp nào",
+        "vi": "Dù thế nào đi nữa / Dù trong trường hợp nào / Đằng nào thì cũng…",
         "connection": "いずれにしても＋mệnh đề",
         "nuance": "Tóm lược các khả năng đã nêu; trong câu này thay cho 参加するにせよしないにせよ. Gần nghĩa いずれにせよ; どちらにしても thường chỉ hai khả năng.",
         "ja": "いずれにしても予定が分かったらお伝えしますね",
         "translation": "Dù thế nào, khi biết lịch tôi sẽ báo lại.",
         "example": "いずれにしても、結果を連絡します。",
-        "exampleVi": "Dù thế nào đi nữa, tôi vẫn sẽ thông báo kết quả."
+        "exampleVi": "Dù thế nào đi nữa, tôi vẫn sẽ thông báo kết quả.",
+        "kind": "副詞的表現 · Cụm biểu hiện",
+        "parts": [
+          {
+            "ja": "いずれ",
+            "vi": "Trường hợp nào, phương án nào"
+          },
+          {
+            "ja": "にしても",
+            "vi": "Cho dù là…"
+          }
+        ],
+        "similar": [
+          {
+            "ja": "いずれにしても",
+            "vi": "Dù trong trường hợp nào"
+          },
+          {
+            "ja": "どちらにしても",
+            "vi": "Dù là bên nào trong hai bên"
+          },
+          {
+            "ja": "どっちにしても",
+            "vi": "Dù bên nào (văn nói)"
+          },
+          {
+            "ja": "いずれにせよ",
+            "vi": "Dù thế nào đi nữa"
+          },
+          {
+            "ja": "いずれにしろ",
+            "vi": "Dù thế nào đi nữa"
+          }
+        ],
+        "displayExample": "いずれにしても、売上データを確認する必要があります。",
+        "displayExampleVi": "Dù thế nào đi nữa, vẫn cần kiểm tra dữ liệu doanh thu."
       }
     ],
     "spokenForms": [
