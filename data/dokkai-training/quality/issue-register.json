@@ -43,6 +43,34 @@
       "page": null,
       "status": "pending",
       "note": "Historical issue register recovery"
+    },
+    {
+      "id": "DATA-11",
+      "page": null,
+      "status": "verified",
+      "note": "Preserve source page metadata"
+    },
+    {
+      "id": "DATA-12",
+      "page": null,
+      "status": "pending",
+      "note": "Distinguish passage and question roles"
+    },
+    {
+      "id": "DATA-13",
+      "page": null,
+      "status": "verified",
+      "note": "Preserve source image references"
+    },
+    {
+      "id": "AUDIT-04",
+      "page": null,
+      "status": "pending",
+      "note": "Remaining source evidence and independent validation"
     }
+  ],
+  "unrecoveredHistoricalIds": [
+    "DATA-07–10",
+    "OBS-001–021"
   ]
 }
