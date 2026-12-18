@@ -329,6 +329,198 @@
                             "minLength": 1
                           },
                           "minItems": 0
+                        },
+                        "presentation": {
+                          "type": "object",
+                          "properties": {
+                            "skeleton": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "components": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "id": {
+                                    "type": "string",
+                                    "pattern": "^[a-z][a-z0-9-]*$"
+                                  },
+                                  "text": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "role": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "required": [
+                                  "id",
+                                  "text",
+                                  "role"
+                                ],
+                                "additionalProperties": false
+                              },
+                              "minItems": 1
+                            },
+                            "scope": {
+                              "type": "object",
+                              "properties": {
+                                "label": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "explanation": {
+                                  "type": "string",
+                                  "minLength": 1
+                                }
+                              },
+                              "required": [
+                                "label",
+                                "explanation"
+                              ],
+                              "additionalProperties": false
+                            },
+                            "structureMap": {
+                              "type": "object",
+                              "properties": {
+                                "height": {
+                                  "type": "integer",
+                                  "minimum": 1
+                                },
+                                "nodes": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "id": {
+                                        "type": "string",
+                                        "pattern": "^[a-z][a-z0-9-]*$"
+                                      },
+                                      "text": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "x": {
+                                        "type": "integer",
+                                        "minimum": 0
+                                      },
+                                      "y": {
+                                        "type": "integer",
+                                        "minimum": 0
+                                      },
+                                      "width": {
+                                        "type": "integer",
+                                        "minimum": 1
+                                      },
+                                      "height": {
+                                        "type": "integer",
+                                        "minimum": 1
+                                      }
+                                    },
+                                    "required": [
+                                      "id",
+                                      "text",
+                                      "x",
+                                      "y",
+                                      "width",
+                                      "height"
+                                    ],
+                                    "additionalProperties": false
+                                  },
+                                  "minItems": 1
+                                },
+                                "edges": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "from": {
+                                        "type": "string",
+                                        "pattern": "^[a-z][a-z0-9-]*$"
+                                      },
+                                      "to": {
+                                        "type": "string",
+                                        "pattern": "^[a-z][a-z0-9-]*$"
+                                      },
+                                      "kind": {
+                                        "enum": [
+                                          "dependency",
+                                          "reference",
+                                          "condition",
+                                          "parallel",
+                                          "modality",
+                                          "sequence"
+                                        ]
+                                      },
+                                      "fromSide": {
+                                        "enum": [
+                                          "top",
+                                          "right",
+                                          "bottom",
+                                          "left"
+                                        ]
+                                      },
+                                      "toSide": {
+                                        "enum": [
+                                          "top",
+                                          "right",
+                                          "bottom",
+                                          "left"
+                                        ]
+                                      },
+                                      "via": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "properties": {
+                                            "x": {
+                                              "type": "integer",
+                                              "minimum": 0
+                                            },
+                                            "y": {
+                                              "type": "integer",
+                                              "minimum": 0
+                                            }
+                                          },
+                                          "required": [
+                                            "x",
+                                            "y"
+                                          ],
+                                          "additionalProperties": false
+                                        },
+                                        "minItems": 0
+                                      }
+                                    },
+                                    "required": [
+                                      "from",
+                                      "to",
+                                      "kind",
+                                      "fromSide",
+                                      "toSide",
+                                      "via"
+                                    ],
+                                    "additionalProperties": false
+                                  },
+                                  "minItems": 1
+                                }
+                              },
+                              "required": [
+                                "height",
+                                "nodes",
+                                "edges"
+                              ],
+                              "additionalProperties": false
+                            }
+                          },
+                          "required": [
+                            "skeleton",
+                            "components",
+                            "scope",
+                            "structureMap"
+                          ],
+                          "additionalProperties": false
                         }
                       },
                       "required": [

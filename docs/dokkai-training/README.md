@@ -13,3 +13,9 @@ N1 読解 có hai chế độ. 通常モード dùng luồng hiện có. N1 cầ
 ## Bổ sung kỳ tiếp theo
 
 Đặt JSON mới tên `YYYY-MM.json` cùng thư mục `data/dokkai-training/v1/exams/`. Danh sách kỳ nhận tệp mới sau lần build tiếp theo. Các kỳ còn lại theo phạm vi V1.0 gồm 2025-07, 2024-12, 2024-07, 2023-12, 2023-07, 2022-12, 2022-07, 2021-12, 2021-07. Kèm nguồn chính xác trên branch dữ liệu và giữ cấu trúc V1.0. Tiêu chí của mã E01–E10 nằm trong `src/dokkai-training-data.js`.
+
+## Phân tích cấu trúc Q45
+
+Schema V1.0 hỗ trợ trường tùy chọn `syntax[].presentation`. Khi có trường này, tab 構文 dùng `skeleton`, `components` (ID, nguyên văn và vai trò), `structureMap` và `scope` đã biên tập. Khi thiếu trường này, tab giữ cách hiển thị hiện có. Không suy diễn khung câu cho dữ liệu cũ.
+
+Map rộng 360 đơn vị SVG. Mỗi node có ID và hộp trong map. Edge chỉ định ID đầu và cuối, cạnh nối vào hộp và điểm trung gian nếu cần. Kiểu quan hệ gồm `dependency`, `reference`, `condition`, `parallel`, `modality` và `sequence`. Đây là bản đồ phục vụ diễn giải. Quan hệ điều kiện, quy chiếu và phạm vi tình thái được phân biệt với quan hệ phụ thuộc ngữ pháp. Tab ② và ③ dùng cùng vị trí câu. Chuyển câu đặt lại cụm đầu, còn việc chuyển qua lại giữa hai tab giữ nguyên tiến độ của câu đang chọn.
