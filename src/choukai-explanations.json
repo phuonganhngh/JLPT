@@ -18502,4 +18502,703 @@
     "biggestTrap": "Trái với việc đã buộc phải dừng. Đảo ngược kết quả dừng thành tiếp tục.",
     "transferableRule": "Hoàn cảnh ép buộc chủ thể thực hiện điều không mong muốn; không phải tự nguyện."
   }
+,
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 5,
+    "questionId": "n1-2024-12-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "question": {
+      "ja": "書店の売り上げを回復するためにまずどうすることにしましたか。",
+      "vi": "Nhà sách quyết định làm gì trước tiên để phục hồi doanh thu?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "デザイン関連の本のコーナーを作る",
+      "vi": "Tạo khu sách liên quan đến thiết kế"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "売れている本をレジの近くに置く",
+        "vi": "Đặt sách bán chạy gần quầy thu ngân",
+        "analysis": "Nữ đề xuất tăng khả năng nhìn thấy sách bán chạy; không được chọn trong kết luận."
+      },
+      {
+        "index": 2,
+        "ja": "デザイン関連の本に推薦文のカードをつける",
+        "vi": "Gắn thẻ giới thiệu vào sách thiết kế",
+        "analysis": "Nam 1 đề xuất nhưng tốn công; cuối cùng hoãn để theo dõi tình hình."
+      },
+      {
+        "index": 3,
+        "ja": "雑誌のコーナーを広くする",
+        "vi": "Mở rộng khu tạp chí",
+        "analysis": "Nữ muốn thu hút khách mới; nam 2 chuyển trọng tâm sang khách hiện tại và thế mạnh thiết kế."
+      },
+      {
+        "index": 4,
+        "ja": "デザイン関連の本のコーナーを作る",
+        "vi": "Tạo khu sách liên quan đến thiết kế",
+        "analysis": "Nam 2 đề xuất gom sách bất kể thể loại; quản lý chọn vị trí và thêm kệ, xác nhận thực hiện trước."
+      }
+    ],
+    "sources": [
+      "public/choukai/source/n1-2024-12-m05-q1-5-printed.webp",
+      "public/choukai/source/n1-2024-12-m05-q1-6-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "keyEvidence": [
+      {
+        "ja": "私は以前からのお客様を引き続きターゲットにした方がいいと思うんです。",
+        "highlight": "引き続きターゲットに",
+        "vi": "Tôi nghĩ nên tiếp tục nhắm đến khách hàng hiện tại.",
+        "analysis": "Nam 2 thay đổi định hướng từ thu hút khách mới sang giữ khách cũ."
+      },
+      {
+        "ja": "ソファーが置いてある閲覧スペースに棚を増やしてそこに集めようか。",
+        "highlight": "棚を増やしてそこに集めようか",
+        "vi": "Thêm kệ ở khu đọc có sofa rồi tập trung sách ở đó nhé.",
+        "analysis": "Quản lý xác định cách triển khai cụ thể."
+      },
+      {
+        "ja": "推薦文のカードをつけるのは様子を見てからにしよう。",
+        "highlight": "様子を見てから",
+        "vi": "Việc gắn thẻ giới thiệu hãy để sau khi xem tình hình.",
+        "analysis": "Phân biệt việc làm trước và việc hoãn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "男1・背景",
+        "meaning": "Vấn đề",
+        "ja": "売り上げが落ちてる",
+        "vi": "Doanh thu giảm, có đối thủ mới.",
+        "key": false
+      },
+      {
+        "label": "女・提案",
+        "meaning": "Đề xuất",
+        "ja": "レジに近いところに置くのはどうですか",
+        "vi": "Đặt sách bán chạy gần quầy.",
+        "key": false
+      },
+      {
+        "label": "男1・提案",
+        "meaning": "Đề xuất",
+        "ja": "推薦文を書いたカード",
+        "vi": "Gắn thẻ giới thiệu sách thiết kế nhưng tốn công.",
+        "key": false
+      },
+      {
+        "label": "女・代案",
+        "meaning": "Phương án khác",
+        "ja": "雑誌をより充実させる",
+        "vi": "Tăng tạp chí để thu hút khách mới.",
+        "key": false
+      },
+      {
+        "label": "男2・方針",
+        "meaning": "Định hướng",
+        "ja": "以前からのお客様を引き続きターゲットに",
+        "vi": "Giữ khách hiện tại, gom sách thiết kế.",
+        "key": true
+      },
+      {
+        "label": "女・確認",
+        "meaning": "Xác nhận",
+        "ja": "場所はどうするんですか",
+        "vi": "Hỏi vị trí khu mới.",
+        "key": false
+      },
+      {
+        "label": "男1・結論",
+        "meaning": "Kết luận",
+        "ja": "棚を増やしてそこに集めようか",
+        "vi": "Thêm kệ ở khu sofa; thẻ giới thiệu xét sau.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "方法",
+        "Quan điểm / điều kiện",
+        "Quyết định"
+      ],
+      "rows": [
+        [
+          "レジ近くに置く",
+          "Nữ: tăng khả năng nhìn thấy",
+          "Không chọn trước"
+        ],
+        [
+          "推薦文カード",
+          "Nam 1: nổi bật nhưng tốn công",
+          "Hoãn"
+        ],
+        [
+          "雑誌コーナー",
+          "Nữ: thu hút khách mới",
+          "Không chọn trước"
+        ],
+        [
+          "デザイン関連コーナー",
+          "Nam 2: giữ khách cũ, phát huy thế mạnh; quản lý chọn vị trí",
+          "Thực hiện trước"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "売り上げ",
+        "reading": "うりあげ",
+        "vi": "Doanh thu"
+      },
+      {
+        "ja": "目に留まる",
+        "reading": "めにとまる",
+        "vi": "Đập vào mắt"
+      },
+      {
+        "ja": "手間がかかる",
+        "reading": "てまがかかる",
+        "vi": "Tốn công"
+      },
+      {
+        "ja": "目当て",
+        "reading": "めあて",
+        "vi": "Mục đích tìm đến"
+      },
+      {
+        "ja": "閲覧スペース",
+        "reading": "えつらんスペース",
+        "vi": "Khu đọc sách"
+      },
+      {
+        "ja": "強み",
+        "reading": "つよみ",
+        "vi": "Thế mạnh"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に関わらず",
+        "vi": "Bất kể…",
+        "connection": "N＋に関わらず",
+        "nuance": "Không giới hạn theo loại.",
+        "ja": "種類に関わらず",
+        "translation": "Bất kể thể loại.",
+        "example": "国籍に関わらず応募できます。",
+        "exampleVi": "Có thể ứng tuyển bất kể quốc tịch."
+      },
+      {
+        "pattern": "～てからにする",
+        "vi": "Để sau khi… mới làm",
+        "connection": "Vて＋からにする",
+        "nuance": "Trì hoãn hành động đến sau một điều kiện.",
+        "ja": "様子を見てからにしよう",
+        "translation": "Hãy để sau khi xem tình hình.",
+        "example": "結果を確認してからにしましょう。",
+        "exampleVi": "Hãy để sau khi kiểm tra kết quả."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "落ちてる",
+        "standard": "落ちている",
+        "vi": "Đang giảm; lược い."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "まず",
+        "vi": "Trước tiên",
+        "role": "Xác định thứ tự thực hiện."
+      },
+      {
+        "ja": "じゃ",
+        "vi": "Vậy thì",
+        "role": "Chuyển sang kết luận."
+      }
+    ],
+    "biggestTrap": "Nhầm đề xuất gắn thẻ với quyết định làm trước; lời đồng tình そうだね chưa phải quyết định.",
+    "transferableRule": "Tách đề xuất, phản hồi, điều kiện và quyết định cuối; đặc biệt chú ý thứ tự."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 5,
+    "questionId": "n1-2024-12-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "question": {
+      "ja": "男の人はどの工場に行きたいと言ってますか。",
+      "vi": "Người chồng muốn đi nhà máy nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "ヒガシャ",
+      "vi": "Higashiya – nhà máy súp cốc"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ヒガシャ",
+        "vi": "Higashiya – nhà máy súp cốc",
+        "analysis": "Đúng: tự phối vị súp quen uống; có hoạt động cùng con."
+      },
+      {
+        "index": 2,
+        "ja": "ニシマル",
+        "vi": "Nishimaru – nhà máy sữa",
+        "analysis": "Chỉ là điều gây hứng thú ban đầu, sau đó ưu tiên tự làm."
+      },
+      {
+        "index": 3,
+        "ja": "ミナミ",
+        "vi": "Minami – nhà máy bóng đá",
+        "analysis": "Vợ đoán như vậy nhưng chồng phủ nhận trực tiếp."
+      },
+      {
+        "index": 4,
+        "ja": "キタヤ",
+        "vi": "Kitaya – nhà máy đồ chơi",
+        "analysis": "Chồng gợi ý cho vợ vì con thích phương tiện, không phải lựa chọn của mình."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "オリジナルのカップスープを作って持って帰れます",
+        "vi": "Higashiya: tự làm súp mang về.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "味覚の専門家が製品の風味を自分の舌で確認する",
+        "vi": "Nishimaru: chuyên gia kiểm tra vị sữa.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "できたものはお土産に持って帰れます",
+        "vi": "Minami: tô màu bóng, mang về.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "オリジナル商品が購入可能",
+        "vi": "Kitaya: mua đồ chơi độc quyền.",
+        "key": false
+      },
+      {
+        "label": "男・条件",
+        "meaning": "Điều kiện",
+        "ja": "子供も一緒だから実際に作れるとこのほうがいいな",
+        "vi": "Đi cùng con nên ưu tiên trải nghiệm tự làm.",
+        "key": false
+      },
+      {
+        "label": "女2・推測／男・訂正",
+        "meaning": "Suy đoán và sửa",
+        "ja": "あ、そっちじゃなくて",
+        "vi": "Vợ đoán bóng, chồng phủ nhận.",
+        "key": false
+      },
+      {
+        "label": "男・希望",
+        "meaning": "Lựa chọn chồng",
+        "ja": "いつも飲んでるの、ちょっと違う味にできるなんて面白そう",
+        "vi": "Muốn tự phối vị súp.",
+        "key": true
+      },
+      {
+        "label": "女2・希望",
+        "meaning": "Lựa chọn vợ",
+        "ja": "お土産をもらえるところならその心配がない",
+        "vi": "Muốn quà mang về, tránh phải mua đồ chơi.",
+        "key": true
+      },
+      {
+        "label": "男・保留",
+        "meaning": "Chưa chốt chung",
+        "ja": "リョウタにも聞いてから決めよう",
+        "vi": "Hỏi ý con rồi mới quyết định.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "工場",
+        "Người chồng",
+        "Người vợ"
+      ],
+      "rows": [
+        [
+          "ヒガシャ",
+          "Chọn: tự phối vị súp, trải nghiệm cùng con",
+          "Không nêu chọn"
+        ],
+        [
+          "ニシマル",
+          "Quan tâm kiểm tra vị bằng lưỡi nhưng không ưu tiên",
+          "Không nêu chọn"
+        ],
+        [
+          "ミナミ",
+          "Phủ nhận suy đoán của vợ rằng mình chọn bóng",
+          "Ưu tiên: có quà mang về và chơi được"
+        ],
+        [
+          "キタヤ",
+          "Gợi ý vì con thích phương tiện",
+          "Lo con đòi mua đồ độc quyền"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "製造工程",
+        "reading": "せいぞうこうてい",
+        "vi": "Quy trình sản xuất"
+      },
+      {
+        "ja": "風味",
+        "reading": "ふうみ",
+        "vi": "Hương vị"
+      },
+      {
+        "ja": "目を見張る",
+        "reading": "めをみはる",
+        "vi": "Trầm trồ"
+      },
+      {
+        "ja": "ねだる",
+        "reading": "ねだる",
+        "vi": "Nài nỉ đòi mua"
+      },
+      {
+        "ja": "入手",
+        "reading": "にゅうしゅ",
+        "vi": "Có được"
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "作れるとこ",
+        "standard": "作れるところ",
+        "vi": "Nơi có thể tự làm."
+      },
+      {
+        "ja": "飲んでる",
+        "standard": "飲んでいる",
+        "vi": "Thường uống; lược い."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "けど、でも",
+        "vi": "Nhưng",
+        "role": "Đổi từ quan tâm sang ưu tiên thực tế."
+      },
+      {
+        "ja": "そっちじゃなくて",
+        "vi": "Không phải cái đó",
+        "role": "Bác bỏ suy đoán."
+      },
+      {
+        "ja": "聞いてから決めよう",
+        "vi": "Hỏi rồi mới quyết",
+        "role": "Chưa có quyết định chung."
+      }
+    ],
+    "transferableRule": "Theo dõi sở thích riêng từng người; không đồng nhất sở thích với quyết định chung của gia đình.",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m05-q2-1-booklet.webp",
+      "public/choukai/source/n1-2024-12-m05-g2-7-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "keyEvidence": [
+      {
+        "ja": "子供も一緒だから実際に作れるとこのほうがいいな。",
+        "highlight": "実際に作れる",
+        "vi": "Vì đi cùng con nên nơi thực sự tự làm được thì tốt hơn.",
+        "analysis": "Điều kiện thay đổi ưu tiên."
+      },
+      {
+        "ja": "あ、そっちじゃなくて。いつも飲んでるの、ちょっと違う味にできるなんて面白そう。",
+        "highlight": "ちょっと違う味にできる",
+        "vi": "À, không phải chỗ đó. Có thể tạo vị hơi khác cho thứ thường uống, nghe thú vị.",
+        "analysis": "Loại Minami và xác định Higashiya."
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のほうがいい",
+        "vi": "… thì tốt hơn",
+        "connection": "V thể thường＋ところ＋のほうがいい",
+        "nuance": "Ưu tiên tương đối giữa các phương án.",
+        "ja": "実際に作れるとこのほうがいいな",
+        "translation": "Nơi thực sự tự làm được thì tốt hơn.",
+        "example": "体験できる施設のほうがいいです。",
+        "exampleVi": "Cơ sở có thể trải nghiệm thì tốt hơn."
+      },
+      {
+        "pattern": "～なんて",
+        "vi": "Việc… thật là…",
+        "connection": "V thể thường＋なんて",
+        "nuance": "Bộc lộ ngạc nhiên hoặc hứng thú.",
+        "ja": "ちょっと違う味にできるなんて面白そう",
+        "translation": "Có thể tạo vị khác, nghe thú vị.",
+        "example": "自分で作れるなんて楽しそう。",
+        "exampleVi": "Có thể tự làm, nghe vui thật."
+      }
+    ],
+    "biggestTrap": "Chọn nhà máy sữa vì chồng nói 興味深かった hoặc chọn bóng theo suy đoán của vợ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 5,
+    "questionId": "n1-2024-12-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "question": {
+      "ja": "女の人はどの工場に行きたいと言ってますか。",
+      "vi": "Người vợ muốn đi nhà máy nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "ミナミ",
+      "vi": "Minami – nhà máy bóng đá"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ヒガシャ",
+        "vi": "Higashiya – nhà máy súp cốc",
+        "analysis": "Có súp mang về nhưng không phải thứ có thể chơi sau khi về nhà."
+      },
+      {
+        "index": 2,
+        "ja": "ニシマル",
+        "vi": "Nishimaru – nhà máy sữa",
+        "analysis": "Không có hoạt động làm đồ chơi mang về được nêu."
+      },
+      {
+        "index": 3,
+        "ja": "ミナミ",
+        "vi": "Minami – nhà máy bóng đá",
+        "analysis": "Đúng: bóng tự tô màu được mang về làm quà và chơi ở nhà."
+      },
+      {
+        "index": 4,
+        "ja": "キタヤ",
+        "vi": "Kitaya – nhà máy đồ chơi",
+        "analysis": "Lo con đòi mua đồ chơi độc quyền; không chọn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "オリジナルのカップスープを作って持って帰れます",
+        "vi": "Higashiya: tự làm súp mang về.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "味覚の専門家が製品の風味を自分の舌で確認する",
+        "vi": "Nishimaru: chuyên gia kiểm tra vị sữa.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "できたものはお土産に持って帰れます",
+        "vi": "Minami: tô màu bóng, mang về.",
+        "key": false
+      },
+      {
+        "label": "女1・紹介",
+        "meaning": "Thông tin",
+        "ja": "オリジナル商品が購入可能",
+        "vi": "Kitaya: mua đồ chơi độc quyền.",
+        "key": false
+      },
+      {
+        "label": "男・条件",
+        "meaning": "Điều kiện",
+        "ja": "子供も一緒だから実際に作れるとこのほうがいいな",
+        "vi": "Đi cùng con nên ưu tiên trải nghiệm tự làm.",
+        "key": false
+      },
+      {
+        "label": "女2・推測／男・訂正",
+        "meaning": "Suy đoán và sửa",
+        "ja": "あ、そっちじゃなくて",
+        "vi": "Vợ đoán bóng, chồng phủ nhận.",
+        "key": false
+      },
+      {
+        "label": "男・希望",
+        "meaning": "Lựa chọn chồng",
+        "ja": "いつも飲んでるの、ちょっと違う味にできるなんて面白そう",
+        "vi": "Muốn tự phối vị súp.",
+        "key": true
+      },
+      {
+        "label": "女2・希望",
+        "meaning": "Lựa chọn vợ",
+        "ja": "お土産をもらえるところならその心配がない",
+        "vi": "Muốn quà mang về, tránh phải mua đồ chơi.",
+        "key": true
+      },
+      {
+        "label": "男・保留",
+        "meaning": "Chưa chốt chung",
+        "ja": "リョウタにも聞いてから決めよう",
+        "vi": "Hỏi ý con rồi mới quyết định.",
+        "key": true
+      }
+    ],
+    "decisionMatrix": {
+      "headers": [
+        "工場",
+        "Người chồng",
+        "Người vợ"
+      ],
+      "rows": [
+        [
+          "ヒガシャ",
+          "Chọn: tự phối vị súp, trải nghiệm cùng con",
+          "Không nêu chọn"
+        ],
+        [
+          "ニシマル",
+          "Quan tâm kiểm tra vị bằng lưỡi nhưng không ưu tiên",
+          "Không nêu chọn"
+        ],
+        [
+          "ミナミ",
+          "Phủ nhận suy đoán của vợ rằng mình chọn bóng",
+          "Ưu tiên: có quà mang về và chơi được"
+        ],
+        [
+          "キタヤ",
+          "Gợi ý vì con thích phương tiện",
+          "Lo con đòi mua đồ độc quyền"
+        ]
+      ]
+    },
+    "vocabulary": [
+      {
+        "ja": "製造工程",
+        "reading": "せいぞうこうてい",
+        "vi": "Quy trình sản xuất"
+      },
+      {
+        "ja": "風味",
+        "reading": "ふうみ",
+        "vi": "Hương vị"
+      },
+      {
+        "ja": "目を見張る",
+        "reading": "めをみはる",
+        "vi": "Trầm trồ"
+      },
+      {
+        "ja": "ねだる",
+        "reading": "ねだる",
+        "vi": "Nài nỉ đòi mua"
+      },
+      {
+        "ja": "入手",
+        "reading": "にゅうしゅ",
+        "vi": "Có được"
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "作れるとこ",
+        "standard": "作れるところ",
+        "vi": "Nơi có thể tự làm."
+      },
+      {
+        "ja": "飲んでる",
+        "standard": "飲んでいる",
+        "vi": "Thường uống; lược い."
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "けど、でも",
+        "vi": "Nhưng",
+        "role": "Đổi từ quan tâm sang ưu tiên thực tế."
+      },
+      {
+        "ja": "そっちじゃなくて",
+        "vi": "Không phải cái đó",
+        "role": "Bác bỏ suy đoán."
+      },
+      {
+        "ja": "聞いてから決めよう",
+        "vi": "Hỏi rồi mới quyết",
+        "role": "Chưa có quyết định chung."
+      }
+    ],
+    "transferableRule": "Theo dõi sở thích riêng từng người; không đồng nhất sở thích với quyết định chung của gia đình.",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m05-q2-2-booklet.webp",
+      "public/choukai/source/n1-2024-12-m05-g2-7-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "keyEvidence": [
+      {
+        "ja": "そこはオリジナル商品をねだられて買う羽目になりそう。",
+        "highlight": "買う羽目になりそう",
+        "vi": "Chỗ đó có vẻ sẽ bị con nài nỉ đến mức phải mua đồ độc quyền.",
+        "analysis": "Lo ngại ở Kitaya."
+      },
+      {
+        "ja": "お土産をもらえるところならその心配がないからいいよね。うちに帰ってから遊べるし。",
+        "highlight": "うちに帰ってから遊べるし",
+        "vi": "Nơi được nhận quà thì không lo chuyện đó. Về nhà còn chơi được nữa.",
+        "analysis": "Hai điều kiện cùng chỉ đến bóng ở Minami, không phải súp."
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～羽目になる",
+        "vi": "Rơi vào cảnh phải…",
+        "connection": "V thể từ điển＋羽目になる",
+        "nuance": "Kết quả bất đắc dĩ, không mong muốn.",
+        "ja": "買う羽目になりそう",
+        "translation": "Có vẻ sẽ rơi vào cảnh phải mua.",
+        "example": "予定を変更する羽目になった。",
+        "exampleVi": "Đành phải thay đổi kế hoạch."
+      },
+      {
+        "pattern": "～なら",
+        "vi": "Nếu là…",
+        "connection": "N／thể thường＋なら",
+        "nuance": "Nêu điều kiện dựa trên phương án đang bàn.",
+        "ja": "お土産をもらえるところなら",
+        "translation": "Nếu là nơi được nhận quà.",
+        "example": "予約できるところなら安心です。",
+        "exampleVi": "Nếu là nơi đặt trước được thì yên tâm."
+      }
+    ],
+    "biggestTrap": "Chỉ nghe お土産 rồi chọn súp; phải kết hợp điều kiện về nhà chơi được. Không nhầm gợi ý đồ chơi của chồng với lựa chọn của vợ."
+  }
 ]
