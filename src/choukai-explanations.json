@@ -23008,5 +23008,588 @@
     "listeningTechniques": [],
     "biggestTrap": "Trái với 迫る, tức tiến sát. Tiến sát không đồng nghĩa đã vượt.",
     "transferableRule": "Nhấn mạnh tốc độ hoặc mức độ gần bắt kịp, chưa xác nhận vượt qua. Chọn phản hồi phù hợp với ý định: Truyền đạt thành tích đáng ngạc nhiên của người mới."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 5,
+    "questionId": "n1-2024-07-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m05-q1-1-printed.webp",
+      "public/choukai/source/n1-2024-07-m05-q1-2-guide.webp",
+      "public/choukai/source/n1-2024-07-m05-q1-3-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "新聞に載せる野球部の特集は何を書くことにしましたか。",
+      "vi": "Nhóm quyết định viết nội dung gì cho chuyên đề bóng chày?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "主要な選手の１日の過ごし方。",
+      "vi": "Một ngày của các cầu thủ chủ chốt"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "大会に向けてのキャプテンの意気込み。",
+        "vi": "Quyết tâm của đội trưởng hướng tới giải đấu",
+        "analysis": "Đã khai thác trước đây; trưởng nhóm không muốn lặp lại."
+      },
+      {
+        "index": 2,
+        "ja": "ライバルチームの練習の様子。",
+        "vi": "Tình hình tập luyện đội đối thủ",
+        "analysis": "Nam đề xuất nhưng chưa biết đối thủ thực tế, độc giả khó liên hệ."
+      },
+      {
+        "index": 3,
+        "ja": "主要な選手の１日の過ごし方。",
+        "vi": "Một ngày của các cầu thủ chủ chốt",
+        "analysis": "Nữ 2 đề xuất theo sát 2–3 cầu thủ cả ngoài giờ tập; trưởng nhóm chốt vì thú vị và phù hợp diện tích."
+      },
+      {
+        "index": 4,
+        "ja": "レギュラー選手全員の紹介。",
+        "vi": "Giới thiệu toàn bộ cầu thủ chính thức",
+        "analysis": "Nữ 2 đề xuất thêm nhưng diện tích báo hạn chế."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "前やったのと同じようなのはしたくないし。",
+        "highlight": "同じようなのはしたくない",
+        "vi": "Không muốn làm giống lần trước.",
+        "analysis": "女1: điều kiện nội dung mới."
+      },
+      {
+        "ja": "主要な選手２、３人、例えば、投手やキャプテンに密着して１日を追うんです。",
+        "highlight": "密着して１日を追う",
+        "vi": "Theo sát một ngày của hai ba cầu thủ chủ chốt, chẳng hạn tay ném và đội trưởng.",
+        "analysis": "女2: đề xuất được chọn."
+      },
+      {
+        "ja": "実際どのチームと対戦することになるかはまだわからない",
+        "highlight": "まだわからない",
+        "vi": "Chưa biết thực tế sẽ đấu với đội nào.",
+        "analysis": "女1: bác đề xuất của nam."
+      },
+      {
+        "ja": "紙面が限られてるし",
+        "highlight": "紙面が限られてる",
+        "vi": "Diện tích trang báo có hạn.",
+        "analysis": "女1: loại giới thiệu toàn bộ."
+      },
+      {
+        "ja": "今回は何人かに絞って取材することにしよう。",
+        "highlight": "何人かに絞って",
+        "vi": "Lần này quyết định giới hạn phỏng vấn một vài người.",
+        "analysis": "女1: quyết định cuối."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1",
+        "meaning": "điều kiện nội dung mới.",
+        "ja": "前やったのと同じようなのはしたくないし。",
+        "vi": "Không muốn làm giống lần trước.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "đề xuất được chọn.",
+        "ja": "主要な選手２、３人、例えば、投手やキャプテンに密着して１日を追うんです。",
+        "vi": "Theo sát một ngày của hai ba cầu thủ chủ chốt, chẳng hạn tay ném và đội trưởng.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "bác đề xuất của nam.",
+        "ja": "実際どのチームと対戦することになるかはまだわからない",
+        "vi": "Chưa biết thực tế sẽ đấu với đội nào.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "loại giới thiệu toàn bộ.",
+        "ja": "紙面が限られてるし",
+        "vi": "Diện tích trang báo có hạn.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "quyết định cuối.",
+        "ja": "今回は何人かに絞って取材することにしよう。",
+        "vi": "Lần này quyết định giới hạn phỏng vấn một vài người.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "意気込み",
+        "reading": "いきごみ",
+        "vi": "Quyết tâm"
+      },
+      {
+        "ja": "密着取材",
+        "reading": "みっちゃくしゅざい",
+        "vi": "Phỏng vấn theo sát"
+      },
+      {
+        "ja": "紙面",
+        "reading": "しめん",
+        "vi": "Diện tích trang báo"
+      },
+      {
+        "ja": "絞る",
+        "reading": "しぼる",
+        "vi": "Thu hẹp"
+      },
+      {
+        "ja": "ピンと来る",
+        "reading": "ぴんとくる",
+        "vi": "Cảm thấy dễ liên hệ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ことにする",
+        "vi": "Quyết định làm…",
+        "connection": "Vる＋ことにする",
+        "nuance": "Quyết định chung của nhóm.",
+        "ja": "取材することにしよう",
+        "translation": "Quyết định đi phỏng vấn.",
+        "example": "今回は３人に絞ることにした。",
+        "exampleVi": "Lần này quyết định giới hạn ba người."
+      },
+      {
+        "pattern": "～に向けて",
+        "vi": "Hướng tới…",
+        "connection": "N＋に向けて",
+        "nuance": "Mục tiêu của chuyên đề.",
+        "ja": "地区大会に向けて",
+        "translation": "Hướng tới giải khu vực.",
+        "example": "開業に向けて準備する。",
+        "exampleVi": "Chuẩn bị hướng tới khai trương."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "限られてる",
+        "standard": "限られている",
+        "vi": "Bị giới hạn"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "同じようなのはしたくない",
+        "vi": "Không muốn làm giống lần trước.",
+        "role": "女1: điều kiện nội dung mới."
+      },
+      {
+        "ja": "密着して１日を追う",
+        "vi": "Theo sát một ngày của hai ba cầu thủ chủ chốt, chẳng hạn tay ném và đội trưởng.",
+        "role": "女2: đề xuất được chọn."
+      },
+      {
+        "ja": "まだわからない",
+        "vi": "Chưa biết thực tế sẽ đấu với đội nào.",
+        "role": "女1: bác đề xuất của nam."
+      },
+      {
+        "ja": "紙面が限られてる",
+        "vi": "Diện tích trang báo có hạn.",
+        "role": "女1: loại giới thiệu toàn bộ."
+      },
+      {
+        "ja": "何人かに絞って",
+        "vi": "Lần này quyết định giới hạn phỏng vấn một vài người.",
+        "role": "女1: quyết định cuối."
+      }
+    ],
+    "biggestTrap": "Nhầm đề xuất được nhắc nhiều với quyết định cuối.",
+    "transferableRule": "Ghi người đề xuất, điều kiện loại trừ và lời chốt ことにしよう."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 5,
+    "questionId": "n1-2024-07-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m05-q2-1-1-printed.webp",
+      "public/choukai/source/n1-2024-07-m05-g2-3-guide.webp",
+      "public/choukai/source/n1-2024-07-m05-g2-4-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人が最初に参加してみたいと思ったのはどの講座ですか。",
+      "vi": "Ban đầu người nữ muốn tham gia khóa nào?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "講座４",
+      "vi": "Quan sát trạm vũ trụ quốc tế"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "講座１",
+        "vi": "Tạo chòm sao",
+        "analysis": "Muốn quan sát thực tế hơn là tạo chòm sao."
+      },
+      {
+        "index": 2,
+        "ja": "講座２",
+        "vi": "Chụp bầu trời sao",
+        "analysis": "Đã tự chụp đôi khi nên muốn hoạt động khác."
+      },
+      {
+        "index": 3,
+        "ja": "講座３",
+        "vi": "Quan sát sao băng",
+        "analysis": "Đây là quyết định chung sau khi nam nêu ý kiến, không phải nguyện vọng ban đầu."
+      },
+      {
+        "index": 4,
+        "ja": "講座４",
+        "vi": "Quan sát trạm vũ trụ quốc tế",
+        "analysis": "Chưa từng nhìn thấy trạm vũ trụ nên muốn tham gia khóa này."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "星座を作るよりは実際に見る方がいいかな。",
+        "highlight": "実際に見る方がいい",
+        "vi": "Thích quan sát thực tế hơn tạo chòm sao.",
+        "analysis": "女2: loại khóa 1."
+      },
+      {
+        "ja": "星空の写真は自分でも時々撮るから違うのがいいな。",
+        "highlight": "違うのがいい",
+        "vi": "Tự chụp ảnh sao đôi khi nên muốn thứ khác.",
+        "analysis": "女2: loại khóa 2."
+      },
+      {
+        "ja": "国際宇宙ステーションも撮ったことある？",
+        "highlight": "国際宇宙ステーション",
+        "vi": "Bạn từng chụp trạm vũ trụ quốc tế chưa?",
+        "analysis": "男: xác định đối tượng đang nói."
+      },
+      {
+        "ja": "まだ見たこともないの。",
+        "highlight": "見たこともない",
+        "vi": "Thậm chí chưa từng nhìn thấy.",
+        "analysis": "女2: lý do chọn khóa 4."
+      },
+      {
+        "ja": "だからこの講座に参加して見てみたいな。",
+        "highlight": "この講座",
+        "vi": "Vì vậy muốn tham gia khóa này để thử quan sát.",
+        "analysis": "女2: nguyện vọng ban đầu."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女2",
+        "meaning": "loại khóa 1.",
+        "ja": "星座を作るよりは実際に見る方がいいかな。",
+        "vi": "Thích quan sát thực tế hơn tạo chòm sao.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "loại khóa 2.",
+        "ja": "星空の写真は自分でも時々撮るから違うのがいいな。",
+        "vi": "Tự chụp ảnh sao đôi khi nên muốn thứ khác.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "xác định đối tượng đang nói.",
+        "ja": "国際宇宙ステーションも撮ったことある？",
+        "vi": "Bạn từng chụp trạm vũ trụ quốc tế chưa?",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "lý do chọn khóa 4.",
+        "ja": "まだ見たこともないの。",
+        "vi": "Thậm chí chưa từng nhìn thấy.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "nguyện vọng ban đầu.",
+        "ja": "だからこの講座に参加して見てみたいな。",
+        "vi": "Vì vậy muốn tham gia khóa này để thử quan sát.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "星座",
+        "reading": "せいざ",
+        "vi": "Chòm sao"
+      },
+      {
+        "ja": "肉眼",
+        "reading": "にくがん",
+        "vi": "Mắt thường"
+      },
+      {
+        "ja": "国際宇宙ステーション",
+        "reading": "こくさいうちゅうステーション",
+        "vi": "Trạm vũ trụ quốc tế"
+      },
+      {
+        "ja": "観察",
+        "reading": "かんさつ",
+        "vi": "Quan sát"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～よりは～方がいい",
+        "vi": "Thích… hơn…",
+        "connection": "Vる＋よりは＋Vる＋方がいい",
+        "nuance": "So sánh sở thích.",
+        "ja": "星座を作るよりは実際に見る方がいい",
+        "translation": "Thích nhìn thực tế hơn tạo chòm sao.",
+        "example": "読むよりは聞く方がいい。",
+        "exampleVi": "Thích nghe hơn đọc."
+      },
+      {
+        "pattern": "～たこともない",
+        "vi": "Thậm chí chưa từng…",
+        "connection": "Vた＋こともない",
+        "nuance": "Nhấn mạnh chưa có trải nghiệm.",
+        "ja": "まだ見たこともない",
+        "translation": "Thậm chí chưa từng nhìn thấy.",
+        "example": "行ったこともない。",
+        "exampleVi": "Thậm chí chưa từng đến."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "実際に見る方がいい",
+        "vi": "Thích quan sát thực tế hơn tạo chòm sao.",
+        "role": "女2: loại khóa 1."
+      },
+      {
+        "ja": "違うのがいい",
+        "vi": "Tự chụp ảnh sao đôi khi nên muốn thứ khác.",
+        "role": "女2: loại khóa 2."
+      },
+      {
+        "ja": "国際宇宙ステーション",
+        "vi": "Bạn từng chụp trạm vũ trụ quốc tế chưa?",
+        "role": "男: xác định đối tượng đang nói."
+      },
+      {
+        "ja": "見たこともない",
+        "vi": "Thậm chí chưa từng nhìn thấy.",
+        "role": "女2: lý do chọn khóa 4."
+      },
+      {
+        "ja": "この講座",
+        "vi": "Vì vậy muốn tham gia khóa này để thử quan sát.",
+        "role": "女2: nguyện vọng ban đầu."
+      }
+    ],
+    "biggestTrap": "Chọn khóa 3 vì nghe quyết định cuối.",
+    "transferableRule": "Với 最初に, dừng tại nguyện vọng trước khi người kia thay đổi lựa chọn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 5,
+    "questionId": "n1-2024-07-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m05-q2-2-1-printed.webp",
+      "public/choukai/source/n1-2024-07-m05-g2-3-guide.webp",
+      "public/choukai/source/n1-2024-07-m05-g2-4-continued.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "２人はどの講座に参加することにしましたか。",
+      "vi": "Hai người quyết định tham gia khóa nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "講座３",
+      "vi": "Quan sát sao băng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "講座１",
+        "vi": "Tạo chòm sao",
+        "analysis": "Không phù hợp mong muốn quan sát thực tế của nữ."
+      },
+      {
+        "index": 2,
+        "ja": "講座２",
+        "vi": "Chụp bầu trời sao",
+        "analysis": "Nữ đã tự chụp; không phải lựa chọn cuối."
+      },
+      {
+        "index": 3,
+        "ja": "講座３",
+        "vi": "Quan sát sao băng",
+        "analysis": "Nam muốn chủ yếu ngắm sao; nữ đồng ý vì cơ hội hiếm."
+      },
+      {
+        "index": 4,
+        "ja": "講座４",
+        "vi": "Quan sát trạm vũ trụ quốc tế",
+        "analysis": "Nguyện vọng ban đầu của nữ, sau đó đổi theo đề xuất của nam."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "講座３番は流れ星の観察です。",
+        "highlight": "流れ星の観察",
+        "vi": "Khóa 3 là quan sát sao băng.",
+        "analysis": "女1: thông tin khóa học."
+      },
+      {
+        "ja": "数年に一度の貴重な機会です。",
+        "highlight": "貴重な機会",
+        "vi": "Cơ hội quý giá vài năm mới có một lần.",
+        "analysis": "女1: đặc điểm khóa 3."
+      },
+      {
+        "ja": "でもそっちより星をメインで見るやつの方がいいな。",
+        "highlight": "星をメインで見る",
+        "vi": "Nhưng tôi thích khóa chủ yếu ngắm sao hơn khóa đó.",
+        "analysis": "男: đề xuất chuyển từ khóa 4 sang khóa 3."
+      },
+      {
+        "ja": "めったにないチャンスだもんね。それにしよう！",
+        "highlight": "それにしよう",
+        "vi": "Cơ hội hiếm có mà. Chọn cái đó nhé!",
+        "analysis": "女2: đồng ý, それ chỉ khóa 3."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1",
+        "meaning": "thông tin khóa học.",
+        "ja": "講座３番は流れ星の観察です。",
+        "vi": "Khóa 3 là quan sát sao băng.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "đặc điểm khóa 3.",
+        "ja": "数年に一度の貴重な機会です。",
+        "vi": "Cơ hội quý giá vài năm mới có một lần.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "đề xuất chuyển từ khóa 4 sang khóa 3.",
+        "ja": "でもそっちより星をメインで見るやつの方がいいな。",
+        "vi": "Nhưng tôi thích khóa chủ yếu ngắm sao hơn khóa đó.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "đồng ý, それ chỉ khóa 3.",
+        "ja": "めったにないチャンスだもんね。それにしよう！",
+        "vi": "Cơ hội hiếm có mà. Chọn cái đó nhé!",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "流れ星",
+        "reading": "ながれぼし",
+        "vi": "Sao băng"
+      },
+      {
+        "ja": "貴重",
+        "reading": "きちょう",
+        "vi": "Quý giá"
+      },
+      {
+        "ja": "眺める",
+        "reading": "ながめる",
+        "vi": "Ngắm nhìn"
+      },
+      {
+        "ja": "めったにない",
+        "reading": "めったにない",
+        "vi": "Hiếm có"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～より～方がいい",
+        "vi": "Thích… hơn…",
+        "connection": "N／Vる＋より＋N／Vる＋方がいい",
+        "nuance": "So sánh lựa chọn của nam.",
+        "ja": "そっちより星をメインで見るやつの方がいい",
+        "translation": "Thích khóa chủ yếu ngắm sao hơn khóa đó.",
+        "example": "車より電車の方がいい。",
+        "exampleVi": "Thích tàu hơn ô tô."
+      },
+      {
+        "pattern": "～にしよう",
+        "vi": "Chọn… nhé",
+        "connection": "N＋にしよう",
+        "nuance": "Lời chốt lựa chọn chung.",
+        "ja": "それにしよう",
+        "translation": "Chọn cái đó nhé.",
+        "example": "この案にしよう。",
+        "exampleVi": "Chọn phương án này nhé."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "だもんね",
+        "standard": "だものね",
+        "vi": "Vì… mà"
+      },
+      {
+        "ja": "やつ",
+        "standard": "もの",
+        "vi": "Cái, loại"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "流れ星の観察",
+        "vi": "Khóa 3 là quan sát sao băng.",
+        "role": "女1: thông tin khóa học."
+      },
+      {
+        "ja": "貴重な機会",
+        "vi": "Cơ hội quý giá vài năm mới có một lần.",
+        "role": "女1: đặc điểm khóa 3."
+      },
+      {
+        "ja": "星をメインで見る",
+        "vi": "Nhưng tôi thích khóa chủ yếu ngắm sao hơn khóa đó.",
+        "role": "男: đề xuất chuyển từ khóa 4 sang khóa 3."
+      },
+      {
+        "ja": "それにしよう",
+        "vi": "Cơ hội hiếm có mà. Chọn cái đó nhé!",
+        "role": "女2: đồng ý, それ chỉ khóa 3."
+      }
+    ],
+    "biggestTrap": "Giữ lựa chọn ban đầu của nữ dù đã có chuyển hướng.",
+    "transferableRule": "Theo dõi でも và đại từ それ, nối đặc điểm cơ hội hiếm với khóa 3."
   }
 ]
