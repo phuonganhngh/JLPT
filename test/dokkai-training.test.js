@@ -19,14 +19,24 @@ const makeAnalysis = item => ({
   review:{vocabulary:[],grammar:[],summary:'Fixture',checklist:[{text:'Fixture',errorCodes:['E10']}]},
 })
 
-test('both batches validate against V1.0 and keep approved answers and original IDs', () => {
+test('both batches validate against V1.0 and keep approved answers, original IDs and complete analyses', () => {
   for (const [period,key] of Object.entries({'2026-07':'4213','2025-12':'3124'})) {
     const exam=validateExam(load(period),period)
     assert.equal(exam.source.checkpoint,'ec4bd2446bb7340d1ca71cf073be280f6f3f25f5')
     assert.deepEqual(exam.items.map(q=>q.number),[45,46,47,48])
     assert.deepEqual(exam.items.map(q=>q.questionId),[45,46,47,48].map(n=>`n1-${period}-q${n}`))
     assert.equal(exam.items.map(q=>q.correctAnswer).join(''),key)
-    assert(exam.items.every(q=>q.analysis.status==='missing'))
+    for (const item of exam.items) {
+      const { analysis } = item
+      assert.equal(analysis.status, 'complete')
+      const body = item.passage.replace(/^\(\d+\)\s*/, '').split('\n\n（注')[0].replaceAll('\n', '')
+      assert.equal(analysis.sentences.map(sentence => sentence.text).join(''), body)
+      assert.deepEqual(analysis.syntax.map(entry => entry.sentence), analysis.sentences.map((_, index) => index + 1))
+      for (const sentence of analysis.sentences) {
+        assert.equal(sentence.chunks.map(chunk => chunk.text).join(''), sentence.text)
+      }
+      assert(analysis.review.vocabulary.length && analysis.review.grammar.length)
+    }
   }
 })
 test('corrected source uses normal text rather than extracted ruby or vertical ordering', () => {
@@ -47,6 +57,7 @@ test('content validation accepts complete payloads and rejects false readiness, 
   const exam=load('2026-07')
   const item=exam.items[0]
   assert.equal(Object.keys(errorLabels).length,10)
+  assert.doesNotThrow(()=>validateExam({...exam,items:[{...item,analysis:{status:'missing'}}]}))
   assert.throws(()=>validateExam({...exam,items:[{...item,analysis:{status:'complete'}}]}))
   item.analysis=makeAnalysis(item)
   assert.equal(validateExam(exam),exam)
