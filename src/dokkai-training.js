@@ -1,3 +1,4 @@
+import evidence from '../data/dokkai-training/evidence/2026-07.json' with { type: 'json' }
 import { framework } from './dokkai-framework.js'
 import { escape } from './markup.js'
 import { answerResult, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
@@ -69,6 +70,21 @@ function frameworkGuide(tab) {
   const entries = tab === 0 ? framework.readingProtocol : units.map(u => u.id+' '+u.name+' — '+u.definitionVi)
   return '<details class="dt-framework"><summary>読解フレームワーク V2.0</summary>'+list(entries)+'</details>'
 }
+function evidenceGuide(item, state) {
+  if (!state.checked) return ''
+  const row = evidence.items.find(q => q.questionId === item.questionId)
+  if (!row) return ''
+  const units = framework.layers.flatMap(l => l.units)
+  const layers = [[],[0],[0,1],[1,2,3,4],[5],[0,1,2,3,4,5]][state.tab]
+  const entries = row.targets.filter(t => t.targetType === 'unit'
+    ? layers.includes(Number(t.targetId[1])-1)
+    : state.tab === 5 || (t.targetType === 'operator' && [2,3].includes(state.tab)) || (t.targetType === 'nagare' && state.tab === 3))
+    .map(t => t.targetId + ' ' + (units.find(u => u.id === t.targetId)?.name ?? '') + (t.scope ? ' ('+t.scope+')' : '') + ' · '+t.status)
+  if (state.tab === 0) entries.push('読解プロトコル：確認済み')
+  if ([4,5].includes(state.tab)) entries.push(...row.distractors.map(t => '選択肢 '+t.optionId+' · '+(framework.answerTraps.find(a => a.id === t.targetId)?.name ?? '未確認')+' · '+t.status))
+  if ([3,5].includes(state.tab) && row.nagareStatus === 'not_applicable') entries.push('文章の流れ：対象外')
+  return '<details class="dt-framework"><summary>設問別フレームワーク</summary>'+list(entries)+'</details>'
+}
 function panel(item, state) {
   if (state.tab === 0) return firstView(item,state)
   const a = item.analysis
@@ -111,7 +127,7 @@ export function mountDokkaiTraining(host) {
     body.innerHTML = `<div class="dt-tabs" role="tablist" aria-label="練習内容">${tabs.map((label,i) =>
       `<button type="button" class="button ${i===state.tab?'primary':'secondary'}" id="dt-tab-${i}" data-dt="tab" data-index="${i}"
       role="tab" aria-controls="dt-panel" aria-selected="${i===state.tab}" tabindex="${i===state.tab?0:-1}">${['①','②','③','④','⑤','⑥'][i]} ${label}</button>`).join('')}</div>
-      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}${state.tab !== 4 || state.checked ? frameworkGuide(state.tab) : ''}</div>`
+      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}${state.tab !== 4 || state.checked ? frameworkGuide(state.tab) : ''}${evidenceGuide(current(),state)}</div>`
     if (focus) body.querySelector(focus)?.focus()
   }
   async function load() {
@@ -153,7 +169,7 @@ export function mountDokkaiTraining(host) {
     } else if (exam && action === 'check' && state.selection) {
       state.checked = true
       const result = answerResult(current(),state.selection,true)
-      body.querySelector('[data-dt-result]').textContent = `${result.correct ? '正解' : '不正解'}（正答 ${result.answer}）`
+      paint('[data-dt="check"]')
     }
   })
   host.addEventListener('change', event => {
@@ -167,8 +183,7 @@ export function mountDokkaiTraining(host) {
     } else if (exam && dataset.dt === 'choice') {
       state.selection = value
       state.checked = false
-      body.querySelector('[data-dt="check"]').disabled = false
-      body.querySelector('[data-dt-result]').textContent = ''
+      paint('[data-dt="choice"]:checked')
     }
   })
   host.addEventListener('keydown', event => {
