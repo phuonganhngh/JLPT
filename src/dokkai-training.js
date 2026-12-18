@@ -1,3 +1,4 @@
+import { framework } from './dokkai-framework.js'
 import { escape } from './markup.js'
 import { answerResult, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
 import './dokkai-training.css'
@@ -62,6 +63,12 @@ function sequential(analysis, state) {
     ${button('next', '次のまとまり', state.chunks >= sentence.chunks.length)}`
 }
 
+function frameworkGuide(tab) {
+  const layers = [[],[0],[0,1],[1,2,3,4],[5],[0,1,2,3,4,5]][tab]
+  const units = layers.flatMap(i => framework.layers[i].units)
+  const entries = tab === 0 ? framework.readingProtocol : units.map(u => u.id+' '+u.name+' — '+u.definitionVi)
+  return '<details class="dt-framework"><summary>読解フレームワーク V2.0</summary>'+list(entries)+'</details>'
+}
 function panel(item, state) {
   if (state.tab === 0) return firstView(item,state)
   const a = item.analysis
@@ -104,7 +111,7 @@ export function mountDokkaiTraining(host) {
     body.innerHTML = `<div class="dt-tabs" role="tablist" aria-label="練習内容">${tabs.map((label,i) =>
       `<button type="button" class="button ${i===state.tab?'primary':'secondary'}" id="dt-tab-${i}" data-dt="tab" data-index="${i}"
       role="tab" aria-controls="dt-panel" aria-selected="${i===state.tab}" tabindex="${i===state.tab?0:-1}">${['①','②','③','④','⑤','⑥'][i]} ${label}</button>`).join('')}</div>
-      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}</div>`
+      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}${state.tab !== 4 || state.checked ? frameworkGuide(state.tab) : ''}</div>`
     if (focus) body.querySelector(focus)?.focus()
   }
   async function load() {
