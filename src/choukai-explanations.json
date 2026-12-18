@@ -24339,5 +24339,1079 @@
     ],
     "biggestTrap": "Chọn điều kiện bắt buộc dù đã hoàn thành.",
     "transferableRule": "Đánh dấu 済み và てある, xác định việc còn lại."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q1-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長はこの会社で新しく始めた味噌の作り方の特徴は何だと言っていますか。",
+      "vi": "Giám đốc nói đặc điểm phương pháp làm miso mới của công ty là gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "はっこうさせるときに音楽を流す点",
+      "vi": "Phát nhạc khi lên men"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "地元で取れる大豆と米を使う点",
+        "vi": "Dùng đậu nành và gạo địa phương",
+        "analysis": "Đã dùng từ lâu, không phải phương pháp mới."
+      },
+      {
+        "index": 2,
+        "ja": "10年かけてじっくり作る点",
+        "vi": "Làm kỹ trong 10 năm",
+        "analysis": "Là phương pháp của công ty khác."
+      },
+      {
+        "index": 3,
+        "ja": "チーズと同じかびを使ってじゅくせいさせる点",
+        "vi": "Ủ chín bằng nấm mốc giống phô mai",
+        "analysis": "Đã thử nhưng thất bại."
+      },
+      {
+        "index": 4,
+        "ja": "はっこうさせるときに音楽を流す点",
+        "vi": "Phát nhạc khi lên men",
+        "analysis": "Đúng: áp dụng đề xuất phát nhạc 24 giờ và đạt kết quả tốt theo lời giám đốc."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "昔から原料は地元でとれた大豆と米を厳選して使っています。",
+        "highlight": "昔から",
+        "vi": "Từ lâu đã chọn lọc đậu nành và gạo địa phương.",
+        "analysis": "Phương pháp cũ."
+      },
+      {
+        "ja": "熟成には10年かける会社もあるんですけど",
+        "highlight": "会社もある",
+        "vi": "Có công ty mất 10 năm để ủ chín.",
+        "analysis": "Đối tượng khác."
+      },
+      {
+        "ja": "試したんですが、上手くいかなくて",
+        "highlight": "上手くいかなくて",
+        "vi": "Đã thử nhưng không thành công.",
+        "analysis": "Loại thử nghiệm nấm mốc."
+      },
+      {
+        "ja": "24時間音楽を聴かせる方法を提案され、取り組んでみたんです。",
+        "highlight": "音楽を聴かせる方法",
+        "vi": "Được đề xuất phương pháp cho nghe nhạc 24 giờ và đã thử triển khai.",
+        "analysis": "Phương pháp mới."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Phương pháp cũ.",
+        "ja": "昔から原料は地元でとれた大豆と米を厳選して使っています。",
+        "vi": "Từ lâu đã chọn lọc đậu nành và gạo địa phương.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Đối tượng khác.",
+        "ja": "熟成には10年かける会社もあるんですけど",
+        "vi": "Có công ty mất 10 năm để ủ chín.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Loại thử nghiệm nấm mốc.",
+        "ja": "試したんですが、上手くいかなくて",
+        "vi": "Đã thử nhưng không thành công.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Phương pháp mới.",
+        "ja": "24時間音楽を聴かせる方法を提案され、取り組んでみたんです。",
+        "vi": "Được đề xuất phương pháp cho nghe nhạc 24 giờ và đã thử triển khai.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "発酵",
+        "reading": "はっこう",
+        "vi": "Lên men"
+      },
+      {
+        "ja": "熟成",
+        "reading": "じゅくせい",
+        "vi": "Ủ chín"
+      },
+      {
+        "ja": "厳選",
+        "reading": "げんせん",
+        "vi": "Chọn lọc kỹ"
+      },
+      {
+        "ja": "模索",
+        "reading": "もさく",
+        "vi": "Tìm tòi"
+      },
+      {
+        "ja": "差別化",
+        "reading": "さべつか",
+        "vi": "Tạo khác biệt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を図る",
+        "vi": "Hướng tới thực hiện…",
+        "connection": "N＋を図る",
+        "nuance": "Mục tiêu tạo khác biệt.",
+        "ja": "差別化を図ろう",
+        "translation": "Định tạo khác biệt.",
+        "example": "効率化を図る。",
+        "exampleVi": "Hướng tới nâng cao hiệu suất."
+      },
+      {
+        "pattern": "～させる",
+        "vi": "Cho/khiến…",
+        "connection": "Thể sai khiến",
+        "nuance": "Cho nghe nhạc trong quá trình ủ.",
+        "ja": "音楽を聴かせる",
+        "translation": "Cho nghe nhạc.",
+        "example": "子供に音楽を聴かせる。",
+        "exampleVi": "Cho trẻ nghe nhạc."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "昔から",
+        "vi": "Từ lâu đã chọn lọc đậu nành và gạo địa phương.",
+        "role": "Phương pháp cũ."
+      },
+      {
+        "ja": "会社もある",
+        "vi": "Có công ty mất 10 năm để ủ chín.",
+        "role": "Đối tượng khác."
+      },
+      {
+        "ja": "上手くいかなくて",
+        "vi": "Đã thử nhưng không thành công.",
+        "role": "Loại thử nghiệm nấm mốc."
+      },
+      {
+        "ja": "音楽を聴かせる方法",
+        "vi": "Được đề xuất phương pháp cho nghe nhạc 24 giờ và đã thử triển khai.",
+        "role": "Phương pháp mới."
+      }
+    ],
+    "biggestTrap": "Nhầm phương pháp cũ, của đối thủ hoặc thử nghiệm thất bại với phương pháp mới.",
+    "transferableRule": "Theo dõi 昔から, 他社, 上手くいかない và kết quả thực tế."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q2-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はこの活動のどんなところに最も魅力を感じると言っていますか。",
+      "vi": "Người nam thấy điều gì hấp dẫn nhất trong hoạt động này?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "めずらしいおもちゃの修理の方法を考えること",
+      "vi": "Suy nghĩ cách sửa đồ chơi hiếm gặp"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "いろいろな職業の人に出会えること",
+        "vi": "Gặp người thuộc nhiều nghề",
+        "analysis": "Chỉ mô tả thành viên, không phải sở thích chính."
+      },
+      {
+        "index": 2,
+        "ja": "子供と交流ができること",
+        "vi": "Giao lưu với trẻ em",
+        "analysis": "Là điều các thành viên nói chung thích."
+      },
+      {
+        "index": 3,
+        "ja": "めずらしいおもちゃの修理の方法を考えること",
+        "vi": "Suy nghĩ cách sửa đồ chơi hiếm gặp",
+        "analysis": "Đúng: chính quá trình tìm cách sửa hấp dẫn anh nhất."
+      },
+      {
+        "index": 4,
+        "ja": "人の役に立てること",
+        "vi": "Giúp ích cho người khác",
+        "analysis": "Lợi ích xã hội và lời mời tham gia, không phải điều hấp dẫn nhất với anh."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "何に魅力を感じるかは人それぞれですが、私の場合",
+        "highlight": "私の場合",
+        "vi": "Mỗi người thấy hấp dẫn ở điểm khác nhau, còn trường hợp tôi…",
+        "analysis": "Chuyển sang quan điểm cá nhân."
+      },
+      {
+        "ja": "見たこともないようなおもちゃが持ち込まれるとわくわくします。",
+        "highlight": "わくわくします",
+        "vi": "Tôi háo hức khi có đồ chơi chưa từng thấy được mang tới.",
+        "analysis": "Dấu hiệu sở thích."
+      },
+      {
+        "ja": "直し方をあれこれ考える過程に何といっても惹かれるんですよね。",
+        "highlight": "何といっても惹かれる",
+        "vi": "Trên hết tôi bị cuốn hút bởi quá trình suy nghĩ đủ cách sửa.",
+        "analysis": "Bằng chứng ưu tiên cao nhất."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Chuyển sang quan điểm cá nhân.",
+        "ja": "何に魅力を感じるかは人それぞれですが、私の場合",
+        "vi": "Mỗi người thấy hấp dẫn ở điểm khác nhau, còn trường hợp tôi…",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Dấu hiệu sở thích.",
+        "ja": "見たこともないようなおもちゃが持ち込まれるとわくわくします。",
+        "vi": "Tôi háo hức khi có đồ chơi chưa từng thấy được mang tới.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Bằng chứng ưu tiên cao nhất.",
+        "ja": "直し方をあれこれ考える過程に何といっても惹かれるんですよね。",
+        "vi": "Trên hết tôi bị cuốn hút bởi quá trình suy nghĩ đủ cách sửa.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "現役",
+        "reading": "げんえき",
+        "vi": "Đang hành nghề"
+      },
+      {
+        "ja": "大半",
+        "reading": "たいはん",
+        "vi": "Phần lớn"
+      },
+      {
+        "ja": "仕組み",
+        "reading": "しくみ",
+        "vi": "Cơ chế"
+      },
+      {
+        "ja": "惹かれる",
+        "reading": "ひかれる",
+        "vi": "Bị cuốn hút"
+      },
+      {
+        "ja": "過程",
+        "reading": "かてい",
+        "vi": "Quá trình"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "何といっても",
+        "vi": "Trên hết",
+        "connection": "何といっても＋nhận định",
+        "nuance": "Nhấn mạnh điều nổi bật nhất.",
+        "ja": "何といっても惹かれる",
+        "translation": "Trên hết bị cuốn hút.",
+        "example": "何といっても立地が魅力だ。",
+        "exampleVi": "Trên hết vị trí là điểm hấp dẫn."
+      },
+      {
+        "pattern": "～こともない",
+        "vi": "Thậm chí chưa từng…",
+        "connection": "Vた＋こともない",
+        "nuance": "Nhấn mạnh sự mới lạ.",
+        "ja": "見たこともない",
+        "translation": "Chưa từng thấy.",
+        "example": "聞いたこともない。",
+        "exampleVi": "Chưa từng nghe."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "私の場合",
+        "vi": "Mỗi người thấy hấp dẫn ở điểm khác nhau, còn trường hợp tôi…",
+        "role": "Chuyển sang quan điểm cá nhân."
+      },
+      {
+        "ja": "わくわくします",
+        "vi": "Tôi háo hức khi có đồ chơi chưa từng thấy được mang tới.",
+        "role": "Dấu hiệu sở thích."
+      },
+      {
+        "ja": "何といっても惹かれる",
+        "vi": "Trên hết tôi bị cuốn hút bởi quá trình suy nghĩ đủ cách sửa.",
+        "role": "Bằng chứng ưu tiên cao nhất."
+      }
+    ],
+    "biggestTrap": "Chọn lợi ích chung thay vì sở thích cá nhân.",
+    "transferableRule": "Bám 私の場合 và 何といっても khi câu hỏi có 最も."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q3-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "店長は来週の会議でどんな提案をすることにしましたか。",
+      "vi": "Quản lý quyết định đề xuất gì tại cuộc họp tuần sau?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "ゆっくり会計できるレジの設置",
+      "vi": "Lắp quầy thanh toán thong thả"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "宅配サービスの導入",
+        "vi": "Triển khai giao hàng tận nhà",
+        "analysis": "Dịch vụ đã hoạt động và được ưa chuộng."
+      },
+      {
+        "index": 2,
+        "ja": "ゆっくり会計できるレジの設置",
+        "vi": "Lắp quầy thanh toán thong thả",
+        "analysis": "Đúng: được đồng tình, là phương án còn lại sau khi loại nhận hàng tại cửa hàng."
+      },
+      {
+        "index": 3,
+        "ja": "注文を受けた商品を店頭で渡すサービスの導入",
+        "vi": "Triển khai nhận hàng đã đặt tại cửa hàng",
+        "analysis": "Hoãn vì nhân sự và ngân sách."
+      },
+      {
+        "index": 4,
+        "ja": "セルフレジの台数を増やすこと",
+        "vi": "Tăng quầy tự thanh toán",
+        "analysis": "Sẽ xem xét riêng, không phải đề xuất lần này."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "今好評の電話で注文を受けて配達するサービス",
+        "highlight": "今好評",
+        "vi": "Dịch vụ nhận đơn qua điện thoại và giao hàng đang được ưa chuộng.",
+        "analysis": "Đã triển khai."
+      },
+      {
+        "ja": "急かされずに自分のペースで会計を済ませたい人専用のレジです。",
+        "highlight": "自分のペース",
+        "vi": "Quầy dành cho người muốn thanh toán theo nhịp độ riêng mà không bị giục.",
+        "analysis": "Nội dung slow register."
+      },
+      {
+        "ja": "それは喜ばれそうですね。",
+        "highlight": "喜ばれそう",
+        "vi": "Có vẻ khách sẽ thích.",
+        "analysis": "Đồng tình."
+      },
+      {
+        "ja": "今回は見送ることにしたいと思います。",
+        "highlight": "今回は見送る",
+        "vi": "Lần này tôi muốn hoãn lại.",
+        "analysis": "Loại phương án nhận hàng."
+      },
+      {
+        "ja": "別途、検討することになっています。",
+        "highlight": "別途",
+        "vi": "Đã có kế hoạch xem xét riêng.",
+        "analysis": "Loại tăng self-checkout khỏi cuộc họp này."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Đã triển khai.",
+        "ja": "今好評の電話で注文を受けて配達するサービス",
+        "vi": "Dịch vụ nhận đơn qua điện thoại và giao hàng đang được ưa chuộng.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Nội dung slow register.",
+        "ja": "急かされずに自分のペースで会計を済ませたい人専用のレジです。",
+        "vi": "Quầy dành cho người muốn thanh toán theo nhịp độ riêng mà không bị giục.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Đồng tình.",
+        "ja": "それは喜ばれそうですね。",
+        "vi": "Có vẻ khách sẽ thích.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Loại phương án nhận hàng.",
+        "ja": "今回は見送ることにしたいと思います。",
+        "vi": "Lần này tôi muốn hoãn lại.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Loại tăng self-checkout khỏi cuộc họp này.",
+        "ja": "別途、検討することになっています。",
+        "vi": "Đã có kế hoạch xem xét riêng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "店頭",
+        "reading": "てんとう",
+        "vi": "Tại cửa hàng"
+      },
+      {
+        "ja": "急かす",
+        "reading": "せかす",
+        "vi": "Thúc giục"
+      },
+      {
+        "ja": "増員",
+        "reading": "ぞういん",
+        "vi": "Tăng nhân sự"
+      },
+      {
+        "ja": "見送る",
+        "reading": "みおくる",
+        "vi": "Tạm hoãn"
+      },
+      {
+        "ja": "別途",
+        "reading": "べっと",
+        "vi": "Riêng biệt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ずに",
+        "vi": "Không làm… mà…",
+        "connection": "Vない bỏ ない＋ずに",
+        "nuance": "Không bị thúc giục khi thanh toán.",
+        "ja": "急かされずに",
+        "translation": "Không bị giục.",
+        "example": "焦らずに対応する。",
+        "exampleVi": "Xử lý không vội vàng."
+      },
+      {
+        "pattern": "～ことになっている",
+        "vi": "Đã được sắp xếp…",
+        "connection": "Vる＋ことになっている",
+        "nuance": "Kế hoạch xem xét riêng.",
+        "ja": "検討することになっています",
+        "translation": "Đã có kế hoạch xem xét.",
+        "example": "来月実施することになっている。",
+        "exampleVi": "Đã định thực hiện tháng sau."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "今好評",
+        "vi": "Dịch vụ nhận đơn qua điện thoại và giao hàng đang được ưa chuộng.",
+        "role": "Đã triển khai."
+      },
+      {
+        "ja": "自分のペース",
+        "vi": "Quầy dành cho người muốn thanh toán theo nhịp độ riêng mà không bị giục.",
+        "role": "Nội dung slow register."
+      },
+      {
+        "ja": "喜ばれそう",
+        "vi": "Có vẻ khách sẽ thích.",
+        "role": "Đồng tình."
+      },
+      {
+        "ja": "今回は見送る",
+        "vi": "Lần này tôi muốn hoãn lại.",
+        "role": "Loại phương án nhận hàng."
+      },
+      {
+        "ja": "別途",
+        "vi": "Đã có kế hoạch xem xét riêng.",
+        "role": "Loại tăng self-checkout khỏi cuộc họp này."
+      }
+    ],
+    "biggestTrap": "Nhầm dịch vụ đang có hoặc phương án xem xét riêng với đề xuất tuần sau.",
+    "transferableRule": "Phân loại đã làm, hoãn, xem xét riêng và đề xuất hiện tại."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q4-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "審査員は最優秀作品が特に評価された点は何だと言っていますか。",
+      "vi": "Giám khảo nói tác phẩm xuất sắc nhất được đánh giá đặc biệt ở điểm nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "風景におくゆきや広がりが感じられる点",
+      "vi": "Phong cảnh có chiều sâu và độ rộng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "人物の表情が生き生きとえがかれている点",
+        "vi": "Biểu cảm nhân vật sinh động",
+        "analysis": "Nhận xét chung về các tác phẩm có người."
+      },
+      {
+        "index": 2,
+        "ja": "細部でていねいに書かれている点",
+        "vi": "Chi tiết được thể hiện tỉ mỉ",
+        "analysis": "Nhận xét các tranh vỏ sò và tranh giải đặc biệt, không phải tiêu chí chính của giải cao nhất."
+      },
+      {
+        "index": 3,
+        "ja": "風景におくゆきや広がりが感じられる点",
+        "vi": "Phong cảnh có chiều sâu và độ rộng",
+        "analysis": "Đúng: bố cục tàu, đường chân trời và chim tạo chiều sâu, không gian rộng."
+      },
+      {
+        "index": 4,
+        "ja": "鮮やかな色使いで表現されている点",
+        "vi": "Màu sắc rực rỡ",
+        "analysis": "Tiêu chí của giải đặc biệt."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "最優秀作品も船を描いたものなんですよ。",
+        "highlight": "最優秀作品",
+        "vi": "Tác phẩm xuất sắc nhất cũng vẽ tàu.",
+        "analysis": "Xác định đối tượng."
+      },
+      {
+        "ja": "その描き方には奥行きや広がりがあります。",
+        "highlight": "奥行きや広がり",
+        "vi": "Cách vẽ ấy có chiều sâu và độ rộng.",
+        "analysis": "Tiêu chí chính."
+      },
+      {
+        "ja": "その点が高く認められました。",
+        "highlight": "高く認められました",
+        "vi": "Điểm đó được đánh giá cao.",
+        "analysis": "Xác nhận đáp án."
+      },
+      {
+        "ja": "鳥の羽の鮮やかな色彩の表現と緻密な描写が評価されました。",
+        "highlight": "鮮やかな色彩",
+        "vi": "Cách thể hiện màu lông chim rực rỡ và miêu tả tỉ mỉ được đánh giá cao.",
+        "analysis": "Thuộc giải đặc biệt."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Xác định đối tượng.",
+        "ja": "最優秀作品も船を描いたものなんですよ。",
+        "vi": "Tác phẩm xuất sắc nhất cũng vẽ tàu.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Tiêu chí chính.",
+        "ja": "その描き方には奥行きや広がりがあります。",
+        "vi": "Cách vẽ ấy có chiều sâu và độ rộng.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Xác nhận đáp án.",
+        "ja": "その点が高く認められました。",
+        "vi": "Điểm đó được đánh giá cao.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Thuộc giải đặc biệt.",
+        "ja": "鳥の羽の鮮やかな色彩の表現と緻密な描写が評価されました。",
+        "vi": "Cách thể hiện màu lông chim rực rỡ và miêu tả tỉ mỉ được đánh giá cao.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "審査員",
+        "reading": "しんさいん",
+        "vi": "Giám khảo"
+      },
+      {
+        "ja": "緻密",
+        "reading": "ちみつ",
+        "vi": "Tinh vi, tỉ mỉ"
+      },
+      {
+        "ja": "奥行き",
+        "reading": "おくゆき",
+        "vi": "Chiều sâu"
+      },
+      {
+        "ja": "水平線",
+        "reading": "すいへいせん",
+        "vi": "Đường chân trời"
+      },
+      {
+        "ja": "描写",
+        "reading": "びょうしゃ",
+        "vi": "Miêu tả"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～かつ～",
+        "vi": "Vừa… vừa…",
+        "connection": "Tính từ/danh từ＋かつ＋tính từ/danh từ",
+        "nuance": "Kết hợp hai đặc tính.",
+        "ja": "緻密、かつ丁寧",
+        "translation": "Tỉ mỉ và cẩn thận.",
+        "example": "正確かつ迅速に処理する。",
+        "exampleVi": "Xử lý chính xác và nhanh chóng."
+      },
+      {
+        "pattern": "～られる",
+        "vi": "Được…",
+        "connection": "Thể bị động",
+        "nuance": "Tiêu chí được công nhận.",
+        "ja": "高く認められました",
+        "translation": "Được đánh giá cao.",
+        "example": "努力が認められた。",
+        "exampleVi": "Nỗ lực được công nhận."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "最優秀作品",
+        "vi": "Tác phẩm xuất sắc nhất cũng vẽ tàu.",
+        "role": "Xác định đối tượng."
+      },
+      {
+        "ja": "奥行きや広がり",
+        "vi": "Cách vẽ ấy có chiều sâu và độ rộng.",
+        "role": "Tiêu chí chính."
+      },
+      {
+        "ja": "高く認められました",
+        "vi": "Điểm đó được đánh giá cao.",
+        "role": "Xác nhận đáp án."
+      },
+      {
+        "ja": "鮮やかな色彩",
+        "vi": "Cách thể hiện màu lông chim rực rỡ và miêu tả tỉ mỉ được đánh giá cao.",
+        "role": "Thuộc giải đặc biệt."
+      }
+    ],
+    "biggestTrap": "Gán tiêu chí của giải đặc biệt cho giải xuất sắc nhất.",
+    "transferableRule": "Gắn từng lời đánh giá với đúng tác phẩm và giải thưởng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q5-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "店長は自分の店で使用したコーヒーの粉が何に使われていると言っていますか。",
+      "vi": "Quản lý nói bã cà phê của chính cửa hàng được dùng làm gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "畑のひりょうにすること",
+      "vi": "Làm phân bón ruộng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "畑のひりょうにすること",
+        "vi": "Làm phân bón ruộng",
+        "analysis": "Đúng: cửa hàng sấy bã rồi cung cấp cho nông dân làm phân bón."
+      },
+      {
+        "index": 2,
+        "ja": "かだんに生える雑草を防ぐこと",
+        "vi": "Ngăn cỏ dại trong bồn hoa",
+        "analysis": "Cách dùng của tòa thị chính."
+      },
+      {
+        "index": 3,
+        "ja": "牛のえさを作ること",
+        "vi": "Làm thức ăn bò",
+        "analysis": "Hoạt động được nghe nói ở trang trại bò sữa địa phương."
+      },
+      {
+        "index": 4,
+        "ja": "牛の小屋のにおいを消すこと",
+        "vi": "Khử mùi chuồng bò",
+        "analysis": "Công dụng khác được nhắc dưới dạng thông tin nghe nói."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "うちはカスを乾燥させて、農家さんに提供しています。",
+        "highlight": "うちは",
+        "vi": "Cửa hàng chúng tôi sấy bã và cung cấp cho nông dân.",
+        "analysis": "Giới hạn đúng đối tượng."
+      },
+      {
+        "ja": "畑の肥料にしてもらってるんですよ。",
+        "highlight": "畑の肥料",
+        "vi": "Nhờ họ dùng làm phân bón ruộng.",
+        "analysis": "Đáp án trực tiếp."
+      },
+      {
+        "ja": "市役所の花壇では雑草が生えないように使用済みの粉を撒いてるって聞いたな。",
+        "highlight": "市役所の花壇",
+        "vi": "Tôi nghe nói bồn hoa tòa thị chính rắc bã để ngăn cỏ dại.",
+        "analysis": "Đối tượng khác."
+      },
+      {
+        "ja": "牛小屋の臭い消しにも効果があるんだとか。",
+        "highlight": "んだとか",
+        "vi": "Nghe nói cũng có tác dụng khử mùi chuồng bò.",
+        "analysis": "Thông tin nghe nói, không phải cách dùng của quán."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Giới hạn đúng đối tượng.",
+        "ja": "うちはカスを乾燥させて、農家さんに提供しています。",
+        "vi": "Cửa hàng chúng tôi sấy bã và cung cấp cho nông dân.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Đáp án trực tiếp.",
+        "ja": "畑の肥料にしてもらってるんですよ。",
+        "vi": "Nhờ họ dùng làm phân bón ruộng.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Đối tượng khác.",
+        "ja": "市役所の花壇では雑草が生えないように使用済みの粉を撒いてるって聞いたな。",
+        "vi": "Tôi nghe nói bồn hoa tòa thị chính rắc bã để ngăn cỏ dại.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Thông tin nghe nói, không phải cách dùng của quán.",
+        "ja": "牛小屋の臭い消しにも効果があるんだとか。",
+        "vi": "Nghe nói cũng có tác dụng khử mùi chuồng bò.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "抽出",
+        "reading": "ちゅうしゅつ",
+        "vi": "Chiết xuất"
+      },
+      {
+        "ja": "土壌",
+        "reading": "どじょう",
+        "vi": "Đất"
+      },
+      {
+        "ja": "肥料",
+        "reading": "ひりょう",
+        "vi": "Phân bón"
+      },
+      {
+        "ja": "酪農家",
+        "reading": "らくのうか",
+        "vi": "Hộ chăn nuôi bò sữa"
+      },
+      {
+        "ja": "有効活用",
+        "reading": "ゆうこうかつよう",
+        "vi": "Tận dụng hiệu quả"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てもらう",
+        "vi": "Nhờ/được người khác làm…",
+        "connection": "Vて＋もらう",
+        "nuance": "Nông dân dùng bã làm phân bón.",
+        "ja": "肥料にしてもらってる",
+        "translation": "Nhờ họ dùng làm phân bón.",
+        "example": "専門家に確認してもらう。",
+        "exampleVi": "Nhờ chuyên gia xác nhận."
+      },
+      {
+        "pattern": "～とか",
+        "vi": "Nghe nói…",
+        "connection": "Thể thường＋とか",
+        "nuance": "Thông tin gián tiếp.",
+        "ja": "効果があるんだとか",
+        "translation": "Nghe nói có tác dụng.",
+        "example": "来月始まるとか。",
+        "exampleVi": "Nghe nói bắt đầu tháng sau."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "うちは",
+        "vi": "Cửa hàng chúng tôi sấy bã và cung cấp cho nông dân.",
+        "role": "Giới hạn đúng đối tượng."
+      },
+      {
+        "ja": "畑の肥料",
+        "vi": "Nhờ họ dùng làm phân bón ruộng.",
+        "role": "Đáp án trực tiếp."
+      },
+      {
+        "ja": "市役所の花壇",
+        "vi": "Tôi nghe nói bồn hoa tòa thị chính rắc bã để ngăn cỏ dại.",
+        "role": "Đối tượng khác."
+      },
+      {
+        "ja": "んだとか",
+        "vi": "Nghe nói cũng có tác dụng khử mùi chuồng bò.",
+        "role": "Thông tin nghe nói, không phải cách dùng của quán."
+      }
+    ],
+    "biggestTrap": "Chọn công dụng đúng nói chung nhưng sai đối tượng.",
+    "transferableRule": "Khoanh phạm vi 自分の店 và nghe dấu hiệu うちは."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 2,
+    "questionId": "n1-2023-12-m02-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m02-q6-booklet.webp",
+      "public/choukai/source/n1-2023-12-m02-q6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "評論家は漫画を原作にした映画を制作する一番の利点は何だと言っていますか。",
+      "vi": "Nhà phê bình nói lợi ích lớn nhất khi làm phim chuyển thể manga là gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "一定の観客数が期待できること",
+      "vi": "Có thể kỳ vọng lượng khán giả nhất định"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "製作費がおさえること",
+        "vi": "Giảm chi phí sản xuất",
+        "analysis": "Ý kiến của người khác; bị phản biện vì phí bản quyền cao. Đề gốc dùng がおさえる, cách chuẩn là 製作費を抑える hoặc 製作費が抑えられる."
+      },
+      {
+        "index": 2,
+        "ja": "作品を作る時間が節約できること",
+        "vi": "Tiết kiệm thời gian sản xuất",
+        "analysis": "Cũng là giả định của người khác, không phải lợi ích chính được xác nhận."
+      },
+      {
+        "index": 3,
+        "ja": "一定の観客数が期待できること",
+        "vi": "Có thể kỳ vọng lượng khán giả nhất định",
+        "analysis": "Đúng: lượng fan sẵn có giúp giảm rủi ro phòng vé."
+      },
+      {
+        "index": 4,
+        "ja": "原作まんがのファンが新たにかくとくできること",
+        "vi": "Thu hút thêm fan cho manga gốc",
+        "analysis": "Lợi ích bổ sung, được giới thiệu bằng 他にも."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "しかし、著作権料などが嵩みますし、実際にはそんなに簡単じゃないんです。",
+        "highlight": "しかし",
+        "vi": "Tuy nhiên phí bản quyền tăng cao, thực tế không đơn giản vậy.",
+        "analysis": "Bác giả định tiết kiệm chi phí và thời gian."
+      },
+      {
+        "ja": "漫画原作の映画の最たる強みは原作のファンが確実に映画館に足を運ぶことが見込めることでしょう。",
+        "highlight": "最たる強み",
+        "vi": "Thế mạnh lớn nhất là có thể kỳ vọng fan nguyên tác sẽ đến rạp.",
+        "analysis": "Đáp án chính."
+      },
+      {
+        "ja": "漫画にはある程度の数のファンがいますから、リスクが抑えられるんです。",
+        "highlight": "リスクが抑えられる",
+        "vi": "Manga đã có lượng fan nhất định nên giảm được rủi ro.",
+        "analysis": "Giải thích lợi ích."
+      },
+      {
+        "ja": "他にも原作漫画を知らない人が映画を見たことで原作のファンになることが期待できるのも利点でしょうね。",
+        "highlight": "他にも",
+        "vi": "Ngoài ra còn có lợi ích là người chưa biết manga có thể trở thành fan sau khi xem phim.",
+        "analysis": "Lợi ích phụ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "情報",
+        "meaning": "Bác giả định tiết kiệm chi phí và thời gian.",
+        "ja": "しかし、著作権料などが嵩みますし、実際にはそんなに簡単じゃないんです。",
+        "vi": "Tuy nhiên phí bản quyền tăng cao, thực tế không đơn giản vậy.",
+        "key": false
+      },
+      {
+        "label": "要点",
+        "meaning": "Đáp án chính.",
+        "ja": "漫画原作の映画の最たる強みは原作のファンが確実に映画館に足を運ぶことが見込めることでしょう。",
+        "vi": "Thế mạnh lớn nhất là có thể kỳ vọng fan nguyên tác sẽ đến rạp.",
+        "key": true
+      },
+      {
+        "label": "情報",
+        "meaning": "Giải thích lợi ích.",
+        "ja": "漫画にはある程度の数のファンがいますから、リスクが抑えられるんです。",
+        "vi": "Manga đã có lượng fan nhất định nên giảm được rủi ro.",
+        "key": false
+      },
+      {
+        "label": "情報",
+        "meaning": "Lợi ích phụ.",
+        "ja": "他にも原作漫画を知らない人が映画を見たことで原作のファンになることが期待できるのも利点でしょうね。",
+        "vi": "Ngoài ra còn có lợi ích là người chưa biết manga có thể trở thành fan sau khi xem phim.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "原作",
+        "reading": "げんさく",
+        "vi": "Nguyên tác"
+      },
+      {
+        "ja": "著作権料",
+        "reading": "ちょさくけんりょう",
+        "vi": "Phí bản quyền"
+      },
+      {
+        "ja": "嵩む",
+        "reading": "かさむ",
+        "vi": "Tăng cao"
+      },
+      {
+        "ja": "足を運ぶ",
+        "reading": "あしをはこぶ",
+        "vi": "Đích thân đến"
+      },
+      {
+        "ja": "見込む",
+        "reading": "みこむ",
+        "vi": "Kỳ vọng, dự kiến"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "最たる～",
+        "vi": "Lớn nhất, tiêu biểu nhất",
+        "connection": "最たる＋N",
+        "nuance": "Đánh dấu ưu tiên cao nhất.",
+        "ja": "最たる強み",
+        "translation": "Thế mạnh lớn nhất.",
+        "example": "最たる理由は需要の安定だ。",
+        "exampleVi": "Lý do lớn nhất là nhu cầu ổn định."
+      },
+      {
+        "pattern": "～分",
+        "vi": "Tương ứng với phần…",
+        "connection": "Thể thường＋分",
+        "nuance": "Lập luận giả định vì đã có cốt truyện.",
+        "ja": "原案がある分",
+        "translation": "Vì đã có ý tưởng gốc.",
+        "example": "経験がある分、対応が早い。",
+        "exampleVi": "Nhờ có kinh nghiệm nên xử lý nhanh."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "しかし",
+        "vi": "Tuy nhiên phí bản quyền tăng cao, thực tế không đơn giản vậy.",
+        "role": "Bác giả định tiết kiệm chi phí và thời gian."
+      },
+      {
+        "ja": "最たる強み",
+        "vi": "Thế mạnh lớn nhất là có thể kỳ vọng fan nguyên tác sẽ đến rạp.",
+        "role": "Đáp án chính."
+      },
+      {
+        "ja": "リスクが抑えられる",
+        "vi": "Manga đã có lượng fan nhất định nên giảm được rủi ro.",
+        "role": "Giải thích lợi ích."
+      },
+      {
+        "ja": "他にも",
+        "vi": "Ngoài ra còn có lợi ích là người chưa biết manga có thể trở thành fan sau khi xem phim.",
+        "role": "Lợi ích phụ."
+      }
+    ],
+    "biggestTrap": "Chọn giả định mở đầu hoặc lợi ích phụ cuối bài.",
+    "transferableRule": "Nghe しかし để loại ý kiến bị bác, 最たる để xác định ưu tiên, 他にも để nhận diện bổ sung."
   }
 ]
