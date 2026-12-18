@@ -22101,5 +22101,912 @@
     ],
     "biggestTrap": "Nhầm câu hỏi nghiên cứu với kết quả hoặc chọn địa điểm phát hiện.",
     "transferableRule": "Tách mục tiêu, phương pháp, đối chiếu và kết quả; nhận diện bài đang giải thích cách nghiên cứu."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "今日の授業のレポート、そう簡単には書けそうもないよね。",
+      "vi": "Bài báo cáo của buổi học hôm nay có vẻ không dễ viết chút nào nhỉ."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "大変だけどやるしかないよ。",
+      "vi": "Khó thật nhưng chỉ còn cách làm thôi."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "大変だけどやるしかないよ。",
+        "vi": "Khó thật nhưng chỉ còn cách làm thôi.",
+        "analysis": "Đồng cảm với khó khăn và chấp nhận phải làm."
+      },
+      {
+        "index": 2,
+        "ja": "難しいと思ってないの？",
+        "vi": "Bạn không nghĩ là khó à?",
+        "analysis": "Trái với nhận định người nói vừa nêu."
+      },
+      {
+        "index": 3,
+        "ja": "本当、簡単で助かるよね。",
+        "vi": "Đúng thật, dễ nên đỡ quá nhỉ.",
+        "analysis": "Đảo ngược đánh giá khó thành dễ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "今日の授業のレポート、そう簡単には書けそうもないよね。",
+        "highlight": "書けそうもない",
+        "vi": "Bài báo cáo của buổi học hôm nay có vẻ không dễ viết chút nào nhỉ.",
+        "analysis": "Than phiền về độ khó, tìm sự đồng cảm. Phủ định mạnh khả năng dự đoán."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "簡単",
+        "reading": "かんたん",
+        "vi": "Đơn giản"
+      },
+      {
+        "ja": "授業",
+        "reading": "じゅぎょう",
+        "vi": "Buổi học"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～そうもない",
+        "vi": "Có vẻ hoàn toàn không thể…",
+        "connection": "Vます bỏ ます＋そうもない",
+        "nuance": "Phủ định mạnh khả năng dự đoán.",
+        "ja": "書けそうもない",
+        "translation": "Có vẻ hoàn toàn không thể…",
+        "example": "この仕事は今日中に終わりそうもない。",
+        "exampleVi": "Công việc này có vẻ không thể xong trong hôm nay."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Trái với nhận định người nói vừa nêu. Đảo ngược đánh giá khó thành dễ.",
+    "transferableRule": "Phủ định mạnh khả năng dự đoán. Chọn phản hồi phù hợp với ý định: Than phiền về độ khó, tìm sự đồng cảm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "僕こないだから和田さんと揉めてて…。",
+      "vi": "Từ hôm nọ tôi đang có mâu thuẫn với Wada…"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "何で？何があったの？",
+      "vi": "Tại sao? Có chuyện gì vậy?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "２人で楽しそうだね。",
+        "vi": "Hai người có vẻ vui nhỉ.",
+        "analysis": "揉める là xung đột, không phải vui vẻ."
+      },
+      {
+        "index": 2,
+        "ja": "仲直りしたんだ。",
+        "vi": "Hai người làm hòa rồi à.",
+        "analysis": "Chưa có thông tin hòa giải; mâu thuẫn đang tiếp diễn."
+      },
+      {
+        "index": 3,
+        "ja": "何で？何があったの？",
+        "vi": "Tại sao? Có chuyện gì vậy?",
+        "analysis": "Hỏi han nguyên nhân, thể hiện quan tâm."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "僕こないだから和田さんと揉めてて…。",
+        "highlight": "揉めてて",
+        "vi": "Từ hôm nọ tôi đang có mâu thuẫn với Wada…",
+        "analysis": "Tâm sự về mâu thuẫn, bỏ lửng để người nghe hỏi tiếp. Dạng nối của trạng thái tiếp diễn; bỏ lửng trong hội thoại."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "揉める",
+        "reading": "もめる",
+        "vi": "Xảy ra mâu thuẫn"
+      },
+      {
+        "ja": "仲直り",
+        "reading": "なかなおり",
+        "vi": "Làm hòa"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ていて",
+        "vi": "Đang…",
+        "connection": "Vて＋いて",
+        "nuance": "Dạng nối của trạng thái tiếp diễn; bỏ lửng trong hội thoại.",
+        "ja": "揉めてて",
+        "translation": "Đang…",
+        "example": "同僚と揉めていて、困っている。",
+        "exampleVi": "Tôi đang mâu thuẫn với đồng nghiệp nên rất khó xử."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "こないだ",
+        "standard": "この間",
+        "vi": "Hôm nọ"
+      },
+      {
+        "ja": "揉めてて",
+        "standard": "揉めていて",
+        "vi": "Đang có mâu thuẫn"
+      }
+    ],
+    "listeningTechniques": [],
+    "biggestTrap": "揉める là xung đột, không phải vui vẻ. Chưa có thông tin hòa giải; mâu thuẫn đang tiếp diễn.",
+    "transferableRule": "Dạng nối của trạng thái tiếp diễn; bỏ lửng trong hội thoại. Chọn phản hồi phù hợp với ý định: Tâm sự về mâu thuẫn, bỏ lửng để người nghe hỏi tiếp."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "さっき見た映画の最後のシーン、私、胸を打たれた。",
+      "vi": "Cảnh cuối bộ phim vừa xem khiến tôi vô cùng xúc động."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "感動的だったよね。",
+      "vi": "Cảm động thật nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "どうしてワクワクしたの？",
+        "vi": "Sao bạn lại háo hức vậy?",
+        "analysis": "Háo hức khác với xúc động sâu sắc."
+      },
+      {
+        "index": 2,
+        "ja": "僕もあのシーン意味不明だったよ。",
+        "vi": "Tôi cũng chẳng hiểu cảnh đó.",
+        "analysis": "Người nói không hề nói khó hiểu."
+      },
+      {
+        "index": 3,
+        "ja": "感動的だったよね。",
+        "vi": "Cảm động thật nhỉ.",
+        "analysis": "Đồng cảm đúng với thành ngữ 胸を打たれる."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "さっき見た映画の最後のシーン、私、胸を打たれた。",
+        "highlight": "胸を打たれた",
+        "vi": "Cảnh cuối bộ phim vừa xem khiến tôi vô cùng xúc động.",
+        "analysis": "Chia sẻ cảm xúc sâu sắc. Thành ngữ chỉ sự xúc động, không phải bị đánh vào ngực."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "感動的",
+        "reading": "かんどうてき",
+        "vi": "Cảm động"
+      },
+      {
+        "ja": "意味不明",
+        "reading": "いみふめい",
+        "vi": "Không rõ nghĩa"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "胸を打たれる",
+        "vi": "Bị lay động, xúc động",
+        "connection": "胸を打つ → thể bị động 胸を打たれる",
+        "nuance": "Thành ngữ chỉ sự xúc động, không phải bị đánh vào ngực.",
+        "ja": "胸を打たれた",
+        "translation": "Bị lay động, xúc động",
+        "example": "彼の言葉に胸を打たれた。",
+        "exampleVi": "Tôi xúc động trước lời anh ấy."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Háo hức khác với xúc động sâu sắc. Người nói không hề nói khó hiểu.",
+    "transferableRule": "Thành ngữ chỉ sự xúc động, không phải bị đánh vào ngực. Chọn phản hồi phù hợp với ý định: Chia sẻ cảm xúc sâu sắc."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "お昼の定食屋で飲んだサービスのコーヒー、飲めたもんじゃなかったね。",
+      "vi": "Cà phê miễn phí ở quán cơm trưa tệ đến mức không uống nổi nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "ちょっとひどかったよね。",
+      "vi": "Hơi quá tệ thật nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "もっと飲めばよかったね。",
+        "vi": "Giá mà uống thêm nhỉ.",
+        "analysis": "Không phù hợp với đánh giá rất tệ."
+      },
+      {
+        "index": 2,
+        "ja": "確かにあれはおいしかったね。",
+        "vi": "Đúng là ngon thật nhỉ.",
+        "analysis": "Đảo ngược sắc thái phê phán."
+      },
+      {
+        "index": 3,
+        "ja": "ちょっとひどかったよね。",
+        "vi": "Hơi quá tệ thật nhỉ.",
+        "analysis": "Đồng tình với lời chê, dùng cách nói nhẹ hơn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "お昼の定食屋で飲んだサービスのコーヒー、飲めたもんじゃなかったね。",
+        "highlight": "飲めたもんじゃなかった",
+        "vi": "Cà phê miễn phí ở quán cơm trưa tệ đến mức không uống nổi nhỉ.",
+        "analysis": "Phàn nàn mạnh về chất lượng. Đánh giá tiêu cực mạnh; もん là khẩu ngữ của もの."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "定食屋",
+        "reading": "ていしょくや",
+        "vi": "Quán cơm suất"
+      },
+      {
+        "ja": "ひどい",
+        "reading": "ひどい",
+        "vi": "Tệ, quá đáng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～たものじゃない",
+        "vi": "Tệ đến mức không thể…",
+        "connection": "V khả năng dạng た＋ものじゃない",
+        "nuance": "Đánh giá tiêu cực mạnh; もん là khẩu ngữ của もの.",
+        "ja": "飲めたもんじゃなかった",
+        "translation": "Tệ đến mức không thể…",
+        "example": "こんな料理は食べられたものじゃない。",
+        "exampleVi": "Món này tệ đến mức không ăn nổi."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "もんじゃなかった",
+        "standard": "ものではなかった",
+        "vi": "Không thể chấp nhận được"
+      }
+    ],
+    "listeningTechniques": [],
+    "biggestTrap": "Không phù hợp với đánh giá rất tệ. Đảo ngược sắc thái phê phán.",
+    "transferableRule": "Đánh giá tiêu cực mạnh; もん là khẩu ngữ của もの. Chọn phản hồi phù hợp với ý định: Phàn nàn mạnh về chất lượng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "森さんのことだから遅刻するはずないのに来ないね。",
+      "vi": "Với tính Mori thì không thể đến muộn được, vậy mà vẫn chưa tới nhỉ."
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "遅れるなんてどうしたんだろう？",
+      "vi": "Đến muộn thế này không biết có chuyện gì nhỉ?"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "いいかげん、ちゃんとしてほしいよね。",
+        "vi": "Đến lúc phải nghiêm túc cho đàng hoàng rồi nhỉ.",
+        "analysis": "Hàm ý trách thói quen xấu, trái với kỳ vọng về Mori."
+      },
+      {
+        "index": 2,
+        "ja": "森さんってよく遅刻するんだ。",
+        "vi": "Mori thường đến muộn à.",
+        "analysis": "Ngược với 遅刻するはずない."
+      },
+      {
+        "index": 3,
+        "ja": "遅れるなんてどうしたんだろう？",
+        "vi": "Đến muộn thế này không biết có chuyện gì nhỉ?",
+        "analysis": "Chia sẻ sự ngạc nhiên và lo lắng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "森さんのことだから遅刻するはずないのに来ないね。",
+        "highlight": "遅刻するはずないのに",
+        "vi": "Với tính Mori thì không thể đến muộn được, vậy mà vẫn chưa tới nhỉ.",
+        "analysis": "Ngạc nhiên vì thực tế trái với tính cách đáng tin của Mori. Suy đoán dựa trên hiểu biết về người đó; のに đánh dấu thực tế trái kỳ vọng."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "遅刻",
+        "reading": "ちこく",
+        "vi": "Đến muộn"
+      },
+      {
+        "ja": "いいかげん",
+        "reading": "いいかげん",
+        "vi": "Đến mức nên dừng, vừa phải"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～のことだから",
+        "vi": "Với tính cách của… thì…",
+        "connection": "N người＋のことだから",
+        "nuance": "Suy đoán dựa trên hiểu biết về người đó; のに đánh dấu thực tế trái kỳ vọng.",
+        "ja": "遅刻するはずないのに",
+        "translation": "Với tính cách của… thì…",
+        "example": "彼のことだから、約束は守るはずだ。",
+        "exampleVi": "Với tính anh ấy thì chắc sẽ giữ lời."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "はずない",
+        "standard": "はずがない",
+        "vi": "Không thể nào"
+      }
+    ],
+    "listeningTechniques": [],
+    "biggestTrap": "Hàm ý trách thói quen xấu, trái với kỳ vọng về Mori. Ngược với 遅刻するはずない.",
+    "transferableRule": "Suy đoán dựa trên hiểu biết về người đó; のに đánh dấu thực tế trái kỳ vọng. Chọn phản hồi phù hợp với ý định: Ngạc nhiên vì thực tế trái với tính cách đáng tin của Mori."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q6",
+    "questionNumber": 6,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "昨日のサークルの部員同士の言い合い、先輩に報告するまでもないよね。",
+      "vi": "Cuộc cãi vã giữa các thành viên câu lạc bộ hôm qua không đến mức phải báo cáo đàn anh nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "必要ないよね。",
+      "vi": "Không cần thiết nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え？先輩に言うんだね。",
+        "vi": "Hả? Vậy sẽ nói với đàn anh nhỉ.",
+        "analysis": "Hiểu ngược ý không cần báo cáo."
+      },
+      {
+        "index": 2,
+        "ja": "必要ないよね。",
+        "vi": "Không cần thiết nhỉ.",
+        "analysis": "Diễn đạt lại chính xác までもない."
+      },
+      {
+        "index": 3,
+        "ja": "報告した方がいいってことね。",
+        "vi": "Ý là nên báo cáo nhỉ.",
+        "analysis": "Đảo ngược lời đánh giá."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "昨日のサークルの部員同士の言い合い、先輩に報告するまでもないよね。",
+        "highlight": "報告するまでもない",
+        "vi": "Cuộc cãi vã giữa các thành viên câu lạc bộ hôm qua không đến mức phải báo cáo đàn anh nhỉ.",
+        "analysis": "Tìm sự đồng thuận rằng sự việc không nghiêm trọng đến mức phải báo cáo. Hành động không cần thực hiện vì chưa đến mức đó."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "部員同士",
+        "reading": "ぶいんどうし",
+        "vi": "Giữa các thành viên"
+      },
+      {
+        "ja": "言い合い",
+        "reading": "いいあい",
+        "vi": "Cãi vã"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～までもない",
+        "vi": "Không cần thiết phải…",
+        "connection": "Vる＋までもない",
+        "nuance": "Hành động không cần thực hiện vì chưa đến mức đó.",
+        "ja": "報告するまでもない",
+        "translation": "Không cần thiết phải…",
+        "example": "わざわざ確認するまでもない。",
+        "exampleVi": "Không cần mất công xác nhận."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Hiểu ngược ý không cần báo cáo. Đảo ngược lời đánh giá.",
+    "transferableRule": "Hành động không cần thực hiện vì chưa đến mức đó. Chọn phản hồi phù hợp với ý định: Tìm sự đồng thuận rằng sự việc không nghiêm trọng đến mức phải báo cáo."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q7",
+    "questionNumber": 7,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "昨日うちの学校の柔道の試合、見に行ったんだけど、負けはしないかハラハラしたよ。",
+      "vi": "Hôm qua tôi đi xem trận judo của trường, hồi hộp lo không biết có thua không."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "何とか勝てたんだ。",
+      "vi": "Vậy là cuối cùng cũng thắng được à."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "何とか勝てたんだ。",
+        "vi": "Vậy là cuối cùng cũng thắng được à.",
+        "analysis": "Phù hợp nhất với sắc thái hồi hộp và suy luận thắng chật vật; câu dẫn không khẳng định trực tiếp kết quả."
+      },
+      {
+        "index": 2,
+        "ja": "負けちゃって残念だったね。",
+        "vi": "Thua rồi, tiếc thật nhỉ.",
+        "analysis": "Nhầm nỗi lo thua với việc đã thua."
+      },
+      {
+        "index": 3,
+        "ja": "余裕で勝ったんだね。",
+        "vi": "Thắng dễ dàng nhỉ.",
+        "analysis": "Không phù hợp với cảm giác hồi hộp lo thua."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "昨日うちの学校の柔道の試合、見に行ったんだけど、負けはしないかハラハラしたよ。",
+        "highlight": "負けはしないか",
+        "vi": "Hôm qua tôi đi xem trận judo của trường, hồi hộp lo không biết có thua không.",
+        "analysis": "Kể lại cảm giác lo lắng trong trận đấu. Câu hỏi gián tiếp biểu thị lo ngại khả năng xấu, không khẳng định kết quả."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "柔道",
+        "reading": "じゅうどう",
+        "vi": "Judo"
+      },
+      {
+        "ja": "ハラハラする",
+        "reading": "はらはらする",
+        "vi": "Hồi hộp lo lắng"
+      },
+      {
+        "ja": "余裕",
+        "reading": "よゆう",
+        "vi": "Dư dả, thoải mái"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～はしないか",
+        "vi": "Lo liệu có… không",
+        "connection": "Vます bỏ ます＋はしないか",
+        "nuance": "Câu hỏi gián tiếp biểu thị lo ngại khả năng xấu, không khẳng định kết quả.",
+        "ja": "負けはしないか",
+        "translation": "Lo liệu có… không",
+        "example": "失敗しはしないかと心配した。",
+        "exampleVi": "Tôi lo liệu có thất bại không."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Nhầm nỗi lo thua với việc đã thua. Không phù hợp với cảm giác hồi hộp lo thua.",
+    "transferableRule": "Câu hỏi gián tiếp biểu thị lo ngại khả năng xấu, không khẳng định kết quả. Chọn phản hồi phù hợp với ý định: Kể lại cảm giác lo lắng trong trận đấu."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q8",
+    "questionNumber": 8,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "課長、桜社への商品説明、私の担当なんですが、ご一緒願えないでしょうか。",
+      "vi": "Trưởng phòng, tôi phụ trách giới thiệu sản phẩm cho công ty Sakura, anh/chị có thể đi cùng tôi được không?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "かまいませんよ、行きますよ。",
+      "vi": "Được chứ, tôi sẽ đi."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "かまいませんよ、行きますよ。",
+        "vi": "Được chứ, tôi sẽ đi.",
+        "analysis": "Chấp nhận lời nhờ đi cùng."
+      },
+      {
+        "index": 2,
+        "ja": "担当者が行かないのはまずいでしょう。",
+        "vi": "Người phụ trách không đi thì không ổn đâu.",
+        "analysis": "Người nói không xin phép vắng mặt."
+      },
+      {
+        "index": 3,
+        "ja": "私が代わりに行くんですね。",
+        "vi": "Tôi sẽ đi thay bạn đúng không?",
+        "analysis": "Nhầm đi cùng với đi thay."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "課長、桜社への商品説明、私の担当なんですが、ご一緒願えないでしょうか。",
+        "highlight": "ご一緒願えないでしょうか",
+        "vi": "Trưởng phòng, tôi phụ trách giới thiệu sản phẩm cho công ty Sakura, anh/chị có thể đi cùng tôi được không?",
+        "analysis": "Nhờ cấp trên đi cùng một cách lịch sự. Dạng hỏi phủ định lịch sự, giảm áp lực cho người được nhờ."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "担当",
+        "reading": "たんとう",
+        "vi": "Phụ trách"
+      },
+      {
+        "ja": "代わりに",
+        "reading": "かわりに",
+        "vi": "Thay cho"
+      },
+      {
+        "ja": "かまわない",
+        "reading": "かまわない",
+        "vi": "Không sao, được"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～願えないでしょうか",
+        "vi": "Có thể nhờ… được không?",
+        "connection": "N hành động＋願えないでしょうか",
+        "nuance": "Dạng hỏi phủ định lịch sự, giảm áp lực cho người được nhờ.",
+        "ja": "ご一緒願えないでしょうか",
+        "translation": "Có thể nhờ… được không?",
+        "example": "ご協力願えないでしょうか。",
+        "exampleVi": "Có thể nhờ anh/chị hợp tác được không?"
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Người nói không xin phép vắng mặt. Nhầm đi cùng với đi thay.",
+    "transferableRule": "Dạng hỏi phủ định lịch sự, giảm áp lực cho người được nhờ. Chọn phản hồi phù hợp với ý định: Nhờ cấp trên đi cùng một cách lịch sự."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q9",
+    "questionNumber": 9,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "加藤さん、データの分析は木村さんにかなう人はいないよね。",
+      "vi": "Kato này, về phân tích dữ liệu thì không ai sánh được với Kimura nhỉ."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "木村さんが１番詳しいと思う。",
+      "vi": "Tôi nghĩ Kimura am hiểu nhất."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "え？木村さんさっぱり分かってないの？",
+        "vi": "Hả? Kimura chẳng hiểu gì à?",
+        "analysis": "Đảo ngược lời khen."
+      },
+      {
+        "index": 2,
+        "ja": "木村さんが１番詳しいと思う。",
+        "vi": "Tôi nghĩ Kimura am hiểu nhất.",
+        "analysis": "Đồng tình với đánh giá không ai sánh bằng."
+      },
+      {
+        "index": 3,
+        "ja": "木村さん、データの分析は苦手らしいね。",
+        "vi": "Nghe nói Kimura không giỏi phân tích dữ liệu nhỉ.",
+        "analysis": "Trái với lời đánh giá năng lực."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "加藤さん、データの分析は木村さんにかなう人はいないよね。",
+        "highlight": "木村さんにかなう人はいない",
+        "vi": "Kato này, về phân tích dữ liệu thì không ai sánh được với Kimura nhỉ.",
+        "analysis": "Khen năng lực vượt trội và tìm sự đồng tình. Phủ định sự tồn tại của người ngang bằng để nhấn mạnh năng lực."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "分析",
+        "reading": "ぶんせき",
+        "vi": "Phân tích"
+      },
+      {
+        "ja": "かなう",
+        "reading": "かなう",
+        "vi": "Sánh bằng"
+      },
+      {
+        "ja": "詳しい",
+        "reading": "くわしい",
+        "vi": "Am hiểu"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にかなう人はいない",
+        "vi": "Không ai sánh bằng…",
+        "connection": "N người＋にかなう人はいない",
+        "nuance": "Phủ định sự tồn tại của người ngang bằng để nhấn mạnh năng lực.",
+        "ja": "木村さんにかなう人はいない",
+        "translation": "Không ai sánh bằng…",
+        "example": "接客では彼女にかなう人はいない。",
+        "exampleVi": "Về phục vụ khách thì không ai sánh bằng cô ấy."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Đảo ngược lời khen. Trái với lời đánh giá năng lực.",
+    "transferableRule": "Phủ định sự tồn tại của người ngang bằng để nhấn mạnh năng lực. Chọn phản hồi phù hợp với ý định: Khen năng lực vượt trội và tìm sự đồng tình."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q10",
+    "questionNumber": 10,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "課長に急にイベントの手伝い頼まれたけど、断るに断れなかったよ。",
+      "vi": "Trưởng phòng đột nhiên nhờ giúp sự kiện, tôi muốn từ chối mà không thể từ chối được."
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "頼まれたら断れないよね。",
+      "vi": "Được nhờ thì khó từ chối nhỉ."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "頼まれたら断れないよね。",
+        "vi": "Được nhờ thì khó từ chối nhỉ.",
+        "analysis": "Đồng cảm với tình thế khó từ chối."
+      },
+      {
+        "index": 2,
+        "ja": "頼まれたのに断ったんだ。",
+        "vi": "Được nhờ mà bạn đã từ chối à.",
+        "analysis": "Nhầm không thể từ chối thành đã từ chối."
+      },
+      {
+        "index": 3,
+        "ja": "本当は断りたくなかったんだね。",
+        "vi": "Thực ra bạn không muốn từ chối nhỉ.",
+        "analysis": "Nhầm sự bất lực do hoàn cảnh với ý muốn cá nhân."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "課長に急にイベントの手伝い頼まれたけど、断るに断れなかったよ。",
+        "highlight": "断るに断れなかった",
+        "vi": "Trưởng phòng đột nhiên nhờ giúp sự kiện, tôi muốn từ chối mà không thể từ chối được.",
+        "analysis": "Than thở vì hoàn cảnh khiến mình không thể từ chối. Lặp động từ để nhấn mạnh trở ngại tâm lý hoặc hoàn cảnh."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "断る",
+        "reading": "ことわる",
+        "vi": "Từ chối"
+      },
+      {
+        "ja": "手伝い",
+        "reading": "てつだい",
+        "vi": "Giúp đỡ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に～ない",
+        "vi": "Muốn làm nhưng không thể làm",
+        "connection": "Vる＋に＋V khả năng phủ định",
+        "nuance": "Lặp động từ để nhấn mạnh trở ngại tâm lý hoặc hoàn cảnh.",
+        "ja": "断るに断れなかった",
+        "translation": "Muốn làm nhưng không thể làm",
+        "example": "言うに言えない事情がある。",
+        "exampleVi": "Có hoàn cảnh muốn nói mà không thể nói."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [],
+    "biggestTrap": "Nhầm không thể từ chối thành đã từ chối. Nhầm sự bất lực do hoàn cảnh với ý muốn cá nhân.",
+    "transferableRule": "Lặp động từ để nhấn mạnh trở ngại tâm lý hoặc hoàn cảnh. Chọn phản hồi phù hợp với ý định: Than thở vì hoàn cảnh khiến mình không thể từ chối."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 4,
+    "questionId": "n1-2024-07-m04-q11",
+    "questionNumber": 11,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m04-full-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "新人の渡辺さん、先月の営業成績、ベテランの課長に迫る勢いだったって。",
+      "vi": "Nghe nói thành tích kinh doanh tháng trước của nhân viên mới Watanabe gần bắt kịp trưởng phòng kỳ cựu."
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "あと少しで課長を抜くぐらいだったんだ。",
+      "vi": "Vậy là chỉ chút nữa đã vượt trưởng phòng rồi à."
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "課長の成績には全然届かないんだね。",
+        "vi": "Vậy là còn xa mới đạt thành tích của trưởng phòng nhỉ.",
+        "analysis": "Trái với 迫る, tức tiến sát."
+      },
+      {
+        "index": 2,
+        "ja": "あと少しで課長を抜くぐらいだったんだ。",
+        "vi": "Vậy là chỉ chút nữa đã vượt trưởng phòng rồi à.",
+        "analysis": "Diễn đạt phù hợp mức tiến sát."
+      },
+      {
+        "index": 3,
+        "ja": "課長を超える結果だなんてすごいね。",
+        "vi": "Vượt trưởng phòng rồi, giỏi thật nhỉ.",
+        "analysis": "Tiến sát không đồng nghĩa đã vượt."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "新人の渡辺さん、先月の営業成績、ベテランの課長に迫る勢いだったって。",
+        "highlight": "課長に迫る勢い",
+        "vi": "Nghe nói thành tích kinh doanh tháng trước của nhân viên mới Watanabe gần bắt kịp trưởng phòng kỳ cựu.",
+        "analysis": "Truyền đạt thành tích đáng ngạc nhiên của người mới. Nhấn mạnh tốc độ hoặc mức độ gần bắt kịp, chưa xác nhận vượt qua."
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "営業成績",
+        "reading": "えいぎょうせいせき",
+        "vi": "Thành tích kinh doanh"
+      },
+      {
+        "ja": "迫る",
+        "reading": "せまる",
+        "vi": "Tiến sát"
+      },
+      {
+        "ja": "勢い",
+        "reading": "いきおい",
+        "vi": "Đà, sức mạnh"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に迫る勢い",
+        "vi": "Đà tiến sát…",
+        "connection": "N＋に迫る勢い",
+        "nuance": "Nhấn mạnh tốc độ hoặc mức độ gần bắt kịp, chưa xác nhận vượt qua.",
+        "ja": "課長に迫る勢い",
+        "translation": "Đà tiến sát…",
+        "example": "売上は前年の最高記録に迫る勢いだ。",
+        "exampleVi": "Doanh thu đang tiến sát kỷ lục năm trước."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "だったって",
+        "standard": "だったそうだ",
+        "vi": "Nghe nói là"
+      }
+    ],
+    "listeningTechniques": [],
+    "biggestTrap": "Trái với 迫る, tức tiến sát. Tiến sát không đồng nghĩa đã vượt.",
+    "transferableRule": "Nhấn mạnh tốc độ hoặc mức độ gần bắt kịp, chưa xác nhận vượt qua. Chọn phản hồi phù hợp với ý định: Truyền đạt thành tích đáng ngạc nhiên của người mới."
   }
 ]
