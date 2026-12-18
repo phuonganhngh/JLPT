@@ -1,5 +1,5 @@
 import { escape } from './markup.js'
-import { answerResult, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
+import { answerResult, createReviewReadingLookup, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
 import './dokkai-training.css'
 
 const exams = import.meta.glob('../data/dokkai-training/v1/exams/*.json', { import: 'default' })
@@ -129,7 +129,7 @@ function answerView(item) {
 function reviewView(item, state) {
   const review = item.analysis.review
   return `<h2>語彙</h2><table class="dt-table"><thead class="dt-sr"><tr><th scope="col">語彙</th><th scope="col">意味</th></tr></thead>
-    <tbody>${review.vocabulary.map(o => `<tr><th scope="row" lang="ja">${escape(o.term)}</th>
+    <tbody>${review.vocabulary.map(o => `<tr><th scope="row" lang="ja">${escape(o.term)}<span data-dt-reading="${escape(o.term)}"></span></th>
       <td>${paragraph(o.explanation)}${o.errorCodes.length ? `<small>${escape(codes(o.errorCodes))}</small>` : ''}</td></tr>`).join('')}</tbody></table>
     <h2>文法</h2><dl>${review.grammar.map(o => `<dt lang="ja">${escape(o.term)}</dt>
       <dd>${paragraph(o.explanation)}${o.errorCodes.length ? `<small>${escape(codes(o.errorCodes))}</small>` : ''}</dd>`).join('')}</dl>
@@ -154,7 +154,8 @@ function panel(item, state) {
   }
 }
 
-export function mountDokkaiTraining(host) {
+export function mountDokkaiTraining(host, lookupDictionary) {
+  const reviewReading = createReviewReadingLookup(lookupDictionary)
   const title = host.querySelector('.dt-title')
   const normal = host.querySelector('[data-dt-normal]')
   const training = host.querySelector('[data-dt-training]')
@@ -171,6 +172,11 @@ export function mountDokkaiTraining(host) {
       role="tab" aria-controls="dt-panel" aria-selected="${i===state.tab}" tabindex="${i===state.tab?0:-1}">${numerals[i]} ${label}</button>`).join('')}</div>
       <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}</div>`
     if (focus) body.querySelector(focus)?.focus()
+    for (const reading of body.querySelectorAll('[data-dt-reading]')) {
+      void reviewReading(reading.dataset.dtReading).then(kana => {
+        if (kana && reading.isConnected) reading.textContent = `（${kana}）`
+      })
+    }
   }
   async function load() {
     const sequence = ++request
