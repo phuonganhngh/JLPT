@@ -25413,5 +25413,862 @@
     ],
     "biggestTrap": "Chọn giả định mở đầu hoặc lợi ích phụ cuối bài.",
     "transferableRule": "Nghe しかし để loại ý kiến bị bác, 最たる để xác định ưu tiên, 他にも để nhận diện bổ sung."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 3,
+    "questionId": "n1-2023-12-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m03-q1-8-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何について話していますか。",
+      "vi": "Người nam nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "音楽が味覚に与える影響",
+      "vi": "Ảnh hưởng của âm nhạc đến vị giác"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "音楽が味覚に与える影響",
+        "vi": "Ảnh hưởng của âm nhạc đến vị giác",
+        "analysis": "Đúng: các ví dụ đều minh họa sự thay đổi cảm nhận vị theo nhạc."
+      },
+      {
+        "index": 2,
+        "ja": "料理をおいしく感じる音楽の音量",
+        "vi": "Âm lượng giúp cảm thấy món ăn ngon",
+        "analysis": "Không bàn về âm lượng mà về thể loại và nhịp độ."
+      },
+      {
+        "index": 3,
+        "ja": "どんな料理にも合う音楽",
+        "vi": "Nhạc phù hợp mọi món ăn",
+        "analysis": "Jazz với món Nhật chỉ là ví dụ, không khẳng định phù hợp mọi món."
+      },
+      {
+        "index": 4,
+        "ja": "レストランで客に好まれる音楽",
+        "vi": "Nhạc được khách nhà hàng ưa thích",
+        "analysis": "Không khảo sát sở thích âm nhạc của khách."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "BGM は店の雰囲気を演出するという役割を果たしてるだけじゃないんです。",
+        "highlight": "だけじゃない",
+        "vi": "BGM không chỉ có vai trò tạo bầu không khí.",
+        "analysis": "Mở đầu: mở rộng vai trò của nhạc."
+      },
+      {
+        "ja": "BGM によって料理の味の感じ方が変わるという結果が出ました。",
+        "highlight": "味の感じ方が変わる",
+        "vi": "Kết quả cho thấy cảm nhận vị món ăn thay đổi tùy BGM.",
+        "analysis": "Ý chính: kết quả bao quát các ví dụ."
+      },
+      {
+        "ja": "どんな曲がかかっているのか気にかけてみるのも面白いかもしれませんね。",
+        "highlight": "気にかけてみる",
+        "vi": "Thử chú ý xem đang phát bài gì cũng có thể thú vị.",
+        "analysis": "Thông điệp: chú ý trải nghiệm âm nhạc khi ăn."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Mở đầu: mở rộng vai trò của nhạc.",
+        "ja": "BGM は店の雰囲気を演出するという役割を果たしてるだけじゃないんです。",
+        "vi": "BGM không chỉ có vai trò tạo bầu không khí.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Ý chính: kết quả bao quát các ví dụ.",
+        "ja": "BGM によって料理の味の感じ方が変わるという結果が出ました。",
+        "vi": "Kết quả cho thấy cảm nhận vị món ăn thay đổi tùy BGM.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Thông điệp: chú ý trải nghiệm âm nhạc khi ăn.",
+        "ja": "どんな曲がかかっているのか気にかけてみるのも面白いかもしれませんね。",
+        "vi": "Thử chú ý xem đang phát bài gì cũng có thể thú vị.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "味覚",
+        "reading": "みかく",
+        "vi": "Vị giác"
+      },
+      {
+        "ja": "演出",
+        "reading": "えんしゅつ",
+        "vi": "Tạo dựng không khí"
+      },
+      {
+        "ja": "酸味",
+        "reading": "さんみ",
+        "vi": "Vị chua"
+      },
+      {
+        "ja": "気にかける",
+        "reading": "きにかける",
+        "vi": "Để tâm"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～によって",
+        "vi": "Tùy theo…",
+        "connection": "N＋によって",
+        "nuance": "Chỉ yếu tố làm thay đổi cảm nhận.",
+        "ja": "BGM によって",
+        "translation": "Tùy BGM.",
+        "example": "条件によって結果が変わる。",
+        "exampleVi": "Kết quả thay đổi tùy điều kiện."
+      },
+      {
+        "pattern": "～だけじゃない",
+        "vi": "Không chỉ…",
+        "connection": "Thể thường＋だけじゃない",
+        "nuance": "Mở rộng vai trò ngoài điều thường biết.",
+        "ja": "役割を果たしてるだけじゃない",
+        "translation": "Không chỉ thực hiện vai trò đó.",
+        "example": "価格だけじゃない。",
+        "exampleVi": "Không chỉ là giá cả."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "果たしてる",
+        "standard": "果たしている",
+        "vi": "Đang thực hiện vai trò"
+      },
+      {
+        "ja": "じゃない",
+        "standard": "ではない",
+        "vi": "Không phải"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "だけじゃない",
+        "vi": "BGM không chỉ có vai trò tạo bầu không khí.",
+        "role": "Mở đầu: mở rộng vai trò của nhạc."
+      },
+      {
+        "ja": "味の感じ方が変わる",
+        "vi": "Kết quả cho thấy cảm nhận vị món ăn thay đổi tùy BGM.",
+        "role": "Ý chính: kết quả bao quát các ví dụ."
+      },
+      {
+        "ja": "気にかけてみる",
+        "vi": "Thử chú ý xem đang phát bài gì cũng có thể thú vị.",
+        "role": "Thông điệp: chú ý trải nghiệm âm nhạc khi ăn."
+      }
+    ],
+    "biggestTrap": "Nhầm nhịp độ với âm lượng hoặc khái quát ví dụ jazz thành quy tắc chung.",
+    "transferableRule": "Tìm kết quả chung bao trùm mọi ví dụ; phân biệt cảm nhận vị với sở thích nhạc."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 3,
+    "questionId": "n1-2023-12-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m03-q2-9-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は何について話していますか。",
+      "vi": "Chuyên gia nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "アリが巣の機能を維持する仕組み",
+      "vi": "Cơ chế kiến duy trì chức năng tổ"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "アリが働かなくなるタイミング",
+        "vi": "Thời điểm kiến ngừng làm việc",
+        "analysis": "Bài nói về kiến không làm việc bắt đầu làm, không phải lúc ngừng."
+      },
+      {
+        "index": 2,
+        "ja": "働くアリの割合が増える理由",
+        "vi": "Lý do tỷ lệ kiến làm việc tăng",
+        "analysis": "Chuyển đổi vai trò là cơ chế minh họa, không phân tích tỷ lệ tăng."
+      },
+      {
+        "index": 3,
+        "ja": "アリが巣の機能を維持する仕組み",
+        "vi": "Cơ chế kiến duy trì chức năng tổ",
+        "analysis": "Đúng: kiến chưa làm việc thay thế khi thiếu kiến thợ."
+      },
+      {
+        "index": 4,
+        "ja": "働くアリと働かないアリの強さの違い",
+        "vi": "Khác biệt sức mạnh giữa hai nhóm kiến",
+        "analysis": "Không so sánh sức mạnh."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "実はアリがみんな働き者というわけではないんです。",
+        "highlight": "というわけではない",
+        "vi": "Thực ra không phải mọi con kiến đều chăm chỉ.",
+        "analysis": "Mở đầu: bác bỏ quan niệm phổ biến."
+      },
+      {
+        "ja": "アリの巣から働きアリを除去すると、怠けていたアリが働きアリになって働き出すんです。",
+        "highlight": "働き出す",
+        "vi": "Khi loại kiến thợ khỏi tổ, kiến trước đó không làm việc bắt đầu làm việc.",
+        "analysis": "Cơ chế thay thế."
+      },
+      {
+        "ja": "アリの巣の機能が停止せずにいられるんです。",
+        "highlight": "機能が停止せず",
+        "vi": "Chức năng tổ kiến có thể tiếp tục mà không ngừng.",
+        "analysis": "Ý chính: duy trì hoạt động."
+      },
+      {
+        "ja": "働かないアリがいるのにも意味があるんですね。",
+        "highlight": "意味がある",
+        "vi": "Việc có kiến không làm việc cũng có ý nghĩa.",
+        "analysis": "Kết luận: vai trò dự phòng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Mở đầu: bác bỏ quan niệm phổ biến.",
+        "ja": "実はアリがみんな働き者というわけではないんです。",
+        "vi": "Thực ra không phải mọi con kiến đều chăm chỉ.",
+        "key": false
+      },
+      {
+        "label": "展開",
+        "meaning": "Cơ chế thay thế.",
+        "ja": "アリの巣から働きアリを除去すると、怠けていたアリが働きアリになって働き出すんです。",
+        "vi": "Khi loại kiến thợ khỏi tổ, kiến trước đó không làm việc bắt đầu làm việc.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Ý chính: duy trì hoạt động.",
+        "ja": "アリの巣の機能が停止せずにいられるんです。",
+        "vi": "Chức năng tổ kiến có thể tiếp tục mà không ngừng.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Kết luận: vai trò dự phòng.",
+        "ja": "働かないアリがいるのにも意味があるんですね。",
+        "vi": "Việc có kiến không làm việc cũng có ý nghĩa.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "巣",
+        "reading": "す",
+        "vi": "Tổ"
+      },
+      {
+        "ja": "侵入",
+        "reading": "しんにゅう",
+        "vi": "Xâm nhập"
+      },
+      {
+        "ja": "除去",
+        "reading": "じょきょ",
+        "vi": "Loại bỏ"
+      },
+      {
+        "ja": "怠ける",
+        "reading": "なまける",
+        "vi": "Lười, không làm việc"
+      },
+      {
+        "ja": "維持",
+        "reading": "いじ",
+        "vi": "Duy trì"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～わけではない",
+        "vi": "Không hẳn là…",
+        "connection": "Thể thường＋わけではない",
+        "nuance": "Phủ định khái quát tất cả kiến đều chăm chỉ.",
+        "ja": "働き者というわけではない",
+        "translation": "Không hẳn đều chăm chỉ.",
+        "example": "全員が賛成するわけではない。",
+        "exampleVi": "Không phải ai cũng đồng ý."
+      },
+      {
+        "pattern": "～おかげで",
+        "vi": "Nhờ…",
+        "connection": "Nの／thể thường＋おかげで",
+        "nuance": "Nêu tác dụng tích cực của nhóm dự phòng.",
+        "ja": "彼らがいるおかげで",
+        "translation": "Nhờ có chúng.",
+        "example": "協力のおかげで完成した。",
+        "exampleVi": "Nhờ hợp tác mà hoàn thành."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "というわけではない",
+        "vi": "Thực ra không phải mọi con kiến đều chăm chỉ.",
+        "role": "Mở đầu: bác bỏ quan niệm phổ biến."
+      },
+      {
+        "ja": "働き出す",
+        "vi": "Khi loại kiến thợ khỏi tổ, kiến trước đó không làm việc bắt đầu làm việc.",
+        "role": "Cơ chế thay thế."
+      },
+      {
+        "ja": "機能が停止せず",
+        "vi": "Chức năng tổ kiến có thể tiếp tục mà không ngừng.",
+        "role": "Ý chính: duy trì hoạt động."
+      },
+      {
+        "ja": "意味がある",
+        "vi": "Việc có kiến không làm việc cũng có ý nghĩa.",
+        "role": "Kết luận: vai trò dự phòng."
+      }
+    ],
+    "biggestTrap": "Chọn sự thay đổi số kiến làm việc thay vì mục đích duy trì tổ.",
+    "transferableRule": "Theo dõi quan niệm ban đầu, bước ngoặt ところが, cơ chế và kết luận."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 3,
+    "questionId": "n1-2023-12-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m03-q3-10-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "レポーターは何について話していますか。",
+      "vi": "Phóng viên nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "廃棄野菜を利用した紙作り",
+      "vi": "Làm giấy từ rau củ bị loại bỏ"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "原料によって紙の色が異なる理由",
+        "vi": "Lý do màu giấy khác tùy nguyên liệu",
+        "analysis": "Màu sắc chỉ là mô tả mở đầu; không giải thích nguyên nhân khác màu."
+      },
+      {
+        "index": 2,
+        "ja": "紙をリサイクルする方法",
+        "vi": "Cách tái chế giấy",
+        "analysis": "Nguyên liệu là rau củ, không phải giấy đã qua sử dụng."
+      },
+      {
+        "index": 3,
+        "ja": "廃棄野菜を利用した紙作り",
+        "vi": "Làm giấy từ rau củ bị loại bỏ",
+        "analysis": "Đúng: tận dụng xơ rau củ và hợp tác thương mại hóa."
+      },
+      {
+        "index": 4,
+        "ja": "野菜が規格外となる基準",
+        "vi": "Tiêu chuẩn rau củ không đạt quy cách",
+        "analysis": "Chỉ nhắc rau ngoài quy cách là nguyên nhân bị bỏ, không nêu tiêu chuẩn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "野菜をすり潰してその繊維で作られたものなんです。",
+        "highlight": "その繊維で作られた",
+        "vi": "Giấy được làm từ xơ của rau củ nghiền nát.",
+        "analysis": "Giới thiệu nguyên liệu."
+      },
+      {
+        "ja": "野菜は規格外などの理由で約20％が廃棄処分となるそうです。",
+        "highlight": "廃棄処分",
+        "vi": "Nghe nói khoảng 20% rau củ bị loại bỏ vì ngoài quy cách và các lý do khác.",
+        "analysis": "Bối cảnh vấn đề theo bài nghe."
+      },
+      {
+        "ja": "試行錯誤を重ね、今回の商品化に至ったということです。",
+        "highlight": "商品化に至った",
+        "vi": "Qua nhiều lần thử sai, cuối cùng đã thương mại hóa sản phẩm.",
+        "analysis": "Kết quả hợp tác tận dụng rau bỏ đi."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Giới thiệu nguyên liệu.",
+        "ja": "野菜をすり潰してその繊維で作られたものなんです。",
+        "vi": "Giấy được làm từ xơ của rau củ nghiền nát.",
+        "key": false
+      },
+      {
+        "label": "展開",
+        "meaning": "Bối cảnh vấn đề theo bài nghe.",
+        "ja": "野菜は規格外などの理由で約20％が廃棄処分となるそうです。",
+        "vi": "Nghe nói khoảng 20% rau củ bị loại bỏ vì ngoài quy cách và các lý do khác.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Kết quả hợp tác tận dụng rau bỏ đi.",
+        "ja": "試行錯誤を重ね、今回の商品化に至ったということです。",
+        "vi": "Qua nhiều lần thử sai, cuối cùng đã thương mại hóa sản phẩm.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "風合い",
+        "reading": "ふうあい",
+        "vi": "Cảm giác, đặc tính bề mặt"
+      },
+      {
+        "ja": "繊維",
+        "reading": "せんい",
+        "vi": "Xơ, sợi"
+      },
+      {
+        "ja": "規格外",
+        "reading": "きかくがい",
+        "vi": "Ngoài quy cách"
+      },
+      {
+        "ja": "廃棄処分",
+        "reading": "はいきしょぶん",
+        "vi": "Loại bỏ"
+      },
+      {
+        "ja": "試行錯誤",
+        "reading": "しこうさくご",
+        "vi": "Thử và sai"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に至る",
+        "vi": "Đi đến…",
+        "connection": "N／Vる＋に至る",
+        "nuance": "Kết quả sau quá trình thử nghiệm.",
+        "ja": "商品化に至った",
+        "translation": "Đi đến thương mại hóa.",
+        "example": "合意に至った。",
+        "exampleVi": "Đã đi đến thỏa thuận."
+      },
+      {
+        "pattern": "～そうだ",
+        "vi": "Nghe nói…",
+        "connection": "Thể thường＋そうだ",
+        "nuance": "Dẫn thông tin được nghe lại.",
+        "ja": "廃棄処分となるそうです",
+        "translation": "Nghe nói bị loại bỏ.",
+        "example": "来月発売するそうだ。",
+        "exampleVi": "Nghe nói tháng sau ra mắt."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "その繊維で作られた",
+        "vi": "Giấy được làm từ xơ của rau củ nghiền nát.",
+        "role": "Giới thiệu nguyên liệu."
+      },
+      {
+        "ja": "廃棄処分",
+        "vi": "Nghe nói khoảng 20% rau củ bị loại bỏ vì ngoài quy cách và các lý do khác.",
+        "role": "Bối cảnh vấn đề theo bài nghe."
+      },
+      {
+        "ja": "商品化に至った",
+        "vi": "Qua nhiều lần thử sai, cuối cùng đã thương mại hóa sản phẩm.",
+        "role": "Kết quả hợp tác tận dụng rau bỏ đi."
+      }
+    ],
+    "biggestTrap": "Nhầm tận dụng rau củ với tái chế giấy hoặc chọn chi tiết màu sắc.",
+    "transferableRule": "Nối nguyên liệu, vấn đề lãng phí, giải pháp và kết quả thành chủ đề chung."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 3,
+    "questionId": "n1-2023-12-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m03-q4-10-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は何について話していますか。",
+      "vi": "Chuyên gia nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "宇宙に漂う不要な物体への懸念",
+      "vi": "Lo ngại về vật thể không cần thiết trôi trong vũ trụ"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "人工衛星の役割",
+        "vi": "Vai trò vệ tinh nhân tạo",
+        "analysis": "Vệ tinh khí tượng và liên lạc chỉ là bối cảnh."
+      },
+      {
+        "index": 2,
+        "ja": "宇宙で起きる事故の頻度",
+        "vi": "Tần suất tai nạn trong vũ trụ",
+        "analysis": "Có nhắc va chạm nhưng không cung cấp tần suất."
+      },
+      {
+        "index": 3,
+        "ja": "ロケット開発技術の進歩",
+        "vi": "Tiến bộ công nghệ phát triển tên lửa",
+        "analysis": "Phóng tên lửa là điều thường được chú ý, không phải trọng tâm."
+      },
+      {
+        "index": 4,
+        "ja": "宇宙に漂う不要な物体への懸念",
+        "vi": "Lo ngại về vật thể không cần thiết trôi trong vũ trụ",
+        "analysis": "Đúng: nguy cơ cản trở hoạt động và thách thức loại bỏ rác vũ trụ."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "役目を終えた人工衛星やロケットの機体の一部なども地球の周りをたくさん漂っています。",
+        "highlight": "役目を終えた",
+        "vi": "Nhiều vệ tinh hết nhiệm vụ và bộ phận tên lửa đang trôi quanh Trái Đất.",
+        "analysis": "Xác định vấn đề."
+      },
+      {
+        "ja": "人類の宇宙での活動に支障をきたすことが今後ますます危惧されます。",
+        "highlight": "支障をきたす",
+        "vi": "Ngày càng lo ngại chúng sẽ cản trở hoạt động vũ trụ của nhân loại.",
+        "analysis": "Quan điểm: cảnh báo nguy cơ."
+      },
+      {
+        "ja": "地球の周りにあるこれらのものをいかに除去するか、ということも近年の課題となっています。",
+        "highlight": "いかに除去するか",
+        "vi": "Làm thế nào loại bỏ các vật thể quanh Trái Đất cũng là thách thức gần đây.",
+        "analysis": "Thông điệp: cần giải quyết vấn đề rác vũ trụ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Xác định vấn đề.",
+        "ja": "役目を終えた人工衛星やロケットの機体の一部なども地球の周りをたくさん漂っています。",
+        "vi": "Nhiều vệ tinh hết nhiệm vụ và bộ phận tên lửa đang trôi quanh Trái Đất.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Quan điểm: cảnh báo nguy cơ.",
+        "ja": "人類の宇宙での活動に支障をきたすことが今後ますます危惧されます。",
+        "vi": "Ngày càng lo ngại chúng sẽ cản trở hoạt động vũ trụ của nhân loại.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Thông điệp: cần giải quyết vấn đề rác vũ trụ.",
+        "ja": "地球の周りにあるこれらのものをいかに除去するか、ということも近年の課題となっています。",
+        "vi": "Làm thế nào loại bỏ các vật thể quanh Trái Đất cũng là thách thức gần đây.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "漂う",
+        "reading": "ただよう",
+        "vi": "Trôi nổi"
+      },
+      {
+        "ja": "衝突",
+        "reading": "しょうとつ",
+        "vi": "Va chạm"
+      },
+      {
+        "ja": "支障をきたす",
+        "reading": "ししょうをきたす",
+        "vi": "Gây trở ngại"
+      },
+      {
+        "ja": "危惧",
+        "reading": "きぐ",
+        "vi": "Lo ngại"
+      },
+      {
+        "ja": "除去",
+        "reading": "じょきょ",
+        "vi": "Loại bỏ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～がち",
+        "vi": "Có xu hướng…",
+        "connection": "Vます bỏ ます＋がち",
+        "nuance": "Nêu xu hướng chỉ chú ý việc phóng.",
+        "ja": "注目されがち",
+        "translation": "Thường được chú ý.",
+        "example": "見落としがちだ。",
+        "exampleVi": "Dễ bỏ sót."
+      },
+      {
+        "pattern": "いかに～か",
+        "vi": "Làm thế nào…",
+        "connection": "いかに＋Vる＋か",
+        "nuance": "Đặt vấn đề cần giải quyết.",
+        "ja": "いかに除去するか",
+        "translation": "Làm thế nào loại bỏ.",
+        "example": "いかに改善するかが課題だ。",
+        "exampleVi": "Làm thế nào cải thiện là vấn đề."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "役目を終えた",
+        "vi": "Nhiều vệ tinh hết nhiệm vụ và bộ phận tên lửa đang trôi quanh Trái Đất.",
+        "role": "Xác định vấn đề."
+      },
+      {
+        "ja": "支障をきたす",
+        "vi": "Ngày càng lo ngại chúng sẽ cản trở hoạt động vũ trụ của nhân loại.",
+        "role": "Quan điểm: cảnh báo nguy cơ."
+      },
+      {
+        "ja": "いかに除去するか",
+        "vi": "Làm thế nào loại bỏ các vật thể quanh Trái Đất cũng là thách thức gần đây.",
+        "role": "Thông điệp: cần giải quyết vấn đề rác vũ trụ."
+      }
+    ],
+    "biggestTrap": "Chọn tai nạn hoặc công nghệ phóng vì nghe từ khóa nổi bật.",
+    "transferableRule": "Tách bối cảnh khỏi nguy cơ và nhiệm vụ được nhấn mạnh cuối bài."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 3,
+    "questionId": "n1-2023-12-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m03-q5-11-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "アナウンサーはこの村の何について話していますか。",
+      "vi": "Phát thanh viên nói về điều gì của ngôi làng?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "廃止された学校の校舎の活用",
+      "vi": "Tận dụng trường học đã đóng cửa"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "小学校の新しい校舎の建設",
+        "vi": "Xây trường tiểu học mới",
+        "analysis": "Cải tạo trường cũ, không xây trường mới."
+      },
+      {
+        "index": 2,
+        "ja": "廃止された学校の校舎の活用",
+        "vi": "Tận dụng trường học đã đóng cửa",
+        "analysis": "Đúng: chuyển thành cơ sở lưu trú và không gian đa mục đích."
+      },
+      {
+        "index": 3,
+        "ja": "住民と観光客の交流イベント",
+        "vi": "Sự kiện giao lưu cư dân và du khách",
+        "analysis": "Giao lưu là vai trò kỳ vọng, không nêu sự kiện cụ thể."
+      },
+      {
+        "index": 4,
+        "ja": "移住の希望者が増えた理由",
+        "vi": "Lý do số người muốn chuyển đến tăng",
+        "analysis": "Mới là mong muốn tăng trong tương lai, chưa xác nhận đã tăng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "３年前に閉校した青村の小学校の校舎が先月、宿泊施設としてよみがえりました。",
+        "highlight": "宿泊施設としてよみがえりました",
+        "vi": "Trường tiểu học làng Aomura đóng cửa ba năm trước đã hồi sinh thành cơ sở lưu trú tháng trước.",
+        "analysis": "Chủ đề trung tâm."
+      },
+      {
+        "ja": "研修や会議に使用できる部屋も備えられています。",
+        "highlight": "研修や会議",
+        "vi": "Cũng có phòng dùng cho đào tạo và hội họp.",
+        "analysis": "Ví dụ công năng mới."
+      },
+      {
+        "ja": "地元住民と外部から訪れた人との交流拠点としての役割も期待している",
+        "highlight": "交流拠点",
+        "vi": "Kỳ vọng vai trò điểm giao lưu giữa cư dân và người từ bên ngoài.",
+        "analysis": "Mục tiêu của làng."
+      },
+      {
+        "ja": "この施設の利用を通して移住希望者が増えればと願っているとのことです。",
+        "highlight": "増えればと願っている",
+        "vi": "Nghe nói làng mong số người muốn chuyển đến tăng thông qua sử dụng cơ sở.",
+        "analysis": "Kỳ vọng tương lai, không phải kết quả đã đạt."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要旨",
+        "meaning": "Chủ đề trung tâm.",
+        "ja": "３年前に閉校した青村の小学校の校舎が先月、宿泊施設としてよみがえりました。",
+        "vi": "Trường tiểu học làng Aomura đóng cửa ba năm trước đã hồi sinh thành cơ sở lưu trú tháng trước.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Ví dụ công năng mới.",
+        "ja": "研修や会議に使用できる部屋も備えられています。",
+        "vi": "Cũng có phòng dùng cho đào tạo và hội họp.",
+        "key": false
+      },
+      {
+        "label": "展開",
+        "meaning": "Mục tiêu của làng.",
+        "ja": "地元住民と外部から訪れた人との交流拠点としての役割も期待している",
+        "vi": "Kỳ vọng vai trò điểm giao lưu giữa cư dân và người từ bên ngoài.",
+        "key": false
+      },
+      {
+        "label": "展開",
+        "meaning": "Kỳ vọng tương lai, không phải kết quả đã đạt.",
+        "ja": "この施設の利用を通して移住希望者が増えればと願っているとのことです。",
+        "vi": "Nghe nói làng mong số người muốn chuyển đến tăng thông qua sử dụng cơ sở.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "過疎化",
+        "reading": "かそか",
+        "vi": "Suy giảm dân số địa phương"
+      },
+      {
+        "ja": "閉校",
+        "reading": "へいこう",
+        "vi": "Đóng cửa trường"
+      },
+      {
+        "ja": "改修",
+        "reading": "かいしゅう",
+        "vi": "Cải tạo"
+      },
+      {
+        "ja": "担う",
+        "reading": "になう",
+        "vi": "Đảm nhận"
+      },
+      {
+        "ja": "交流拠点",
+        "reading": "こうりゅうきょてん",
+        "vi": "Điểm giao lưu"
+      },
+      {
+        "ja": "移住",
+        "reading": "いじゅう",
+        "vi": "Chuyển đến sinh sống"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách, làm…",
+        "connection": "N＋として",
+        "nuance": "Chức năng mới của trường cũ.",
+        "ja": "宿泊施設として",
+        "translation": "Làm cơ sở lưu trú.",
+        "example": "研修施設として活用する。",
+        "exampleVi": "Tận dụng làm cơ sở đào tạo."
+      },
+      {
+        "pattern": "～を通して",
+        "vi": "Thông qua…",
+        "connection": "N＋を通して",
+        "nuance": "Phương tiện đạt mục tiêu địa phương.",
+        "ja": "この施設の利用を通して",
+        "translation": "Thông qua sử dụng cơ sở này.",
+        "example": "交流を通して理解を深める。",
+        "exampleVi": "Tăng hiểu biết thông qua giao lưu."
+      },
+      {
+        "pattern": "～ばと願う",
+        "vi": "Mong rằng…",
+        "connection": "V điều kiện ば＋と願う",
+        "nuance": "Kỳ vọng chưa thành hiện thực.",
+        "ja": "増えればと願っている",
+        "translation": "Mong sẽ tăng.",
+        "example": "利用者が増えればと願う。",
+        "exampleVi": "Mong số người sử dụng tăng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "宿泊施設としてよみがえりました",
+        "vi": "Trường tiểu học làng Aomura đóng cửa ba năm trước đã hồi sinh thành cơ sở lưu trú tháng trước.",
+        "role": "Chủ đề trung tâm."
+      },
+      {
+        "ja": "研修や会議",
+        "vi": "Cũng có phòng dùng cho đào tạo và hội họp.",
+        "role": "Ví dụ công năng mới."
+      },
+      {
+        "ja": "交流拠点",
+        "vi": "Kỳ vọng vai trò điểm giao lưu giữa cư dân và người từ bên ngoài.",
+        "role": "Mục tiêu của làng."
+      },
+      {
+        "ja": "増えればと願っている",
+        "vi": "Nghe nói làng mong số người muốn chuyển đến tăng thông qua sử dụng cơ sở.",
+        "role": "Kỳ vọng tương lai, không phải kết quả đã đạt."
+      }
+    ],
+    "biggestTrap": "Nhầm mục tiêu giao lưu và thu hút cư dân với sự kiện hoặc kết quả đã xảy ra.",
+    "transferableRule": "Phân biệt sự kiện chính đã xảy ra với công năng và kỳ vọng tương lai."
   }
 ]
