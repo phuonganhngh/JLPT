@@ -1,0 +1,86 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "layers",
+    "nagarePatterns",
+    "logicalOperators",
+    "answerTraps",
+    "readingProtocol"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "2.0"
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "units"
+        ],
+        "properties": {
+          "id": {
+            "pattern": "^L[1-6]$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "units": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "definitionVi"
+              ],
+              "properties": {
+                "id": {
+                  "pattern": "^L[1-6]\\.[0-9]{2}$"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "definitionVi": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "nagarePatterns": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "uniqueItems": true
+    },
+    "logicalOperators": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "answerTraps": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "readingProtocol": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "uniqueItems": true
+    }
+  }
+}
