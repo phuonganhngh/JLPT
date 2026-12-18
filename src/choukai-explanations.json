@@ -29775,5 +29775,924 @@
     ],
     "biggestTrap": "Chọn chủ đề được gọi là quan trọng ở đầu bài thay vì nội dung môn học.",
     "transferableRule": "Nghe その一方で để nhận diện chuyển ý và truy ngược その点 sau この授業では."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 3,
+    "questionId": "n1-2023-07-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m03-q1-5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人は何について話してますか？",
+      "vi": "Người nam đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "町内会の役員のやりがい",
+      "vi": "Ý nghĩa khi làm thành viên ban điều hành khu dân cư"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "町内会の役員のやりがい",
+        "vi": "Ý nghĩa khi làm thành viên ban điều hành khu dân cư",
+        "analysis": "Đúng: khám phá mới, mở rộng quan hệ và vui khi cư dân hài lòng."
+      },
+      {
+        "index": 2,
+        "ja": "町内会の祭りの面白さ",
+        "vi": "Sự thú vị của lễ hội khu dân cư",
+        "analysis": "Lễ hội chỉ là ví dụ về công việc và niềm vui của người tổ chức."
+      },
+      {
+        "index": 3,
+        "ja": "町内の人々の交流の減少",
+        "vi": "Sự suy giảm giao lưu giữa cư dân",
+        "analysis": "Chỉ nhắc tình trạng ở khu vực khác; khu này vẫn hợp tác."
+      },
+      {
+        "index": 4,
+        "ja": "町内会での新しい取り組み",
+        "vi": "Hoạt động mới của hội dân cư",
+        "analysis": "Nhặt rác và diễn tập phòng chống thiên tai là ví dụ công việc, không nói là sáng kiến mới."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "街について新しい発見があるし、それまで知らなかったような人とも話せるようになるから、いい刺激になってるよ。",
+        "highlight": "いい刺激になってる",
+        "vi": "Có khám phá mới về khu phố, lại có thể trò chuyện với người trước đây chưa biết, nên rất có ích và tạo động lực.",
+        "analysis": "Giá trị cá nhân của vai trò."
+      },
+      {
+        "ja": "この辺は皆町内会の活動にも協力的だよ。",
+        "highlight": "協力的",
+        "vi": "Mọi người quanh đây đều hợp tác với hoạt động hội dân cư.",
+        "analysis": "Bác cách hiểu giao lưu địa phương đang suy giảm."
+      },
+      {
+        "ja": "苦労することもあるんだけど来てくれた人たちが喜んでくれるとやっぱり嬉しいんだよね。",
+        "highlight": "喜んでくれるとやっぱり嬉しい",
+        "vi": "Dù cũng có lúc vất vả, khi người đến tham dự vui thì mình vẫn thấy hạnh phúc.",
+        "analysis": "Kết luận về sự đáng làm, không phải bản thân lễ hội."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要旨",
+        "meaning": "Giá trị cá nhân của vai trò.",
+        "ja": "街について新しい発見があるし、それまで知らなかったような人とも話せるようになるから、いい刺激になってるよ。",
+        "vi": "Có khám phá mới về khu phố, lại có thể trò chuyện với người trước đây chưa biết, nên rất có ích và tạo động lực.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Bác cách hiểu giao lưu địa phương đang suy giảm.",
+        "ja": "この辺は皆町内会の活動にも協力的だよ。",
+        "vi": "Mọi người quanh đây đều hợp tác với hoạt động hội dân cư.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Kết luận về sự đáng làm, không phải bản thân lễ hội.",
+        "ja": "苦労することもあるんだけど来てくれた人たちが喜んでくれるとやっぱり嬉しいんだよね。",
+        "vi": "Dù cũng có lúc vất vả, khi người đến tham dự vui thì mình vẫn thấy hạnh phúc.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "町内会",
+        "reading": "ちょうないかい",
+        "vi": "Hội dân cư"
+      },
+      {
+        "ja": "役員",
+        "reading": "やくいん",
+        "vi": "Thành viên ban điều hành"
+      },
+      {
+        "ja": "防災訓練",
+        "reading": "ぼうさいくんれん",
+        "vi": "Diễn tập phòng chống thiên tai"
+      },
+      {
+        "ja": "刺激",
+        "reading": "しげき",
+        "vi": "Sự kích thích, động lực"
+      },
+      {
+        "ja": "近所付き合い",
+        "reading": "きんじょづきあい",
+        "vi": "Giao lưu hàng xóm"
+      },
+      {
+        "ja": "苦労",
+        "reading": "くろう",
+        "vi": "Vất vả"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようになる",
+        "vi": "Trở nên có thể…",
+        "connection": "V thể khả năng＋ようになる",
+        "nuance": "Thay đổi khả năng hoặc cơ hội.",
+        "ja": "話せるようになる",
+        "translation": "Trở nên có thể trò chuyện.",
+        "example": "地域の人と交流できるようになった。",
+        "exampleVi": "Đã có thể giao lưu với cư dân."
+      },
+      {
+        "pattern": "～てくれる",
+        "vi": "Ai đó làm điều có lợi cho mình",
+        "connection": "Vて＋くれる",
+        "nuance": "Thể hiện cảm nhận tích cực của người nói.",
+        "ja": "喜んでくれる",
+        "translation": "Họ vui, khiến mình cũng vui.",
+        "example": "お客様が喜んでくれた。",
+        "exampleVi": "Khách đã vui, khiến tôi cũng vui."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "なってる",
+        "standard": "なっている",
+        "vi": "Đang trở thành"
+      },
+      {
+        "ja": "話してます",
+        "standard": "話しています",
+        "vi": "Đang nói"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "いい刺激になってる",
+        "vi": "Có khám phá mới về khu phố, lại có thể trò chuyện với người trước đây chưa biết, nên rất có ích và tạo động lực.",
+        "role": "Giá trị cá nhân của vai trò."
+      },
+      {
+        "ja": "協力的",
+        "vi": "Mọi người quanh đây đều hợp tác với hoạt động hội dân cư.",
+        "role": "Bác cách hiểu giao lưu địa phương đang suy giảm."
+      },
+      {
+        "ja": "喜んでくれるとやっぱり嬉しい",
+        "vi": "Dù cũng có lúc vất vả, khi người đến tham dự vui thì mình vẫn thấy hạnh phúc.",
+        "role": "Kết luận về sự đáng làm, không phải bản thân lễ hội."
+      }
+    ],
+    "biggestTrap": "Nhầm ví dụ lễ hội hoặc tình trạng khu vực khác với chủ đề chung.",
+    "transferableRule": "Gom các cảm xúc tích cực ở đầu và cuối thành やりがい; phân biệt hoạt động cụ thể với ý nghĩa của vai trò."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 3,
+    "questionId": "n1-2023-07-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m03-q2-6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長は方言についてどのように考えていますか？",
+      "vi": "Giám đốc nghĩ thế nào về phương ngữ?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "方言の使用は客へのもてなしの一つだ",
+      "vi": "Dùng phương ngữ là một hình thức hiếu khách"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "方言の使用は客へのもてなしの一つだ",
+        "vi": "Dùng phương ngữ là một hình thức hiếu khách",
+        "analysis": "Đúng: chủ động dùng phương ngữ địa phương để khách tận hưởng sự ấm áp."
+      },
+      {
+        "index": 2,
+        "ja": "客に対して方言の使用は控えるべきだ",
+        "vi": "Nên hạn chế dùng phương ngữ với khách",
+        "analysis": "Đây là cách làm của nhiều cơ sở khác, không phải quan điểm của giám đốc."
+      },
+      {
+        "index": 3,
+        "ja": "客の出身地の方言で話したい",
+        "vi": "Muốn nói bằng phương ngữ quê khách",
+        "analysis": "Nói phương ngữ của địa phương nơi ryokan hoạt động, không phải quê khách."
+      },
+      {
+        "index": 4,
+        "ja": "客にこの地方の方言を使ってもらいたい",
+        "vi": "Muốn khách sử dụng phương ngữ địa phương",
+        "analysis": "Muốn khách thưởng thức phương ngữ, không yêu cầu khách nói."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "方言の使用を控えるというところも多いです。",
+        "highlight": "使用を控える",
+        "vi": "Nhiều nơi hạn chế dùng phương ngữ.",
+        "analysis": "Bối cảnh ngành, không phải lập trường riêng."
+      },
+      {
+        "ja": "私どもの旅館では、以前から接客時に、お客様に楽しんでいただくために、この地方の方言を使っていますが、方言は暖かい感じがすると好評です。",
+        "highlight": "お客様に楽しんでいただくために",
+        "vi": "Ryokan chúng tôi từ trước đã dùng phương ngữ địa phương khi phục vụ để khách tận hưởng; khách đánh giá cao cảm giác ấm áp.",
+        "analysis": "Quan điểm và mục đích phục vụ."
+      },
+      {
+        "ja": "お客様に通じない時もあり、言い換えたりするなど工夫が必要ですが",
+        "highlight": "言い換えたりするなど工夫が必要",
+        "vi": "Có lúc khách không hiểu nên cần linh hoạt diễn đạt lại.",
+        "analysis": "Hạn chế được xử lý, không phải lý do từ bỏ phương ngữ."
+      },
+      {
+        "ja": "様々な方に方言を楽しんでいただきたいですね。",
+        "highlight": "楽しんでいただきたい",
+        "vi": "Mong nhiều đối tượng khách có thể thưởng thức phương ngữ.",
+        "analysis": "Thông điệp cuối củng cố quan điểm."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Bối cảnh ngành, không phải lập trường riêng.",
+        "ja": "方言の使用を控えるというところも多いです。",
+        "vi": "Nhiều nơi hạn chế dùng phương ngữ.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Quan điểm và mục đích phục vụ.",
+        "ja": "私どもの旅館では、以前から接客時に、お客様に楽しんでいただくために、この地方の方言を使っていますが、方言は暖かい感じがすると好評です。",
+        "vi": "Ryokan chúng tôi từ trước đã dùng phương ngữ địa phương khi phục vụ để khách tận hưởng; khách đánh giá cao cảm giác ấm áp.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Hạn chế được xử lý, không phải lý do từ bỏ phương ngữ.",
+        "ja": "お客様に通じない時もあり、言い換えたりするなど工夫が必要ですが",
+        "vi": "Có lúc khách không hiểu nên cần linh hoạt diễn đạt lại.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Thông điệp cuối củng cố quan điểm.",
+        "ja": "様々な方に方言を楽しんでいただきたいですね。",
+        "vi": "Mong nhiều đối tượng khách có thể thưởng thức phương ngữ.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "方言",
+        "reading": "ほうげん",
+        "vi": "Phương ngữ"
+      },
+      {
+        "ja": "控える",
+        "reading": "ひかえる",
+        "vi": "Hạn chế"
+      },
+      {
+        "ja": "接客",
+        "reading": "せっきゃく",
+        "vi": "Phục vụ khách"
+      },
+      {
+        "ja": "好評",
+        "reading": "こうひょう",
+        "vi": "Được đánh giá tốt"
+      },
+      {
+        "ja": "通じる",
+        "reading": "つうじる",
+        "vi": "Được hiểu"
+      },
+      {
+        "ja": "言い換える",
+        "reading": "いいかえる",
+        "vi": "Diễn đạt lại"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ていただくために",
+        "vi": "Để người khác làm… (khiêm nhường)",
+        "connection": "Vて＋いただくために",
+        "nuance": "Nêu mục đích hướng tới trải nghiệm khách.",
+        "ja": "お客様に楽しんでいただくために",
+        "translation": "Để khách tận hưởng.",
+        "example": "安心してお泊まりいただくために説明します。",
+        "exampleVi": "Giải thích để khách yên tâm lưu trú."
+      },
+      {
+        "pattern": "～たりするなど",
+        "vi": "Chẳng hạn làm…",
+        "connection": "Vた＋りするなど",
+        "nuance": "Nêu ví dụ biện pháp linh hoạt.",
+        "ja": "言い換えたりするなど",
+        "translation": "Chẳng hạn diễn đạt lại.",
+        "example": "図を使ったりするなど工夫する。",
+        "exampleVi": "Linh hoạt như sử dụng hình minh họa."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "使用を控える",
+        "vi": "Nhiều nơi hạn chế dùng phương ngữ.",
+        "role": "Bối cảnh ngành, không phải lập trường riêng."
+      },
+      {
+        "ja": "お客様に楽しんでいただくために",
+        "vi": "Ryokan chúng tôi từ trước đã dùng phương ngữ địa phương khi phục vụ để khách tận hưởng; khách đánh giá cao cảm giác ấm áp.",
+        "role": "Quan điểm và mục đích phục vụ."
+      },
+      {
+        "ja": "言い換えたりするなど工夫が必要",
+        "vi": "Có lúc khách không hiểu nên cần linh hoạt diễn đạt lại.",
+        "role": "Hạn chế được xử lý, không phải lý do từ bỏ phương ngữ."
+      },
+      {
+        "ja": "楽しんでいただきたい",
+        "vi": "Mong nhiều đối tượng khách có thể thưởng thức phương ngữ.",
+        "role": "Thông điệp cuối củng cố quan điểm."
+      }
+    ],
+    "biggestTrap": "Nhầm thông lệ của ngành với quan điểm riêng, hoặc nhầm 楽しむ với 使う.",
+    "transferableRule": "Theo dõi chủ thể 私どもの旅館では và mục đích ために; phân biệt trở ngại với lập trường."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 3,
+    "questionId": "n1-2023-07-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m03-q3-6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "選手は昨日の試合についてどうだったと言っていますか？",
+      "vi": "Vận động viên đánh giá trận đấu hôm qua thế nào?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "諦めずに戦い抜いた",
+      "vi": "Chiến đấu đến cùng không bỏ cuộc"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "まったく攻めることが出来なかった",
+        "vi": "Hoàn toàn không thể tấn công",
+        "analysis": "Sai: có một số cú đấm tốt trúng đối thủ."
+      },
+      {
+        "index": 2,
+        "ja": "最後は諦めてしまった",
+        "vi": "Cuối cùng đã bỏ cuộc",
+        "analysis": "Sai: duy trì tinh thần tấn công đến cuối."
+      },
+      {
+        "index": 3,
+        "ja": "結果を含めすべてうまくいった",
+        "vi": "Mọi thứ kể cả kết quả đều thuận lợi",
+        "analysis": "Sai: thua theo phán quyết trọng tài."
+      },
+      {
+        "index": 4,
+        "ja": "諦めずに戦い抜いた",
+        "vi": "Chiến đấu đến cùng không bỏ cuộc",
+        "analysis": "Đúng: dù thua vẫn kiên trì tấn công đến cuối."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "応援してくれているみんなに自分の倒れる姿を絶対見せたくないと思って、頑張りました。",
+        "highlight": "絶対見せたくない",
+        "vi": "Tôi cố gắng vì tuyệt đối không muốn người cổ vũ thấy mình gục ngã.",
+        "analysis": "Động lực kiên trì."
+      },
+      {
+        "ja": "結果審判の判定で敗れはしましたけど、いくつかいいパンチもあたりましたし、最後まで攻める姿勢は貫けたんじゃないかと思っています。",
+        "highlight": "最後まで攻める姿勢は貫けた",
+        "vi": "Kết quả tuy thua theo phán quyết trọng tài, nhưng cũng có vài cú đấm tốt trúng đích và tôi nghĩ mình đã giữ tinh thần tấn công đến cuối.",
+        "analysis": "Tự đánh giá quá trình khác với kết quả."
+      },
+      {
+        "ja": "次の試合も粘り強くさらに勝ちにつながるよう頑張りたいと思います。",
+        "highlight": "次の試合も粘り強く",
+        "vi": "Trận tới tôi cũng muốn kiên trì cố gắng để hướng đến chiến thắng.",
+        "analysis": "Dự định tương lai, không phải kết quả trận hôm qua."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Động lực kiên trì.",
+        "ja": "応援してくれているみんなに自分の倒れる姿を絶対見せたくないと思って、頑張りました。",
+        "vi": "Tôi cố gắng vì tuyệt đối không muốn người cổ vũ thấy mình gục ngã.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Tự đánh giá quá trình khác với kết quả.",
+        "ja": "結果審判の判定で敗れはしましたけど、いくつかいいパンチもあたりましたし、最後まで攻める姿勢は貫けたんじゃないかと思っています。",
+        "vi": "Kết quả tuy thua theo phán quyết trọng tài, nhưng cũng có vài cú đấm tốt trúng đích và tôi nghĩ mình đã giữ tinh thần tấn công đến cuối.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Dự định tương lai, không phải kết quả trận hôm qua.",
+        "ja": "次の試合も粘り強くさらに勝ちにつながるよう頑張りたいと思います。",
+        "vi": "Trận tới tôi cũng muốn kiên trì cố gắng để hướng đến chiến thắng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "連続",
+        "reading": "れんぞく",
+        "vi": "Liên tiếp"
+      },
+      {
+        "ja": "耐える",
+        "reading": "たえる",
+        "vi": "Chịu đựng"
+      },
+      {
+        "ja": "判定",
+        "reading": "はんてい",
+        "vi": "Phán quyết"
+      },
+      {
+        "ja": "敗れる",
+        "reading": "やぶれる",
+        "vi": "Thua"
+      },
+      {
+        "ja": "貫く",
+        "reading": "つらぬく",
+        "vi": "Giữ vững đến cùng"
+      },
+      {
+        "ja": "粘り強い",
+        "reading": "ねばりづよい",
+        "vi": "Kiên trì"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～はするけど",
+        "vi": "Tuy có… nhưng…",
+        "connection": "Vます bỏ ます＋はするけど",
+        "nuance": "Thừa nhận một mặt trước khi nêu mặt đối lập.",
+        "ja": "敗れはしましたけど",
+        "translation": "Tuy đã thua nhưng…",
+        "example": "失敗はしたけど、学ぶこともあった。",
+        "exampleVi": "Tuy thất bại nhưng cũng học được điều gì đó."
+      },
+      {
+        "pattern": "～んじゃないかと思う",
+        "vi": "Tôi nghĩ có lẽ…",
+        "connection": "Thể thường＋んじゃないかと思う",
+        "nuance": "Tự đánh giá mềm, tránh khẳng định tuyệt đối.",
+        "ja": "貫けたんじゃないかと思っています",
+        "translation": "Tôi nghĩ có lẽ đã giữ vững đến cùng.",
+        "example": "成長できたんじゃないかと思う。",
+        "exampleVi": "Tôi nghĩ có lẽ mình đã trưởng thành."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "んじゃないか",
+        "standard": "のではないか",
+        "vi": "Có lẽ…"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "絶対見せたくない",
+        "vi": "Tôi cố gắng vì tuyệt đối không muốn người cổ vũ thấy mình gục ngã.",
+        "role": "Động lực kiên trì."
+      },
+      {
+        "ja": "最後まで攻める姿勢は貫けた",
+        "vi": "Kết quả tuy thua theo phán quyết trọng tài, nhưng cũng có vài cú đấm tốt trúng đích và tôi nghĩ mình đã giữ tinh thần tấn công đến cuối.",
+        "role": "Tự đánh giá quá trình khác với kết quả."
+      },
+      {
+        "ja": "次の試合も粘り強く",
+        "vi": "Trận tới tôi cũng muốn kiên trì cố gắng để hướng đến chiến thắng.",
+        "role": "Dự định tương lai, không phải kết quả trận hôm qua."
+      }
+    ],
+    "biggestTrap": "Đồng nhất thua trận với bỏ cuộc, hoặc nghe đánh giá tích cực rồi cho rằng thắng.",
+    "transferableRule": "Tách kết quả khách quan khỏi thái độ và quá trình; nghe ～けど và 最後まで."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 3,
+    "questionId": "n1-2023-07-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m03-q4-7-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "農家の人は何について話していますか？",
+      "vi": "Người nông dân nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "いい梨を作るための栽培の工夫",
+      "vi": "Kỹ thuật canh tác để tạo lê chất lượng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "梨を作るようになったきっかけ",
+        "vi": "Cơ duyên bắt đầu trồng lê",
+        "analysis": "Không kể lý do bắt đầu nghề."
+      },
+      {
+        "index": 2,
+        "ja": "品種ごとの梨の特徴",
+        "vi": "Đặc điểm từng giống lê",
+        "analysis": "Chỉ giới thiệu đặc điểm chung của các giống, không so sánh từng giống."
+      },
+      {
+        "index": 3,
+        "ja": "梨を栽培しながら感じる楽しさ",
+        "vi": "Niềm vui khi trồng lê",
+        "analysis": "Khách hàng hài lòng là kết quả, không phải cảm xúc chủ đạo của người trồng."
+      },
+      {
+        "index": 4,
+        "ja": "いい梨を作るための栽培の工夫",
+        "vi": "Kỹ thuật canh tác để tạo lê chất lượng",
+        "analysis": "Đúng: chăm đất và điều chỉnh cành để dưỡng chất tới từng quả."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "この地域ではどの農園でも土づくりにはこだわっています。",
+        "highlight": "土づくりにはこだわっています",
+        "vi": "Mọi nông trại trong vùng đều chú trọng chuẩn bị đất.",
+        "analysis": "Biện pháp chung."
+      },
+      {
+        "ja": "それだけでなく、実のひとつひとつに栄養が十分行き渡るように育てています。",
+        "highlight": "栄養が十分行き渡るように",
+        "vi": "Không chỉ vậy, chúng tôi còn chăm sao cho dinh dưỡng đến đầy đủ từng quả.",
+        "analysis": "Mục đích của kỹ thuật riêng."
+      },
+      {
+        "ja": "梨の花が咲いた後、幹から伸びる枝を整えて、枝の先が上向きになるようにしていくんです。",
+        "highlight": "枝の先が上向きになるように",
+        "vi": "Sau khi hoa lê nở, chỉnh cành mọc từ thân để đầu cành hướng lên.",
+        "analysis": "Biện pháp cụ thể."
+      },
+      {
+        "ja": "お陰様で消費者の皆様に喜んでいただいています。",
+        "highlight": "お陰様で",
+        "vi": "Nhờ vậy được người tiêu dùng yêu thích.",
+        "analysis": "Kết quả của kỹ thuật."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Biện pháp chung.",
+        "ja": "この地域ではどの農園でも土づくりにはこだわっています。",
+        "vi": "Mọi nông trại trong vùng đều chú trọng chuẩn bị đất.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Mục đích của kỹ thuật riêng.",
+        "ja": "それだけでなく、実のひとつひとつに栄養が十分行き渡るように育てています。",
+        "vi": "Không chỉ vậy, chúng tôi còn chăm sao cho dinh dưỡng đến đầy đủ từng quả.",
+        "key": true
+      },
+      {
+        "label": "要旨",
+        "meaning": "Biện pháp cụ thể.",
+        "ja": "梨の花が咲いた後、幹から伸びる枝を整えて、枝の先が上向きになるようにしていくんです。",
+        "vi": "Sau khi hoa lê nở, chỉnh cành mọc từ thân để đầu cành hướng lên.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Kết quả của kỹ thuật.",
+        "ja": "お陰様で消費者の皆様に喜んでいただいています。",
+        "vi": "Nhờ vậy được người tiêu dùng yêu thích.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "梨",
+        "reading": "なし",
+        "vi": "Quả lê"
+      },
+      {
+        "ja": "品種",
+        "reading": "ひんしゅ",
+        "vi": "Giống"
+      },
+      {
+        "ja": "みずみずしい",
+        "reading": "みずみずしい",
+        "vi": "Mọng nước"
+      },
+      {
+        "ja": "こだわる",
+        "reading": "こだわる",
+        "vi": "Chú trọng"
+      },
+      {
+        "ja": "行き渡る",
+        "reading": "いきわたる",
+        "vi": "Phân bố đến khắp"
+      },
+      {
+        "ja": "幹",
+        "reading": "みき",
+        "vi": "Thân cây"
+      },
+      {
+        "ja": "養分",
+        "reading": "ようぶん",
+        "vi": "Dưỡng chất"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に加えて",
+        "vi": "Ngoài… còn…",
+        "connection": "N／V thể thường＋のに加えて",
+        "nuance": "Bổ sung đặc điểm.",
+        "ja": "甘くてみずみずしいのに加えて",
+        "translation": "Ngoài ngọt và mọng nước.",
+        "example": "味がいいのに加えて、香りもいい。",
+        "exampleVi": "Ngoài vị ngon còn thơm."
+      },
+      {
+        "pattern": "～だけでなく",
+        "vi": "Không chỉ…",
+        "connection": "Thể thường＋だけでなく",
+        "nuance": "Mở rộng từ biện pháp chung sang kỹ thuật riêng.",
+        "ja": "それだけでなく",
+        "translation": "Không chỉ vậy.",
+        "example": "品質だけでなく安全性にもこだわる。",
+        "exampleVi": "Chú trọng không chỉ chất lượng mà cả an toàn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "土づくりにはこだわっています",
+        "vi": "Mọi nông trại trong vùng đều chú trọng chuẩn bị đất.",
+        "role": "Biện pháp chung."
+      },
+      {
+        "ja": "栄養が十分行き渡るように",
+        "vi": "Không chỉ vậy, chúng tôi còn chăm sao cho dinh dưỡng đến đầy đủ từng quả.",
+        "role": "Mục đích của kỹ thuật riêng."
+      },
+      {
+        "ja": "枝の先が上向きになるように",
+        "vi": "Sau khi hoa lê nở, chỉnh cành mọc từ thân để đầu cành hướng lên.",
+        "role": "Biện pháp cụ thể."
+      },
+      {
+        "ja": "お陰様で",
+        "vi": "Nhờ vậy được người tiêu dùng yêu thích.",
+        "role": "Kết quả của kỹ thuật."
+      }
+    ],
+    "biggestTrap": "Chọn đặc điểm quả lê ở phần mở đầu thay vì phương pháp tạo ra chất lượng đó.",
+    "transferableRule": "Nhận diện chuỗi mục đích → biện pháp → kết quả; không lấy phần giới thiệu sản phẩm làm chủ đề."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-07",
+    "mondai": 3,
+    "questionId": "n1-2023-07-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-07-m03-q5-7-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "気象予報士は主に何について話していますか？",
+      "vi": "Chuyên gia dự báo thời tiết chủ yếu nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "天気予報の発展",
+      "vi": "Sự phát triển của dự báo thời tiết"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "天気予報の重要性",
+        "vi": "Tầm quan trọng của dự báo thời tiết",
+        "analysis": "Không giải thích vai trò hay lý do dự báo cần thiết."
+      },
+      {
+        "index": 2,
+        "ja": "天気予報の発展",
+        "vi": "Sự phát triển của dự báo thời tiết",
+        "analysis": "Đúng: trình bày quá trình từ dữ liệu hạn chế tới radar, máy tính, vệ tinh và dự báo chính xác hơn."
+      },
+      {
+        "index": 3,
+        "ja": "天気予報の活用",
+        "vi": "Ứng dụng dự báo thời tiết",
+        "analysis": "Không trình bày cách người dân hoặc ngành nghề sử dụng dự báo."
+      },
+      {
+        "index": 4,
+        "ja": "天気予報に必要な知識と経験",
+        "vi": "Kiến thức và kinh nghiệm cần cho dự báo",
+        "analysis": "Chỉ là yếu tố bổ sung cuối bài, không bao quát diễn tiến lịch sử."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "当時の観測データが限られたもので、予報もかなり大まかなものでした。",
+        "highlight": "当時の観測データが限られた",
+        "vi": "Dữ liệu quan trắc khi đó hạn chế, dự báo còn khá sơ lược.",
+        "analysis": "Mốc xuất phát."
+      },
+      {
+        "ja": "日本の天気予報が進化したのは1950年以降で",
+        "highlight": "天気予報が進化した",
+        "vi": "Dự báo thời tiết Nhật Bản phát triển từ sau năm 1950.",
+        "analysis": "Chuyển sang tiến bộ công nghệ."
+      },
+      {
+        "ja": "多くのデータが集まるようになりました。",
+        "highlight": "多くのデータが集まる",
+        "vi": "Đã có thể thu thập nhiều dữ liệu.",
+        "analysis": "Mạng quan trắc và vệ tinh giúp tăng dữ liệu."
+      },
+      {
+        "ja": "今ではスーパーコンピュータが活躍し、予報の精度も上がりました。",
+        "highlight": "今では",
+        "vi": "Ngày nay siêu máy tính phát huy tác dụng, độ chính xác dự báo cũng tăng.",
+        "analysis": "Kết quả phát triển đến hiện tại."
+      },
+      {
+        "ja": "それらデータに加えて、経験豊かな予報士が過去に得た知識を踏まえ、予報を出しています。",
+        "highlight": "それらデータに加えて",
+        "vi": "Ngoài dữ liệu, chuyên gia giàu kinh nghiệm dựa vào kiến thức tích lũy để đưa ra dự báo.",
+        "analysis": "Yếu tố bổ sung, không phải toàn bộ chủ đề."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "展開",
+        "meaning": "Mốc xuất phát.",
+        "ja": "当時の観測データが限られたもので、予報もかなり大まかなものでした。",
+        "vi": "Dữ liệu quan trắc khi đó hạn chế, dự báo còn khá sơ lược.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Chuyển sang tiến bộ công nghệ.",
+        "ja": "日本の天気予報が進化したのは1950年以降で",
+        "vi": "Dự báo thời tiết Nhật Bản phát triển từ sau năm 1950.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Mạng quan trắc và vệ tinh giúp tăng dữ liệu.",
+        "ja": "多くのデータが集まるようになりました。",
+        "vi": "Đã có thể thu thập nhiều dữ liệu.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "Kết quả phát triển đến hiện tại.",
+        "ja": "今ではスーパーコンピュータが活躍し、予報の精度も上がりました。",
+        "vi": "Ngày nay siêu máy tính phát huy tác dụng, độ chính xác dự báo cũng tăng.",
+        "key": true
+      },
+      {
+        "label": "展開",
+        "meaning": "Yếu tố bổ sung, không phải toàn bộ chủ đề.",
+        "ja": "それらデータに加えて、経験豊かな予報士が過去に得た知識を踏まえ、予報を出しています。",
+        "vi": "Ngoài dữ liệu, chuyên gia giàu kinh nghiệm dựa vào kiến thức tích lũy để đưa ra dự báo.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "観測",
+        "reading": "かんそく",
+        "vi": "Quan trắc"
+      },
+      {
+        "ja": "大まか",
+        "reading": "おおまか",
+        "vi": "Sơ lược"
+      },
+      {
+        "ja": "降水量",
+        "reading": "こうすいりょう",
+        "vi": "Lượng giáng thủy"
+      },
+      {
+        "ja": "気象衛星",
+        "reading": "きしょうえいせい",
+        "vi": "Vệ tinh khí tượng"
+      },
+      {
+        "ja": "精度",
+        "reading": "せいど",
+        "vi": "Độ chính xác"
+      },
+      {
+        "ja": "踏まえる",
+        "reading": "ふまえる",
+        "vi": "Dựa trên"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に比べると",
+        "vi": "So với…",
+        "connection": "N＋に比べると",
+        "nuance": "Đối chiếu các thời kỳ.",
+        "ja": "現在に比べると",
+        "translation": "So với hiện tại.",
+        "example": "以前に比べると精度が高い。",
+        "exampleVi": "So với trước đây độ chính xác cao hơn."
+      },
+      {
+        "pattern": "～を踏まえ",
+        "vi": "Dựa trên…",
+        "connection": "N＋を踏まえ（て）",
+        "nuance": "Căn cứ vào kiến thức hoặc dữ liệu.",
+        "ja": "過去に得た知識を踏まえ",
+        "translation": "Dựa trên kiến thức có được trước đây.",
+        "example": "調査結果を踏まえて判断する。",
+        "exampleVi": "Đánh giá dựa trên kết quả khảo sát."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "当時の観測データが限られた",
+        "vi": "Dữ liệu quan trắc khi đó hạn chế, dự báo còn khá sơ lược.",
+        "role": "Mốc xuất phát."
+      },
+      {
+        "ja": "天気予報が進化した",
+        "vi": "Dự báo thời tiết Nhật Bản phát triển từ sau năm 1950.",
+        "role": "Chuyển sang tiến bộ công nghệ."
+      },
+      {
+        "ja": "多くのデータが集まる",
+        "vi": "Đã có thể thu thập nhiều dữ liệu.",
+        "role": "Mạng quan trắc và vệ tinh giúp tăng dữ liệu."
+      },
+      {
+        "ja": "今では",
+        "vi": "Ngày nay siêu máy tính phát huy tác dụng, độ chính xác dự báo cũng tăng.",
+        "role": "Kết quả phát triển đến hiện tại."
+      },
+      {
+        "ja": "それらデータに加えて",
+        "vi": "Ngoài dữ liệu, chuyên gia giàu kinh nghiệm dựa vào kiến thức tích lũy để đưa ra dự báo.",
+        "role": "Yếu tố bổ sung, không phải toàn bộ chủ đề."
+      }
+    ],
+    "biggestTrap": "Chọn chi tiết kiến thức và kinh nghiệm ở câu cuối vì hiệu ứng ghi nhớ gần nhất.",
+    "transferableRule": "Nghe các mốc 当時・以降・今では để nhận diện diễn tiến lịch sử; に加えて đánh dấu phần bổ sung."
   }
 ]
