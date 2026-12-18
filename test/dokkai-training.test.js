@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import fs from 'node:fs'
-import { answerResult, errorLabels, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
+import { createJMdict } from '../src/shared-dictionary.js'
+import { answerResult, createReviewReadingLookup, errorLabels, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
 
 const load = period => JSON.parse(fs.readFileSync(new URL(`../data/dokkai-training/v1/exams/${period}.json`,import.meta.url)))
 const makeAnalysis = item => ({
@@ -69,4 +70,44 @@ test('content validation accepts complete payloads and rejects false readiness, 
   item.analysis.questionAnalysis.options[0].errorCodes=['E99']
   assert.throws(()=>validateExam(exam))
   assert.throws(()=>validateExam(load('2025-12'),'2026-07'))
+})
+
+test('review readings are lazy, deduplicated, exact and unambiguous, with retry after failure', async () => {
+  let calls = 0
+  let failed = false
+  const lookup = createReviewReadingLookup(term => {
+    ++calls
+    if (term === '失敗' && !failed) {
+      failed = true
+      throw new Error('Unavailable')
+    }
+    return {
+      妥当性: [{ jp: term, kana: 'だとうせい' }, { jp: term, kana: 'だとうせい' }],
+      延々と: [{ jp: '延々', kana: 'えんえん' }],
+      生物: [{ jp: term, kana: 'せいぶつ' }, { jp: term, kana: 'なまもの' }],
+      失敗: [{ jp: term, kana: 'しっぱい' }],
+    }[term]
+  })
+  assert.equal(calls, 0)
+  assert.deepEqual(await Promise.all([lookup('妥当性'), lookup('妥当性')]), ['だとうせい', 'だとうせい'])
+  assert.equal(calls, 1)
+  assert.equal(await lookup('延々と'), null)
+  assert.equal(await lookup('生物'), null)
+  assert.equal(await lookup('失敗'), null)
+  assert.equal(await lookup('失敗'), 'しっぱい')
+})
+
+test('all 19 approved review terms use only unique exact readings from the bundled JMdict', async () => {
+  const expected = new Map(Object.entries({
+    妥当性: 'だとうせい', 先立つ: 'さきだつ', 受け止める: 'うけとめる', 思い込み: 'おもいこみ',
+    不具合: 'ふぐあい', 世に出す: 'よにだす', 聞き分ける: 'ききわける', 見なす: 'みなす', 根茎: 'こんけい',
+  }))
+  const dictionary = createJMdict(new URL('../public/dictionary/', import.meta.url).href,
+    async url => new Response(fs.readFileSync(new URL(url))))
+  const lookup = createReviewReadingLookup(dictionary)
+  const terms = ['2026-07', '2025-12'].flatMap(period =>
+    load(period).items.flatMap(item => item.analysis.review.vocabulary.map(entry => entry.term)))
+  assert.equal(terms.length, 19)
+  assert.equal(terms.filter(term => expected.has(term)).length, 9)
+  for (const term of terms) assert.equal(await lookup(term), expected.get(term) ?? null, term)
 })
