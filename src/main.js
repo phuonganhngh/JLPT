@@ -35,6 +35,7 @@ import { choukaiRoute } from './choukai-data.js'
 import { addChoukaiFlashcard, choukaiFlashcard, choukaiFlashcardFields } from './choukai-flashcard.js'
 import { listeningAnalysis, readingAnalysis } from './analysis-view.js'
 import { dokkaiLocation, dokkaiReading, mountDokkai } from './dokkai-view.js'
+import { dokkaiTrainingShell, mountDokkaiTraining } from './dokkai-training.js'
 
 import { attachDictionary, dictionaryDeckView, dictionaryRoute } from './dictionary-ui.js'
 import { createDictionarySupplement, createJMdict, dictionaryKey } from './shared-dictionary.js'
@@ -49,6 +50,12 @@ const pet = createPetPlayer(root)
 const syncPreview = import.meta.env.MODE === 'hosted-sync-preview'
 const publishedCourse = import.meta.env.MODE === 'hosted-locked'
 const lockedCourse = syncPreview || publishedCourse
+function readingRoute(ctx) {
+  if (ctx.level === 'N2') return dokkaiReading(ctx)
+  const normal = views.reading(ctx)
+  return ctx.level === 'N1' && !ctx.needsUnlock ? dokkaiTrainingShell(normal) : normal
+}
+
 const routes = {
   home: views.home,
   media: mediaView,
@@ -58,7 +65,7 @@ const routes = {
   progress: views.progress, review: views.review,
   'my-dictionary': ctx => dictionaryDeckView(ctx, dictionarySessions.get(ctx.level)),
   'dictionary-detail': dictionaryDetailView,
-  reading: ctx => ctx.level === 'N2' ? dokkaiReading(ctx) : views.reading(ctx), settings: views.settings,
+  reading: readingRoute, settings: views.settings,
   choukai: choukaiView,
   'listening-analysis': listeningAnalysis, 'reading-analysis': readingAnalysis,
   ...(lockedCourse ? { unlock: views.unlock } : {}),
@@ -254,6 +261,8 @@ function render(petEvent) {
     save(next => recordChoukaiAttempt(next, question, choice)))
   const dokkai = root.querySelector('[data-dokkai]')
   if (dokkai) void mountDokkai(dokkai, ctx.hash)
+  const dokkaiTraining = root.querySelector('[data-dokkai-training]')
+  if (dokkaiTraining) mountDokkaiTraining(dokkaiTraining)
   if (sync) {
     const main = root.querySelector('main')
     main.insertAdjacentHTML('afterbegin', '<div class="actions"><a href="#settings" class="pill green" data-sync-status aria-live="polite"></a></div>')

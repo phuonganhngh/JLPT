@@ -1,0 +1,347 @@
+{
+  "version": "2.0",
+  "layers": [
+    {
+      "id": "L1",
+      "name": "文構造",
+      "units": [
+        {
+          "id": "L1.01",
+          "name": "チャンク読み",
+          "definitionVi": "Đọc theo cụm thay vì từng từ"
+        },
+        {
+          "id": "L1.02",
+          "name": "順読み",
+          "definitionVi": "Đọc thuận theo trật tự tiếng Nhật"
+        },
+        {
+          "id": "L1.03",
+          "name": "骨組み",
+          "definitionVi": "Tách khung xương câu khỏi phần bổ nghĩa"
+        },
+        {
+          "id": "L1.04",
+          "name": "修飾関係",
+          "definitionVi": "Xác định phạm vi bổ nghĩa"
+        },
+        {
+          "id": "L1.05",
+          "name": "省略",
+          "definitionVi": "Khôi phục thành phần bị lược bỏ"
+        },
+        {
+          "id": "L1.06",
+          "name": "文末表現",
+          "definitionVi": "Nhận diện sắc thái cuối câu"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "name": "論理関係",
+      "units": [
+        {
+          "id": "L2.01",
+          "name": "対比",
+          "definitionVi": "Đối lập A và B"
+        },
+        {
+          "id": "L2.02",
+          "name": "言い換え",
+          "definitionVi": "A và A’ tương đương về nghĩa"
+        },
+        {
+          "id": "L2.03",
+          "name": "比喩",
+          "definitionVi": "Giải mã ẩn dụ"
+        },
+        {
+          "id": "L2.04",
+          "name": "因果関係",
+          "definitionVi": "Nguyên nhân và kết quả"
+        },
+        {
+          "id": "L2.05",
+          "name": "具体・抽象",
+          "definitionVi": "Cụ thể và trừu tượng"
+        },
+        {
+          "id": "L2.06",
+          "name": "指示・照応",
+          "definitionVi": "Tham chiếu và liên kết"
+        },
+        {
+          "id": "L2.07",
+          "name": "添加",
+          "definitionVi": "Bổ sung thông tin"
+        },
+        {
+          "id": "L2.08",
+          "name": "譲歩",
+          "definitionVi": "Nhượng bộ"
+        },
+        {
+          "id": "L2.09",
+          "name": "条件",
+          "definitionVi": "Điều kiện và hệ quả"
+        },
+        {
+          "id": "L2.10",
+          "name": "逆接・転換",
+          "definitionVi": "Nghịch tiếp và chuyển hướng"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "name": "文章の流れ",
+      "units": [
+        {
+          "id": "L3.01",
+          "name": "主題・説明・結論",
+          "definitionVi": "Chủ đề → Giải thích → Kết luận"
+        },
+        {
+          "id": "L3.02",
+          "name": "一般論・反論",
+          "definitionVi": "Quan điểm chung → Phản biện"
+        },
+        {
+          "id": "L3.03",
+          "name": "現状・解決策",
+          "definitionVi": "Thực trạng → Giải pháp"
+        },
+        {
+          "id": "L3.04",
+          "name": "原因・結果",
+          "definitionVi": "Nguyên nhân → Kết quả"
+        },
+        {
+          "id": "L3.05",
+          "name": "問い・答え",
+          "definitionVi": "Câu hỏi → Câu trả lời"
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "name": "筆者の思考",
+      "units": [
+        {
+          "id": "L4.01",
+          "name": "一般的な理解",
+          "definitionVi": "Hiểu thường"
+        },
+        {
+          "id": "L4.02",
+          "name": "新しい見方",
+          "definitionVi": "Hiểu mới"
+        },
+        {
+          "id": "L4.03",
+          "name": "概念の再定義",
+          "definitionVi": "Định nghĩa lại khái niệm"
+        },
+        {
+          "id": "L4.04",
+          "name": "常識への疑問",
+          "definitionVi": "Chất vấn quan niệm thông thường"
+        },
+        {
+          "id": "L4.05",
+          "name": "視点の転換",
+          "definitionVi": "Thay đổi góc nhìn"
+        },
+        {
+          "id": "L4.06",
+          "name": "意見の帰属",
+          "definitionVi": "Phân biệt ý tác giả và ý người khác"
+        },
+        {
+          "id": "L4.07",
+          "name": "表面と本質",
+          "definitionVi": "Phân biệt biểu hiện và bản chất"
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "name": "主張・結論",
+      "units": [
+        {
+          "id": "L5.01",
+          "name": "テーマ",
+          "definitionVi": "Chủ đề"
+        },
+        {
+          "id": "L5.02",
+          "name": "問題提起",
+          "definitionVi": "Vấn đề tác giả đặt ra"
+        },
+        {
+          "id": "L5.03",
+          "name": "キーワード",
+          "definitionVi": "Từ khóa xuyên suốt"
+        },
+        {
+          "id": "L5.04",
+          "name": "段落の役割",
+          "definitionVi": "Vai trò từng đoạn"
+        },
+        {
+          "id": "L5.05",
+          "name": "論拠",
+          "definitionVi": "Căn cứ lập luận"
+        },
+        {
+          "id": "L5.06",
+          "name": "筆者の主張",
+          "definitionVi": "Quan điểm chính"
+        },
+        {
+          "id": "L5.07",
+          "name": "含意",
+          "definitionVi": "Hàm ý"
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "name": "設問・根拠",
+      "units": [
+        {
+          "id": "L6.01",
+          "name": "指示語問題",
+          "definitionVi": "Câu hỏi từ chỉ định"
+        },
+        {
+          "id": "L6.02",
+          "name": "意味・定義問題",
+          "definitionVi": "Câu hỏi ý nghĩa, định nghĩa"
+        },
+        {
+          "id": "L6.03",
+          "name": "理由問題",
+          "definitionVi": "Câu hỏi lý do"
+        },
+        {
+          "id": "L6.04",
+          "name": "具体例問題",
+          "definitionVi": "Câu hỏi ví dụ"
+        },
+        {
+          "id": "L6.05",
+          "name": "内容理解",
+          "definitionVi": "Hiểu nội dung"
+        },
+        {
+          "id": "L6.06",
+          "name": "主張理解",
+          "definitionVi": "Hiểu chủ trương"
+        },
+        {
+          "id": "L6.07",
+          "name": "統合理解",
+          "definitionVi": "Đối chiếu nhiều văn bản"
+        },
+        {
+          "id": "L6.08",
+          "name": "情報検索",
+          "definitionVi": "Tìm kiếm thông tin"
+        },
+        {
+          "id": "L6.09",
+          "name": "根拠特定",
+          "definitionVi": "Xác định căn cứ"
+        },
+        {
+          "id": "L6.10",
+          "name": "選択肢比較",
+          "definitionVi": "So sánh đáp án"
+        }
+      ]
+    }
+  ],
+  "nagarePatterns": [
+    "L3.01",
+    "L3.02",
+    "L3.03",
+    "L3.04",
+    "L3.05"
+  ],
+  "logicalOperators": [
+    "添加",
+    "対比",
+    "逆接",
+    "修正",
+    "換言",
+    "具体化",
+    "抽象化",
+    "理由",
+    "結果",
+    "譲歩",
+    "条件",
+    "定義"
+  ],
+  "answerTraps": [
+    {
+      "id": "T01",
+      "name": "主体のすり替え"
+    },
+    {
+      "id": "T02",
+      "name": "因果の逆転"
+    },
+    {
+      "id": "T03",
+      "name": "過度な一般化"
+    },
+    {
+      "id": "T04",
+      "name": "極端な表現"
+    },
+    {
+      "id": "T05",
+      "name": "本文にない情報"
+    },
+    {
+      "id": "T06",
+      "name": "部分と全体の混同"
+    },
+    {
+      "id": "T07",
+      "name": "具体例と主張の混同"
+    },
+    {
+      "id": "T08",
+      "name": "一般論と筆者の混同"
+    },
+    {
+      "id": "T09",
+      "name": "条件の欠落"
+    },
+    {
+      "id": "T10",
+      "name": "否定・肯定の逆転"
+    },
+    {
+      "id": "T11",
+      "name": "不完全な言い換え"
+    },
+    {
+      "id": "T12",
+      "name": "問いとの不一致"
+    }
+  ],
+  "readingProtocol": [
+    "設問確認",
+    "主題把握",
+    "根拠範囲",
+    "論理確認",
+    "流れ把握",
+    "意味統合",
+    "選択肢比較",
+    "正解確認"
+  ]
+}

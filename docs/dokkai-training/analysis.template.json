@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "sentences": [
+    {
+      "text": "",
+      "chunks": [
+        {
+          "text": "",
+          "meaning": "",
+          "grammarSignals": [],
+          "dependencies": [],
+          "prediction": [],
+          "updates": [],
+          "logicModality": [],
+          "cumulativeMeaning": "",
+          "reanalysis": []
+        }
+      ]
+    }
+  ],
+  "syntax": [
+    {
+      "sentence": 1,
+      "structure": "",
+      "modifiers": [],
+      "dependencies": [],
+      "negationScope": [],
+      "conditions": [],
+      "contrast": [],
+      "logic": [],
+      "modality": []
+    }
+  ],
+  "discourse": {
+    "roles": [
+      ""
+    ],
+    "relationships": [],
+    "argument": [
+      ""
+    ],
+    "authorView": "",
+    "implications": [],
+    "map": [
+      {
+        "from": "",
+        "to": "",
+        "relation": ""
+      }
+    ]
+  },
+  "questionAnalysis": {
+    "type": "",
+    "evidence": [
+      {
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "options": [
+      {
+        "id": "1",
+        "explanation": "",
+        "errorCodes": []
+      },
+      {
+        "id": "2",
+        "explanation": "",
+        "errorCodes": []
+      },
+      {
+        "id": "3",
+        "explanation": "",
+        "errorCodes": []
+      },
+      {
+        "id": "4",
+        "explanation": "",
+        "errorCodes": []
+      }
+    ],
+    "errorCodes": []
+  },
+  "review": {
+    "vocabulary": [],
+    "grammar": [],
+    "summary": "",
+    "checklist": [
+      {
+        "text": "",
+        "errorCodes": []
+      }
+    ]
+  }
+}
