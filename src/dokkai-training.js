@@ -1,7 +1,8 @@
 import evidence from '../data/dokkai-training/evidence/2026-07.json' with { type: 'json' }
 import { framework } from './dokkai-framework.js'
 import { escape } from './markup.js'
-import { answerResult, createReviewReadingLookup, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
+import { answerResult, createReviewReadingLookup, errorLabels, moveReading, validateExam, visibleChunks } from './dokkai-training-data.js'
+import { renderStructureMap } from './dokkai-structure-map.js'
 import './dokkai-training.css'
 
 const exams = import.meta.glob('../data/dokkai-training/v1/exams/*.json', { import: 'default' })
@@ -58,10 +59,11 @@ function sequential(analysis, state) {
   const sentence = analysis.sentences[state.sentence]
   const current = sentence.chunks[state.chunks - 1]
   const atEnd = state.chunks === sentence.chunks.length
+  const hasPresentation = analysis.syntax.some(entry => entry.sentence === state.sentence + 1 && entry.presentation)
   return `<div class="dt-sequence-header">
     <label><span class="dt-sr">文</span><select data-dt="sentence">${analysis.sentences.map((_, i) =>
       option(String(i), `第${i+1}文`, i===state.sentence)).join('')}</select></label>
-    <span role="status" aria-label="まとまりの進み具合">${state.chunks}/${sentence.chunks.length}</span></div>
+    <span role="status" aria-label="まとまりの進み具合">${state.chunks}/${sentence.chunks.length}${atEnd && hasPresentation ? ' <strong class="dt-completed">読了</strong>' : ''}</span></div>
     <p class="dt-sequence-text" lang="ja">${visibleChunks(sentence,state.chunks).map((chunk, i) =>
       `<span class="dt-chunk"${i === state.chunks - 1 ? ' aria-current="step"' : ''}>${escape(chunk.text)}</span>`).join('')}</p>
     ${fields([['意味のまとまり',current.meaning],['統語・係り受け',[...current.grammarSignals,...current.dependencies]],
@@ -69,7 +71,27 @@ function sequential(analysis, state) {
       ['意味統合',current.cumulativeMeaning],['再分析',current.reanalysis]])}
     <div class="actions dt-sequence-actions">
       ${button('previous','前へ',state.chunks === 1)} ${button('next','次のまとまり',atEnd)}
-      ${button('restart','最初から',state.chunks === 1)}</div>`
+      ${button('restart','最初から',state.chunks === 1)}
+      ${atEnd && hasPresentation && state.sentence + 1 < analysis.sentences.length ? button('next-sentence','次の文') : ''}</div>`
+}
+
+function structuredSyntaxView(analysis, state) {
+  const sentence = analysis.sentences[state.sentence]
+  const { presentation } = analysis.syntax.find(entry => entry.sentence === state.sentence + 1)
+  const { skeleton, structureMap, components, scope } = presentation
+  return `<section class="dt-structured-syntax"><h3>第${state.sentence+1}文・原文</h3>
+    ${paragraph(sentence.text,'ja')}
+    <h3>文の骨格</h3><p class="dt-skeleton" lang="ja">${escape(skeleton)}</p>
+    <h3>係り受け・構造マップ</h3>${renderStructureMap(structureMap)}
+    <h3>構成要素・役割</h3>
+    <table class="dt-table"><thead><tr><th scope="col">構成要素</th><th scope="col">役割</th></tr></thead>
+      <tbody>${components.map(part => `<tr><th scope="row" lang="ja">${escape(part.text)}</th>
+        <td lang="vi">${escape(part.role)}</td></tr>`).join('')}</tbody></table>
+    <h3>${escape(scope.label)}</h3>${paragraph(scope.explanation)}
+    <h3>文全体の意味</h3>${paragraph(sentence.chunks.at(-1).cumulativeMeaning)}
+    <div class="actions">${button('previous-sentence','前の文',state.sentence===0)}
+      ${button('next-sentence','次の文',state.sentence===analysis.sentences.length-1)}</div>
+    </section>`
 }
 
 function syntaxView(analysis) {
@@ -170,7 +192,8 @@ function panel(item, state) {
   if (a.status !== 'complete') return `${missing}${state.tab === 5 ? original(item) : ''}`
   switch (state.tab) {
     case 1: return sequential(a,state)
-    case 2: return syntaxView(a)
+    case 2: return a.syntax.find(entry => entry.sentence === state.sentence+1)?.presentation
+      ? structuredSyntaxView(a,state) : syntaxView(a)
     case 3: return discourseView(a)
     case 4: return state.checked ? answerView(item) : '<p>初見で答えを確認してください。</p>'
     case 5: return reviewView(item,state)
@@ -234,11 +257,14 @@ export function mountDokkaiTraining(host, lookupDictionary) {
     else if (exam && action === 'tab') {
       state.tab = Number(control.dataset.index)
       paint(`#dt-tab-${state.tab}`)
-    } else if (exam && ['next', 'previous', 'restart'].includes(action)) {
-      const total = current().analysis.sentences[state.sentence].chunks.length
-      state.chunks = action === 'restart' ? 1 : Math.max(1, Math.min(total, state.chunks + (action === 'next' ? 1 : -1)))
-      const disabled = action === 'next' ? state.chunks === total : state.chunks === 1
-      paint(disabled ? '#dt-panel' : `[data-dt="${action}"]`)
+    } else if (exam && ['next', 'previous', 'restart', 'previous-sentence', 'next-sentence'].includes(action)) {
+      Object.assign(state, moveReading(current().analysis.sentences, state, action))
+      const selector = `[data-dt="${action}"]`
+      paint()
+      const replacement = body.querySelector(selector)
+      const fallback = state.tab === 1 ? '[data-dt="sentence"]' : '#dt-panel'
+      if (replacement && !replacement.disabled) replacement.focus()
+      else body.querySelector(fallback)?.focus()
     } else if (exam && action === 'check' && state.selection) {
       state.checked = true
       const result = answerResult(current(),state.selection,true)
@@ -249,7 +275,10 @@ export function mountDokkaiTraining(host, lookupDictionary) {
     const { dataset, value } = event.target
     if (dataset.dt === 'exam') void load()
     else if (exam && dataset.dt === 'question') { state = fresh(); paint() }
-    else if (exam && dataset.dt === 'sentence') { state.sentence = Number(value); state.chunks = 1; paint('[data-dt="sentence"]') }
+    else if (exam && dataset.dt === 'sentence') {
+      Object.assign(state, moveReading(current().analysis.sentences, state, 'sentence', Number(value)))
+      paint('[data-dt="sentence"]')
+    }
     else if (exam && dataset.dt === 'review') {
       if (event.target.checked) state.reviewed.add(Number(value))
       else state.reviewed.delete(Number(value))

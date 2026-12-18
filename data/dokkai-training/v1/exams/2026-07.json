@@ -52,18 +52,78 @@
             "text": "我々はビジネスの中に主観や直観（注）を持ち込むことを良しとしません。",
             "chunks": [
               {
-                "text": "我々はビジネスの中に主観や直観（注）を持ち込むことを良しとしません。",
-                "meaning": "Tác giả bày tỏ sự dè dặt với việc đưa chủ quan và trực giác vào kinh doanh.",
-                "cumulativeMeaning": "Lập trường mở đầu là không tán thành việc đưa hai yếu tố ấy vào kinh doanh.",
+                "text": "我々は",
+                "meaning": "Chúng ta.",
                 "grammarSignals": [
-                  "～ことを良しとしません: không xem việc ấy là điều nên làm."
+                  "は đánh dấu chủ đề."
                 ],
-                "dependencies": [
-                  "持ち込むこと là đối tượng của 良しとしません."
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nhận định về chủ đề này."
                 ],
-                "prediction": [],
                 "updates": [],
                 "logicModality": [],
+                "cumulativeMeaning": "Chúng ta…",
+                "reanalysis": []
+              },
+              {
+                "text": "ビジネスの中に",
+                "meaning": "Vào hoạt động kinh doanh.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "に chỉ đích hướng tới."
+                ],
+                "prediction": [
+                  "Chờ hành động liên quan đến môi trường kinh doanh."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Chúng ta, trong mối liên hệ với hoạt động kinh doanh…",
+                "reanalysis": []
+              },
+              {
+                "text": "主観や直観（注）を",
+                "meaning": "Chủ quan và trực giác.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "や liệt kê không giới hạn; を đánh dấu đối tượng."
+                ],
+                "prediction": [
+                  "Chờ động từ tác động lên hai yếu tố này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Chủ quan và trực giác là đối tượng của hành động sắp xuất hiện.",
+                "reanalysis": []
+              },
+              {
+                "text": "持ち込むことを",
+                "meaning": "Việc đưa vào.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "持ち込む kết nối với に và を phía trước; こと danh từ hóa; を đánh dấu đối tượng của vị ngữ chính."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Đã xác định hành động được đề cập, nhưng chưa biết tác giả đánh giá thế nào."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Việc chúng ta đưa chủ quan và trực giác vào kinh doanh…",
+                "reanalysis": []
+              },
+              {
+                "text": "良しとしません。",
+                "meaning": "Không tán thành.",
+                "grammarSignals": [
+                  "～を良しとする: xem điều gì là tốt, chấp nhận điều gì. ません phủ định."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác định được lập trường mở đầu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Chúng ta không tán thành việc đưa chủ quan và trực giác vào kinh doanh.",
                 "reanalysis": []
               }
             ]
@@ -72,33 +132,78 @@
             "text": "ただ、全く状況が分からない中で延々と情報収集をしていては今のビジネスのスピードに対応できません。",
             "chunks": [
               {
-                "text": "ただ、全く状況が分からない中で延々と情報収集をしていては",
-                "meaning": "Tuy vậy, nếu cứ thu thập thông tin mãi khi chưa nắm tình hình…",
-                "cumulativeMeaning": "Sau lập trường dè dặt, tác giả đưa ra trường hợp việc tìm hiểu cứ kéo dài trong lúc chưa rõ tình hình.",
+                "text": "ただ、",
+                "meaning": "Tuy nhiên.",
                 "grammarSignals": [
-                  "～していては: nếu cứ tiếp tục như vậy."
+                  "Liên từ chuyển hướng lập luận."
                 ],
                 "dependencies": [],
                 "prediction": [
-                  "ただ báo điều chỉnh. ～していては gợi hệ quả bất lợi, chưa biết bất lợi cụ thể là gì."
+                  "Có thể xuất hiện ngoại lệ hoặc giới hạn đối với lập trường câu 1."
                 ],
                 "updates": [],
                 "logicModality": [],
+                "cumulativeMeaning": "Tác giả bắt đầu điều chỉnh nhận định mở đầu.",
                 "reanalysis": []
               },
               {
-                "text": "今のビジネスのスピードに対応できません。",
-                "meaning": "… thì không theo kịp tốc độ kinh doanh hiện nay.",
-                "cumulativeMeaning": "Sự dè dặt ở câu đầu gặp một ràng buộc thực tế: không thể thu thập thông tin vô hạn mà vẫn theo kịp tốc độ.",
+                "text": "全く状況が分からない中で",
+                "meaning": "Trong tình trạng hoàn toàn không nắm được tình hình.",
                 "grammarSignals": [
-                  "ただ báo chuyển hướng. ～していては nêu điều kiện kéo dài có hệ quả bất lợi."
+                  "全く～ない phủ định hoàn toàn; ～中で đặt bối cảnh."
                 ],
-                "dependencies": [
-                  "全く bổ nghĩa cho 分からない, còn 延々と bổ nghĩa cho 情報収集をしていて."
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động diễn ra trong tình trạng thiếu thông tin."
                 ],
-                "prediction": [],
                 "updates": [],
                 "logicModality": [],
+                "cumulativeMeaning": "Xét trường hợp chúng ta chưa nắm được tình hình.",
+                "reanalysis": []
+              },
+              {
+                "text": "延々と情報収集をしていては",
+                "meaning": "Nếu cứ thu thập thông tin mãi.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "延々と bổ nghĩa cho 情報収集をする; ～ていては đặt điều kiện thường dẫn đến hệ quả bất lợi."
+                ],
+                "prediction": [
+                  "Dự đoán một hậu quả tiêu cực, chưa biết cụ thể là gì."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu trong tình trạng thiếu thông tin mà cứ tiếp tục thu thập thông tin mãi…",
+                "reanalysis": []
+              },
+              {
+                "text": "今のビジネスのスピードに",
+                "meaning": "Với tốc độ kinh doanh hiện nay.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "今のビジネスの bổ nghĩa cho スピード; に đánh dấu đối tượng hướng tới của vị ngữ."
+                ],
+                "prediction": [
+                  "Hệ quả có liên quan đến khả năng theo kịp tốc độ kinh doanh."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Việc thu thập thông tin kéo dài được đặt trong tương quan với tốc độ kinh doanh.",
+                "reanalysis": []
+              },
+              {
+                "text": "対応できません。",
+                "meaning": "Không thể đáp ứng.",
+                "grammarSignals": [
+                  "対応する → 対応できる → 対応できません: phủ định khả năng."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận hậu quả bất lợi đã dự đoán."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, nếu cứ thu thập thông tin mãi trong tình trạng hoàn toàn không nắm được tình hình, chúng ta không thể đáp ứng tốc độ kinh doanh hiện nay.",
                 "reanalysis": []
               }
             ]
@@ -107,20 +212,63 @@
             "text": "そこで頼りになるのが、直観であり、主観です。",
             "chunks": [
               {
-                "text": "そこで頼りになるのが、直観であり、主観です。",
-                "meaning": "Trước trở ngại đó, trực giác và chủ quan là hai thứ có thể dựa vào.",
-                "cumulativeMeaning": "Tác giả thừa nhận vai trò của trực giác và chủ quan khi nhịp kinh doanh không cho phép tìm hiểu mãi.",
+                "text": "そこで",
+                "meaning": "Vì vậy, trong tình huống đó.",
                 "grammarSignals": [
-                  "そこで: từ vấn đề vừa nêu chuyển sang cách ứng phó."
+                  "Liên từ nối vấn đề với biện pháp hoặc phản ứng."
                 ],
-                "dependencies": [
-                  "直観 và 主観 cùng định danh cho 頼りになるの."
+                "dependencies": [],
+                "prediction": [
+                  "Chờ giải pháp cho hạn chế vừa nêu."
                 ],
-                "prediction": [],
                 "updates": [],
-                "logicModality": [
-                  "Nêu giải pháp cho trở ngại ở câu trước."
+                "logicModality": [],
+                "cumulativeMeaning": "Tác giả chuyển từ vấn đề tốc độ sang cách xử lý.",
+                "reanalysis": []
+              },
+              {
+                "text": "頼りになるのが、",
+                "meaning": "Điều có thể trông cậy vào là…",
+                "grammarSignals": [
+                  "頼りになる chỉ sự đáng tin cậy; の danh từ hóa; が đánh dấu chủ ngữ."
                 ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xác định điều có thể trông cậy vào."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Có một yếu tố giúp xử lý vấn đề vừa nêu.",
+                "reanalysis": []
+              },
+              {
+                "text": "直観であり、",
+                "meaning": "Trực giác, và…",
+                "grammarSignals": [
+                  "であり là dạng nối của である."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Có khả năng xuất hiện thêm một yếu tố song song."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trực giác là một yếu tố có thể trông cậy vào.",
+                "reanalysis": []
+              },
+              {
+                "text": "主観です。",
+                "meaning": "Chủ quan.",
+                "grammarSignals": [
+                  "です hoàn tất vị ngữ danh từ."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận hai yếu tố song song."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì vậy, điều có thể trông cậy vào là trực giác và chủ quan.",
                 "reanalysis": []
               }
             ]
@@ -129,23 +277,49 @@
             "text": "ただし、これだけではダメです。",
             "chunks": [
               {
-                "text": "ただし、これだけではダメです。",
-                "meaning": "Tuy nhiên, chỉ có hai yếu tố đó thì chưa đủ.",
-                "cumulativeMeaning": "Có thể dùng trực giác và chủ quan cho bài toán tốc độ, nhưng không thể chỉ dựa vào chúng.",
+                "text": "ただし、",
+                "meaning": "Tuy nhiên, với điều kiện là…",
                 "grammarSignals": [
-                  "～だけでは: giới hạn vào trường hợp chỉ dùng yếu tố đó."
+                  "Liên từ bổ sung giới hạn hoặc điều kiện."
                 ],
-                "dependencies": [
-                  "これ chỉ trực giác và chủ quan ở câu trước."
-                ],
+                "dependencies": [],
                 "prediction": [
-                  "ただし và だけでは báo giới hạn. Có thể câu sau sẽ bổ sung điều còn thiếu."
+                  "Chờ điều kiện hạn chế nhận định ở câu 3."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "reanalysis": [
-                  "これ hồi chỉ trực giác và chủ quan. ダメ áp vào việc chỉ dựa vào chúng."
-                ]
+                "cumulativeMeaning": "Tác giả không chấp nhận vô điều kiện giải pháp vừa nêu.",
+                "reanalysis": []
+              },
+              {
+                "text": "これだけでは",
+                "meaning": "Nếu chỉ có những điều này.",
+                "grammarSignals": [
+                  "これ quy chiếu về 直観 và 主観; だけ giới hạn; では đặt điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Dự đoán đánh giá rằng hai yếu tố này chưa đủ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu chỉ dựa vào trực giác và chủ quan…",
+                "reanalysis": []
+              },
+              {
+                "text": "ダメです。",
+                "meaning": "Thì không được.",
+                "grammarSignals": [
+                  "ダメです biểu thị đánh giá không chấp nhận được."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận tính không đầy đủ của hai yếu tố; chưa biết cần bổ sung điều gì."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, chỉ có trực giác và chủ quan thôi thì không được.",
+                "reanalysis": []
               }
             ]
           },
@@ -154,34 +328,77 @@
             "chunks": [
               {
                 "text": "直観的に判断したら、",
-                "meaning": "Xét trường hợp đã phán đoán theo trực giác.",
-                "cumulativeMeaning": "Trong hai yếu tố có ích nhưng chưa đủ, tác giả bắt đầu với trường hợp dùng trực giác.",
-                "grammarSignals": [
-                  "～たら: khi đã thực hiện phán đoán."
+                "meaning": "Nếu đã phán đoán bằng trực giác.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "直観的に bổ nghĩa cho 判断する; ～たら đặt điều kiện."
                 ],
-                "dependencies": [],
                 "prediction": [
-                  "～たら mở điều kiện. Phần sau sẽ cho biết cần làm gì trong trường hợp này."
+                  "Chờ hành động cần thực hiện sau phán đoán trực giác."
                 ],
                 "updates": [],
                 "logicModality": [],
+                "cumulativeMeaning": "Tác giả xét trường hợp thứ nhất: phán đoán bằng trực giác.",
                 "reanalysis": []
               },
               {
-                "text": "必ず論理的な検証をして妥当性を確認してみる必要があります。",
-                "meaning": "Phải kiểm chứng bằng logic để xác nhận tính xác đáng.",
-                "cumulativeMeaning": "Trực giác giúp đưa ra phán đoán kịp thời. Kiểm chứng logic sau đó giúp bảo đảm phán đoán xác đáng.",
+                "text": "必ず",
+                "meaning": "Nhất định.",
                 "grammarSignals": [
-                  "必ず và 必要があります đặt yêu cầu bắt buộc."
+                  "Phó từ nhấn mạnh tính bắt buộc của hành động tiếp theo."
                 ],
-                "dependencies": [
-                  "妥当性 là đối tượng của 確認, 論理的な bổ nghĩa cho 検証."
+                "dependencies": [],
+                "prediction": [
+                  "Dự đoán một yêu cầu không thể bỏ qua."
                 ],
-                "prediction": [],
                 "updates": [],
-                "logicModality": [
-                  "必ず và 必要 nhấn mạnh tính bắt buộc."
+                "logicModality": [],
+                "cumulativeMeaning": "Sau phán đoán trực giác, có việc nhất định phải thực hiện.",
+                "reanalysis": []
+              },
+              {
+                "text": "論理的な検証をして",
+                "meaning": "Thực hiện kiểm chứng bằng logic.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "論理的な bổ nghĩa cho 検証; ～て nối hành động với phần sau."
                 ],
+                "prediction": [
+                  "Đã biết cần kiểm chứng; chờ mục đích hoặc bước tiếp theo."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Phán đoán trực giác phải được tiếp nối bằng kiểm chứng logic.",
+                "reanalysis": []
+              },
+              {
+                "text": "妥当性を確認してみる",
+                "meaning": "Thử xác nhận tính hợp lý.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "妥当性を là đối tượng của 確認する; ～てみる chỉ việc thử thực hiện."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ cuối xác định mức độ cần thiết của hành động."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Kiểm chứng logic nhằm kiểm tra tính hợp lý của phán đoán.",
+                "reanalysis": []
+              },
+              {
+                "text": "必要があります。",
+                "meaning": "Là điều cần thiết.",
+                "grammarSignals": [
+                  "V辞書形＋必要がある biểu thị sự cần thiết."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận đây là yêu cầu, không phải gợi ý tùy ý."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu phán đoán bằng trực giác, nhất định cần kiểm chứng bằng logic và thử xác nhận tính hợp lý của phán đoán đó.",
                 "reanalysis": []
               }
             ]
@@ -190,35 +407,93 @@
             "text": "あるいは主観的に判断したら、必ず、さまざまな人の意見を聞いて、客観性を持たせる必要があります。",
             "chunks": [
               {
-                "text": "あるいは主観的に判断したら、",
-                "meaning": "Hoặc nếu phán đoán theo chủ quan…",
-                "cumulativeMeaning": "Sau nhánh kiểm chứng trực giác, tác giả chuyển sang trường hợp phán đoán chủ quan.",
+                "text": "あるいは",
+                "meaning": "Hoặc, trong trường hợp khác.",
                 "grammarSignals": [
-                  "あるいは: chuyển sang một trường hợp khác."
+                  "Liên từ chuyển sang nhánh song song."
                 ],
                 "dependencies": [],
                 "prediction": [
-                  "あるいは và ～たら báo một nhánh song song. Chưa biết cần bổ sung bằng cách nào."
+                  "Dự đoán một trường hợp khác tương ứng với nhánh trước."
                 ],
                 "updates": [],
                 "logicModality": [],
+                "cumulativeMeaning": "Sau nhánh trực giác, tác giả chuyển sang trường hợp khác.",
                 "reanalysis": []
               },
               {
-                "text": "必ず、さまざまな人の意見を聞いて、客観性を持たせる必要があります。",
-                "meaning": "Phải nghe ý kiến nhiều người để bổ sung tính khách quan.",
-                "cumulativeMeaning": "Vai trò của cả hai yếu tố là đáp ứng tốc độ. Trực giác cần được kiểm chứng logic, còn phán đoán chủ quan cần thêm góc nhìn từ người khác.",
-                "grammarSignals": [
-                  "あるいは đưa ra nhánh song song. ～を持たせる là làm cho có đặc tính đó."
-                ],
+                "text": "主観的に判断したら、",
+                "meaning": "Nếu đã phán đoán theo chủ quan.",
+                "grammarSignals": [],
                 "dependencies": [
-                  "意見を聞いて nối cách thực hiện với 客観性を持たせる."
+                  "主観的に bổ nghĩa cho 判断する; ～たら đặt điều kiện."
                 ],
-                "prediction": [],
+                "prediction": [
+                  "Chờ biện pháp cần thực hiện sau phán đoán chủ quan."
+                ],
                 "updates": [],
-                "logicModality": [
-                  "Đây cũng là yêu cầu, không phải lời khuyên tùy chọn."
+                "logicModality": [],
+                "cumulativeMeaning": "Trường hợp thứ hai là phán đoán theo chủ quan.",
+                "reanalysis": []
+              },
+              {
+                "text": "必ず、",
+                "meaning": "Nhất định.",
+                "grammarSignals": [
+                  "Phó từ nhấn mạnh yêu cầu bắt buộc."
                 ],
+                "dependencies": [],
+                "prediction": [
+                  "Dự đoán một yêu cầu tương tự về mức độ cần thiết, nhưng chưa biết biện pháp."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Phán đoán chủ quan cũng cần được bổ sung bằng một hành động bắt buộc.",
+                "reanalysis": []
+              },
+              {
+                "text": "さまざまな人の意見を聞いて、",
+                "meaning": "Lắng nghe ý kiến của nhiều người khác nhau.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "さまざまな人の bổ nghĩa cho 意見; 意見を là đối tượng của 聞く; ～て nối hành động."
+                ],
+                "prediction": [
+                  "Chờ kết quả hoặc mục đích của việc lắng nghe."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Sau phán đoán chủ quan, cần tham khảo ý kiến đa dạng.",
+                "reanalysis": []
+              },
+              {
+                "text": "客観性を持たせる",
+                "meaning": "Làm cho phán đoán có tính khách quan.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "客観性を là đối tượng của 持たせる, dạng sai khiến của 持つ."
+                ],
+                "prediction": [
+                  "Chờ xác định mức độ cần thiết của hành động này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tham khảo ý kiến nhằm bổ sung tính khách quan cho phán đoán.",
+                "reanalysis": []
+              },
+              {
+                "text": "必要があります。",
+                "meaning": "Là điều cần thiết.",
+                "grammarSignals": [
+                  "V辞書形＋必要がある biểu thị sự cần thiết."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận yêu cầu bắt buộc, song song với câu 5."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Hoặc nếu phán đoán theo chủ quan, nhất định cần lắng nghe ý kiến của nhiều người khác nhau để làm cho phán đoán có tính khách quan.",
                 "reanalysis": []
               }
             ]
@@ -238,7 +513,130 @@
             "conditions": [],
             "contrast": [],
             "logic": [],
-            "modality": []
+            "modality": [],
+            "presentation": {
+              "skeleton": "我々は ～ことを 良しとしません。",
+              "components": [
+                {
+                  "id": "topic",
+                  "text": "我々は",
+                  "role": "Chủ đề của nhận định"
+                },
+                {
+                  "id": "destination",
+                  "text": "ビジネスの中に",
+                  "role": "Đích của 持ち込む"
+                },
+                {
+                  "id": "object",
+                  "text": "主観や直観（注）を",
+                  "role": "Đối tượng của 持ち込む"
+                },
+                {
+                  "id": "nominal",
+                  "text": "持ち込むことを",
+                  "role": "Danh từ hóa hành động; đối tượng của 良しとする"
+                },
+                {
+                  "id": "predicate",
+                  "text": "良しとしません。",
+                  "role": "Vị ngữ chính, phủ định"
+                }
+              ],
+              "scope": {
+                "label": "否定の範囲",
+                "explanation": "Phủ định sự tán thành đối với hành động đưa hai yếu tố vào kinh doanh, không trực tiếp phủ định sự tồn tại hay giá trị của chúng."
+              },
+              "structureMap": {
+                "height": 234,
+                "nodes": [
+                  {
+                    "id": "topic",
+                    "text": "我々は",
+                    "x": 10,
+                    "y": 12,
+                    "width": 72,
+                    "height": 44
+                  },
+                  {
+                    "id": "destination",
+                    "text": "ビジネスの中に",
+                    "x": 93,
+                    "y": 12,
+                    "width": 117,
+                    "height": 44
+                  },
+                  {
+                    "id": "object",
+                    "text": "主観や直観を",
+                    "x": 222,
+                    "y": 12,
+                    "width": 128,
+                    "height": 44
+                  },
+                  {
+                    "id": "nominal",
+                    "text": "持ち込むことを",
+                    "x": 110,
+                    "y": 93,
+                    "width": 140,
+                    "height": 44
+                  },
+                  {
+                    "id": "predicate",
+                    "text": "良しとしません",
+                    "x": 97,
+                    "y": 178,
+                    "width": 166,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "topic",
+                    "to": "predicate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 46,
+                        "y": 200
+                      }
+                    ]
+                  },
+                  {
+                    "from": "destination",
+                    "to": "nominal",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "object",
+                    "to": "nominal",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 286,
+                        "y": 115
+                      }
+                    ]
+                  },
+                  {
+                    "from": "nominal",
+                    "to": "predicate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ]
+              }
+            }
           },
           {
             "sentence": 2,
@@ -255,7 +653,125 @@
             ],
             "contrast": [],
             "logic": [],
-            "modality": []
+            "modality": [],
+            "presentation": {
+              "skeleton": "～していては、～に対応できません。",
+              "components": [
+                {
+                  "id": "turn",
+                  "text": "ただ",
+                  "role": "Chuyển hướng so với câu 1"
+                },
+                {
+                  "id": "context",
+                  "text": "全く状況が分からない中で",
+                  "role": "Bối cảnh của hành động"
+                },
+                {
+                  "id": "condition",
+                  "text": "延々と情報収集をしていては",
+                  "role": "Điều kiện bất lợi"
+                },
+                {
+                  "id": "speed",
+                  "text": "今のビジネスのスピードに",
+                  "role": "Đối tượng của 対応する"
+                },
+                {
+                  "id": "result",
+                  "text": "対応できません",
+                  "role": "Vị ngữ chính, phủ định khả năng"
+                }
+              ],
+              "scope": {
+                "label": "条件・否定の範囲",
+                "explanation": "～ていては nêu điều kiện bất lợi. できません phủ định khả năng đáp ứng tốc độ kinh doanh trong điều kiện đó, không phủ định giá trị của việc thu thập thông tin nói chung."
+              },
+              "structureMap": {
+                "height": 274,
+                "nodes": [
+                  {
+                    "id": "situation",
+                    "text": "状況が分からない",
+                    "x": 43,
+                    "y": 10,
+                    "width": 175,
+                    "height": 44
+                  },
+                  {
+                    "id": "context",
+                    "text": "～中で",
+                    "x": 69,
+                    "y": 79,
+                    "width": 123,
+                    "height": 44
+                  },
+                  {
+                    "id": "condition",
+                    "text": "情報収集をしていては",
+                    "x": 38,
+                    "y": 148,
+                    "width": 185,
+                    "height": 44
+                  },
+                  {
+                    "id": "speed",
+                    "text": "スピードに",
+                    "x": 246,
+                    "y": 148,
+                    "width": 106,
+                    "height": 44
+                  },
+                  {
+                    "id": "result",
+                    "text": "対応できません",
+                    "x": 48,
+                    "y": 220,
+                    "width": 165,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "situation",
+                    "to": "context",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "context",
+                    "to": "condition",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "condition",
+                    "to": "result",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "speed",
+                    "to": "result",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 299,
+                        "y": 242
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
           },
           {
             "sentence": 3,
@@ -270,7 +786,99 @@
             "logic": [
               "Nêu giải pháp cho trở ngại ở câu trước."
             ],
-            "modality": []
+            "modality": [],
+            "presentation": {
+              "skeleton": "頼りになるのが、Aであり、Bです。",
+              "components": [
+                {
+                  "id": "response",
+                  "text": "そこで",
+                  "role": "Nối vấn đề với phản ứng"
+                },
+                {
+                  "id": "subject",
+                  "text": "頼りになるのが",
+                  "role": "Chủ ngữ được danh từ hóa"
+                },
+                {
+                  "id": "intuition",
+                  "text": "直観であり",
+                  "role": "Vị ngữ danh từ thứ nhất, dạng nối"
+                },
+                {
+                  "id": "subjectivity",
+                  "text": "主観です",
+                  "role": "Vị ngữ danh từ thứ hai, kết câu"
+                }
+              ],
+              "scope": {
+                "label": "論理関係・並列",
+                "explanation": "そこで nối hạn chế ở câu 2 với phản ứng ở câu 3. 直観 và 主観 được đặt song song, chưa có kết luận rằng chỉ cần hai yếu tố này."
+              },
+              "structureMap": {
+                "height": 200,
+                "nodes": [
+                  {
+                    "id": "rely",
+                    "text": "頼りになる",
+                    "x": 116,
+                    "y": 10,
+                    "width": 128,
+                    "height": 44
+                  },
+                  {
+                    "id": "nominalizer",
+                    "text": "のが",
+                    "x": 134,
+                    "y": 76,
+                    "width": 92,
+                    "height": 44
+                  },
+                  {
+                    "id": "intuition",
+                    "text": "直観であり",
+                    "x": 29,
+                    "y": 145,
+                    "width": 131,
+                    "height": 44
+                  },
+                  {
+                    "id": "subjectivity",
+                    "text": "主観です",
+                    "x": 200,
+                    "y": 145,
+                    "width": 131,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "rely",
+                    "to": "nominalizer",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "nominalizer",
+                    "to": "intuition",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "nominalizer",
+                    "to": "subjectivity",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ]
+              }
+            }
           },
           {
             "sentence": 4,
@@ -285,7 +893,99 @@
             "conditions": [],
             "contrast": [],
             "logic": [],
-            "modality": []
+            "modality": [],
+            "presentation": {
+              "skeleton": "これだけでは ダメです。",
+              "components": [
+                {
+                  "id": "limit",
+                  "text": "ただし",
+                  "role": "Đưa ra giới hạn"
+                },
+                {
+                  "id": "reference",
+                  "text": "これ",
+                  "role": "Quy chiếu về 直観・主観"
+                },
+                {
+                  "id": "restriction",
+                  "text": "だけでは",
+                  "role": "Điều kiện giới hạn"
+                },
+                {
+                  "id": "evaluation",
+                  "text": "ダメです",
+                  "role": "Vị ngữ đánh giá"
+                }
+              ],
+              "scope": {
+                "label": "指示語・限定",
+                "explanation": "Đối tượng bị đánh giá là không đủ chính là việc chỉ dựa vào hai yếu tố này. Không phải tác giả phủ định hoàn toàn trực giác và chủ quan."
+              },
+              "structureMap": {
+                "height": 149,
+                "nodes": [
+                  {
+                    "id": "referent",
+                    "text": "直観・主観",
+                    "x": 53,
+                    "y": 12,
+                    "width": 108,
+                    "height": 44
+                  },
+                  {
+                    "id": "reference",
+                    "text": "これ",
+                    "x": 200,
+                    "y": 12,
+                    "width": 102,
+                    "height": 44
+                  },
+                  {
+                    "id": "restriction",
+                    "text": "だけでは",
+                    "x": 200,
+                    "y": 92,
+                    "width": 102,
+                    "height": 44
+                  },
+                  {
+                    "id": "evaluation",
+                    "text": "ダメです",
+                    "x": 53,
+                    "y": 92,
+                    "width": 108,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "referent",
+                    "to": "reference",
+                    "kind": "reference",
+                    "fromSide": "right",
+                    "toSide": "left",
+                    "via": []
+                  },
+                  {
+                    "from": "reference",
+                    "to": "restriction",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "restriction",
+                    "to": "evaluation",
+                    "kind": "condition",
+                    "fromSide": "left",
+                    "toSide": "right",
+                    "via": []
+                  }
+                ]
+              }
+            }
           },
           {
             "sentence": 5,
@@ -302,7 +1002,136 @@
             "logic": [],
             "modality": [
               "必ず và 必要 nhấn mạnh tính bắt buộc."
-            ]
+            ],
+            "presentation": {
+              "skeleton": "～たら、必ず ～してみる必要があります。",
+              "components": [
+                {
+                  "id": "condition",
+                  "text": "直観的に判断したら",
+                  "role": "Mệnh đề điều kiện"
+                },
+                {
+                  "id": "must",
+                  "text": "必ず",
+                  "role": "Nhấn mạnh yêu cầu bắt buộc"
+                },
+                {
+                  "id": "first",
+                  "text": "論理的な検証をして",
+                  "role": "Hành động kiểm chứng, nối bằng ～て"
+                },
+                {
+                  "id": "second",
+                  "text": "妥当性を確認してみる",
+                  "role": "Hành động xác nhận tính hợp lý"
+                },
+                {
+                  "id": "necessity",
+                  "text": "必要があります",
+                  "role": "Vị ngữ biểu thị sự cần thiết"
+                }
+              ],
+              "scope": {
+                "label": "条件・モダリティ",
+                "explanation": "必ず và 必要がある xác lập yêu cầu bắt buộc đối với chuỗi kiểm chứng và xác nhận sau khi phán đoán bằng trực giác."
+              },
+              "structureMap": {
+                "height": 331,
+                "nodes": [
+                  {
+                    "id": "condition",
+                    "text": "直観的に判断したら",
+                    "x": 31,
+                    "y": 10,
+                    "width": 212,
+                    "height": 44
+                  },
+                  {
+                    "id": "sequence",
+                    "text": "必須の行動",
+                    "x": 61,
+                    "y": 76,
+                    "width": 152,
+                    "height": 44
+                  },
+                  {
+                    "id": "must",
+                    "text": "必ず",
+                    "x": 265,
+                    "y": 76,
+                    "width": 75,
+                    "height": 44
+                  },
+                  {
+                    "id": "first",
+                    "text": "論理的な検証をして",
+                    "x": 27,
+                    "y": 142,
+                    "width": 220,
+                    "height": 44
+                  },
+                  {
+                    "id": "second",
+                    "text": "妥当性を確認してみる",
+                    "x": 27,
+                    "y": 208,
+                    "width": 220,
+                    "height": 44
+                  },
+                  {
+                    "id": "necessity",
+                    "text": "必要があります",
+                    "x": 49,
+                    "y": 274,
+                    "width": 176,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "condition",
+                    "to": "sequence",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "must",
+                    "to": "sequence",
+                    "kind": "modality",
+                    "fromSide": "left",
+                    "toSide": "right",
+                    "via": []
+                  },
+                  {
+                    "from": "sequence",
+                    "to": "first",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "first",
+                    "to": "second",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "second",
+                    "to": "necessity",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ]
+              }
+            }
           },
           {
             "sentence": 6,
@@ -319,7 +1148,141 @@
             "logic": [],
             "modality": [
               "Đây cũng là yêu cầu, không phải lời khuyên tùy chọn."
-            ]
+            ],
+            "presentation": {
+              "skeleton": "～たら、必ず ～を聞いて、～を持たせる必要があります。",
+              "components": [
+                {
+                  "id": "parallel",
+                  "text": "あるいは",
+                  "role": "Nối nhánh song song với câu 5"
+                },
+                {
+                  "id": "condition",
+                  "text": "主観的に判断したら",
+                  "role": "Mệnh đề điều kiện"
+                },
+                {
+                  "id": "must",
+                  "text": "必ず",
+                  "role": "Nhấn mạnh yêu cầu bắt buộc"
+                },
+                {
+                  "id": "first",
+                  "text": "さまざまな人の意見を聞いて",
+                  "role": "Hành động tham khảo ý kiến"
+                },
+                {
+                  "id": "second",
+                  "text": "客観性を持たせる",
+                  "role": "Hành động bổ sung tính khách quan"
+                },
+                {
+                  "id": "necessity",
+                  "text": "必要があります",
+                  "role": "Vị ngữ biểu thị sự cần thiết"
+                }
+              ],
+              "scope": {
+                "label": "並列・条件・モダリティ",
+                "explanation": "あるいは nối hai trường hợp song song. 必ず và 必要がある xác lập yêu cầu bổ sung tính khách quan sau phán đoán chủ quan."
+              },
+              "structureMap": {
+                "height": 331,
+                "nodes": [
+                  {
+                    "id": "condition",
+                    "text": "主観的に判断したら",
+                    "x": 31,
+                    "y": 10,
+                    "width": 212,
+                    "height": 44
+                  },
+                  {
+                    "id": "sequence",
+                    "text": "必須の行動",
+                    "x": 61,
+                    "y": 76,
+                    "width": 152,
+                    "height": 44
+                  },
+                  {
+                    "id": "must",
+                    "text": "必ず",
+                    "x": 265,
+                    "y": 76,
+                    "width": 75,
+                    "height": 44
+                  },
+                  {
+                    "id": "first",
+                    "text": "人の意見を聞いて",
+                    "x": 27,
+                    "y": 142,
+                    "width": 220,
+                    "height": 44
+                  },
+                  {
+                    "id": "second",
+                    "text": "客観性を持たせる",
+                    "x": 27,
+                    "y": 208,
+                    "width": 220,
+                    "height": 44
+                  },
+                  {
+                    "id": "necessity",
+                    "text": "必要があります",
+                    "x": 49,
+                    "y": 274,
+                    "width": 176,
+                    "height": 44
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "condition",
+                    "to": "sequence",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "must",
+                    "to": "sequence",
+                    "kind": "modality",
+                    "fromSide": "left",
+                    "toSide": "right",
+                    "via": []
+                  },
+                  {
+                    "from": "sequence",
+                    "to": "first",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "first",
+                    "to": "second",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "second",
+                    "to": "necessity",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ]
+              }
+            }
           }
         ],
         "discourse": {

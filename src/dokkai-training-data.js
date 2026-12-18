@@ -1,5 +1,6 @@
 import schema from '../data/dokkai-training/v1/schema.json' with { type: 'json' }
 import { dictionaryKey } from './shared-dictionary.js'
+import { structureMapWidth } from './dokkai-structure-map.js'
 
 export const errorLabels = {
   E01: '語彙', E02: '意味のまとまり', E03: '係り受け', E04: '構文', E05: '論理関係',
@@ -21,6 +22,14 @@ function matches(rule, value) {
   return false
 }
 
+function validPresentation({ components, structureMap: { nodes, edges, height } }) {
+  const ids = new Set(nodes.map(node => node.id))
+  return ids.size === nodes.length && new Set(components.map(component => component.id)).size === components.length &&
+    nodes.every(node => node.x + node.width <= structureMapWidth && node.y + node.height <= height) &&
+    edges.every(edge => edge.from !== edge.to && ids.has(edge.from) && ids.has(edge.to) &&
+      edge.via.every(point => point.x <= structureMapWidth && point.y <= height))
+}
+
 export function validateExam(exam, expectedPeriod = exam?.period) {
   if (!matches(schema, exam) || exam.period !== expectedPeriod) throw new Error('Invalid Dokkai exam schema')
   const questionIds = new Set()
@@ -33,7 +42,7 @@ export function validateExam(exam, expectedPeriod = exam?.period) {
     const { sentences, syntax, questionAnalysis } = item.analysis
     if (questionAnalysis.options.map(option => option.id).join('') !== '1234' ||
       questionAnalysis.options.some(option => option.id !== item.correctAnswer && !option.errorCodes.length) ||
-      syntax.some(entry => entry.sentence > sentences.length) ||
+      syntax.some(entry => entry.sentence > sentences.length || (entry.presentation && !validPresentation(entry.presentation))) ||
       questionAnalysis.evidence.some(entry => !item.passage.includes(entry.quote))) {
       throw new Error('Invalid Dokkai analysis references')
     }
@@ -43,6 +52,18 @@ export function validateExam(exam, expectedPeriod = exam?.period) {
 
 export function visibleChunks(sentence, count) {
   return sentence.chunks.slice(0, count)
+}
+
+export function moveReading(sentences, { sentence, chunks }, action, target) {
+  if (action === 'sentence' || action === 'previous-sentence' || action === 'next-sentence') {
+    const next = action === 'sentence' ? target : sentence + (action === 'next-sentence' ? 1 : -1)
+    return Number.isInteger(next) && next >= 0 && next < sentences.length
+      ? { sentence: next, chunks: 1 }
+      : { sentence, chunks }
+  }
+  if (action === 'restart') return { sentence, chunks: 1 }
+  const total = sentences[sentence].chunks.length
+  return { sentence, chunks: Math.max(1, Math.min(total, chunks + (action === 'next' ? 1 : -1))) }
 }
 
 export function answerResult(item, selection, checked) {
