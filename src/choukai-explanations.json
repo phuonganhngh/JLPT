@@ -23591,5 +23591,753 @@
     ],
     "biggestTrap": "Giữ lựa chọn ban đầu của nữ dù đã có chuyển hướng.",
     "transferableRule": "Theo dõi でも và đại từ それ, nối đặc điểm cơ hội hiếm với khóa 3."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 1,
+    "questionId": "n1-2023-12-m01-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m01-q1-booklet.webp",
+      "public/choukai/source/n1-2023-12-m01-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はこの後まず、何をしなければなりませんか。",
+      "vi": "Nam nhân viên phải làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "工場に納品日の変更を依頼する",
+      "vi": "Nhờ nhà máy đổi ngày giao"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "けいやくしょを、かくにんする",
+        "vi": "Kiểm tra hợp đồng",
+        "analysis": "Hạn giao trong hợp đồng đã được hai bên biết."
+      },
+      {
+        "index": 2,
+        "ja": "山下食品に納品に行く",
+        "vi": "Đi giao hàng cho Yamashita",
+        "analysis": "Nhà máy giao trực tiếp, không phải nhân viên."
+      },
+      {
+        "index": 3,
+        "ja": "工場に納品日の変更を依頼する",
+        "vi": "Nhờ nhà máy đổi ngày giao",
+        "analysis": "Đúng: cần xác nhận khả năng giao sớm trước khi nói với khách."
+      },
+      {
+        "index": 4,
+        "ja": "山下商品と打ち合わせをする",
+        "vi": "Trao đổi với Yamashita",
+        "analysis": "Trao đổi sau khi xác nhận lịch giao; chữ 商品 trong đề khác 食品 trong script."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "工場に納期の前倒しを頼んでみて。",
+        "highlight": "前倒し",
+        "vi": "Hãy thử nhờ nhà máy đẩy hạn giao lên sớm.",
+        "analysis": "Chỉ thị trực tiếp."
+      },
+      {
+        "ja": "納品の日程を確認した上で、山下食品さんと話したほうがいいから。",
+        "highlight": "確認した上で",
+        "vi": "Nên trao đổi với Yamashita sau khi xác nhận lịch giao.",
+        "analysis": "Thứ tự bắt buộc."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "判断",
+        "meaning": "Chỉ thị trực tiếp.",
+        "ja": "工場に納期の前倒しを頼んでみて。",
+        "vi": "Hãy thử nhờ nhà máy đẩy hạn giao lên sớm.",
+        "key": true
+      },
+      {
+        "label": "状況",
+        "meaning": "Thứ tự bắt buộc.",
+        "ja": "納品の日程を確認した上で、山下食品さんと話したほうがいいから。",
+        "vi": "Nên trao đổi với Yamashita sau khi xác nhận lịch giao.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "納期",
+        "reading": "のうき",
+        "vi": "Hạn giao hàng"
+      },
+      {
+        "ja": "前倒し",
+        "reading": "まえだおし",
+        "vi": "Đẩy sớm lịch"
+      },
+      {
+        "ja": "手筈",
+        "reading": "てはず",
+        "vi": "Sắp xếp, kế hoạch"
+      },
+      {
+        "ja": "先方",
+        "reading": "せんぽう",
+        "vi": "Phía đối tác"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～た上で",
+        "vi": "Sau khi làm…",
+        "connection": "Vた＋上で",
+        "nuance": "Hoàn thành bước xác nhận rồi mới trao đổi.",
+        "ja": "確認した上で",
+        "translation": "Sau khi xác nhận.",
+        "example": "条件を確認した上で契約する。",
+        "exampleVi": "Ký hợp đồng sau khi xác nhận điều kiện."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "前倒し",
+        "vi": "Hãy thử nhờ nhà máy đẩy hạn giao lên sớm.",
+        "role": "Chỉ thị trực tiếp."
+      },
+      {
+        "ja": "確認した上で",
+        "vi": "Nên trao đổi với Yamashita sau khi xác nhận lịch giao.",
+        "role": "Thứ tự bắt buộc."
+      }
+    ],
+    "biggestTrap": "Nhầm yêu cầu của khách với việc cần làm ngay.",
+    "transferableRule": "Xác định điều kiện tiên quyết trước khi liên hệ khách."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 1,
+    "questionId": "n1-2023-12-m01-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m01-q2-booklet.webp",
+      "public/choukai/source/n1-2023-12-m01-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の職員は来月号の表紙をどのように修正しますか。",
+      "vi": "Nam nhân viên sửa bìa số tháng sau thế nào?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "見出しの表現を変える",
+      "vi": "Đổi cách diễn đạt tiêu đề"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "のせる写真を増やす",
+        "vi": "Tăng số ảnh",
+        "analysis": "Ảnh lớn hiện tại được chấp nhận."
+      },
+      {
+        "index": 2,
+        "ja": "鳥の説明を加える",
+        "vi": "Thêm mô tả chim",
+        "analysis": "Mô tả đưa vào trang chuyên đề, không phải bìa."
+      },
+      {
+        "index": 3,
+        "ja": "見出しの表現を変える",
+        "vi": "Đổi cách diễn đạt tiêu đề",
+        "analysis": "Đúng: đề xuất tiêu đề kêu gọi tìm chim để thu hút chú ý."
+      },
+      {
+        "index": 4,
+        "ja": "目次を入れる",
+        "vi": "Thêm mục lục",
+        "analysis": "Đã có và được khen."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "これも迫力があって悪くないですね。",
+        "highlight": "悪くない",
+        "vi": "Ảnh này cũng ấn tượng, không tệ.",
+        "analysis": "Giữ ảnh."
+      },
+      {
+        "ja": "それは特集ページに入れてください。",
+        "highlight": "特集ページ",
+        "vi": "Hãy đưa phần đó vào trang chuyên đề.",
+        "analysis": "Loại mô tả trên bìa."
+      },
+      {
+        "ja": "「光市の野鳥を探そう」のような表現の方が目を引くんじゃないでしょうか。",
+        "highlight": "目を引く",
+        "vi": "Cách diễn đạt như Hãy tìm chim hoang dã ở thành phố Hikari sẽ thu hút hơn chăng?",
+        "analysis": "Yêu cầu đổi tiêu đề."
+      },
+      {
+        "ja": "これはいいと思いますよ。",
+        "highlight": "いいと思います",
+        "vi": "Tôi thấy cái này tốt.",
+        "analysis": "Chấp nhận mục lục hiện có."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "状況",
+        "meaning": "Giữ ảnh.",
+        "ja": "これも迫力があって悪くないですね。",
+        "vi": "Ảnh này cũng ấn tượng, không tệ.",
+        "key": false
+      },
+      {
+        "label": "状況",
+        "meaning": "Loại mô tả trên bìa.",
+        "ja": "それは特集ページに入れてください。",
+        "vi": "Hãy đưa phần đó vào trang chuyên đề.",
+        "key": false
+      },
+      {
+        "label": "判断",
+        "meaning": "Yêu cầu đổi tiêu đề.",
+        "ja": "「光市の野鳥を探そう」のような表現の方が目を引くんじゃないでしょうか。",
+        "vi": "Cách diễn đạt như Hãy tìm chim hoang dã ở thành phố Hikari sẽ thu hút hơn chăng?",
+        "key": true
+      },
+      {
+        "label": "状況",
+        "meaning": "Chấp nhận mục lục hiện có.",
+        "ja": "これはいいと思いますよ。",
+        "vi": "Tôi thấy cái này tốt.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "広報誌",
+        "reading": "こうほうし",
+        "vi": "Tạp chí thông tin"
+      },
+      {
+        "ja": "表紙",
+        "reading": "ひょうし",
+        "vi": "Bìa"
+      },
+      {
+        "ja": "見出し",
+        "reading": "みだし",
+        "vi": "Tiêu đề"
+      },
+      {
+        "ja": "目を引く",
+        "reading": "めをひく",
+        "vi": "Thu hút ánh nhìn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～んじゃないでしょうか",
+        "vi": "Chẳng phải… sao?",
+        "connection": "Thể thường＋んじゃないでしょうか",
+        "nuance": "Gợi ý chỉnh sửa nhẹ nhàng.",
+        "ja": "目を引くんじゃないでしょうか",
+        "translation": "Có lẽ sẽ thu hút hơn.",
+        "example": "こちらの方が伝わるんじゃないでしょうか。",
+        "exampleVi": "Cách này có lẽ truyền đạt tốt hơn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "悪くない",
+        "vi": "Ảnh này cũng ấn tượng, không tệ.",
+        "role": "Giữ ảnh."
+      },
+      {
+        "ja": "特集ページ",
+        "vi": "Hãy đưa phần đó vào trang chuyên đề.",
+        "role": "Loại mô tả trên bìa."
+      },
+      {
+        "ja": "目を引く",
+        "vi": "Cách diễn đạt như Hãy tìm chim hoang dã ở thành phố Hikari sẽ thu hút hơn chăng?",
+        "role": "Yêu cầu đổi tiêu đề."
+      },
+      {
+        "ja": "いいと思います",
+        "vi": "Tôi thấy cái này tốt.",
+        "role": "Chấp nhận mục lục hiện có."
+      }
+    ],
+    "biggestTrap": "Nhầm thay đổi ở trang chuyên đề với thay đổi bìa.",
+    "transferableRule": "Phân biệt phạm vi câu hỏi và nội dung đã được duyệt."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 1,
+    "questionId": "n1-2023-12-m01-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m01-q3-booklet.webp",
+      "public/choukai/source/n1-2023-12-m01-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はアルバイトの人を探すために何をしますか。",
+      "vi": "Người nữ làm gì để tìm nhân viên bán thời gian?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "大学院のこうはいに連絡を取る",
+      "vi": "Liên hệ hậu bối cao học"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "大学時代の同級生に声をかける",
+        "vi": "Hỏi bạn cùng lớp đại học",
+        "analysis": "Chưa xác nhận chuyên môn phù hợp; nam chuyển sang hỏi hậu bối."
+      },
+      {
+        "index": 2,
+        "ja": "大学院のこうはいに連絡を取る",
+        "vi": "Liên hệ hậu bối cao học",
+        "analysis": "Đúng: nữ biết một người và sẽ hỏi."
+      },
+      {
+        "index": 3,
+        "ja": "大学の学生課に求人を出す",
+        "vi": "Đăng tuyển qua phòng sinh viên",
+        "analysis": "Nam không ưu tiên vì từng mất nhiều công tuyển chọn."
+      },
+      {
+        "index": 4,
+        "ja": "大学の先生に紹介を頼む",
+        "vi": "Nhờ giảng viên giới thiệu",
+        "analysis": "Phương án dự phòng do nam thực hiện nếu hậu bối không nhận."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "専門的な知識がある人がいいんだけど、大学院の後輩で目ぼしい人いないかな？",
+        "highlight": "専門的な知識",
+        "vi": "Muốn người có kiến thức chuyên môn; có hậu bối cao học nào triển vọng không?",
+        "analysis": "Điều kiện tuyển dụng."
+      },
+      {
+        "ja": "ああ、１人いるので聞いてみます。",
+        "highlight": "聞いてみます",
+        "vi": "Có một người, tôi sẽ hỏi thử.",
+        "analysis": "Hành động nữ nhận làm."
+      },
+      {
+        "ja": "知り合いの大学の先生に私が頼んでみるから。",
+        "highlight": "私が",
+        "vi": "Tôi sẽ thử nhờ giảng viên quen biết.",
+        "analysis": "Nam chịu trách nhiệm phương án dự phòng."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "状況",
+        "meaning": "Điều kiện tuyển dụng.",
+        "ja": "専門的な知識がある人がいいんだけど、大学院の後輩で目ぼしい人いないかな？",
+        "vi": "Muốn người có kiến thức chuyên môn; có hậu bối cao học nào triển vọng không?",
+        "key": false
+      },
+      {
+        "label": "判断",
+        "meaning": "Hành động nữ nhận làm.",
+        "ja": "ああ、１人いるので聞いてみます。",
+        "vi": "Có một người, tôi sẽ hỏi thử.",
+        "key": true
+      },
+      {
+        "label": "状況",
+        "meaning": "Nam chịu trách nhiệm phương án dự phòng.",
+        "ja": "知り合いの大学の先生に私が頼んでみるから。",
+        "vi": "Tôi sẽ thử nhờ giảng viên quen biết.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "目ぼしい",
+        "reading": "めぼしい",
+        "vi": "Có triển vọng"
+      },
+      {
+        "ja": "求人",
+        "reading": "きゅうじん",
+        "vi": "Tuyển dụng"
+      },
+      {
+        "ja": "殺到",
+        "reading": "さっとう",
+        "vi": "Đổ dồn"
+      },
+      {
+        "ja": "選考",
+        "reading": "せんこう",
+        "vi": "Tuyển chọn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようだったら",
+        "vi": "Nếu có vẻ…",
+        "connection": "Thể thường＋ようだったら",
+        "nuance": "Điều kiện kích hoạt phương án dự phòng.",
+        "ja": "引き受けてもらえないようだったら",
+        "translation": "Nếu có vẻ không nhờ người đó nhận việc được.",
+        "example": "難しいようだったら連絡してください。",
+        "exampleVi": "Nếu thấy khó thì hãy liên hệ."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "専門的な知識",
+        "vi": "Muốn người có kiến thức chuyên môn; có hậu bối cao học nào triển vọng không?",
+        "role": "Điều kiện tuyển dụng."
+      },
+      {
+        "ja": "聞いてみます",
+        "vi": "Có một người, tôi sẽ hỏi thử.",
+        "role": "Hành động nữ nhận làm."
+      },
+      {
+        "ja": "私が",
+        "vi": "Tôi sẽ thử nhờ giảng viên quen biết.",
+        "role": "Nam chịu trách nhiệm phương án dự phòng."
+      }
+    ],
+    "biggestTrap": "Nhầm người thực hiện và phương án dự phòng.",
+    "transferableRule": "Gắn mỗi hành động với chủ thể và điều kiện."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 1,
+    "questionId": "n1-2023-12-m01-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m01-q4-booklet.webp",
+      "public/choukai/source/n1-2023-12-m01-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "受講生は今日の研修で地図に何を描かなければなりませんか。",
+      "vi": "Học viên phải đánh dấu gì trên bản đồ trong buổi đào tạo hôm nay?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "交通安全上、気を付ける場所",
+      "vi": "Điểm cần chú ý về an toàn giao thông"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "観光スポットの解説の要点",
+        "vi": "Ý chính thuyết minh điểm du lịch",
+        "analysis": "Đã luyện tuần trước."
+      },
+      {
+        "index": 2,
+        "ja": "案内する道順",
+        "vi": "Lộ trình hướng dẫn",
+        "analysis": "Đã ghi trên bản đồ."
+      },
+      {
+        "index": 3,
+        "ja": "交通安全上、気を付ける場所",
+        "vi": "Điểm cần chú ý về an toàn giao thông",
+        "analysis": "Đúng: giảng viên sẽ chỉ các điểm nguy hiểm để học viên đánh dấu."
+      },
+      {
+        "index": 4,
+        "ja": "きゅうけいできる場所",
+        "vi": "Điểm nghỉ ngơi",
+        "analysis": "Đã có hai điểm trên bản đồ và hôm nay không nghỉ giữa chừng."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "歩くルートは地図に記入してあります。",
+        "highlight": "記入してあります",
+        "vi": "Lộ trình đi bộ đã được ghi trên bản đồ.",
+        "analysis": "Không cần ghi lại."
+      },
+      {
+        "ja": "留意すべき場所をお伝えしますから描き込んでください。",
+        "highlight": "描き込んでください",
+        "vi": "Tôi sẽ chỉ những nơi cần lưu ý, hãy đánh dấu vào bản đồ.",
+        "analysis": "Yêu cầu chính."
+      },
+      {
+        "ja": "休憩を挟まずに行きます。",
+        "highlight": "挟まずに",
+        "vi": "Sẽ đi mà không nghỉ giữa chừng.",
+        "analysis": "Loại điểm nghỉ."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "状況",
+        "meaning": "Không cần ghi lại.",
+        "ja": "歩くルートは地図に記入してあります。",
+        "vi": "Lộ trình đi bộ đã được ghi trên bản đồ.",
+        "key": false
+      },
+      {
+        "label": "判断",
+        "meaning": "Yêu cầu chính.",
+        "ja": "留意すべき場所をお伝えしますから描き込んでください。",
+        "vi": "Tôi sẽ chỉ những nơi cần lưu ý, hãy đánh dấu vào bản đồ.",
+        "key": true
+      },
+      {
+        "label": "状況",
+        "meaning": "Loại điểm nghỉ.",
+        "ja": "休憩を挟まずに行きます。",
+        "vi": "Sẽ đi mà không nghỉ giữa chừng.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "実地研修",
+        "reading": "じっちけんしゅう",
+        "vi": "Đào tạo thực địa"
+      },
+      {
+        "ja": "留意",
+        "reading": "りゅうい",
+        "vi": "Lưu ý"
+      },
+      {
+        "ja": "交差点",
+        "reading": "こうさてん",
+        "vi": "Giao lộ"
+      },
+      {
+        "ja": "見込み",
+        "reading": "みこみ",
+        "vi": "Dự kiến"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～べき",
+        "vi": "Cần phải…",
+        "connection": "Vる＋べき",
+        "nuance": "Chỉ nơi cần lưu ý về an toàn.",
+        "ja": "留意すべき場所",
+        "translation": "Nơi cần lưu ý.",
+        "example": "確認すべき項目を整理する。",
+        "exampleVi": "Sắp xếp các mục cần xác nhận."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "記入してあります",
+        "vi": "Lộ trình đi bộ đã được ghi trên bản đồ.",
+        "role": "Không cần ghi lại."
+      },
+      {
+        "ja": "描き込んでください",
+        "vi": "Tôi sẽ chỉ những nơi cần lưu ý, hãy đánh dấu vào bản đồ.",
+        "role": "Yêu cầu chính."
+      },
+      {
+        "ja": "挟まずに",
+        "vi": "Sẽ đi mà không nghỉ giữa chừng.",
+        "role": "Loại điểm nghỉ."
+      }
+    ],
+    "biggestTrap": "Chọn thông tin đã có trên bản đồ.",
+    "transferableRule": "Phân biệt đã chuẩn bị, đã học và nhiệm vụ hôm nay."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2023-12",
+    "mondai": 1,
+    "questionId": "n1-2023-12-m01-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2023-12-m01-q5-booklet.webp",
+      "public/choukai/source/n1-2023-12-m01-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の学生はこれからまず、何をしますか。",
+      "vi": "Nam sinh viên sẽ làm gì trước tiên?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "申し込みフォームに入力する",
+      "vi": "Điền biểu mẫu đăng ký"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "食品の賞味期限を確かめる",
+        "vi": "Kiểm tra hạn dùng ngon nhất",
+        "analysis": "Đã kiểm tra xong."
+      },
+      {
+        "index": 2,
+        "ja": "箱の隙間に新聞紙を詰める",
+        "vi": "Chèn báo vào khe trống trong hộp",
+        "analysis": "Đã chèn từ lúc vận chuyển sự kiện."
+      },
+      {
+        "index": 3,
+        "ja": "寄付するものの一覧を作成する",
+        "vi": "Lập danh sách đồ quyên góp",
+        "analysis": "Trung tâm sẽ lập danh sách."
+      },
+      {
+        "index": 4,
+        "ja": "申し込みフォームに入力する",
+        "vi": "Điền biểu mẫu đăng ký",
+        "analysis": "Đúng: nhập 食品 vào mục vật phẩm trên biểu mẫu trực tuyến."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "賞味期限は確認済みですし",
+        "highlight": "確認済み",
+        "vi": "Hạn dùng đã được kiểm tra.",
+        "analysis": "Việc đã xong."
+      },
+      {
+        "ja": "新聞紙を詰めてあるので、それは大丈夫です。",
+        "highlight": "詰めてある",
+        "vi": "Đã chèn giấy báo nên không sao.",
+        "analysis": "Điều kiện đóng gói đã đáp ứng."
+      },
+      {
+        "ja": "物品の項目に食品とだけ入力していただければ結構です。",
+        "highlight": "入力していただければ結構",
+        "vi": "Chỉ cần nhập thực phẩm vào mục vật phẩm là được.",
+        "analysis": "Việc cần làm."
+      },
+      {
+        "ja": "リストはこちらで作成します。",
+        "highlight": "こちらで",
+        "vi": "Phía chúng tôi sẽ lập danh sách.",
+        "analysis": "Trung tâm chịu trách nhiệm."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "状況",
+        "meaning": "Việc đã xong.",
+        "ja": "賞味期限は確認済みですし",
+        "vi": "Hạn dùng đã được kiểm tra.",
+        "key": false
+      },
+      {
+        "label": "状況",
+        "meaning": "Điều kiện đóng gói đã đáp ứng.",
+        "ja": "新聞紙を詰めてあるので、それは大丈夫です。",
+        "vi": "Đã chèn giấy báo nên không sao.",
+        "key": false
+      },
+      {
+        "label": "判断",
+        "meaning": "Việc cần làm.",
+        "ja": "物品の項目に食品とだけ入力していただければ結構です。",
+        "vi": "Chỉ cần nhập thực phẩm vào mục vật phẩm là được.",
+        "key": true
+      },
+      {
+        "label": "状況",
+        "meaning": "Trung tâm chịu trách nhiệm.",
+        "ja": "リストはこちらで作成します。",
+        "vi": "Phía chúng tôi sẽ lập danh sách.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "寄付",
+        "reading": "きふ",
+        "vi": "Quyên góp"
+      },
+      {
+        "ja": "賞味期限",
+        "reading": "しょうみきげん",
+        "vi": "Hạn dùng ngon nhất"
+      },
+      {
+        "ja": "同封",
+        "reading": "どうふう",
+        "vi": "Gửi kèm"
+      },
+      {
+        "ja": "隙間",
+        "reading": "すきま",
+        "vi": "Khe trống"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ていただければ結構です",
+        "vi": "Chỉ cần làm… là được",
+        "connection": "Vて＋いただければ結構です",
+        "nuance": "Yêu cầu lịch sự giới hạn việc cần làm.",
+        "ja": "入力していただければ結構です",
+        "translation": "Chỉ cần nhập là được.",
+        "example": "署名していただければ結構です。",
+        "exampleVi": "Chỉ cần ký tên là được."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "確認済み",
+        "vi": "Hạn dùng đã được kiểm tra.",
+        "role": "Việc đã xong."
+      },
+      {
+        "ja": "詰めてある",
+        "vi": "Đã chèn giấy báo nên không sao.",
+        "role": "Điều kiện đóng gói đã đáp ứng."
+      },
+      {
+        "ja": "入力していただければ結構",
+        "vi": "Chỉ cần nhập thực phẩm vào mục vật phẩm là được.",
+        "role": "Việc cần làm."
+      },
+      {
+        "ja": "こちらで",
+        "vi": "Phía chúng tôi sẽ lập danh sách.",
+        "role": "Trung tâm chịu trách nhiệm."
+      }
+    ],
+    "biggestTrap": "Chọn điều kiện bắt buộc dù đã hoàn thành.",
+    "transferableRule": "Đánh dấu 済み và てある, xác định việc còn lại."
   }
 ]
