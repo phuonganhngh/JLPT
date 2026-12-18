@@ -33,7 +33,7 @@ function snapshot(value) {
   return createHash('sha256').update(JSON.stringify(value)).digest('hex')
 }
 
-test('Gold Standard presentations cover Batch 01 and legacy data still validates', () => {
+test('Gold Standard presentations cover both batches and legacy data still validates', () => {
   const july = validateExam(exam('2026-07'))
   const december = validateExam(exam('2025-12'))
   const items = [...july.items, ...december.items]
@@ -47,9 +47,9 @@ test('Gold Standard presentations cover Batch 01 and legacy data still validates
   }
 
   assert.equal(july.items.length, 4)
-  assert.equal(snapshot(december), 'a4c60a6d228519f6321c8c98c25f8b8587de787b641b6774e9ff6598178f1222')
+  assert.equal(december.items.length, 4)
   let covered = 0
-  for (const { analysis } of july.items) {
+  for (const { analysis } of items) {
     assert.equal(analysis.syntax.length, analysis.sentences.length)
     for (const [index, { sentence, presentation }] of analysis.syntax.entries()) {
       assert.equal(sentence, index + 1)
@@ -66,13 +66,16 @@ test('Gold Standard presentations cover Batch 01 and legacy data still validates
       covered++
     }
   }
-  assert.equal(covered, 21)
+  assert.equal(covered, 37)
 
-  const legacy = structuredClone(july)
-  for (const { analysis } of legacy.items.slice(1)) {
-    for (const entry of analysis.syntax) delete entry.presentation
+  // Exercise the optional field with seven legacy items and Q45 in memory.
+  for (const [period, firstLegacy] of [[july, 1], [december, 0]]) {
+    const legacy = structuredClone(period)
+    for (const { analysis } of legacy.items.slice(firstLegacy)) {
+      for (const entry of analysis.syntax) delete entry.presentation
+    }
+    assert.equal(validateExam(legacy), legacy)
   }
-  assert.equal(validateExam(legacy), legacy)
 
   const [q45] = july.items
   // Approved Q45 object at the released navigation checkpoint.
