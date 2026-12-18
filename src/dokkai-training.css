@@ -1,0 +1,12 @@
+.dokkai-training [hidden] { display: none !important; }
+.dokkai-training :is(.actions, .dt-tabs) { display: flex; flex-wrap: wrap; gap: .45rem; }
+.dokkai-training .dt-tabs { margin-block: .8rem; }
+.dokkai-training [aria-selected="true"], .dokkai-training [aria-pressed="true"] { font-weight: 750; }
+.dokkai-training .dt-passage { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.85; }
+.dokkai-training .dt-options { display: grid; gap: .4rem; padding: .65rem; min-width: 0; }
+.dokkai-training .dt-options label { display: flex; align-items: baseline; gap: .5rem; padding: .35rem; }
+.dokkai-training .dt-analysis { line-height: 1.65; overflow-wrap: anywhere; }
+.dokkai-training .dt-chunk { border-inline-start: 2px solid currentColor; padding-inline-start: .7rem; margin-block: .65rem; }
+.dokkai-training :is(select, button) { max-width: 100%; }
+.dokkai-training dt { font-weight: 650; }
+.dokkai-training dd { margin-inline-start: 0; margin-block-end: .45rem; }

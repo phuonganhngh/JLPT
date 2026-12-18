@@ -1,0 +1,714 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "enum": [
+        "1.0"
+      ]
+    },
+    "level": {
+      "enum": [
+        "N1"
+      ]
+    },
+    "period": {
+      "type": "string",
+      "pattern": "^\\d{4}-(07|12)$"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "checkpoint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "checkpoint",
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "passageId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "questionId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "pdf": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pages": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1
+              },
+              "images": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "answerPages": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "pdf",
+              "pages",
+              "images",
+              "answerPages"
+            ],
+            "additionalProperties": false
+          },
+          "passage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "enum": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                  ]
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "text"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "correctAnswer": {
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "analysis": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "missing"
+                    ]
+                  }
+                },
+                "required": [
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "complete"
+                    ]
+                  },
+                  "sentences": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "chunks": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "meaning": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "grammarSignals": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              },
+                              "dependencies": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              },
+                              "prediction": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              },
+                              "updates": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              },
+                              "logicModality": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              },
+                              "cumulativeMeaning": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "reanalysis": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "minItems": 0
+                              }
+                            },
+                            "required": [
+                              "text",
+                              "meaning",
+                              "grammarSignals",
+                              "dependencies",
+                              "prediction",
+                              "updates",
+                              "logicModality",
+                              "cumulativeMeaning",
+                              "reanalysis"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "minItems": 1
+                        }
+                      },
+                      "required": [
+                        "text",
+                        "chunks"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  },
+                  "syntax": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "sentence": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "structure": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "modifiers": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "dependencies": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "negationScope": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "conditions": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "contrast": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "logic": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        },
+                        "modality": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 0
+                        }
+                      },
+                      "required": [
+                        "sentence",
+                        "structure",
+                        "modifiers",
+                        "dependencies",
+                        "negationScope",
+                        "conditions",
+                        "contrast",
+                        "logic",
+                        "modality"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  },
+                  "discourse": {
+                    "type": "object",
+                    "properties": {
+                      "roles": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 1
+                      },
+                      "relationships": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 0
+                      },
+                      "argument": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 1
+                      },
+                      "authorView": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "implications": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 0
+                      },
+                      "map": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "from": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "to": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "relation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "from",
+                            "to",
+                            "relation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1
+                      }
+                    },
+                    "required": [
+                      "roles",
+                      "relationships",
+                      "argument",
+                      "authorView",
+                      "implications",
+                      "map"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "questionAnalysis": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "evidence": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "quote": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "note": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "quote",
+                            "note"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1
+                      },
+                      "options": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "enum": [
+                                "1",
+                                "2",
+                                "3",
+                                "4"
+                              ]
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "errorCodes": {
+                              "type": "array",
+                              "items": {
+                                "enum": [
+                                  "E01",
+                                  "E02",
+                                  "E03",
+                                  "E04",
+                                  "E05",
+                                  "E06",
+                                  "E07",
+                                  "E08",
+                                  "E09",
+                                  "E10"
+                                ]
+                              },
+                              "minItems": 0,
+                              "uniqueItems": true
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "explanation",
+                            "errorCodes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      },
+                      "errorCodes": {
+                        "type": "array",
+                        "items": {
+                          "enum": [
+                            "E01",
+                            "E02",
+                            "E03",
+                            "E04",
+                            "E05",
+                            "E06",
+                            "E07",
+                            "E08",
+                            "E09",
+                            "E10"
+                          ]
+                        },
+                        "minItems": 0,
+                        "uniqueItems": true
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "evidence",
+                      "options",
+                      "errorCodes"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "review": {
+                    "type": "object",
+                    "properties": {
+                      "vocabulary": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "term": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "errorCodes": {
+                              "type": "array",
+                              "items": {
+                                "enum": [
+                                  "E01",
+                                  "E02",
+                                  "E03",
+                                  "E04",
+                                  "E05",
+                                  "E06",
+                                  "E07",
+                                  "E08",
+                                  "E09",
+                                  "E10"
+                                ]
+                              },
+                              "minItems": 0,
+                              "uniqueItems": true
+                            }
+                          },
+                          "required": [
+                            "term",
+                            "explanation",
+                            "errorCodes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 0
+                      },
+                      "grammar": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "term": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "errorCodes": {
+                              "type": "array",
+                              "items": {
+                                "enum": [
+                                  "E01",
+                                  "E02",
+                                  "E03",
+                                  "E04",
+                                  "E05",
+                                  "E06",
+                                  "E07",
+                                  "E08",
+                                  "E09",
+                                  "E10"
+                                ]
+                              },
+                              "minItems": 0,
+                              "uniqueItems": true
+                            }
+                          },
+                          "required": [
+                            "term",
+                            "explanation",
+                            "errorCodes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 0
+                      },
+                      "summary": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "checklist": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "errorCodes": {
+                              "type": "array",
+                              "items": {
+                                "enum": [
+                                  "E01",
+                                  "E02",
+                                  "E03",
+                                  "E04",
+                                  "E05",
+                                  "E06",
+                                  "E07",
+                                  "E08",
+                                  "E09",
+                                  "E10"
+                                ]
+                              },
+                              "minItems": 0,
+                              "uniqueItems": true
+                            }
+                          },
+                          "required": [
+                            "text",
+                            "errorCodes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1
+                      }
+                    },
+                    "required": [
+                      "vocabulary",
+                      "grammar",
+                      "summary",
+                      "checklist"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "status",
+                  "sentences",
+                  "syntax",
+                  "discourse",
+                  "questionAnalysis",
+                  "review"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "sourceNotes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "passageId",
+          "questionId",
+          "number",
+          "source",
+          "passage",
+          "question",
+          "options",
+          "correctAnswer",
+          "analysis"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "level",
+    "period",
+    "category",
+    "source",
+    "items"
+  ],
+  "additionalProperties": false
+}
