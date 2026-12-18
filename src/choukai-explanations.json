@@ -21184,5 +21184,922 @@
     ],
     "biggestTrap": "Chọn một ví dụ đúng nhưng không phải nhóm chiếm tỷ lệ lớn nhất.",
     "transferableRule": "Với 最も多い, tìm dấu hiệu so sánh cao nhất và xác định đối tượng của đại từ これ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 3,
+    "questionId": "n1-2024-07-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m03-q1-1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "アナウンサーは主に何について話していますか。",
+      "vi": "Phát thanh viên chủ yếu nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "学生寮の人気が復活した理由",
+      "vi": "Lý do ký túc xá được ưa chuộng trở lại"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "学生寮のルールの変化",
+        "vi": "Sự thay đổi nội quy ký túc xá",
+        "analysis": "Nội quy nghiêm là bối cảnh suy giảm trước đây; không mô tả thay đổi nội quy hiện tại."
+      },
+      {
+        "index": 2,
+        "ja": "学生寮の人気が復活した理由",
+        "vi": "Lý do ký túc xá được ưa chuộng trở lại",
+        "analysis": "Đúng: tiện ích chung, an toàn và cung cấp bữa ăn giải thích sự phục hồi."
+      },
+      {
+        "index": 3,
+        "ja": "一人暮らしの学生が心配していること",
+        "vi": "Điều sinh viên sống một mình lo lắng",
+        "analysis": "An toàn chỉ là một lý do trong chủ đề lớn."
+      },
+      {
+        "index": 4,
+        "ja": "一人暮らしの学生に人気がある食事",
+        "vi": "Món ăn được sinh viên sống một mình ưa thích",
+        "analysis": "Không nêu món ăn cụ thể."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "大学生の学生寮に注目が再び集まっています。",
+        "highlight": "再び",
+        "vi": "Ký túc xá sinh viên lại thu hút sự chú ý.",
+        "analysis": "導入: nêu hiện tượng trung tâm."
+      },
+      {
+        "ja": "しかし、最近の寮は楽器練習用の部屋など共用施設を充実させたりと魅力的になっています。",
+        "highlight": "しかし",
+        "vi": "Tuy nhiên, ký túc xá gần đây trở nên hấp dẫn nhờ tăng cường tiện ích chung như phòng tập nhạc.",
+        "analysis": "転換: đối lập với giai đoạn bị xa lánh."
+      },
+      {
+        "ja": "食事の提供があることも安心感に繋がっているようです。",
+        "highlight": "安心感",
+        "vi": "Việc cung cấp bữa ăn cũng dường như tạo cảm giác an tâm.",
+        "analysis": "理由: bổ sung lợi ích an toàn và sinh hoạt."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "nêu hiện tượng trung tâm.",
+        "ja": "大学生の学生寮に注目が再び集まっています。",
+        "vi": "Ký túc xá sinh viên lại thu hút sự chú ý.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "đối lập với giai đoạn bị xa lánh.",
+        "ja": "しかし、最近の寮は楽器練習用の部屋など共用施設を充実させたりと魅力的になっています。",
+        "vi": "Tuy nhiên, ký túc xá gần đây trở nên hấp dẫn nhờ tăng cường tiện ích chung như phòng tập nhạc.",
+        "key": true
+      },
+      {
+        "label": "理由",
+        "meaning": "bổ sung lợi ích an toàn và sinh hoạt.",
+        "ja": "食事の提供があることも安心感に繋がっているようです。",
+        "vi": "Việc cung cấp bữa ăn cũng dường như tạo cảm giác an tâm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "大半",
+        "reading": "たいはん",
+        "vi": "Phần lớn"
+      },
+      {
+        "ja": "息苦しい",
+        "reading": "いきぐるしい",
+        "vi": "Ngột ngạt, gò bó"
+      },
+      {
+        "ja": "共用施設",
+        "reading": "きょうようしせつ",
+        "vi": "Tiện ích dùng chung"
+      },
+      {
+        "ja": "定員",
+        "reading": "ていいん",
+        "vi": "Số người quy định"
+      },
+      {
+        "ja": "常駐",
+        "reading": "じょうちゅう",
+        "vi": "Thường trực"
+      },
+      {
+        "ja": "復活",
+        "reading": "ふっかつ",
+        "vi": "Phục hồi"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にとって",
+        "vi": "Đối với…",
+        "connection": "N＋にとって",
+        "nuance": "Góc nhìn của sinh viên mới sống xa nhà.",
+        "ja": "初めて一人暮らしをする学生にとっては",
+        "translation": "Đối với sinh viên lần đầu sống một mình.",
+        "example": "利用者にとって便利だ。",
+        "exampleVi": "Tiện lợi đối với người dùng."
+      },
+      {
+        "pattern": "～ようだ",
+        "vi": "Dường như…",
+        "connection": "Thể thường＋ようだ",
+        "nuance": "Nhận định thận trọng về lý do tạo an tâm.",
+        "ja": "安心感に繋がっているようです",
+        "translation": "Dường như tạo cảm giác an tâm.",
+        "example": "人気が高まっているようだ。",
+        "exampleVi": "Dường như đang được ưa chuộng hơn."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "再び",
+        "vi": "Ký túc xá sinh viên lại thu hút sự chú ý.",
+        "role": "導入: nêu hiện tượng trung tâm."
+      },
+      {
+        "ja": "しかし",
+        "vi": "Tuy nhiên, ký túc xá gần đây trở nên hấp dẫn nhờ tăng cường tiện ích chung như phòng tập nhạc.",
+        "role": "転換: đối lập với giai đoạn bị xa lánh."
+      },
+      {
+        "ja": "安心感",
+        "vi": "Việc cung cấp bữa ăn cũng dường như tạo cảm giác an tâm.",
+        "role": "理由: bổ sung lợi ích an toàn và sinh hoạt."
+      }
+    ],
+    "biggestTrap": "Chọn một lợi ích riêng thay vì lý do phục hồi tổng thể.",
+    "transferableRule": "Tìm hiện tượng mở đầu, bước chuyển しかし và nhóm lý do phía sau."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 3,
+    "questionId": "n1-2024-07-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m03-q2-2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "社長は何について話していますか。",
+      "vi": "Giám đốc nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "自分にとっての心の支え",
+      "vi": "Chỗ dựa tinh thần của bản thân"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "自分にとっての心の支え",
+        "vi": "Chỗ dựa tinh thần của bản thân",
+        "analysis": "Đúng: lời cha động viên bà vượt qua thất bại và tiếp tục thử sức."
+      },
+      {
+        "index": 2,
+        "ja": "父から引き継いだ事業",
+        "vi": "Doanh nghiệp kế thừa từ cha",
+        "analysis": "Cha từng kinh doanh nhưng không nói bà kế thừa doanh nghiệp."
+      },
+      {
+        "index": 3,
+        "ja": "起業する時のリスク",
+        "vi": "Rủi ro khi khởi nghiệp",
+        "analysis": "Rủi ro là hoàn cảnh khiến lời động viên có ý nghĩa, không phải nội dung phân tích chính."
+      },
+      {
+        "index": 4,
+        "ja": "会社を始めたきっかけ",
+        "vi": "Cơ duyên thành lập công ty",
+        "analysis": "Lời cha được nói khi bà đã vấp ngã trong dự án đầu tiên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "私は種を蒔くという言葉が好きです。",
+        "highlight": "種を蒔く",
+        "vi": "Tôi thích cách nói gieo hạt.",
+        "analysis": "導入: ẩn dụ cho việc bắt đầu và nuôi dưỡng cơ hội."
+      },
+      {
+        "ja": "私が最初の事業でつまずいた時、そう声をかけてくれました。",
+        "highlight": "つまずいた時",
+        "vi": "Khi tôi vấp ngã trong dự án đầu tiên, cha đã động viên như vậy.",
+        "analysis": "背景: hoàn cảnh nhận lời khuyên."
+      },
+      {
+        "ja": "そんな時、いつも父の言葉に励まされてきました。",
+        "highlight": "励まされてきました",
+        "vi": "Những lúc như vậy tôi luôn được lời cha khích lệ.",
+        "analysis": "要旨: chỗ dựa tinh thần xuyên suốt."
+      },
+      {
+        "ja": "種を蒔き続けていこうと思っています。",
+        "highlight": "蒔き続けて",
+        "vi": "Tôi định tiếp tục gieo hạt.",
+        "analysis": "展望: quyết tâm tiếp tục thử sức."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "導入",
+        "meaning": "ẩn dụ cho việc bắt đầu và nuôi dưỡng cơ hội.",
+        "ja": "私は種を蒔くという言葉が好きです。",
+        "vi": "Tôi thích cách nói gieo hạt.",
+        "key": false
+      },
+      {
+        "label": "背景",
+        "meaning": "hoàn cảnh nhận lời khuyên.",
+        "ja": "私が最初の事業でつまずいた時、そう声をかけてくれました。",
+        "vi": "Khi tôi vấp ngã trong dự án đầu tiên, cha đã động viên như vậy.",
+        "key": false
+      },
+      {
+        "label": "要旨",
+        "meaning": "chỗ dựa tinh thần xuyên suốt.",
+        "ja": "そんな時、いつも父の言葉に励まされてきました。",
+        "vi": "Những lúc như vậy tôi luôn được lời cha khích lệ.",
+        "key": true
+      },
+      {
+        "label": "展望",
+        "meaning": "quyết tâm tiếp tục thử sức.",
+        "ja": "種を蒔き続けていこうと思っています。",
+        "vi": "Tôi định tiếp tục gieo hạt.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "種を蒔く",
+        "reading": "たねをまく",
+        "vi": "Gieo hạt"
+      },
+      {
+        "ja": "亡き父",
+        "reading": "なきちち",
+        "vi": "Người cha đã mất"
+      },
+      {
+        "ja": "無口",
+        "reading": "むくち",
+        "vi": "Ít nói"
+      },
+      {
+        "ja": "つまずく",
+        "reading": "つまずく",
+        "vi": "Vấp ngã, gặp trở ngại"
+      },
+      {
+        "ja": "手掛ける",
+        "reading": "てがける",
+        "vi": "Đảm nhận, thực hiện"
+      },
+      {
+        "ja": "耕す",
+        "reading": "たがやす",
+        "vi": "Cày xới"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～てくれる",
+        "vi": "Làm cho mình…",
+        "connection": "Vて＋くれる",
+        "nuance": "Thể hiện sự biết ơn đối với lời cha.",
+        "ja": "教えてくれました",
+        "translation": "Cha đã chỉ bảo tôi.",
+        "example": "助言してくれた。",
+        "exampleVi": "Đã cho tôi lời khuyên."
+      },
+      {
+        "pattern": "～てきた",
+        "vi": "Đã… suốt đến nay",
+        "connection": "Vて＋きた",
+        "nuance": "Sự động viên kéo dài từ quá khứ đến hiện tại.",
+        "ja": "励まされてきました",
+        "translation": "Đã luôn được khích lệ.",
+        "example": "経験を積んできた。",
+        "exampleVi": "Đã tích lũy kinh nghiệm."
+      },
+      {
+        "pattern": "～ていこうと思う",
+        "vi": "Định tiếp tục…",
+        "connection": "Vて＋いこうと思う",
+        "nuance": "Quyết tâm hướng tới tương lai.",
+        "ja": "種を蒔き続けていこうと思っています",
+        "translation": "Định tiếp tục gieo hạt.",
+        "example": "挑戦していこうと思う。",
+        "exampleVi": "Tôi định tiếp tục thử sức."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "種を蒔く",
+        "vi": "Tôi thích cách nói gieo hạt.",
+        "role": "導入: ẩn dụ cho việc bắt đầu và nuôi dưỡng cơ hội."
+      },
+      {
+        "ja": "つまずいた時",
+        "vi": "Khi tôi vấp ngã trong dự án đầu tiên, cha đã động viên như vậy.",
+        "role": "背景: hoàn cảnh nhận lời khuyên."
+      },
+      {
+        "ja": "励まされてきました",
+        "vi": "Những lúc như vậy tôi luôn được lời cha khích lệ.",
+        "role": "要旨: chỗ dựa tinh thần xuyên suốt."
+      },
+      {
+        "ja": "蒔き続けて",
+        "vi": "Tôi định tiếp tục gieo hạt.",
+        "role": "展望: quyết tâm tiếp tục thử sức."
+      }
+    ],
+    "biggestTrap": "Hiểu gieo hạt theo nghĩa đen hoặc chọn rủi ro vì nghe từ リスク.",
+    "transferableRule": "Theo dõi ẩn dụ từ đầu đến cuối và xác định tác động tinh thần đối với người nói."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 3,
+    "questionId": "n1-2024-07-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m03-q3-2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "カーテンのメーカーの人は何について話していますか。",
+      "vi": "Người của hãng rèm cửa nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "日本におけるカーテンの普及",
+      "vi": "Sự phổ cập rèm cửa tại Nhật"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "カーテンの素材の発展",
+        "vi": "Sự phát triển vật liệu rèm",
+        "analysis": "Gỗ và giấy là vật liệu của cửa trượt truyền thống, không phải lịch sử vật liệu rèm."
+      },
+      {
+        "index": 2,
+        "ja": "日本らしいカーテンのデザイン",
+        "vi": "Thiết kế rèm mang phong cách Nhật",
+        "analysis": "Thiết kế kiểu Tây được nói về nhà ở, không phải thiết kế rèm."
+      },
+      {
+        "index": 3,
+        "ja": "カーテンの値段の変化",
+        "vi": "Biến động giá rèm",
+        "analysis": "Chỉ nói vật liệu truyền thống rẻ, không so sánh giá rèm theo thời gian."
+      },
+      {
+        "index": 4,
+        "ja": "日本におけるカーテンの普及",
+        "vi": "Sự phổ cập rèm cửa tại Nhật",
+        "analysis": "Đúng: từ vật thay thế truyền thống đến phổ biến cùng nhà ở kiểu Tây."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "ふすまや障子をカーテンのように用いてきました。",
+        "highlight": "カーテンのように",
+        "vi": "Đã sử dụng fusuma và shoji như rèm cửa.",
+        "analysis": "過去: tập quán trước khi rèm phổ biến."
+      },
+      {
+        "ja": "カーテンが日本で広く使われるようになったのは、西洋的なライフスタイルが始まった昭和３０年代以降です。",
+        "highlight": "広く使われるようになった",
+        "vi": "Rèm được sử dụng rộng rãi ở Nhật từ thập niên Showa 30 trở đi, khi lối sống phương Tây bắt đầu.",
+        "analysis": "転換: thời điểm phổ cập."
+      },
+      {
+        "ja": "洋風にデザインされた住まいが一気に増えたからです。",
+        "highlight": "一気に増えた",
+        "vi": "Vì nhà ở thiết kế kiểu Tây tăng nhanh.",
+        "analysis": "理由: nguyên nhân phổ cập."
+      },
+      {
+        "ja": "カーテンは私たちの生活に浸透しました。",
+        "highlight": "浸透",
+        "vi": "Rèm đã thâm nhập vào đời sống.",
+        "analysis": "結論: trở thành vật dụng phổ biến."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "過去",
+        "meaning": "tập quán trước khi rèm phổ biến.",
+        "ja": "ふすまや障子をカーテンのように用いてきました。",
+        "vi": "Đã sử dụng fusuma và shoji như rèm cửa.",
+        "key": false
+      },
+      {
+        "label": "転換",
+        "meaning": "thời điểm phổ cập.",
+        "ja": "カーテンが日本で広く使われるようになったのは、西洋的なライフスタイルが始まった昭和３０年代以降です。",
+        "vi": "Rèm được sử dụng rộng rãi ở Nhật từ thập niên Showa 30 trở đi, khi lối sống phương Tây bắt đầu.",
+        "key": true
+      },
+      {
+        "label": "理由",
+        "meaning": "nguyên nhân phổ cập.",
+        "ja": "洋風にデザインされた住まいが一気に増えたからです。",
+        "vi": "Vì nhà ở thiết kế kiểu Tây tăng nhanh.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "trở thành vật dụng phổ biến.",
+        "ja": "カーテンは私たちの生活に浸透しました。",
+        "vi": "Rèm đã thâm nhập vào đời sống.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "遮る",
+        "reading": "さえぎる",
+        "vi": "Che chắn"
+      },
+      {
+        "ja": "欠かせない",
+        "reading": "かかせない",
+        "vi": "Không thể thiếu"
+      },
+      {
+        "ja": "障子",
+        "reading": "しょうじ",
+        "vi": "Cửa trượt giấy"
+      },
+      {
+        "ja": "団地",
+        "reading": "だんち",
+        "vi": "Khu nhà tập thể"
+      },
+      {
+        "ja": "浸透",
+        "reading": "しんとう",
+        "vi": "Thấm sâu, phổ biến"
+      },
+      {
+        "ja": "普及",
+        "reading": "ふきゅう",
+        "vi": "Phổ cập"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に伴って",
+        "vi": "Cùng với…",
+        "connection": "N／Vる＋に伴って",
+        "nuance": "Biến đổi nhà ở đi cùng tăng trưởng kinh tế.",
+        "ja": "急激な経済成長に伴って",
+        "translation": "Cùng với tăng trưởng kinh tế nhanh.",
+        "example": "需要の増加に伴って生産を増やす。",
+        "exampleVi": "Tăng sản xuất cùng với nhu cầu."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Trở nên…",
+        "connection": "Vる＋ようになる",
+        "nuance": "Thay đổi tập quán sử dụng.",
+        "ja": "広く使われるようになった",
+        "translation": "Trở nên được dùng rộng rãi.",
+        "example": "広く知られるようになった。",
+        "exampleVi": "Trở nên được biết đến rộng rãi."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "カーテンのように",
+        "vi": "Đã sử dụng fusuma và shoji như rèm cửa.",
+        "role": "過去: tập quán trước khi rèm phổ biến."
+      },
+      {
+        "ja": "広く使われるようになった",
+        "vi": "Rèm được sử dụng rộng rãi ở Nhật từ thập niên Showa 30 trở đi, khi lối sống phương Tây bắt đầu.",
+        "role": "転換: thời điểm phổ cập."
+      },
+      {
+        "ja": "一気に増えた",
+        "vi": "Vì nhà ở thiết kế kiểu Tây tăng nhanh.",
+        "role": "理由: nguyên nhân phổ cập."
+      },
+      {
+        "ja": "浸透",
+        "vi": "Rèm đã thâm nhập vào đời sống.",
+        "role": "結論: trở thành vật dụng phổ biến."
+      }
+    ],
+    "biggestTrap": "Nhầm vật liệu cửa truyền thống hoặc thiết kế nhà ở với chủ đề rèm.",
+    "transferableRule": "Với bài lịch sử, nối quá khứ, mốc chuyển đổi, nguyên nhân và hiện trạng."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 3,
+    "questionId": "n1-2024-07-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m03-q4-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "作家は何について話していますか。",
+      "vi": "Nhà văn nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "自分にとって特別な町",
+      "vi": "Thị trấn đặc biệt đối với bản thân"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "自分にとって特別な町",
+        "vi": "Thị trấn đặc biệt đối với bản thân",
+        "analysis": "Đúng: Sakuramachi là quê hương thứ hai và nguồn cảm hứng sáng tác."
+      },
+      {
+        "index": 2,
+        "ja": "学生時代の経験",
+        "vi": "Trải nghiệm thời sinh viên",
+        "analysis": "Bốn năm sinh viên giải thích tình cảm với thị trấn, không phải kể trải nghiệm cụ thể."
+      },
+      {
+        "index": 3,
+        "ja": "自分が生まれた故郷",
+        "vi": "Quê hương nơi mình sinh ra",
+        "analysis": "Người nói gọi đây là quê hương thứ hai, không nói sinh ra tại đây."
+      },
+      {
+        "index": 4,
+        "ja": "桜町の美しさ",
+        "vi": "Vẻ đẹp Sakuramachi",
+        "analysis": "Các địa điểm được nhắc như bối cảnh tiểu thuyết, không miêu tả vẻ đẹp."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "私にとって桜町は第二の故郷です。",
+        "highlight": "第二の故郷",
+        "vi": "Đối với tôi Sakuramachi là quê hương thứ hai.",
+        "analysis": "主題: ý nghĩa đặc biệt của thị trấn."
+      },
+      {
+        "ja": "学生時代の４年にすぎません。",
+        "highlight": "にすぎません",
+        "vi": "Chỉ có bốn năm thời sinh viên.",
+        "analysis": "対比: thời gian ngắn nhưng ý nghĩa sâu sắc."
+      },
+      {
+        "ja": "親元を離れて暮らした４年間は実に濃く、青春そのものでした。",
+        "highlight": "青春そのもの",
+        "vi": "Bốn năm sống xa cha mẹ thật đậm đà, chính là tuổi thanh xuân.",
+        "analysis": "理由: gắn bó qua ký ức."
+      },
+      {
+        "ja": "その背景には自然とこの町が存在しているんです。",
+        "highlight": "自然と",
+        "vi": "Thị trấn này tự nhiên hiện diện trong bối cảnh tác phẩm.",
+        "analysis": "結論: ảnh hưởng lâu dài tới sáng tác."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "主題",
+        "meaning": "ý nghĩa đặc biệt của thị trấn.",
+        "ja": "私にとって桜町は第二の故郷です。",
+        "vi": "Đối với tôi Sakuramachi là quê hương thứ hai.",
+        "key": true
+      },
+      {
+        "label": "対比",
+        "meaning": "thời gian ngắn nhưng ý nghĩa sâu sắc.",
+        "ja": "学生時代の４年にすぎません。",
+        "vi": "Chỉ có bốn năm thời sinh viên.",
+        "key": false
+      },
+      {
+        "label": "理由",
+        "meaning": "gắn bó qua ký ức.",
+        "ja": "親元を離れて暮らした４年間は実に濃く、青春そのものでした。",
+        "vi": "Bốn năm sống xa cha mẹ thật đậm đà, chính là tuổi thanh xuân.",
+        "key": false
+      },
+      {
+        "label": "結論",
+        "meaning": "ảnh hưởng lâu dài tới sáng tác.",
+        "ja": "その背景には自然とこの町が存在しているんです。",
+        "vi": "Thị trấn này tự nhiên hiện diện trong bối cảnh tác phẩm.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "故郷",
+        "reading": "ふるさと",
+        "vi": "Quê hương"
+      },
+      {
+        "ja": "舞台",
+        "reading": "ぶたい",
+        "vi": "Bối cảnh"
+      },
+      {
+        "ja": "しばしば",
+        "reading": "しばしば",
+        "vi": "Thường xuyên"
+      },
+      {
+        "ja": "親元",
+        "reading": "おやもと",
+        "vi": "Nơi cha mẹ sống"
+      },
+      {
+        "ja": "思い出深い",
+        "reading": "おもいでぶかい",
+        "vi": "Đầy kỷ niệm"
+      },
+      {
+        "ja": "主人公",
+        "reading": "しゅじんこう",
+        "vi": "Nhân vật chính"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にすぎない",
+        "vi": "Chỉ là…",
+        "connection": "N／thể thường＋にすぎない",
+        "nuance": "Nhấn mạnh thời gian cư trú ngắn.",
+        "ja": "学生時代の４年にすぎません",
+        "translation": "Chỉ bốn năm thời sinh viên.",
+        "example": "一例にすぎない。",
+        "exampleVi": "Chỉ là một ví dụ."
+      },
+      {
+        "pattern": "～そのもの",
+        "vi": "Chính là…",
+        "connection": "N＋そのもの",
+        "nuance": "Nhấn mạnh bốn năm là hiện thân của tuổi trẻ.",
+        "ja": "青春そのものでした",
+        "translation": "Chính là tuổi thanh xuân.",
+        "example": "彼の姿勢は誠実さそのものだ。",
+        "exampleVi": "Thái độ của anh ấy chính là sự chân thành."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "第二の故郷",
+        "vi": "Đối với tôi Sakuramachi là quê hương thứ hai.",
+        "role": "主題: ý nghĩa đặc biệt của thị trấn."
+      },
+      {
+        "ja": "にすぎません",
+        "vi": "Chỉ có bốn năm thời sinh viên.",
+        "role": "対比: thời gian ngắn nhưng ý nghĩa sâu sắc."
+      },
+      {
+        "ja": "青春そのもの",
+        "vi": "Bốn năm sống xa cha mẹ thật đậm đà, chính là tuổi thanh xuân.",
+        "role": "理由: gắn bó qua ký ức."
+      },
+      {
+        "ja": "自然と",
+        "vi": "Thị trấn này tự nhiên hiện diện trong bối cảnh tác phẩm.",
+        "role": "結論: ảnh hưởng lâu dài tới sáng tác."
+      }
+    ],
+    "biggestTrap": "Chọn thời sinh viên vì nghe nhiều chi tiết về bốn năm.",
+    "transferableRule": "Phân biệt đối tượng được đánh giá với trải nghiệm dùng để giải thích tình cảm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-07",
+    "mondai": 3,
+    "questionId": "n1-2024-07-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-07-m03-q5-3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "研究者はこの恐竜の何について話していますか。",
+      "vi": "Nhà nghiên cứu nói về khía cạnh nào của loài khủng long này?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "食べていたものの調査方法",
+      "vi": "Phương pháp tìm hiểu thức ăn từng ăn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "食べ物の食べ方",
+        "vi": "Cách ăn thức ăn",
+        "analysis": "Vết răng được dùng để suy đoán loại thức ăn, không mô tả cách ăn."
+      },
+      {
+        "index": 2,
+        "ja": "食事をしていた場所の特徴",
+        "vi": "Đặc điểm nơi ăn",
+        "analysis": "Nơi phát hiện hóa thạch không phải nơi ăn được xác định."
+      },
+      {
+        "index": 3,
+        "ja": "生きていた時代の環境",
+        "vi": "Môi trường thời kỳ sinh sống",
+        "analysis": "Không phân tích môi trường cổ đại."
+      },
+      {
+        "index": 4,
+        "ja": "食べていたものの調査方法",
+        "vi": "Phương pháp tìm hiểu thức ăn từng ăn",
+        "analysis": "Đúng: phân tích bề mặt răng hóa thạch, đối chiếu răng bò sát và suy đoán thức ăn."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "この恐竜が何を食べていたのか",
+        "highlight": "何を食べていたのか",
+        "vi": "Loài khủng long này từng ăn gì?",
+        "analysis": "課題: câu hỏi nghiên cứu chưa giải đáp."
+      },
+      {
+        "ja": "歯の化石の表面の微かな凹凸を最新の技術で分析しました。",
+        "highlight": "分析しました",
+        "vi": "Phân tích những chỗ lồi lõm rất nhỏ trên bề mặt răng hóa thạch bằng công nghệ mới nhất.",
+        "analysis": "方法: bước phân tích."
+      },
+      {
+        "ja": "爬虫類の歯と比べたのです。",
+        "highlight": "比べた",
+        "vi": "Đã so sánh với răng bò sát.",
+        "analysis": "比較: dùng mẫu đối chiếu."
+      },
+      {
+        "ja": "具体的に推測できるようになったのです。",
+        "highlight": "推測できる",
+        "vi": "Đã có thể suy đoán cụ thể.",
+        "analysis": "成果: phương pháp cho phép suy đoán, không công bố món ăn cụ thể."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "課題",
+        "meaning": "câu hỏi nghiên cứu chưa giải đáp.",
+        "ja": "この恐竜が何を食べていたのか",
+        "vi": "Loài khủng long này từng ăn gì?",
+        "key": false
+      },
+      {
+        "label": "方法",
+        "meaning": "bước phân tích.",
+        "ja": "歯の化石の表面の微かな凹凸を最新の技術で分析しました。",
+        "vi": "Phân tích những chỗ lồi lõm rất nhỏ trên bề mặt răng hóa thạch bằng công nghệ mới nhất.",
+        "key": true
+      },
+      {
+        "label": "比較",
+        "meaning": "dùng mẫu đối chiếu.",
+        "ja": "爬虫類の歯と比べたのです。",
+        "vi": "Đã so sánh với răng bò sát.",
+        "key": false
+      },
+      {
+        "label": "成果",
+        "meaning": "phương pháp cho phép suy đoán, không công bố món ăn cụ thể.",
+        "ja": "具体的に推測できるようになったのです。",
+        "vi": "Đã có thể suy đoán cụ thể.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "化石",
+        "reading": "かせき",
+        "vi": "Hóa thạch"
+      },
+      {
+        "ja": "微かな",
+        "reading": "かすかな",
+        "vi": "Rất nhỏ, mờ nhạt"
+      },
+      {
+        "ja": "凹凸",
+        "reading": "おうとつ",
+        "vi": "Lồi lõm"
+      },
+      {
+        "ja": "爬虫類",
+        "reading": "はちゅうるい",
+        "vi": "Bò sát"
+      },
+      {
+        "ja": "当てはめる",
+        "reading": "あてはめる",
+        "vi": "Áp dụng, đối chiếu"
+      },
+      {
+        "ja": "推測",
+        "reading": "すいそく",
+        "vi": "Suy đoán"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "仮に～として",
+        "vi": "Giả sử…",
+        "connection": "仮に＋thể thường＋として",
+        "nuance": "Giả định ăn thực vật, chưa phải kết luận.",
+        "ja": "仮に植物を食べる植物食だとして",
+        "translation": "Giả sử là loài ăn thực vật.",
+        "example": "仮に事実だとして、どう対応するか。",
+        "exampleVi": "Giả sử là sự thật thì xử lý thế nào?"
+      },
+      {
+        "pattern": "～によって異なる",
+        "vi": "Khác nhau tùy…",
+        "connection": "N＋によって異なる",
+        "nuance": "Vết răng khác theo thức ăn.",
+        "ja": "食べたものによって異なります",
+        "translation": "Khác nhau tùy thứ đã ăn.",
+        "example": "結果は条件によって異なる。",
+        "exampleVi": "Kết quả khác tùy điều kiện."
+      },
+      {
+        "pattern": "～ことで",
+        "vi": "Bằng việc…",
+        "connection": "Vる＋ことで",
+        "nuance": "Nối phương pháp với khả năng suy đoán.",
+        "ja": "当てはめて考えることで",
+        "translation": "Bằng cách áp dụng để suy xét.",
+        "example": "比較することで違いがわかる。",
+        "exampleVi": "Bằng cách so sánh sẽ thấy khác biệt."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "何を食べていたのか",
+        "vi": "Loài khủng long này từng ăn gì?",
+        "role": "課題: câu hỏi nghiên cứu chưa giải đáp."
+      },
+      {
+        "ja": "分析しました",
+        "vi": "Phân tích những chỗ lồi lõm rất nhỏ trên bề mặt răng hóa thạch bằng công nghệ mới nhất.",
+        "role": "方法: bước phân tích."
+      },
+      {
+        "ja": "比べた",
+        "vi": "Đã so sánh với răng bò sát.",
+        "role": "比較: dùng mẫu đối chiếu."
+      },
+      {
+        "ja": "推測できる",
+        "vi": "Đã có thể suy đoán cụ thể.",
+        "role": "成果: phương pháp cho phép suy đoán, không công bố món ăn cụ thể."
+      }
+    ],
+    "biggestTrap": "Nhầm câu hỏi nghiên cứu với kết quả hoặc chọn địa điểm phát hiện.",
+    "transferableRule": "Tách mục tiêu, phương pháp, đối chiếu và kết quả; nhận diện bài đang giải thích cách nghiên cứu."
   }
 ]
