@@ -43759,5 +43759,1219 @@
     ],
     "biggestTrap": "Nhầm nhấn mạnh B với phủ nhận A.",
     "transferableRule": "もさることながら công nhận A và nhấn mạnh B; phản hồi cần giữ cả hai ưu điểm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 5,
+    "questionId": "n1-2022-07-m05-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m05-q1-9-printed.webp",
+      "public/choukai/source/n1-2022-07-m05-q1-10-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この部では新たに何をすることにしましたか？",
+      "vi": "Bộ phận này đã quyết định làm thêm việc gì mới?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "出席者の間で事前に意見を共有する",
+      "vi": "Chia sẻ ý kiến trước giữa những người dự"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "会議の議題を絞る",
+        "vi": "Thu hẹp chủ đề cuộc họp",
+        "analysis": "Sai: nữ 2 phản đối vì giảm chia sẻ thông tin, trưởng bộ phận thấy chủ đề đã phù hợp."
+      },
+      {
+        "index": 2,
+        "ja": "会議の終了時間を守る",
+        "vi": "Tuân thủ giờ kết thúc cuộc họp",
+        "analysis": "Sai: kinh nghiệm bộ phận khác cho thấy khó phát biểu; trưởng bộ phận bác bỏ."
+      },
+      {
+        "index": 3,
+        "ja": "事前に出席者に資料を送る",
+        "vi": "Gửi tài liệu trước cho người dự",
+        "analysis": "Sai: đã thực hiện, không phải việc mới."
+      },
+      {
+        "index": 4,
+        "ja": "出席者の間で事前に意見を共有する",
+        "vi": "Chia sẻ ý kiến trước giữa những người dự",
+        "analysis": "Đúng: gửi email ý kiến cho toàn bộ người dự từ cuộc họp tiếp theo."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "毎月、部内会議をやってるけど、会議に時間を取られ過ぎているという声がありますね。",
+        "highlight": "時間を取られ過ぎている",
+        "vi": "Hằng tháng có họp nội bộ, nhưng có ý kiến cho rằng họp chiếm quá nhiều thời gian.",
+        "analysis": "女1: Nêu vấn đề cần giải quyết."
+      },
+      {
+        "ja": "会議が長引くことも多いですし、議題をもう少し絞れないんでしょうか。",
+        "highlight": "議題をもう少し絞れない",
+        "vi": "Họp thường kéo dài, liệu có thể thu hẹp thêm chủ đề không?",
+        "analysis": "男: Đề xuất 1, chưa được chấp thuận."
+      },
+      {
+        "ja": "でも、減らし過ぎると、この部の課題が共有できなくなって、チームとしての仕事が難しくなると思います。",
+        "highlight": "課題が共有できなくなって",
+        "vi": "Nhưng giảm quá mức thì không chia sẻ được vấn đề của bộ phận, làm việc nhóm sẽ khó khăn.",
+        "analysis": "女2: Phản biện đề xuất 1."
+      },
+      {
+        "ja": "議題自体は毎回適切に設定されていると思いますよ。",
+        "highlight": "適切に設定されている",
+        "vi": "Tôi nghĩ chủ đề mỗi lần đã được đặt phù hợp.",
+        "analysis": "女1: Trưởng bộ phận không chọn thu hẹp chủ đề."
+      },
+      {
+        "ja": "じゃあ、会議の予定の終了時間になったら、必ず終わることを徹底するというのはどうですか。",
+        "highlight": "必ず終わることを徹底する",
+        "vi": "Vậy triệt để kết thúc đúng giờ dự kiến thì sao?",
+        "analysis": "男: Đề xuất 2."
+      },
+      {
+        "ja": "それ、他の部で前にやってましたが、みんな時間を気にして、意見が出にくくなったそうです。",
+        "highlight": "意見が出にくくなった",
+        "vi": "Bộ phận khác từng làm, nhưng nghe nói mọi người lo thời gian nên khó đưa ý kiến.",
+        "analysis": "女2: Phản biện đề xuất 2."
+      },
+      {
+        "ja": "それだと、意味がないですね。",
+        "highlight": "意味がない",
+        "vi": "Nếu vậy thì chẳng có ý nghĩa.",
+        "analysis": "女1: Bác bỏ đề xuất 2."
+      },
+      {
+        "ja": "会議の資料を事前に送っていただいていますが、資料に目を通すだけじゃなくて、意見や提案があれば、会議の出席者に前もって知らせておくというのはどうですか。",
+        "highlight": "出席者に前もって知らせておく",
+        "vi": "Tài liệu đã được gửi trước, nhưng ngoài đọc qua, nếu có ý kiến hay đề xuất thì báo trước cho người dự họp thì sao?",
+        "analysis": "女2: Phân biệt việc đang làm với đề xuất mới."
+      },
+      {
+        "ja": "どんな意見があるか共有されていれば、会議で話し合う時間が短縮されると思います。",
+        "highlight": "時間が短縮される",
+        "vi": "Nếu đã chia sẻ các ý kiến thì tôi nghĩ thời gian thảo luận sẽ được rút ngắn.",
+        "analysis": "女2: Lợi ích của đề xuất mới."
+      },
+      {
+        "ja": "会議の前に意見を取りまとめないといけなくなりますね。",
+        "highlight": "意見を取りまとめないと",
+        "vi": "Vậy sẽ phải tổng hợp ý kiến trước cuộc họp nhỉ.",
+        "analysis": "男: Suy diễn thêm một công việc chưa được quyết định."
+      },
+      {
+        "ja": "そこまでしなくても意見があれば出席者全員にメールで送っておいてもらえれば十分だと思います。じゃあ、次の会議からやってみましょう。",
+        "highlight": "次の会議からやってみましょう",
+        "vi": "Không cần đến mức đó, chỉ cần ai có ý kiến gửi email trước cho tất cả người dự là đủ. Vậy thử từ cuộc họp tới nhé.",
+        "analysis": "女1: Quyết định cuối: chia sẻ ý kiến trước, không cần tổng hợp tập trung."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1",
+        "meaning": "Nêu vấn đề cần giải quyết.",
+        "ja": "毎月、部内会議をやってるけど、会議に時間を取られ過ぎているという声がありますね。",
+        "vi": "Hằng tháng có họp nội bộ, nhưng có ý kiến cho rằng họp chiếm quá nhiều thời gian.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Đề xuất 1, chưa được chấp thuận.",
+        "ja": "会議が長引くことも多いですし、議題をもう少し絞れないんでしょうか。",
+        "vi": "Họp thường kéo dài, liệu có thể thu hẹp thêm chủ đề không?",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Phản biện đề xuất 1.",
+        "ja": "でも、減らし過ぎると、この部の課題が共有できなくなって、チームとしての仕事が難しくなると思います。",
+        "vi": "Nhưng giảm quá mức thì không chia sẻ được vấn đề của bộ phận, làm việc nhóm sẽ khó khăn.",
+        "key": true
+      },
+      {
+        "label": "女1",
+        "meaning": "Trưởng bộ phận không chọn thu hẹp chủ đề.",
+        "ja": "議題自体は毎回適切に設定されていると思いますよ。",
+        "vi": "Tôi nghĩ chủ đề mỗi lần đã được đặt phù hợp.",
+        "key": true
+      },
+      {
+        "label": "男",
+        "meaning": "Đề xuất 2.",
+        "ja": "じゃあ、会議の予定の終了時間になったら、必ず終わることを徹底するというのはどうですか。",
+        "vi": "Vậy triệt để kết thúc đúng giờ dự kiến thì sao?",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Phản biện đề xuất 2.",
+        "ja": "それ、他の部で前にやってましたが、みんな時間を気にして、意見が出にくくなったそうです。",
+        "vi": "Bộ phận khác từng làm, nhưng nghe nói mọi người lo thời gian nên khó đưa ý kiến.",
+        "key": true
+      },
+      {
+        "label": "女1",
+        "meaning": "Bác bỏ đề xuất 2.",
+        "ja": "それだと、意味がないですね。",
+        "vi": "Nếu vậy thì chẳng có ý nghĩa.",
+        "key": true
+      },
+      {
+        "label": "女2",
+        "meaning": "Phân biệt việc đang làm với đề xuất mới.",
+        "ja": "会議の資料を事前に送っていただいていますが、資料に目を通すだけじゃなくて、意見や提案があれば、会議の出席者に前もって知らせておくというのはどうですか。",
+        "vi": "Tài liệu đã được gửi trước, nhưng ngoài đọc qua, nếu có ý kiến hay đề xuất thì báo trước cho người dự họp thì sao?",
+        "key": true
+      },
+      {
+        "label": "女2",
+        "meaning": "Lợi ích của đề xuất mới.",
+        "ja": "どんな意見があるか共有されていれば、会議で話し合う時間が短縮されると思います。",
+        "vi": "Nếu đã chia sẻ các ý kiến thì tôi nghĩ thời gian thảo luận sẽ được rút ngắn.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Suy diễn thêm một công việc chưa được quyết định.",
+        "ja": "会議の前に意見を取りまとめないといけなくなりますね。",
+        "vi": "Vậy sẽ phải tổng hợp ý kiến trước cuộc họp nhỉ.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "Quyết định cuối: chia sẻ ý kiến trước, không cần tổng hợp tập trung.",
+        "ja": "そこまでしなくても意見があれば出席者全員にメールで送っておいてもらえれば十分だと思います。じゃあ、次の会議からやってみましょう。",
+        "vi": "Không cần đến mức đó, chỉ cần ai có ý kiến gửi email trước cho tất cả người dự là đủ. Vậy thử từ cuộc họp tới nhé.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "部内会議",
+        "reading": "ぶないかいぎ",
+        "vi": "Họp nội bộ bộ phận"
+      },
+      {
+        "ja": "長引く",
+        "reading": "ながびく",
+        "vi": "Kéo dài"
+      },
+      {
+        "ja": "議題",
+        "reading": "ぎだい",
+        "vi": "Chủ đề nghị sự"
+      },
+      {
+        "ja": "絞る",
+        "reading": "しぼる",
+        "vi": "Thu hẹp"
+      },
+      {
+        "ja": "共有",
+        "reading": "きょうゆう",
+        "vi": "Chia sẻ"
+      },
+      {
+        "ja": "徹底する",
+        "reading": "てっていする",
+        "vi": "Thực hiện triệt để"
+      },
+      {
+        "ja": "目を通す",
+        "reading": "めをとおす",
+        "vi": "Đọc qua"
+      },
+      {
+        "ja": "出席者",
+        "reading": "しゅっせきしゃ",
+        "vi": "Người tham dự"
+      },
+      {
+        "ja": "前もって",
+        "reading": "まえもって",
+        "vi": "Trước"
+      },
+      {
+        "ja": "短縮",
+        "reading": "たんしゅく",
+        "vi": "Rút ngắn"
+      },
+      {
+        "ja": "取りまとめる",
+        "reading": "とりまとめる",
+        "vi": "Tổng hợp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～過ぎる",
+        "vi": "Quá mức",
+        "connection": "V masu bỏ ます＋過ぎる",
+        "nuance": "Mức độ vượt giới hạn.",
+        "ja": "減らし過ぎると",
+        "translation": "Nếu giảm quá mức.",
+        "example": "働き過ぎると疲れる。",
+        "exampleVi": "Làm quá nhiều sẽ mệt."
+      },
+      {
+        "pattern": "～というのはどうですか",
+        "vi": "Làm… thì sao?",
+        "connection": "Vる＋というのはどうですか",
+        "nuance": "Đưa đề xuất, chưa phải quyết định.",
+        "ja": "徹底するというのはどうですか",
+        "translation": "Thực hiện triệt để thì sao?",
+        "example": "事前に確認するというのはどうですか。",
+        "exampleVi": "Kiểm tra trước thì sao?"
+      },
+      {
+        "pattern": "～だけじゃなくて",
+        "vi": "Không chỉ… mà còn…",
+        "connection": "Vる／N＋だけではなくて",
+        "nuance": "Thêm hành động mới vào việc đã có.",
+        "ja": "資料に目を通すだけじゃなくて",
+        "translation": "Không chỉ đọc qua tài liệu.",
+        "example": "読むだけでなく意見も出す。",
+        "exampleVi": "Không chỉ đọc mà còn đưa ý kiến."
+      },
+      {
+        "pattern": "～てもらえれば十分",
+        "vi": "Chỉ cần được… là đủ",
+        "connection": "Vて＋もらえれば十分",
+        "nuance": "Giới hạn yêu cầu ở mức đủ.",
+        "ja": "送っておいてもらえれば十分",
+        "translation": "Chỉ cần được gửi trước là đủ.",
+        "example": "連絡してもらえれば十分です。",
+        "exampleVi": "Chỉ cần được báo là đủ."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "やってるけど",
+        "standard": "やっているけれど",
+        "vi": "Đang làm nhưng"
+      },
+      {
+        "ja": "絞れないんでしょうか",
+        "standard": "絞れないのでしょうか",
+        "vi": "Liệu không thể thu hẹp sao?"
+      },
+      {
+        "ja": "やってましたが",
+        "standard": "やっていましたが",
+        "vi": "Đã làm nhưng"
+      },
+      {
+        "ja": "だけじゃなくて",
+        "standard": "だけではなくて",
+        "vi": "Không chỉ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "時間を取られ過ぎている",
+        "vi": "Hằng tháng có họp nội bộ, nhưng có ý kiến cho rằng họp chiếm quá nhiều thời gian.",
+        "role": "女1: Nêu vấn đề cần giải quyết."
+      },
+      {
+        "ja": "議題をもう少し絞れない",
+        "vi": "Họp thường kéo dài, liệu có thể thu hẹp thêm chủ đề không?",
+        "role": "男: Đề xuất 1, chưa được chấp thuận."
+      },
+      {
+        "ja": "課題が共有できなくなって",
+        "vi": "Nhưng giảm quá mức thì không chia sẻ được vấn đề của bộ phận, làm việc nhóm sẽ khó khăn.",
+        "role": "女2: Phản biện đề xuất 1."
+      },
+      {
+        "ja": "適切に設定されている",
+        "vi": "Tôi nghĩ chủ đề mỗi lần đã được đặt phù hợp.",
+        "role": "女1: Trưởng bộ phận không chọn thu hẹp chủ đề."
+      },
+      {
+        "ja": "必ず終わることを徹底する",
+        "vi": "Vậy triệt để kết thúc đúng giờ dự kiến thì sao?",
+        "role": "男: Đề xuất 2."
+      },
+      {
+        "ja": "意見が出にくくなった",
+        "vi": "Bộ phận khác từng làm, nhưng nghe nói mọi người lo thời gian nên khó đưa ý kiến.",
+        "role": "女2: Phản biện đề xuất 2."
+      },
+      {
+        "ja": "意味がない",
+        "vi": "Nếu vậy thì chẳng có ý nghĩa.",
+        "role": "女1: Bác bỏ đề xuất 2."
+      },
+      {
+        "ja": "出席者に前もって知らせておく",
+        "vi": "Tài liệu đã được gửi trước, nhưng ngoài đọc qua, nếu có ý kiến hay đề xuất thì báo trước cho người dự họp thì sao?",
+        "role": "女2: Phân biệt việc đang làm với đề xuất mới."
+      },
+      {
+        "ja": "時間が短縮される",
+        "vi": "Nếu đã chia sẻ các ý kiến thì tôi nghĩ thời gian thảo luận sẽ được rút ngắn.",
+        "role": "女2: Lợi ích của đề xuất mới."
+      },
+      {
+        "ja": "意見を取りまとめないと",
+        "vi": "Vậy sẽ phải tổng hợp ý kiến trước cuộc họp nhỉ.",
+        "role": "男: Suy diễn thêm một công việc chưa được quyết định."
+      },
+      {
+        "ja": "次の会議からやってみましょう",
+        "vi": "Không cần đến mức đó, chỉ cần ai có ý kiến gửi email trước cho tất cả người dự là đủ. Vậy thử từ cuộc họp tới nhé.",
+        "role": "女1: Quyết định cuối: chia sẻ ý kiến trước, không cần tổng hợp tập trung."
+      }
+    ],
+    "biggestTrap": "Chọn việc gửi tài liệu vì nghe 事前に hoặc chọn đề xuất đầu tiên mà bỏ qua phản biện.",
+    "transferableRule": "Lập chuỗi đề xuất → phản biện → chấp thuận. Với 新たに, loại việc đã thực hiện; quyết định cuối của người có thẩm quyền là trọng tâm."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 5,
+    "questionId": "n1-2022-07-m05-q2-1",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m05-q2-1-9-printed.webp",
+      "public/choukai/source/n1-2022-07-m05-g2-11-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の人はどの部屋へ行きますか。",
+      "vi": "Người nam sẽ đến phòng nào?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "杉山先生で",
+      "vi": "Phòng thầy Sugiyama"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "川西先生で",
+        "vi": "Phòng thầy Kawanishi",
+        "analysis": "Sai: phòng bệnh, ngủ và dinh dưỡng là ưu tiên của nữ."
+      },
+      {
+        "index": 2,
+        "ja": "杉山先生で",
+        "vi": "Phòng thầy Sugiyama",
+        "analysis": "Đúng: tâm lý người cao tuổi và cách ứng phó khớp mong muốn giúp mẹ phấn chấn."
+      },
+      {
+        "index": 3,
+        "ja": "高橋先生で",
+        "vi": "Phòng thầy Takahashi",
+        "analysis": "Sai: nam mới tập gym nhưng đây chỉ là dự đoán của nữ, sau đó nam chuyển sang vấn đề của mẹ."
+      },
+      {
+        "index": 4,
+        "ja": "池田先生で",
+        "vi": "Phòng thầy Ikeda",
+        "analysis": "Sai: nam không tìm thông tin điều trị bệnh."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まず１番の部屋は、予防医学の見地から睡眠や栄養について紹介していただいた川西先生です。",
+        "highlight": "予防医学の見地から睡眠や栄養",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "analysis": "女1: Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng."
+      },
+      {
+        "ja": "２番の部屋は、高齢者の心の問題とその対応についてお話しされた杉山先生です。",
+        "highlight": "高齢者の心の問題とその対応",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "analysis": "女1: Phòng 2: tâm lý người cao tuổi."
+      },
+      {
+        "ja": "３番の部屋は、丈夫な身体を作る体操についてお話しくださったスポーツトレーナーの高橋先生です。",
+        "highlight": "丈夫な身体を作る体操",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "analysis": "女1: Phòng 3: rèn luyện thể lực."
+      },
+      {
+        "ja": "４番の部屋は、病気の治療法に関する最新情報についてお話しくださった池田先生です。",
+        "highlight": "病気の治療法に関する最新情報",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "analysis": "女1: Phòng 4: điều trị, không phải phòng bệnh."
+      },
+      {
+        "ja": "私、最近、スポーツジムに通い始めたんですけど、頑張って続けようと思いましたよ。",
+        "highlight": "スポーツジムに通い始めた",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "analysis": "男: Sở thích ban đầu, chưa phải lựa chọn phòng."
+      },
+      {
+        "ja": "じゃあ、第二部はスポーツトレーナーの先生の所に行くんですか。",
+        "highlight": "スポーツトレーナーの先生の所",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "analysis": "女2: Nữ dự đoán nam chọn phòng 3."
+      },
+      {
+        "ja": "実は最近よく母が年をとってできないことが増えてきたって落ち込んでて。",
+        "highlight": "母が年をとってできないことが増えてきたって落ち込んでて",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "analysis": "男: Chuyển hướng sang vấn đề tâm lý của mẹ."
+      },
+      {
+        "ja": "だから、母を少しでも元気づける方法を聞きたいと思ってるんです。",
+        "highlight": "母を少しでも元気づける方法",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "analysis": "男: Tiêu chí quyết định của nam: phòng 2."
+      },
+      {
+        "ja": "私は病気を未然に防ぐ方法について話を聞こうと思ってます。",
+        "highlight": "病気を未然に防ぐ方法",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "analysis": "女2: Tiêu chí quyết định của nữ: phòng 1."
+      },
+      {
+        "ja": "最近、頭痛がひどくて病院に行って検査を受けたんです。",
+        "highlight": "病院に行って検査を受けた",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "analysis": "女2: Bối cảnh dễ gây nhiễu sang điều trị."
+      },
+      {
+        "ja": "結局、特に何も悪い所は見つからなくて…。寝不足が続いて疲れがたまってただけみたいなんですけど。",
+        "highlight": "寝不足が続いて疲れがたまってた",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "analysis": "女2: Không có bệnh được phát hiện; trọng tâm là sinh hoạt."
+      },
+      {
+        "ja": "でもあらためて睡眠とか、日々の生活習慣って大事だなと思うようになって……。だからその話を聞きに行こうと思ってます。",
+        "highlight": "睡眠とか、日々の生活習慣って大事",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "analysis": "女2: Xác nhận lựa chọn phòng 1."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1",
+        "meaning": "Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng.",
+        "ja": "まず１番の部屋は、予防医学の見地から睡眠や栄養について紹介していただいた川西先生です。",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 2: tâm lý người cao tuổi.",
+        "ja": "２番の部屋は、高齢者の心の問題とその対応についてお話しされた杉山先生です。",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "key": true
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 3: rèn luyện thể lực.",
+        "ja": "３番の部屋は、丈夫な身体を作る体操についてお話しくださったスポーツトレーナーの高橋先生です。",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 4: điều trị, không phải phòng bệnh.",
+        "ja": "４番の部屋は、病気の治療法に関する最新情報についてお話しくださった池田先生です。",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Sở thích ban đầu, chưa phải lựa chọn phòng.",
+        "ja": "私、最近、スポーツジムに通い始めたんですけど、頑張って続けようと思いましたよ。",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Nữ dự đoán nam chọn phòng 3.",
+        "ja": "じゃあ、第二部はスポーツトレーナーの先生の所に行くんですか。",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Chuyển hướng sang vấn đề tâm lý của mẹ.",
+        "ja": "実は最近よく母が年をとってできないことが増えてきたって落ち込んでて。",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "key": true
+      },
+      {
+        "label": "男",
+        "meaning": "Tiêu chí quyết định của nam: phòng 2.",
+        "ja": "だから、母を少しでも元気づける方法を聞きたいと思ってるんです。",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "key": true
+      },
+      {
+        "label": "女2",
+        "meaning": "Tiêu chí quyết định của nữ: phòng 1.",
+        "ja": "私は病気を未然に防ぐ方法について話を聞こうと思ってます。",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Bối cảnh dễ gây nhiễu sang điều trị.",
+        "ja": "最近、頭痛がひどくて病院に行って検査を受けたんです。",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Không có bệnh được phát hiện; trọng tâm là sinh hoạt.",
+        "ja": "結局、特に何も悪い所は見つからなくて…。寝不足が続いて疲れがたまってただけみたいなんですけど。",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Xác nhận lựa chọn phòng 1.",
+        "ja": "でもあらためて睡眠とか、日々の生活習慣って大事だなと思うようになって……。だからその話を聞きに行こうと思ってます。",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "予防医学",
+        "reading": "よぼういがく",
+        "vi": "Y học dự phòng"
+      },
+      {
+        "ja": "見地",
+        "reading": "けんち",
+        "vi": "Góc độ"
+      },
+      {
+        "ja": "栄養",
+        "reading": "えいよう",
+        "vi": "Dinh dưỡng"
+      },
+      {
+        "ja": "高齢者",
+        "reading": "こうれいしゃ",
+        "vi": "Người cao tuổi"
+      },
+      {
+        "ja": "対応",
+        "reading": "たいおう",
+        "vi": "Ứng phó"
+      },
+      {
+        "ja": "丈夫",
+        "reading": "じょうぶ",
+        "vi": "Khỏe mạnh"
+      },
+      {
+        "ja": "治療法",
+        "reading": "ちりょうほう",
+        "vi": "Phương pháp điều trị"
+      },
+      {
+        "ja": "落ち込む",
+        "reading": "おちこむ",
+        "vi": "Buồn, suy sụp"
+      },
+      {
+        "ja": "元気づける",
+        "reading": "げんきづける",
+        "vi": "Động viên"
+      },
+      {
+        "ja": "未然に防ぐ",
+        "reading": "みぜんにふせぐ",
+        "vi": "Ngăn ngừa trước khi xảy ra"
+      },
+      {
+        "ja": "寝不足",
+        "reading": "ねぶそく",
+        "vi": "Thiếu ngủ"
+      },
+      {
+        "ja": "疲れがたまる",
+        "reading": "つかれがたまる",
+        "vi": "Tích tụ mệt mỏi"
+      },
+      {
+        "ja": "生活習慣",
+        "reading": "せいかつしゅうかん",
+        "vi": "Thói quen sinh hoạt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～の見地から",
+        "vi": "Từ góc độ…",
+        "connection": "Nの＋見地から",
+        "nuance": "Nêu góc nhìn chuyên môn.",
+        "ja": "予防医学の見地から",
+        "translation": "Từ góc độ y học dự phòng.",
+        "example": "安全性の見地から検討する。",
+        "exampleVi": "Xem xét từ góc độ an toàn."
+      },
+      {
+        "pattern": "～始める",
+        "vi": "Bắt đầu làm…",
+        "connection": "V masu bỏ ます＋始める",
+        "nuance": "Khởi đầu hành động, không tự xác định lựa chọn sau đó.",
+        "ja": "通い始めた",
+        "translation": "Bắt đầu đi tập.",
+        "example": "日本語を学び始めた。",
+        "exampleVi": "Bắt đầu học tiếng Nhật."
+      },
+      {
+        "pattern": "～てきた",
+        "vi": "Dần… đến hiện tại",
+        "connection": "Vて＋きた",
+        "nuance": "Thay đổi tích lũy theo thời gian.",
+        "ja": "できないことが増えてきた",
+        "translation": "Việc không làm được ngày càng tăng.",
+        "example": "利用者が増えてきた。",
+        "exampleVi": "Người sử dụng ngày càng tăng."
+      },
+      {
+        "pattern": "～でも",
+        "vi": "Dù chỉ…",
+        "connection": "少し＋でも",
+        "nuance": "Nhấn mạnh mức tối thiểu mong muốn.",
+        "ja": "少しでも元気づける",
+        "translation": "Động viên dù chỉ một chút.",
+        "example": "少しでも役に立ちたい。",
+        "exampleVi": "Muốn giúp ích dù chỉ một chút."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Dần trở nên…",
+        "connection": "Vる＋ようになる",
+        "nuance": "Thay đổi nhận thức hoặc hành vi.",
+        "ja": "大事だなと思うようになって",
+        "translation": "Dần nhận ra là quan trọng.",
+        "example": "健康を意識するようになった。",
+        "exampleVi": "Dần có ý thức về sức khỏe."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "通い始めたんですけど",
+        "standard": "通い始めたのですけれど",
+        "vi": "Đã bắt đầu đi tập nhưng"
+      },
+      {
+        "ja": "増えてきたって",
+        "standard": "増えてきたと",
+        "vi": "Nói rằng ngày càng tăng"
+      },
+      {
+        "ja": "落ち込んでて",
+        "standard": "落ち込んでいて",
+        "vi": "Đang buồn"
+      },
+      {
+        "ja": "思ってるんです",
+        "standard": "思っているのです",
+        "vi": "Đang nghĩ"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "予防医学の見地から睡眠や栄養",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "role": "女1: Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng."
+      },
+      {
+        "ja": "高齢者の心の問題とその対応",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "role": "女1: Phòng 2: tâm lý người cao tuổi."
+      },
+      {
+        "ja": "丈夫な身体を作る体操",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "role": "女1: Phòng 3: rèn luyện thể lực."
+      },
+      {
+        "ja": "病気の治療法に関する最新情報",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "role": "女1: Phòng 4: điều trị, không phải phòng bệnh."
+      },
+      {
+        "ja": "スポーツジムに通い始めた",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "role": "男: Sở thích ban đầu, chưa phải lựa chọn phòng."
+      },
+      {
+        "ja": "スポーツトレーナーの先生の所",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "role": "女2: Nữ dự đoán nam chọn phòng 3."
+      },
+      {
+        "ja": "母が年をとってできないことが増えてきたって落ち込んでて",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "role": "男: Chuyển hướng sang vấn đề tâm lý của mẹ."
+      },
+      {
+        "ja": "母を少しでも元気づける方法",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "role": "男: Tiêu chí quyết định của nam: phòng 2."
+      },
+      {
+        "ja": "病気を未然に防ぐ方法",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "role": "女2: Tiêu chí quyết định của nữ: phòng 1."
+      },
+      {
+        "ja": "病院に行って検査を受けた",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "role": "女2: Bối cảnh dễ gây nhiễu sang điều trị."
+      },
+      {
+        "ja": "寝不足が続いて疲れがたまってた",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "role": "女2: Không có bệnh được phát hiện; trọng tâm là sinh hoạt."
+      },
+      {
+        "ja": "睡眠とか、日々の生活習慣って大事",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "role": "女2: Xác nhận lựa chọn phòng 1."
+      }
+    ],
+    "biggestTrap": "Chọn phòng 3 vì nghe nam mới tập gym hoặc vì nữ hỏi có đi gặp huấn luyện viên không.",
+    "transferableRule": "Tách lời dự đoán của người khác khỏi ý định chính chủ. 実は mở thông tin mới, だから nối vấn đề của mẹ với mục tiêu 元気づける; ghép với 高齢者の心の問題."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-07",
+    "mondai": 5,
+    "questionId": "n1-2022-07-m05-q2-2",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-07-m05-q2-2-9-printed.webp",
+      "public/choukai/source/n1-2022-07-m05-g2-11-guide.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はどの部屋に行きますか。",
+      "vi": "Người nữ sẽ đến phòng nào?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "川西先生で",
+      "vi": "Phòng thầy Kawanishi"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "川西先生で",
+        "vi": "Phòng thầy Kawanishi",
+        "analysis": "Đúng: y học dự phòng, giấc ngủ và dinh dưỡng khớp mong muốn phòng bệnh và cải thiện sinh hoạt."
+      },
+      {
+        "index": 2,
+        "ja": "杉山先生で",
+        "vi": "Phòng thầy Sugiyama",
+        "analysis": "Sai: vấn đề tâm lý người cao tuổi là nhu cầu của nam."
+      },
+      {
+        "index": 3,
+        "ja": "高橋先生で",
+        "vi": "Phòng thầy Takahashi",
+        "analysis": "Sai: nữ chỉ gợi ý phòng huấn luyện viên cho nam, không chọn cho mình."
+      },
+      {
+        "index": 4,
+        "ja": "池田先生で",
+        "vi": "Phòng thầy Ikeda",
+        "analysis": "Sai: đã đi khám nhưng không phát hiện bất thường; mục tiêu là phòng bệnh, không phải điều trị."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "まず１番の部屋は、予防医学の見地から睡眠や栄養について紹介していただいた川西先生です。",
+        "highlight": "予防医学の見地から睡眠や栄養",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "analysis": "女1: Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng."
+      },
+      {
+        "ja": "２番の部屋は、高齢者の心の問題とその対応についてお話しされた杉山先生です。",
+        "highlight": "高齢者の心の問題とその対応",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "analysis": "女1: Phòng 2: tâm lý người cao tuổi."
+      },
+      {
+        "ja": "３番の部屋は、丈夫な身体を作る体操についてお話しくださったスポーツトレーナーの高橋先生です。",
+        "highlight": "丈夫な身体を作る体操",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "analysis": "女1: Phòng 3: rèn luyện thể lực."
+      },
+      {
+        "ja": "４番の部屋は、病気の治療法に関する最新情報についてお話しくださった池田先生です。",
+        "highlight": "病気の治療法に関する最新情報",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "analysis": "女1: Phòng 4: điều trị, không phải phòng bệnh."
+      },
+      {
+        "ja": "私、最近、スポーツジムに通い始めたんですけど、頑張って続けようと思いましたよ。",
+        "highlight": "スポーツジムに通い始めた",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "analysis": "男: Sở thích ban đầu, chưa phải lựa chọn phòng."
+      },
+      {
+        "ja": "じゃあ、第二部はスポーツトレーナーの先生の所に行くんですか。",
+        "highlight": "スポーツトレーナーの先生の所",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "analysis": "女2: Nữ dự đoán nam chọn phòng 3."
+      },
+      {
+        "ja": "実は最近よく母が年をとってできないことが増えてきたって落ち込んでて。",
+        "highlight": "母が年をとってできないことが増えてきたって落ち込んでて",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "analysis": "男: Chuyển hướng sang vấn đề tâm lý của mẹ."
+      },
+      {
+        "ja": "だから、母を少しでも元気づける方法を聞きたいと思ってるんです。",
+        "highlight": "母を少しでも元気づける方法",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "analysis": "男: Tiêu chí quyết định của nam: phòng 2."
+      },
+      {
+        "ja": "私は病気を未然に防ぐ方法について話を聞こうと思ってます。",
+        "highlight": "病気を未然に防ぐ方法",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "analysis": "女2: Tiêu chí quyết định của nữ: phòng 1."
+      },
+      {
+        "ja": "最近、頭痛がひどくて病院に行って検査を受けたんです。",
+        "highlight": "病院に行って検査を受けた",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "analysis": "女2: Bối cảnh dễ gây nhiễu sang điều trị."
+      },
+      {
+        "ja": "結局、特に何も悪い所は見つからなくて…。寝不足が続いて疲れがたまってただけみたいなんですけど。",
+        "highlight": "寝不足が続いて疲れがたまってた",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "analysis": "女2: Không có bệnh được phát hiện; trọng tâm là sinh hoạt."
+      },
+      {
+        "ja": "でもあらためて睡眠とか、日々の生活習慣って大事だなと思うようになって……。だからその話を聞きに行こうと思ってます。",
+        "highlight": "睡眠とか、日々の生活習慣って大事",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "analysis": "女2: Xác nhận lựa chọn phòng 1."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "女1",
+        "meaning": "Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng.",
+        "ja": "まず１番の部屋は、予防医学の見地から睡眠や栄養について紹介していただいた川西先生です。",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "key": true
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 2: tâm lý người cao tuổi.",
+        "ja": "２番の部屋は、高齢者の心の問題とその対応についてお話しされた杉山先生です。",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 3: rèn luyện thể lực.",
+        "ja": "３番の部屋は、丈夫な身体を作る体操についてお話しくださったスポーツトレーナーの高橋先生です。",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "key": false
+      },
+      {
+        "label": "女1",
+        "meaning": "Phòng 4: điều trị, không phải phòng bệnh.",
+        "ja": "４番の部屋は、病気の治療法に関する最新情報についてお話しくださった池田先生です。",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Sở thích ban đầu, chưa phải lựa chọn phòng.",
+        "ja": "私、最近、スポーツジムに通い始めたんですけど、頑張って続けようと思いましたよ。",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Nữ dự đoán nam chọn phòng 3.",
+        "ja": "じゃあ、第二部はスポーツトレーナーの先生の所に行くんですか。",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Chuyển hướng sang vấn đề tâm lý của mẹ.",
+        "ja": "実は最近よく母が年をとってできないことが増えてきたって落ち込んでて。",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "key": false
+      },
+      {
+        "label": "男",
+        "meaning": "Tiêu chí quyết định của nam: phòng 2.",
+        "ja": "だから、母を少しでも元気づける方法を聞きたいと思ってるんです。",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Tiêu chí quyết định của nữ: phòng 1.",
+        "ja": "私は病気を未然に防ぐ方法について話を聞こうと思ってます。",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "key": true
+      },
+      {
+        "label": "女2",
+        "meaning": "Bối cảnh dễ gây nhiễu sang điều trị.",
+        "ja": "最近、頭痛がひどくて病院に行って検査を受けたんです。",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "key": false
+      },
+      {
+        "label": "女2",
+        "meaning": "Không có bệnh được phát hiện; trọng tâm là sinh hoạt.",
+        "ja": "結局、特に何も悪い所は見つからなくて…。寝不足が続いて疲れがたまってただけみたいなんですけど。",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "key": true
+      },
+      {
+        "label": "女2",
+        "meaning": "Xác nhận lựa chọn phòng 1.",
+        "ja": "でもあらためて睡眠とか、日々の生活習慣って大事だなと思うようになって……。だからその話を聞きに行こうと思ってます。",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "予防医学",
+        "reading": "よぼういがく",
+        "vi": "Y học dự phòng"
+      },
+      {
+        "ja": "見地",
+        "reading": "けんち",
+        "vi": "Góc độ"
+      },
+      {
+        "ja": "栄養",
+        "reading": "えいよう",
+        "vi": "Dinh dưỡng"
+      },
+      {
+        "ja": "高齢者",
+        "reading": "こうれいしゃ",
+        "vi": "Người cao tuổi"
+      },
+      {
+        "ja": "対応",
+        "reading": "たいおう",
+        "vi": "Ứng phó"
+      },
+      {
+        "ja": "丈夫",
+        "reading": "じょうぶ",
+        "vi": "Khỏe mạnh"
+      },
+      {
+        "ja": "治療法",
+        "reading": "ちりょうほう",
+        "vi": "Phương pháp điều trị"
+      },
+      {
+        "ja": "落ち込む",
+        "reading": "おちこむ",
+        "vi": "Buồn, suy sụp"
+      },
+      {
+        "ja": "元気づける",
+        "reading": "げんきづける",
+        "vi": "Động viên"
+      },
+      {
+        "ja": "未然に防ぐ",
+        "reading": "みぜんにふせぐ",
+        "vi": "Ngăn ngừa trước khi xảy ra"
+      },
+      {
+        "ja": "寝不足",
+        "reading": "ねぶそく",
+        "vi": "Thiếu ngủ"
+      },
+      {
+        "ja": "疲れがたまる",
+        "reading": "つかれがたまる",
+        "vi": "Tích tụ mệt mỏi"
+      },
+      {
+        "ja": "生活習慣",
+        "reading": "せいかつしゅうかん",
+        "vi": "Thói quen sinh hoạt"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～の見地から",
+        "vi": "Từ góc độ…",
+        "connection": "Nの＋見地から",
+        "nuance": "Nêu góc nhìn chuyên môn.",
+        "ja": "予防医学の見地から",
+        "translation": "Từ góc độ y học dự phòng.",
+        "example": "安全性の見地から検討する。",
+        "exampleVi": "Xem xét từ góc độ an toàn."
+      },
+      {
+        "pattern": "～始める",
+        "vi": "Bắt đầu làm…",
+        "connection": "V masu bỏ ます＋始める",
+        "nuance": "Khởi đầu hành động, không tự xác định lựa chọn sau đó.",
+        "ja": "通い始めた",
+        "translation": "Bắt đầu đi tập.",
+        "example": "日本語を学び始めた。",
+        "exampleVi": "Bắt đầu học tiếng Nhật."
+      },
+      {
+        "pattern": "～てきた",
+        "vi": "Dần… đến hiện tại",
+        "connection": "Vて＋きた",
+        "nuance": "Thay đổi tích lũy theo thời gian.",
+        "ja": "できないことが増えてきた",
+        "translation": "Việc không làm được ngày càng tăng.",
+        "example": "利用者が増えてきた。",
+        "exampleVi": "Người sử dụng ngày càng tăng."
+      },
+      {
+        "pattern": "～でも",
+        "vi": "Dù chỉ…",
+        "connection": "少し＋でも",
+        "nuance": "Nhấn mạnh mức tối thiểu mong muốn.",
+        "ja": "少しでも元気づける",
+        "translation": "Động viên dù chỉ một chút.",
+        "example": "少しでも役に立ちたい。",
+        "exampleVi": "Muốn giúp ích dù chỉ một chút."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Dần trở nên…",
+        "connection": "Vる＋ようになる",
+        "nuance": "Thay đổi nhận thức hoặc hành vi.",
+        "ja": "大事だなと思うようになって",
+        "translation": "Dần nhận ra là quan trọng.",
+        "example": "健康を意識するようになった。",
+        "exampleVi": "Dần có ý thức về sức khỏe."
+      },
+      {
+        "pattern": "～だけみたい",
+        "vi": "Có vẻ chỉ…",
+        "connection": "Thể thường＋だけみたい",
+        "nuance": "Giới hạn nguyên nhân theo nhận định chưa tuyệt đối.",
+        "ja": "疲れがたまってただけみたい",
+        "translation": "Có vẻ chỉ là tích tụ mệt mỏi.",
+        "example": "少し疲れただけみたいだ。",
+        "exampleVi": "Có vẻ chỉ hơi mệt."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "思ってます",
+        "standard": "思っています",
+        "vi": "Đang nghĩ"
+      },
+      {
+        "ja": "受けたんです",
+        "standard": "受けたのです",
+        "vi": "Đã kiểm tra"
+      },
+      {
+        "ja": "たまってた",
+        "standard": "たまっていた",
+        "vi": "Đã tích tụ"
+      },
+      {
+        "ja": "生活習慣って",
+        "standard": "生活習慣は",
+        "vi": "Về thói quen sinh hoạt"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "予防医学の見地から睡眠や栄養",
+        "vi": "Phòng 1 là thầy Kawanishi, đã giới thiệu giấc ngủ và dinh dưỡng từ góc độ y học dự phòng.",
+        "role": "女1: Phòng 1: phòng bệnh, giấc ngủ, dinh dưỡng."
+      },
+      {
+        "ja": "高齢者の心の問題とその対応",
+        "vi": "Phòng 2 là thầy Sugiyama, đã nói về vấn đề tâm lý người cao tuổi và cách ứng phó.",
+        "role": "女1: Phòng 2: tâm lý người cao tuổi."
+      },
+      {
+        "ja": "丈夫な身体を作る体操",
+        "vi": "Phòng 3 là huấn luyện viên Takahashi, đã nói về bài tập giúp cơ thể khỏe mạnh.",
+        "role": "女1: Phòng 3: rèn luyện thể lực."
+      },
+      {
+        "ja": "病気の治療法に関する最新情報",
+        "vi": "Phòng 4 là thầy Ikeda, đã nói về thông tin mới nhất liên quan đến phương pháp điều trị bệnh.",
+        "role": "女1: Phòng 4: điều trị, không phải phòng bệnh."
+      },
+      {
+        "ja": "スポーツジムに通い始めた",
+        "vi": "Gần đây tôi bắt đầu đi tập gym và nghĩ sẽ cố gắng tiếp tục.",
+        "role": "男: Sở thích ban đầu, chưa phải lựa chọn phòng."
+      },
+      {
+        "ja": "スポーツトレーナーの先生の所",
+        "vi": "Vậy phần hai anh sẽ đến chỗ huấn luyện viên à?",
+        "role": "女2: Nữ dự đoán nam chọn phòng 3."
+      },
+      {
+        "ja": "母が年をとってできないことが増えてきたって落ち込んでて",
+        "vi": "Thực ra gần đây mẹ tôi hay buồn vì tuổi cao khiến ngày càng nhiều việc không làm được.",
+        "role": "男: Chuyển hướng sang vấn đề tâm lý của mẹ."
+      },
+      {
+        "ja": "母を少しでも元気づける方法",
+        "vi": "Vì vậy tôi muốn nghe cách giúp mẹ phấn chấn hơn dù chỉ một chút.",
+        "role": "男: Tiêu chí quyết định của nam: phòng 2."
+      },
+      {
+        "ja": "病気を未然に防ぐ方法",
+        "vi": "Tôi định nghe về cách phòng bệnh trước khi xảy ra.",
+        "role": "女2: Tiêu chí quyết định của nữ: phòng 1."
+      },
+      {
+        "ja": "病院に行って検査を受けた",
+        "vi": "Gần đây đau đầu dữ dội nên tôi đến bệnh viện kiểm tra.",
+        "role": "女2: Bối cảnh dễ gây nhiễu sang điều trị."
+      },
+      {
+        "ja": "寝不足が続いて疲れがたまってた",
+        "vi": "Cuối cùng không phát hiện bất thường gì. Có vẻ chỉ vì thiếu ngủ kéo dài và tích tụ mệt mỏi.",
+        "role": "女2: Không có bệnh được phát hiện; trọng tâm là sinh hoạt."
+      },
+      {
+        "ja": "睡眠とか、日々の生活習慣って大事",
+        "vi": "Nhưng tôi lại nhận ra giấc ngủ và thói quen sinh hoạt hằng ngày rất quan trọng. Vì vậy tôi định đi nghe về chuyện đó.",
+        "role": "女2: Xác nhận lựa chọn phòng 1."
+      }
+    ],
+    "biggestTrap": "Chọn phòng 4 vì nghe 頭痛・病院・検査 mà bỏ qua kết quả không có bất thường và mục tiêu phòng bệnh.",
+    "transferableRule": "Phân biệt nguyên nhân kể chuyện với mục tiêu lựa chọn. 未然に防ぐ và 睡眠・生活習慣 khớp 予防医学, không phải 治療法."
   }
 ]
