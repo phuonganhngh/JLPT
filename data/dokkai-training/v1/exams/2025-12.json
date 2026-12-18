@@ -52,29 +52,33 @@
             "text": "自動車メーカーが、製造・販売した自動車に不具合が見つかったとして、無償で修理をするリコールを行うことはよくあります。",
             "chunks": [
               {
-                "text": "自動車メーカーが、製造・販売した自動車に不具合が見つかったとして、無償で修理をする",
-                "meaning": "Bối cảnh là xe đã sản xuất, bán ra rồi mới phát hiện lỗi.",
-                "grammarSignals": [],
+                "text": "自動車メーカーが、製造・販売した自動車に不具合が見つかったとして、",
+                "meaning": "Hãng phát hiện lỗi ở xe đã sản xuất và bán.",
+                "cumulativeMeaning": "Tình huống mở đầu là lỗi được phát hiện sau khi xe đã bán ra.",
+                "grammarSignals": [
+                  "～として: lấy sự việc vừa nêu làm lý do."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～として mở phần lý do. Chờ xem hãng sẽ làm gì vì phát hiện lỗi."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Bối cảnh là xe đã sản xuất, bán ra rồi mới phát hiện lỗi.",
                 "reanalysis": []
               },
               {
-                "text": "リコールを行うことはよくあります。",
-                "meaning": "Thu hồi để sửa miễn phí là một thực tế thường gặp.",
+                "text": "無償で修理をするリコールを行うことはよくあります。",
+                "meaning": "Việc thu hồi để sửa miễn phí là chuyện thường gặp.",
+                "cumulativeMeaning": "Phát hiện lỗi sau khi bán là tình huống có thật, và thu hồi sửa miễn phí là cách xử lý thường gặp.",
                 "grammarSignals": [
                   "～として nêu lý do được đưa ra cho việc thu hồi."
                 ],
                 "dependencies": [
-                  "無償で修理をする bổ nghĩa cho リコール."
+                  "無償で修理をする bổ nghĩa trọn vẹn cho リコール."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Thu hồi để sửa miễn phí là một thực tế thường gặp.",
                 "reanalysis": []
               }
             ]
@@ -83,23 +87,26 @@
             "text": "リスクゼロ思考からすると、そもそも不具合のある車を世に出すべきではないということになります。",
             "chunks": [
               {
-                "text": "リスクゼロ思考からすると、そもそも不具合のある車を",
-                "meaning": "Đặt câu hỏi dưới lăng kính rủi ro bằng không và đưa trường hợp xe có lỗi ra xét.",
-                "grammarSignals": [],
+                "text": "リスクゼロ思考からすると、",
+                "meaning": "Tạm xét sự việc từ góc nhìn rủi ro bằng không.",
+                "cumulativeMeaning": "Sau việc thu hồi thường gặp, tác giả thử áp một góc nhìn riêng lên tình huống ấy.",
+                "grammarSignals": [
+                  "～からすると: nếu xét từ góc độ ấy."
+                ],
                 "dependencies": [],
                 "prediction": [
-                  "Chờ xem tác giả đưa góc nhìn ấy đến đâu."
+                  "思考からすると giới hạn góc nhìn. Chưa có cơ sở coi kết luận tiếp theo là lập trường cuối của tác giả."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Thu hồi để sửa miễn phí là một thực tế thường gặp. Đặt câu hỏi dưới lăng kính rủi ro bằng không và đưa trường hợp xe có lỗi ra xét.",
                 "reanalysis": []
               },
               {
-                "text": "世に出すべきではないということになります。",
-                "meaning": "Theo lối nghĩ ấy, người ta đi đến kết luận không nên tung xe có lỗi ra thị trường.",
+                "text": "そもそも不具合のある車を世に出すべきではないということになります。",
+                "meaning": "Theo góc nhìn đó, ngay từ đầu đáng lẽ không nên đưa xe có lỗi ra thị trường.",
+                "cumulativeMeaning": "Thu hồi là việc vẫn xảy ra, nhưng góc nhìn rủi ro bằng không lại dẫn tới yêu cầu không tung xe có lỗi ngay từ đầu.",
                 "grammarSignals": [
-                  "～からすると đặt góc nhìn. ～べきではない là đánh giá nghĩa vụ phủ định."
+                  "～べきではないということになります: dẫn ra một kết luận chuẩn tắc trong góc nhìn đã nêu."
                 ],
                 "dependencies": [
                   "不具合のある bổ nghĩa cho 車, kết luận nằm trong ということになります."
@@ -107,7 +114,6 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Theo lối nghĩ ấy, người ta đi đến kết luận không nên tung xe có lỗi ra thị trường.",
                 "reanalysis": []
               }
             ]
@@ -117,30 +123,34 @@
             "chunks": [
               {
                 "text": "事前に不具合が出ることがわかっているなら、",
-                "meaning": "Nếu nhà sản xuất đã biết trước sẽ có lỗi…",
-                "grammarSignals": [],
+                "meaning": "Giả sử đã biết trước lỗi sẽ xuất hiện.",
+                "cumulativeMeaning": "Tác giả thử một trường hợp cụ thể để kiểm tra lập luận ngăn lỗi từ trước khi bán.",
+                "grammarSignals": [
+                  "～なら: nếu điều kiện ấy đúng."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～わかっているなら mở điều kiện biết trước. Hệ quả sẽ chỉ nói về trường hợp đó."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Theo lối nghĩ ấy, người ta đi đến kết luận không nên tung xe có lỗi ra thị trường. Nếu nhà sản xuất đã biết trước sẽ có lỗi…",
                 "reanalysis": []
               },
               {
                 "text": "そんな車はつくらないはずです。",
-                "meaning": "Theo giả định, đương nhiên họ sẽ không chế tạo chiếc xe như thế.",
+                "meaning": "Hãng hẳn sẽ không sản xuất chiếc xe như thế.",
+                "cumulativeMeaning": "Nếu biết trước một lỗi cụ thể, việc không làm chiếc xe đó là có thể hiểu được. Câu chưa chứng minh hãng có thể biết trước mọi lỗi.",
                 "grammarSignals": [
-                  "～なら nêu điều kiện, ～はずです nêu dự đoán có cơ sở."
+                  "～はずです: hệ quả được dự đoán có cơ sở."
                 ],
                 "dependencies": [
-                  "そんな車 hồi chỉ xe biết trước sẽ có lỗi."
+                  "そんな車 hồi chỉ xe biết trước sẽ phát sinh lỗi."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "はず dự đoán, không phải mệnh lệnh mới."
                 ],
-                "cumulativeMeaning": "Theo giả định, đương nhiên họ sẽ không chế tạo chiếc xe như thế.",
                 "reanalysis": []
               }
             ]
@@ -150,18 +160,23 @@
             "chunks": [
               {
                 "text": "不具合が絶対に出ない車しかつくってはいけないというのなら、",
-                "meaning": "Nếu chỉ cho phép làm xe tuyệt đối không xảy ra lỗi…",
-                "grammarSignals": [],
+                "meaning": "Nếu đặt chuẩn rằng chỉ được làm xe tuyệt đối không phát sinh lỗi…",
+                "cumulativeMeaning": "Điều kiện biết trước một lỗi cụ thể được đẩy thành yêu cầu tuyệt đối áp cho mọi xe.",
+                "grammarSignals": [
+                  "～しか～ない: giới hạn phạm vi cho phép."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～しか…いけない đặt ra giới hạn nghiêm ngặt. Chờ xem giới hạn ấy dẫn tới hệ quả gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Theo giả định, đương nhiên họ sẽ không chế tạo chiếc xe như thế. Nếu chỉ cho phép làm xe tuyệt đối không xảy ra lỗi…",
                 "reanalysis": []
               },
               {
                 "text": "メーカーは何もつくれなくなります。",
-                "meaning": "Đẩy quy tắc tới tuyệt đối sẽ làm hãng không còn chế tạo được gì.",
+                "meaning": "… thì hãng sẽ không còn sản xuất được gì.",
+                "cumulativeMeaning": "Đẩy cách nghĩ ngăn lỗi từ trước đến chỗ đồng nhất với bảo đảm tuyệt đối thì chính việc sản xuất trở nên bất khả thi.",
                 "grammarSignals": [
                   "～しか…ない giới hạn đối tượng được phép. ～というのなら mở giả định."
                 ],
@@ -171,9 +186,8 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
-                  "Đẩy yêu cầu tuyệt đối đến hệ quả phi thực tế."
+                  "Đây là hệ quả trong giả định, không phải mô tả việc các hãng đã dừng sản xuất."
                 ],
-                "cumulativeMeaning": "Đẩy quy tắc tới tuyệt đối sẽ làm hãng không còn chế tạo được gì.",
                 "reanalysis": []
               }
             ]
@@ -183,28 +197,32 @@
             "chunks": [
               {
                 "text": "それよりも、不具合が出たらリコールして、",
-                "meaning": "それよりも chuyển sang phương án thu hồi khi lỗi xuất hiện.",
-                "grammarSignals": [],
+                "meaning": "Thay cho chuẩn tuyệt đối, khi xảy ra lỗi thì thu hồi xe.",
+                "cumulativeMeaning": "Tác giả rời điều kiện bất khả thi và quay về cách xử lý thực tế sau khi lỗi xuất hiện.",
+                "grammarSignals": [
+                  "それよりも: chuyển trọng tâm sang phương án tác giả ưu tiên."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "それよりも chuyển sang phương án thay thế. Thu hồi là hành động đầu tiên; chưa nêu tác giả muốn làm gì sau đó."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Đẩy quy tắc tới tuyệt đối sẽ làm hãng không còn chế tạo được gì. それよりも chuyển sang phương án thu hồi khi lỗi xuất hiện.",
                 "reanalysis": []
               },
               {
                 "text": "次につくる車からは同じ不具合が出ないように改善していくのが論理的な発想です。",
-                "meaning": "Tác giả chọn phương án sửa lỗi rồi cải tiến xe sản xuất sau để lỗi cũ không tái diễn.",
+                "meaning": "Cải tiến xe làm sau để tránh lặp lại lỗi cũ. Đó mới là cách nghĩ hợp lý.",
+                "cumulativeMeaning": "Tác giả chọn cách xử lý khi lỗi phát sinh, rồi dùng lỗi đã biết để cải tiến sản phẩm tiếp theo, thay vì buộc hãng bảo đảm từ đầu rằng không bao giờ có lỗi.",
                 "grammarSignals": [
                   "～たら nêu tình huống phát sinh; ～ように chỉ mục đích cải tiến."
                 ],
                 "dependencies": [
-                  "同じ不具合が出ない bổ nghĩa cho ように và chi phối 改善していく."
+                  "同じ不具合が出ないように là mục đích của 改善していく."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Tác giả chọn phương án sửa lỗi rồi cải tiến xe sản xuất sau để lỗi cũ không tái diễn.",
                 "reanalysis": [
                   "Tôn trọng thứ tự: phát hiện lỗi rồi thu hồi, không lấy chuẩn bị thu hồi trước làm luận điểm."
                 ]
@@ -487,30 +505,49 @@
             "chunks": [
               {
                 "text": "「赤ちゃんのときはどんな音でも区別できるのに、成長するとできなくなる」といわれるのは、",
-                "meaning": "Hiện tượng được trích dẫn là trẻ rất nhỏ phân biệt được nhiều âm nhưng lớn lên thì có những đối lập không còn phân biệt.",
-                "grammarSignals": [],
+                "meaning": "Người ta nói trẻ nhỏ phân biệt được đủ loại âm, còn khi lớn lên thì có những âm không phân biệt được như trước.",
+                "cumulativeMeaning": "Hiện tượng mở đầu là thay đổi trong khả năng phân biệt âm theo quá trình lớn lên.",
+                "grammarSignals": [
+                  "～のに nối hai tình trạng trái kỳ vọng trong lời được dẫn."
+                ],
                 "dependencies": [],
                 "prediction": [
-                  "Xem tác giả sẽ giải thích mất phân biệt là suy giảm hay là thay đổi có chức năng."
+                  "といわれるのは biến hiện tượng được kể thành đề tài cần giải thích. Chưa rõ tác giả sẽ quy nguyên nhân ở đâu."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Hiện tượng được trích dẫn là trẻ rất nhỏ phân biệt được nhiều âm nhưng lớn lên thì có những đối lập không còn phân biệt.",
                 "reanalysis": []
               },
               {
-                "text": "決して聞き分け能力の劣化ではなく、日本語の音体系に対応して「区別しないものを見いだし、同じと見なすことを学ぶ」という変化なのだ。",
-                "meaning": "Đó là sự tái tổ chức theo hệ âm tiếng Nhật: học gom những âm không cần phân biệt, chứ không phải suy giảm năng lực nói chung.",
+                "text": "決して聞き分け能力の劣化ではなく、",
+                "meaning": "Tác giả bác cách giải thích rằng khả năng nghe phân biệt đã suy thoái.",
+                "cumulativeMeaning": "Hiện tượng vẫn được thừa nhận, nhưng tác giả loại cách hiểu mất khả năng nghe phân biệt nói chung.",
+                "grammarSignals": [
+                  "決して～ではなく phủ định dứt khoát cách giải thích vừa nêu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "決して～ではなく báo rằng một cách giải thích thay thế sẽ theo sau."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "日本語の音体系に対応して「区別しないものを見いだし、同じと見なすことを学ぶ」という変化なのだ。",
+                "meaning": "Đó là thay đổi theo hệ âm tiếng Nhật: học nhận ra những âm không cần tách riêng và xếp chúng là như nhau.",
+                "cumulativeMeaning": "Việc khó phân biệt một số đối lập khi lớn lên là hệ quả của thích nghi và gộp âm theo tiếng Nhật, không phải dấu hiệu năng lực nghe nói chung bị suy giảm.",
                 "grammarSignals": [
                   "決して～ではなく…という変化なのだ bác cách giải thích A và thay bằng B."
                 ],
                 "dependencies": [
-                  "「区別しないものを見いだし、同じと見なすことを学ぶ」 là nội dung bổ nghĩa cho 変化."
+                  "Cả nội dung học gộp âm bổ nghĩa cho 変化."
                 ],
                 "prediction": [],
-                "updates": [],
+                "updates": [
+                  "Cách giải thích thay thế là phân loại lại theo hệ âm, không phải suy thoái."
+                ],
                 "logicModality": [],
-                "cumulativeMeaning": "Đó là sự tái tổ chức theo hệ âm tiếng Nhật: học gom những âm không cần phân biệt, chứ không phải suy giảm năng lực nói chung.",
                 "reanalysis": []
               }
             ]
@@ -520,30 +557,34 @@
             "chunks": [
               {
                 "text": "こと（注 1）音の知覚に関しては",
-                "meaning": "Giới hạn nhận định, đặc biệt xét tri giác âm thanh.",
-                "grammarSignals": [],
+                "meaning": "Tác giả giới hạn nhận xét vào tri giác âm thanh.",
+                "cumulativeMeaning": "Cơ chế gộp âm theo tiếng Nhật vừa nêu đang được xét trong phạm vi tri giác âm.",
+                "grammarSignals": [
+                  "こと ở đây nghĩa là “đặc biệt” theo chú thích."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～に関しては giới hạn phạm vi. Chờ xem cách nói tiếp theo sẽ diễn đạt cơ chế ấy thế nào."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Đó là sự tái tổ chức theo hệ âm tiếng Nhật: học gom những âm không cần phân biệt, chứ không phải suy giảm năng lực nói chung. Giới hạn nhận định, đặc biệt xét tri giác âm thanh.",
                 "reanalysis": []
               },
               {
                 "text": "「習得は喪失だ」といわれるゆえん（注 2）である。",
-                "meaning": "Vì tiếp thu hệ âm đồng thời bỏ bớt một số phân biệt, nên trong phạm vi tri giác âm có cách nói “tiếp thu là mất đi”.",
+                "meaning": "Đó là lý do người ta nói “tiếp thu là mất đi”.",
+                "cumulativeMeaning": "Việc tiếp thu cách phân loại âm của tiếng Nhật đồng thời làm mất một số phân biệt cũ. Trong phạm vi ấy, “tiếp thu” và “mất đi” cùng xảy ra.",
                 "grammarSignals": [
                   "こと…に関しては khoanh phạm vi. ～といわれるゆえん là lý do có cách nói ấy."
                 ],
                 "dependencies": [
-                  "Cả cụm 習得は喪失だ là lời được dẫn trong といわれる."
+                  "Câu dẫn là nội dung của といわれる, còn ゆえん chỉ lý do có cách nói ấy."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Đặt tên cho hệ quả của việc đồng nhất âm ở câu trước."
                 ],
-                "cumulativeMeaning": "Vì tiếp thu hệ âm đồng thời bỏ bớt một số phân biệt, nên trong phạm vi tri giác âm có cách nói “tiếp thu là mất đi”.",
                 "reanalysis": [
                   "こと ở đây là “đặc biệt” theo chú thích, không phải danh từ hóa cả câu trước."
                 ]
@@ -555,33 +596,37 @@
             "chunks": [
               {
                 "text": "諸々の（注 3）外国語で、日本語では区別しない音の聞き分けに苦労した経験があるならば、",
-                "meaning": "Xét tình huống từng khó phân biệt trong ngoại ngữ những âm tiếng Nhật không phân biệt.",
-                "grammarSignals": [],
+                "meaning": "Giả sử bạn từng khó phân biệt trong ngoại ngữ những âm mà tiếng Nhật không phân biệt.",
+                "cumulativeMeaning": "Cơ chế mất một số phân biệt được đặt vào tình huống có thể gặp khi nghe ngoại ngữ.",
+                "grammarSignals": [
+                  "～ならば: đặt điều kiện cho nhận định tiếp theo."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "経験があるならば mở điều kiện. Chờ tác giả nói trải nghiệm đó chứng tỏ điều gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Vì tiếp thu hệ âm đồng thời bỏ bớt một số phân biệt, nên trong phạm vi tri giác âm có cách nói “tiếp thu là mất đi”. Xét tình huống từng khó phân biệt trong ngoại ngữ những âm tiếng Nhật không phân biệt.",
                 "reanalysis": []
               },
               {
                 "text": "それは自分が日本語習得にいかに完璧に成功したかを示しているのだ、と思ってよい。",
-                "meaning": "Sự khó khăn ấy có thể được xem như dấu hiệu đã thích nghi tốt với hệ âm tiếng Nhật.",
+                "meaning": "Có thể xem trải nghiệm ấy là dấu hiệu mình đã tiếp thu tiếng Nhật rất thành công.",
+                "cumulativeMeaning": "Bài đi từ hiện tượng khó phân biệt, tới cơ chế gộp âm, rồi tới hệ quả khi nghe ngoại ngữ: khó khăn ở đúng các đối lập này có thể phản ánh sự thích nghi tốt với tiếng Nhật.",
                 "grammarSignals": [
-                  "～経験があるならば nêu điều kiện. ～と思ってよい cho phép diễn giải."
+                  "～と思ってよい cho phép cách diễn giải, không nêu quy luật cho mọi khó khăn."
                 ],
                 "dependencies": [
-                  "それ chỉ trải nghiệm vừa nêu, 日本語では区別しない bổ nghĩa cho 音."
+                  "それ hồi chỉ chính trải nghiệm khó phân biệt nêu ở phần điều kiện."
                 ],
                 "prediction": [],
-                "updates": [
-                  "Khó nghe phân biệt ngoại ngữ là hệ quả của việc tiếp thu tiếng Nhật trong ví dụ, không phải nguyên nhân làm yếu tiếng Nhật."
-                ],
+                "updates": [],
                 "logicModality": [
                   "Có thể xem đó là dấu hiệu, không tuyên bố cứ khó ngoại ngữ là giỏi tiếng Nhật."
                 ],
-                "cumulativeMeaning": "Sự khó khăn ấy có thể được xem như dấu hiệu đã thích nghi tốt với hệ âm tiếng Nhật.",
-                "reanalysis": []
+                "reanalysis": [
+                  "Không đảo chiều thành học ngoại ngữ làm hỏng khả năng phân biệt tiếng Nhật."
+                ]
               }
             ]
           }
@@ -827,30 +872,32 @@
             "chunks": [
               {
                 "text": "ワサビは生育環境を選ぶ植物であるため、系統維持（注）が非常に難しく、",
-                "meaning": "Wasabi kén môi trường, vì vậy khó duy trì dòng giống.",
-                "grammarSignals": [],
+                "meaning": "Wasabi kén môi trường nên việc duy trì dòng giống rất khó.",
+                "cumulativeMeaning": "Bài bắt đầu bằng tính mong manh của việc duy trì dòng wasabi đã được trồng.",
+                "grammarSignals": [
+                  "～であるため nối đặc điểm sinh trưởng với khó khăn duy trì."
+                ],
                 "dependencies": [],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Wasabi kén môi trường, vì vậy khó duy trì dòng giống.",
                 "reanalysis": []
               },
               {
                 "text": "栽培者がいなくなれば、維持されてきたワサビも一緒に消失してしまう。",
-                "meaning": "Nếu người trồng biến mất, những dòng được họ duy trì cũng có thể mất theo.",
+                "meaning": "Nếu không còn người trồng, wasabi từng được duy trì cũng sẽ mất theo.",
+                "cumulativeMeaning": "Khó duy trì giống không chỉ là vấn đề môi trường. Sự tiếp nối của những dòng đang trồng còn phụ thuộc vào người trồng.",
                 "grammarSignals": [
-                  "～であるため nêu nguyên nhân, ～がいなくなれば nêu điều kiện."
+                  "～いなくなれば: nếu người trồng không còn."
                 ],
                 "dependencies": [
-                  "維持されてきた bổ nghĩa cho ワサビ; 一緒に nối sự mất đi của giống với sự mất đi của người trồng."
+                  "維持されてきた bổ nghĩa cho ワサビ, chỉ dòng đã được duy trì từ trước."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Yêu cầu sinh trưởng khắt khe làm việc duy trì khó, và người trồng là điều kiện thực tế."
                 ],
-                "cumulativeMeaning": "Nếu người trồng biến mất, những dòng được họ duy trì cũng có thể mất theo.",
                 "reanalysis": []
               }
             ]
@@ -859,21 +906,11 @@
             "text": "山に行けば野生が自生しているから大丈夫、という考えは間違いである。",
             "chunks": [
               {
-                "text": "山に行けば野生が自生しているから大丈夫、",
-                "meaning": "Có ý kiến rằng cứ lên núi sẽ thấy cây tự mọc nên chẳng có gì đáng lo.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Nếu người trồng biến mất, những dòng được họ duy trì cũng có thể mất theo. Có ý kiến rằng cứ lên núi sẽ thấy cây tự mọc nên chẳng có gì đáng lo.",
-                "reanalysis": []
-              },
-              {
-                "text": "という考えは間違いである。",
-                "meaning": "Tác giả bác hẳn lập luận dùng sự tồn tại của cây dại để yên tâm về giống trồng.",
+                "text": "山に行けば野生が自生しているから大丈夫、という考えは間違いである。",
+                "meaning": "Tác giả bác lý lẽ rằng lên núi vẫn gặp cây dại nên không cần lo.",
+                "cumulativeMeaning": "Sau khi nêu nguy cơ mất dòng trồng, tác giả bác việc lấy sự tồn tại của cây dại làm lý do yên tâm.",
                 "grammarSignals": [
-                  "～から大丈夫 là vế được trích; ～という考えは間違い tách lời dẫn và đánh giá."
+                  "～という考えは間違いである: dẫn một ý kiến để bác."
                 ],
                 "dependencies": [
                   "山に行けば…大丈夫 là nội dung của 考え."
@@ -881,9 +918,8 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Tác giả bác hẳn lập luận dùng sự tồn tại của cây dại để yên tâm về giống trồng.",
                 "reanalysis": [
-                  "Không đọc lời dẫn như nhận định của tác giả."
+                  "Bài bác 大丈夫, không bác chuyện có cây dại trong núi."
                 ]
               }
             ]
@@ -892,31 +928,18 @@
             "text": "野生個体は栽培ほど根茎も太らず、辛くない。",
             "chunks": [
               {
-                "text": "野生個体は栽培ほど",
-                "meaning": "Đặt cây dại cạnh cây được trồng để so sánh.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [
-                  "Chờ lý do vì sao sự khác biệt này khiến việc bảo tồn cần thiết."
-                ],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Tác giả bác hẳn lập luận dùng sự tồn tại của cây dại để yên tâm về giống trồng. Đặt cây dại cạnh cây được trồng để so sánh.",
-                "reanalysis": []
-              },
-              {
-                "text": "根茎も太らず、辛くない。",
+                "text": "野生個体は栽培ほど根茎も太らず、辛くない。",
                 "meaning": "Cây dại không có thân rễ to như cây trồng và không cay.",
+                "cumulativeMeaning": "Sự khác nhau về thân rễ và độ cay giải thích vì sao cây dại còn tồn tại không đồng nghĩa với việc những đặc tính của dòng trồng được bảo toàn.",
                 "grammarSignals": [
-                  "～ほど～ず biểu thị không đạt mức so sánh; ～ず nối vế phủ định."
+                  "～ほど～ず đặt mức của cây trồng làm chuẩn so sánh."
                 ],
                 "dependencies": [
-                  "栽培ほど đặt chuẩn so sánh cho 根茎も太らず."
+                  "栽培ほど đi cùng 根茎も太らず, giữ trọn chuẩn và kết quả so sánh."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Cây dại không có thân rễ to như cây trồng và không cay.",
                 "reanalysis": []
               }
             ]
@@ -926,20 +949,25 @@
             "chunks": [
               {
                 "text": "長い時間をかけてきた品種は、一度失われてしまったら、",
-                "meaning": "Đề cập các giống đã mất nhiều thời gian tạo dựng và giả định để mất chúng một lần.",
-                "grammarSignals": [],
+                "meaning": "Xét giống đã được gây dựng qua thời gian dài, nếu một lần để mất giống ấy…",
+                "cumulativeMeaning": "Sau khi phân biệt cây dại với cây trồng, tác giả xét hậu quả của việc mất dòng trồng từng được gây dựng lâu năm.",
+                "grammarSignals": [
+                  "～てきた: quá trình tích lũy kéo dài đến hiện tại."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "一度～たら đặt điều kiện mất giống. Chưa nêu việc khôi phục khả thi đến mức nào."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Cây dại không có thân rễ to như cây trồng và không cay. Đề cập các giống đã mất nhiều thời gian tạo dựng và giả định để mất chúng một lần.",
                 "reanalysis": []
               },
               {
                 "text": "容易には復元できないのだ。",
-                "meaning": "Những giống tích lũy qua thời gian dài khó khôi phục nếu biến mất.",
+                "meaning": "… thì khó phục hồi được.",
+                "cumulativeMeaning": "Cây dại không thay thế được đặc điểm ở giống trồng, còn giống trồng đã gây dựng lâu năm cũng rất khó phục hồi nếu mất.",
                 "grammarSignals": [
-                  "～てきた biểu thị quá trình tích lũy; 一度～たら đặt tình huống mất giống."
+                  "容易には～できない nói khó phục hồi, không khẳng định tuyệt đối bất khả."
                 ],
                 "dependencies": [
                   "長い時間をかけてきた bổ nghĩa cho 品種, 容易には đặt mức độ cho 復元できない."
@@ -947,7 +975,6 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Những giống tích lũy qua thời gian dài khó khôi phục nếu biến mất.",
                 "reanalysis": []
               }
             ]
@@ -956,31 +983,20 @@
             "text": "だからこそ、植物資源として大切に守る必要があるといえる。",
             "chunks": [
               {
-                "text": "だからこそ、植物資源として",
-                "meaning": "だからこそ lấy chính nguy cơ khó phục hồi làm tiền đề cho kết luận.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Những giống tích lũy qua thời gian dài khó khôi phục nếu biến mất. だからこそ lấy chính nguy cơ khó phục hồi làm tiền đề cho kết luận.",
-                "reanalysis": []
-              },
-              {
-                "text": "大切に守る必要があるといえる。",
-                "meaning": "Vì vậy, giống wasabi trồng cần được bảo tồn như một nguồn tài nguyên thực vật.",
+                "text": "だからこそ、植物資源として大切に守る必要があるといえる。",
+                "meaning": "Chính vì thế, cần gìn giữ wasabi trồng như một nguồn tài nguyên thực vật.",
+                "cumulativeMeaning": "Từ sự phụ thuộc vào người trồng, sự khác biệt với cây dại và khả năng phục hồi thấp, tác giả kết luận cần bảo tồn dòng trồng.",
                 "grammarSignals": [
-                  "～必要があるといえる chốt sự cần thiết bằng suy luận từ bằng chứng."
+                  "だからこそ nhấn đúng căn cứ vừa giải thích."
                 ],
                 "dependencies": [
-                  "植物資源として xác định tư cách cần bảo tồn; 守る bổ nghĩa cho 必要."
+                  "植物資源として chỉ tư cách mà giống trồng cần được bảo tồn."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Khó phục hồi → cần bảo tồn."
                 ],
-                "cumulativeMeaning": "Vì vậy, giống wasabi trồng cần được bảo tồn như một nguồn tài nguyên thực vật.",
                 "reanalysis": []
               }
             ]
@@ -1265,22 +1281,25 @@
             "chunks": [
               {
                 "text": "知性は個人の属性（注1）ではなく、",
-                "meaning": "Bác cách xem trí tính là một thuộc tính sẵn có riêng của cá nhân.",
-                "grammarSignals": [],
+                "meaning": "Tác giả bác cách coi năng lực trí tuệ là thuộc tính riêng của cá nhân.",
+                "cumulativeMeaning": "Mệnh đề mở đầu loại cách định nghĩa năng lực trí tuệ như một thuộc tính cá nhân.",
+                "grammarSignals": [
+                  "～ではなく: bác cách quy thuộc vừa nêu."
+                ],
                 "dependencies": [],
                 "prediction": [
-                  "Nếu trí tính phát huy ở tập thể, tiêu chí xét một người sẽ dựa trên ảnh hưởng nào?"
+                  "～ではなく báo rằng tác giả sẽ thay cách hiểu đó bằng một đặc trưng khác."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Bác cách xem trí tính là một thuộc tính sẵn có riêng của cá nhân.",
                 "reanalysis": []
               },
               {
                 "text": "集団的にしか発動しない。",
-                "meaning": "Trí tính chỉ phát huy trong hoạt động tập thể.",
+                "meaning": "Theo tác giả, năng lực trí tuệ chỉ phát huy trong hoạt động tập thể.",
+                "cumulativeMeaning": "Tác giả chuyển trọng tâm từ phẩm chất sở hữu riêng sang sự phát huy năng lực trí tuệ ở cấp tập thể.",
                 "grammarSignals": [
-                  "～ではなく bác cách quy thuộc; ～しか…ない giới hạn môi trường phát huy."
+                  "しか～ない giới hạn môi trường phát huy, không phủ nhận rằng mỗi người có kiến thức hoặc kỹ năng riêng."
                 ],
                 "dependencies": [
                   "集団的に chỉ cách thức của 発動する, không phải một đặc điểm khác của cá nhân."
@@ -1288,7 +1307,6 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Trí tính chỉ phát huy trong hoạt động tập thể.",
                 "reanalysis": []
               }
             ]
@@ -1297,32 +1315,38 @@
             "text": "だから、ある個人が知性的であるかどうかは、その人の個人が私的に所有する知識量や知能指数や演算能力によっては考量（注2）できない。",
             "chunks": [
               {
-                "text": "だから、ある個人が知性的であるかどうかは、その人の個人が私的に所有する",
-                "meaning": "Từ tiền đề trên, hỏi có thể đánh giá một cá nhân có trí tính hay không bằng những thứ người ấy sở hữu.",
-                "grammarSignals": [],
+                "text": "だから、ある個人が知性的であるかどうかは、",
+                "meaning": "Từ tiền đề ấy, đặt câu hỏi liệu một cá nhân có được xem là người có trí tuệ hay không.",
+                "cumulativeMeaning": "Sau khi định nghĩa ở cấp tập thể, tác giả chuyển sang bài toán đánh giá một người cụ thể.",
+                "grammarSignals": [
+                  "～かどうか: liệu có hay không."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "だから báo hệ quả, còn ～かどうか đặt vấn đề đánh giá. Chưa có tiêu chí cụ thể."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Trí tính chỉ phát huy trong hoạt động tập thể. Từ tiền đề trên, hỏi có thể đánh giá một cá nhân có trí tính hay không bằng những thứ người ấy sở hữu.",
                 "reanalysis": []
               },
               {
-                "text": "知識量や知能指数や演算能力によっては考量（注2）できない。",
-                "meaning": "Không thể xác định trí tính chỉ từ lượng kiến thức, IQ hay khả năng tính toán của riêng người đó.",
+                "text": "その人の個人が私的に所有する知識量や知能指数や演算能力によっては考量（注2）できない。",
+                "meaning": "Không thể đánh giá bằng lượng kiến thức, IQ hay năng lực tính toán riêng của người đó.",
+                "cumulativeMeaning": "Nếu năng lực trí tuệ phát huy ở cấp tập thể, thì các chỉ số riêng của một người chưa đủ để đánh giá người đó theo nghĩa tác giả đang dùng.",
                 "grammarSignals": [
                   "～かどうか nêu câu hỏi gián tiếp; ～によって đánh dấu tiêu chí đem ra thử."
                 ],
                 "dependencies": [
-                  "私的に所有する bổ nghĩa cho 知識量, danh sách chỉ số là cơ sở bị bác của 考量できない."
+                  "私的に所有する đứng liền với 知識量, còn ～によっては考量できない bác nhóm tiêu chí cá nhân."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
-                  "だから nối hệ quả này với quan niệm trí tính phát huy trong tập thể."
+                  "だから nối hệ quả này với quan niệm năng lực trí tuệ phát huy trong tập thể."
                 ],
-                "cumulativeMeaning": "Không thể xác định trí tính chỉ từ lượng kiến thức, IQ hay khả năng tính toán của riêng người đó.",
-                "reanalysis": []
+                "reanalysis": [
+                  "Bài bác cách dùng các chỉ số này làm tiêu chí, không phủ nhận các chỉ số tồn tại."
+                ]
               }
             ]
           },
@@ -1331,20 +1355,42 @@
             "chunks": [
               {
                 "text": "そうではなくて、その人がいることによって、その人の発言やふるまいによって、",
-                "meaning": "そうではなくて đổi tiêu chí. Xem tác động của sự hiện diện, lời nói và hành xử của người ấy lên nhóm.",
-                "grammarSignals": [],
+                "meaning": "Thay tiêu chí cá nhân bằng việc xét sự hiện diện, lời nói và cách hành xử của người đó.",
+                "cumulativeMeaning": "Sau khi loại các chỉ số riêng, tác giả đặt những gì người ấy thực sự làm trong bối cảnh tập thể làm căn cứ xem xét.",
+                "grammarSignals": [
+                  "～によって đánh dấu tác nhân hoặc phương thức tạo tác động."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "そうではなくて chuyển sang tiêu chí thay thế. ～によって báo tác động, nhưng chưa nêu tác động lên ai hay kết quả gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Không thể xác định trí tính chỉ từ lượng kiến thức, IQ hay khả năng tính toán của riêng người đó. そうではなくて đổi tiêu chí. Xem tác động của sự hiện diện, lời nói và hành xử của người ấy lên nhóm.",
                 "reanalysis": []
               },
               {
-                "text": "彼の属する集団全体の知的パフォーマンスが、彼がいない場合よりも高まった場合に、事後的にその人は「知性的」な人物だったと判定される。",
-                "meaning": "Chỉ khi kết quả trí tuệ của cả nhóm tốt hơn trường hợp thiếu người đó thì mới có căn cứ đánh giá người đó là có trí tính.",
+                "text": "彼の属する集団全体の知的パフォーマンスが、彼がいない場合よりも高まった場合に、",
+                "meaning": "Nếu nhờ vậy hiệu quả hoạt động trí tuệ của cả nhóm cao hơn so với khi không có người ấy…",
+                "cumulativeMeaning": "Tiêu chí mới là chênh lệch hiệu quả của cùng tập thể trong hai trường hợp có và không có người đó.",
                 "grammarSignals": [
-                  "～よりも mở so sánh; ～場合に gắn điều kiện với đánh giá sau sự kiện."
+                  "～場合よりも: dùng tình huống đối chứng làm mốc so sánh."
+                ],
+                "dependencies": [
+                  "Chủ thể của 高まった là 集団全体の知的パフォーマンス."
+                ],
+                "prediction": [
+                  "～場合に đóng vế điều kiện. Chờ lời phán đoán về người này khi điều kiện thỏa."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "事後的にその人は「知性的」な人物だったと判定される。",
+                "meaning": "… thì sau khi xem kết quả, người đó mới được đánh giá là có trí tuệ.",
+                "cumulativeMeaning": "Tác giả định nghĩa “người có trí tuệ” theo đóng góp đã quan sát được vào hoạt động trí tuệ của cả nhóm. Tiêu chí là kết quả của tập thể, không phải chỉ số cá nhân hoặc ý định vì tập thể.",
+                "grammarSignals": [
+                  "事後的に: dựa trên kết quả đã xảy ra."
                 ],
                 "dependencies": [
                   "彼の属する bổ nghĩa cho 集団; 高まった có chủ thể là 集団全体の知的パフォーマンス, không phải bản thân người ấy."
@@ -1354,9 +1400,8 @@
                 "logicModality": [
                   "事後的に nghĩa là đánh giá sau khi đã quan sát được tác động."
                 ],
-                "cumulativeMeaning": "Chỉ khi kết quả trí tuệ của cả nhóm tốt hơn trường hợp thiếu người đó thì mới có căn cứ đánh giá người đó là có trí tính.",
                 "reanalysis": [
-                  "Không nhầm việc nghĩ cho cả nhóm với việc đã làm hiệu quả của nhóm tăng lên."
+                  "Không lấy lời nói hay ý định tốt thay cho mức cải thiện thực tế của nhóm."
                 ]
               }
             ]
@@ -1365,7 +1410,7 @@
         "syntax": [
           {
             "sentence": 1,
-            "structure": "Bác cách xem trí tính là một thuộc tính sẵn có riêng của cá nhân. Trí tính chỉ phát huy trong hoạt động tập thể.",
+            "structure": "Bác cách xem năng lực trí tuệ là một thuộc tính sẵn có riêng của cá nhân. Năng lực trí tuệ chỉ phát huy trong hoạt động tập thể.",
             "modifiers": [],
             "dependencies": [
               "集団的に chỉ cách thức của 発動する, không phải một đặc điểm khác của cá nhân."
@@ -1380,7 +1425,7 @@
           },
           {
             "sentence": 2,
-            "structure": "Từ tiền đề trên, hỏi có thể đánh giá một cá nhân có trí tính hay không bằng những thứ người ấy sở hữu. Không thể xác định trí tính chỉ từ lượng kiến thức, IQ hay khả năng tính toán của riêng người đó.",
+            "structure": "Từ tiền đề trên, hỏi có thể đánh giá một cá nhân có trí tuệ hay không bằng những thứ người ấy sở hữu. Không thể xác định năng lực trí tuệ chỉ từ lượng kiến thức, IQ hay khả năng tính toán của riêng người đó.",
             "modifiers": [],
             "dependencies": [
               "私的に所有する bổ nghĩa cho 知識量, danh sách chỉ số là cơ sở bị bác của 考量できない."
@@ -1391,13 +1436,13 @@
             "conditions": [],
             "contrast": [],
             "logic": [
-              "だから nối hệ quả này với quan niệm trí tính phát huy trong tập thể."
+              "だから nối hệ quả này với quan niệm năng lực trí tuệ phát huy trong tập thể."
             ],
             "modality": []
           },
           {
             "sentence": 3,
-            "structure": "そうではなくて đổi tiêu chí. Xem tác động của sự hiện diện, lời nói và hành xử của người ấy lên nhóm. Chỉ khi kết quả trí tuệ của cả nhóm tốt hơn trường hợp thiếu người đó thì mới có căn cứ đánh giá người đó là có trí tính.",
+            "structure": "そうではなくて đổi tiêu chí. Xem tác động của sự hiện diện, lời nói và hành xử của người ấy lên nhóm. Chỉ khi kết quả trí tuệ của cả nhóm tốt hơn trường hợp thiếu người đó thì mới có căn cứ đánh giá người đó là có trí tuệ.",
             "modifiers": [],
             "dependencies": [
               "彼の属する bổ nghĩa cho 集団; 高まった có chủ thể là 集団全体の知的パフォーマンス, không phải bản thân người ấy."
@@ -1417,7 +1462,7 @@
         ],
         "discourse": {
           "roles": [
-            "Câu 1. Đặt khái niệm trí tính trong tập thể.",
+            "Câu 1. Đặt khái niệm năng lực trí tuệ trong tập thể.",
             "Câu 2. Bác tiêu chí dựa vào tài sản trí tuệ cá nhân.",
             "Câu 3. Thay bằng tiêu chí tác động đo được trên hiệu quả tập thể."
           ],
@@ -1426,11 +1471,11 @@
             "Bác tiêu chí cũ → đưa phép so sánh thay thế"
           ],
           "argument": [
-            "Trí tính phát huy trong tập thể.",
+            "Năng lực trí tuệ phát huy trong tập thể.",
             "Chỉ số riêng của một người không đủ để xét.",
             "Xét sự chênh lệch hiệu quả của cùng tập thể khi có và không có người ấy."
           ],
-          "authorView": "Người có trí tính theo tác giả là người góp phần làm hiệu quả trí tuệ của toàn nhóm cao hơn so với khi không có họ.",
+          "authorView": "Người có trí tuệ theo tác giả là người góp phần làm hiệu quả trí tuệ của toàn nhóm cao hơn so với khi không có họ.",
           "implications": [
             "Hai trường hợp được so sánh là cùng một tập thể có hoặc không có một thành viên, không phải xếp hạng hai cá nhân trong nhóm."
           ],
@@ -1448,11 +1493,11 @@
           ]
         },
         "questionAnalysis": {
-          "type": "Xác định tiêu chí đánh giá một người có trí tính",
+          "type": "Xác định tiêu chí đánh giá một người có trí tuệ",
           "evidence": [
             {
               "quote": "集団的にしか発動しない",
-              "note": "Định phạm vi phát huy của trí tính."
+              "note": "Định phạm vi phát huy của năng lực trí tuệ."
             },
             {
               "quote": "集団全体の知的パフォーマンスが、彼がいない場合よりも高まった場合",
@@ -1504,6 +1549,14 @@
         "review": {
           "vocabulary": [
             {
+              "term": "知性・知性的",
+              "explanation": "Trong bài, 知性 là năng lực trí tuệ phát huy trong tập thể. 知性的 chỉ người được xem là có trí tuệ dựa trên tác động quan sát được lên kết quả chung.",
+              "errorCodes": [
+                "E01",
+                "E08"
+              ]
+            },
+            {
               "term": "考量する",
               "explanation": "Xem xét để đánh giá, bài chú là 判断する.",
               "errorCodes": [
@@ -1541,7 +1594,7 @@
               ]
             }
           ],
-          "summary": "Người có trí tính theo tác giả là người góp phần làm hiệu quả trí tuệ của toàn nhóm cao hơn so với khi không có họ.",
+          "summary": "Người có trí tuệ theo tác giả là người góp phần làm hiệu quả trí tuệ của toàn nhóm cao hơn so với khi không có họ.",
           "checklist": [
             {
               "text": "Gạch chân chủ thể ngữ pháp của 高まった.",

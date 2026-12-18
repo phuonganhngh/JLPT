@@ -52,31 +52,18 @@
             "text": "我々はビジネスの中に主観や直観（注）を持ち込むことを良しとしません。",
             "chunks": [
               {
-                "text": "我々はビジネスの中に主観や直観（注）を持ち込むことを",
-                "meaning": "Đối tượng đang được xét là việc đưa chủ quan và trực giác vào kinh doanh.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [
-                  "Xem câu sau có đặt ngoại lệ cho lập trường mở bài không."
-                ],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Đối tượng đang được xét là việc đưa chủ quan và trực giác vào kinh doanh.",
-                "reanalysis": []
-              },
-              {
-                "text": "良しとしません。",
-                "meaning": "Điểm xuất phát là thái độ dè dặt với việc đưa chúng vào quyết định kinh doanh.",
+                "text": "我々はビジネスの中に主観や直観（注）を持ち込むことを良しとしません。",
+                "meaning": "Tác giả bày tỏ sự dè dặt với việc đưa chủ quan và trực giác vào kinh doanh.",
+                "cumulativeMeaning": "Lập trường mở đầu là không tán thành việc đưa hai yếu tố ấy vào kinh doanh.",
                 "grammarSignals": [
-                  "～ことを良しとする: xem việc đó là chấp nhận được."
+                  "～ことを良しとしません: không xem việc ấy là điều nên làm."
                 ],
                 "dependencies": [
-                  "Cả mệnh đề 持ち込むこと là đối tượng của 良しとする."
+                  "持ち込むこと là đối tượng của 良しとしません."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Điểm xuất phát là thái độ dè dặt với việc đưa chúng vào quyết định kinh doanh.",
                 "reanalysis": []
               }
             ]
@@ -86,18 +73,23 @@
             "chunks": [
               {
                 "text": "ただ、全く状況が分からない中で延々と情報収集をしていては",
-                "meaning": "Trong lúc chưa rõ tình hình, nếu tiếp tục thu thập thông tin mãi…",
-                "grammarSignals": [],
+                "meaning": "Tuy vậy, nếu cứ thu thập thông tin mãi khi chưa nắm tình hình…",
+                "cumulativeMeaning": "Sau lập trường dè dặt, tác giả đưa ra trường hợp việc tìm hiểu cứ kéo dài trong lúc chưa rõ tình hình.",
+                "grammarSignals": [
+                  "～していては: nếu cứ tiếp tục như vậy."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "ただ báo điều chỉnh. ～していては gợi hệ quả bất lợi, chưa biết bất lợi cụ thể là gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Điểm xuất phát là thái độ dè dặt với việc đưa chúng vào quyết định kinh doanh. Trong lúc chưa rõ tình hình, nếu tiếp tục thu thập thông tin mãi…",
                 "reanalysis": []
               },
               {
                 "text": "今のビジネスのスピードに対応できません。",
-                "meaning": "Thu thập kéo dài khiến ta không theo kịp tốc độ kinh doanh hiện nay.",
+                "meaning": "… thì không theo kịp tốc độ kinh doanh hiện nay.",
+                "cumulativeMeaning": "Sự dè dặt ở câu đầu gặp một ràng buộc thực tế: không thể thu thập thông tin vô hạn mà vẫn theo kịp tốc độ.",
                 "grammarSignals": [
                   "ただ báo chuyển hướng. ～していては nêu điều kiện kéo dài có hệ quả bất lợi."
                 ],
@@ -105,11 +97,8 @@
                   "全く bổ nghĩa cho 分からない, còn 延々と bổ nghĩa cho 情報収集をしていて."
                 ],
                 "prediction": [],
-                "updates": [
-                  "Tác giả đang đặt bài toán tốc độ, chưa hạ yêu cầu kiểm chứng."
-                ],
+                "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Thu thập kéo dài khiến ta không theo kịp tốc độ kinh doanh hiện nay.",
                 "reanalysis": []
               }
             ]
@@ -118,31 +107,20 @@
             "text": "そこで頼りになるのが、直観であり、主観です。",
             "chunks": [
               {
-                "text": "そこで頼りになるのが、",
-                "meaning": "そこで nối trực tiếp với bài toán tốc độ.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Thu thập kéo dài khiến ta không theo kịp tốc độ kinh doanh hiện nay. そこで nối trực tiếp với bài toán tốc độ.",
-                "reanalysis": []
-              },
-              {
-                "text": "直観であり、主観です。",
-                "meaning": "Trong tình huống ấy, trực giác và chủ quan là nguồn lực có thể dựa vào.",
+                "text": "そこで頼りになるのが、直観であり、主観です。",
+                "meaning": "Trước trở ngại đó, trực giác và chủ quan là hai thứ có thể dựa vào.",
+                "cumulativeMeaning": "Tác giả thừa nhận vai trò của trực giác và chủ quan khi nhịp kinh doanh không cho phép tìm hiểu mãi.",
                 "grammarSignals": [
-                  "～のが…です nêu rõ đối tượng được trông cậy."
+                  "そこで: từ vấn đề vừa nêu chuyển sang cách ứng phó."
                 ],
                 "dependencies": [
-                  "頼りになる bổ nghĩa cho の, rồi 直観・主観 định danh cho の."
+                  "直観 và 主観 cùng định danh cho 頼りになるの."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Nêu giải pháp cho trở ngại ở câu trước."
                 ],
-                "cumulativeMeaning": "Trong tình huống ấy, trực giác và chủ quan là nguồn lực có thể dựa vào.",
                 "reanalysis": []
               }
             ]
@@ -151,31 +129,22 @@
             "text": "ただし、これだけではダメです。",
             "chunks": [
               {
-                "text": "ただし、これだけでは",
-                "meaning": "ただし thu hẹp hiệu lực của đề xuất ngay trước đó.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Trong tình huống ấy, trực giác và chủ quan là nguồn lực có thể dựa vào. ただし thu hẹp hiệu lực của đề xuất ngay trước đó.",
-                "reanalysis": []
-              },
-              {
-                "text": "ダメです。",
-                "meaning": "Chỉ dựa vào trực giác và chủ quan thì chưa đủ.",
+                "text": "ただし、これだけではダメです。",
+                "meaning": "Tuy nhiên, chỉ có hai yếu tố đó thì chưa đủ.",
+                "cumulativeMeaning": "Có thể dùng trực giác và chủ quan cho bài toán tốc độ, nhưng không thể chỉ dựa vào chúng.",
                 "grammarSignals": [
-                  "～だけでは đánh giá trường hợp chỉ có yếu tố đó."
+                  "～だけでは: giới hạn vào trường hợp chỉ dùng yếu tố đó."
                 ],
                 "dependencies": [
                   "これ chỉ trực giác và chủ quan ở câu trước."
                 ],
-                "prediction": [],
+                "prediction": [
+                  "ただし và だけでは báo giới hạn. Có thể câu sau sẽ bổ sung điều còn thiếu."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Chỉ dựa vào trực giác và chủ quan thì chưa đủ.",
                 "reanalysis": [
-                  "Đọc lại câu 3 như bước khởi đầu, không phải giấy phép phán đoán tùy ý."
+                  "これ hồi chỉ trực giác và chủ quan. ダメ áp vào việc chỉ dựa vào chúng."
                 ]
               }
             ]
@@ -185,20 +154,25 @@
             "chunks": [
               {
                 "text": "直観的に判断したら、",
-                "meaning": "Sau khi phán đoán bằng trực giác…",
-                "grammarSignals": [],
+                "meaning": "Xét trường hợp đã phán đoán theo trực giác.",
+                "cumulativeMeaning": "Trong hai yếu tố có ích nhưng chưa đủ, tác giả bắt đầu với trường hợp dùng trực giác.",
+                "grammarSignals": [
+                  "～たら: khi đã thực hiện phán đoán."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～たら mở điều kiện. Phần sau sẽ cho biết cần làm gì trong trường hợp này."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Chỉ dựa vào trực giác và chủ quan thì chưa đủ. Sau khi phán đoán bằng trực giác…",
                 "reanalysis": []
               },
               {
                 "text": "必ず論理的な検証をして妥当性を確認してみる必要があります。",
-                "meaning": "Phải kiểm chứng bằng logic để xem phán đoán có xác đáng không.",
+                "meaning": "Phải kiểm chứng bằng logic để xác nhận tính xác đáng.",
+                "cumulativeMeaning": "Trực giác giúp đưa ra phán đoán kịp thời. Kiểm chứng logic sau đó giúp bảo đảm phán đoán xác đáng.",
                 "grammarSignals": [
-                  "～たら…必要があります: sau khi làm A thì cần làm B."
+                  "必ず và 必要があります đặt yêu cầu bắt buộc."
                 ],
                 "dependencies": [
                   "妥当性 là đối tượng của 確認, 論理的な bổ nghĩa cho 検証."
@@ -208,7 +182,6 @@
                 "logicModality": [
                   "必ず và 必要 nhấn mạnh tính bắt buộc."
                 ],
-                "cumulativeMeaning": "Phải kiểm chứng bằng logic để xem phán đoán có xác đáng không.",
                 "reanalysis": []
               }
             ]
@@ -218,30 +191,34 @@
             "chunks": [
               {
                 "text": "あるいは主観的に判断したら、",
-                "meaning": "Trường hợp còn lại là phán đoán theo chủ quan.",
-                "grammarSignals": [],
+                "meaning": "Hoặc nếu phán đoán theo chủ quan…",
+                "cumulativeMeaning": "Sau nhánh kiểm chứng trực giác, tác giả chuyển sang trường hợp phán đoán chủ quan.",
+                "grammarSignals": [
+                  "あるいは: chuyển sang một trường hợp khác."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "あるいは và ～たら báo một nhánh song song. Chưa biết cần bổ sung bằng cách nào."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Phải kiểm chứng bằng logic để xem phán đoán có xác đáng không. Trường hợp còn lại là phán đoán theo chủ quan.",
                 "reanalysis": []
               },
               {
                 "text": "必ず、さまざまな人の意見を聞いて、客観性を持たせる必要があります。",
-                "meaning": "Cần nghe nhiều người để quyết định có thêm tính khách quan.",
+                "meaning": "Phải nghe ý kiến nhiều người để bổ sung tính khách quan.",
+                "cumulativeMeaning": "Vai trò của cả hai yếu tố là đáp ứng tốc độ. Trực giác cần được kiểm chứng logic, còn phán đoán chủ quan cần thêm góc nhìn từ người khác.",
                 "grammarSignals": [
                   "あるいは đưa ra nhánh song song. ～を持たせる là làm cho có đặc tính đó."
                 ],
                 "dependencies": [
-                  "意見を聞いて nối phương tiện với mục đích 客観性を持たせる."
+                  "意見を聞いて nối cách thực hiện với 客観性を持たせる."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Đây cũng là yêu cầu, không phải lời khuyên tùy chọn."
                 ],
-                "cumulativeMeaning": "Cần nghe nhiều người để quyết định có thêm tính khách quan.",
                 "reanalysis": []
               }
             ]
@@ -550,29 +527,18 @@
             "text": "赤ちゃんは周囲の人を自分にひきつけるための反応を生得的に （ 注 ） 備えて生まれてくる。",
             "chunks": [
               {
-                "text": "赤ちゃんは周囲の人を自分にひきつけるための反応を",
-                "meaning": "Phản ứng có chức năng thu hút người xung quanh.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Phản ứng có chức năng thu hút người xung quanh.",
-                "reanalysis": []
-              },
-              {
-                "text": "生得的に （ 注 ） 備えて生まれてくる。",
-                "meaning": "Trẻ sinh ra đã có những phản ứng thu hút người khác.",
+                "text": "赤ちゃんは周囲の人を自分にひきつけるための反応を生得的に （ 注 ） 備えて生まれてくる。",
+                "meaning": "Trẻ sinh ra đã có phản ứng giúp thu hút những người xung quanh.",
+                "cumulativeMeaning": "Bài đặt điểm xuất phát ở chức năng thu hút người xung quanh của phản ứng bẩm sinh.",
                 "grammarSignals": [
-                  "～ための bổ nghĩa cho 反応, ～を備えて生まれてくる chỉ cái có sẵn khi sinh."
+                  "～ための反応: phản ứng có chức năng được nêu ở phía trước."
                 ],
                 "dependencies": [
-                  "周囲の人を自分にひきつける bổ nghĩa cho 反応."
+                  "生得的に bổ nghĩa cho 備えて."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Trẻ sinh ra đã có những phản ứng thu hút người khác.",
                 "reanalysis": []
               }
             ]
@@ -582,20 +548,23 @@
             "chunks": [
               {
                 "text": "ひよこの緊急時に発するビーという高い発声に対して、",
-                "meaning": "Xét tiếng kêu the thé của gà con trong tình huống khẩn cấp.",
-                "grammarSignals": [],
+                "meaning": "Xét tiếng kêu the thé mà gà con phát ra trong tình huống khẩn cấp.",
+                "cumulativeMeaning": "Từ chức năng của phản ứng bẩm sinh, tác giả chuyển sang một ví dụ cụ thể: tiếng kêu của gà con.",
+                "grammarSignals": [
+                  "～に対して đánh dấu kích thích mà vế sau đáp lại."
+                ],
                 "dependencies": [],
                 "prediction": [
-                  "Xem ví dụ này được nối với con người ở điểm nào."
+                  "～に対して báo rằng sắp có phản ứng đối với âm thanh này."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Trẻ sinh ra đã có những phản ứng thu hút người khác. Xét tiếng kêu the thé của gà con trong tình huống khẩn cấp.",
                 "reanalysis": []
               },
               {
                 "text": "親鳥は敏感に反応する。",
-                "meaning": "Chim bố mẹ phản ứng nhạy với tiếng kêu ấy.",
+                "meaning": "Chim bố mẹ phản ứng nhạy bén với tiếng kêu đó.",
+                "cumulativeMeaning": "Ví dụ gà con cụ thể hóa cách một tín hiệu của con non tác động lên đối tượng chăm sóc.",
                 "grammarSignals": [
                   "～に対して đánh dấu đối tượng kích thích."
                 ],
@@ -607,8 +576,9 @@
                 "logicModality": [
                   "Ví dụ động vật, chưa phải kết luận về nét mặt trẻ."
                 ],
-                "cumulativeMeaning": "Chim bố mẹ phản ứng nhạy với tiếng kêu ấy.",
-                "reanalysis": []
+                "reanalysis": [
+                  "緊急時に thuộc ví dụ gà con, chưa áp dụng cho biểu cảm của trẻ."
+                ]
               }
             ]
           },
@@ -616,31 +586,18 @@
             "text": "人間でも赤ちゃんの独特の泣き声は、親を動かす。",
             "chunks": [
               {
-                "text": "人間でも赤ちゃんの独特の泣き声は、",
-                "meaning": "Ở con người cũng có trường hợp tương tự: tiếng khóc đặc trưng của trẻ.",
-                "grammarSignals": [],
-                "dependencies": [],
+                "text": "人間でも赤ちゃんの独特の泣き声は、親を動かす。",
+                "meaning": "Ở con người, tiếng khóc đặc trưng của trẻ cũng khiến cha mẹ hành động.",
+                "cumulativeMeaning": "Ví dụ chim bố mẹ được nối với con người bằng một điểm chung: tín hiệu của con non tác động lên người chăm sóc.",
+                "grammarSignals": [
+                  "人間でも: cũng có ở con người."
+                ],
+                "dependencies": [
+                  "泣き声は nêu tiếng khóc làm tác nhân của 親を動かす."
+                ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Chim bố mẹ phản ứng nhạy với tiếng kêu ấy. Ở con người cũng có trường hợp tương tự: tiếng khóc đặc trưng của trẻ.",
-                "reanalysis": []
-              },
-              {
-                "text": "親を動かす。",
-                "meaning": "Ở người, tiếng khóc của trẻ khiến cha mẹ hành động.",
-                "grammarSignals": [
-                  "人間でも mở rộng phạm vi từ động vật sang con người."
-                ],
-                "dependencies": [
-                  "赤ちゃんの độc thuộc về 泣き声 và tiếng khóc là chủ thể của 動かす."
-                ],
-                "prediction": [],
-                "updates": [
-                  "Điểm chung là tín hiệu tác động người chăm sóc, không phải mọi tín hiệu đều do cấp cứu."
-                ],
-                "logicModality": [],
-                "cumulativeMeaning": "Ở người, tiếng khóc của trẻ khiến cha mẹ hành động.",
                 "reanalysis": []
               }
             ]
@@ -650,20 +607,25 @@
             "chunks": [
               {
                 "text": "また大人からみて微笑と見える赤ちゃんの顔面筋肉の反応は、",
-                "meaning": "Phản ứng cơ mặt được người lớn nhìn thấy như một nụ cười.",
-                "grammarSignals": [],
+                "meaning": "Người lớn nhìn phản ứng cơ mặt của trẻ và thấy giống một nụ cười.",
+                "cumulativeMeaning": "Sau hai ví dụ âm thanh làm người chăm sóc phản ứng, bài chuyển sang dấu hiệu nhìn thấy trên nét mặt trẻ.",
+                "grammarSignals": [
+                  "～と見える: trông như vậy từ một góc nhìn."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～は đưa phản ứng cơ mặt thành đề tài. Chờ vế sau nói phản ứng này có ý nghĩa gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Ở người, tiếng khóc của trẻ khiến cha mẹ hành động. Phản ứng cơ mặt được người lớn nhìn thấy như một nụ cười.",
                 "reanalysis": []
               },
               {
                 "text": "周りの大人にかわいいと思わせるためのものであると考えられている。",
-                "meaning": "Phản ứng trông như cười có thể khiến người lớn thấy đứa trẻ đáng yêu.",
+                "meaning": "Phản ứng ấy được xem là khiến người lớn thấy trẻ đáng yêu.",
+                "cumulativeMeaning": "Cả tiếng kêu, tiếng khóc và nét mặt đều được dùng để minh họa cách phản ứng của con non tác động lên người chăm sóc.",
                 "grammarSignals": [
-                  "～と思わせる là làm cho người khác nghĩ/cảm thấy như vậy."
+                  "～と思わせる: khiến người khác nghĩ hoặc cảm thấy như vậy."
                 ],
                 "dependencies": [
                   "大人からみて微笑と見える bổ nghĩa cho 反応, 周りの大人に là người trải nghiệm かわいい."
@@ -673,9 +635,8 @@
                 "logicModality": [
                   "～と考えられている là cách trình bày nhận định đang được chấp nhận."
                 ],
-                "cumulativeMeaning": "Phản ứng trông như cười có thể khiến người lớn thấy đứa trẻ đáng yêu.",
                 "reanalysis": [
-                  "微笑と見える là cách người lớn thấy, không được tự suy ra trẻ đang vui."
+                  "微笑と見える là cách người lớn nhìn nhận. Câu chưa xác nhận rằng trẻ cảm thấy vui."
                 ]
               }
             ]
@@ -685,30 +646,47 @@
             "chunks": [
               {
                 "text": "これらの事実から、表情などの動きは本来心とは関係なく、",
-                "meaning": "Từ các ví dụ, tác giả tách cử động biểu cảm khỏi nguồn gốc cảm xúc.",
-                "grammarSignals": [],
+                "meaning": "Từ các ví dụ, tác giả cho rằng cử động như nét mặt vốn không bắt nguồn từ tâm trạng.",
+                "cumulativeMeaning": "Các ví dụ về tác động lên người khác tạo căn cứ để tách cử động quan sát được khỏi nguồn gốc cảm xúc.",
+                "grammarSignals": [
+                  "これらの事実から: quy nạp từ các ví dụ trước."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "これらの事実から báo suy luận. 心とは関係なく mới nêu điều cần loại khỏi cách giải thích."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Phản ứng trông như cười có thể khiến người lớn thấy đứa trẻ đáng yêu. Từ các ví dụ, tác giả tách cử động biểu cảm khỏi nguồn gốc cảm xúc.",
                 "reanalysis": []
               },
               {
-                "text": "環境に適応するための反応であり、心（感情）に先立つ動きであると考えてもよいであろう。",
-                "meaning": "Tác giả xem biểu cảm là phản ứng thích nghi có trước cảm xúc, không phải sản phẩm của cảm xúc.",
+                "text": "環境に適応するための反応であり、",
+                "meaning": "Những cử động ấy là phản ứng để thích nghi với môi trường.",
+                "cumulativeMeaning": "Sau khi tách biểu cảm khỏi nguồn gốc cảm xúc, tác giả nêu chức năng tích cực của nó: thích nghi với môi trường.",
+                "grammarSignals": [],
+                "dependencies": [
+                  "環境に適応するための bổ nghĩa cho 反応."
+                ],
+                "prediction": [],
+                "updates": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "心（感情）に先立つ動きであると考えてもよいであろう。",
+                "meaning": "Có thể xem những cử động ấy xuất hiện trước tâm trạng hay cảm xúc.",
+                "cumulativeMeaning": "Các phản ứng bẩm sinh tác động lên người chăm sóc. Từ đó, tác giả dè dặt kết luận rằng biểu cảm có chức năng thích nghi và có thể đi trước cảm xúc.",
                 "grammarSignals": [
-                  "これらの事実から chuyển từ dữ kiện sang suy luận. ～てもよいであろう giảm độ quả quyết."
+                  "～と考えてもよいであろう: cách nêu suy luận dè dặt."
                 ],
                 "dependencies": [
-                  "～ための bổ nghĩa cho 反応 và 心（感情）に phụ thuộc vào 先立つ."
+                  "心（感情）に là mốc đứng sau cử động theo quan hệ 先立つ."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Trình bày như một kết luận có thể chấp nhận, không như một định luật tuyệt đối."
                 ],
-                "cumulativeMeaning": "Tác giả xem biểu cảm là phản ứng thích nghi có trước cảm xúc, không phải sản phẩm của cảm xúc.",
                 "reanalysis": []
               }
             ]
@@ -987,30 +965,43 @@
             "chunks": [
               {
                 "text": "集団や仲間に依存したり迎合した（注）りせず、",
-                "meaning": "Tách việc sống theo mình khỏi việc nương tựa hoặc chiều theo nhóm.",
-                "grammarSignals": [],
+                "meaning": "Không lệ thuộc hoặc chiều theo nhóm và những người xung quanh.",
+                "cumulativeMeaning": "Cách sống được mô tả bắt đầu bằng việc không để tập thể định hướng thay mình.",
+                "grammarSignals": [
+                  "～たり～たりせず: không thực hiện các hành động được liệt kê."
+                ],
                 "dependencies": [],
                 "prediction": [
-                  "Chờ tác giả gọi tên năng lực vừa mô tả."
+                  "～せず gắn nhóm hành động bị loại với phần mô tả tiếp theo. Chưa biết hành động thay thế là gì."
                 ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Tách việc sống theo mình khỏi việc nương tựa hoặc chiều theo nhóm.",
                 "reanalysis": []
               },
               {
-                "text": "ひとりになり、自分の心の声を聴いて、自分の生き方を見つけていく。",
-                "meaning": "Khi ở một mình, lắng nghe lòng mình để tìm lối sống riêng.",
+                "text": "ひとりになり、自分の心の声を聴いて、",
+                "meaning": "Ở một mình và lắng nghe tiếng lòng.",
+                "cumulativeMeaning": "Từ việc không chạy theo người khác, tác giả chuyển sang khoảng lặng để lắng nghe chính mình.",
+                "grammarSignals": [],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "自分の生き方を見つけていく。",
+                "meaning": "Tìm ra lối sống của chính mình.",
+                "cumulativeMeaning": "Chuỗi hành động đã rõ: không chiều theo nhóm, ở một mình, lắng nghe tiếng lòng rồi tìm lối sống riêng.",
                 "grammarSignals": [
                   "～たり～たりせず phủ định cả nhóm hành động được liệt kê."
                 ],
                 "dependencies": [
-                  "自分の心の声 là đối tượng của 聴いて, nối tiếp sang 見つけていく."
+                  "心の声を聴いて nối phương thức với 生き方を見つけていく."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Khi ở một mình, lắng nghe lòng mình để tìm lối sống riêng.",
                 "reanalysis": []
               }
             ]
@@ -1019,31 +1010,20 @@
             "text": "孤独力とは、そういう能力です。",
             "chunks": [
               {
-                "text": "孤独力とは、",
-                "meaning": "孤独力 đứng ở vị trí chủ đề được định nghĩa.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Khi ở một mình, lắng nghe lòng mình để tìm lối sống riêng. 孤独力 đứng ở vị trí chủ đề được định nghĩa.",
-                "reanalysis": []
-              },
-              {
-                "text": "そういう能力です。",
-                "meaning": "Năng lực sống theo tiếng lòng được gọi là 孤独力.",
+                "text": "孤独力とは、そういう能力です。",
+                "meaning": "Năng lực vừa mô tả được gọi là 孤独力.",
+                "cumulativeMeaning": "Tác giả đặt tên 孤独力 cho khả năng sống theo tiếng lòng sau khi tách khỏi sự lệ thuộc vào nhóm.",
                 "grammarSignals": [
-                  "～とは…です dùng để định nghĩa."
+                  "～とは…です: định nghĩa."
                 ],
                 "dependencies": [
-                  "そういう hồi chỉ chuỗi hành động trong câu trước."
+                  "そういう hồi chỉ chuỗi hành động ở câu trước."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Định danh cho nội dung đã mô tả."
                 ],
-                "cumulativeMeaning": "Năng lực sống theo tiếng lòng được gọi là 孤独力.",
                 "reanalysis": []
               }
             ]
@@ -1052,31 +1032,35 @@
             "text": "そして、この孤独力の逆説的なところは、その基礎が自分の今のままの姿を受け止めてくれるような他者との関係の中でこそ養われていくところにあります。",
             "chunks": [
               {
-                "text": "そして、この孤独力の逆説的なところは、その基礎が自分の今のままの姿を受け止めてくれるような",
-                "meaning": "Mở nút nghịch lý: nền móng của khả năng này gắn với người chấp nhận mình như hiện tại.",
-                "grammarSignals": [],
+                "text": "そして、この孤独力の逆説的なところは、",
+                "meaning": "Tác giả chuyển sang điểm nghịch lý của năng lực này.",
+                "cumulativeMeaning": "Sau khi định nghĩa 孤独力 bằng khả năng sống theo mình, tác giả báo sẽ chỉ ra một điểm tưởng như trái với định nghĩa đó.",
+                "grammarSignals": [
+                  "～ところは: đưa khía cạnh cần giải thích lên làm đề tài."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "逆説的なところは báo rằng vế sau sẽ xác định điểm nghịch lý."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Năng lực sống theo tiếng lòng được gọi là 孤独力. Mở nút nghịch lý: nền móng của khả năng này gắn với người chấp nhận mình như hiện tại.",
                 "reanalysis": []
               },
               {
-                "text": "他者との関係の中でこそ養われていくところにあります。",
-                "meaning": "Nền móng của năng lực sống độc lập được nuôi dưỡng chính trong mối quan hệ với người khác.",
+                "text": "その基礎が自分の今のままの姿を受け止めてくれるような他者との関係の中でこそ養われていくところにあります。",
+                "meaning": "Nền tảng của nó được nuôi dưỡng chính trong quan hệ với những người chấp nhận con người hiện tại của mình.",
+                "cumulativeMeaning": "Nghịch lý nằm giữa đích và điều kiện phát triển: năng lực sống theo mình lại được nuôi dưỡng trong một mối quan hệ với người khác.",
                 "grammarSignals": [
-                  "～でこそ nhấn mạnh môi trường nuôi dưỡng. ～ところにあります xác định điểm nghịch lý."
+                  "～の中でこそ: nhấn mạnh chính môi trường ấy."
                 ],
                 "dependencies": [
-                  "受け止めてくれるような bổ nghĩa cho 他者, quan hệ ấy là nơi その基礎が養われる."
+                  "自分の今のままの姿を受け止めてくれるような bổ nghĩa trọn vẹn cho 他者."
                 ],
                 "prediction": [],
                 "updates": [
-                  "Điểm đối lập là năng lực và nguồn nuôi dưỡng, không phải hai cách sống cùng lúc."
+                  "Nghịch lý đã hiện rõ ở nguồn nuôi dưỡng nền tảng, không phải ở hành vi lệ thuộc."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Nền móng của năng lực sống độc lập được nuôi dưỡng chính trong mối quan hệ với người khác.",
                 "reanalysis": []
               }
             ]
@@ -1086,20 +1070,23 @@
             "chunks": [
               {
                 "text": "自分を今のまま、そのままの姿で認めてくれる他者との関係の中で、",
-                "meaning": "Nêu cụ thể quan hệ với người chấp nhận con người hiện tại của mình.",
+                "meaning": "Xét mối quan hệ với người công nhận mình như vốn có.",
+                "cumulativeMeaning": "Tác giả nhắc lại đúng loại quan hệ nuôi dưỡng 孤独力: được người khác chấp nhận như hiện tại.",
                 "grammarSignals": [],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "～関係の中で xác lập bối cảnh. Vế sau sẽ cho biết điều gì trở nên khả thi trong bối cảnh đó."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Nền móng của năng lực sống độc lập được nuôi dưỡng chính trong mối quan hệ với người khác. Nêu cụ thể quan hệ với người chấp nhận con người hiện tại của mình.",
                 "reanalysis": []
               },
               {
                 "text": "はじめて人は自分の心の声に本当に素直になれる。",
-                "meaning": "Trong quan hệ ấy, con người mới thực sự thành thật với tiếng lòng mình.",
+                "meaning": "Chỉ khi đó người ta mới thực sự thành thật với tiếng lòng mình.",
+                "cumulativeMeaning": "Sự chấp nhận của người khác nuôi nền móng cho 孤独力 bằng cách giúp ta thành thật với chính tiếng lòng mình.",
                 "grammarSignals": [
-                  "～てくれる biểu thị việc tiếp nhận từ người khác, はじめて nêu điều kiện tạo ra thay đổi."
+                  "はじめて～なれる: chỉ khi ấy mới có thể."
                 ],
                 "dependencies": [
                   "認めてくれる bổ nghĩa cho 他者, 心の声に phụ thuộc vào 素直になれる."
@@ -1107,9 +1094,8 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Trong quan hệ ấy, con người mới thực sự thành thật với tiếng lòng mình.",
                 "reanalysis": [
-                  "Chủ thể của tiếng lòng vẫn là 自分, không chuyển sang phía người kia."
+                  "自分の心の声 vẫn là tiếng lòng của chính người đang học tự lập."
                 ]
               }
             ]
@@ -1118,31 +1104,20 @@
             "text": "自分の心の声を聴いて、孤独力を育んでいくのです。",
             "chunks": [
               {
-                "text": "自分の心の声を聴いて、",
-                "meaning": "Việc nghe chính tiếng lòng nối trở lại định nghĩa đầu bài.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Trong quan hệ ấy, con người mới thực sự thành thật với tiếng lòng mình. Việc nghe chính tiếng lòng nối trở lại định nghĩa đầu bài.",
-                "reanalysis": []
-              },
-              {
-                "text": "孤独力を育んでいくのです。",
-                "meaning": "Nhờ nghe được tiếng lòng, con người nuôi lớn năng lực sống tự lập.",
+                "text": "自分の心の声を聴いて、孤独力を育んでいくのです。",
+                "meaning": "Lắng nghe tiếng lòng mình để nuôi dưỡng 孤独力.",
+                "cumulativeMeaning": "Đoạn văn khép lại chuỗi quan hệ: được chấp nhận giúp nghe tiếng lòng, và việc nghe tiếng lòng giúp nuôi dưỡng khả năng sống theo mình.",
                 "grammarSignals": [
                   "～ていく chỉ quá trình phát triển từ đây."
                 ],
                 "dependencies": [
-                  "聴いて nối phương thức với hành động 育んでいく."
+                  "聴いて nối việc lắng nghe với 育んでいく."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
                   "Chốt chuỗi quan hệ → trung thực với tiếng lòng → phát triển năng lực."
                 ],
-                "cumulativeMeaning": "Nhờ nghe được tiếng lòng, con người nuôi lớn năng lực sống tự lập.",
                 "reanalysis": []
               }
             ]
@@ -1422,23 +1397,11 @@
             "text": "小説をほめるときに、「情景がありありと浮かぶ」という言い方がされることがある。",
             "chunks": [
               {
-                "text": "小説をほめるときに、「情景がありありと浮かぶ」",
-                "meaning": "Khi khen tiểu thuyết, người ta có thể nói cảnh hiện lên sống động.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [
-                  "Chờ xem tác giả tán thành hay chất vấn tiêu chí này."
-                ],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Khi khen tiểu thuyết, người ta có thể nói cảnh hiện lên sống động.",
-                "reanalysis": []
-              },
-              {
-                "text": "という言い方がされることがある。",
-                "meaning": "Bài mở bằng một cách khen thường được dùng, chưa khẳng định đó là tiêu chí của tác giả.",
+                "text": "小説をほめるときに、「情景がありありと浮かぶ」という言い方がされることがある。",
+                "meaning": "Khi khen tiểu thuyết, đôi khi người ta nói cảnh hiện lên rõ mồn một.",
+                "cumulativeMeaning": "Đoạn mở bằng một cách khen dựa trên việc hình dung cảnh, chưa nói tác giả có tán thành tiêu chí ấy hay không.",
                 "grammarSignals": [
-                  "～という trích nguyên lời, ～ことがある chỉ việc đôi khi xảy ra."
+                  "「…」という言い方: cách diễn đạt có nội dung được trích."
                 ],
                 "dependencies": [
                   "情景がありありと浮かぶ là nội dung của 言い方."
@@ -1446,9 +1409,8 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [
-                  "ある chỉ sự tồn tại của cách nói."
+                  "～ことがある chỉ việc có xảy ra, không đặt chuẩn chung."
                 ],
-                "cumulativeMeaning": "Bài mở bằng một cách khen thường được dùng, chưa khẳng định đó là tiêu chí của tác giả.",
                 "reanalysis": []
               }
             ]
@@ -1457,21 +1419,11 @@
             "text": "逆に「情景が思い浮かばない」というのが、けなし言葉として使われることもある。",
             "chunks": [
               {
-                "text": "逆に「情景が思い浮かばない」というのが、",
-                "meaning": "逆に đổi chiều từ lời khen sang trường hợp cảnh không hiện lên.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Bài mở bằng một cách khen thường được dùng, chưa khẳng định đó là tiêu chí của tác giả. 逆に đổi chiều từ lời khen sang trường hợp cảnh không hiện lên.",
-                "reanalysis": []
-              },
-              {
-                "text": "けなし言葉として使われることもある。",
-                "meaning": "Việc không hình dung được cảnh đôi khi bị dùng như lời chê.",
+                "text": "逆に「情景が思い浮かばない」というのが、けなし言葉として使われることもある。",
+                "meaning": "Ngược lại, nói cảnh không hiện lên đôi khi là một lời chê.",
+                "cumulativeMeaning": "Hai ví dụ khen và chê cho thấy người ta thường gắn việc đánh giá tiểu thuyết với khả năng hình dung cảnh.",
                 "grammarSignals": [
-                  "～として使われる chỉ chức năng của cách nói."
+                  "逆に đảo chiều từ lời khen về cảnh hiện lên sang lời chê khi cảnh không hiện lên."
                 ],
                 "dependencies": [
                   "「情景が思い浮かばない」というの là điều được dùng làm lời chê."
@@ -1479,7 +1431,6 @@
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Việc không hình dung được cảnh đôi khi bị dùng như lời chê.",
                 "reanalysis": []
               }
             ]
@@ -1489,30 +1440,34 @@
             "chunks": [
               {
                 "text": "しかし、小説が、文字を読んで映像を思い浮かべながら読むものだとしたら、",
-                "meaning": "Giả sử tiểu thuyết vốn là thứ phải đọc bằng cách liên tục hình dung hình ảnh.",
-                "grammarSignals": [],
+                "meaning": "Tuy nhiên, giả sử tiểu thuyết cốt để vừa đọc chữ vừa dựng hình ảnh trong đầu.",
+                "cumulativeMeaning": "Sau khi mô tả tiêu chí khen chê, tác giả chuyển sang kiểm tra hệ quả nếu xem việc dựng hình là mục đích của tiểu thuyết.",
+                "grammarSignals": [
+                  "～としたら: nếu giả sử như thế."
+                ],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "しかし và ～としたら báo phản biện dưới dạng giả định. Hãy chờ hệ quả trước khi gán quan điểm cho tác giả."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Việc không hình dung được cảnh đôi khi bị dùng như lời chê. Giả sử tiểu thuyết vốn là thứ phải đọc bằng cách liên tục hình dung hình ảnh.",
                 "reanalysis": []
               },
               {
                 "text": "最初から映像のほうがずっといい。",
-                "meaning": "Nếu chấp nhận giả định đó thì xem hình ảnh trực tiếp ngay từ đầu sẽ tiện hơn.",
+                "meaning": "Trong giả định đó, xem hình ảnh ngay từ đầu thì hơn hẳn.",
+                "cumulativeMeaning": "Nếu mục đích chỉ là có hình ảnh, đọc chữ mất lợi thế so với xem hình ảnh trực tiếp. Hệ quả này làm tiêu chí khen chê ban đầu đáng xem lại.",
                 "grammarSignals": [
                   "～ものだとしたら nêu giả định, ～ほうが biểu thị so sánh."
                 ],
                 "dependencies": [
-                  "文字を読んで và 映像を思い浮かべながら phụ thuộc vào 読む."
+                  "映像のほうがずっといい nằm trong phạm vi của ～としたら."
                 ],
                 "prediction": [],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Nếu chấp nhận giả định đó thì xem hình ảnh trực tiếp ngay từ đầu sẽ tiện hơn.",
                 "reanalysis": [
-                  "Không tách kết luận so sánh khỏi giả định đã mở bằng しかし."
+                  "Đây chưa phải kết luận rằng hình ảnh có giá trị cao hơn tiểu thuyết nói chung."
                 ]
               }
             ]
@@ -1521,21 +1476,11 @@
             "text": "変換しなければならないだけ、小説は面倒ということになる。",
             "chunks": [
               {
-                "text": "変換しなければならないだけ、",
-                "meaning": "Phải qua thêm bước chuyển từ chữ thành hình ảnh.",
-                "grammarSignals": [],
-                "dependencies": [],
-                "prediction": [],
-                "updates": [],
-                "logicModality": [],
-                "cumulativeMeaning": "Nếu chấp nhận giả định đó thì xem hình ảnh trực tiếp ngay từ đầu sẽ tiện hơn. Phải qua thêm bước chuyển từ chữ thành hình ảnh.",
-                "reanalysis": []
-              },
-              {
-                "text": "小説は面倒ということになる。",
-                "meaning": "Chính bước chuyển thêm làm việc đọc tiểu thuyết trở nên phiền nếu tiêu chí chỉ là xem được hình ảnh.",
+                "text": "変換しなければならないだけ、小説は面倒ということになる。",
+                "meaning": "Nếu phải chuyển chữ thành hình, chính bước thêm ấy làm đọc tiểu thuyết trở nên phiền.",
+                "cumulativeMeaning": "Phép so sánh nghiêng về hình ảnh trong giả định trước vì chữ đòi hỏi một bước chuyển đổi thêm.",
                 "grammarSignals": [
-                  "～なければならない biểu thị bắt buộc trong giả định, ～だけ chỉ phần chênh lệch thêm."
+                  "～なければならないだけ: chỉ riêng phần phải làm thêm đã tạo chênh lệch."
                 ],
                 "dependencies": [
                   "変換しなければならないだけ giải thích vì sao 面倒."
@@ -1545,7 +1490,6 @@
                 "logicModality": [
                   "Rút hệ quả bất tiện từ cách đọc đang bị chất vấn."
                 ],
-                "cumulativeMeaning": "Chính bước chuyển thêm làm việc đọc tiểu thuyết trở nên phiền nếu tiêu chí chỉ là xem được hình ảnh.",
                 "reanalysis": []
               }
             ]
@@ -1554,33 +1498,33 @@
             "text": "小説離れの理由のひとつは、「映像を思い浮かべながら読むものだ」という思い込みにあるようにも思う。",
             "chunks": [
               {
-                "text": "小説離れの理由のひとつは、「映像を思い浮かべながら読むものだ」",
-                "meaning": "Nêu một lý do có thể dẫn đến việc xa rời tiểu thuyết.",
+                "text": "小説離れの理由のひとつは、",
+                "meaning": "Tác giả nêu một lý do có thể khiến người ta xa dần tiểu thuyết.",
+                "cumulativeMeaning": "Sau khi chỉ ra bất tiện nếu coi dựng hình là mục đích đọc, tác giả chuyển sang vấn đề người đọc xa dần tiểu thuyết.",
                 "grammarSignals": [],
                 "dependencies": [],
-                "prediction": [],
+                "prediction": [
+                  "理由のひとつは mở chỗ cho một nguyên nhân, chưa nói đó là gì."
+                ],
                 "updates": [],
                 "logicModality": [],
-                "cumulativeMeaning": "Chính bước chuyển thêm làm việc đọc tiểu thuyết trở nên phiền nếu tiêu chí chỉ là xem được hình ảnh. Nêu một lý do có thể dẫn đến việc xa rời tiểu thuyết.",
                 "reanalysis": []
               },
               {
-                "text": "という思い込みにあるようにも思う。",
-                "meaning": "Theo tác giả, thành kiến phải dựng hình khi đọc có thể là một lý do khiến người ta xa tiểu thuyết.",
+                "text": "「映像を思い浮かべながら読むものだ」という思い込みにあるようにも思う。",
+                "meaning": "Tác giả nghĩ một phần nguyên nhân có thể là định kiến rằng đọc tiểu thuyết phải hình dung hình ảnh.",
+                "cumulativeMeaning": "Thói quen khen chê theo hình ảnh dẫn đến giả định đọc là dựng hình. Tác giả chất vấn giả định đó và xem nó là một nguyên nhân có thể khiến người ta xa tiểu thuyết.",
                 "grammarSignals": [
-                  "～にある chỉ nơi quy nguyên nhân, ～ようにも思う làm nhận định dè dặt."
+                  "理由のひとつ và ～ようにも思う giữ nhận định ở mức một khả năng, không phải nguyên nhân duy nhất."
                 ],
                 "dependencies": [
-                  "Trích dẫn 映像を思い浮かべながら読むものだ bổ nghĩa cho 思い込み."
+                  "Toàn bộ câu trích dẫn bổ nghĩa cho 思い込み."
                 ],
                 "prediction": [],
-                "updates": [
-                  "Đối tượng phê phán là quan niệm bắt buộc tưởng tượng hình ảnh, không phải chất lượng các tiểu thuyết."
-                ],
+                "updates": [],
                 "logicModality": [
                   "理由のひとつ và ようにも思う tránh khẳng định đây là nguyên nhân duy nhất."
                 ],
-                "cumulativeMeaning": "Theo tác giả, thành kiến phải dựng hình khi đọc có thể là một lý do khiến người ta xa tiểu thuyết.",
                 "reanalysis": []
               }
             ]
