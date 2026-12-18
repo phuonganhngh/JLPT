@@ -1,12 +1,64 @@
 .dokkai-training [hidden] { display: none !important; }
-.dokkai-training :is(.actions, .dt-tabs) { display: flex; flex-wrap: wrap; gap: .45rem; }
-.dokkai-training .dt-tabs { margin-block: .8rem; }
+.dokkai-training .dt-title { margin-bottom: .45rem; }
+.dokkai-training .actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+.dokkai-training [data-dt-training] { margin-top: .55rem; min-width: 0; }
+.dokkai-training .dt-selectors { display: flex; gap: .4rem; }
+.dokkai-training .dt-selectors label { min-width: 0; flex: 1; }
+.dokkai-training .dt-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .35rem;
+  margin-block: .6rem;
+}
+.dokkai-training .dt-tabs .button { min-width: 0; padding: .4rem .2rem; min-height: 2.5rem; line-height: 1.25; }
 .dokkai-training [aria-selected="true"], .dokkai-training [aria-pressed="true"] { font-weight: 750; }
-.dokkai-training .dt-passage { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.85; }
-.dokkai-training .dt-options { display: grid; gap: .4rem; padding: .65rem; min-width: 0; }
-.dokkai-training .dt-options label { display: flex; align-items: baseline; gap: .5rem; padding: .35rem; }
-.dokkai-training .dt-analysis { line-height: 1.65; overflow-wrap: anywhere; }
-.dokkai-training .dt-chunk { border-inline-start: 2px solid currentColor; padding-inline-start: .7rem; margin-block: .65rem; }
+.dokkai-training [aria-pressed="true"] { background: var(--green-light); color: var(--green-dark); }
+.dokkai-training [data-dt="exam"], .dokkai-training [data-dt="question"] { padding-block: .4rem; }
+.dokkai-training .dt-analysis { border-top: 1px solid var(--border); padding-top: .65rem; min-width: 0; overflow-wrap: anywhere; line-height: 1.65; }
+.dokkai-training .dt-analysis :is(h2, h3) { font-size: 1rem; margin-bottom: .35rem; }
+.dokkai-training .dt-analysis p { margin: 0 0 .4rem; }
+.dokkai-training .dt-analysis p:lang(ja) { color: var(--text); }
+.dokkai-training .dt-passage { white-space: pre-wrap; line-height: 1.8; }
+.dokkai-training .dt-options { display: grid; gap: .25rem; border: 0; border-top: 1px solid var(--border); margin: .65rem 0; padding: .5rem 0 0; min-width: 0; }
+.dokkai-training .dt-options legend { padding: 0 .25rem 0 0; font-weight: 650; max-width: 100%; }
+.dokkai-training :is(.dt-options label, .dt-checklist) { display: grid; grid-template-columns: 1rem minmax(0, 1fr); align-items: baseline; gap: .5rem; padding-block: .25rem; }
+.dokkai-training :is(.dt-options input[type="radio"], .dt-checklist input[type="checkbox"]) {
+  width: 1rem; height: 1rem; margin: 0; padding: 0; accent-color: var(--green);
+}
+.dokkai-training [data-dt-result]:empty { display: none; }
+.dokkai-training .dt-sequence-header { display: flex; align-items: center; justify-content: space-between; gap: .45rem; }
+.dokkai-training .dt-sequence-header select { width: auto; padding: .35rem .5rem; }
+.dokkai-training .dt-sequence-text { margin-top: .55rem; line-height: 1.85; }
+.dokkai-training .dt-chunk { white-space: pre-wrap; box-decoration-break: clone; }
+.dokkai-training .dt-chunk[aria-current="step"] { background: var(--green-light); color: var(--green-dark); text-decoration: underline; text-underline-offset: .2em; }
 .dokkai-training :is(select, button) { max-width: 100%; }
 .dokkai-training dt { font-weight: 650; }
-.dokkai-training dd { margin-inline-start: 0; margin-block-end: .45rem; }
+.dokkai-training dd { margin-inline-start: 0; margin-block-end: .35rem; }
+.dokkai-training .dt-analysis ul { margin-block: .15rem .35rem; padding-inline-start: 1.25rem; }
+.dokkai-training .dt-section { border-top: 1px solid var(--border); margin-top: .65rem; padding-top: .65rem; }
+.dokkai-training .dt-section:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+.dokkai-training .dt-table { border-collapse: collapse; width: 100%; table-layout: fixed; margin-bottom: .55rem; }
+.dokkai-training .dt-table :is(th, td) { vertical-align: top; text-align: start; border-bottom: 1px solid var(--border); padding: .3rem .35rem; }
+.dokkai-training .dt-table th:first-child { width: 38%; }
+.dokkai-training .dt-table thead { background: var(--cream); }
+.dokkai-training .dt-flow, .dokkai-training .dt-analysis .dt-answer-list { list-style: none; padding: 0; margin-block: .35rem .6rem; }
+.dokkai-training .dt-flow-node { border: 1px solid var(--border); background: var(--cream); border-radius: 8px; padding: .35rem .6rem; }
+.dokkai-training .dt-flow-node p { margin-bottom: 0; }
+.dokkai-training .dt-analysis .dt-flow-edge { margin-block: .15rem; padding-inline-start: .55rem; }
+.dokkai-training .dt-answer-key { color: var(--green-dark); font-size: 1.25rem; }
+.dokkai-training .dt-answer-list li { border-top: 1px solid var(--border); padding: .4rem .5rem; }
+.dokkai-training .dt-answer-list li p { margin-inline-start: 1.25rem; }
+.dokkai-training .dt-answer-list small { margin-inline-start: 1.25rem; }
+.dokkai-training .dt-correct { color: var(--green-dark); background: var(--green-light); }
+.dokkai-training .dt-answer-status { display: grid; grid-template-columns: 1rem minmax(0, 1fr); gap: .25rem; margin-bottom: .15rem; }
+.dokkai-training .dt-analysis blockquote { border-inline-start: 2px solid var(--sage); margin: .3rem 0 .5rem; padding-inline-start: .55rem; }
+.dokkai-training details { margin-block: .3rem; }
+.dokkai-training summary { cursor: pointer; width: fit-content; }
+.dokkai-training [data-dt-summary]:not([open]) summary span + span,
+.dokkai-training [data-dt-summary][open] summary span:first-child { display: none; }
+.dokkai-training .dt-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 480px) {
+  .dokkai-training [data-dt-training] { padding: .65rem; }
+  .dokkai-training .dt-tabs .button { font-size: .85rem; }
+}

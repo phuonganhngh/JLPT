@@ -91,6 +91,7 @@ const dictionarySessions = new Map()
 let dictionarySource
 let dictionaryCatalogs
 const dictionaryUnlocked = target => Boolean(data && Object.values(data.packs).some(pack => pack.level === target))
+const lookupJMdict = createJMdict(import.meta.env.BASE_URL + 'dictionary/')
 const popup = attachDictionary(root, {
   context: () => {
     if (!data) return undefined
@@ -100,7 +101,7 @@ const popup = attachDictionary(root, {
     }
     return { route: route(), level, catalogs: dictionaryCatalogs, unlocked: dictionaryUnlocked }
   },
-  dictionary: createJMdict(import.meta.env.BASE_URL + 'dictionary/'),
+  dictionary: lookupJMdict,
   supplement: createDictionarySupplement(import.meta.env.BASE_URL + 'dictionary/'),
   flashcard: {
     available: entry => Boolean(choukaiFlashcardFields(entry)),
@@ -262,7 +263,7 @@ function render(petEvent) {
   const dokkai = root.querySelector('[data-dokkai]')
   if (dokkai) void mountDokkai(dokkai, ctx.hash)
   const dokkaiTraining = root.querySelector('[data-dokkai-training]')
-  if (dokkaiTraining) mountDokkaiTraining(dokkaiTraining)
+  if (dokkaiTraining) mountDokkaiTraining(dokkaiTraining, lookupJMdict)
   if (sync) {
     const main = root.querySelector('main')
     main.insertAdjacentHTML('afterbegin', '<div class="actions"><a href="#settings" class="pill green" data-sync-status aria-live="polite"></a></div>')

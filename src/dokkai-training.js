@@ -1,12 +1,13 @@
 import evidence from '../data/dokkai-training/evidence/2026-07.json' with { type: 'json' }
 import { framework } from './dokkai-framework.js'
 import { escape } from './markup.js'
-import { answerResult, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
+import { answerResult, createReviewReadingLookup, errorLabels, validateExam, visibleChunks } from './dokkai-training-data.js'
 import './dokkai-training.css'
 
 const exams = import.meta.glob('../data/dokkai-training/v1/exams/*.json', { import: 'default' })
 const periods = Object.keys(exams).map(path => path.split('/').at(-1).slice(0, -5)).sort().reverse()
 const tabs = ['初見', '逐次処理', '構文', '談話', '設問', '復習']
+const numerals = ['①', '②', '③', '④', '⑤', '⑥']
 const option = (value, label, selected) =>
   `<option value="${escape(value)}"${selected ? ' selected' : ''}>${escape(label)}</option>`
 const button = (name, text, disabled = false) =>
@@ -21,17 +22,17 @@ const passage = text => `<p class="dt-passage" lang="ja">${escape(text)}</p>`
 
 export function dokkaiTrainingShell(normal) {
   return `<div class="dokkai-training" data-dokkai-training>
+    <h1 class="dt-title" lang="ja" hidden>N1 読解</h1>
     <nav class="actions" aria-label="読解モード" lang="ja">
       <button type="button" class="button secondary" data-dt="normal" aria-pressed="true">通常モード</button>
       <button type="button" class="button secondary" data-dt="training" aria-pressed="false">読解トレーニング</button>
     </nav>
     <div data-dt-normal>${normal}</div>
     <section class="panel content-panel" data-dt-training lang="ja" hidden>
-      <h1>N1 読解トレーニング</h1>
-      <div class="actions">
-        <label>試験 <select data-dt="exam">${periods.map(period =>
+      <div class="dt-selectors">
+        <label><span class="dt-sr">試験</span><select data-dt="exam">${periods.map(period =>
           option(period, `${period.slice(0,4)}年${Number(period.slice(-2))}月`)).join('')}</select></label>
-        <label data-dt-question-group hidden>設問 <select data-dt="question"></select></label>
+        <label data-dt-question-group hidden><span class="dt-sr">設問</span><select data-dt="question"></select></label>
       </div>
       <div data-dt-body></div>
     </section>
@@ -39,29 +40,107 @@ export function dokkaiTrainingShell(normal) {
 }
 
 function original(item) {
-  return passage(item.passage) + (item.sourceNotes ?? []).map(note => paragraph(note, 'ja')).join('')
+  const text = item.passage.replace(/^(\([0-9]+\))\s+/, '$1 ')
+  return passage(text) + (item.sourceNotes ?? []).map(note => paragraph(note, 'ja')).join('')
 }
 
 function firstView(item, state) {
   const result = answerResult(item, state.selection, state.checked)
-  return `${original(item)}<h3 lang="ja">${escape(item.question)}</h3>
-    <fieldset class="dt-options"><legend>選択肢</legend>${item.options.map(choice =>
+  return `<h2>本文</h2>${original(item)}
+    <fieldset class="dt-options"><legend lang="ja">${escape(item.question)}</legend>${item.options.map(choice =>
       `<label lang="ja"><input type="radio" name="dt-answer" data-dt="choice" value="${choice.id}"${state.selection === choice.id ? ' checked' : ''}>
-      <span>${choice.id}．${escape(choice.text)}</span></label>`).join('')}</fieldset>
+      <span>${choice.id}. ${escape(choice.text)}</span></label>`).join('')}</fieldset>
     ${button('check', '答えを確認', !state.selection)}
     <p data-dt-result role="status">${result ? `${result.correct ? '正解' : '不正解'}（正答 ${result.answer}）` : ''}</p>`
 }
 
 function sequential(analysis, state) {
   const sentence = analysis.sentences[state.sentence]
-  return `<label>文 <select data-dt="sentence">${analysis.sentences.map(({text}, i) =>
-    option(String(i), `第${i+1}文 · ${text.slice(0,22)}`, i===state.sentence)).join('')}</select></label>
-    <p role="status">${state.chunks} / ${sentence.chunks.length}</p>
-    ${visibleChunks(sentence,state.chunks).map(chunk => `<div class="dt-chunk">${paragraph(chunk.text,'ja')}
-      ${fields([['意味のまとまり',chunk.meaning],['文法の手がかり',chunk.grammarSignals],['係り受け',chunk.dependencies],
-        ['予測',chunk.prediction],['更新',chunk.updates],['論理・モダリティ',chunk.logicModality],
-        ['意味統合',chunk.cumulativeMeaning],['再分析',chunk.reanalysis]])}</div>`).join('')}
-    ${button('next', '次のまとまり', state.chunks >= sentence.chunks.length)}`
+  const current = sentence.chunks[state.chunks - 1]
+  const atEnd = state.chunks === sentence.chunks.length
+  return `<div class="dt-sequence-header">
+    <label><span class="dt-sr">文</span><select data-dt="sentence">${analysis.sentences.map((_, i) =>
+      option(String(i), `第${i+1}文`, i===state.sentence)).join('')}</select></label>
+    <span role="status" aria-label="まとまりの進み具合">${state.chunks}/${sentence.chunks.length}</span></div>
+    <p class="dt-sequence-text" lang="ja">${visibleChunks(sentence,state.chunks).map((chunk, i) =>
+      `<span class="dt-chunk"${i === state.chunks - 1 ? ' aria-current="step"' : ''}>${escape(chunk.text)}</span>`).join('')}</p>
+    ${fields([['意味のまとまり',current.meaning],['統語・係り受け',[...current.grammarSignals,...current.dependencies]],
+      ['予測・更新',[...current.prediction,...current.updates]],['論理・モダリティ',current.logicModality],
+      ['意味統合',current.cumulativeMeaning],['再分析',current.reanalysis]])}
+    <div class="actions dt-sequence-actions">
+      ${button('previous','前へ',state.chunks === 1)} ${button('next','次のまとまり',atEnd)}
+      ${button('restart','最初から',state.chunks === 1)}</div>`
+}
+
+function syntaxView(analysis) {
+  return analysis.syntax.map(s => {
+    const sentence = analysis.sentences[s.sentence - 1]
+    return `<section class="dt-section"><h3>第${s.sentence}文・原文</h3>
+      ${paragraph(sentence.text,'ja')}
+      <table class="dt-table"><thead><tr><th scope="col">構成要素</th><th scope="col">役割</th></tr></thead>
+        <tbody>${sentence.chunks.map(chunk => {
+          const annotations = [...chunk.grammarSignals,...chunk.dependencies]
+          return `<tr><th scope="row" lang="ja">${escape(chunk.text)}</th>
+            <td>${annotations.length ? list(annotations) : '—'}</td></tr>`
+        }).join('')}</tbody></table>
+      ${fields([['構造',s.structure],['修飾',s.modifiers],['係り受け',s.dependencies],['否定の範囲',s.negationScope],
+        ['条件',s.conditions],['対立',s.contrast],['論理関係',s.logic],['モダリティ',s.modality]])}</section>`
+  }).join('')
+}
+
+const connective = /^(そうではなくて|それよりも|だからこそ|あるいは|しかし|ただし|これらの事実から|そこで|そして|また|逆に|だから|ただ(?=[、，]))/u
+function discourseView(analysis) {
+  const { discourse, sentences } = analysis
+  const roles = discourse.roles.map(role => {
+    const match = /^Câu (\d+)\.\s*/.exec(role)
+    const number = Number(match?.[1])
+    const sentence = sentences[number-1]?.text
+    return { key: match ? `Câu ${number}` : null, number, label: sentence?.match(connective)?.[0],
+      text: match ? role.slice(match[0].length) : role }
+  })
+  const shown = new Set()
+  const flow = roles.map((role, i) => {
+    const edge = discourse.map.find(e => role.key && e.from === role.key && e.to === roles[i+1]?.key)
+    if (edge) shown.add(edge.relation)
+    return `<li><div class="dt-flow-node"><strong lang="ja">${role.label ?? (role.number ? `第${role.number}文` : '役割')}</strong>
+      ${paragraph(role.text)}</div>${edge ? `<p class="dt-flow-edge" lang="vi"><span aria-hidden="true">↓</span> ${escape(edge.relation)}</p>` : ''}</li>`
+  }).join('')
+  const remaining = discourse.map.filter(edge=>!shown.has(edge.relation))
+  return `<h2>文章の流れ</h2><ol class="dt-flow">${flow}</ol>
+    ${fields([['文のつながり',[...new Set(discourse.relationships.filter(rel=>!shown.has(rel) && !remaining.some(e=>e.relation===rel))
+      .concat(remaining.map(edge=>`${edge.from} → ${edge.to} · ${edge.relation}`)))]],
+      ['筆者の主張',discourse.authorView],['含意・推論',discourse.implications]])}
+    <details><summary>論の展開</summary>${list(discourse.argument)}</details>`
+}
+
+function answerView(item) {
+  const { questionAnalysis } = item.analysis
+  return `<div class="dt-sequence-header"><h2>正解</h2><strong class="dt-answer-key">${numerals[Number(item.correctAnswer)-1]}</strong></div>
+    ${fields([['設問分類',questionAnalysis.type],['誤答分類',codes(questionAnalysis.errorCodes)]])}
+    <h3>本文の根拠</h3>${questionAnalysis.evidence.map(e => `<blockquote>${paragraph(e.quote,'ja')}${paragraph(e.note)}</blockquote>`).join('')}
+    <ul class="dt-answer-list">${item.options.map(choice => {
+      const analysis = questionAnalysis.options.find(a => a.id === choice.id)
+      const correct = choice.id === item.correctAnswer
+      return `<li${correct ? ' class="dt-correct"' : ''}><div class="dt-answer-status">
+        <span aria-hidden="true">${correct ? '✓' : '×'}</span><span class="dt-sr">${correct ? '正解' : '不正解'}</span>
+        <strong lang="ja">${numerals[Number(choice.id)-1]} ${escape(choice.text)}</strong></div>
+        ${paragraph(analysis.explanation)}${analysis.errorCodes.length ? `<small>${escape(codes(analysis.errorCodes))}</small>` : ''}</li>`
+    }).join('')}</ul>`
+}
+
+function reviewView(item, state) {
+  const review = item.analysis.review
+  return `<h2>語彙</h2><table class="dt-table"><thead class="dt-sr"><tr><th scope="col">語彙</th><th scope="col">意味</th></tr></thead>
+    <tbody>${review.vocabulary.map(o => `<tr><th scope="row" lang="ja">${escape(o.term)}<span data-dt-reading="${escape(o.term)}"></span></th>
+      <td>${paragraph(o.explanation)}${o.errorCodes.length ? `<small>${escape(codes(o.errorCodes))}</small>` : ''}</td></tr>`).join('')}</tbody></table>
+    <h2>文法</h2><dl>${review.grammar.map(o => `<dt lang="ja">${escape(o.term)}</dt>
+      <dd>${paragraph(o.explanation)}${o.errorCodes.length ? `<small>${escape(codes(o.errorCodes))}</small>` : ''}</dd>`).join('')}</dl>
+    <div class="dt-section"><h2>要約・セルフチェック</h2>
+    <details${state.summaryOpen ? ' open' : ''} data-dt-summary><summary><span>要約を見る</span><span>要約を閉じる</span></summary>${paragraph(review.summary)}</details>
+    ${review.checklist.map((entry,i) =>
+      `<label class="dt-checklist"><input type="checkbox" data-dt="review" value="${i}"${state.reviewed.has(i) ? ' checked' : ''}>
+      <span><span lang="vi">${escape(entry.text)}</span> ${escape(codes(entry.errorCodes))}</span></label>`).join('')}
+    <details${state.rereadOpen ? ' open' : ''} data-dt-reread><summary>本文を読み直す</summary>${original(item)}</details></div>`
 }
 
 function frameworkGuide(tab) {
@@ -91,29 +170,16 @@ function panel(item, state) {
   if (a.status !== 'complete') return `${missing}${state.tab === 5 ? original(item) : ''}`
   switch (state.tab) {
     case 1: return sequential(a,state)
-    case 2: return a.syntax.map(s => `<h3>第${s.sentence}文</h3>${fields([
-      ['構造',s.structure],['修飾',s.modifiers],['係り受け',s.dependencies],['否定の範囲',s.negationScope],
-      ['条件',s.conditions],['対立',s.contrast],['論理関係',s.logic],['モダリティ',s.modality]])}`).join('')
-    case 3: return fields([['文・段落の役割',a.discourse.roles],['文のつながり',a.discourse.relationships],
-      ['論の展開',a.discourse.argument],['筆者の主張',a.discourse.authorView],['含意・推論',a.discourse.implications],
-      ['談話マップ',a.discourse.map.map(edge => `${edge.from} → ${edge.to} · ${edge.relation}`)]])
-    case 4: return state.checked ? `<h3>正答 ${item.correctAnswer}</h3>
-      ${fields([['設問分類',a.questionAnalysis.type],['誤答分類',codes(a.questionAnalysis.errorCodes)]])}
-      <h3>根拠</h3>${a.questionAnalysis.evidence.map(e => `<blockquote>${paragraph(e.quote,'ja')}${paragraph(e.note)}</blockquote>`).join('')}
-      <h3>選択肢の分析</h3>${a.questionAnalysis.options.map(o => fields([
-        [`選択肢 ${o.id}`,o.explanation],['誤答分類',codes(o.errorCodes)]])).join('')}` :
-      '<p>初見で答えを確認してください。</p>'
-    case 5: return `${[['語彙',a.review.vocabulary],['文法',a.review.grammar]].map(([title,items]) =>
-      `<h3>${title}</h3><ul>${items.map(o => `<li>${paragraph(o.term,'ja')}${paragraph(o.explanation)}${paragraph(codes(o.errorCodes),'ja')}</li>`).join('')}</ul>`).join('')}
-      ${fields([['要約',a.review.summary]])}
-      <h3>セルフチェック</h3>${a.review.checklist.map((entry,i) =>
-        `<div><label><input type="checkbox" data-dt="review" value="${i}"${state.reviewed.has(i) ? ' checked' : ''}>
-        <span lang="vi">${escape(entry.text)}</span> ${escape(codes(entry.errorCodes))}</label></div>`).join('')}
-      <details><summary>本文を読み直す</summary>${original(item)}</details>`
+    case 2: return syntaxView(a)
+    case 3: return discourseView(a)
+    case 4: return state.checked ? answerView(item) : '<p>初見で答えを確認してください。</p>'
+    case 5: return reviewView(item,state)
   }
 }
 
-export function mountDokkaiTraining(host) {
+export function mountDokkaiTraining(host, lookupDictionary) {
+  const reviewReading = createReviewReadingLookup(lookupDictionary)
+  const title = host.querySelector('.dt-title')
   const normal = host.querySelector('[data-dt-normal]')
   const training = host.querySelector('[data-dt-training]')
   const body = host.querySelector('[data-dt-body]')
@@ -122,13 +188,16 @@ export function mountDokkaiTraining(host) {
   const examSelect = host.querySelector('[data-dt="exam"]')
   let exam, state, request = 0
   const current = () => exam.items[Number(question.value)]
-  const fresh = () => ({ tab: 0, sentence: 0, chunks: 1, selection: '', checked: false, reviewed: new Set() })
+  const fresh = () => ({ tab: 0, sentence: 0, chunks: 1, selection: '', checked: false, reviewed: new Set(), summaryOpen: false, rereadOpen: false })
   function paint(focus) {
     body.innerHTML = `<div class="dt-tabs" role="tablist" aria-label="練習内容">${tabs.map((label,i) =>
       `<button type="button" class="button ${i===state.tab?'primary':'secondary'}" id="dt-tab-${i}" data-dt="tab" data-index="${i}"
-      role="tab" aria-controls="dt-panel" aria-selected="${i===state.tab}" tabindex="${i===state.tab?0:-1}">${['①','②','③','④','⑤','⑥'][i]} ${label}</button>`).join('')}</div>
-      <div class="dt-analysis" id="dt-panel" role="tabpanel" aria-labelledby="dt-tab-${state.tab}" tabindex="0">${panel(current(),state)}${state.tab !== 4 || state.checked ? frameworkGuide(state.tab) : ''}${evidenceGuide(current(),state)}</div>`
     if (focus) body.querySelector(focus)?.focus()
+    for (const reading of body.querySelectorAll('[data-dt-reading]')) {
+      void reviewReading(reading.dataset.dtReading).then(kana => {
+        if (kana && reading.isConnected) reading.textContent = `（${kana}）`
+      })
+    }
   }
   async function load() {
     const sequence = ++request
@@ -140,7 +209,7 @@ export function mountDokkaiTraining(host) {
       const data = validateExam(await exams[`../data/dokkai-training/v1/exams/${period}.json`](), period)
       if (!host.isConnected || sequence !== request) return
       exam = data
-      question.innerHTML = exam.items.map((item,index) => option(String(index), `${exam.category} Q${item.number}`)).join('')
+      question.innerHTML = exam.items.map((item,index) => option(String(index), `${exam.category}・Q${item.number}`)).join('')
       group.hidden = false
       state = fresh()
       paint()
@@ -156,16 +225,18 @@ export function mountDokkaiTraining(host) {
     if (action === 'normal' || action === 'training') {
       normal.hidden = action === 'training'
       training.hidden = !normal.hidden
+      title.hidden = training.hidden
       for (const mode of ['normal','training']) host.querySelector(`[data-dt="${mode}"]`).setAttribute('aria-pressed', String(mode===action))
       if (!training.hidden && request===0) void load()
     } else if (action === 'retry') void load()
     else if (exam && action === 'tab') {
       state.tab = Number(control.dataset.index)
       paint(`#dt-tab-${state.tab}`)
-    } else if (exam && action === 'next') {
-      state.chunks = Math.min(state.chunks+1,current().analysis.sentences[state.sentence].chunks.length)
-      const isLast = state.chunks === current().analysis.sentences[state.sentence].chunks.length
-      paint(isLast ? '#dt-panel' : '[data-dt="next"]')
+    } else if (exam && ['next', 'previous', 'restart'].includes(action)) {
+      const total = current().analysis.sentences[state.sentence].chunks.length
+      state.chunks = action === 'restart' ? 1 : Math.max(1, Math.min(total, state.chunks + (action === 'next' ? 1 : -1)))
+      const disabled = action === 'next' ? state.chunks === total : state.chunks === 1
+      paint(disabled ? '#dt-panel' : `[data-dt="${action}"]`)
     } else if (exam && action === 'check' && state.selection) {
       state.checked = true
       const result = answerResult(current(),state.selection,true)
@@ -186,6 +257,11 @@ export function mountDokkaiTraining(host) {
       paint('[data-dt="choice"]:checked')
     }
   })
+  host.addEventListener('toggle', ({target}) => {
+    if (!state || !target.isConnected) return
+    if (target.matches('[data-dt-summary]')) state.summaryOpen = target.open
+    if (target.matches('[data-dt-reread]')) state.rereadOpen = target.open
+  }, true)
   host.addEventListener('keydown', event => {
     const tab = event.target.closest('[role="tab"]')
     const offsets = { ArrowLeft:-1, ArrowRight:1 }

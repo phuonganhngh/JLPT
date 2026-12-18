@@ -1,4 +1,5 @@
 import schema from '../data/dokkai-training/v1/schema.json' with { type: 'json' }
+import { dictionaryKey } from './shared-dictionary.js'
 
 export const errorLabels = {
   E01: '語彙', E02: '意味のまとまり', E03: '係り受け', E04: '構文', E05: '論理関係',
@@ -47,4 +48,21 @@ export function visibleChunks(sentence, count) {
 export function answerResult(item, selection, checked) {
   if (!checked || !item.options.some(option => option.id === selection)) return null
   return { correct: selection === item.correctAnswer, answer: item.correctAnswer }
+}
+
+export function createReviewReadingLookup(lookupDictionary) {
+  const requests = new Map()
+  return term => {
+    if (!requests.has(term)) {
+      const request = Promise.resolve().then(() => lookupDictionary(dictionaryKey(term))).then(entries => {
+        const readings = new Set(entries.filter(entry => entry.jp === term && entry.kana).map(entry => entry.kana))
+        return readings.size === 1 ? readings.values().next().value : null
+      }).catch(() => {
+        requests.delete(term)
+        return null
+      })
+      requests.set(term, request)
+    }
+    return requests.get(term)
+  }
 }
