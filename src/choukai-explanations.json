@@ -16934,5 +16934,769 @@
     ],
     "biggestTrap": "Chọn luật sư vì được đề xuất rõ, hoặc tọa đàm vì có ý kiến khảo sát, nhưng bỏ qua ràng buộc ngân sách và lựa chọn cuối.",
     "transferableRule": "Theo dõi phương án → ràng buộc → tiêu chí ưu tiên → quyết định; không chọn phương án chỉ được nêu ra."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 3,
+    "questionId": "n1-2024-12-m03-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m03-q1-4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "指揮者は何について話していますか。",
+      "vi": "Nhạc trưởng đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "指揮者の役割",
+      "vi": "Vai trò của nhạc trưởng"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "楽器による演奏法の違い",
+        "vi": "Khác biệt cách diễn tấu theo nhạc cụ",
+        "analysis": "Nhạc cụ chỉ là phần dẫn nhập."
+      },
+      {
+        "index": 2,
+        "ja": "演奏会の楽しみ方",
+        "vi": "Cách thưởng thức buổi hòa nhạc",
+        "analysis": "Không hướng dẫn khán giả thưởng thức."
+      },
+      {
+        "index": 3,
+        "ja": "団員の能力を信じることの大切さ",
+        "vi": "Tầm quan trọng của việc tin năng lực thành viên",
+        "analysis": "Quan hệ tin cậy chỉ là một phần nhiệm vụ; không đồng nghĩa với tin năng lực."
+      },
+      {
+        "index": 4,
+        "ja": "指揮者の役割",
+        "vi": "Vai trò của nhạc trưởng",
+        "analysis": "Bao quát thống nhất diễn tấu và phát huy khả năng biểu đạt."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "簡単そうに見えるかもしれませんが",
+        "highlight": "簡単そう",
+        "vi": "Có thể trông đơn giản, nhưng",
+        "analysis": "Bác bỏ ấn tượng ban đầu."
+      },
+      {
+        "ja": "指揮者は自分なりの解釈をオーケストラの団員に伝えて、演奏をまとめあげるんです",
+        "highlight": "演奏をまとめあげる",
+        "vi": "Nhạc trưởng truyền đạt cách diễn giải của mình và thống nhất phần diễn tấu.",
+        "analysis": "Nhiệm vụ cốt lõi."
+      },
+      {
+        "ja": "表現力を最大限に引き出すことも求められるんです",
+        "highlight": "引き出す",
+        "vi": "Còn được yêu cầu phát huy tối đa khả năng biểu đạt.",
+        "analysis": "Mở rộng vai trò."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Bác bỏ ấn tượng ban đầu.",
+        "ja": "簡単そうに見えるかもしれませんが",
+        "vi": "Có thể trông đơn giản, nhưng",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Nhiệm vụ cốt lõi.",
+        "ja": "指揮者は自分なりの解釈をオーケストラの団員に伝えて、演奏をまとめあげるんです",
+        "vi": "Nhạc trưởng truyền đạt cách diễn giải của mình và thống nhất phần diễn tấu.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Mở rộng vai trò.",
+        "ja": "表現力を最大限に引き出すことも求められるんです",
+        "vi": "Còn được yêu cầu phát huy tối đa khả năng biểu đạt.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "指揮棒",
+        "reading": "しきぼう",
+        "vi": "Đũa chỉ huy"
+      },
+      {
+        "ja": "解釈",
+        "reading": "かいしゃく",
+        "vi": "Cách diễn giải"
+      },
+      {
+        "ja": "山場",
+        "reading": "やまば",
+        "vi": "Cao trào"
+      },
+      {
+        "ja": "引き出す",
+        "reading": "ひきだす",
+        "vi": "Khơi dậy"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～そうに見える",
+        "vi": "Có vẻ",
+        "connection": "Vます bỏ ます／Aい bỏ い＋そうに見える",
+        "nuance": "Ấn tượng bề ngoài, không phải kết luận thực tế.",
+        "ja": "簡単そうに見えるかもしれませんが",
+        "translation": "Có thể trông đơn giản, nhưng…",
+        "example": "簡単そうに見えても難しい。",
+        "exampleVi": "Dù trông đơn giản nhưng khó."
+      },
+      {
+        "pattern": "～なりの",
+        "vi": "Theo cách riêng",
+        "connection": "N＋なりの＋N",
+        "nuance": "Cách hiểu riêng của chủ thể.",
+        "ja": "自分なりの解釈",
+        "translation": "Cách diễn giải của riêng mình",
+        "example": "自分なりの方法を考える。",
+        "exampleVi": "Nghĩ ra phương pháp riêng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "簡単そう",
+        "vi": "Có thể trông đơn giản, nhưng",
+        "role": "Bác bỏ ấn tượng ban đầu."
+      },
+      {
+        "ja": "演奏をまとめあげる",
+        "vi": "Nhạc trưởng truyền đạt cách diễn giải của mình và thống nhất phần diễn tấu.",
+        "role": "Nhiệm vụ cốt lõi."
+      },
+      {
+        "ja": "引き出す",
+        "vi": "Còn được yêu cầu phát huy tối đa khả năng biểu đạt.",
+        "role": "Mở rộng vai trò."
+      }
+    ],
+    "biggestTrap": "Tin cậy là chi tiết đúng nhưng hẹp hơn chủ đề.",
+    "transferableRule": "Nhận diện cấu trúc bác bỏ ấn tượng rồi liệt kê nhiệm vụ."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 3,
+    "questionId": "n1-2024-12-m03-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m03-q2-5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "商店街の代表の人は何について話していますか。",
+      "vi": "Đại diện khu phố thương mại đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "商店街の活性化の取り組み",
+      "vi": "Nỗ lực hồi sinh khu phố"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "商店街の店の入れ替わり",
+        "vi": "Sự thay đổi cửa hàng",
+        "analysis": "Không nói thay cửa hàng."
+      },
+      {
+        "index": 2,
+        "ja": "商店街の活性化の取り組み",
+        "vi": "Nỗ lực hồi sinh khu phố",
+        "analysis": "Bao quát sự kiện, ưu đãi, phát triển món ăn và truyền thông."
+      },
+      {
+        "index": 3,
+        "ja": "商店街で新たに取り組むべき課題",
+        "vi": "Vấn đề mới cần giải quyết",
+        "analysis": "Đang kể việc đã triển khai, không đề xuất nhiệm vụ mới."
+      },
+      {
+        "index": 4,
+        "ja": "商店街で一番人気があるイベント",
+        "vi": "Sự kiện được yêu thích nhất",
+        "analysis": "Không xếp hạng sự kiện."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "若い店主たちを中心にお客様に喜んでもらえるような商店街全体のイベントを企画しているんです",
+        "highlight": "商店街全体のイベント",
+        "vi": "Các chủ cửa hàng trẻ làm nòng cốt tổ chức sự kiện toàn khu phố để khách vui lòng.",
+        "analysis": "Giải pháp hồi sinh."
+      },
+      {
+        "ja": "ネットの記事を見た遠方の方も来てくださっています",
+        "highlight": "遠方の方も",
+        "vi": "Khách ở xa đọc bài trên mạng cũng đến.",
+        "analysis": "Kết quả tích cực."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Giải pháp hồi sinh.",
+        "ja": "若い店主たちを中心にお客様に喜んでもらえるような商店街全体のイベントを企画しているんです",
+        "vi": "Các chủ cửa hàng trẻ làm nòng cốt tổ chức sự kiện toàn khu phố để khách vui lòng.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết quả tích cực.",
+        "ja": "ネットの記事を見た遠方の方も来てくださっています",
+        "vi": "Khách ở xa đọc bài trên mạng cũng đến.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "衰退",
+        "reading": "すいたい",
+        "vi": "Suy thoái"
+      },
+      {
+        "ja": "賑わう",
+        "reading": "にぎわう",
+        "vi": "Nhộn nhịp"
+      },
+      {
+        "ja": "活性化",
+        "reading": "かっせいか",
+        "vi": "Hồi sinh"
+      },
+      {
+        "ja": "盛り付け",
+        "reading": "もりつけ",
+        "vi": "Trình bày món ăn"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を中心に",
+        "vi": "Lấy… làm nòng cốt",
+        "connection": "N＋を中心に",
+        "nuance": "Chỉ nhóm đóng vai trò trung tâm.",
+        "ja": "若い店主たちを中心に",
+        "translation": "Lấy các chủ cửa hàng trẻ làm nòng cốt",
+        "example": "若手社員を中心に企画する。",
+        "exampleVi": "Lập kế hoạch với nhân viên trẻ làm nòng cốt."
+      },
+      {
+        "pattern": "～てもらえるような",
+        "vi": "Sao cho được người khác làm…",
+        "connection": "Vて＋もらえる＋ような＋N",
+        "nuance": "Mô tả sự kiện hướng đến phản ứng mong muốn của khách.",
+        "ja": "お客様に喜んでもらえるような商店街全体のイベント",
+        "translation": "Sự kiện toàn khu phố khiến khách hài lòng",
+        "example": "喜んでもらえるようなサービスを考える。",
+        "exampleVi": "Nghĩ dịch vụ khiến khách hài lòng."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "商店街全体のイベント",
+        "vi": "Các chủ cửa hàng trẻ làm nòng cốt tổ chức sự kiện toàn khu phố để khách vui lòng.",
+        "role": "Giải pháp hồi sinh."
+      },
+      {
+        "ja": "遠方の方も",
+        "vi": "Khách ở xa đọc bài trên mạng cũng đến.",
+        "role": "Kết quả tích cực."
+      }
+    ],
+    "biggestTrap": "Ví dụ sự kiện không phải bảng xếp hạng độ phổ biến.",
+    "transferableRule": "Tách bối cảnh suy giảm, biện pháp và kết quả."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 3,
+    "questionId": "n1-2024-12-m03-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m03-q3-5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "専門家は何について話していますか。",
+      "vi": "Chuyên gia đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "ゴリラとの信頼関係を築く方法",
+      "vi": "Cách xây dựng tin cậy với gorilla"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "ゴリラが敵を攻撃する方法",
+        "vi": "Cách gorilla tấn công kẻ thù",
+        "analysis": "Đe dọa là bối cảnh giải thích cách tiếp cận."
+      },
+      {
+        "index": 2,
+        "ja": "ゴリラの記憶力の良さ",
+        "vi": "Trí nhớ tốt của gorilla",
+        "analysis": "Không đề cập trí nhớ."
+      },
+      {
+        "index": 3,
+        "ja": "ゴリラとの信頼関係を築く方法",
+        "vi": "Cách xây dựng tin cậy với gorilla",
+        "analysis": "Bao quát quá trình giảm khoảng cách và được chấp nhận."
+      },
+      {
+        "index": 4,
+        "ja": "ゴリラの研究を始めた理由",
+        "vi": "Lý do bắt đầu nghiên cứu",
+        "analysis": "Nói quy trình nghiên cứu, không nói động cơ bắt đầu."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "少しずつ距離を縮めるんです",
+        "highlight": "距離を縮める",
+        "vi": "Dần thu hẹp khoảng cách.",
+        "analysis": "Phương pháp của nhà nghiên cứu."
+      },
+      {
+        "ja": "ゴリラは我々には敵意がないと認識してくれ、近づくことを許すようになります",
+        "highlight": "敵意がない",
+        "vi": "Gorilla nhận ra chúng tôi không có địch ý và dần cho phép đến gần.",
+        "analysis": "Kết quả xây dựng tin cậy."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Phương pháp của nhà nghiên cứu.",
+        "ja": "少しずつ距離を縮めるんです",
+        "vi": "Dần thu hẹp khoảng cách.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Kết quả xây dựng tin cậy.",
+        "ja": "ゴリラは我々には敵意がないと認識してくれ、近づくことを許すようになります",
+        "vi": "Gorilla nhận ra chúng tôi không có địch ý và dần cho phép đến gần.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "生態",
+        "reading": "せいたい",
+        "vi": "Sinh thái, tập tính"
+      },
+      {
+        "ja": "警戒",
+        "reading": "けいかい",
+        "vi": "Cảnh giác"
+      },
+      {
+        "ja": "威嚇",
+        "reading": "いかく",
+        "vi": "Đe dọa"
+      },
+      {
+        "ja": "敵意",
+        "reading": "てきい",
+        "vi": "Địch ý"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ようとする",
+        "vi": "Cố gắng làm",
+        "connection": "V ý chí＋とする",
+        "nuance": "Diễn tả ý định tìm hiểu đối phương.",
+        "ja": "相手を知ろうと近づきます",
+        "translation": "Tiến lại gần để tìm hiểu đối phương.",
+        "example": "相手の考えを理解しようとする。",
+        "exampleVi": "Cố hiểu suy nghĩ đối phương."
+      },
+      {
+        "pattern": "～ているうちに",
+        "vi": "Trong quá trình… dần",
+        "connection": "Vている＋うちに",
+        "nuance": "Sự thay đổi xảy ra trong quá trình tiếp diễn.",
+        "ja": "食べたりしているうちに",
+        "translation": "Trong lúc làm những việc như ăn uống",
+        "example": "話しているうちに緊張が解けた。",
+        "exampleVi": "Trong lúc nói chuyện, sự căng thẳng tan đi."
+      },
+      {
+        "pattern": "～ようになる",
+        "vi": "Dần trở nên",
+        "connection": "Vる＋ようになる",
+        "nuance": "Thay đổi hành vi theo thời gian.",
+        "ja": "近づくことを許すようになります",
+        "translation": "Dần cho phép đến gần",
+        "example": "日本語で話せるようになる。",
+        "exampleVi": "Dần có thể nói tiếng Nhật."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "距離を縮める",
+        "vi": "Dần thu hẹp khoảng cách.",
+        "role": "Phương pháp của nhà nghiên cứu."
+      },
+      {
+        "ja": "敵意がない",
+        "vi": "Gorilla nhận ra chúng tôi không có địch ý và dần cho phép đến gần.",
+        "role": "Kết quả xây dựng tin cậy."
+      }
+    ],
+    "biggestTrap": "Nhầm phản ứng đe dọa với chủ đề chính.",
+    "transferableRule": "Theo dõi hành động của nhà nghiên cứu và kết quả cuối cùng; đây là nội dung bài nghe, không phải hướng dẫn tiếp cận động vật hoang dã."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 3,
+    "questionId": "n1-2024-12-m03-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m03-q4-6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "この島の医師は何について話していますか。",
+      "vi": "Bác sĩ trên đảo đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "この島の医師としてのやりがい",
+      "vi": "Ý nghĩa và động lực khi làm bác sĩ trên đảo"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "この島の医師になったきっかけ",
+        "vi": "Cơ duyên trở thành bác sĩ trên đảo",
+        "analysis": "Thời điểm chuyển công tác không phải nguyên nhân."
+      },
+      {
+        "index": 2,
+        "ja": "この島の医師としてのやりがい",
+        "vi": "Ý nghĩa và động lực khi làm bác sĩ trên đảo",
+        "analysis": "Bao quát phát triển năng lực, gắn bó bệnh nhân và đóng góp phòng bệnh."
+      },
+      {
+        "index": 3,
+        "ja": "この島の医療の困難な点",
+        "vi": "Khó khăn y tế trên đảo",
+        "analysis": "Nhu cầu xử lý đa dạng được nhìn nhận tích cực."
+      },
+      {
+        "index": 4,
+        "ja": "この島の生活習慣と病気の関係",
+        "vi": "Quan hệ giữa thói quen sống và bệnh tật",
+        "analysis": "Tư vấn lối sống chỉ là ví dụ đóng góp."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "医師としての総合的な技量が高められると感じています",
+        "highlight": "技量が高められる",
+        "vi": "Tôi cảm thấy có thể nâng cao năng lực tổng hợp của bác sĩ.",
+        "analysis": "Đánh giá tích cực về phát triển nghề nghiệp."
+      },
+      {
+        "ja": "手応えが感じられます",
+        "highlight": "手応え",
+        "vi": "Cảm nhận được kết quả và ý nghĩa công việc.",
+        "analysis": "Sự thỏa mãn nghề nghiệp."
+      },
+      {
+        "ja": "地域の予防医療に貢献できることにも魅力を感じています",
+        "highlight": "魅力を感じています",
+        "vi": "Tôi cũng thấy hấp dẫn khi có thể đóng góp cho y tế dự phòng địa phương.",
+        "analysis": "Quan điểm tích cực."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Đánh giá tích cực về phát triển nghề nghiệp.",
+        "ja": "医師としての総合的な技量が高められると感じています",
+        "vi": "Tôi cảm thấy có thể nâng cao năng lực tổng hợp của bác sĩ.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Sự thỏa mãn nghề nghiệp.",
+        "ja": "手応えが感じられます",
+        "vi": "Cảm nhận được kết quả và ý nghĩa công việc.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Quan điểm tích cực.",
+        "ja": "地域の予防医療に貢献できることにも魅力を感じています",
+        "vi": "Tôi cũng thấy hấp dẫn khi có thể đóng góp cho y tế dự phòng địa phương.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "赴任",
+        "reading": "ふにん",
+        "vi": "Đến nơi nhận công tác"
+      },
+      {
+        "ja": "技量",
+        "reading": "ぎりょう",
+        "vi": "Năng lực chuyên môn"
+      },
+      {
+        "ja": "手応え",
+        "reading": "てごたえ",
+        "vi": "Cảm nhận kết quả"
+      },
+      {
+        "ja": "予防医療",
+        "reading": "よぼういりょう",
+        "vi": "Y tế dự phòng"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách",
+        "connection": "N＋として",
+        "nuance": "Chỉ vai trò nghề nghiệp.",
+        "ja": "医師としての総合的な技量",
+        "translation": "Năng lực tổng hợp với tư cách bác sĩ",
+        "example": "管理者として判断する。",
+        "exampleVi": "Quyết định với tư cách quản lý."
+      },
+      {
+        "pattern": "～という実感",
+        "vi": "Cảm nhận thực sự rằng",
+        "connection": "Mệnh đề＋という実感",
+        "nuance": "Nêu nội dung cảm nhận trực tiếp.",
+        "ja": "患者さんと一緒に病気に向き合っているという実感",
+        "translation": "Cảm nhận thực sự rằng mình cùng bệnh nhân đối diện bệnh tật",
+        "example": "役に立っているという実感がある。",
+        "exampleVi": "Có cảm nhận thực sự rằng mình hữu ích."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "技量が高められる",
+        "vi": "Tôi cảm thấy có thể nâng cao năng lực tổng hợp của bác sĩ.",
+        "role": "Đánh giá tích cực về phát triển nghề nghiệp."
+      },
+      {
+        "ja": "手応え",
+        "vi": "Cảm nhận được kết quả và ý nghĩa công việc.",
+        "role": "Sự thỏa mãn nghề nghiệp."
+      },
+      {
+        "ja": "魅力を感じています",
+        "vi": "Tôi cũng thấy hấp dẫn khi có thể đóng góp cho y tế dự phòng địa phương.",
+        "role": "Quan điểm tích cực."
+      }
+    ],
+    "biggestTrap": "Nghe 必要があり rồi suy ra khó khăn, bỏ qua đánh giá tích cực.",
+    "transferableRule": "Tập trung các từ đánh giá 感じる・手応え・魅力."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2024-12",
+    "mondai": 3,
+    "questionId": "n1-2024-12-m03-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2024-12-m03-q5-6-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "講師は何について話していますか。",
+      "vi": "Giảng viên đang nói về điều gì?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "発酵食品の効果的な食べ方",
+      "vi": "Cách ăn thực phẩm lên men hiệu quả"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "発酵食品に含まれる成分",
+        "vi": "Thành phần thực phẩm lên men",
+        "analysis": "Vi khuẩn và chất xơ giải thích cách ăn, không phải danh sách thành phần."
+      },
+      {
+        "index": 2,
+        "ja": "発酵食品を使った料理",
+        "vi": "Món ăn dùng thực phẩm lên men",
+        "analysis": "Không giới thiệu công thức."
+      },
+      {
+        "index": 3,
+        "ja": "発酵食品が好まれる理由",
+        "vi": "Lý do thực phẩm lên men được ưa thích",
+        "analysis": "Câu hỏi mở đầu về sở thích không phải nội dung chính."
+      },
+      {
+        "index": 4,
+        "ja": "発酵食品の効果的な食べ方",
+        "vi": "Cách ăn thực phẩm lên men hiệu quả",
+        "analysis": "Bao quát cách ăn, tần suất và kết hợp thực phẩm theo lời giảng viên."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "できるだけそのまま食べることをお勧めします",
+        "highlight": "そのまま食べる",
+        "vi": "Khuyên ăn nguyên trạng nếu có thể.",
+        "analysis": "Khuyến nghị thứ nhất."
+      },
+      {
+        "ja": "毎日継続して摂取すると、より効果が期待できます",
+        "highlight": "毎日継続して",
+        "vi": "Nếu duy trì ăn mỗi ngày, có thể kỳ vọng hiệu quả hơn.",
+        "analysis": "Khuyến nghị về tần suất."
+      },
+      {
+        "ja": "食べ物の組み合わせにも注意を払いたいですね",
+        "highlight": "組み合わせ",
+        "vi": "Cũng nên chú ý cách kết hợp thực phẩm.",
+        "analysis": "Khuyến nghị bổ sung."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "要点",
+        "meaning": "Khuyến nghị thứ nhất.",
+        "ja": "できるだけそのまま食べることをお勧めします",
+        "vi": "Khuyên ăn nguyên trạng nếu có thể.",
+        "key": true
+      },
+      {
+        "label": "補足",
+        "meaning": "Khuyến nghị về tần suất.",
+        "ja": "毎日継続して摂取すると、より効果が期待できます",
+        "vi": "Nếu duy trì ăn mỗi ngày, có thể kỳ vọng hiệu quả hơn.",
+        "key": true
+      },
+      {
+        "label": "結論",
+        "meaning": "Khuyến nghị bổ sung.",
+        "ja": "食べ物の組み合わせにも注意を払いたいですね",
+        "vi": "Cũng nên chú ý cách kết hợp thực phẩm.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "発酵食品",
+        "reading": "はっこうしょくひん",
+        "vi": "Thực phẩm lên men"
+      },
+      {
+        "ja": "実証",
+        "reading": "じっしょう",
+        "vi": "Chứng minh thực nghiệm"
+      },
+      {
+        "ja": "損なう",
+        "reading": "そこなう",
+        "vi": "Làm suy giảm"
+      },
+      {
+        "ja": "摂取",
+        "reading": "せっしゅ",
+        "vi": "Tiêu thụ"
+      },
+      {
+        "ja": "食物繊維",
+        "reading": "しょくもつせんい",
+        "vi": "Chất xơ"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～を通して",
+        "vi": "Thông qua",
+        "connection": "N＋を通して",
+        "nuance": "Chỉ phương tiện xác lập kết quả.",
+        "ja": "いろいろな実験を通して",
+        "translation": "Thông qua nhiều thí nghiệm",
+        "example": "調査を通して課題を把握する。",
+        "exampleVi": "Nắm vấn đề thông qua khảo sát."
+      },
+      {
+        "pattern": "～と",
+        "vi": "Hễ/nếu… thì",
+        "connection": "Vる＋と",
+        "nuance": "Nêu hệ quả mang tính quy luật theo lời người nói.",
+        "ja": "加熱すると有益な菌の働きが損なわれる",
+        "translation": "Nếu gia nhiệt, hoạt động của vi khuẩn có ích bị suy giảm",
+        "example": "温度が上がると氷が溶ける。",
+        "exampleVi": "Khi nhiệt độ tăng, đá tan."
+      },
+      {
+        "pattern": "～ことを勧める",
+        "vi": "Khuyên làm",
+        "connection": "Vる＋ことを勧める",
+        "nuance": "Khuyến nghị hành động.",
+        "ja": "そのまま食べることをお勧めします",
+        "translation": "Khuyên ăn nguyên trạng",
+        "example": "早めに予約することを勧めます。",
+        "exampleVi": "Khuyên đặt trước sớm."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "そのまま食べる",
+        "vi": "Khuyên ăn nguyên trạng nếu có thể.",
+        "role": "Khuyến nghị thứ nhất."
+      },
+      {
+        "ja": "毎日継続して",
+        "vi": "Nếu duy trì ăn mỗi ngày, có thể kỳ vọng hiệu quả hơn.",
+        "role": "Khuyến nghị về tần suất."
+      },
+      {
+        "ja": "組み合わせ",
+        "vi": "Cũng nên chú ý cách kết hợp thực phẩm.",
+        "role": "Khuyến nghị bổ sung."
+      }
+    ],
+    "biggestTrap": "Nhầm câu hỏi mở đầu về sở thích với mục đích bài nói.",
+    "transferableRule": "Gom các khuyến nghị thành một chủ đề; không coi lời giảng trong đề là tư vấn dinh dưỡng phổ quát."
   }
 ]
