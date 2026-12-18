@@ -11,4 +11,4 @@ For Choukai, use the pinned JLPT lessons file in `choukai`, joining on `question
 - 3,303 unique question IDs across all 32 sessions.
 - 800 vocabulary, 628 grammar, 774 reading and 1,101 references to existing listening questions.
 - Four July 2026 短文 passages and questions visually checked against the exam. Answer values taken from the separate key.
-- Every section index resolves to its dataset. The private report records the structural, answer-sheet and image-reference checks, plus flagged printed labels and one conflict between answer sources.
+- Every section index resolves to its dataset. The private report records the structural, answer-sheet and image-reference checks, and the review of six source exceptions. For a reviewed answer conflict, the private data records the raw consolidated key and the reviewed answer separately.
