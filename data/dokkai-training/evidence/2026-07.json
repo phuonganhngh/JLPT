@@ -1,0 +1,1558 @@
+{
+  "frameworkVersion": "2.0",
+  "sourceCheckpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+  "items": [
+    {
+      "questionId": "n1-2026-07-q45",
+      "category": "短文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-08.json",
+      "passageId": "n1-2026-07-s08-p01",
+      "sourcePages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.08",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "譲歩",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.02",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q46",
+      "category": "短文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-08.json",
+      "passageId": "n1-2026-07-s08-p02",
+      "sourcePages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "添加",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "抽象化",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T02",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T06",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q47",
+      "category": "短文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-08.json",
+      "passageId": "n1-2026-07-s08-p03",
+      "sourcePages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "定義",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q48",
+      "category": "短文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-08.json",
+      "passageId": "n1-2026-07-s08-p04",
+      "sourcePages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.02",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T08",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T04",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q49",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p01",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "修正",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "換言",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.02",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q50",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p01",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.02",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q51",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p02",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.08",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "譲歩",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "具体化",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T10",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q52",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p02",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "具体化",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q53",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p03",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "定義",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q54",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p03",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "添加",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.04",
+          "status": "verified",
+          "scope": "local"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T02",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q55",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p04",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "理由",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.04",
+          "status": "verified",
+          "scope": "local"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q56",
+      "category": "中文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-09.json",
+      "passageId": "n1-2026-07-s09-p04",
+      "sourcePages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "pending",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "換言",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "定義",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.03",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "2",
+          "targetId": null,
+          "status": "pending"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q57",
+      "category": "長文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-10.json",
+      "passageId": "n1-2026-07-s10-p01",
+      "sourcePages": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.08",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "譲歩",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "修正",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.03",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T08",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q58",
+      "category": "長文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-10.json",
+      "passageId": "n1-2026-07-s10-p01",
+      "sourcePages": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "理由",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.04",
+          "status": "verified",
+          "scope": "local"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q59",
+      "category": "長文",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-10.json",
+      "passageId": "n1-2026-07-s10-p01",
+      "sourcePages": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "修正",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.03",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q60",
+      "category": "統合理解",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-11.json",
+      "passageId": "n1-2026-07-s11-p01",
+      "sourcePages": [
+        26,
+        27,
+        28
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.01",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "逆接",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.03",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T08",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T05",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q61",
+      "category": "統合理解",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-11.json",
+      "passageId": "n1-2026-07-s11-p01",
+      "sourcePages": [
+        26,
+        27,
+        28
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.02",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "譲歩",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.03",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T01",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T04",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T08",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q62",
+      "category": "主張理解",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-12.json",
+      "passageId": "n1-2026-07-s12-p01",
+      "sourcePages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.04",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L4.07",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.03",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "理由",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.05",
+          "status": "verified",
+          "scope": "local"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "2",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T01",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T04",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q63",
+      "category": "主張理解",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-12.json",
+      "passageId": "n1-2026-07-s12-p01",
+      "sourcePages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "具体化",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "対比",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T05",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T10",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T04",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q64",
+      "category": "主張理解",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-12.json",
+      "passageId": "n1-2026-07-s12-p01",
+      "sourcePages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L4.05",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L5.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.06",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "抽象化",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "結果",
+          "status": "verified"
+        },
+        {
+          "targetType": "nagare",
+          "targetId": "L3.01",
+          "status": "verified",
+          "scope": "passage"
+        }
+      ],
+      "nagareStatus": "verified",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T01",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T11",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q65",
+      "category": "情報検索",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-13.json",
+      "passageId": "n1-2026-07-s13-p01",
+      "sourcePages": [
+        31,
+        32,
+        33
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.08",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        }
+      ],
+      "nagareStatus": "not_applicable",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "4",
+          "targetId": "T09",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "questionId": "n1-2026-07-q66",
+      "category": "情報検索",
+      "sourcePath": "data/n1-exam-master/exams/2026-07/mondai-13.json",
+      "passageId": "n1-2026-07-s13-p01",
+      "sourcePages": [
+        31,
+        32,
+        33
+      ],
+      "status": "mapped",
+      "targets": [
+        {
+          "targetType": "unit",
+          "targetId": "L2.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.08",
+          "status": "verified"
+        },
+        {
+          "targetType": "unit",
+          "targetId": "L6.09",
+          "status": "verified"
+        },
+        {
+          "targetType": "operator",
+          "targetId": "条件",
+          "status": "verified"
+        }
+      ],
+      "nagareStatus": "not_applicable",
+      "distractors": [
+        {
+          "optionId": "1",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "2",
+          "targetId": "T09",
+          "status": "verified"
+        },
+        {
+          "optionId": "3",
+          "targetId": "T09",
+          "status": "verified"
+        }
+      ]
+    }
+  ],
+  "mappingMethod": "Semantic classification from master text; not independent validation. Uncertain source option remains pending."
+}

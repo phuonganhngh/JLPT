@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "sourceCheckpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+  "items": [
+    {
+      "id": "DATA-01",
+      "page": 15,
+      "status": "open",
+      "note": "Source note mismatch"
+    },
+    {
+      "id": "DATA-02",
+      "page": 17,
+      "status": "open",
+      "note": "Source transcription anomaly"
+    },
+    {
+      "id": "DATA-03",
+      "page": 20,
+      "status": "closed",
+      "note": "Transcription matches source"
+    },
+    {
+      "id": "DATA-04",
+      "page": 21,
+      "status": "open",
+      "note": "Source linkage anomaly"
+    },
+    {
+      "id": "DATA-05",
+      "page": 22,
+      "status": "open",
+      "note": "Option transcription anomaly"
+    },
+    {
+      "id": "DATA-06",
+      "page": 15,
+      "status": "verified",
+      "note": "Instruction count mismatch"
+    },
+    {
+      "id": "AUDIT-03",
+      "page": null,
+      "status": "pending",
+      "note": "Historical issue register recovery"
+    },
+    {
+      "id": "DATA-11",
+      "page": null,
+      "status": "verified",
+      "note": "Preserve source page metadata"
+    },
+    {
+      "id": "DATA-12",
+      "page": null,
+      "status": "pending",
+      "note": "Distinguish passage and question roles"
+    },
+    {
+      "id": "DATA-13",
+      "page": null,
+      "status": "verified",
+      "note": "Preserve source image references"
+    },
+    {
+      "id": "AUDIT-04",
+      "page": null,
+      "status": "pending",
+      "note": "Remaining source evidence and independent validation"
+    }
+  ],
+  "unrecoveredHistoricalIds": [
+    "DATA-07–10",
+    "OBS-001–021"
+  ]
+}
