@@ -32652,5 +32652,1007 @@
     ],
     "biggestTrap": "Chọn Moriyama vì nghe 児童図書, bỏ qua mốc quá khứ và thông tin mới về tiệm bản đồ.",
     "transferableRule": "Theo dõi つい最近・その時・さっき để phân biệt chuyến đi trước và nguyện vọng hiện tại; nối 江戸時代の資料 với Minami."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 1,
+    "questionId": "n1-2022-12-m01-q1",
+    "questionNumber": 1,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m01-q1-booklet.webp",
+      "public/choukai/source/n1-2022-12-m01-q1-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の学生はこの後、まず何をしなければなりませんか？",
+      "vi": "Nam sinh phải làm gì trước tiên sau đây?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "指導教員の許可を得る",
+      "vi": "Xin phép giảng viên hướng dẫn"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "応募書類の用紙を取りに行く",
+        "vi": "Đi lấy mẫu hồ sơ ứng tuyển",
+        "analysis": "Chỉ đến trung tâm lấy mẫu sau khi có sự đồng ý của giảng viên."
+      },
+      {
+        "index": 2,
+        "ja": "指導教員の許可を得る",
+        "vi": "Xin phép giảng viên hướng dẫn",
+        "analysis": "Đúng: điều kiện bắt buộc trước khi đến lấy hồ sơ."
+      },
+      {
+        "index": 3,
+        "ja": "説明会に参加する",
+        "vi": "Tham gia buổi hướng dẫn",
+        "analysis": "Buổi hướng dẫn tổ chức sau khi được tuyển."
+      },
+      {
+        "index": 4,
+        "ja": "経験者に話を聞く",
+        "vi": "Hỏi người có kinh nghiệm",
+        "analysis": "Trung tâm từ chối việc hỏi trợ lý đang làm vì cản trở công việc."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "応募には指導教員の先生の許可が必要です。応募することを伝えて承諾を得てきてください。",
+        "highlight": "承諾を得てきてください",
+        "vi": "Ứng tuyển cần sự cho phép của giảng viên hướng dẫn. Hãy báo ý định ứng tuyển và xin sự đồng ý.",
+        "analysis": "Điều kiện tiên quyết, hành động đầu tiên."
+      },
+      {
+        "ja": "その上で一度センターまで来てください。応募書類の用紙をお渡しします。",
+        "highlight": "その上で",
+        "vi": "Sau đó hãy đến trung tâm một lần. Chúng tôi sẽ đưa mẫu hồ sơ.",
+        "analysis": "Lấy mẫu là bước tiếp theo."
+      },
+      {
+        "ja": "採用が決まった後に行います。",
+        "highlight": "採用が決まった後",
+        "vi": "Sẽ tổ chức sau khi quyết định tuyển dụng.",
+        "analysis": "Buổi hướng dẫn không phải bước đầu."
+      },
+      {
+        "ja": "仕事の邪魔になるのでそれはお断りしています。",
+        "highlight": "お断りしています",
+        "vi": "Vì cản trở công việc nên chúng tôi từ chối việc đó.",
+        "analysis": "Không hỏi trợ lý đang hoạt động."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "条件",
+        "meaning": "Điều kiện tiên quyết, hành động đầu tiên.",
+        "ja": "応募には指導教員の先生の許可が必要です。応募することを伝えて承諾を得てきてください。",
+        "vi": "Ứng tuyển cần sự cho phép của giảng viên hướng dẫn. Hãy báo ý định ứng tuyển và xin sự đồng ý.",
+        "key": true
+      },
+      {
+        "label": "順序",
+        "meaning": "Lấy mẫu là bước tiếp theo.",
+        "ja": "その上で一度センターまで来てください。応募書類の用紙をお渡しします。",
+        "vi": "Sau đó hãy đến trung tâm một lần. Chúng tôi sẽ đưa mẫu hồ sơ.",
+        "key": false
+      },
+      {
+        "label": "時期",
+        "meaning": "Buổi hướng dẫn không phải bước đầu.",
+        "ja": "採用が決まった後に行います。",
+        "vi": "Sẽ tổ chức sau khi quyết định tuyển dụng.",
+        "key": false
+      },
+      {
+        "label": "禁止",
+        "meaning": "Không hỏi trợ lý đang hoạt động.",
+        "ja": "仕事の邪魔になるのでそれはお断りしています。",
+        "vi": "Vì cản trở công việc nên chúng tôi từ chối việc đó.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "指導教員",
+        "reading": "しどうきょういん",
+        "vi": "Giảng viên hướng dẫn"
+      },
+      {
+        "ja": "承諾",
+        "reading": "しょうだく",
+        "vi": "Sự đồng ý"
+      },
+      {
+        "ja": "応募書類",
+        "reading": "おうぼしょるい",
+        "vi": "Hồ sơ ứng tuyển"
+      },
+      {
+        "ja": "修士",
+        "reading": "しゅうし",
+        "vi": "Thạc sĩ"
+      },
+      {
+        "ja": "採用",
+        "reading": "さいよう",
+        "vi": "Tuyển dụng"
+      },
+      {
+        "ja": "事務手続き",
+        "reading": "じむてつづき",
+        "vi": "Thủ tục hành chính"
+      },
+      {
+        "ja": "邪魔",
+        "reading": "じゃま",
+        "vi": "Cản trở"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～には…が必要",
+        "vi": "Để… cần…",
+        "connection": "N／Vる＋には＋Nが必要",
+        "nuance": "Nêu điều kiện bắt buộc.",
+        "ja": "応募には指導教員の先生の許可が必要です",
+        "translation": "Ứng tuyển cần giảng viên cho phép.",
+        "example": "申請には本人確認が必要です。",
+        "exampleVi": "Nộp đơn cần xác minh danh tính."
+      },
+      {
+        "pattern": "その上で",
+        "vi": "Sau khi làm điều đó",
+        "connection": "その上で＋mệnh đề",
+        "nuance": "Chỉ bước tiếp theo sau điều kiện vừa nêu.",
+        "ja": "その上で一度センターまで来てください",
+        "translation": "Sau đó hãy đến trung tâm.",
+        "example": "内容を確認し、その上で署名してください。",
+        "exampleVi": "Hãy kiểm tra nội dung rồi ký."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "あるって聞いた",
+        "standard": "あると聞いた",
+        "vi": "Nghe nói có"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "承諾を得てきてください",
+        "vi": "Ứng tuyển cần sự cho phép của giảng viên hướng dẫn. Hãy báo ý định ứng tuyển và xin sự đồng ý.",
+        "role": "Điều kiện tiên quyết, hành động đầu tiên."
+      },
+      {
+        "ja": "その上で",
+        "vi": "Sau đó hãy đến trung tâm một lần. Chúng tôi sẽ đưa mẫu hồ sơ.",
+        "role": "Lấy mẫu là bước tiếp theo."
+      },
+      {
+        "ja": "採用が決まった後",
+        "vi": "Sẽ tổ chức sau khi quyết định tuyển dụng.",
+        "role": "Buổi hướng dẫn không phải bước đầu."
+      },
+      {
+        "ja": "お断りしています",
+        "vi": "Vì cản trở công việc nên chúng tôi từ chối việc đó.",
+        "role": "Không hỏi trợ lý đang hoạt động."
+      }
+    ],
+    "biggestTrap": "Chọn việc lấy hồ sơ vì đó là thủ tục ứng tuyển quen thuộc, bỏ qua điều kiện trước đó.",
+    "transferableRule": "Nghe 必要・その上で・後に để sắp thứ tự; loại hành động bị từ chối."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 1,
+    "questionId": "n1-2022-12-m01-q2",
+    "questionNumber": 2,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m01-q2-booklet.webp",
+      "public/choukai/source/n1-2022-12-m01-q2-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の人はこの後、昇格のために最初に何をしなければなりませんか？",
+      "vi": "Người nữ phải làm gì đầu tiên để được thăng chức?"
+    },
+    "correctAnswer": {
+      "index": 4,
+      "ja": "研修を受ける",
+      "vi": "Tham gia đào tạo"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "部長と面談する",
+        "vi": "Trao đổi với trưởng bộ phận",
+        "analysis": "Đã thực hiện tuần trước."
+      },
+      {
+        "index": 2,
+        "ja": "筆記試験を受ける",
+        "vi": "Thi viết",
+        "analysis": "Ngày đầu của kỳ thi cuối tháng sau, nhưng còn điều kiện đào tạo trước đó."
+      },
+      {
+        "index": 3,
+        "ja": "プレゼンテーションをする",
+        "vi": "Thuyết trình",
+        "analysis": "Ngày thứ hai của kỳ thi."
+      },
+      {
+        "index": 4,
+        "ja": "研修を受ける",
+        "vi": "Tham gia đào tạo",
+        "analysis": "Đúng: đào tạo quản lý cuối tháng này là điều kiện dự thi."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "先週部長と面談があって、その際に上を目指して頑張っていきたいという気持ちをお伝えしていたんです。",
+        "highlight": "先週部長と面談があって",
+        "vi": "Tuần trước tôi đã gặp trưởng bộ phận và bày tỏ mong muốn phấn đấu lên vị trí cao hơn.",
+        "analysis": "Việc gặp đã xong."
+      },
+      {
+        "ja": "昇格試験は一日目は筆記試験、二日目はプレゼンテーション。",
+        "highlight": "一日目は筆記試験",
+        "vi": "Kỳ thi thăng chức ngày đầu thi viết, ngày hai thuyết trình.",
+        "analysis": "Thứ tự trong kỳ thi, không phải toàn bộ quy trình."
+      },
+      {
+        "ja": "試験を受ける条件としてマネジメント研修を受けておく必要があるんだけど、それが今月の終わりにあるからね。",
+        "highlight": "研修を受けておく必要がある",
+        "vi": "Điều kiện dự thi là phải học khóa quản lý trước, khóa đó diễn ra cuối tháng này.",
+        "analysis": "Điều kiện trước kỳ thi cuối tháng sau."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "過去",
+        "meaning": "Việc gặp đã xong.",
+        "ja": "先週部長と面談があって、その際に上を目指して頑張っていきたいという気持ちをお伝えしていたんです。",
+        "vi": "Tuần trước tôi đã gặp trưởng bộ phận và bày tỏ mong muốn phấn đấu lên vị trí cao hơn.",
+        "key": false
+      },
+      {
+        "label": "試験",
+        "meaning": "Thứ tự trong kỳ thi, không phải toàn bộ quy trình.",
+        "ja": "昇格試験は一日目は筆記試験、二日目はプレゼンテーション。",
+        "vi": "Kỳ thi thăng chức ngày đầu thi viết, ngày hai thuyết trình.",
+        "key": false
+      },
+      {
+        "label": "条件",
+        "meaning": "Điều kiện trước kỳ thi cuối tháng sau.",
+        "ja": "試験を受ける条件としてマネジメント研修を受けておく必要があるんだけど、それが今月の終わりにあるからね。",
+        "vi": "Điều kiện dự thi là phải học khóa quản lý trước, khóa đó diễn ra cuối tháng này.",
+        "key": true
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "昇格",
+        "reading": "しょうかく",
+        "vi": "Thăng chức"
+      },
+      {
+        "ja": "面談",
+        "reading": "めんだん",
+        "vi": "Trao đổi trực tiếp"
+      },
+      {
+        "ja": "筆記試験",
+        "reading": "ひっきしけん",
+        "vi": "Thi viết"
+      },
+      {
+        "ja": "研修",
+        "reading": "けんしゅう",
+        "vi": "Đào tạo"
+      },
+      {
+        "ja": "当日",
+        "reading": "とうじつ",
+        "vi": "Ngày diễn ra"
+      },
+      {
+        "ja": "日ごろ",
+        "reading": "ひごろ",
+        "vi": "Thường ngày"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～として",
+        "vi": "Với tư cách / là…",
+        "connection": "N＋として",
+        "nuance": "Xác định vai trò của điều kiện.",
+        "ja": "試験を受ける条件として",
+        "translation": "Là điều kiện dự thi.",
+        "example": "応募条件として資格が必要だ。",
+        "exampleVi": "Cần chứng chỉ như một điều kiện ứng tuyển."
+      },
+      {
+        "pattern": "～ておく必要がある",
+        "vi": "Cần làm trước…",
+        "connection": "Vて＋おく必要がある",
+        "nuance": "Chuẩn bị bắt buộc trước việc sau.",
+        "ja": "研修を受けておく必要がある",
+        "translation": "Cần học khóa đào tạo trước.",
+        "example": "面接前に資料を読んでおく必要がある。",
+        "exampleVi": "Cần đọc tài liệu trước phỏng vấn."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "プレゼン",
+        "standard": "プレゼンテーション",
+        "vi": "Thuyết trình"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "先週部長と面談があって",
+        "vi": "Tuần trước tôi đã gặp trưởng bộ phận và bày tỏ mong muốn phấn đấu lên vị trí cao hơn.",
+        "role": "Việc gặp đã xong."
+      },
+      {
+        "ja": "一日目は筆記試験",
+        "vi": "Kỳ thi thăng chức ngày đầu thi viết, ngày hai thuyết trình.",
+        "role": "Thứ tự trong kỳ thi, không phải toàn bộ quy trình."
+      },
+      {
+        "ja": "研修を受けておく必要がある",
+        "vi": "Điều kiện dự thi là phải học khóa quản lý trước, khóa đó diễn ra cuối tháng này.",
+        "role": "Điều kiện trước kỳ thi cuối tháng sau."
+      }
+    ],
+    "biggestTrap": "Nghe 一日目 rồi chọn thi viết, nhầm ngày đầu kỳ thi với bước đầu của toàn bộ quy trình.",
+    "transferableRule": "Vẽ trục thời gian 先週→今月末→来月末; điều kiện dự thi đứng trước kỳ thi."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 1,
+    "questionId": "n1-2022-12-m01-q3",
+    "questionNumber": 3,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m01-q3-booklet.webp",
+      "public/choukai/source/n1-2022-12-m01-q3-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "部員は何をしなければなりませんか？",
+      "vi": "Thành viên câu lạc bộ phải làm gì?"
+    },
+    "correctAnswer": {
+      "index": 3,
+      "ja": "チラシを配る",
+      "vi": "Phát tờ rơi"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "代わりの会場を探す",
+        "vi": "Tìm địa điểm thay thế",
+        "analysis": "Đã đặt được Aoba Hall."
+      },
+      {
+        "index": 2,
+        "ja": "ポスターを張る場所を探す",
+        "vi": "Tìm nơi dán poster",
+        "analysis": "Đã thương lượng với các địa điểm."
+      },
+      {
+        "index": 3,
+        "ja": "チラシを配る",
+        "vi": "Phát tờ rơi",
+        "analysis": "Đúng: toàn bộ thành viên sẽ chia nhau phát."
+      },
+      {
+        "index": 4,
+        "ja": "招待券を配る",
+        "vi": "Phát vé mời",
+        "analysis": "Thông lệ năm trước, năm nay chỉ bán vé."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "無事、青葉ホールを押さえることができました。",
+        "highlight": "押さえることができました",
+        "vi": "Đã đặt được Aoba Hall thuận lợi.",
+        "analysis": "Không cần tìm địa điểm nữa."
+      },
+      {
+        "ja": "ポスターはすでに各所に貼っていただくよう交渉済みです。",
+        "highlight": "交渉済み",
+        "vi": "Đã thương lượng xong để các nơi dán poster.",
+        "analysis": "Không cần tìm chỗ dán."
+      },
+      {
+        "ja": "チラシの方は全員で手分けして配布したいと思います。",
+        "highlight": "全員で手分けして配布",
+        "vi": "Về tờ rơi, tôi muốn mọi người chia nhau phát.",
+        "analysis": "Nhiệm vụ của tất cả thành viên."
+      },
+      {
+        "ja": "今年は販売のみとしたいと思います。",
+        "highlight": "販売のみ",
+        "vi": "Năm nay tôi muốn chỉ bán vé.",
+        "analysis": "Không phát vé mời miễn phí như trước."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "完了",
+        "meaning": "Không cần tìm địa điểm nữa.",
+        "ja": "無事、青葉ホールを押さえることができました。",
+        "vi": "Đã đặt được Aoba Hall thuận lợi.",
+        "key": false
+      },
+      {
+        "label": "完了",
+        "meaning": "Không cần tìm chỗ dán.",
+        "ja": "ポスターはすでに各所に貼っていただくよう交渉済みです。",
+        "vi": "Đã thương lượng xong để các nơi dán poster.",
+        "key": false
+      },
+      {
+        "label": "指示",
+        "meaning": "Nhiệm vụ của tất cả thành viên.",
+        "ja": "チラシの方は全員で手分けして配布したいと思います。",
+        "vi": "Về tờ rơi, tôi muốn mọi người chia nhau phát.",
+        "key": true
+      },
+      {
+        "label": "変更",
+        "meaning": "Không phát vé mời miễn phí như trước.",
+        "ja": "今年は販売のみとしたいと思います。",
+        "vi": "Năm nay tôi muốn chỉ bán vé.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "恒例",
+        "reading": "こうれい",
+        "vi": "Thông lệ"
+      },
+      {
+        "ja": "定期演奏会",
+        "reading": "ていきえんそうかい",
+        "vi": "Buổi hòa nhạc định kỳ"
+      },
+      {
+        "ja": "改装",
+        "reading": "かいそう",
+        "vi": "Cải tạo"
+      },
+      {
+        "ja": "押さえる",
+        "reading": "おさえる",
+        "vi": "Giữ chỗ, đặt trước"
+      },
+      {
+        "ja": "交渉済み",
+        "reading": "こうしょうずみ",
+        "vi": "Đã thương lượng xong"
+      },
+      {
+        "ja": "手分け",
+        "reading": "てわけ",
+        "vi": "Chia nhau làm"
+      },
+      {
+        "ja": "配布",
+        "reading": "はいふ",
+        "vi": "Phân phát"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～済み",
+        "vi": "Đã hoàn tất…",
+        "connection": "N／Vます bỏ ます＋済み",
+        "nuance": "Đánh dấu việc đã xong.",
+        "ja": "交渉済みです",
+        "translation": "Đã thương lượng xong.",
+        "example": "会場は予約済みです。",
+        "exampleVi": "Địa điểm đã đặt xong."
+      },
+      {
+        "pattern": "～のみ",
+        "vi": "Chỉ…",
+        "connection": "N＋のみ",
+        "nuance": "Giới hạn phương án.",
+        "ja": "販売のみ",
+        "translation": "Chỉ bán vé.",
+        "example": "今年は事前予約のみ受け付けます。",
+        "exampleVi": "Năm nay chỉ nhận đặt trước."
+      }
+    ],
+    "spokenForms": [],
+    "listeningTechniques": [
+      {
+        "ja": "押さえることができました",
+        "vi": "Đã đặt được Aoba Hall thuận lợi.",
+        "role": "Không cần tìm địa điểm nữa."
+      },
+      {
+        "ja": "交渉済み",
+        "vi": "Đã thương lượng xong để các nơi dán poster.",
+        "role": "Không cần tìm chỗ dán."
+      },
+      {
+        "ja": "全員で手分けして配布",
+        "vi": "Về tờ rơi, tôi muốn mọi người chia nhau phát.",
+        "role": "Nhiệm vụ của tất cả thành viên."
+      },
+      {
+        "ja": "販売のみ",
+        "vi": "Năm nay tôi muốn chỉ bán vé.",
+        "role": "Không phát vé mời miễn phí như trước."
+      }
+    ],
+    "biggestTrap": "Chọn hoạt động từng thực hiện hoặc đã hoàn thành vì đều được nhắc trong thông báo.",
+    "transferableRule": "Phân loại việc đã xong (済み), việc bị thay đổi (今年は), và nhiệm vụ mới (全員で)."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 1,
+    "questionId": "n1-2022-12-m01-q4",
+    "questionNumber": 4,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m01-q4-booklet.webp",
+      "public/choukai/source/n1-2022-12-m01-q4-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "男の店員は今日、何をしなければなりませんか？",
+      "vi": "Nam nhân viên cửa hàng phải làm gì hôm nay?"
+    },
+    "correctAnswer": {
+      "index": 2,
+      "ja": "新刊を並べる場所を変える",
+      "vi": "Đổi vị trí trưng bày sách mới"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "新刊の紹介文を書き直す",
+        "vi": "Viết lại lời giới thiệu sách mới",
+        "analysis": "Quản lý cho rằng lời giới thiệu đã đủ thu hút."
+      },
+      {
+        "index": 2,
+        "ja": "新刊を並べる場所を変える",
+        "vi": "Đổi vị trí trưng bày sách mới",
+        "analysis": "Đúng: quản lý góp ý vị trí trên kệ và yêu cầu làm ngay hôm nay."
+      },
+      {
+        "index": 3,
+        "ja": "料理本の在庫をかくにんする",
+        "vi": "Kiểm tra tồn kho sách nấu ăn",
+        "analysis": "Nhân viên đã kiểm tra lúc nãy, còn đủ."
+      },
+      {
+        "index": 4,
+        "ja": "料理本を注文する",
+        "vi": "Đặt thêm sách nấu ăn",
+        "analysis": "Chỉ cân nhắc nếu tồn kho ít; hoãn quyết định đến khi xem tình hình hôm nay."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "十分興味を引いていると思いますけど、陳列の仕方かな。",
+        "highlight": "陳列の仕方",
+        "vi": "Tôi nghĩ lời giới thiệu đủ thu hút, có lẽ vấn đề là cách trưng bày.",
+        "analysis": "Chuyển trọng tâm từ nội dung sang vị trí."
+      },
+      {
+        "ja": "お客さんの目線って下の方に行きやすいからちょっと工夫した方がいいかもしれませんね。",
+        "highlight": "下の方に行きやすい",
+        "vi": "Ánh mắt khách dễ hướng xuống dưới nên có lẽ cần điều chỉnh một chút.",
+        "analysis": "Gợi ý đổi vị trí sách."
+      },
+      {
+        "ja": "さっそく今日お願いします。",
+        "highlight": "さっそく今日",
+        "vi": "Hãy làm ngay hôm nay nhé.",
+        "analysis": "Chốt thời điểm thực hiện."
+      },
+      {
+        "ja": "一応さっき確認したんですが、まだ十分あるので大丈夫だと思います。",
+        "highlight": "さっき確認した",
+        "vi": "Tôi đã kiểm tra lúc nãy, vẫn còn đủ nên chắc không sao.",
+        "analysis": "Kiểm tra tồn kho đã xong."
+      },
+      {
+        "ja": "じゃあ、それは今日の様子を見てからまた考えましょう。",
+        "highlight": "今日の様子を見てから",
+        "vi": "Vậy xem tình hình hôm nay rồi cân nhắc lại.",
+        "analysis": "Chưa đặt thêm sách."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "評価",
+        "meaning": "Chuyển trọng tâm từ nội dung sang vị trí.",
+        "ja": "十分興味を引いていると思いますけど、陳列の仕方かな。",
+        "vi": "Tôi nghĩ lời giới thiệu đủ thu hút, có lẽ vấn đề là cách trưng bày.",
+        "key": false
+      },
+      {
+        "label": "提案",
+        "meaning": "Gợi ý đổi vị trí sách.",
+        "ja": "お客さんの目線って下の方に行きやすいからちょっと工夫した方がいいかもしれませんね。",
+        "vi": "Ánh mắt khách dễ hướng xuống dưới nên có lẽ cần điều chỉnh một chút.",
+        "key": true
+      },
+      {
+        "label": "指示",
+        "meaning": "Chốt thời điểm thực hiện.",
+        "ja": "さっそく今日お願いします。",
+        "vi": "Hãy làm ngay hôm nay nhé.",
+        "key": true
+      },
+      {
+        "label": "完了",
+        "meaning": "Kiểm tra tồn kho đã xong.",
+        "ja": "一応さっき確認したんですが、まだ十分あるので大丈夫だと思います。",
+        "vi": "Tôi đã kiểm tra lúc nãy, vẫn còn đủ nên chắc không sao.",
+        "key": false
+      },
+      {
+        "label": "保留",
+        "meaning": "Chưa đặt thêm sách.",
+        "ja": "じゃあ、それは今日の様子を見てからまた考えましょう。",
+        "vi": "Vậy xem tình hình hôm nay rồi cân nhắc lại.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "新刊",
+        "reading": "しんかん",
+        "vi": "Sách mới xuất bản"
+      },
+      {
+        "ja": "売れ行き",
+        "reading": "うれゆき",
+        "vi": "Tình hình bán hàng"
+      },
+      {
+        "ja": "陳列",
+        "reading": "ちんれつ",
+        "vi": "Trưng bày"
+      },
+      {
+        "ja": "目線",
+        "reading": "めせん",
+        "vi": "Hướng nhìn"
+      },
+      {
+        "ja": "在庫",
+        "reading": "ざいこ",
+        "vi": "Tồn kho"
+      },
+      {
+        "ja": "取り上げる",
+        "reading": "とりあげる",
+        "vi": "Đề cập, giới thiệu"
+      },
+      {
+        "ja": "出版社",
+        "reading": "しゅっぱんしゃ",
+        "vi": "Nhà xuất bản"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ほど…ない",
+        "vi": "Không… như mức…",
+        "connection": "Thể thường＋ほど＋phủ định",
+        "nuance": "So sánh kết quả với kỳ vọng.",
+        "ja": "思ってたほど売れ行きが良くない",
+        "translation": "Bán không tốt như đã nghĩ.",
+        "example": "期待したほど予約が入らない。",
+        "exampleVi": "Không có nhiều đặt phòng như kỳ vọng."
+      },
+      {
+        "pattern": "～てから",
+        "vi": "Sau khi…",
+        "connection": "Vて＋から",
+        "nuance": "Trì hoãn quyết định đến khi có thông tin.",
+        "ja": "今日の様子を見てから",
+        "translation": "Sau khi xem tình hình hôm nay.",
+        "example": "売上を確認してから発注する。",
+        "exampleVi": "Đặt hàng sau khi kiểm tra doanh số."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "思ってた",
+        "standard": "思っていた",
+        "vi": "Đã nghĩ"
+      },
+      {
+        "ja": "確認しといて",
+        "standard": "確認しておいて",
+        "vi": "Kiểm tra trước"
+      },
+      {
+        "ja": "注文しといた",
+        "standard": "注文しておいた",
+        "vi": "Đặt trước"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "陳列の仕方",
+        "vi": "Tôi nghĩ lời giới thiệu đủ thu hút, có lẽ vấn đề là cách trưng bày.",
+        "role": "Chuyển trọng tâm từ nội dung sang vị trí."
+      },
+      {
+        "ja": "下の方に行きやすい",
+        "vi": "Ánh mắt khách dễ hướng xuống dưới nên có lẽ cần điều chỉnh một chút.",
+        "role": "Gợi ý đổi vị trí sách."
+      },
+      {
+        "ja": "さっそく今日",
+        "vi": "Hãy làm ngay hôm nay nhé.",
+        "role": "Chốt thời điểm thực hiện."
+      },
+      {
+        "ja": "さっき確認した",
+        "vi": "Tôi đã kiểm tra lúc nãy, vẫn còn đủ nên chắc không sao.",
+        "role": "Kiểm tra tồn kho đã xong."
+      },
+      {
+        "ja": "今日の様子を見てから",
+        "vi": "Vậy xem tình hình hôm nay rồi cân nhắc lại.",
+        "role": "Chưa đặt thêm sách."
+      }
+    ],
+    "biggestTrap": "Chọn kiểm tra tồn kho vì nghe yêu cầu trực tiếp nhưng bỏ qua câu trả lời đã kiểm tra.",
+    "transferableRule": "Cập nhật trạng thái sau mỗi lượt nói; giữ nhiệm vụ hôm nay chưa hoàn thành, loại việc đã xong hoặc hoãn."
+  },
+  {
+    "schemaVersion": "1.0",
+    "level": "N1",
+    "examPeriod": "2022-12",
+    "mondai": 1,
+    "questionId": "n1-2022-12-m01-q5",
+    "questionNumber": 5,
+    "status": "verified",
+    "sources": [
+      "public/choukai/source/n1-2022-12-m01-q5-booklet.webp",
+      "public/choukai/source/n1-2022-12-m01-q5-script.webp",
+      "public/choukai/lessons.json"
+    ],
+    "question": {
+      "ja": "女の職員はこれからまず何をしなければなりませんか？",
+      "vi": "Nữ nhân viên phải làm gì trước tiên từ bây giờ?"
+    },
+    "correctAnswer": {
+      "index": 1,
+      "ja": "卒業生に講演会についてのメールを送る",
+      "vi": "Gửi email về buổi diễn thuyết cho cựu sinh viên"
+    },
+    "optionAnalysis": [
+      {
+        "index": 1,
+        "ja": "卒業生に講演会についてのメールを送る",
+        "vi": "Gửi email về buổi diễn thuyết cho cựu sinh viên",
+        "analysis": "Đúng: báo ngày tổ chức ngay dù chi tiết chưa xác định."
+      },
+      {
+        "index": 2,
+        "ja": "ホームページに講演会の情報をのせる",
+        "vi": "Đăng thông tin buổi diễn thuyết lên website",
+        "analysis": "Sau khi chi tiết được chốt và thông báo lại."
+      },
+      {
+        "index": 3,
+        "ja": "講演会の会場の予約を変更する",
+        "vi": "Thay đổi đặt chỗ địa điểm diễn thuyết",
+        "analysis": "Nam nhân viên đã hủy khung giờ sáng."
+      },
+      {
+        "index": 4,
+        "ja": "食事会の会場を予約する",
+        "vi": "Đặt địa điểm tiệc ăn mừng",
+        "analysis": "Không tổ chức trong trường nên nhóm này không cần sắp xếp."
+      }
+    ],
+    "keyEvidence": [
+      {
+        "ja": "卒業生にお知らせのメールを出してくれる？",
+        "highlight": "お知らせのメールを出してくれる",
+        "vi": "Bạn gửi email thông báo cho cựu sinh viên nhé?",
+        "analysis": "Yêu cầu trực tiếp."
+      },
+      {
+        "ja": "講演のテーマとか詳細は未定だけど、皆さんお忙しいから日程を知らせておかないと。",
+        "highlight": "日程を知らせておかないと",
+        "vi": "Chủ đề và chi tiết chưa xác định nhưng mọi người bận nên phải báo lịch trước.",
+        "analysis": "Lý do gửi email ngay."
+      },
+      {
+        "ja": "詳細が決まったら改めてお知らせして、それから大学のホームページにも情報を掲載してね。",
+        "highlight": "それから大学のホームページにも",
+        "vi": "Khi chốt chi tiết thì thông báo lại, sau đó đăng thông tin lên website trường.",
+        "analysis": "Website là bước sau."
+      },
+      {
+        "ja": "あっ、それだけさっきやっといたよ。",
+        "highlight": "さっきやっといた",
+        "vi": "À, riêng việc đó tôi đã làm lúc nãy rồi.",
+        "analysis": "Nam đã hủy đặt chỗ buổi sáng."
+      },
+      {
+        "ja": "学内ではやらないことになったから、僕たちの方では手配しなくて大丈夫だよ。",
+        "highlight": "手配しなくて大丈夫",
+        "vi": "Đã quyết định không tổ chức trong trường nên phía chúng ta không cần sắp xếp.",
+        "analysis": "Không phải đặt địa điểm tiệc."
+      }
+    ],
+    "conversationFlow": [
+      {
+        "label": "依頼",
+        "meaning": "Yêu cầu trực tiếp.",
+        "ja": "卒業生にお知らせのメールを出してくれる？",
+        "vi": "Bạn gửi email thông báo cho cựu sinh viên nhé?",
+        "key": true
+      },
+      {
+        "label": "順序",
+        "meaning": "Lý do gửi email ngay.",
+        "ja": "講演のテーマとか詳細は未定だけど、皆さんお忙しいから日程を知らせておかないと。",
+        "vi": "Chủ đề và chi tiết chưa xác định nhưng mọi người bận nên phải báo lịch trước.",
+        "key": true
+      },
+      {
+        "label": "後続",
+        "meaning": "Website là bước sau.",
+        "ja": "詳細が決まったら改めてお知らせして、それから大学のホームページにも情報を掲載してね。",
+        "vi": "Khi chốt chi tiết thì thông báo lại, sau đó đăng thông tin lên website trường.",
+        "key": false
+      },
+      {
+        "label": "完了",
+        "meaning": "Nam đã hủy đặt chỗ buổi sáng.",
+        "ja": "あっ、それだけさっきやっといたよ。",
+        "vi": "À, riêng việc đó tôi đã làm lúc nãy rồi.",
+        "key": false
+      },
+      {
+        "label": "不要",
+        "meaning": "Không phải đặt địa điểm tiệc.",
+        "ja": "学内ではやらないことになったから、僕たちの方では手配しなくて大丈夫だよ。",
+        "vi": "Đã quyết định không tổ chức trong trường nên phía chúng ta không cần sắp xếp.",
+        "key": false
+      }
+    ],
+    "vocabulary": [
+      {
+        "ja": "退職記念",
+        "reading": "たいしょくきねん",
+        "vi": "Kỷ niệm nghỉ việc"
+      },
+      {
+        "ja": "講演会",
+        "reading": "こうえんかい",
+        "vi": "Buổi diễn thuyết"
+      },
+      {
+        "ja": "卒業生",
+        "reading": "そつぎょうせい",
+        "vi": "Cựu sinh viên"
+      },
+      {
+        "ja": "未定",
+        "reading": "みてい",
+        "vi": "Chưa xác định"
+      },
+      {
+        "ja": "改めて",
+        "reading": "あらためて",
+        "vi": "Một lần nữa"
+      },
+      {
+        "ja": "掲載",
+        "reading": "けいさい",
+        "vi": "Đăng tải"
+      },
+      {
+        "ja": "手配",
+        "reading": "てはい",
+        "vi": "Sắp xếp"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～ておかないと",
+        "vi": "Phải làm trước…",
+        "connection": "Vて＋おかないと（いけない）",
+        "nuance": "Lược phần kết, hàm ý cần chuẩn bị ngay.",
+        "ja": "日程を知らせておかないと",
+        "translation": "Phải báo lịch trước.",
+        "example": "参加者に連絡しておかないと。",
+        "exampleVi": "Phải liên hệ người tham gia trước."
+      },
+      {
+        "pattern": "～ことになった",
+        "vi": "Đã được quyết định…",
+        "connection": "V thường／Vない＋ことになった",
+        "nuance": "Quyết định đã được đưa ra.",
+        "ja": "学内ではやらないことになった",
+        "translation": "Đã quyết định không tổ chức trong trường.",
+        "example": "会議はオンラインで行うことになった。",
+        "exampleVi": "Đã quyết định họp trực tuyến."
+      }
+    ],
+    "spokenForms": [
+      {
+        "ja": "やっといた",
+        "standard": "やっておいた",
+        "vi": "Đã làm trước"
+      },
+      {
+        "ja": "出てる",
+        "standard": "出ている",
+        "vi": "Đang có"
+      },
+      {
+        "ja": "言われてた",
+        "standard": "言われていた",
+        "vi": "Đã được yêu cầu"
+      }
+    ],
+    "listeningTechniques": [
+      {
+        "ja": "お知らせのメールを出してくれる",
+        "vi": "Bạn gửi email thông báo cho cựu sinh viên nhé?",
+        "role": "Yêu cầu trực tiếp."
+      },
+      {
+        "ja": "日程を知らせておかないと",
+        "vi": "Chủ đề và chi tiết chưa xác định nhưng mọi người bận nên phải báo lịch trước.",
+        "role": "Lý do gửi email ngay."
+      },
+      {
+        "ja": "それから大学のホームページにも",
+        "vi": "Khi chốt chi tiết thì thông báo lại, sau đó đăng thông tin lên website trường.",
+        "role": "Website là bước sau."
+      },
+      {
+        "ja": "さっきやっといた",
+        "vi": "À, riêng việc đó tôi đã làm lúc nãy rồi.",
+        "role": "Nam đã hủy đặt chỗ buổi sáng."
+      },
+      {
+        "ja": "手配しなくて大丈夫",
+        "vi": "Đã quyết định không tổ chức trong trường nên phía chúng ta không cần sắp xếp.",
+        "role": "Không phải đặt địa điểm tiệc."
+      }
+    ],
+    "biggestTrap": "Chọn hủy đặt chỗ vì nữ chủ động nhắc đến, hoặc đăng website vì cùng là thông báo.",
+    "transferableRule": "Phân biệt yêu cầu ngay, việc sau điều kiện, việc người khác đã làm và việc không cần làm."
   }
 ]
