@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { createHash } from 'node:crypto'
 import july from '../data/dokkai-training/v1/exams/2026-07.json' with {type:'json'}
+import december from '../data/dokkai-training/v1/exams/2025-12.json' with {type:'json'}
 import prior from '../data/dokkai-training/v1/exams/2025-07.json' with {type:'json'}
 import { pedagogyContent } from '../src/dokkai-pedagogy-content.js'
 import { assessStep, evidenceFeedback, exerciseFeedback, pedagogyState, resolvePedagogy, reviewTermReading } from '../src/dokkai-pedagogy.js'
@@ -18,7 +19,7 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 
 test('Q45 baseline fixtures and unsupported July 2025 fallback', () => {
   validateExam(july)
-  assert.deepEqual(Object.keys(pedagogyContent), july.items.map(item=>item.questionId))
+  assert.deepEqual(Object.keys(pedagogyContent), [...july.items,...december.items].map(item=>item.questionId))
   assert.equal(hash(pedagogyContent[july.items[0].questionId]), '27e72f8729bde8ac89f0a2ae29c8f808aac7f1a847c3c19e24a57faa28c2719c')
   assert.equal(hash(july.items[0]), 'ac8f8270259d1400048dda92be83e6f57fe7338042719a98a7fb7e1f395482c0')
   assert(prior.items.every(item=>resolvePedagogy(item)===null))
