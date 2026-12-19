@@ -49,10 +49,15 @@ export function resolvePedagogy(item, content = pedagogyContent[item.questionId]
   })
   const overview = content.overview
   if (overview) {
-    const { forkAfter, labels, summaries, branchLabels } = overview
-    assert(Number.isInteger(forkAfter) && forkAfter > 1 && labels.length === thinking.length
-      && summaries.length === thinking.length && branchLabels.length === thinking.length - forkAfter
-      && branchLabels.length === 2 && nonempty(overview.scopeNote) && [...labels, ...summaries, ...branchLabels].every(nonempty), 'overview')
+    const { forkAfter, labels, summaries, branchLabels, transitions } = overview
+    assert(labels.length === thinking.length && summaries.length === thinking.length
+      && nonempty(overview.scopeNote) && [...labels, ...summaries].every(nonempty), 'overview')
+    if (forkAfter !== undefined) {
+      assert(Number.isInteger(forkAfter) && forkAfter > 1 && branchLabels.length === 2
+        && branchLabels.length === thinking.length - forkAfter && branchLabels.every(nonempty), 'overview fork')
+    } else {
+      assert(transitions?.length === thinking.length - 1 && transitions.every(nonempty), 'overview transitions')
+    }
     assert(thinking.slice(1).every((entry, i) => item.analysis.discourse.map.some(edge =>
       edge.from === `Câu ${i+1}` && edge.to === `Câu ${entry.sentence}`)), 'overview flow')
   }
@@ -73,11 +78,12 @@ export function resolvePedagogy(item, content = pedagogyContent[item.questionId]
     initial: { ...content.initial, units: resolveUnits(content.initial.units), quiz: quiz(content.initial.quiz) },
     sequential: { ...content.sequential, units: resolveUnits(content.sequential.units) },
     syntax, thinking, overview, readingForms,
+    author: content.author ? quiz(content.author) : null,
     nagare: { ...nagare, choices: nagare.choices.map(id => units.get(id).name) },
     pattern: units.get(nagare.choices[nagare.answer]),
     evidence: content.evidence,
     traps: new Map(row.distractors.filter(entry => entry.status === 'verified').map(entry => [entry.optionId, traps.get(entry.targetId)])),
-    transfer: quiz(content.transfer),
+    transfer: { ...quiz(content.transfer), units: resolveUnits(content.transfer.units ?? []) },
   }
 }
 

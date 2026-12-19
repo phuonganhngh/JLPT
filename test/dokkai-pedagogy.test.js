@@ -9,7 +9,7 @@ import { pedagogyContent } from '../src/dokkai-pedagogy-content.js'
 import { resolvePedagogy, pedagogyState, assessStep, exerciseFeedback, evidenceFeedback } from '../src/dokkai-pedagogy.js'
 import { predictionView, protocolView, quizView, evidenceExercise } from '../src/dokkai-pedagogy-view.js'
 
-const [q45,q46] = july.items
+const [q45] = july.items
 const model = resolvePedagogy(q45)
 const fixture = () => structuredClone(pedagogyContent[q45.questionId])
 
@@ -99,7 +99,7 @@ test('checked evidence compares the exact core set and explains supporting conte
 })
 
 test('unsupported questions and periods have no sidecar and start with fresh state', () => {
-  assert.equal(resolvePedagogy(q46),null)
+  assert.equal(resolvePedagogy({ ...q45, questionId: 'n1-2026-07-q49' }),null)
   assert.equal(resolvePedagogy(december.items[0]),null)
   const old = pedagogyState()
   old.protocol.add(0)
