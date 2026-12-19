@@ -1672,7 +1672,7 @@
                 "text": "親を動かす。",
                 "meaning": "Thúc đẩy cha mẹ hành động",
                 "grammarSignals": [
-                  "親を là đối tượng của 動かす"
+                  "動かす là ngoại động từ (他動詞), nhận 親を làm đối tượng. Khác với 動かせる là dạng 使役 của tự động từ 動く."
                 ],
                 "dependencies": [
                   "泣き声は → 動かす."
@@ -2054,119 +2054,134 @@
           },
           {
             "sentence": 2,
-            "structure": "ひよこの緊急時に発する bổ nghĩa cho 発声; に対して dẫn tín hiệu kích thích, 親鳥 là bên đáp lại.",
-            "modifiers": [],
+            "structure": "ひよこの緊急時に発するビーという高い mô tả tiếng kêu, bổ nghĩa cho danh từ trung tâm 発声. 発声に対して chỉ kích thích của 反応する; 親鳥 là chủ thể, 敏感に chỉ cách thức.",
+            "modifiers": [
+              "Định ngữ dài mô tả lúc phát, âm tiếng kêu và cao độ; bổ nghĩa cho 発声."
+            ],
             "dependencies": [
-              "ビーという高い発声 → 高い発声に対して",
-              "高い発声に対して → 敏感に反応する",
-              "親鳥は → 敏感に反応する"
+              "ひよこの緊急時に発するビーという高い → 発声",
+              "発声に対して → 反応する",
+              "親鳥は → 反応する",
+              "敏感に → 反応する"
             ],
             "negationScope": [],
             "conditions": [],
             "contrast": [],
             "logic": [
-              "ひよこの緊急時に発する bổ nghĩa cho 発声; に対して dẫn tín hiệu kích thích, 親鳥 là bên đáp lại."
+              "ひよこの緊急時に発するビーという高い mô tả tiếng kêu, bổ nghĩa cho danh từ trung tâm 発声. 発声に対して chỉ kích thích của 反応する; 親鳥 là chủ thể, 敏感に chỉ cách thức."
             ],
             "modality": [],
             "presentation": {
               "skeleton": "～という高い発声に対して、親鳥は敏感に反応する。",
               "components": [
                 {
-                  "id": "part-1",
-                  "text": "ビーという高い発声",
-                  "role": "Tín hiệu âm cao; tên âm trong nguyên văn là ビー"
+                  "id": "modifier",
+                  "text": "ひよこの緊急時に発するビーという高い",
+                  "role": "Định ngữ dài mô tả lúc phát, âm tiếng kêu và cao độ; bổ nghĩa cho 発声."
                 },
                 {
-                  "id": "part-2",
-                  "text": "高い発声に対して",
-                  "role": "Đích của phản ứng"
+                  "id": "stimulus",
+                  "text": "発声に対して",
+                  "role": "発声 là danh từ trung tâm; に対して đánh dấu kích thích mà phản ứng hướng đến."
                 },
                 {
-                  "id": "part-3",
+                  "id": "subject",
                   "text": "親鳥は",
-                  "role": "Chủ thể phản ứng"
+                  "role": "Chủ đề và chủ thể phản ứng."
                 },
                 {
-                  "id": "part-4",
-                  "text": "敏感に反応する",
-                  "role": "Vị ngữ và mức độ"
+                  "id": "manner",
+                  "text": "敏感に",
+                  "role": "Trạng ngữ chỉ cách thức phản ứng."
+                },
+                {
+                  "id": "predicate",
+                  "text": "反応する",
+                  "role": "Vị ngữ chính."
                 }
               ],
               "scope": {
                 "label": "刺激・反応",
-                "explanation": "ひよこの緊急時に発する bổ nghĩa cho 発声; に対して dẫn tín hiệu kích thích, 親鳥 là bên đáp lại."
+                "explanation": "ひよこの緊急時に発するビーという高い mô tả tiếng kêu, bổ nghĩa cho danh từ trung tâm 発声. 発声に対して chỉ kích thích của 反応する; 親鳥 là chủ thể, 敏感に chỉ cách thức."
               },
               "structureMap": {
+                "height": 223,
                 "nodes": [
                   {
-                    "id": "part-1",
-                    "text": "ビーという高い発声",
-                    "x": 89,
+                    "id": "modifier",
+                    "text": "ひよこの緊急時に発するビーという高い",
+                    "x": 10,
                     "y": 10,
-                    "width": 182,
-                    "height": 47
+                    "width": 178,
+                    "height": 54
                   },
                   {
-                    "id": "part-2",
-                    "text": "高い発声に対して",
-                    "x": 89,
-                    "y": 88,
-                    "width": 182,
-                    "height": 47
+                    "id": "stimulus",
+                    "text": "発声に対して",
+                    "x": 24,
+                    "y": 85,
+                    "width": 150,
+                    "height": 45
                   },
                   {
-                    "id": "part-3",
+                    "id": "subject",
                     "text": "親鳥は",
-                    "x": 89,
-                    "y": 166,
-                    "width": 182,
-                    "height": 47
+                    "x": 185,
+                    "y": 85,
+                    "width": 72,
+                    "height": 45
                   },
                   {
-                    "id": "part-4",
-                    "text": "敏感に反応する",
-                    "x": 89,
-                    "y": 244,
-                    "width": 182,
-                    "height": 47
+                    "id": "manner",
+                    "text": "敏感に",
+                    "x": 270,
+                    "y": 85,
+                    "width": 80,
+                    "height": 45
+                  },
+                  {
+                    "id": "predicate",
+                    "text": "反応する",
+                    "x": 111,
+                    "y": 166,
+                    "width": 138,
+                    "height": 45
                   }
                 ],
                 "edges": [
                   {
-                    "from": "part-1",
-                    "to": "part-2",
+                    "from": "modifier",
+                    "to": "stimulus",
                     "kind": "dependency",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
                   },
                   {
-                    "from": "part-2",
-                    "to": "part-4",
+                    "from": "stimulus",
+                    "to": "predicate",
                     "kind": "dependency",
-                    "fromSide": "left",
-                    "toSide": "left",
-                    "via": [
-                      {
-                        "x": 26,
-                        "y": 111
-                      },
-                      {
-                        "x": 26,
-                        "y": 267
-                      }
-                    ]
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
                   },
                   {
-                    "from": "part-3",
-                    "to": "part-4",
+                    "from": "subject",
+                    "to": "predicate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "manner",
+                    "to": "predicate",
                     "kind": "dependency",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
                   }
-                ],
-                "height": 301
+                ]
               }
             }
           },
@@ -2207,7 +2222,7 @@
                 {
                   "id": "part-4",
                   "text": "動かす",
-                  "role": "Vị ngữ sai khiến theo nghĩa thúc đẩy"
+                  "role": "Ngoại động từ (他動詞): tác động đến cha mẹ khiến họ hành động; khác 動かせる (dạng 使役 của 動く)."
                 }
               ],
               "scope": {
@@ -2813,10 +2828,10 @@
                 "text": "集団や仲間に依存したり迎合した（注）りせず、",
                 "meaning": "Không lệ thuộc hay a dua theo nhóm, bạn bè",
                 "grammarSignals": [
-                  "たり…たり liệt kê; せず phủ định cách hành động"
+                  "たり…たり liệt kê; ～せず là dạng nối phủ định của する."
                 ],
                 "dependencies": [
-                  "集団や仲間に đi với 依存する・迎合する."
+                  "集団や仲間に đi với 依存する・迎合する; ～せず bổ nghĩa cách thực hiện hành động tiếp theo."
                 ],
                 "prediction": [
                   "Chờ hành động thay thế."
@@ -2825,7 +2840,7 @@
                   "Đã xác định cách hành xử bị loại trừ."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Khi không lệ thuộc hoặc a dua theo nhóm và bạn bè…",
+                "cumulativeMeaning": "Không lệ thuộc hay a dua theo nhóm và bạn bè…",
                 "reanalysis": []
               },
               {
@@ -2841,7 +2856,7 @@
                   "Chờ việc làm khi ở một mình."
                 ],
                 "updates": [
-                  "Cách hành xử chuyển từ dựa vào nhóm sang ở một mình."
+                  "Vế phủ định xác định cách người ấy ở một mình: không lệ thuộc hay a dua."
                 ],
                 "logicModality": [],
                 "cumulativeMeaning": "Không lệ thuộc nhóm, trở về trạng thái một mình rồi…",
@@ -2971,10 +2986,10 @@
                 "text": "自分の今のままの姿を受け止めてくれるような他者との関係の中でこそ",
                 "meaning": "Chính trong quan hệ với người biết chấp nhận mình như hiện tại",
                 "grammarSignals": [
-                  "ような bổ nghĩa 他者; こそ nhấn hoàn cảnh"
+                  "ような bổ nghĩa 他者; で chỉ hoàn cảnh; こそ là trợ từ nhấn mạnh."
                 ],
                 "dependencies": [
-                  "受け止めてくれる → 他者; 他者との → 関係."
+                  "受け止めてくれる → 他者; 他者との → 関係; 関係の中でこそ là trạng ngữ hoàn cảnh chờ vị ngữ."
                 ],
                 "prediction": [
                   "Chờ việc xảy ra chính trong quan hệ ấy."
@@ -3000,7 +3015,7 @@
                   "Hoàn tất nghịch lý: năng lực tự đứng vững được nuôi trong một quan hệ nhất định."
                 ],
                 "logicModality": [
-                  "こそ nhấn điều kiện nuôi dưỡng."
+                  "こそ nhấn mạnh hoàn cảnh bồi đắp nền tảng; cách hiểu về môi trường nuôi dưỡng đến từ ngữ cảnh, không phải cấu trúc giả định."
                 ],
                 "cumulativeMeaning": "Điểm nghịch lý của 孤独力 là nền tảng của nó được bồi đắp chính trong quan hệ với người chấp nhận mình như hiện tại.",
                 "reanalysis": [
@@ -3114,20 +3129,20 @@
         "syntax": [
           {
             "sentence": 1,
-            "structure": "せず phủ định hai cách lệ thuộc/hùa theo, không phủ định việc có quan hệ với người khác; các vế nối mô tả quá trình tự tìm hướng sống.",
+            "structure": "～せず phủ định việc lệ thuộc hay a dua và bổ nghĩa cách thực hiện ひとりになり. Đây là vế nối phủ định, không phải giả định ～ば／～なら. Các vế sau giữ trình tự tự tìm hướng sống.",
             "modifiers": [],
-            "dependencies": [],
-            "negationScope": [
-              "せず phủ định hai cách lệ thuộc/hùa theo, không phủ định việc có quan hệ với người khác; các vế nối mô tả quá trình tự tìm hướng sống."
-            ],
-            "conditions": [
+            "dependencies": [
               "依存したり迎合したりせず → ひとりになり"
             ],
+            "negationScope": [
+              "～せず phủ định việc lệ thuộc hay a dua và bổ nghĩa cách thực hiện ひとりになり. Đây là vế nối phủ định, không phải giả định ～ば／～なら. Các vế sau giữ trình tự tự tìm hướng sống."
+            ],
+            "conditions": [],
             "contrast": [],
             "logic": [
               "ひとりになり → 心の声を聴いて",
               "心の声を聴いて → 生き方を見つけていく",
-              "せず phủ định hai cách lệ thuộc/hùa theo, không phủ định việc có quan hệ với người khác; các vế nối mô tả quá trình tự tìm hướng sống."
+              "～せず phủ định việc lệ thuộc hay a dua và bổ nghĩa cách thực hiện ひとりになり. Đây là vế nối phủ định, không phải giả định ～ば／～なら. Các vế sau giữ trình tự tự tìm hướng sống."
             ],
             "modality": [],
             "presentation": {
@@ -3136,7 +3151,7 @@
                 {
                   "id": "part-1",
                   "text": "依存したり迎合したりせず",
-                  "role": "Cách hành xử bị loại trừ"
+                  "role": "Vế phủ định chỉ cách tiến hành: không lệ thuộc hay a dua khi tự tách ra."
                 },
                 {
                   "id": "part-2",
@@ -3156,7 +3171,7 @@
               ],
               "scope": {
                 "label": "否定・過程",
-                "explanation": "せず phủ định hai cách lệ thuộc/hùa theo, không phủ định việc có quan hệ với người khác; các vế nối mô tả quá trình tự tìm hướng sống."
+                "explanation": "～せず phủ định việc lệ thuộc hay a dua và bổ nghĩa cách thực hiện ひとりになり. Đây là vế nối phủ định, không phải giả định ～ば／～なら. Các vế sau giữ trình tự tự tìm hướng sống."
               },
               "structureMap": {
                 "nodes": [
@@ -3197,7 +3212,7 @@
                   {
                     "from": "part-1",
                     "to": "part-2",
-                    "kind": "condition",
+                    "kind": "dependency",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
@@ -3321,22 +3336,21 @@
           },
           {
             "sentence": 3,
-            "structure": "Nền tảng của năng lực ở một mình lại được bồi đắp chính trong quan hệ có sự tiếp nhận. こそ nhấn hoàn cảnh ấy, không phải mọi quan hệ.",
+            "structure": "関係の中で bổ nghĩa cho 養われていく; trợ từ nhấn mạnh こそ đặt trọng tâm vào hoàn cảnh ấy. Về ý nghĩa, quan hệ đón nhận là môi trường nuôi dưỡng nền tảng của 孤独力. Về cú pháp, こそ không tạo mệnh đề giả định như ～ば／～なら.",
             "modifiers": [
               "Định ngữ về người khác có thái độ tiếp nhận"
             ],
             "dependencies": [
               "逆説的なところは → 養われていくところにあります",
               "その基礎が → 養われていくところにあります",
-              "受け止めてくれるような他者 → 関係の中でこそ"
-            ],
-            "negationScope": [],
-            "conditions": [
+              "受け止めてくれるような他者 → 関係の中でこそ",
               "関係の中でこそ → 養われていくところにあります"
             ],
+            "negationScope": [],
+            "conditions": [],
             "contrast": [],
             "logic": [
-              "Nền tảng của năng lực ở một mình lại được bồi đắp chính trong quan hệ có sự tiếp nhận. こそ nhấn hoàn cảnh ấy, không phải mọi quan hệ."
+              "関係の中で bổ nghĩa cho 養われていく; trợ từ nhấn mạnh こそ đặt trọng tâm vào hoàn cảnh ấy. Về ý nghĩa, quan hệ đón nhận là môi trường nuôi dưỡng nền tảng của 孤独力. Về cú pháp, こそ không tạo mệnh đề giả định như ～ば／～なら."
             ],
             "modality": [],
             "presentation": {
@@ -3360,7 +3374,7 @@
                 {
                   "id": "part-4",
                   "text": "関係の中でこそ",
-                  "role": "Hoàn cảnh được nhấn mạnh"
+                  "role": "Trạng ngữ hoàn cảnh với で; trợ từ こそ đặt trọng tâm vào hoàn cảnh ấy."
                 },
                 {
                   "id": "part-5",
@@ -3370,7 +3384,7 @@
               ],
               "scope": {
                 "label": "逆説・強調",
-                "explanation": "Nền tảng của năng lực ở một mình lại được bồi đắp chính trong quan hệ có sự tiếp nhận. こそ nhấn hoàn cảnh ấy, không phải mọi quan hệ."
+                "explanation": "関係の中で bổ nghĩa cho 養われていく; trợ từ nhấn mạnh こそ đặt trọng tâm vào hoàn cảnh ấy. Về ý nghĩa, quan hệ đón nhận là môi trường nuôi dưỡng nền tảng của 孤独力. Về cú pháp, こそ không tạo mệnh đề giả định như ～ば／～なら."
               },
               "structureMap": {
                 "nodes": [
@@ -3461,7 +3475,7 @@
                   {
                     "from": "part-4",
                     "to": "part-5",
-                    "kind": "condition",
+                    "kind": "dependency",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
@@ -4108,7 +4122,7 @@
                 "logicModality": [
                   "Mệnh đề so sánh nằm trong điều kiện."
                 ],
-                "cumulativeMeaning": "Nếu tiểu thuyết chỉ là thứ đọc để hình dung hình ảnh, dùng hình ảnh ngay từ đầu tốt hơn hẳn.",
+                "cumulativeMeaning": "Nếu tiểu thuyết là thứ được đọc trong khi hình dung hình ảnh, thì dùng hình ảnh ngay từ đầu tốt hơn hẳn.",
                 "reanalysis": [
                   "Không lấy 映像のほうがいい thành quan điểm tuyệt đối."
                 ]
@@ -4120,12 +4134,12 @@
             "chunks": [
               {
                 "text": "変換しなければならないだけ、",
-                "meaning": "Chỉ vì phải thực hiện thêm bước chuyển đổi",
+                "meaning": "Tương ứng với phần công việc phải chuyển đổi thêm",
                 "grammarSignals": [
-                  "～なければならない chỉ cần thiết; だけ giới hạn phần thêm"
+                  "～なければならない chỉ sự cần thiết; だけ biểu thị mức độ tương ứng."
                 ],
                 "dependencies": [
-                  "変換 hiểu từ chuyển chữ sang hình ảnh ở câu trước."
+                  "変換 là chuyển chữ thành hình ảnh theo giả định ở câu trước; だけ chờ vế đánh giá mức bất tiện."
                 ],
                 "prediction": [
                   "Chờ bất lợi phát sinh từ bước thêm."
@@ -4134,7 +4148,7 @@
                   "Lập luận nêu chi phí chuyển đổi."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Do phải thêm bước chuyển chữ thành hình ảnh…",
+                "cumulativeMeaning": "Với phần công việc phải chuyển chữ thành hình ảnh…",
                 "reanalysis": []
               },
               {
@@ -4144,7 +4158,7 @@
                   "は nêu chủ đề, 面倒 là đánh giá"
                 ],
                 "dependencies": [
-                  "Bước chuyển đổi vừa nêu là căn cứ của 面倒."
+                  "～だけ bổ nghĩa mức độ của 面倒: phải thêm công đoạn thì bất tiện thêm tương ứng."
                 ],
                 "prediction": [
                   "Chờ cách tác giả đóng khung nhận định."
@@ -4153,7 +4167,7 @@
                   "Đã xác định bất lợi nếu nhận tiền đề trước đó."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Chỉ vì phải chuyển đổi, tiểu thuyết thành rườm rà…",
+                "cumulativeMeaning": "Tiểu thuyết bất tiện thêm tương ứng với phần phải chuyển đổi…",
                 "reanalysis": []
               },
               {
@@ -4170,7 +4184,7 @@
                   "Đánh giá rườm rà xuất phát từ giả định, không phải kết luận vô điều kiện."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Nếu chấp nhận tiền đề ấy, việc phải chuyển đổi thêm khiến ta đi đến kết luận rằng đọc tiểu thuyết rườm rà hơn.",
+                "cumulativeMeaning": "Theo giả định ở câu trước, đọc tiểu thuyết sẽ bất tiện thêm tương ứng với phần công việc chuyển chữ thành hình ảnh.",
                 "reanalysis": []
               }
             ]
@@ -4600,19 +4614,18 @@
           },
           {
             "sentence": 4,
-            "structure": "だけ ở đây chỉ đúng phần thêm vào khiến tiểu thuyết bất tiện. ということになる suy hệ quả của giả định, không phải đánh giá độc lập.",
+            "structure": "Vなければならないだけ biểu thị mức bất tiện tăng thêm tương ứng với công đoạn phải chuyển đổi. ということになる rút hệ quả 小説は面倒 từ giả định của câu trước; だけ không mở một giả định mới.",
             "modifiers": [],
             "dependencies": [
               "変換しなければならない → だけ",
-              "小説は面倒 → ということになる"
-            ],
-            "negationScope": [],
-            "conditions": [
+              "小説は面倒 → ということになる",
               "だけ → 小説は面倒"
             ],
+            "negationScope": [],
+            "conditions": [],
             "contrast": [],
             "logic": [
-              "だけ ở đây chỉ đúng phần thêm vào khiến tiểu thuyết bất tiện. ということになる suy hệ quả của giả định, không phải đánh giá độc lập."
+              "Vなければならないだけ biểu thị mức bất tiện tăng thêm tương ứng với công đoạn phải chuyển đổi. ということになる rút hệ quả 小説は面倒 từ giả định của câu trước; だけ không mở một giả định mới."
             ],
             "modality": [],
             "presentation": {
@@ -4626,7 +4639,7 @@
                 {
                   "id": "part-2",
                   "text": "だけ",
-                  "role": "Phần bất tiện phát sinh do bước thêm"
+                  "role": "Mức bất tiện tăng thêm tương ứng với công đoạn chuyển đổi."
                 },
                 {
                   "id": "part-3",
@@ -4641,7 +4654,7 @@
               ],
               "scope": {
                 "label": "必要・帰結",
-                "explanation": "だけ ở đây chỉ đúng phần thêm vào khiến tiểu thuyết bất tiện. ということになる suy hệ quả của giả định, không phải đánh giá độc lập."
+                "explanation": "Vなければならないだけ biểu thị mức bất tiện tăng thêm tương ứng với công đoạn phải chuyển đổi. ということになる rút hệ quả 小説は面倒 từ giả định của câu trước; だけ không mở một giả định mới."
               },
               "structureMap": {
                 "nodes": [
@@ -4690,7 +4703,7 @@
                   {
                     "from": "part-2",
                     "to": "part-3",
-                    "kind": "condition",
+                    "kind": "dependency",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []

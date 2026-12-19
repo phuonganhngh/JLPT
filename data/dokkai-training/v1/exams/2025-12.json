@@ -449,7 +449,7 @@
                 "text": "次につくる車からは",
                 "meaning": "Từ những xe sản xuất sau",
                 "grammarSignals": [
-                  "次につくる bổ nghĩa 車; からは khoanh điểm bắt đầu"
+                  "次につくる bổ nghĩa 車; からは lấy xe sản xuất tiếp theo làm mốc bắt đầu áp dụng cải tiến."
                 ],
                 "dependencies": [
                   "次につくる → 車."
@@ -487,7 +487,7 @@
                 "text": "改善していくのが論理的な発想です。",
                 "meaning": "Dần cải tiến theo cách đó mới là cách nghĩ có logic",
                 "grammarSignals": [
-                  "～ていく chỉ quá trình; のが danh hóa; 論理的な bổ nghĩa 発想"
+                  "～ていく chỉ quá trình cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án thu hồi rồi cải tiến để đánh giá; 論理的な bổ nghĩa 発想."
                 ],
                 "dependencies": [
                   "Cả phương án ứng phó và cải tiến → 論理的な発想."
@@ -1074,7 +1074,7 @@
           },
           {
             "sentence": 5,
-            "structure": "それよりも chuyển sang xử lý rủi ro khi xuất hiện và ngăn lỗi lặp. Phủ định chỉ nhắm cùng lỗi ở xe tiếp theo, không phải cam kết không có mọi lỗi.",
+            "structure": "それよりも chuyển sang phương án thu hồi khi phát sinh lỗi. からは lấy xe sản xuất tiếp theo làm mốc áp dụng cải tiến; ～ないように nêu mục tiêu ngăn cùng lỗi tái diễn. ～ていく chỉ cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án để đánh giá.",
             "modifiers": [],
             "dependencies": [
               "次につくる車からは → 改善していくのが",
@@ -1086,15 +1086,15 @@
               "不具合が出たら → リコールして"
             ],
             "contrast": [
-              "それよりも chuyển sang xử lý rủi ro khi xuất hiện và ngăn lỗi lặp. Phủ định chỉ nhắm cùng lỗi ở xe tiếp theo, không phải cam kết không có mọi lỗi."
+              "それよりも chuyển sang phương án thu hồi khi phát sinh lỗi. からは lấy xe sản xuất tiếp theo làm mốc áp dụng cải tiến; ～ないように nêu mục tiêu ngăn cùng lỗi tái diễn. ～ていく chỉ cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án để đánh giá."
             ],
             "logic": [
               "リコールして → 改善していくのが",
-              "それよりも chuyển sang xử lý rủi ro khi xuất hiện và ngăn lỗi lặp. Phủ định chỉ nhắm cùng lỗi ở xe tiếp theo, không phải cam kết không có mọi lỗi."
+              "それよりも chuyển sang phương án thu hồi khi phát sinh lỗi. からは lấy xe sản xuất tiếp theo làm mốc áp dụng cải tiến; ～ないように nêu mục tiêu ngăn cùng lỗi tái diễn. ～ていく chỉ cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án để đánh giá."
             ],
             "modality": [],
             "presentation": {
-              "skeleton": "それよりも、～たらリコールして、次の車は同じ不具合が出ないように改善するのが論理的です。",
+              "skeleton": "それよりも、～たらリコールして、次につくる車からは、同じ不具合が出ないように改善していくのが論理的な発想です。",
               "components": [
                 {
                   "id": "part-1",
@@ -1109,17 +1109,17 @@
                 {
                   "id": "part-3",
                   "text": "次につくる車からは",
-                  "role": "Phạm vi của cải tiến từ đời xe tiếp theo"
+                  "role": "からは lấy xe sản xuất tiếp theo làm mốc bắt đầu áp dụng cải tiến."
                 },
                 {
                   "id": "part-4",
                   "text": "同じ不具合が出ないように",
-                  "role": "Đích của cải tiến"
+                  "role": "～ないように nêu mục tiêu phòng ngừa chính lỗi đã gặp."
                 },
                 {
                   "id": "part-5",
                   "text": "改善していくのが",
-                  "role": "Danh hóa cách xử lý tiến dần"
+                  "role": "～ていく chỉ cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án để đánh giá."
                 },
                 {
                   "id": "part-6",
@@ -1129,7 +1129,7 @@
               ],
               "scope": {
                 "label": "対比・条件・目的",
-                "explanation": "それよりも chuyển sang xử lý rủi ro khi xuất hiện và ngăn lỗi lặp. Phủ định chỉ nhắm cùng lỗi ở xe tiếp theo, không phải cam kết không có mọi lỗi."
+                "explanation": "それよりも chuyển sang phương án thu hồi khi phát sinh lỗi. からは lấy xe sản xuất tiếp theo làm mốc áp dụng cải tiến; ～ないように nêu mục tiêu ngăn cùng lỗi tái diễn. ～ていく chỉ cải tiến tiếp diễn; ～のが danh hóa toàn bộ phương án để đánh giá."
               },
               "structureMap": {
                 "nodes": [
@@ -1673,9 +1673,9 @@
               },
               {
                 "text": "それは自分が日本語習得にいかに完璧に成功したかを",
-                "meaning": "Mức độ thành công của chính mình khi tiếp thu tiếng Nhật",
+                "meaning": "Mình đã thành công trọn vẹn đến mức nào khi tiếp thu tiếng Nhật",
                 "grammarSignals": [
-                  "いかに～か nêu mức độ; を chờ vị ngữ"
+                  "いかに～か là câu hỏi lồng về mức độ; 完璧に nhấn sự trọn vẹn của thành công; を chờ vị ngữ."
                 ],
                 "dependencies": [
                   "それは hồi chỉ trải nghiệm; nội dung thành công chờ được kết nối."
@@ -1684,10 +1684,10 @@
                   "Chờ vai trò của trải nghiệm đối với mức thành công ấy."
                 ],
                 "updates": [
-                  "Hướng đánh giá chuyển từ khó nghe sang mức đã nắm hệ âm mẹ đẻ."
+                  "Hướng đánh giá chuyển từ khó nghe sang mức độ thành công của việc tiếp thu tiếng Nhật."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Nếu từng gặp khó ở loại âm ấy, kinh nghiệm đó liên quan đến việc mình đã tiếp thu tiếng Nhật thành công đến mức nào…",
+                "cumulativeMeaning": "Nếu từng gặp khó ở loại âm ấy, trải nghiệm đó liên quan đến việc mình đã thành công trọn vẹn đến mức nào trong việc tiếp thu tiếng Nhật…",
                 "reanalysis": []
               },
               {
@@ -1706,7 +1706,7 @@
                 "logicModality": [
                   "Lời cho phép diễn giải, không phải phép đo mức giỏi ngoại ngữ."
                 ],
-                "cumulativeMeaning": "Nếu từng khó phân biệt âm ngoại ngữ mà tiếng Nhật không tách, có thể coi trải nghiệm ấy là dấu hiệu cho thấy mình đã tiếp thu hệ âm Nhật thành công đến mức nào.",
+                "cumulativeMeaning": "Nếu từng gặp khó khăn khi phân biệt những âm trong ngoại ngữ mà tiếng Nhật không phân biệt, có thể xem trải nghiệm ấy là dấu hiệu cho thấy mình đã thành công trọn vẹn đến mức nào trong việc tiếp thu tiếng Nhật.",
                 "reanalysis": []
               }
             ]
@@ -2010,14 +2010,14 @@
           },
           {
             "sentence": 3,
-            "structure": "Khó phân biệt các âm mà tiếng Nhật không phân biệt có thể đọc như dấu hiệu tiếp thu hệ âm Nhật thành công. Phép suy chỉ nhắm đúng loại âm, dưới mức «có thể hiểu như vậy».",
+            "structure": "いかに～か là câu hỏi lồng về mức độ; 完璧に nhấn sự trọn vẹn khi tiếp thu tiếng Nhật. Ngữ cảnh bàn về tri giác âm thanh. ～と思ってよい cho phép đọc trải nghiệm ấy như một dấu hiệu, không kết luận tuyệt đối về năng lực ngoại ngữ.",
             "modifiers": [
               "Định ngữ khoanh loại âm gặp khó"
             ],
             "dependencies": [
               "外国語での聞き分け → 苦労した経験があるならば",
               "日本語では区別しない音 → 苦労した経験があるならば",
-              "いかに成功したか → それは～示している"
+              "いかに完璧に成功したか → それは～示している"
             ],
             "negationScope": [],
             "conditions": [
@@ -2025,13 +2025,13 @@
             ],
             "contrast": [],
             "logic": [
-              "Khó phân biệt các âm mà tiếng Nhật không phân biệt có thể đọc như dấu hiệu tiếp thu hệ âm Nhật thành công. Phép suy chỉ nhắm đúng loại âm, dưới mức «có thể hiểu như vậy»."
+              "いかに～か là câu hỏi lồng về mức độ; 完璧に nhấn sự trọn vẹn khi tiếp thu tiếng Nhật. Ngữ cảnh bàn về tri giác âm thanh. ～と思ってよい cho phép đọc trải nghiệm ấy như một dấu hiệu, không kết luận tuyệt đối về năng lực ngoại ngữ."
             ],
             "modality": [
               "それは～示している → と思ってよい"
             ],
             "presentation": {
-              "skeleton": "～経験があるならば、それは～いかに成功したかを示しているのだ、と思ってよい。",
+              "skeleton": "～経験があるならば、それは～いかに完璧に成功したかを示しているのだ、と思ってよい。",
               "components": [
                 {
                   "id": "part-1",
@@ -2050,7 +2050,7 @@
                 },
                 {
                   "id": "part-4",
-                  "text": "いかに成功したか",
+                  "text": "いかに完璧に成功したか",
                   "role": "Nội dung được chứng tỏ"
                 },
                 {
@@ -2066,7 +2066,7 @@
               ],
               "scope": {
                 "label": "条件・再解釈",
-                "explanation": "Khó phân biệt các âm mà tiếng Nhật không phân biệt có thể đọc như dấu hiệu tiếp thu hệ âm Nhật thành công. Phép suy chỉ nhắm đúng loại âm, dưới mức «có thể hiểu như vậy»."
+                "explanation": "いかに～か là câu hỏi lồng về mức độ; 完璧に nhấn sự trọn vẹn khi tiếp thu tiếng Nhật. Ngữ cảnh bàn về tri giác âm thanh. ～と思ってよい cho phép đọc trải nghiệm ấy như một dấu hiệu, không kết luận tuyệt đối về năng lực ngoại ngữ."
               },
               "structureMap": {
                 "nodes": [
@@ -2096,7 +2096,7 @@
                   },
                   {
                     "id": "part-4",
-                    "text": "いかに成功したか",
+                    "text": "いかに完璧に成功したか",
                     "x": 89,
                     "y": 244,
                     "width": 182,
@@ -2591,19 +2591,19 @@
               },
               {
                 "text": "辛くない。",
-                "meaning": "Cũng không cay",
+                "meaning": "Độ cay cũng thấp hơn trong mạch đối chiếu",
                 "grammarSignals": [
-                  "辛くない phủ định tính cay"
+                  "辛くない là dạng phủ định của 辛い. Trong cặp đối chiếu hoang–trồng, có thể hiểu là kém cay hơn."
                 ],
                 "dependencies": [
-                  "Chủ đề 野生個体 tiếp tục qua hai vế."
+                  "Chủ đề 野生個体 tiếp tục qua hai vế; ほど gắn trực tiếp với 太らず, không nhất thiết chi phối 辛くない."
                 ],
                 "prediction": [],
                 "updates": [
                   "Thêm vị cay vào căn cứ không thể coi cây hoang thay thế trực tiếp."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Cây hoang có thân rễ không to bằng cây trồng và cũng không cay.",
+                "cumulativeMeaning": "Wasabi hoang có thân rễ không to bằng wasabi trồng, và trong mạch đối chiếu, độ cay cũng thấp hơn.",
                 "reanalysis": []
               }
             ]
@@ -3022,20 +3022,20 @@
           },
           {
             "sentence": 3,
-            "structure": "栽培ほど đi với phủ định 太らず; vế 辛くない thêm khác biệt về vị. Từ 栽培 lược đối tượng, hiểu là cây trồng.",
+            "structure": "栽培ほど gắn trực tiếp với 根茎も太らず: thân rễ không to bằng cây trồng. 辛くない phủ định độ cay trong vế song song; ngữ cảnh cho phép hiểu là kém cay hơn cây trồng, dù cú pháp không bắt buộc mở rộng ほど sang vế này.",
             "modifiers": [],
             "dependencies": [
               "野生個体は → 根茎も太らず",
               "栽培ほど → 根茎も太らず"
             ],
             "negationScope": [
-              "栽培ほど đi với phủ định 太らず; vế 辛くない thêm khác biệt về vị. Từ 栽培 lược đối tượng, hiểu là cây trồng."
+              "栽培ほど gắn trực tiếp với 根茎も太らず: thân rễ không to bằng cây trồng. 辛くない phủ định độ cay trong vế song song; ngữ cảnh cho phép hiểu là kém cay hơn cây trồng, dù cú pháp không bắt buộc mở rộng ほど sang vế này."
             ],
             "conditions": [],
             "contrast": [],
             "logic": [
               "根茎も太らず → 辛くない",
-              "栽培ほど đi với phủ định 太らず; vế 辛くない thêm khác biệt về vị. Từ 栽培 lược đối tượng, hiểu là cây trồng."
+              "栽培ほど gắn trực tiếp với 根茎も太らず: thân rễ không to bằng cây trồng. 辛くない phủ định độ cay trong vế song song; ngữ cảnh cho phép hiểu là kém cay hơn cây trồng, dù cú pháp không bắt buộc mở rộng ほど sang vế này."
             ],
             "modality": [],
             "presentation": {
@@ -3059,12 +3059,12 @@
                 {
                   "id": "part-4",
                   "text": "辛くない",
-                  "role": "Vế phủ định thứ hai"
+                  "role": "Vế phủ định song song; trong mạch đối chiếu, hiểu là kém cay hơn cây trồng."
                 }
               ],
               "scope": {
                 "label": "比較・否定",
-                "explanation": "栽培ほど đi với phủ định 太らず; vế 辛くない thêm khác biệt về vị. Từ 栽培 lược đối tượng, hiểu là cây trồng."
+                "explanation": "栽培ほど gắn trực tiếp với 根茎も太らず: thân rễ không to bằng cây trồng. 辛くない phủ định độ cay trong vế song song; ngữ cảnh cho phép hiểu là kém cay hơn cây trồng, dù cú pháp không bắt buộc mở rộng ほど sang vế này."
               },
               "structureMap": {
                 "nodes": [
