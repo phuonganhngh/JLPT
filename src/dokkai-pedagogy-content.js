@@ -23,7 +23,48 @@ export const pedagogyContent = {
     },
     sequential: {
       units: ['L1.01', 'L1.02'],
-      instruction: 'Ghi dự đoán hoặc cách hiểu từ phần đã hiện, rồi mở lời giải để tự so sánh. Ở cụm cuối, hãy chốt cách hiểu trước khi mở.',
+      cues: [
+        [
+          'Trợ từ は xác lập chủ đề. Hãy chờ xem tác giả sẽ nhận định gì về 我々.',
+          'に đánh dấu hướng vào một phạm vi. Phạm vi nào vừa được xác lập?',
+          'を mở một quan hệ với động từ. Hãy giữ cả hai yếu tố nối bằng や trong lúc chờ.',
+          'Theo dõi lần đánh dấu を mới sau こと: đối tượng đang được xét giờ rộng đến đâu?',
+          'Nhìn vào ません và kiểm tra đúng phần bị phủ định trong nhận định này.',
+        ],
+        [
+          'ただ báo một chỗ chuyển hướng. Hãy giữ nhận định mở đầu để xem tác giả sẽ giới hạn nó ở đâu.',
+          '中で khoanh bối cảnh. Chú ý 全く đi cùng phủ định trong chính bối cảnh đó.',
+          'ていては mở một điều kiện có thể bất lợi. Chờ hệ quả thay vì đoán nội dung cụ thể.',
+          'に đặt ra một đối tượng cho vị ngữ sắp tới. Hãy nối nó với điều kiện đang chờ.',
+          'Đọc できません như phủ định khả năng và nối lại với điều kiện đã nêu.',
+        ],
+        [
+          'そこで báo một phản ứng với tình huống trước. Chờ xem tác giả đưa ra điều gì.',
+          'の đóng gói điều có thể trông cậy; が mở chỗ cho phần xác định danh tính của nó.',
+          'であり là dạng nối. Điều vừa nêu có thể chưa phải là thành phần duy nhất.',
+          'です khép chuỗi vị ngữ danh từ. Nhìn lại quan hệ giữa hai thành phần đã xuất hiện.',
+        ],
+        [
+          'ただし báo một giới hạn. Hãy xác định phần nhận định trước đang được bổ sung.',
+          'Truy tìm tiền ngữ của これ, rồi khoanh phần bị giới hạn bởi だけ.',
+          'Đặt đánh giá ダメ trong đúng điều kiện vừa đọc. Phạm vi nào đang bị bác?',
+        ],
+        [
+          'たら mở một trường hợp cụ thể. Hãy chờ hành động ứng với trường hợp này.',
+          '必ず báo yêu cầu mạnh. Chờ xem nó sẽ chi phối hành động nào.',
+          'Dạng ～て để ngỏ bước tiếp nối. Hãy theo dõi quan hệ của kiểm chứng với vế sau.',
+          '～てみる nêu việc thử làm. Chờ phần cuối cho biết mức cần thiết.',
+          'Gắn 必要 với toàn bộ chuỗi hành động đã đọc, rồi kiểm tra phạm vi của 必ず.',
+        ],
+        [
+          'あるいは mở một nhánh song song. Giữ nhánh vừa đọc làm điểm đối chiếu.',
+          'たら khoanh điều kiện của nhánh mới. Chờ biện pháp phù hợp với loại phán đoán này.',
+          '必ず báo cùng mức yêu cầu, nhưng nội dung biện pháp vẫn chưa xuất hiện.',
+          'Dấu phẩy và ～て giữ hành động này mở. Hãy chờ mục đích hoặc bước nối tiếp.',
+          '持たせる là dạng sai khiến. Tác giả muốn đặc tính nào được bổ sung?',
+          'Đối chiếu điều kiện và biện pháp của hai nhánh; xác định phạm vi của 必要 ở đây.',
+        ],
+      ],
     },
     syntax: [
       { sentence: 1, anchor: '持ち込むことを', units: ['L1.03','L1.04'],
@@ -59,6 +100,20 @@ export const pedagogyContent = {
       { sentence: 5, anchor: '論理的な検証をして', units: ['L5.06','L2.09'], operators: ['条件'], text: 'Với phán đoán trực giác, bước theo sau là kiểm chứng bằng logic và xác nhận tính xác đáng.' },
       { sentence: 6, anchor: 'さまざまな人の意見を聞いて', units: ['L5.06','L6.06'], operators: ['条件'], text: 'Với phán đoán chủ quan, nghe ý kiến đa dạng để bổ sung tính khách quan. Đọc cả hai nhánh để nhận ra lập trường.' },
     ],
+    overview: {
+      scopeNote: 'Quan hệ vấn đề–giải pháp ở câu 2–3 có phạm vi cục bộ. Toàn bài còn giới hạn cách dựa vào trực giác và chủ quan ở câu 4–6.',
+      forkAfter: 4,
+      labels: ['一般的な理解', '問題提起', '新しい見方', '条件・限定', '直観', '主観'],
+      summaries: [
+        'Thông thường người ta dè dặt với chủ quan và trực giác trong kinh doanh.',
+        'Cứ thu thập thông tin mãi thì không theo kịp tốc độ kinh doanh.',
+        'Có thể trông cậy vào trực giác và chủ quan khi cần quyết định kịp thời.',
+        'Chỉ dựa vào hai yếu tố này thì chưa đủ.',
+        'Kiểm chứng bằng logic để xác nhận tính xác đáng.',
+        'Nghe ý kiến người khác để tăng tính khách quan.',
+      ],
+      branchLabels: ['論理的な検証・妥当性の確認', '他者の意見・客観性の確保'],
+    },
     nagare: {
       prompt: '本文全体の流れはどれですか。',
       choices: ['L3.03','L3.02','L3.04'],
@@ -76,6 +131,10 @@ export const pedagogyContent = {
         'Bằng chứng trực tiếp: chủ quan đòi hỏi ý kiến của người khác.',
       ],
     },
+    reviewReadingForms: [
+      // JMdict entry 1588770 gives 延々 / えんえん, tagged adv-to; と is unchanged.
+      { term: '延々と', base: '延々', particle: 'と' },
+    ],
     transfer: {
       rule: 'Aは必要だ。ただし、Aだけでは不十分だ。',
       instruction: 'Một yếu tố có thể cần thiết hoặc có giá trị, trong khi chỉ dựa vào nó là chưa đủ. Giới hạn không đồng nghĩa với phủ định hoàn toàn.',

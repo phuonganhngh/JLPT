@@ -36,16 +36,61 @@ export function quizView(id, exercise, work) {
   </fieldset>`
 }
 
+export function firstReadingIntro(item, lesson, work) {
+  if (!lesson) return ''
+  return `<h2>設問</h2><p lang="ja" id="dt-original-question">${escape(item.question)}</p>
+    <h3>設問確認</h3>${guidance(lesson.initial)}${quizView('initial', lesson.initial.quiz, work)}`
+}
+
+export function chunkGuidance(lesson, sentence, chunk) {
+  const cue = lesson.sequential.cues[sentence][chunk - 1]
+  return `<div class="dt-coaching dt-chunk-guidance">
+    <h3>読み方のポイント</h3>${unitLabels(lesson.sequential.units)}${vietnamese(cue)}
+  </div>`
+}
+
 export function predictionView(step, work) {
   const value = work.predictions.get(step) ?? ''
   const revealed = work.revealed.has(step)
-  return `<div class="dt-coaching">
-    <label for="dt-prediction">自分の予測・解釈</label>
-    <textarea id="dt-prediction" data-dt="prediction" lang="vi" rows="2" maxlength="1000">
+  const disclosure = `prediction-${step}`
+  return `<div class="dt-prediction">
+    <details data-dt-disclosure="${escape(disclosure)}"${open(work.disclosures.has(disclosure))}>
+      <summary>自分の予測（任意）</summary>
+      <label class="dt-sr" for="dt-prediction">自分の予測（任意）</label>
+      <textarea id="dt-prediction" data-dt="prediction" lang="vi" rows="3">
 ${escape(value)}</textarea>
-    ${revealed ? '<p lang="vi">Đối chiếu ghi chú của bạn với phần phân tích mẫu bên dưới.</p>'
-      : `<button type="button" class="button secondary" data-dt="reveal-analysis"${value.trim() ? '' : ' disabled'}>分析を見て比べる</button>`}
+    </details>
+    ${revealed ? '<p lang="vi">Bạn có thể đối chiếu cách hiểu của mình với phần phân tích bên dưới.</p>'
+      : '<button type="button" class="button secondary" data-dt="reveal-analysis">分析を見る</button>'}
   </div>`
+}
+
+export function nagareOverview(lesson, analysis, work) {
+  if (!lesson.overview) return ''
+  const { forkAfter, labels, summaries, branchLabels } = lesson.overview
+  const visible = work.responses.has('nagare') || work.disclosures.has('nagare-overview')
+  if (!visible) return '<button type="button" class="button secondary" data-dt="show-nagare">ヒント：全体の流れを見る</button>'
+  const node = (entry, index) => `<div class="dt-nagare-node" data-nagare-sentence="${entry.sentence}">
+    <strong>第${entry.sentence}文 ・ ${escape(labels[index])}</strong>
+    ${index >= forkAfter ? `<small>${escape(branchLabels[index-forkAfter])}</small>` : ''}
+    ${vietnamese(summaries[index])}</div>`
+  const spine = lesson.thinking.slice(0, forkAfter)
+  return `<section class="dt-nagare" aria-labelledby="dt-nagare-title">
+    <h3 id="dt-nagare-title" tabindex="-1">文章全体 ・ ${escape(lesson.pattern.id+' '+lesson.pattern.name)}</h3>
+    ${spine.map((entry, i) => `${i ? `<div class="dt-nagare-transition"><span aria-hidden="true">↓</span> ${escape(entry.anchor.replace(/[、。].*$/u,''))}</div>` : ''}${node(entry,i)}`).join('')}
+    <div class="dt-nagare-fork" aria-label="二つの並列の条件">
+      ${lesson.thinking.slice(forkAfter).map((entry, i) => `<div><div class="dt-nagare-transition" aria-hidden="true">↓</div>${node(entry, i+forkAfter)}</div>`).join('')}
+    </div>
+    ${vietnamese(analysis.discourse.authorView)}
+    ${vietnamese(lesson.overview.scopeNote)}
+  </section>`
+}
+
+export function reviewVocabulary(entries, codes) {
+  return `<dl class="dt-review-vocabulary">${entries.map(entry => `<div>
+    <dt lang="ja"><strong>${escape(entry.term)}</strong><span class="dt-reading-line" data-dt-reading="${escape(entry.term)}"></span></dt>
+    <dd>${vietnamese(entry.explanation)}${entry.errorCodes.length ? `<small>${escape(codes(entry.errorCodes))}</small>` : ''}</dd>
+  </div>`).join('')}</dl>`
 }
 
 export function evidenceExercise(item, lesson, work) {
