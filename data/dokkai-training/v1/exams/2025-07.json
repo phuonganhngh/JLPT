@@ -1,0 +1,4345 @@
+{
+  "schemaVersion": "1.0",
+  "level": "N1",
+  "period": "2025-07",
+  "category": "短文",
+  "source": {
+    "checkpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+    "path": "data/n1-exam-master/exams/2025-07/mondai-08.json"
+  },
+  "items": [
+    {
+      "passageId": "n1-2025-07-s08-p01",
+      "questionId": "n1-2025-07-q45",
+      "number": 45,
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          11
+        ],
+        "images": [
+          "images/2025-07/p011.webp"
+        ],
+        "answerPages": [
+          31
+        ]
+      },
+      "passage": "(1) 社会というのは抽象的な概念だ。だから、社会を見せてみろといわれても、見せることはできない。テレビでニュース映像を見ていても社会を見たことにはならない。では、社会はどうしたら目に見えるか。それが街である。街の中で人と人がどう具体的に関係し合っているかを見せるしか、社会は見せようがない。人と人の具体的な関係こそが社会だからだ。物をつくる人がいて、運ぶ人がいて、売る人がいて、買う人がいる。そうした人々の無数の行為の連関（注）として社会は存在する。街は、その諸行為の連関を具体的に見せてくれる場なのだ。",
+      "question": "社会について、筆者はどのように考えているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "街の人々の個々の行為を理解することで、社会の仕組みが把握できる。"
+        },
+        {
+          "id": "2",
+          "text": "街の人々の多様性に着目することで、社会の複雑さに気づける。"
+        },
+        {
+          "id": "3",
+          "text": "街の人々の関係を見ることで、社会の姿が捉えられる。"
+        },
+        {
+          "id": "4",
+          "text": "街の経済活動に参加することで、社会のつながりが見えてくる。"
+        }
+      ],
+      "correctAnswer": "3",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "社会というのは抽象的な概念だ。",
+            "chunks": [
+              {
+                "text": "社会というのは",
+                "meaning": "Nói đến xã hội thì",
+                "grammarSignals": [
+                  "というのは nêu thuật ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả xác định bản chất xã hội."
+                ],
+                "updates": [
+                  "Mở định nghĩa, chưa nêu cách nhận biết."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét xã hội là gì…",
+                "reanalysis": []
+              },
+              {
+                "text": "抽象的な概念だ。",
+                "meaning": "Là khái niệm trừu tượng",
+                "grammarSignals": [
+                  "だ kết thúc định nghĩa danh từ."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Đặc tính trừu tượng trở thành tiền đề cho các câu sau."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xã hội là một khái niệm trừu tượng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "だから、社会を見せてみろといわれても、見せることはできない。",
+            "chunks": [
+              {
+                "text": "だから、",
+                "meaning": "Vì vậy",
+                "grammarSignals": [
+                  "だから nối hệ quả với câu trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hệ quả do tính trừu tượng."
+                ],
+                "updates": [
+                  "Câu mới phụ thuộc định nghĩa vừa nêu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì xã hội là khái niệm trừu tượng…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会を見せてみろといわれても、",
+                "meaning": "Dù bị bảo hãy cho xem xã hội",
+                "grammarSignals": [
+                  "と dẫn mệnh lệnh; いわれる bị động; ても nhượng bộ."
+                ],
+                "dependencies": [
+                  "社会を見せてみろ → といわれる; ても chờ vế hệ quả."
+                ],
+                "prediction": [
+                  "Chờ kết luận vẫn giữ dù bị yêu cầu."
+                ],
+                "updates": [
+                  "Nêu tình huống thử thách khả năng cho xem."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì tính trừu tượng ấy, dù ai bảo cho xem xã hội…",
+                "reanalysis": []
+              },
+              {
+                "text": "見せることはできない。",
+                "meaning": "Cũng không thể cho xem",
+                "grammarSignals": [
+                  "こと danh hóa; できない phủ định khả năng."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Không thể đem khái niệm ra cho xem trực tiếp."
+                ],
+                "logicModality": [
+                  "Nhượng bộ trước mệnh lệnh, phủ định khả năng cho thấy trực tiếp."
+                ],
+                "cumulativeMeaning": "Vì xã hội trừu tượng, dù được yêu cầu cũng không thể cho xem trực tiếp.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "テレビでニュース映像を見ていても社会を見たことにはならない。",
+            "chunks": [
+              {
+                "text": "テレビでニュース映像を見ていても",
+                "meaning": "Dù đang xem hình ảnh tin tức trên TV",
+                "grammarSignals": [
+                  "で chỉ phương tiện; ても mở nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả đánh giá việc xem này có được tính là thấy điều gì đó không."
+                ],
+                "updates": [
+                  "Câu kiểm tra một cách tiếp cận gián tiếp qua hình ảnh."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù xem hình ảnh tin tức trên TV…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会を見たことにはならない。",
+                "meaning": "Cũng chưa thể coi là đã thấy xã hội",
+                "grammarSignals": [
+                  "Vたことにはならない bác sự tương đương."
+                ],
+                "dependencies": [
+                  "社会を見た là nội dung bị bác tư cách bởi ことにはならない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai đối tượng nhìn khác nhau: hình ảnh và quan hệ xã hội."
+                ],
+                "logicModality": [
+                  "Phủ định việc được tính là đã thấy xã hội."
+                ],
+                "cumulativeMeaning": "Dù xem hình ảnh tin tức trên TV, thế vẫn chưa được coi là đã nhìn thấy xã hội.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "では、社会はどうしたら目に見えるか。",
+            "chunks": [
+              {
+                "text": "では、社会は",
+                "meaning": "Vậy còn xã hội thì",
+                "grammarSignals": [
+                  "では chuyển sang vấn đề cần giải."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ câu hỏi cụ thể về cách nhận biết xã hội."
+                ],
+                "updates": [
+                  "Từ phủ định, câu chuyển sang khảo sát hướng khác."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vậy, đối với xã hội…",
+                "reanalysis": []
+              },
+              {
+                "text": "どうしたら目に見えるか。",
+                "meaning": "Làm thế nào để thấy được bằng mắt?",
+                "grammarSignals": [
+                  "どうしたら hỏi cách; か kết câu hỏi."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Vấn đề được định hình là cách quan sát cụ thể."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vậy làm thế nào để xã hội trở nên có thể quan sát được?",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "それが街である。",
+            "chunks": [
+              {
+                "text": "それが",
+                "meaning": "Cái đáp lại câu hỏi ấy là",
+                "grammarSignals": [
+                  "それ hồi chỉ vấn đề ngay trước; が chờ vị ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ phương tiện hoặc nơi có thể quan sát cụ thể."
+                ],
+                "updates": [
+                  "Câu đang đưa lời đáp trực tiếp."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Cái cho phép thấy xã hội cụ thể là…",
+                "reanalysis": []
+              },
+              {
+                "text": "街である。",
+                "meaning": "Là phố thị",
+                "grammarSignals": [
+                  "である xác định bằng vị ngữ danh từ."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Đã gọi tên nơi quan sát, cơ chế sẽ cần giải thích."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Đó là phố thị.",
+                "reanalysis": [
+                  "Đọc lại câu hỏi trước: 街 đáp câu hỏi về cách quan sát, không thay định nghĩa khái niệm."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "街の中で人と人がどう具体的に関係し合っているかを見せるしか、社会は見せようがない。",
+            "chunks": [
+              {
+                "text": "街の中で",
+                "meaning": "Trong phố thị",
+                "grammarSignals": [
+                  "で đặt nơi diễn ra hoạt động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hiện tượng có thể quan sát tại đó."
+                ],
+                "updates": [
+                  "Câu giải thích vì sao phố thị là lời đáp."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong phố thị…",
+                "reanalysis": []
+              },
+              {
+                "text": "人と人がどう具体的に関係し合っているかを",
+                "meaning": "Con người liên hệ cụ thể với nhau như thế nào",
+                "grammarSignals": [
+                  "合う nêu tương hỗ; どう～か hỏi cách trong mệnh đề lồng; を chờ vị ngữ."
+                ],
+                "dependencies": [
+                  "街の中で bổ nghĩa 関係し合う; toàn câu hỏi lồng là đối tượng của 見せる."
+                ],
+                "prediction": [
+                  "Chờ vai trò của việc chỉ ra các liên hệ ấy."
+                ],
+                "updates": [
+                  "Trọng tâm là quan hệ chứ không phải từng người tách rời."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cách người với người liên hệ cụ thể trong phố thị…",
+                "reanalysis": []
+              },
+              {
+                "text": "見せるしか、",
+                "meaning": "Chỉ còn cách cho thấy điều đó",
+                "grammarSignals": [
+                  "しか chờ một kết thúc phủ định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết luận giới hạn phương thức."
+                ],
+                "updates": [
+                  "Phương tiện trực tiếp đã hiện: cho xem các liên hệ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Chỉ bằng cách đưa ra cho thấy cách con người liên hệ trong phố thị…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会は見せようがない。",
+                "meaning": "Ngoài ra không có cách cho xem xã hội",
+                "grammarSignals": [
+                  "Vようがない phủ định có cách làm."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Kết câu hoàn tất giới hạn しか, không hề phủ định khả năng áp dụng cách đã nêu."
+                ],
+                "logicModality": [
+                  "しか và 見せようがない xác lập đúng một phương thức."
+                ],
+                "cumulativeMeaning": "Không có cách nào cho thấy xã hội ngoài việc cho thấy con người liên hệ cụ thể với nhau ra sao trong phố thị.",
+                "reanalysis": [
+                  "Khi gặp ようがない, nối lại với しか: cách vừa nêu là ngoại lệ duy nhất."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "人と人の具体的な関係こそが社会だからだ。",
+            "chunks": [
+              {
+                "text": "人と人の具体的な関係こそが",
+                "meaning": "Chính quan hệ cụ thể giữa người với người",
+                "grammarSignals": [
+                  "こそ nhấn; が đánh dấu chủ ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều được đồng nhất với các quan hệ ấy."
+                ],
+                "updates": [
+                  "Nét trọng tâm là quan hệ cụ thể đã nêu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Chính những quan hệ cụ thể giữa người với người…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会だからだ。",
+                "meaning": "Vì chúng là xã hội",
+                "grammarSignals": [
+                  "だ xác định; からだ cung cấp lý do."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Câu làm rõ cơ sở của phương thức quan sát duy nhất."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì chính những quan hệ cụ thể giữa người với người mới là xã hội.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "物をつくる人がいて、運ぶ人がいて、売る人がいて、買う人がいる。",
+            "chunks": [
+              {
+                "text": "物をつくる人がいて、",
+                "meaning": "Có người làm ra đồ vật",
+                "grammarSignals": [
+                  "つくる bổ nghĩa 人; いて nối vế liệt kê."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ vai khác trong ví dụ."
+                ],
+                "updates": [
+                  "Ví dụ bắt đầu từ người tạo ra vật."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Có người làm ra đồ vật…",
+                "reanalysis": []
+              },
+              {
+                "text": "運ぶ人がいて、",
+                "meaning": "Có người vận chuyển",
+                "grammarSignals": [
+                  "運ぶ bổ nghĩa 人; đối tượng hiểu từ vế trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thêm vai cùng chuỗi."
+                ],
+                "updates": [
+                  "Đồ vật nối hai vai sản xuất và vận chuyển."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Có người làm ra vật, có người vận chuyển…",
+                "reanalysis": []
+              },
+              {
+                "text": "売る人がいて、",
+                "meaning": "Có người bán",
+                "grammarSignals": [
+                  "いて tiếp tục mô hình song song."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ một vai nữa hoặc vế chốt."
+                ],
+                "updates": [
+                  "Chuỗi hoạt động tiếp tục đến khâu bán."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Có người làm ra, vận chuyển và bán vật…",
+                "reanalysis": []
+              },
+              {
+                "text": "買う人がいる。",
+                "meaning": "Và có người mua",
+                "grammarSignals": [
+                  "いる khép liệt kê."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Chuỗi vai liên quan cho thấy ví dụ về sự kết nối."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Có người làm ra vật, có người vận chuyển, có người bán và có người mua.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そうした人々の無数の行為の連関（注）として社会は存在する。",
+            "chunks": [
+              {
+                "text": "そうした人々の",
+                "meaning": "Của những người như thế",
+                "grammarSignals": [
+                  "そうした hồi chỉ chuỗi ví dụ; の chờ danh từ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều thuộc về những người ấy."
+                ],
+                "updates": [
+                  "Ví dụ đã quay trở lại trong mệnh đề khái quát."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét về những người trong chuỗi vai vừa nêu…",
+                "reanalysis": []
+              },
+              {
+                "text": "無数の行為の連関（注）として",
+                "meaning": "Dưới hình thức liên kết vô số hành vi",
+                "grammarSignals": [
+                  "として chỉ tư cách/hình thức."
+                ],
+                "dependencies": [
+                  "人々の → 行為; các hành vi liên kết dưới danh từ 連関."
+                ],
+                "prediction": [
+                  "Chờ thực thể tồn tại dưới hình thức này."
+                ],
+                "updates": [
+                  "Đã xuất hiện quan hệ nối các hành vi với nhau."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Dưới hình thức mạng liên kết các hành vi ấy…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会は存在する。",
+                "meaning": "Xã hội tồn tại",
+                "grammarSignals": [
+                  "は nêu chủ đề; 存在する nêu tồn tại."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Xác định dạng tồn tại, không đồng nhất xã hội với từng hành động."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xã hội tồn tại dưới hình thức liên kết vô số hành vi của những người như vậy.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "街は、その諸行為の連関を具体的に見せてくれる場なのだ。",
+            "chunks": [
+              {
+                "text": "街は、",
+                "meaning": "Phố thị thì",
+                "grammarSignals": [
+                  "は khôi phục đề mục phố thị."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ định nghĩa vai trò của phố thị."
+                ],
+                "updates": [
+                  "Kết bài quay về lời đáp ở giữa bài."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét vai trò của phố thị…",
+                "reanalysis": []
+              },
+              {
+                "text": "その諸行為の連関を",
+                "meaning": "Mạng liên kết giữa những hành vi ấy",
+                "grammarSignals": [
+                  "その hồi chỉ; を mở hành động tác động đến đối tượng."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ phố thị làm gì với mạng liên kết."
+                ],
+                "updates": [
+                  "Đối tượng quan sát là quan hệ giữa hành vi."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Phố thị, đối với mạng liên kết những hành vi ấy…",
+                "reanalysis": []
+              },
+              {
+                "text": "具体的に見せてくれる場なのだ。",
+                "meaning": "Là nơi cho ta thấy điều đó cụ thể",
+                "grammarSignals": [
+                  "見せてくれる bổ nghĩa 場; のだ chốt giải thích."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Giải đáp vì sao có thể thấy xã hội qua phố thị: nó làm quan hệ hiện rõ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Phố thị là nơi cho chúng ta thấy cụ thể mạng liên kết giữa các hành vi ấy.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "～というのは抽象的な概念だ。",
+            "modifiers": [],
+            "dependencies": [
+              "社会というのは → 抽象的な概念だ"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～というのは抽象的な概念だ。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "社会というのは",
+                  "role": "Đề mục cần định nghĩa"
+                },
+                {
+                  "id": "part-2",
+                  "text": "抽象的な概念だ",
+                  "role": "Vị ngữ danh từ"
+                }
+              ],
+              "scope": {
+                "label": "定義",
+                "explanation": "というのは đưa thuật ngữ 社会 lên để xác định bản chất."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "社会というのは",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "抽象的な概念だ",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 145
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "だから、～といわれても、見せることはできない。",
+            "modifiers": [],
+            "dependencies": [
+              "社会を見せてみろ → といわれても"
+            ],
+            "negationScope": [
+              "ても giữ nguyên kết luận ngay cả khi có yêu cầu, できない phủ định khả năng trực tiếp cho xem khái niệm."
+            ],
+            "conditions": [
+              "といわれても → 見せることはできない"
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "だから、～といわれても、見せることはできない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "社会を見せてみろ",
+                  "role": "Mệnh lệnh trong lời dẫn"
+                },
+                {
+                  "id": "part-2",
+                  "text": "といわれても",
+                  "role": "Nhượng bộ dù bị yêu cầu"
+                },
+                {
+                  "id": "part-3",
+                  "text": "見せることはできない",
+                  "role": "Phủ định khả năng"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・否定",
+                "explanation": "ても giữ nguyên kết luận ngay cả khi có yêu cầu, できない phủ định khả năng trực tiếp cho xem khái niệm."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "社会を見せてみろ",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "といわれても",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "見せることはできない",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "～映像を見ていても社会を見たことにはならない。",
+            "modifiers": [],
+            "dependencies": [
+              "テレビで → ニュース映像を見ていても"
+            ],
+            "negationScope": [
+              "Vたことにはならない phủ định việc đánh đồng hai trải nghiệm, không phủ định đã xem bản tin."
+            ],
+            "conditions": [
+              "ニュース映像を見ていても → 社会を見たことにはならない"
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～映像を見ていても社会を見たことにはならない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "テレビで",
+                  "role": "Phương tiện tiếp nhận"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ニュース映像を見ていても",
+                  "role": "Tình huống nhượng bộ"
+                },
+                {
+                  "id": "part-3",
+                  "text": "社会を見たことにはならない",
+                  "role": "Phủ định việc được tính là đã thấy"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・否定",
+                "explanation": "Vたことにはならない phủ định việc đánh đồng hai trải nghiệm, không phủ định đã xem bản tin."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "テレビで",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ニュース映像を見ていても",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "社会を見たことにはならない",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "では、社会はどうしたら目に見えるか。",
+            "modifiers": [],
+            "dependencies": [
+              "社会は → 目に見えるか"
+            ],
+            "negationScope": [],
+            "conditions": [
+              "どうしたら → 目に見えるか"
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "では、社会はどうしたら目に見えるか。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "社会は",
+                  "role": "Đối tượng được hỏi"
+                },
+                {
+                  "id": "part-2",
+                  "text": "どうしたら",
+                  "role": "Điều kiện/cách làm chưa biết"
+                },
+                {
+                  "id": "part-3",
+                  "text": "目に見えるか",
+                  "role": "Câu hỏi về khả năng nhìn thấy"
+                }
+              ],
+              "scope": {
+                "label": "問い・条件",
+                "explanation": "どうしたら hỏi cách để chuyển khái niệm thành cái có thể quan sát; chưa đưa đáp án."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "社会は",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "どうしたら",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "目に見えるか",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 189
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "それが街である。",
+            "modifiers": [],
+            "dependencies": [
+              "それが → 街である"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "それが街である。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "それが",
+                  "role": "Hồi chỉ cái cụ thể trả lời câu hỏi trước"
+                },
+                {
+                  "id": "part-2",
+                  "text": "街である",
+                  "role": "Vị ngữ xác định"
+                }
+              ],
+              "scope": {
+                "label": "指示",
+                "explanation": "それ dẫn trở lại câu hỏi cách nhìn thấy xã hội; 街 là nơi cho thấy, không đồng nhất khái niệm xã hội với địa điểm."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "それが",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "街である",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 145
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "～関係し合っているかを見せるしか、社会は見せようがない。",
+            "modifiers": [],
+            "dependencies": [
+              "街の中で → 人と人がどう関係し合うか",
+              "人と人がどう関係し合うか → を見せるしか",
+              "を見せるしか → 社会は見せようがない"
+            ],
+            "negationScope": [
+              "しか gắn với phủ định 見せようがない, nêu phương thức duy nhất. Câu hỏi lồng là cách con người liên hệ với nhau."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～関係し合っているかを見せるしか、社会は見せようがない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "街の中で",
+                  "role": "Bối cảnh của các tương tác"
+                },
+                {
+                  "id": "part-2",
+                  "text": "人と人がどう関係し合うか",
+                  "role": "Câu hỏi lồng về cách tương tác"
+                },
+                {
+                  "id": "part-3",
+                  "text": "を見せるしか",
+                  "role": "Cách duy nhất được chấp nhận"
+                },
+                {
+                  "id": "part-4",
+                  "text": "社会は見せようがない",
+                  "role": "Ngoài cách đó không có phương thức"
+                }
+              ],
+              "scope": {
+                "label": "限定・否定",
+                "explanation": "しか gắn với phủ định 見せようがない, nêu phương thức duy nhất. Câu hỏi lồng là cách con người liên hệ với nhau."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "街の中で",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "人と人がどう関係し合うか",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "を見せるしか",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "社会は見せようがない",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          },
+          {
+            "sentence": 7,
+            "structure": "人と人の具体的な関係こそが社会だからだ。",
+            "modifiers": [],
+            "dependencies": [
+              "具体的な関係こそが → 社会だ",
+              "社会だ → からだ"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "人と人の具体的な関係こそが社会だからだ。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "具体的な関係こそが",
+                  "role": "Chủ ngữ được nhấn mạnh"
+                },
+                {
+                  "id": "part-2",
+                  "text": "社会だ",
+                  "role": "Vị ngữ đồng nhất về bản chất"
+                },
+                {
+                  "id": "part-3",
+                  "text": "からだ",
+                  "role": "Khung nêu lý do"
+                }
+              ],
+              "scope": {
+                "label": "強調・理由",
+                "explanation": "こそ nhấn các quan hệ cụ thể; からだ giải thích vì sao phải cho xem chúng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "具体的な関係こそが",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "社会だ",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "からだ",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 8,
+            "structure": "物をつくる人がいて、運ぶ人がいて、売る人がいて、買う人がいる。",
+            "modifiers": [],
+            "dependencies": [],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "物をつくる人がいて → 運ぶ人がいて",
+              "運ぶ人がいて → 売る人がいて",
+              "売る人がいて → 買う人がいる"
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "物をつくる人がいて、運ぶ人がいて、売る人がいて、買う人がいる。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "物をつくる人がいて",
+                  "role": "Vai tạo ra vật"
+                },
+                {
+                  "id": "part-2",
+                  "text": "運ぶ人がいて",
+                  "role": "Vai vận chuyển, đối tượng hiểu từ 物"
+                },
+                {
+                  "id": "part-3",
+                  "text": "売る人がいて",
+                  "role": "Vai bán"
+                },
+                {
+                  "id": "part-4",
+                  "text": "買う人がいる",
+                  "role": "Vai mua và vị ngữ cuối chuỗi liệt kê"
+                }
+              ],
+              "scope": {
+                "label": "例示・並列",
+                "explanation": "Bốn mệnh đề tồn tại được đặt song song để minh họa các vai liên đới; không khẳng định mỗi hành vi riêng là toàn xã hội."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "物をつくる人がいて",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "運ぶ人がいて",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "売る人がいて",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "買う人がいる",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          },
+          {
+            "sentence": 9,
+            "structure": "無数の行為の連関として社会は存在する。",
+            "modifiers": [],
+            "dependencies": [
+              "そうした人々の行為 → 無数の行為の連関として",
+              "無数の行為の連関として → 社会は存在する"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "無数の行為の連関として社会は存在する。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "そうした人々の行為",
+                  "role": "Các hành vi trong ví dụ vừa nêu"
+                },
+                {
+                  "id": "part-2",
+                  "text": "無数の行為の連関として",
+                  "role": "Hình thức tồn tại, là sự liên kết"
+                },
+                {
+                  "id": "part-3",
+                  "text": "社会は存在する",
+                  "role": "Chủ đề và vị ngữ tồn tại"
+                }
+              ],
+              "scope": {
+                "label": "指示・形態",
+                "explanation": "そうした gọi lại các vai đã nêu. として nói hình thức tồn tại của xã hội, không phải phép cộng hành động rời rạc."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "そうした人々の行為",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "無数の行為の連関として",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "社会は存在する",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 10,
+            "structure": "街は、その諸行為の連関を見せてくれる場なのだ。",
+            "modifiers": [
+              "Định ngữ của 場"
+            ],
+            "dependencies": [
+              "街は → 場なのだ",
+              "その諸行為の連関を → 具体的に見せてくれる",
+              "具体的に見せてくれる → 場なのだ"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "街は、その諸行為の連関を見せてくれる場なのだ。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "街は",
+                  "role": "Chủ đề được giải thích"
+                },
+                {
+                  "id": "part-2",
+                  "text": "その諸行為の連関を",
+                  "role": "Đối tượng được cho thấy"
+                },
+                {
+                  "id": "part-3",
+                  "text": "具体的に見せてくれる",
+                  "role": "Định ngữ của 場"
+                },
+                {
+                  "id": "part-4",
+                  "text": "場なのだ",
+                  "role": "Vị ngữ danh từ chốt giải thích"
+                }
+              ],
+              "scope": {
+                "label": "結論・指示",
+                "explanation": "その trỏ về mạng liên kết vừa khái quát; 場 nêu vai trò của thành phố như nơi làm quan hệ hiện rõ."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "街は",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "その諸行為の連関を",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "具体的に見せてくれる",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "場なのだ",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 267
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Định nghĩa xã hội là khái niệm trừu tượng.",
+            "Câu 2. Suy ra không thể đem xã hội ra cho xem trực tiếp.",
+            "Câu 3. Bác việc coi xem tin tức là nhìn thấy xã hội.",
+            "Câu 4. Chuyển hướng: vậy phải quan sát thế nào?",
+            "Câu 5. Nêu phố thị làm nơi quan sát.",
+            "Câu 6. Giới hạn phương thức: cho thấy quan hệ cụ thể.",
+            "Câu 7. Giải thích vì sao: chính các quan hệ là xã hội.",
+            "Câu 8. Liệt kê vai sản xuất, vận chuyển, bán và mua.",
+            "Câu 9. Khái quát sự liên kết giữa các hành vi.",
+            "Câu 10. Chốt vai trò của phố thị như một nơi làm mối liên kết hiện rõ."
+          ],
+          "argument": [
+            "Từ định nghĩa trừu tượng, bác cách nhìn trực tiếp hoặc đánh đồng hình ảnh với xã hội.",
+            "Giải đáp bằng việc quan sát liên hệ giữa người với người, rồi minh họa một chuỗi vai."
+          ],
+          "authorView": "Xã hội tồn tại dưới dạng liên kết giữa các hành vi của con người. Phố thị làm các liên kết đó hiện ra cụ thể.",
+          "implications": [
+            "Ví dụ mua bán cho thấy quan hệ giữa các vai, không giới hạn xã hội vào hoạt động kinh tế hay đòi trực tiếp tham gia."
+          ],
+          "relationships": [
+            "だから suy từ tính trừu tượng; では chuyển sang tìm con đường nhận biết.",
+            "それが dẫn vào lời đáp 街; しか～ようがない xác lập cách quan sát; こそ nhấn lý do.",
+            "そうした gọi lại các vai trong ví dụ, その gọi lại mạng liên kết."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "だから：定義から帰結"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "では：問いへ"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "問いへの応答"
+            },
+            {
+              "from": "Câu 5",
+              "to": "Câu 6",
+              "relation": "可視化の方法"
+            },
+            {
+              "from": "Câu 6",
+              "to": "Câu 7",
+              "relation": "理由"
+            },
+            {
+              "from": "Câu 8",
+              "to": "Câu 9",
+              "relation": "具体例から一般化"
+            },
+            {
+              "from": "Câu 9",
+              "to": "Câu 10",
+              "relation": "結論"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の社会観",
+          "evidence": [
+            {
+              "quote": "人と人の具体的な関係こそが社会だからだ。",
+              "note": "こそ nhấn chính các quan hệ giữa người với người."
+            },
+            {
+              "quote": "そうした人々の無数の行為の連関（注）として社会は存在する。",
+              "note": "として nêu dạng tồn tại là sự liên kết các hành vi."
+            },
+            {
+              "quote": "街は、その諸行為の連関を具体的に見せてくれる場なのだ。",
+              "note": "Phố thị là nơi cho thấy cụ thể các liên kết."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "① nói hiểu từng hành vi riêng là nắm được cơ chế xã hội. 「諸行為の連関」 lại nhấn mối nối giữa chúng; người làm, chở, bán và mua chỉ minh họa cho mạng quan hệ.",
+              "errorCodes": [
+                "E02",
+                "E08"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "② lấy sự đa dạng của cư dân làm căn cứ để nhận ra độ phức tạp. Tác giả nhấn 「人と人の具体的な関係」, không đưa tính đa dạng làm tiêu chí.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "③ phù hợp. Bài gọi xã hội là mối quan hệ cụ thể và phố thị là nơi cho thấy các liên kết ấy. Quan sát cách người với người liên hệ trong phố thị giúp nắm hình thái của xã hội.",
+              "errorCodes": []
+            },
+            {
+              "id": "4",
+              "explanation": "④ đòi tham gia hoạt động kinh tế ở phố thị. Chuỗi bán mua chỉ là ví dụ; 「見せてくれる場」 nói có thể quan sát liên hệ, không đặt điều kiện tham gia.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "抽象的",
+              "explanation": "Trừu tượng: không trực tiếp nhìn thấy như một vật.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "連関",
+              "explanation": "Mạng liên kết giữa các hành vi, không phải danh sách việc riêng.",
+              "errorCodes": [
+                "E01",
+                "E02"
+              ]
+            },
+            {
+              "term": "諸行為",
+              "explanation": "Các hành vi khác nhau đã nêu trong ví dụ.",
+              "errorCodes": [
+                "E01",
+                "E07"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～たことにはならない",
+              "explanation": "Có xem một thứ nhưng chưa được tính là đã thấy thứ khác.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "term": "～しか、～ようがない",
+              "explanation": "Chỉ phương thức nêu trước khả thi; phủ định các phương thức khác.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            },
+            {
+              "term": "～こそが／～として",
+              "explanation": "こそ nhấn điều được đồng nhất; として nêu dạng tồn tại.",
+              "errorCodes": [
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Xã hội là khái niệm trừu tượng; phố thị giúp quan sát xã hội qua mạng liên kết giữa hành vi của con người.",
+          "checklist": [
+            {
+              "text": "Dùng hai vai trong chuỗi để mô tả quan hệ, không chỉ kể hành vi riêng.",
+              "errorCodes": [
+                "E02",
+                "E05"
+              ]
+            },
+            {
+              "text": "Tự giải thích vì sao xem hình ảnh chưa được tính là thấy xã hội.",
+              "errorCodes": [
+                "E06",
+                "E08"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "（注）連関：ここでは、つながり",
+        "問題８ 次の(1)から(5)の文章を読んで、後の問いに対する答えとして最もよいものを、 1・2・3・4 から一つ選びなさい。"
+      ]
+    },
+    {
+      "passageId": "n1-2025-07-s08-p02",
+      "questionId": "n1-2025-07-q46",
+      "number": 46,
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          12
+        ],
+        "images": [
+          "images/2025-07/p012.webp"
+        ],
+        "answerPages": [
+          31
+        ]
+      },
+      "passage": "(2) 病気は、しばしば「鵺」にたとえられます。「鵺」は、頭は猿、胴は狸、尾は蛇、手足は虎という奇矯な物の怪（注）で、からだの一部だけを見てもその本態を捉えることはできません。実は「病気」もこの「鵺」によく似ていて、私たちに多彩な症状を見せますが、その症状を生み出している、病気の「本体」を捉えることは容易ではありません。私たち医師は、病気というさまざまな「鵺」を、症状を手がかりにして引きずり出さなければならないのです。",
+      "question": "筆者によると、診断のときに医師はどうするべきか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "あらゆる症状を見て、病気を特定すべきだ。"
+        },
+        {
+          "id": "2",
+          "text": "からだ全体を見て、目に見えない症状を探るべきだ。"
+        },
+        {
+          "id": "3",
+          "text": "多様な症状を見て、複数の病気の影響を疑うべきだ。"
+        },
+        {
+          "id": "4",
+          "text": "特徴的な症状から、根本的な原因を見つけ出すべきだ。"
+        }
+      ],
+      "correctAnswer": "1",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "病気は、しばしば「鵺」にたとえられます。",
+            "chunks": [
+              {
+                "text": "病気は、しばしば",
+                "meaning": "Bệnh tật thường",
+                "grammarSignals": [
+                  "は nêu đề mục; しばしば báo tần suất."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều thường được nói hoặc làm với bệnh."
+                ],
+                "updates": [
+                  "Mở một nhận định khái quát về bệnh."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét bệnh tật, người ta thường…",
+                "reanalysis": []
+              },
+              {
+                "text": "「鵺」にたとえられます。",
+                "meaning": "Được ví với quái thú nue",
+                "grammarSignals": [
+                  "に chỉ hình tượng dùng để ví; られる bị động."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Mở phép ví cần được giải thích, chưa quy bệnh thành con vật."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bệnh tật thường được ví với quái thú nue.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「鵺」は、頭は猿、胴は狸、尾は蛇、手足は虎という奇矯な物の怪（注）で、からだの一部だけを見てもその本態を捉えることはできません。",
+            "chunks": [
+              {
+                "text": "「鵺」は、",
+                "meaning": "Xét nue",
+                "grammarSignals": [
+                  "は mở đề mục hình tượng vừa nêu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả giải thích con vật có đặc điểm gì."
+                ],
+                "updates": [
+                  "Câu chuyển từ nêu phép ví sang phía hình tượng."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Còn nue thì…",
+                "reanalysis": []
+              },
+              {
+                "text": "頭は猿、胴は狸、尾は蛇、手足は虎という奇矯な物の怪（注）で、",
+                "meaning": "Là quái thú dị kỳ, đầu khỉ, thân chó gấu mèo, đuôi rắn và chân tay hổ",
+                "grammarSignals": [
+                  "という gom mô tả để bổ nghĩa 物の怪; で nối mệnh đề."
+                ],
+                "dependencies": [
+                  "Đặc điểm bốn bộ phận → 物の怪."
+                ],
+                "prediction": [
+                  "Chờ hệ quả của cấu tạo nhiều kiểu bộ phận."
+                ],
+                "updates": [
+                  "Đã biết vì sao nhìn riêng từng phần có thể chỉ gợi một loài khác."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nue là quái thú dị kỳ, mỗi bộ phận mang hình dạng một loài khác nhau…",
+                "reanalysis": []
+              },
+              {
+                "text": "からだの一部だけを見ても",
+                "meaning": "Dù chỉ nhìn một phần cơ thể",
+                "grammarSignals": [
+                  "だけ giới hạn đối tượng; ても mở nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết luận về điều có thể nhận ra từ một phần."
+                ],
+                "updates": [
+                  "Phạm vi quan sát đã bị giới hạn."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Với quái thú có các phần khác dạng ấy, nếu chỉ nhìn một phần…",
+                "reanalysis": []
+              },
+              {
+                "text": "その本態を捉えることはできません。",
+                "meaning": "Cũng không thể nắm được thực thể của nó",
+                "grammarSignals": [
+                  "その hồi chỉ nue; Vことはできない phủ định khả năng."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Giới hạn bằng chứng nằm ở việc chỉ nhìn một phần."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nue có đầu khỉ, thân chó gấu mèo, đuôi rắn và chân tay hổ; chỉ nhìn một phần thì không thể nắm được nó thực chất là gì.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "実は「病気」もこの「鵺」によく似ていて、私たちに多彩な症状を見せますが、その症状を生み出している、病気の「本体」を捉えることは容易ではありません。",
+            "chunks": [
+              {
+                "text": "実は「病気」もこの「鵺」によく似ていて、",
+                "meaning": "Thật ra bệnh cũng giống nue",
+                "grammarSignals": [
+                  "も thêm đối tượng so sánh; に đi với 似る."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đặc điểm giống nhau."
+                ],
+                "updates": [
+                  "Phép ví quay về chủ đề bệnh."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Thật ra bệnh cũng giống nue ở chỗ…",
+                "reanalysis": []
+              },
+              {
+                "text": "私たちに多彩な症状を見せますが、",
+                "meaning": "Cho chúng ta thấy nhiều triệu chứng, nhưng",
+                "grammarSignals": [
+                  "に chỉ bên nhìn thấy; が nối vế đối lập."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều khác với khả năng thấy triệu chứng."
+                ],
+                "updates": [
+                  "Tác giả xác nhận biểu hiện đa dạng trước khi đặt giới hạn."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bệnh giống nue: cho ta thấy nhiều triệu chứng, nhưng…",
+                "reanalysis": []
+              },
+              {
+                "text": "その症状を生み出している、病気の「本体」を捉えることは",
+                "meaning": "Việc nắm được thực thể bệnh sinh ra các triệu chứng đó",
+                "grammarSignals": [
+                  "生み出している bổ nghĩa 本体; ことは danh hóa và nêu chủ đề."
+                ],
+                "dependencies": [
+                  "その症状を → 生み出している → 病気の本体."
+                ],
+                "prediction": [
+                  "Chờ đánh giá mức độ có thể nhận diện thực thể ấy."
+                ],
+                "updates": [
+                  "Trọng tâm chuyển từ triệu chứng quan sát được sang bệnh tạo ra chúng."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù bệnh cho thấy nhiều triệu chứng, việc nắm được thực thể sinh ra chúng…",
+                "reanalysis": []
+              },
+              {
+                "text": "容易ではありません。",
+                "meaning": "Không dễ",
+                "grammarSignals": [
+                  "容易ではない phủ định tính dễ."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Kết luận phân biệt khó nhận diện với không thể nhận diện."
+                ],
+                "logicModality": [
+                  "Phủ định tính dễ, không phải bất khả."
+                ],
+                "cumulativeMeaning": "Bệnh cũng giống nue: cho thấy nhiều triệu chứng, nhưng việc nắm được thực thể bệnh sinh ra các triệu chứng ấy không dễ.",
+                "reanalysis": [
+                  "Giữ riêng cái được nhìn thấy và thực thể sinh ra cái ấy."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "私たち医師は、病気というさまざまな「鵺」を、症状を手がかりにして引きずり出さなければならないのです。",
+            "chunks": [
+              {
+                "text": "私たち医師は、",
+                "meaning": "Các bác sĩ chúng tôi thì",
+                "grammarSignals": [
+                  "は nêu chủ thể có nhiệm vụ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động của bác sĩ trong trường hợp khó nhận ra bệnh."
+                ],
+                "updates": [
+                  "Mạch chuyển từ mô tả khó khăn sang phía người chẩn đoán."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Về phía bác sĩ chúng tôi…",
+                "reanalysis": []
+              },
+              {
+                "text": "病気というさまざまな「鵺」を、",
+                "meaning": "Những «nue» khác nhau gọi là bệnh",
+                "grammarSignals": [
+                  "という gắn tên bệnh vào hình tượng; を mở vị ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động đối với bệnh được ví."
+                ],
+                "updates": [
+                  "Đối tượng của hành động là bệnh, không phải các triệu chứng riêng."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bác sĩ, đối với những «nue» gọi là bệnh ấy…",
+                "reanalysis": []
+              },
+              {
+                "text": "症状を手がかりにして",
+                "meaning": "Dùng các triệu chứng làm manh mối",
+                "grammarSignals": [
+                  "Nを手がかりにして chỉ phương tiện."
+                ],
+                "dependencies": [
+                  "症状を手がかりにして bổ nghĩa cho hành động tiếp theo."
+                ],
+                "prediction": [
+                  "Chờ việc phải làm bằng các manh mối ấy."
+                ],
+                "updates": [
+                  "Triệu chứng được đặt làm bằng chứng, không thành mục tiêu cần tìm."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bác sĩ dùng các triệu chứng làm manh mối để xử lý đối tượng là bệnh…",
+                "reanalysis": []
+              },
+              {
+                "text": "引きずり出さなければならないのです。",
+                "meaning": "Phải lôi chúng ra, tức xác định bệnh",
+                "grammarSignals": [
+                  "なければならない chỉ nghĩa vụ; 引きずり出す tiếp nối ẩn dụ."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Khép phép ví bằng yêu cầu xác định bệnh từ các triệu chứng."
+                ],
+                "logicModality": [
+                  "なければならない đặt nghĩa vụ của bác sĩ."
+                ],
+                "cumulativeMeaning": "Bác sĩ phải dùng các triệu chứng làm manh mối để nhận diện những căn bệnh được ví như nue.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "病気は、しばしば「鵺」にたとえられます。",
+            "modifiers": [],
+            "dependencies": [
+              "病気は → たとえられます",
+              "「鵺」に → たとえられます"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "病気は、しばしば「鵺」にたとえられます。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "病気は",
+                  "role": "Đối tượng được ví"
+                },
+                {
+                  "id": "part-2",
+                  "text": "「鵺」に",
+                  "role": "Hình tượng được dùng để ví"
+                },
+                {
+                  "id": "part-3",
+                  "text": "たとえられます",
+                  "role": "Vị ngữ bị động"
+                }
+              ],
+              "scope": {
+                "label": "比喩",
+                "explanation": "AはBにたとえられる là A được ví với B; thao tác ví không phải đồng nhất."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "病気は",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "「鵺」に",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "たとえられます",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 189
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "「鵺」は、～という物の怪で、～だけを見ても本態を捉えることはできません。",
+            "modifiers": [],
+            "dependencies": [
+              "頭は猿、胴は狸、尾は蛇、手足は虎 → という奇矯な物の怪で",
+              "という奇矯な物の怪で → 本態を捉えることはできない"
+            ],
+            "negationScope": [
+              "Chỉ một phần không đủ nhận ra bản thể của sinh vật ghép nhiều dạng."
+            ],
+            "conditions": [
+              "からだの一部だけを見ても → 本態を捉えることはできない"
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「鵺」は、～という物の怪で、～だけを見ても本態を捉えることはできません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "頭は猿、胴は狸、尾は蛇、手足は虎",
+                  "role": "Các bộ phận liệt kê trong định ngữ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "という奇矯な物の怪で",
+                  "role": "Nhận dạng quái thú, nối sang nhận định chính"
+                },
+                {
+                  "id": "part-3",
+                  "text": "からだの一部だけを見ても",
+                  "role": "Nhượng bộ, phạm vi giới hạn ở một phần"
+                },
+                {
+                  "id": "part-4",
+                  "text": "本態を捉えることはできない",
+                  "role": "Phủ định khả năng nhận ra bản thể"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・否定",
+                "explanation": "Chỉ một phần không đủ nhận ra bản thể của sinh vật ghép nhiều dạng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "頭は猿、胴は狸、尾は蛇、手足は虎",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "という奇矯な物の怪で",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "からだの一部だけを見ても",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "本態を捉えることはできない",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 111
+                      },
+                      {
+                        "x": 26,
+                        "y": 267
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "「病気」も「鵺」に似ていて、症状を見せますが、～「本体」を捉えることは容易ではありません。",
+            "modifiers": [
+              "Định ngữ bổ nghĩa 本体"
+            ],
+            "dependencies": [
+              "病気も鵺に似ていて → 多彩な症状を見せますが",
+              "その症状を生み出している → 本体を捉えることは",
+              "本体を捉えることは → 容易ではありません"
+            ],
+            "negationScope": [
+              "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
+            ],
+            "conditions": [],
+            "contrast": [
+              "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
+            ],
+            "logic": [
+              "多彩な症状を見せますが → 容易ではありません"
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「病気」も「鵺」に似ていて、症状を見せますが、～「本体」を捉えることは容易ではありません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "病気も鵺に似ていて",
+                  "role": "Vế chuyển phép ví về bệnh"
+                },
+                {
+                  "id": "part-2",
+                  "text": "多彩な症状を見せますが",
+                  "role": "Vế biểu hiện nối bằng が đối lập"
+                },
+                {
+                  "id": "part-3",
+                  "text": "その症状を生み出している",
+                  "role": "Định ngữ bổ nghĩa 本体"
+                },
+                {
+                  "id": "part-4",
+                  "text": "本体を捉えることは",
+                  "role": "Hành vi được danh hóa làm chủ đề"
+                },
+                {
+                  "id": "part-5",
+                  "text": "容易ではありません",
+                  "role": "Phủ định tính dễ"
+                }
+              ],
+              "scope": {
+                "label": "対比・否定",
+                "explanation": "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "病気も鵺に似ていて",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "多彩な症状を見せますが",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "その症状を生み出している",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "本体を捉えることは",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "容易ではありません",
+                    "x": 89,
+                    "y": 322,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-5",
+                    "kind": "parallel",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 111
+                      },
+                      {
+                        "x": 26,
+                        "y": 345
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 379
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "医師は、病気という「鵺」を、症状を手がかりにして引きずり出さなければならない。",
+            "modifiers": [],
+            "dependencies": [
+              "私たち医師は → 引きずり出さなければならない",
+              "病気というさまざまな「鵺」を → 引きずり出さなければならない",
+              "症状を手がかりにして → 引きずり出さなければならない"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "Phải nhận diện bệnh đứng sau các triệu chứng; ẩn dụ lôi con nue ra không chỉ định nguyên nhân gốc riêng biệt."
+            ],
+            "presentation": {
+              "skeleton": "医師は、病気という「鵺」を、症状を手がかりにして引きずり出さなければならない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "私たち医師は",
+                  "role": "Chủ thể chẩn đoán"
+                },
+                {
+                  "id": "part-2",
+                  "text": "病気というさまざまな「鵺」を",
+                  "role": "Đối tượng phải nhận diện"
+                },
+                {
+                  "id": "part-3",
+                  "text": "症状を手がかりにして",
+                  "role": "Phương tiện dùng biểu hiện làm manh mối"
+                },
+                {
+                  "id": "part-4",
+                  "text": "引きずり出さなければならない",
+                  "role": "Vị ngữ ẩn dụ và nghĩa vụ"
+                }
+              ],
+              "scope": {
+                "label": "手段・必要",
+                "explanation": "Phải nhận diện bệnh đứng sau các triệu chứng; ẩn dụ lôi con nue ra không chỉ định nguyên nhân gốc riêng biệt."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "私たち医師は",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "病気というさまざまな「鵺」を",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "症状を手がかりにして",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "引きずり出さなければならない",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 267
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 334,
+                        "y": 111
+                      },
+                      {
+                        "x": 334,
+                        "y": 267
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Mở phép ví bệnh với nue.",
+            "Câu 2. Minh họa: nhìn riêng một bộ phận của nue không nhận ra nó.",
+            "Câu 3. Áp dụng phép ví: các triệu chứng nhìn thấy khác với thực thể bệnh khó nắm bắt.",
+            "Câu 4. Kết luận về nhiệm vụ: bác sĩ dùng triệu chứng làm manh mối để nhận diện bệnh."
+          ],
+          "argument": [
+            "Nue có các bộ phận khác dạng, nên một bộ phận không cho thấy toàn thể.",
+            "Tương tự, triệu chứng là dấu hiệu phải tổng hợp để xác định bệnh, khác với chính bệnh."
+          ],
+          "authorView": "Bác sĩ phải dựa vào triệu chứng như các manh mối để xác định bệnh đứng sau chúng.",
+          "implications": [
+            "Độ đa dạng của triệu chứng không suy ra nhiều bệnh cùng tác động. Phép ví hướng đến nhận diện bệnh, không nêu một căn nguyên sâu hơn bệnh."
+          ],
+          "relationships": [
+            "Câu 2 cụ thể hóa hình tượng; 実は và も ở câu 3 chuyển sự tương đồng sang bệnh.",
+            "が đối chiếu cái thấy được với cái khó nhận diện; câu 4 biến sự phân biệt đó thành nhiệm vụ chẩn đoán."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "比喩の具体化"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "類推：部分と本体"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "症状から診断へ"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "診断における手段と対象",
+          "evidence": [
+            {
+              "quote": "からだの一部だけを見てもその本態を捉えることはできません。",
+              "note": "Chỉ nhìn một bộ phận là không đủ trong phép ví."
+            },
+            {
+              "quote": "その症状を生み出している、病気の「本体」を捉えることは容易ではありません。",
+              "note": "Thực thể bệnh là đối tượng nhận diện, khác với triệu chứng."
+            },
+            {
+              "quote": "症状を手がかりにして引きずり出さなければならないのです。",
+              "note": "Câu chốt chỉ định phương tiện là triệu chứng."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "① phù hợp nhất. 「症状を手がかりにして」 nêu việc dùng triệu chứng, còn phép ví phản đối chỉ nhìn một bộ phận. あらゆる là cách phương án diễn đạt khảo sát triệu chứng toàn diện; bài không phát biểu nguyên văn rằng phải tìm mọi dấu hiệu có thể có. Mục tiêu vẫn là xác định bệnh.",
+              "errorCodes": []
+            },
+            {
+              "id": "2",
+              "explanation": "② bảo nhìn toàn bộ cơ thể để tìm triệu chứng vô hình. Trong bài các triệu chứng là cái bệnh đã cho thấy; điều cần tìm là thực thể bệnh, không phải triệu chứng không thấy.",
+              "errorCodes": [
+                "E02",
+                "E07"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "③ suy nhiều triệu chứng thành tác động của nhiều bệnh. Bài mô tả một bệnh có thể cho thấy nhiều triệu chứng như nue có nhiều bộ phận; không đặt số lượng bệnh phải nghi ngờ.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "④ chọn triệu chứng đặc trưng rồi tìm căn nguyên. Bài không thu hẹp manh mối vào một loại đặc trưng và nói nhận diện chính 「病気の本体」, không tìm nguyên nhân gốc bên ngoài bệnh. Đây là điểm khác với phương án ①.",
+              "errorCodes": [
+                "E02",
+                "E08"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E07",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "鵺",
+              "explanation": "Quái thú tưởng tượng có các bộ phận nhiều loài, dùng để ví bệnh.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "本態／本体",
+              "explanation": "Thực thể được nhận diện phía sau bộ phận hoặc triệu chứng.",
+              "errorCodes": [
+                "E01",
+                "E07"
+              ]
+            },
+            {
+              "term": "手がかり",
+              "explanation": "Manh mối dẫn đến chẩn đoán.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～にたとえられる",
+              "explanation": "Nêu hình tượng dùng để ví, không phải đồng nhất hai vật.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～だけを見ても",
+              "explanation": "Hạn định chỉ một phần trước khi xét điều có thể suy ra.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "term": "～なければならない",
+              "explanation": "Nghĩa vụ chẩn đoán; xem điều gì là manh mối và điều gì là đối tượng.",
+              "errorCodes": [
+                "E03",
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Bệnh giống nue ở chỗ biểu hiện đa dạng khó cho biết ngay thực thể. Bác sĩ phải lấy triệu chứng làm manh mối nhận diện bệnh.",
+          "checklist": [
+            {
+              "text": "Đối chiếu các bộ phận của nue với triệu chứng và bản thể với bệnh.",
+              "errorCodes": [
+                "E07"
+              ]
+            },
+            {
+              "text": "Giải thích vì sao «không dễ» khác với «không thể».",
+              "errorCodes": [
+                "E06"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "（注）物の怪：ここでは、想像上の生き物"
+      ]
+    },
+    {
+      "passageId": "n1-2025-07-s08-p03",
+      "questionId": "n1-2025-07-q47",
+      "number": 47,
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          13
+        ],
+        "images": [
+          "images/2025-07/p013.webp"
+        ],
+        "answerPages": [
+          31
+        ]
+      },
+      "passage": "(3) 特許とは、ある企業が開発した新製品を、別な企業がまねして生産して利益をあげることを一定期間防止する制度である。新製品の開発には通常多額の資金が必要なので、新製品を一定期間独占的に販売して開発資金の回収を認める仕組みになっている。こうした制度がなければ、企業はリスクのある新製品開発に躊躇してしまい、社会の発展が阻害されてしまう。特許には、企業同士の公正な開発競争を促す目的があるのだ。",
+      "question": "筆者によると、特許制度による企業の利点は何か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "一定期間にいろいろな新製品を販売することができる。"
+        },
+        {
+          "id": "2",
+          "text": "新製品の開発に必要な資金を抑えることができる。"
+        },
+        {
+          "id": "3",
+          "text": "新製品の開発に安心して取り組むことができる。"
+        },
+        {
+          "id": "4",
+          "text": "ほかの企業との厳しい開発競争に勝つことができる。"
+        }
+      ],
+      "correctAnswer": "3",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "特許とは、ある企業が開発した新製品を、別な企業がまねして生産して利益をあげることを一定期間防止する制度である。",
+            "chunks": [
+              {
+                "text": "特許とは、",
+                "meaning": "Nói đến bằng sáng chế",
+                "grammarSignals": [
+                  "とは mở định nghĩa."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ các đặc điểm cấu thành định nghĩa."
+                ],
+                "updates": [
+                  "Tác giả mở đầu bằng việc xác định chế độ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng sáng chế là gì…",
+                "reanalysis": []
+              },
+              {
+                "text": "ある企業が開発した新製品を、",
+                "meaning": "Sản phẩm mới do một doanh nghiệp phát triển",
+                "grammarSignals": [
+                  "開発した bổ nghĩa 新製品; を chờ hành động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ quan hệ giữa sản phẩm ấy và quy định."
+                ],
+                "updates": [
+                  "Đã có đối tượng được phát triển, chưa rõ hành vi nào được xét."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét sản phẩm mới mà một doanh nghiệp đã phát triển…",
+                "reanalysis": []
+              },
+              {
+                "text": "別な企業がまねして生産して利益をあげることを",
+                "meaning": "Việc doanh nghiệp khác bắt chước sản xuất để thu lợi",
+                "grammarSignals": [
+                  "別な企業が đổi tác thể; こと danh hóa; を chờ vị ngữ."
+                ],
+                "dependencies": [
+                  "新製品を → まねする; 別な企業が là tác thể của cả chuỗi."
+                ],
+                "prediction": [
+                  "Chờ chế độ xử lý hành vi vừa được danh hóa thế nào."
+                ],
+                "updates": [
+                  "Đã tách bên phát triển và bên bắt chước."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Đối với việc doanh nghiệp khác sao chép sản phẩm đã phát triển để thu lợi…",
+                "reanalysis": []
+              },
+              {
+                "text": "一定期間防止する制度である。",
+                "meaning": "Là chế độ ngăn hành vi đó trong một thời hạn",
+                "grammarSignals": [
+                  "一定期間 bổ nghĩa 防止する; mệnh đề bổ nghĩa 制度."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Hành vi bị ngăn và thời hạn trở thành yếu tố định nghĩa."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng sáng chế là chế độ ngăn doanh nghiệp khác bắt chước sản phẩm mới của một doanh nghiệp, sản xuất và thu lợi từ đó trong một thời hạn.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "新製品の開発には通常多額の資金が必要なので、新製品を一定期間独占的に販売して開発資金の回収を認める仕組みになっている。",
+            "chunks": [
+              {
+                "text": "新製品の開発には通常多額の資金が必要なので、",
+                "meaning": "Vì phát triển sản phẩm mới thường cần nhiều vốn",
+                "grammarSignals": [
+                  "には khoanh lĩnh vực; ので nêu lý do."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cơ chế đáp lại nhu cầu vốn."
+                ],
+                "updates": [
+                  "Tác giả chuyển từ định nghĩa sang lý do thiết kế."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì phát triển sản phẩm mới thường cần nhiều vốn…",
+                "reanalysis": []
+              },
+              {
+                "text": "新製品を一定期間独占的に販売して",
+                "meaning": "Bán độc quyền sản phẩm mới trong một thời hạn",
+                "grammarSignals": [
+                  "独占的に bổ nghĩa 販売; て nối phương tiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc có thể làm nhờ bán như vậy."
+                ],
+                "updates": [
+                  "Biện pháp nêu quyền bán có thời hạn."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Do cần nhiều vốn, việc bán độc quyền sản phẩm mới trong một thời hạn…",
+                "reanalysis": []
+              },
+              {
+                "text": "開発資金の回収を認める仕組みになっている。",
+                "meaning": "Hệ thống được thiết kế để cho phép thu hồi vốn phát triển",
+                "grammarSignals": [
+                  "回収を → 認める; cả mệnh đề bổ nghĩa 仕組み."
+                ],
+                "dependencies": [
+                  "開発資金の回収を認める → 仕組み."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Thu hồi vốn là điều cơ chế cho phép, không phải giảm vốn ban đầu hay bảo đảm có lãi."
+                ],
+                "logicModality": [
+                  "認める chỉ cho phép thu hồi, không bảo đảm kết quả."
+                ],
+                "cumulativeMeaning": "Vì phát triển sản phẩm mới thường cần nhiều vốn, hệ thống cho phép thu hồi khoản vốn đó bằng việc bán độc quyền sản phẩm trong một thời hạn.",
+                "reanalysis": [
+                  "Phân biệt khoản vốn cần bỏ ra và cơ chế cho phép thu hồi khoản vốn đó."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "こうした制度がなければ、企業はリスクのある新製品開発に躊躇してしまい、社会の発展が阻害されてしまう。",
+            "chunks": [
+              {
+                "text": "こうした制度がなければ、",
+                "meaning": "Nếu không có một chế độ như vậy",
+                "grammarSignals": [
+                  "こうした hồi chỉ cơ chế bảo hộ; なければ là điều kiện phủ định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hệ quả của việc thiếu bảo hộ."
+                ],
+                "updates": [
+                  "Chuyển sang thử xét trường hợp không có chế độ."
+                ],
+                "logicModality": [
+                  "Kịch bản thiếu bảo hộ, dùng như phản chứng."
+                ],
+                "cumulativeMeaning": "Nếu thiếu cơ chế bảo hộ vừa mô tả…",
+                "reanalysis": []
+              },
+              {
+                "text": "企業はリスクのある新製品開発に躊躇してしまい、",
+                "meaning": "Doanh nghiệp sẽ do dự khi phát triển sản phẩm mới có rủi ro",
+                "grammarSignals": [
+                  "に đi với 躊躇する; ～てしまう nêu kết quả bất lợi, dạng nối."
+                ],
+                "dependencies": [
+                  "新製品開発に → 躊躇してしまい."
+                ],
+                "prediction": [
+                  "Chờ hệ quả tiếp theo của sự do dự."
+                ],
+                "updates": [
+                  "Hệ quả trực tiếp nằm ở tâm thế doanh nghiệp."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu không có chế độ, doanh nghiệp sẽ ngần ngại phát triển sản phẩm mới có rủi ro…",
+                "reanalysis": []
+              },
+              {
+                "text": "社会の発展が阻害されてしまう。",
+                "meaning": "Và sự phát triển xã hội bị cản trở",
+                "grammarSignals": [
+                  "が nêu chủ thể của bị động; てしまう nêu kết quả bất lợi."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Chuỗi hệ quả lan từ doanh nghiệp ra xã hội."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu thiếu chế độ đó, doanh nghiệp sẽ ngần ngại phát triển sản phẩm rủi ro và sự phát triển xã hội sẽ bị cản trở.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "特許には、企業同士の公正な開発競争を促す目的があるのだ。",
+            "chunks": [
+              {
+                "text": "特許には、",
+                "meaning": "Trong chế độ bằng sáng chế",
+                "grammarSignals": [
+                  "には đặt đối tượng được nói tới."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết luận về vai trò của chế độ."
+                ],
+                "updates": [
+                  "Trở lại chế độ sau kịch bản phản chứng."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét vai trò của bằng sáng chế…",
+                "reanalysis": []
+              },
+              {
+                "text": "企業同士の公正な開発競争を促す",
+                "meaning": "Thúc đẩy cạnh tranh phát triển công bằng giữa các doanh nghiệp",
+                "grammarSignals": [
+                  "公正な bổ nghĩa 競争; を là đối tượng của 促す."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ danh từ hoặc phán đoán gắn với thúc đẩy."
+                ],
+                "updates": [
+                  "Đích được nêu là cạnh tranh công bằng trên thị trường."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Về bằng sáng chế, việc thúc đẩy cạnh tranh phát triển công bằng giữa các doanh nghiệp…",
+                "reanalysis": []
+              },
+              {
+                "text": "目的があるのだ。",
+                "meaning": "Đó là một mục đích của chế độ",
+                "grammarSignals": [
+                  "促す bổ nghĩa 目的; あるのだ chốt giải thích."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Tác giả nêu mục tiêu của chính sách, không bảo chứng thắng lợi."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng sáng chế có mục đích thúc đẩy cạnh tranh phát triển công bằng giữa các doanh nghiệp.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "特許とは、～をまねして生産して利益をあげることを一定期間防止する制度である。",
+            "modifiers": [
+              "Định ngữ có thời hạn, bổ nghĩa 制度"
+            ],
+            "dependencies": [
+              "特許とは → 制度である",
+              "ある企業が開発した新製品を → 別な企業がまねして利益をあげることを",
+              "別な企業がまねして利益をあげることを → 一定期間防止する",
+              "一定期間防止する → 制度である"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "特許とは、～をまねして生産して利益をあげることを一定期間防止する制度である。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "特許とは",
+                  "role": "Thuật ngữ được định nghĩa"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ある企業が開発した新製品を",
+                  "role": "Đối tượng bị bắt chước; định ngữ chỉ bên phát triển"
+                },
+                {
+                  "id": "part-3",
+                  "text": "別な企業がまねして利益をあげることを",
+                  "role": "Hành vi bị ngăn, tác thể là doanh nghiệp khác"
+                },
+                {
+                  "id": "part-4",
+                  "text": "一定期間防止する",
+                  "role": "Định ngữ có thời hạn, bổ nghĩa 制度"
+                },
+                {
+                  "id": "part-5",
+                  "text": "制度である",
+                  "role": "Vị ngữ định nghĩa hệ thống"
+                }
+              ],
+              "scope": {
+                "label": "定義・限定",
+                "explanation": "一定期間 giới hạn hiệu lực ngăn hành vi bắt chước sản xuất kiếm lời, không bảo đảm doanh thu."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "特許とは",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ある企業が開発した新製品を",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "別な企業がまねして利益をあげることを",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "一定期間防止する",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "制度である",
+                    "x": 89,
+                    "y": 322,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 345
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 379
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "～多額の資金が必要なので、～独占的に販売して開発資金の回収を認める仕組みになっている。",
+            "modifiers": [
+              "Định ngữ về chức năng của cơ chế"
+            ],
+            "dependencies": [
+              "開発には資金が必要なので → 仕組みになっている",
+              "一定期間独占的に販売して → 開発資金の回収を認める",
+              "開発資金の回収を認める → 仕組みになっている"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～多額の資金が必要なので、～独占的に販売して開発資金の回収を認める仕組みになっている。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "開発には資金が必要なので",
+                  "role": "Lý do cấu tạo hệ thống"
+                },
+                {
+                  "id": "part-2",
+                  "text": "一定期間独占的に販売して",
+                  "role": "Biện pháp bán độc quyền có thời hạn"
+                },
+                {
+                  "id": "part-3",
+                  "text": "開発資金の回収を認める",
+                  "role": "Định ngữ về chức năng của cơ chế"
+                },
+                {
+                  "id": "part-4",
+                  "text": "仕組みになっている",
+                  "role": "Vị ngữ mô tả thiết kế hệ thống"
+                }
+              ],
+              "scope": {
+                "label": "理由・手段",
+                "explanation": "ので giải thích vì sao có thiết kế, không nói độc quyền nhất thiết bù đủ vốn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "開発には資金が必要なので",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "一定期間独占的に販売して",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "開発資金の回収を認める",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "仕組みになっている",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 267
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "こうした制度がなければ、企業は～躊躇してしまい、社会の発展が阻害されてしまう。",
+            "modifiers": [],
+            "dependencies": [
+              "企業は開発に躊躇してしまい → 社会の発展が阻害されてしまう"
+            ],
+            "negationScope": [],
+            "conditions": [
+              "こうした制度がなければ → 企業は開発に躊躇してしまい"
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "こうした制度がなければ、企業は～躊躇してしまい、社会の発展が阻害されてしまう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "こうした制度がなければ",
+                  "role": "Điều kiện phản chứng: thiếu cơ chế"
+                },
+                {
+                  "id": "part-2",
+                  "text": "企業は開発に躊躇してしまい",
+                  "role": "Hệ quả trực tiếp đối với doanh nghiệp"
+                },
+                {
+                  "id": "part-3",
+                  "text": "社会の発展が阻害されてしまう",
+                  "role": "Hệ quả rộng hơn, bị động"
+                }
+              ],
+              "scope": {
+                "label": "条件・帰結",
+                "explanation": "なければ mở kịch bản thiếu chế độ; ～てしまう đánh dấu hệ quả bất lợi ở cả hai cấp."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "こうした制度がなければ",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "企業は開発に躊躇してしまい",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "社会の発展が阻害されてしまう",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "特許には、公正な開発競争を促す目的があるのだ。",
+            "modifiers": [
+              "Định ngữ chỉ mục tiêu"
+            ],
+            "dependencies": [
+              "特許には → 目的があるのだ",
+              "公正な開発競争を促す → 目的があるのだ"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "特許には、公正な開発競争を促す目的があるのだ。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "特許には",
+                  "role": "Đối tượng mang mục đích"
+                },
+                {
+                  "id": "part-2",
+                  "text": "公正な開発競争を促す",
+                  "role": "Định ngữ chỉ mục tiêu"
+                },
+                {
+                  "id": "part-3",
+                  "text": "目的があるのだ",
+                  "role": "Vị ngữ xác nhận mục đích"
+                }
+              ],
+              "scope": {
+                "label": "目的",
+                "explanation": "促す khuyến khích cạnh tranh công bằng, không nói ai sẽ thắng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "特許には",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "公正な開発競争を促す",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "目的があるのだ",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 189
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 223
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Định nghĩa bằng sáng chế theo hành vi bị chặn và thời hạn.",
+            "Câu 2. Giải thích lý do và cách bảo hộ cho phép thu hồi vốn.",
+            "Câu 3. Xét phản chứng nếu thiếu bảo hộ: doanh nghiệp ngần ngại rồi xã hội bị cản trở.",
+            "Câu 4. Chốt mục đích thúc đẩy cạnh tranh phát triển công bằng."
+          ],
+          "argument": [
+            "Nhu cầu vốn lớn giải thích cơ chế bán độc quyền có thời hạn.",
+            "Phản chứng nêu hệ quả thiếu bảo hộ; từ đó hiểu lợi ích là giảm ngần ngại khi đầu tư."
+          ],
+          "authorView": "Bảo hộ vốn bằng cơ chế thu hồi giúp doanh nghiệp dám phát triển sản phẩm rủi ro và khuyến khích cạnh tranh công bằng.",
+          "implications": [
+            "Cơ hội thu hồi không hạ số vốn cần có từ đầu và không bảo đảm thắng đối thủ."
+          ],
+          "relationships": [
+            "ので nêu lý do thiết kế cơ chế; こうした hồi chỉ chế độ vừa nêu.",
+            "なければ mở kịch bản đối chiếu; hai ～てしまう nối hậu quả cấp doanh nghiệp với cấp xã hội."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "定義から仕組みへ"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "制度がない場合との対照"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "社会的な目的"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "制度による利点",
+          "evidence": [
+            {
+              "quote": "新製品を一定期間独占的に販売して開発資金の回収を認める仕組みになっている。",
+              "note": "Bảo hộ có thời hạn tạo cơ hội thu hồi vốn."
+            },
+            {
+              "quote": "こうした制度がなければ、企業はリスクのある新製品開発に躊躇してしまい",
+              "note": "Trường hợp không bảo hộ cho thấy doanh nghiệp sẽ do dự."
+            },
+            {
+              "quote": "企業同士の公正な開発競争を促す目的があるのだ。",
+              "note": "Mục tiêu là thúc đẩy cạnh tranh công bằng."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "① nói bán nhiều loại sản phẩm mới trong một kỳ hạn. Bài nói độc quyền bán sản phẩm đã phát triển trong một hạn kỳ; số loại sản phẩm không phải lợi ích được nêu.",
+              "errorCodes": [
+                "E02",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "② nói giảm vốn cần thiết. 「回収」 là thu hồi khoản vốn đã chi và câu trước vẫn xem phát triển cần nhiều vốn.",
+              "errorCodes": [
+                "E01",
+                "E05"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "③ phù hợp. Khi được bảo hộ và có cơ hội thu hồi khoản đầu tư, doanh nghiệp bớt ngần ngại trước rủi ro. Đây là cách diễn đạt hệ quả của lập luận phản chứng, không phải lời hứa đầu tư sẽ thành công.",
+              "errorCodes": []
+            },
+            {
+              "id": "4",
+              "explanation": "④ coi ưu điểm là chắc thắng cuộc cạnh tranh. 「公正な開発競争を促す」 chỉ mục tiêu khuyến khích cạnh tranh công bằng, không bảo đảm ai thắng.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E01",
+            "E02",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "独占的",
+              "explanation": "Độc quyền, trong bài có thời hạn.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "開発資金の回収",
+              "explanation": "Thu hồi vốn đã chi; không phải giảm vốn cần có.",
+              "errorCodes": [
+                "E01",
+                "E05"
+              ]
+            },
+            {
+              "term": "躊躇する",
+              "explanation": "Ngần ngại trước rủi ro khi đầu tư.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～とは",
+              "explanation": "Mở định nghĩa; khoanh chủ thể, hành vi và thời hạn.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～ので／～がなければ",
+              "explanation": "Phân biệt lý do có chế độ với giả định thiếu chế độ.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～てしまい",
+              "explanation": "Nối hệ quả bất lợi đầu tiên sang hệ quả rộng hơn.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Bằng sáng chế bảo hộ có thời hạn để tạo cơ hội thu hồi vốn. Thiếu bảo hộ, doanh nghiệp ngần ngại và xã hội chậm phát triển; mục tiêu là cạnh tranh công bằng.",
+          "checklist": [
+            {
+              "text": "Vẽ chuỗi thiếu bảo hộ → ngần ngại → phát triển bị cản trở.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Phân biệt bảo hộ vốn với bảo đảm thu hồi đủ hoặc chiến thắng.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "passageId": "n1-2025-07-s08-p04",
+      "questionId": "n1-2025-07-q48",
+      "number": 48,
+      "source": {
+        "pdf": "16. N1 07.2025.pdf",
+        "pages": [
+          14
+        ],
+        "images": [
+          "images/2025-07/p014.webp"
+        ],
+        "answerPages": [
+          31
+        ]
+      },
+      "passage": "(4) 知を愛し求める人は、自らの無知に人一倍、敏感であるがゆえに、ふだんは意識しない日々の営みの細部にまで十分な意識を払います。そこで自分があたりまえに受け入れていたことを見つけ出し、それは本当にあたりまえなのかと疑おうとするのです。\n\nこのような仕方で「問い」を発し、あたりまえの根拠を吟味する経験を積み重ねると、一見すると透明に見える日常世界にもじつはさまざまな問題が隠れている、と感知できるようになります。",
+      "question": "筆者の考えに合うのはどれか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "自らの無知に気づいたら、当然だと思っていることを疑うべきだ。"
+        },
+        {
+          "id": "2",
+          "text": "ふだん意識しないことに意識を払えば、日々の問題解決につながる。"
+        },
+        {
+          "id": "3",
+          "text": "日常の多様な問題を吟味し問いを発し続ければ、人生が豊かになる。"
+        },
+        {
+          "id": "4",
+          "text": "無意識に受け入れていたことを疑うことで、見えなかった問題が見えてくる。"
+        }
+      ],
+      "correctAnswer": "4",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "知を愛し求める人は、自らの無知に人一倍、敏感であるがゆえに、ふだんは意識しない日々の営みの細部にまで十分な意識を払います。",
+            "chunks": [
+              {
+                "text": "知を愛し求める人は、",
+                "meaning": "Người yêu và theo đuổi tri thức thì",
+                "grammarSignals": [
+                  "知を愛し求める bổ nghĩa 人; は nêu đề mục."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đặc điểm của người theo đuổi tri thức."
+                ],
+                "updates": [
+                  "Phạm vi nói về một kiểu người cụ thể."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Về người yêu và theo đuổi tri thức…",
+                "reanalysis": []
+              },
+              {
+                "text": "自らの無知に人一倍、敏感であるがゆえに、",
+                "meaning": "Vì nhạy cảm hơn người khác với sự thiếu hiểu biết của chính mình",
+                "grammarSignals": [
+                  "人一倍 bổ nghĩa 敏感; がゆえに nêu lý do."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động hoặc thái độ do sự nhạy cảm ấy."
+                ],
+                "updates": [
+                  "Lý do nằm ở nhận thức giới hạn của bản thân."
+                ],
+                "logicModality": [
+                  "がゆえに nối đặc điểm với hành động tiếp theo."
+                ],
+                "cumulativeMeaning": "Vì đặc biệt nhạy với sự thiếu hiểu biết của mình, người yêu tri thức…",
+                "reanalysis": []
+              },
+              {
+                "text": "ふだんは意識しない日々の営みの細部にまで",
+                "meaning": "Đến cả những chi tiết sinh hoạt thường ngày vốn ít để ý",
+                "grammarSignals": [
+                  "ふだんは意識しない bổ nghĩa sinh hoạt; にまで khoanh đích mở rộng."
+                ],
+                "dependencies": [
+                  "ふだんは意識しない → 日々の営み; 細部にまで chờ vị ngữ."
+                ],
+                "prediction": [
+                  "Chờ hành động hướng tới các chi tiết ấy."
+                ],
+                "updates": [
+                  "Tầm quan tâm đến cả chi tiết bình thường."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì nhạy với sự thiếu hiểu biết của mình, họ hướng đến cả những chi tiết trước đây ít để ý…",
+                "reanalysis": []
+              },
+              {
+                "text": "十分な意識を払います。",
+                "meaning": "Đặt đủ sự chú ý vào đó",
+                "grammarSignals": [
+                  "意識を払う là chú ý; 十分な bổ nghĩa 意識."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Hoàn tất lý do của việc chú ý đến điều thường bị bỏ qua."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Người yêu và theo đuổi tri thức nhạy với sự thiếu hiểu biết của mình hơn người khác, nên chú ý đầy đủ đến cả chi tiết sinh hoạt ngày thường vốn ít để ý.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そこで自分があたりまえに受け入れていたことを見つけ出し、それは本当にあたりまえなのかと疑おうとするのです。",
+            "chunks": [
+              {
+                "text": "そこで",
+                "meaning": "Ở đó, từ việc chú ý như thế",
+                "grammarSignals": [
+                  "そこで nối bước xử lý từ câu trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động thực hiện trên các chi tiết ấy."
+                ],
+                "updates": [
+                  "Tác giả chuyển từ chú ý sang thực hành."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Từ việc chú ý như vậy…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分があたりまえに受け入れていたことを見つけ出し、",
+                "meaning": "Tìm ra điều mình vẫn mặc nhiên chấp nhận",
+                "grammarSignals": [
+                  "受け入れていた bổ nghĩa こと; し nối hành động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách xử lý điều vừa phát hiện."
+                ],
+                "updates": [
+                  "Đối tượng tiếp theo là chính điều mình từng nghĩ là hiển nhiên."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Từ sự chú ý ấy, họ tìm ra điều mình từng mặc nhiên chấp nhận…",
+                "reanalysis": []
+              },
+              {
+                "text": "それは本当にあたりまえなのかと",
+                "meaning": "Liệu nó có thật sự hiển nhiên không",
+                "grammarSignals": [
+                  "それ hồi chỉ điều đã nhận; か đánh dấu câu hỏi lồng; と dẫn nội dung."
+                ],
+                "dependencies": [
+                  "それ trỏ vào điều vừa được phát hiện; なのかと chờ động từ dẫn."
+                ],
+                "prediction": [
+                  "Chờ hành động đối với câu hỏi vừa nêu."
+                ],
+                "updates": [
+                  "Cách tiếp nhận đổi từ thừa nhận sang kiểm tra tính hiển nhiên."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Sau khi tìm ra điều từng mặc nhiên chấp nhận, họ đặt câu hỏi liệu nó thật sự hiển nhiên không…",
+                "reanalysis": []
+              },
+              {
+                "text": "疑おうとするのです。",
+                "meaning": "Họ cố gắng tự nghi vấn như vậy",
+                "grammarSignals": [
+                  "疑おうとする nêu ý định thực hiện hành động."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Câu miêu tả thái độ thử nghi vấn, không ra lệnh và chưa hứa tìm giải pháp."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Từ đó, họ tìm ra điều mình từng mặc nhiên chấp nhận và thử nghi vấn xem nó có thật sự hiển nhiên không.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "このような仕方で「問い」を発し、あたりまえの根拠を吟味する経験を積み重ねると、一見すると透明に見える日常世界にもじつはさまざまな問題が隠れている、と感知できるようになります。",
+            "chunks": [
+              {
+                "text": "このような仕方で「問い」を発し、",
+                "meaning": "Đặt ra «câu hỏi» theo cách ấy",
+                "grammarSignals": [
+                  "このような仕方で gọi lại thực hành nghi vấn; し nối việc làm."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thao tác đi cùng việc đặt hỏi."
+                ],
+                "updates": [
+                  "Từ một lần nghi vấn, câu mở rộng thành một cách thực hành."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Đặt câu hỏi theo cách ấy, rồi…",
+                "reanalysis": []
+              },
+              {
+                "text": "あたりまえの根拠を吟味する経験を積み重ねると、",
+                "meaning": "Nếu tích lũy kinh nghiệm xem xét căn cứ của điều hiển nhiên",
+                "grammarSignals": [
+                  "吟味する bổ nghĩa 経験; ～と mở điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ khả năng, thay đổi hoặc kết quả do việc tích lũy."
+                ],
+                "updates": [
+                  "Đã có điều kiện qua việc lặp lại, không chỉ một lần đặt hỏi."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu tích lũy kinh nghiệm đặt câu hỏi và xem xét căn cứ của điều tưởng hiển nhiên…",
+                "reanalysis": []
+              },
+              {
+                "text": "一見すると透明に見える日常世界にも",
+                "meaning": "Ngay cả trong thế giới hằng ngày thoạt nhìn có vẻ trong suốt",
+                "grammarSignals": [
+                  "一見すると điều chỉnh 透明に見える; にも nhấn phạm vi."
+                ],
+                "dependencies": [
+                  "一見すると透明に見える → 日常世界."
+                ],
+                "prediction": [
+                  "Chờ điều đối lập với vẻ ngoài trong suốt."
+                ],
+                "updates": [
+                  "Vẻ ngoài được đặt làm điểm nhìn sơ bộ, chưa kết luận có gì ẩn."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Sau thực hành ấy, ngay cả thế giới thường ngày trông như chẳng có gì khuất…",
+                "reanalysis": []
+              },
+              {
+                "text": "じつはさまざまな問題が隠れている、と",
+                "meaning": "Rằng thực ra có nhiều vấn đề ẩn giấu",
+                "grammarSignals": [
+                  "じつは đảo kỳ vọng; と dẫn nội dung mệnh đề vừa nêu."
+                ],
+                "dependencies": [
+                  "さまざまな問題が → 隠れている; と tách lời dẫn khỏi vị ngữ."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ cho biết nội dung này được tiếp nhận thế nào."
+                ],
+                "updates": [
+                  "Đã nhận ra đối lập giữa vẻ trong suốt và vấn đề ẩn."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu tích lũy việc đặt câu hỏi và xét căn cứ, thì ngay trong thế giới tưởng quen thuộc vẫn có vấn đề ẩn giấu: đó là nội dung đang được dẫn…",
+                "reanalysis": []
+              },
+              {
+                "text": "感知できるようになります。",
+                "meaning": "Dần có thể nhận biết điều đó",
+                "grammarSignals": [
+                  "感知できるようになる nêu thay đổi về khả năng."
+                ],
+                "dependencies": [],
+                "prediction": [],
+                "updates": [
+                  "Kết quả là phát hiện điều trước đây không thấy, không phải giải quyết nó."
+                ],
+                "logicModality": [
+                  "Thay đổi khả năng nhận ra vấn đề, không khẳng định giải quyết xong."
+                ],
+                "cumulativeMeaning": "Nếu tích lũy kinh nghiệm đặt câu hỏi theo cách ấy và xem xét căn cứ của điều tưởng hiển nhiên, ta sẽ dần nhận ra rằng ngay trong đời thường thoạt nhìn trong suốt cũng ẩn nhiều vấn đề.",
+                "reanalysis": [
+                  "Tách と chỉ điều kiện sau 積み重ねる khỏi と dẫn nội dung sau dấu phẩy."
+                ]
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "知を愛し求める人は、～敏感であるがゆえに、～細部にまで意識を払います。",
+            "modifiers": [
+              "Định ngữ về các sinh hoạt vốn ít được để ý"
+            ],
+            "dependencies": [
+              "知を愛し求める人は → 十分な意識を払います",
+              "無知に敏感であるがゆえに → 十分な意識を払います",
+              "ふだんは意識しない → 日々の営みの細部にまで",
+              "日々の営みの細部にまで → 十分な意識を払います"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "知を愛し求める人は、～敏感であるがゆえに、～細部にまで意識を払います。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "知を愛し求める人は",
+                  "role": "Chủ đề có định ngữ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "無知に敏感であるがゆえに",
+                  "role": "Lý do chú ý"
+                },
+                {
+                  "id": "part-3",
+                  "text": "ふだんは意識しない",
+                  "role": "Định ngữ về các sinh hoạt vốn ít được để ý"
+                },
+                {
+                  "id": "part-4",
+                  "text": "日々の営みの細部にまで",
+                  "role": "Đích chú ý, nhấn cả chi tiết"
+                },
+                {
+                  "id": "part-5",
+                  "text": "十分な意識を払います",
+                  "role": "Vị ngữ chú ý"
+                }
+              ],
+              "scope": {
+                "label": "理由・強調",
+                "explanation": "がゆえに nêu lý do; まで mở rộng phạm vi đến cả chi tiết nhỏ."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "知を愛し求める人は",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "無知に敏感であるがゆえに",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "ふだんは意識しない",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "日々の営みの細部にまで",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "十分な意識を払います",
+                    "x": 89,
+                    "y": 322,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 345
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 334,
+                        "y": 111
+                      },
+                      {
+                        "x": 334,
+                        "y": 345
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 379
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "そこで～ことを見つけ出し、それは本当に～なのかと疑おうとする。",
+            "modifiers": [],
+            "dependencies": [
+              "あたりまえに受け入れていたことを → 見つけ出し",
+              "それは本当にあたりまえなのか → と疑おうとする"
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "見つけ出し → それは本当にあたりまえなのか"
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "そこで～ことを見つけ出し、それは本当に～なのかと疑おうとする。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "あたりまえに受け入れていたことを",
+                  "role": "Đối tượng được tìm ra"
+                },
+                {
+                  "id": "part-2",
+                  "text": "見つけ出し",
+                  "role": "Bước phát hiện, dạng nối"
+                },
+                {
+                  "id": "part-3",
+                  "text": "それは本当にあたりまえなのか",
+                  "role": "Câu hỏi lồng hồi chỉ đối tượng đã phát hiện"
+                },
+                {
+                  "id": "part-4",
+                  "text": "と疑おうとする",
+                  "role": "Vị ngữ cố gắng đặt nghi vấn"
+                }
+              ],
+              "scope": {
+                "label": "指示・意志",
+                "explanation": "それ là điều đã mặc nhiên chấp nhận. ～ようとする là chủ ý thử làm, không phải mệnh lệnh với mọi người."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "あたりまえに受け入れていたことを",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "見つけ出し",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "それは本当にあたりまえなのか",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "と疑おうとする",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "reference",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 301
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "～経験を積み重ねると、～問題が隠れている、と感知できるようになります。",
+            "modifiers": [
+              "Định ngữ của 経験, hai thao tác"
+            ],
+            "dependencies": [
+              "問いを発し根拠を吟味する → 経験を積み重ねると",
+              "一見すると透明に見える日常世界にも → さまざまな問題が隠れている",
+              "さまざまな問題が隠れている → と感知できるようになる"
+            ],
+            "negationScope": [],
+            "conditions": [
+              "経験を積み重ねると → と感知できるようになる"
+            ],
+            "contrast": [
+              "と đầu nêu điều kiện tích lũy, と sau dấu phẩy dẫn nội dung nhận ra. できるようになる nói khả năng mới, không phải giải quyết vấn đề."
+            ],
+            "logic": [],
+            "modality": [
+              "と đầu nêu điều kiện tích lũy, と sau dấu phẩy dẫn nội dung nhận ra. できるようになる nói khả năng mới, không phải giải quyết vấn đề."
+            ],
+            "presentation": {
+              "skeleton": "～経験を積み重ねると、～問題が隠れている、と感知できるようになります。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "問いを発し根拠を吟味する",
+                  "role": "Định ngữ của 経験, hai thao tác"
+                },
+                {
+                  "id": "part-2",
+                  "text": "経験を積み重ねると",
+                  "role": "Điều kiện tích lũy trải nghiệm"
+                },
+                {
+                  "id": "part-3",
+                  "text": "一見すると透明に見える日常世界にも",
+                  "role": "Bối cảnh đối lập giữa bề mặt và điều ẩn"
+                },
+                {
+                  "id": "part-4",
+                  "text": "さまざまな問題が隠れている",
+                  "role": "Nội dung được nhận ra"
+                },
+                {
+                  "id": "part-5",
+                  "text": "と感知できるようになる",
+                  "role": "Vị ngữ thành khả năng"
+                }
+              ],
+              "scope": {
+                "label": "条件・対比・可能",
+                "explanation": "と đầu nêu điều kiện tích lũy, と sau dấu phẩy dẫn nội dung nhận ra. できるようになる nói khả năng mới, không phải giải quyết vấn đề."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "問いを発し根拠を吟味する",
+                    "x": 89,
+                    "y": 10,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "経験を積み重ねると",
+                    "x": 89,
+                    "y": 88,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "一見すると透明に見える日常世界にも",
+                    "x": 89,
+                    "y": 166,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "さまざまな問題が隠れている",
+                    "x": 89,
+                    "y": 244,
+                    "width": 182,
+                    "height": 47
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "と感知できるようになる",
+                    "x": 89,
+                    "y": 322,
+                    "width": 182,
+                    "height": 47
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-5",
+                    "kind": "condition",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 111
+                      },
+                      {
+                        "x": 26,
+                        "y": 345
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 379
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Nêu lý do người yêu tri thức chú ý cả chi tiết bình thường: nhạy với sự thiếu hiểu biết của mình.",
+            "Câu 2. そこで chuyển sang việc tìm ra và nghi vấn điều từng mặc nhiên chấp nhận.",
+            "Câu 3. Giải thích kết quả có điều kiện: tích lũy thực hành ấy khiến vấn đề ẩn trở nên nhận biết được."
+          ],
+          "argument": [
+            "Từ nhận thức về giới hạn của mình, mở rộng phạm vi chú ý.",
+            "Từ việc nghi vấn điều hiển nhiên, tích lũy kinh nghiệm để nhận ra vấn đề chưa thấy."
+          ],
+          "authorView": "Việc đặt câu hỏi và xem xét căn cứ của những điều từng mặc nhiên chấp nhận giúp nhận ra vấn đề còn ẩn trong đời thường.",
+          "implications": [
+            "Nhận ra vấn đề là kết quả nhận thức, chưa đồng nghĩa giải quyết được nó hay làm cuộc sống phong phú."
+          ],
+          "relationships": [
+            "がゆえに nối động lực với chú ý; そこで nối chú ý với tìm và nghi vấn.",
+            "このような仕方で hồi chỉ cách thực hành; điều kiện 積み重ねると dẫn tới thay đổi khả năng."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "そこで：注意から疑問へ"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "実践の蓄積と結果"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の考えと問いの効果",
+          "evidence": [
+            {
+              "quote": "それは本当にあたりまえなのかと疑おうとするのです。",
+              "note": "Thái độ nghi vấn điều vốn được chấp nhận."
+            },
+            {
+              "quote": "あたりまえの根拠を吟味する経験を積み重ねると",
+              "note": "Điều kiện là tích lũy trải nghiệm hỏi và xem xét căn cứ."
+            },
+            {
+              "quote": "さまざまな問題が隠れている、と感知できるようになります。",
+              "note": "Kết quả là dần nhận biết các vấn đề ẩn."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "① diễn đạt thành nghĩa vụ hễ nhận ra mình thiếu hiểu biết thì phải nghi vấn. Bài mô tả thái độ của người theo đuổi tri thức qua 「疑おうとする」, không đưa quy tắc べき áp dụng cho mọi người.",
+              "errorCodes": [
+                "E04",
+                "E08"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "② chuyển chú ý thành giải quyết được vấn đề. Bài kết ở 「感知できる」, khả năng nhận biết, và điều kiện còn gồm đặt câu hỏi và cân nhắc căn cứ.",
+              "errorCodes": [
+                "E01",
+                "E05"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "③ chuyển kết quả thành cuộc sống phong phú. Bài nêu nhận ra vấn đề ẩn, không đánh giá mức độ phong phú của đời sống. Hơn nữa điều được xem xét là căn cứ của điều hiển nhiên.",
+              "errorCodes": [
+                "E02",
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "④ phù hợp. Việc nghi vấn những điều trước đây vô thức chấp nhận, nếu được thực hành tích lũy, giúp nhận rõ các vấn đề chưa thấy trong đời thường. Điều này diễn đạt đúng chuyển biến về nhận thức, không thêm yêu cầu phải giải quyết.",
+              "errorCodes": []
+            }
+          ],
+          "errorCodes": [
+            "E01",
+            "E02",
+            "E04",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "人一倍",
+              "explanation": "Hơn người khác một cách nổi bật; bổ nghĩa mức nhạy cảm.",
+              "errorCodes": [
+                "E01",
+                "E03"
+              ]
+            },
+            {
+              "term": "営み／細部",
+              "explanation": "Hoạt động thường nhật và chi tiết nhỏ của nó.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "吟味する",
+              "explanation": "Xem xét kỹ căn cứ của điều được coi là hiển nhiên.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "感知する",
+              "explanation": "Nhận ra điều ẩn; không có nghĩa giải quyết.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～がゆえに",
+              "explanation": "Giới thiệu lý do của sự chú ý.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～なのかと疑おうとする",
+              "explanation": "Dẫn câu hỏi lồng rồi nêu ý định nghi vấn.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～と…～と感知できるようになる",
+              "explanation": "と đầu dẫn điều kiện; と sau dẫn nội dung có thể nhận biết.",
+              "errorCodes": [
+                "E03",
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Nhạy với sự thiếu hiểu biết dẫn đến chú ý điều thường ngày. Hỏi và xem xét căn cứ nhiều lần giúp phát hiện vấn đề vốn không nhận ra.",
+          "checklist": [
+            {
+              "text": "Chỉ tiền ngữ của それ và このような仕方で.",
+              "errorCodes": [
+                "E07"
+              ]
+            },
+            {
+              "text": "Phân biệt nhận ra vấn đề, giải quyết vấn đề và nghĩa vụ phải hỏi.",
+              "errorCodes": [
+                "E06",
+                "E09"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
