@@ -36,7 +36,10 @@ export function resolvePedagogy(item, content = pedagogyContent[item.questionId]
   }
   assert(row?.passageId === item.passageId && item.analysis.status === 'complete', 'source')
   assert(content.protocol.length === framework.readingProtocol.length && content.protocol.every(nonempty), 'protocol')
-  assert(nonempty(content.initial.instruction) && nonempty(content.sequential.instruction), 'instruction')
+  assert(nonempty(content.initial.instruction), 'instruction')
+  const { cues } = content.sequential
+  assert(cues.length === sentences.length && cues.every((row, index) =>
+    row.length === sentences[index].chunks.length && row.every(nonempty)), 'chunk cues')
   const syntax = anchorRows(content.syntax, 'syntax').map(quiz)
   assert(syntax.every(({sentence}) => item.analysis.syntax.find(entry => entry.sentence === sentence)?.presentation), 'syntax presentation')
   const thinking = anchorRows(content.thinking, 'thinking').map(entry => {
@@ -44,6 +47,15 @@ export function resolvePedagogy(item, content = pedagogyContent[item.questionId]
       && (entry.operators ?? []).every(id => verified('operator', id)), 'verified discourse mapping')
     return entry
   })
+  const overview = content.overview
+  if (overview) {
+    const { forkAfter, labels, summaries, branchLabels } = overview
+    assert(Number.isInteger(forkAfter) && forkAfter > 1 && labels.length === thinking.length
+      && summaries.length === thinking.length && branchLabels.length === thinking.length - forkAfter
+      && branchLabels.length === 2 && nonempty(overview.scopeNote) && [...labels, ...summaries, ...branchLabels].every(nonempty), 'overview')
+    assert(thinking.slice(1).every((entry, i) => item.analysis.discourse.map.some(edge =>
+      edge.from === `Câu ${i+1}` && edge.to === `Câu ${entry.sentence}`)), 'overview flow')
+  }
   const nagare = quiz(content.nagare)
   assert(nagare.choices.every(id => framework.nagarePatterns.includes(id))
     && verified('nagare', nagare.choices[nagare.answer], 'passage'), 'Nagare scope')
@@ -51,11 +63,16 @@ export function resolvePedagogy(item, content = pedagogyContent[item.questionId]
   assert(roles.length === sentences.length && roles.every(nonempty) && core.length > 0
     && new Set(core).size === core.length && core.every(number => Number.isInteger(number) && sentences[number - 1]), 'evidence exercise')
   assert(nonempty(content.transfer.passage) && nonempty(content.transfer.rule) && nonempty(content.transfer.instruction), 'transfer')
+  const forms = content.reviewReadingForms ?? []
+  const readingForms = new Map(forms.map(form => [form.term, form]))
+  assert(readingForms.size === forms.length && forms.every(({ term, base, particle }) =>
+    nonempty(base) && particle === 'と' && term === base+particle
+    && item.analysis.review.vocabulary.some(entry => entry.term === term)), 'review reading form')
   return {
     protocol: content.protocol.map((instruction, i) => ({ label: framework.readingProtocol[i], instruction })),
     initial: { ...content.initial, units: resolveUnits(content.initial.units), quiz: quiz(content.initial.quiz) },
     sequential: { ...content.sequential, units: resolveUnits(content.sequential.units) },
-    syntax, thinking,
+    syntax, thinking, overview, readingForms,
     nagare: { ...nagare, choices: nagare.choices.map(id => units.get(id).name) },
     pattern: units.get(nagare.choices[nagare.answer]),
     evidence: content.evidence,
@@ -83,4 +100,13 @@ export function exerciseFeedback(exercise, choice) {
 export function evidenceFeedback(exercise, selected, checked) {
   if (!checked) return null
   return { correct: exercise.core.length === selected.size && exercise.core.every(n => selected.has(n)), roles: exercise.roles }
+}
+
+export async function reviewTermReading(term, lookup, forms) {
+  const exact = await lookup(term)
+  if (exact) return exact
+  const form = forms?.get(term)
+  if (!form) return null
+  const base = await lookup(form.base)
+  return base ? base+form.particle : null
 }

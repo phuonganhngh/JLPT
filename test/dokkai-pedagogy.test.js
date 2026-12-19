@@ -63,9 +63,11 @@ test('predictions have separate per-chunk state and render escaped without gradi
   state.predictions.set('0:1','<img src=x onerror=alert(1)>')
   assert.match(predictionView('0:1',state), /&lt;img/)
   assert.doesNotMatch(predictionView('0:1',state), /<img/)
-  assert.match(predictionView('0:2',state), / disabled/)
+  assert.match(predictionView('0:2',state), /自分の予測（任意）/)
+  assert.match(predictionView('0:2',state), /data-dt="reveal-analysis">分析を見る/)
+  assert.doesNotMatch(predictionView('0:2',state), /disabled|maxlength/)
   state.revealed.add('0:1')
-  assert.match(predictionView('0:1',state), /tự|Đối chiếu/)
+  assert.match(predictionView('0:1',state), /đối chiếu/)
   assert.doesNotMatch(predictionView('0:1',state), /data-dt="reveal-analysis"/)
 })
 

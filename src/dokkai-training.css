@@ -122,3 +122,29 @@
 .dokkai-training .dt-activity label { min-height: 2.75rem; }
 .dokkai-training .dt-activity [role="status"]:empty { display: none; }
 .dokkai-training [data-dt-disclosure="reference"] details { margin-inline-start: .6rem; }
+
+.dokkai-training .dt-prediction { display: flex; flex-wrap: wrap; align-items: start; gap: .4rem .65rem; margin-block: .5rem; }
+.dokkai-training .dt-prediction details[open] { width: 100%; }
+.dokkai-training .dt-prediction summary { padding-block: .4rem; }
+.dokkai-training .dt-prediction textarea { display: block; width: 100%; margin-top: .25rem; }
+
+.dokkai-training .dt-nagare { max-width: 36rem; margin-block: .6rem; }
+.dokkai-training .dt-nagare-node {
+  min-width: 0;
+  border-inline-start: 2px solid var(--sage);
+  background: var(--cream);
+  padding: .25rem .5rem;
+}
+.dokkai-training .dt-nagare-node :is(strong, small) { display: block; }
+.dokkai-training .dt-nagare-node p { margin: 0; }
+.dokkai-training .dt-nagare-transition { color: var(--green-dark); text-align: center; }
+.dokkai-training .dt-nagare-fork { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem; margin-bottom: .4rem; }
+.dokkai-training .dt-nagare-fork > div { min-width: 0; }
+
+.dokkai-training .dt-review-vocabulary > div { border-top: 1px solid var(--border); padding-block: .35rem; }
+.dokkai-training .dt-review-vocabulary dd { margin: 0; }
+.dokkai-training .dt-reading-line { display: block; width: fit-content; white-space: nowrap; color: var(--muted); font-size: .9rem; }
+.dokkai-training .dt-reading-line:empty { display: none; }
+@media (min-width: 680px) {
+  .dokkai-training .dt-review-vocabulary > div { display: grid; grid-template-columns: minmax(7rem, 1fr) 4fr; gap: .75rem; }
+}
