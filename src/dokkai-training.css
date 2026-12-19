@@ -107,3 +107,18 @@
 .dokkai-training .dt-structure-map figcaption [data-relation="reference"],
 .dokkai-training .dt-structure-map figcaption [data-relation="modality"] { border-top-style: dashed; }
 .dokkai-training .dt-structure-map figcaption [data-relation="condition"] { border-top-style: dotted; }
+
+.dokkai-training .dt-protocol { padding: .4rem .5rem; border: 1px solid var(--border); border-radius: 8px; }
+.dokkai-training .dt-protocol progress { width: 100%; accent-color: var(--green); }
+.dokkai-training .dt-protocol ol { margin: 0; padding-inline-start: 1.3rem; }
+.dokkai-training .dt-step-note { display: block; font-size: .9rem; }
+.dokkai-training .dt-coaching, .dokkai-training .dt-thinking {
+  border-inline-start: 2px solid var(--sage);
+  padding: .35rem .55rem;
+  margin-block: .5rem;
+}
+.dokkai-training .dt-knowledge { display: block; font-weight: 650; overflow-wrap: anywhere; }
+.dokkai-training .dt-coaching textarea { display: block; width: 100%; margin: .2rem 0 .4rem; }
+.dokkai-training .dt-activity label { min-height: 2.75rem; }
+.dokkai-training .dt-activity [role="status"]:empty { display: none; }
+.dokkai-training [data-dt-disclosure="reference"] details { margin-inline-start: .6rem; }
