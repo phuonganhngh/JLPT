@@ -67,7 +67,7 @@ ${escape(value)}</textarea>
 
 export function nagareOverview(lesson, analysis, work) {
   if (!lesson.overview) return ''
-  const { forkAfter, labels, summaries, branchLabels } = lesson.overview
+  const { forkAfter, labels, summaries, branchLabels, transitions } = lesson.overview
   const visible = work.responses.has('nagare') || work.disclosures.has('nagare-overview')
   if (!visible) return '<button type="button" class="button secondary" data-dt="show-nagare">ヒント：全体の流れを見る</button>'
   const node = (entry, index) => `<div class="dt-nagare-node" data-nagare-sentence="${entry.sentence}">
@@ -77,10 +77,10 @@ export function nagareOverview(lesson, analysis, work) {
   const spine = lesson.thinking.slice(0, forkAfter)
   return `<section class="dt-nagare" aria-labelledby="dt-nagare-title">
     <h3 id="dt-nagare-title" tabindex="-1">文章全体 ・ ${escape(lesson.pattern.id+' '+lesson.pattern.name)}</h3>
-    ${spine.map((entry, i) => `${i ? `<div class="dt-nagare-transition"><span aria-hidden="true">↓</span> ${escape(entry.anchor.replace(/[、。].*$/u,''))}</div>` : ''}${node(entry,i)}`).join('')}
-    <div class="dt-nagare-fork" aria-label="二つの並列の条件">
+    ${spine.map((entry, i) => `${i ? `<div class="dt-nagare-transition"><span aria-hidden="true">↓</span> ${escape(transitions?.[i-1] ?? entry.anchor.replace(/[、。].*$/u,''))}</div>` : ''}${node(entry,i)}`).join('')}
+    ${forkAfter !== undefined ? `<div class="dt-nagare-fork" aria-label="二つの並列の条件">
       ${lesson.thinking.slice(forkAfter).map((entry, i) => `<div><div class="dt-nagare-transition" aria-hidden="true">↓</div>${node(entry, i+forkAfter)}</div>`).join('')}
-    </div>
+    </div>` : ''}
     ${vietnamese(analysis.discourse.authorView)}
     ${vietnamese(lesson.overview.scopeNote)}
   </section>`
@@ -108,7 +108,7 @@ export function evidenceExercise(item, lesson, work) {
 
 export function transferView(exercise, work) {
   return `<section class="dt-section"><h2>応用練習（オリジナル）</h2>
-    <p><strong>${escape(exercise.rule)}</strong></p>${vietnamese(exercise.instruction)}
+    <p><strong>${escape(exercise.rule)}</strong></p>${vietnamese(exercise.instruction)}${exercise.units?.length ? unitLabels(exercise.units) : ''}
     <blockquote>${escape(exercise.passage)}</blockquote>${quizView('transfer', exercise, work)}</section>`
 }
 

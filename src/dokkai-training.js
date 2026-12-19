@@ -151,7 +151,7 @@ function discourseView(analysis, state) {
       ['筆者の主張',discourse.authorView],['含意・推論',discourse.implications]])}
     <details><summary>論の展開</summary>${list(discourse.argument)}</details>`
   const { lesson, work } = state
-  return `<h2>文章の流れ</h2>${lesson ? quizView('nagare', lesson.nagare, work) : ''}
+  return `<h2>文章の流れ</h2>${lesson?.author ? quizView('author', lesson.author, work) : ''}${lesson ? quizView('nagare', lesson.nagare, work) : ''}
     ${lesson?.overview ? `${nagareOverview(lesson,analysis,work)}
       <details data-dt-disclosure="discourse-detail"${work.disclosures.has('discourse-detail') ? ' open' : ''}>
         <summary>文ごとの解説</summary>${detail}</details>` : detail}`
