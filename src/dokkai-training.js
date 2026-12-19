@@ -1,4 +1,4 @@
-import evidence from '../data/dokkai-training/evidence/2026-07.json' with { type: 'json' }
+import { evidenceForQuestion } from './dokkai-evidence.js'
 import { framework } from './dokkai-framework.js'
 import { escape } from './markup.js'
 import { answerResult, createReviewReadingLookup, errorLabels, moveReading, validateExam, visibleChunks } from './dokkai-training-data.js'
@@ -199,7 +199,7 @@ function frameworkGuide(tab) {
 }
 function evidenceGuide(item, state) {
   if (!state.checked) return ''
-  const row = evidence.items.find(q => q.questionId === item.questionId)
+  const row = evidenceForQuestion(item.questionId)
   if (!row) return ''
   const units = framework.layers.flatMap(l => l.units)
   const layers = [[],[0],[0,1],[1,2,3,4],[5],[0,1,2,3,4,5]][state.tab]
@@ -249,7 +249,12 @@ export function mountDokkaiTraining(host, lookupDictionary) {
     if (focus) body.querySelector(focus)?.focus()
     for (const reading of body.querySelectorAll('[data-dt-reading]')) {
       void reviewTermReading(reading.dataset.dtReading,reviewReading,state.lesson?.readingForms).then(kana => {
-        if (kana && reading.isConnected) reading.textContent = reading.classList.contains('dt-reading-line') ? kana : `（${kana}）`
+        if (!kana || !reading.isConnected) return
+        if (reading.classList.contains('dt-reading-line')) {
+          if (kana !== reading.dataset.dtReading) reading.textContent = kana
+        } else {
+          reading.textContent = `（${kana}）`
+        }
       })
     }
   }

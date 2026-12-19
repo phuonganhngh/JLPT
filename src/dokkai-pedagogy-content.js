@@ -1029,5 +1029,1068 @@ export const pedagogyContent = {
         "Đây là ý kiến được thuật lại, không phải lập trường tác giả."
       ]
     }
+  },
+  "n1-2025-12-q45": {
+    "protocol": [
+      "Xác định đề hỏi điều tác giả muốn nói nhất.",
+      "Tách bối cảnh thu hồi xe khỏi các lập trường về rủi ro.",
+      "Tìm nhận định sau điểm đổi hướng.",
+      "Giữ điều kiện của từng suy luận về lỗi xe.",
+      "Lần từ cách nghĩ được dẫn sang phương án của tác giả.",
+      "Phân biệt lỗi đã biết với lỗi phát hiện sau khi bán.",
+      "So sánh thời điểm và mục đích của các phương án.",
+      "Đối chiếu đáp án với phạm vi của kết luận."
+    ],
+    "initial": {
+      "units": [
+        "L6.06"
+      ],
+      "instruction": "Khi đề hỏi 最も言いたいこと, hãy phân biệt nhận định được thuật lại với điều người viết bảo vệ.",
+      "quiz": {
+        "prompt": "設問は何を求めていますか。",
+        "choices": [
+          "筆者が最も伝えたい考え",
+          "リコールの具体的な費用",
+          "自動車メーカーの名前"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Hãy tìm nhận định tác giả chủ trương.",
+          "Chi phí không phải đối tượng câu hỏi.",
+          "Đề không hỏi một hãng cụ thể."
+        ]
+      }
+    },
+    "sequential": {
+      "units": [
+        "L1.01",
+        "L1.02"
+      ],
+      "cues": [
+        [
+          "が nêu nhà sản xuất; hãy chờ việc họ làm.",
+          "製造・販売した bổ nghĩa cho 自動車; に đặt xe làm nơi xảy ra sự việc.",
+          "として dựng tình huống có lỗi được phát hiện; chờ hành động trong tình huống ấy.",
+          "を đánh dấu việc thu hồi là đối tượng của động từ; xác định 無償 bổ nghĩa cho 修理.",
+          "こと danh hóa việc thu hồi; よくあります đánh dấu tần suất, không đánh giá đúng sai."
+        ],
+        [
+          "からすると đóng khung góc nhìn; giữ riêng tiếng nói của lập trường này.",
+          "そもそも đưa lập luận về nguyên tắc ban đầu; を báo động từ còn chờ.",
+          "べきではない biểu thị điều bị coi là không nên; kiểm tra ai giữ quan điểm.",
+          "ということになる kết lại hệ quả suy ra từ góc nhìn mở đầu."
+        ],
+        [
+          "事前に đặt mốc trước sự việc; chờ điều có thể biết trước.",
+          "ことが đóng gói nội dung biết trước; なら chưa nói hệ quả.",
+          "そんな gọi lại loại xe vừa nêu; hãy tìm việc xảy ra với loại đó.",
+          "はず diễn tả suy luận dự kiến trong điều kiện đã đặt."
+        ],
+        [
+          "しか giới hạn loại xe; hãy chờ vị ngữ đi kèm.",
+          "てはいけない đặt lệnh cấm; というのなら bao toàn bộ quy tắc vào giả định.",
+          "は đưa nhà sản xuất làm đề mục của hệ quả; chờ xem quy tắc ảnh hưởng thế nào.",
+          "何も kết hợp phủ định khả năng; kiểm tra phạm vi hệ quả của giả định."
+        ],
+        [
+          "それよりも báo tác giả đổi hướng so với lựa chọn vừa xét.",
+          "たら đánh dấu thời điểm giả định sau phát sinh lỗi; chờ phản ứng.",
+          "して nối thao tác thu hồi với bước tiếp theo.",
+          "からは đặt mốc bắt đầu từ các xe được sản xuất tiếp; giữ phân biệt với xe đã thu hồi.",
+          "ように nêu mục tiêu tránh lặp cùng lỗi; hãy chờ cách thực hiện.",
+          "のが biến quy trình thành đối tượng được đánh giá; 論理的 xác định lập trường."
+        ]
+      ]
+    },
+    "syntax": [
+      {
+        "sentence": 1,
+        "anchor": "行うことはよくあります",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "こと が名詞化しているのはどれですか。",
+        "choices": [
+          "リコールを行う",
+          "不具合がない"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Tác giả nhận xét tần suất việc thu hồi.",
+          "Tình huống là phát hiện lỗi, không phải xe không lỗi."
+        ]
+      },
+      {
+        "sentence": 2,
+        "anchor": "リスクゼロ思考からすると",
+        "units": [
+          "L1.02"
+        ],
+        "prompt": "世に出すべきではない の判断は何に基づきますか。",
+        "choices": [
+          "筆者が最後に選ぶ方法",
+          "リスクゼロ思考"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Lập trường cuối thuộc bước lập luận khác.",
+          "Đúng. からすると giới hạn nguồn đánh giá."
+        ]
+      },
+      {
+        "sentence": 3,
+        "anchor": "わかっているなら",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "なら が条件にするのはどれですか。",
+        "choices": [
+          "発売前に不具合が出るとわかっていること",
+          "発売後にリコールをしたこと"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. 事前に đặt mốc trước.",
+          "Câu không nói tới việc đã thu hồi sau bán."
+        ]
+      },
+      {
+        "sentence": 4,
+        "anchor": "つくってはいけないというのなら",
+        "units": [
+          "L1.06"
+        ],
+        "prompt": "というのなら が受ける内容はどれですか。",
+        "choices": [
+          "メーカーは何もつくれなくなる",
+          "欠陥が絶対に出ない車に限って製造を許す"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Đây là hệ quả ở vế sau.",
+          "Đúng. しか và 禁止 nằm trong điều kiện được dẫn lại."
+        ]
+      },
+      {
+        "sentence": 5,
+        "anchor": "同じ不具合が出ないように改善していく",
+        "units": [
+          "L1.04"
+        ],
+        "prompt": "ように が示す目的はどれですか。",
+        "choices": [
+          "次の車で同じ不具合を繰り返さないこと",
+          "既に売った車をそのままにすること"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. 次につくる車からは đặt mốc áp dụng cải tiến.",
+          "Đoạn trước đã nói thu hồi xe có lỗi."
+        ]
+      }
+    ],
+    "thinking": [
+      {
+        "sentence": 1,
+        "anchor": "リコールを",
+        "units": [
+          "L4.06"
+        ],
+        "operators": [],
+        "text": "Đặt việc thu hồi trong bối cảnh thực tiễn, trước khi dẫn một quan điểm."
+      },
+      {
+        "sentence": 2,
+        "anchor": "リスクゼロ思考からすると",
+        "units": [
+          "L4.06"
+        ],
+        "operators": [],
+        "text": "Gắn yêu cầu không bán xe có lỗi với cách nghĩ rủi ro bằng không."
+      },
+      {
+        "sentence": 3,
+        "anchor": "わかっているなら",
+        "units": [
+          "L2.09"
+        ],
+        "operators": [
+          "条件"
+        ],
+        "text": "Giả định lỗi đã biết trước để chỉ ra vì sao loại xe ấy sẽ không được sản xuất."
+      },
+      {
+        "sentence": 4,
+        "anchor": "何もつくれなくなります",
+        "units": [
+          "L4.04",
+          "L2.09"
+        ],
+        "operators": [
+          "結果"
+        ],
+        "text": "Đẩy quy tắc tuyệt đối tới hệ quả không thể sản xuất xe nào."
+      },
+      {
+        "sentence": 5,
+        "anchor": "それよりも",
+        "units": [
+          "L2.10",
+          "L4.02",
+          "L5.06"
+        ],
+        "operators": [
+          "逆接",
+          "修正"
+        ],
+        "text": "Tác giả thay yêu cầu tuyệt đối bằng thu hồi và cải tiến để ngăn cùng lỗi tái diễn."
+      }
+    ],
+    "overview": {
+      "labels": [
+        "リコールの現状",
+        "考え方の提示",
+        "既知の不具合",
+        "極端な前提の帰結",
+        "筆者の提案"
+      ],
+      "summaries": [
+        "Đặt việc thu hồi trong bối cảnh thực tiễn, trước khi dẫn một quan điểm.",
+        "Gắn yêu cầu không bán xe có lỗi với cách nghĩ rủi ro bằng không.",
+        "Giả định lỗi đã biết trước để chỉ ra vì sao loại xe ấy sẽ không được sản xuất.",
+        "Đẩy quy tắc tuyệt đối tới hệ quả không thể sản xuất xe nào.",
+        "Tác giả thay yêu cầu tuyệt đối bằng thu hồi và cải tiến để ngăn cùng lỗi tái diễn."
+      ],
+      "transitions": [
+        "視点の提示",
+        "条件",
+        "結果",
+        "それよりも"
+      ],
+      "scopeNote": "Toàn bài phản biện một cách nghĩ được dẫn. Đề xuất cuối là cách thay thế lập trường ấy; không phải lời khuyên sản xuất bất cẩn."
+    },
+    "author": {
+      "prompt": "それよりも の働きはどれですか。",
+      "choices": [
+        "Giữ yêu cầu rủi ro bằng không như kết luận.",
+        "Chuyển từ hệ quả của quy tắc tuyệt đối sang cách xử lý và cải tiến.",
+        "Đổi chủ đề sang chi phí sửa xe."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Câu trước nêu hệ quả khiến quy tắc đó bất khả thi.",
+        "Đúng. Mạch lập luận đổi hướng ở đây.",
+        "Chi phí không phải trọng điểm chuyển hướng."
+      ]
+    },
+    "nagare": {
+      "prompt": "本文全体の流れはどれですか。",
+      "choices": [
+        "L3.03",
+        "L3.02",
+        "L3.04"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Phương án thực tế phục vụ việc phản biện lập trường tuyệt đối, nên mô hình giải pháp riêng chưa đủ.",
+        "Đúng. Trình bày lập trường rồi chỉ ra giới hạn và thay bằng cách nghĩ khác.",
+        "Hệ quả chỉ là bước cục bộ của phản biện."
+      ]
+    },
+    "evidence": {
+      "core": [
+        5
+      ],
+      "instruction": "Chọn câu trực tiếp nêu phương án tác giả bảo vệ. Để riêng câu chỉ nêu hệ quả của lập trường đối lập.",
+      "roles": [
+        "Bối cảnh thu hồi xe.",
+        "Lập trường được dẫn.",
+        "Phát triển giả định biết lỗi trước.",
+        "Bác yêu cầu tuyệt đối bằng hệ quả bất khả thi.",
+        "Trực tiếp nêu phương án thu hồi và ngăn lỗi lặp lại."
+      ]
+    },
+    "transfer": {
+      "rule": "不具合が起きたら直し、同じ不具合が繰り返されない仕組みにする。",
+      "instruction": "Phân biệt sửa sự cố đã xảy ra với thay đổi giúp ngăn tái diễn.",
+      "passage": "予約システムで二重予約が起きた。店はまず該当する客に連絡し、その後、同じ枠を二度登録できないように仕組みを改めた。",
+      "units": [
+        "L4.02",
+        "L5.06"
+      ],
+      "prompt": "店の対応を正しくまとめているのはどれですか。",
+      "choices": [
+        "客への連絡だけで対応を終えた。",
+        "起きた問題に対応し、再発を防ぐよう手順も改めた。",
+        "問題が起きないことを保証してから予約を始めた。"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Bỏ bước sửa quy trình.",
+        "Đúng. Bài nêu xử lý hậu quả và cải tiến cách đăng ký.",
+        "Đoạn bắt đầu khi sự cố đã xảy ra."
+      ]
+    }
+  },
+  "n1-2025-12-q46": {
+    "protocol": [
+      "Xác định cụm từ cần được giải thích.",
+      "Giữ phạm vi hiện tượng ở tri giác âm.",
+      "Tìm câu nêu cơ chế và câu giới hạn phạm vi.",
+      "Phân biệt không phân loại riêng với không nghe được.",
+      "Nối giải thích, cách gọi và ví dụ.",
+      "Kiểm tra cái được học và phần phân biệt không còn sử dụng.",
+      "So sánh đối tượng âm giữa các phương án.",
+      "Kiểm lại chiều tác động và giới hạn của định nghĩa."
+    ],
+    "initial": {
+      "units": [
+        "L6.02"
+      ],
+      "instruction": "Đề yêu cầu hiểu một cụm từ theo cách dùng trong đoạn. Hãy tìm định nghĩa tại chỗ trước khi diễn giải.",
+      "quiz": {
+        "prompt": "設問に答えるために必要なことはどれですか。",
+        "choices": [
+          "表現の文中での意味を確かめる。",
+          "外国語学習の方法を考える。",
+          "音の物理的な性質を説明する。"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Hãy xác định ý nghĩa trong đoạn.",
+          "Đề không yêu cầu phương pháp học.",
+          "Đề hỏi cách hiểu một biểu đạt."
+        ]
+      }
+    },
+    "sequential": {
+      "units": [
+        "L1.01",
+        "L1.02"
+      ],
+      "cues": [
+        [
+          "Trích dẫn mở bằng とき; のに báo đối lập nhưng vế sau chưa xuất hiện.",
+          "といわれるのは gom toàn bộ nhận xét được dẫn thành điều cần giải thích.",
+          "決して～ではなく loại cách hiểu suy giảm; chờ cách giải thích thay thế.",
+          "に対応して nêu hệ thống làm cơ sở; đợi điều xảy ra theo hệ thống ấy.",
+          "見いだし nối việc nhận ra nhóm với học cách xem chúng giống nhau; tách phân loại khỏi nghe thấy.",
+          "という変化なのだ gọi đây là thay đổi; nối cách học vừa nêu với hiện tượng được hỏi."
+        ],
+        [
+          "こと～に関しては giới hạn riêng tri giác âm; chưa mở rộng sang mọi việc học.",
+          "といわれる dẫn cách gọi nghịch lý; chờ quan hệ với cơ chế vừa đọc.",
+          "ゆえん xác định phần trước là lý do có cách gọi ấy."
+        ],
+        [
+          "で đặt bối cảnh các ngoại ngữ; đừng vội coi chúng là nguyên nhân.",
+          "では giới hạn «không phân biệt» ở tiếng Nhật; に mở phần còn thiếu.",
+          "経験があるならば đưa trải nghiệm thành giả định; chờ cách diễn giải.",
+          "それ hồi chỉ trải nghiệm; いかに～か mở một đánh giá về mức độ.",
+          "と思ってよい cho phép cách nhìn này, không biến trải nghiệm thành bằng chứng tuyệt đối."
+        ]
+      ]
+    },
+    "syntax": [
+      {
+        "sentence": 1,
+        "anchor": "決して聞き分け能力の劣化ではなく",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "決して が強める否定はどれですか。",
+        "choices": [
+          "聞き分け能力が劣化したという見方",
+          "日本語の音体系があること"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Chính cách giải thích bằng suy giảm bị loại.",
+          "Hệ thống âm tiếng Nhật được dùng trong giải thích thay thế."
+        ]
+      },
+      {
+        "sentence": 2,
+        "anchor": "音の知覚に関しては",
+        "units": [
+          "L1.04"
+        ],
+        "prompt": "に関しては が限定するのはどれですか。",
+        "choices": [
+          "すべての習得にあてはまる原理",
+          "音の知覚についての言い方"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Phạm vi được nêu cụ thể.",
+          "Đúng. Phải đọc cách gọi trong phạm vi này."
+        ]
+      },
+      {
+        "sentence": 3,
+        "anchor": "苦労した経験があるならば",
+        "units": [
+          "L1.06"
+        ],
+        "prompt": "ならば の後は経験をどう扱っていますか。",
+        "choices": [
+          "日本語習得の成功を示すものと見てもよい。",
+          "外国語が母語を衰えさせた証明とする。"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. と思ってよい cho phép cách diễn giải ấy.",
+          "Không có kết luận ngoại ngữ làm suy giảm tiếng mẹ đẻ."
+        ]
+      }
+    ],
+    "thinking": [
+      {
+        "sentence": 1,
+        "anchor": "決して聞き分け能力の劣化ではなく",
+        "units": [
+          "L2.01",
+          "L4.07"
+        ],
+        "operators": [
+          "対比",
+          "修正"
+        ],
+        "text": "Hiện tượng tưởng như mất năng lực được giải thích lại thành học phân nhóm theo hệ thống âm tiếng Nhật."
+      },
+      {
+        "sentence": 2,
+        "anchor": "「習得は喪失だ」といわれる",
+        "units": [
+          "L2.02",
+          "L4.03"
+        ],
+        "operators": [
+          "換言",
+          "定義"
+        ],
+        "text": "Cách gọi nghịch lý nén cơ chế ấy thành một định nghĩa trong phạm vi tri giác âm."
+      },
+      {
+        "sentence": 3,
+        "anchor": "苦労した経験があるならば",
+        "units": [
+          "L2.05"
+        ],
+        "operators": [
+          "具体化"
+        ],
+        "text": "Ví dụ khó phân biệt âm ngoại ngữ minh họa hệ quả của cách phân loại đã học."
+      }
+    ],
+    "overview": {
+      "labels": [
+        "見かけと仕組み",
+        "範囲を限った定義",
+        "具体例"
+      ],
+      "summaries": [
+        "Hiện tượng tưởng như mất năng lực được giải thích lại thành học phân nhóm theo hệ thống âm tiếng Nhật.",
+        "Cách gọi nghịch lý nén cơ chế ấy thành một định nghĩa trong phạm vi tri giác âm.",
+        "Ví dụ khó phân biệt âm ngoại ngữ minh họa hệ quả của cách phân loại đã học."
+      ],
+      "transitions": [
+        "音の知覚に関しては",
+        "経験による具体化"
+      ],
+      "scopeNote": "Cục bộ có đối chiếu và định nghĩa lại. Toàn đoạn giải thích hiện tượng, đặt tên và minh họa; không trình bày một lập trường xã hội để tranh luận."
+    },
+    "author": {
+      "prompt": "筆者は聞き分けの変化をどう捉え直していますか。",
+      "choices": [
+        "Không nghe thấy các âm ấy nữa.",
+        "Học cách phân nhóm theo hệ thống âm đã tiếp thu.",
+        "Ngoại ngữ khiến khả năng nghe tiếng mẹ đẻ giảm."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Văn bản nói đến phân biệt, không nói mất tri giác.",
+        "Đúng. Sự thay đổi là học xem một số âm là cùng loại.",
+        "Câu về ngoại ngữ chỉ minh họa sự phân loại đã quen."
+      ]
+    },
+    "nagare": {
+      "prompt": "本文全体の流れはどれですか。",
+      "choices": [
+        "L3.02",
+        "L3.01",
+        "L3.04"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Có đối chiếu cục bộ, nhưng toàn đoạn chủ yếu giải thích khái niệm và nêu ví dụ.",
+        "Đúng. Hiện tượng, cơ chế và cách gọi được làm rõ rồi minh họa.",
+        "Đoạn không kết thúc bằng một chuỗi nguyên nhân và hệ quả độc lập với định nghĩa."
+      ]
+    },
+    "evidence": {
+      "core": [
+        1,
+        2
+      ],
+      "instruction": "Chọn câu giải thích cơ chế và câu xác định phạm vi của cách gọi. Để riêng câu chỉ minh họa.",
+      "roles": [
+        "Cơ chế học phân loại và bác cách hiểu suy giảm.",
+        "Cách gọi và phạm vi tri giác âm.",
+        "Trải nghiệm ngoại ngữ làm ví dụ."
+      ]
+    },
+    "transfer": {
+      "rule": "区別しないことと、知覚できないことは別である。",
+      "instruction": "Nhận ra một nhóm phân loại mới không đồng nghĩa với mất khả năng cảm nhận.",
+      "passage": "工房では質感の少し違う布を、用途が同じなら同じ種類として扱う。研修を受けた人は、その小さな違いに気づいても、仕分けでは同じ棚に置く。",
+      "units": [
+        "L4.07",
+        "L2.01"
+      ],
+      "prompt": "研修を受けた人に起きたことはどれですか。",
+      "choices": [
+        "布の違いを感じ取れなくなった。",
+        "用途に基づく分け方を身につけた。",
+        "以前より棚の数が増えた。"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Người đó vẫn nhận thấy khác biệt.",
+        "Đúng. Cách phân nhóm mới dựa trên công dụng.",
+        "Đoạn nói cách xếp, không nói số kệ."
+      ]
+    }
+  },
+  "n1-2025-12-q47": {
+    "protocol": [
+      "Nhận diện đối tượng cần bảo tồn trong câu hỏi.",
+      "Theo dõi riêng người canh tác, giống trồng và cây hoang.",
+      "Tìm câu trực tiếp cung cấp lý do giữ giống.",
+      "Phân biệt nguy cơ mất giống với khó phục hồi.",
+      "Theo dõi vai trò của phản biện về cây hoang.",
+      "Nối thời gian tạo giống với kết luận cần bảo tồn.",
+      "Loại phương án đổi đối tượng hoặc đảo độ khó.",
+      "Kiểm tra đáp án trả lời tại sao, thay vì chỉ lặp kết luận."
+    ],
+    "initial": {
+      "units": [
+        "L6.03"
+      ],
+      "instruction": "Với なぜ, hãy xác định kết luận cần giải thích rồi tìm câu nêu căn cứ.",
+      "quiz": {
+        "prompt": "設問が求めているのはどれですか。",
+        "choices": [
+          "栽培の手順",
+          "保存が必要な理由",
+          "野生個体の名称"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Không hỏi các bước trồng.",
+          "Đúng. Phải tìm căn cứ cho việc bảo tồn.",
+          "Không hỏi tên của cây hoang."
+        ]
+      }
+    },
+    "sequential": {
+      "units": [
+        "L1.01",
+        "L1.02"
+      ],
+      "cues": [
+        [
+          "ため báo quan hệ nguyên nhân; đợi hệ quả của yêu cầu môi trường.",
+          "難しく nối khó khăn với phần triển khai tiếp; chưa nói điều gì bị mất.",
+          "なければ mở điều kiện không còn người canh tác; theo dõi đối tượng bị hệ quả tác động.",
+          "維持されてきた bổ nghĩa cho ワサビ, tức giống đã được duy trì.",
+          "も一緒に nối sự biến mất của giống với mất người duy trì."
+        ],
+        [
+          "行けば đặt điều kiện địa điểm; chờ điều được cho là tìm thấy.",
+          "から đánh dấu lý do nằm trong cách nghĩ đang được dẫn; chờ quyết định của người nói.",
+          "という考えは đóng gói cả lời trấn an thành đối tượng đánh giá.",
+          "間違いである xác định tác giả bác ý kiến ấy."
+        ],
+        [
+          "は đưa cây hoang làm đề mục đối chiếu.",
+          "ほど～ず đặt cây trồng làm chuẩn về độ lớn thân rễ; chờ đặc điểm nối sau.",
+          "辛くない là một nhận xét khác về cây hoang; không đọc thành toàn bộ khác biệt chỉ ở kích thước."
+        ],
+        [
+          "長い時間をかけてきた bổ nghĩa cho 品種; chờ điều xảy ra với giống ấy.",
+          "一度～たら mở giả định mất rồi; đợi hệ quả của việc mất.",
+          "容易には phủ định mức dễ dàng; không đổi thành «tuyệt đối không thể»."
+        ],
+        [
+          "だからこそ nhấn kết luận dựa trên lý do ngay trước.",
+          "として nêu tư cách tài nguyên; 守る còn chờ mức cần thiết.",
+          "必要があるといえる đưa ra kết luận về sự cần thiết có căn cứ."
+        ]
+      ]
+    },
+    "syntax": [
+      {
+        "sentence": 1,
+        "anchor": "栽培者がいなくなれば",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "なければ の結果として消える対象はどれですか。",
+        "choices": [
+          "維持されてきたワサビ",
+          "すべての野生のワサビ"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Vế sau gọi đúng giống đã được duy trì.",
+          "Không có phạm vi tất cả cây hoang."
+        ]
+      },
+      {
+        "sentence": 2,
+        "anchor": "という考えは間違いである",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "筆者が誤りとする考えはどれですか。",
+        "choices": [
+          "野生があるから問題ないという考え",
+          "系統維持が難しいという説明"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. という gom lời trấn an thành đối tượng bị bác.",
+          "Khó duy trì giống do chính tác giả nêu."
+        ]
+      },
+      {
+        "sentence": 3,
+        "anchor": "栽培ほど根茎も太らず",
+        "units": [
+          "L1.04"
+        ],
+        "prompt": "根茎の太さを比べる基準はどれですか。",
+        "choices": [
+          "栽培されたワサビ",
+          "栽培者の人数"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. 栽培 đứng làm chuẩn so sánh.",
+          "Số người canh tác không phải chuẩn kích thước."
+        ]
+      },
+      {
+        "sentence": 4,
+        "anchor": "容易には復元できないのだ",
+        "units": [
+          "L1.06"
+        ],
+        "prompt": "容易には が限定する否定はどれですか。",
+        "choices": [
+          "野生個体は存在しない。",
+          "失った品種の復元は簡単ではない。"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Sự tồn tại của cây hoang không bị phủ định.",
+          "Đúng. Phủ định khả năng phục hồi một cách dễ dàng."
+        ]
+      },
+      {
+        "sentence": 5,
+        "anchor": "必要があるといえる",
+        "units": [
+          "L1.06"
+        ],
+        "prompt": "文末は何を結論づけますか。",
+        "choices": [
+          "資源として保護する必要がある。",
+          "すべての品種は必ず失われる。"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. Đây là kết luận về bảo tồn.",
+          "Không có dự báo tất yếu mất mọi giống."
+        ]
+      }
+    ],
+    "thinking": [
+      {
+        "sentence": 1,
+        "anchor": "生育環境を選ぶ植物であるため",
+        "units": [
+          "L2.04",
+          "L2.09"
+        ],
+        "operators": [
+          "理由",
+          "条件"
+        ],
+        "text": "Điều kiện sinh trưởng và sự phụ thuộc vào người trồng tạo rủi ro mất dòng giống."
+      },
+      {
+        "sentence": 2,
+        "anchor": "という考えは間違いである",
+        "units": [
+          "L4.04"
+        ],
+        "operators": [
+          "修正"
+        ],
+        "text": "Bác lời trấn an rằng chỉ cần cây hoang tồn tại."
+      },
+      {
+        "sentence": 3,
+        "anchor": "栽培ほど根茎も太らず",
+        "units": [
+          "L2.01",
+          "L5.05"
+        ],
+        "operators": [
+          "対比"
+        ],
+        "text": "Đưa khác biệt cụ thể, nên không thể đơn giản coi cây hoang như giống canh tác."
+      },
+      {
+        "sentence": 4,
+        "anchor": "容易には復元できないのだ",
+        "units": [
+          "L5.05",
+          "L2.09"
+        ],
+        "operators": [
+          "条件"
+        ],
+        "text": "Giống tích lũy qua thời gian khó phục hồi sau khi mất."
+      },
+      {
+        "sentence": 5,
+        "anchor": "だからこそ",
+        "units": [
+          "L2.04"
+        ],
+        "operators": [
+          "結果"
+        ],
+        "text": "Từ rủi ro và khó phục hồi, rút ra cần bảo tồn nguồn tài nguyên."
+      }
+    ],
+    "overview": {
+      "labels": [
+        "維持の難しさ",
+        "安心論の否定",
+        "野生との比較",
+        "復元の難しさ",
+        "保護の必要性"
+      ],
+      "summaries": [
+        "Điều kiện sinh trưởng và sự phụ thuộc vào người trồng tạo rủi ro mất dòng giống.",
+        "Bác lời trấn an rằng chỉ cần cây hoang tồn tại.",
+        "Đưa khác biệt cụ thể, nên không thể đơn giản coi cây hoang như giống canh tác.",
+        "Giống tích lũy qua thời gian khó phục hồi sau khi mất.",
+        "Từ rủi ro và khó phục hồi, rút ra cần bảo tồn nguồn tài nguyên."
+      ],
+      "transitions": [
+        "誤った見方",
+        "比較",
+        "復元の条件",
+        "だからこそ"
+      ],
+      "scopeNote": "Phản biện về cây hoang là cục bộ. Mạch toàn đoạn đưa các căn cứ tới hệ quả lập luận là cần bảo tồn."
+    },
+    "author": {
+      "prompt": "野生のワサビの例は何のために出ていますか。",
+      "choices": [
+        "Để chứng minh cây hoang đã tuyệt chủng.",
+        "Để thêm một lý do khiến việc mất giống trồng không thể dễ dàng bù đắp.",
+        "Để đề xuất tăng số cây hoang thay vì giữ giống trồng."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Bài nói cây hoang vẫn tồn tại.",
+        "Đúng. Khác biệt làm yếu giả định có vật thay thế sẵn.",
+        "Tác giả kết luận cần giữ tài nguyên đang xét."
+      ]
+    },
+    "nagare": {
+      "prompt": "本文全体の流れはどれですか。",
+      "choices": [
+        "L3.01",
+        "L3.04",
+        "L3.02"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Mạch chính cụ thể hơn mô hình giải thích chung: các căn cứ dẫn tới yêu cầu bảo tồn.",
+        "Đúng. Độ khó duy trì, thiếu vật thay thế và độ khó tái tạo dẫn tới kết luận.",
+        "Bác lời trấn an là một bước cục bộ."
+      ]
+    },
+    "evidence": {
+      "core": [
+        4
+      ],
+      "instruction": "Chọn câu trực tiếp giải thích vì sao mất giống đã phát triển lâu là điều khó bù đắp. Để riêng kết luận cần bảo tồn.",
+      "roles": [
+        "Nêu rủi ro duy trì giống.",
+        "Bác lời trấn an về cây hoang.",
+        "Đối chiếu hai đối tượng.",
+        "Nêu thời gian phát triển và khó phục hồi.",
+        "Kết luận, không phải câu trực tiếp cung cấp lý do."
+      ]
+    },
+    "transfer": {
+      "rule": "似たものが残っていても、長年積み重ねたものは簡単に戻らない。",
+      "instruction": "Phân biệt tài nguyên thay thế được với năng lực tích lũy qua nhiều năm.",
+      "passage": "似た色の布は市販されている。しかし、この村の染め方は何十年もかけて育てられ、担い手がいなくなればすぐには再現できない。村は技術の記録と継承を進めている。",
+      "units": [
+        "L2.04",
+        "L5.05"
+      ],
+      "prompt": "村が技術を継承する理由は何ですか。",
+      "choices": [
+        "市販の布がもう手に入らないから。",
+        "失った技術を短期間では再現しにくいから。",
+        "似た色の布はすべて同じ技術で作られるから。"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Bài khẳng định có vải tương tự trên thị trường.",
+        "Đúng. Căn cứ là thời gian tích lũy và khó phục hồi.",
+        "Màu giống nhau không chứng minh kỹ thuật giống nhau."
+      ]
+    }
+  },
+  "n1-2025-12-q48": {
+    "protocol": [
+      "Xác định đề hỏi tiêu chí mà tác giả dùng.",
+      "Giữ phân biệt cá nhân với tập thể.",
+      "Tìm câu nêu tiêu chí thay thế.",
+      "Xác định cùng nhóm được so sánh trong điều kiện nào.",
+      "Nối tiền đề với tiêu chí bị bác và định nghĩa.",
+      "Tách kết quả thực tế khỏi ý định hoặc chỉ số cá nhân.",
+      "Kiểm tra đối tượng được nâng hiệu suất.",
+      "Đối chiếu lựa chọn với tiêu chí đánh giá sau sự việc."
+    ],
+    "initial": {
+      "units": [
+        "L6.02"
+      ],
+      "instruction": "Hãy tìm tiêu chí để một người được gọi bằng từ trong đề, theo đoạn văn này.",
+      "quiz": {
+        "prompt": "設問は何を尋ねていますか。",
+        "choices": [
+          "集団の作り方",
+          "知能指数の計算方法",
+          "本文でいう「知性的」な人物の判定基準"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Đề không hỏi cách lập nhóm.",
+          "Đề không hỏi cách tính chỉ số.",
+          "Đúng. Cần nhận diện tiêu chí mà tác giả dùng."
+        ]
+      }
+    },
+    "sequential": {
+      "units": [
+        "L1.01",
+        "L1.02"
+      ],
+      "cues": [
+        [
+          "は nêu khái niệm cần xác định; đợi nhận định về nó.",
+          "ではなく bác cách gắn khái niệm vào đặc tính cá nhân; chờ vế thay thế.",
+          "しか đưa phạm vi tập thể vào giới hạn; chờ phủ định đi kèm.",
+          "発動しない hoàn tất しか～ない, xác nhận giới hạn nơi năng lực phát huy."
+        ],
+        [
+          "だから báo suy luận từ định nghĩa vừa đọc; đợi hệ quả.",
+          "かどうか danh hóa vấn đề có hay không; は nêu vấn đề cần đánh giá.",
+          "や đưa lượng kiến thức vào danh sách các chuẩn đang xét; chưa có kết luận.",
+          "によっては gom các chỉ số thành phương tiện đánh giá đang được xét.",
+          "できない phủ định khả năng đánh giá bằng những chỉ số ấy, không phủ định sự tồn tại của chúng."
+        ],
+        [
+          "そう gọi lại cách đánh giá vừa bị bác; ではなくて báo thay tiêu chí.",
+          "によって đầu đặt sự hiện diện làm yếu tố; chờ kết quả phụ thuộc vào nó.",
+          "によって tiếp xác định lời nói và hành vi là con đường tác động; chưa biết kết quả.",
+          "が làm rõ đối tượng có kết quả là cả nhóm, không phải riêng người đó.",
+          "よりも đưa trường hợp vắng mặt làm mốc; chờ chiều so sánh.",
+          "場合に giới hạn ở trường hợp kết quả cao hơn; chờ hệ quả khi đạt điều kiện.",
+          "事後的に và 判定される đặt sự đánh giá sau khi có kết quả; gắn tên gọi với đóng góp đã biểu hiện."
+        ]
+      ]
+    },
+    "syntax": [
+      {
+        "sentence": 1,
+        "anchor": "集団的にしか発動しない",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "しか～ない が限定するのはどれですか。",
+        "choices": [
+          "知性が発動する範囲",
+          "集団にいる人数"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. 集団的に chỉ phạm vi phát động.",
+          "Không nêu số lượng thành viên."
+        ]
+      },
+      {
+        "sentence": 2,
+        "anchor": "によっては考量（注2）できない",
+        "units": [
+          "L1.03"
+        ],
+        "prompt": "できない のは何ですか。",
+        "choices": [
+          "個人の知識や能力が存在すること",
+          "個人の指標から知性的かどうかを判定すること"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Các chỉ số có thể tồn tại, nhưng tác giả không dùng chúng làm tiêu chí.",
+          "Đúng. Phủ định khả năng suy ra tiêu chí bằng các chỉ số ấy."
+        ]
+      },
+      {
+        "sentence": 3,
+        "anchor": "彼がいない場合よりも",
+        "units": [
+          "L1.04"
+        ],
+        "prompt": "よりも の比較対象として正しいのはどれですか。",
+        "choices": [
+          "同じ集団で、その人がいない場合の成果",
+          "同じ集団にいる別の人の能力"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Đúng. So hai trường hợp của cùng tập thể.",
+          "Không phải cuộc so sánh năng lực giữa các thành viên."
+        ]
+      }
+    ],
+    "thinking": [
+      {
+        "sentence": 1,
+        "anchor": "個人の属性（注1）ではなく",
+        "units": [
+          "L2.01",
+          "L4.03"
+        ],
+        "operators": [
+          "対比"
+        ],
+        "text": "Tái xác định trí tính qua hoạt động tập thể, bác việc xem nó chỉ là thuộc tính cá nhân."
+      },
+      {
+        "sentence": 2,
+        "anchor": "によっては考量（注2）できない",
+        "units": [
+          "L4.05"
+        ],
+        "operators": [],
+        "text": "Từ tiền đề ấy, loại kiến thức, IQ và khả năng tính của cá nhân khỏi tiêu chí đủ để đánh giá."
+      },
+      {
+        "sentence": 3,
+        "anchor": "事後的にその人は",
+        "units": [
+          "L4.03",
+          "L4.05",
+          "L2.09"
+        ],
+        "operators": [
+          "修正",
+          "条件",
+          "定義"
+        ],
+        "text": "Dùng kết quả của cùng tập thể có và không có người ấy làm căn cứ đánh giá sau sự việc."
+      }
+    ],
+    "overview": {
+      "labels": [
+        "概念の前提",
+        "個人指標の否定",
+        "結果に基づく定義"
+      ],
+      "summaries": [
+        "Tái xác định trí tính qua hoạt động tập thể, bác việc xem nó chỉ là thuộc tính cá nhân.",
+        "Từ tiền đề ấy, loại kiến thức, IQ và khả năng tính của cá nhân khỏi tiêu chí đủ để đánh giá.",
+        "Dùng kết quả của cùng tập thể có và không có người ấy làm căn cứ đánh giá sau sự việc."
+      ],
+      "transitions": [
+        "だから",
+        "そうではなくて"
+      ],
+      "scopeNote": "Nhãn toàn đoạn theo cấu trúc nêu tiền đề, giải thích hệ quả và xác định tiêu chí. Đối chiếu là thao tác cục bộ, không có phần trình bày một lập trường phổ biến rồi phản biện riêng."
+    },
+    "author": {
+      "prompt": "筆者が「知性的」と判定する際の焦点はどれですか。",
+      "choices": [
+        "Mức cải thiện của chính cá nhân.",
+        "Việc người đó muốn giúp nhóm.",
+        "Tác động thực tế đối với kết quả trí tuệ của cả nhóm."
+      ],
+      "answer": 2,
+      "feedback": [
+        "Đã đổi chủ thể được nâng hiệu suất.",
+        "Ý định chưa bảo đảm có kết quả.",
+        "Đúng. Tiêu chí là đóng góp thể hiện ở kết quả tập thể."
+      ]
+    },
+    "nagare": {
+      "prompt": "本文全体の流れはどれですか。",
+      "choices": [
+        "L3.02",
+        "L3.01",
+        "L3.04"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Có bác tiêu chí cũ, nhưng bố cục không mở bằng một ý kiến phổ biến được gán cho người khác.",
+        "Đúng. Tiền đề, giải thích tiêu chí bị loại và tiêu chí thay thế.",
+        "Hệ quả ở câu 2 phục vụ định nghĩa, không phải cấu trúc nguyên nhân–kết quả chính."
+      ]
+    },
+    "evidence": {
+      "core": [
+        3
+      ],
+      "instruction": "Chọn câu trực tiếp nêu điều kiện để một người được đánh giá là 「知性的」. Để riêng tiền đề và các tiêu chí bị bác.",
+      "roles": [
+        "Tiền đề về nơi trí tính hoạt động.",
+        "Các chỉ số cá nhân bị loại khỏi tiêu chí.",
+        "Tiêu chí trực tiếp và mốc so sánh cùng tập thể khi thiếu người đó."
+      ]
+    },
+    "transfer": {
+      "rule": "人の貢献は、同じ集団にその人がいない場合と比べて考える。",
+      "instruction": "Tách chỉ số hoặc thiện ý cá nhân khỏi kết quả chung của nhóm.",
+      "passage": "会議で甲は多くの知識を披露した。乙は発言の順番を調整し、乙がいない同じ班よりも、班全体が根拠を確かめて結論を出せるようになった。",
+      "units": [
+        "L4.05",
+        "L2.09"
+      ],
+      "prompt": "班の成果への貢献が本文から確認できるのはどれですか。",
+      "choices": [
+        "知識量が多い甲。",
+        "成果との比較は示されていない。",
+        "発言を調整し、班全体の結果を改善した乙。"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Kiến thức cá nhân chưa chứng minh kết quả của nhóm.",
+        "Có mốc là cùng nhóm khi không có 乙.",
+        "Đúng. Đoạn nêu cải thiện của cả nhóm dưới điều kiện có 乙."
+      ]
+    }
   }
 }

@@ -96,7 +96,7 @@ export function reviewVocabulary(entries, codes) {
 export function evidenceExercise(item, lesson, work) {
   const feedback = evidenceFeedback(lesson.evidence, work.evidence, work.evidenceChecked)
   return `<fieldset class="dt-options dt-activity"><legend>根拠の範囲を選ぶ</legend>
-    <p lang="vi">Chọn các câu trực tiếp xác lập lập trường. Để riêng các câu cung cấp bối cảnh.</p>
+    <p lang="vi">${escape(lesson.evidence.instruction ?? 'Chọn các câu trực tiếp xác lập lập trường. Để riêng các câu cung cấp bối cảnh.')}</p>
     ${item.analysis.sentences.map((sentence, i) => `<label class="dt-checklist">
       <input type="checkbox" data-dt="evidence-choice" value="${i+1}"${checked(work.evidence.has(i+1))}>
       <span>第${i+1}文 ・ ${escape(sentence.text)}</span></label>`).join('')}

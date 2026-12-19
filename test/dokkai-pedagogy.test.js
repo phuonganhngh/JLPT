@@ -100,7 +100,7 @@ test('checked evidence compares the exact core set and explains supporting conte
 
 test('unsupported questions and periods have no sidecar and start with fresh state', () => {
   assert.equal(resolvePedagogy({ ...q45, questionId: 'n1-2026-07-q49' }),null)
-  assert.equal(resolvePedagogy(december.items[0]),null)
+  assert.equal(resolvePedagogy({ ...december.items[0], questionId: 'n1-2025-07-q45' }),null)
   const old = pedagogyState()
   old.protocol.add(0)
   old.predictions.set('0:1','nhận định')

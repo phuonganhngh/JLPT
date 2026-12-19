@@ -1,5 +1,5 @@
 import { framework } from './dokkai-framework.js'
-import evidence from '../data/dokkai-training/evidence/2026-07.json' with { type: 'json' }
+import { evidenceForQuestion } from './dokkai-evidence.js'
 import { pedagogyContent } from './dokkai-pedagogy-content.js'
 
 const units = new Map(framework.layers.flatMap(layer => layer.units).map(unit => [unit.id, unit]))
@@ -7,7 +7,7 @@ const traps = new Map(framework.answerTraps.map(trap => [trap.id, trap]))
 
 export function resolvePedagogy(item, content = pedagogyContent[item.questionId]) {
   if (!content) return null
-  const row = evidence.items.find(entry => entry.questionId === item.questionId)
+  const row = evidenceForQuestion(item.questionId)
   const verified = (type, id, scope) => row?.targets.some(target =>
     target.targetType === type && target.targetId === id && target.status === 'verified' && target.scope === scope)
   const assert = (valid, field) => {
