@@ -154,7 +154,7 @@
                 ],
                 "dependencies": [],
                 "prediction": [
-                  "Chờ tác giả đánh giá việc xem này có được tính là thấy điều gì đó không."
+                  "Chờ xem điều gì vẫn đúng dù đã xem hình ảnh tin tức."
                 ],
                 "updates": [
                   "Câu kiểm tra một cách tiếp cận gián tiếp qua hình ảnh."
@@ -174,7 +174,7 @@
                 ],
                 "prediction": [],
                 "updates": [
-                  "Hai đối tượng nhìn khác nhau: hình ảnh và quan hệ xã hội."
+                  "ことにはならない xác định rằng xem hình ảnh tin tức không được tính là đã nhìn thấy xã hội."
                 ],
                 "logicModality": [
                   "Phủ định việc được tính là đã thấy xã hội."
@@ -960,16 +960,17 @@
             "modifiers": [],
             "dependencies": [
               "街の中で → 人と人がどう関係し合うか",
-              "人と人がどう関係し合うか → を見せるしか",
-              "を見せるしか → 社会は見せようがない"
+              "人と人がどう関係し合うか → を見せるしか"
             ],
             "negationScope": [
-              "しか gắn với phủ định 見せようがない, nêu phương thức duy nhất. Câu hỏi lồng là cách con người liên hệ với nhau."
+              "Ngoài việc cho thấy cách con người liên hệ cụ thể với nhau, không có cách nào khác để cho thấy xã hội."
             ],
             "conditions": [],
             "contrast": [],
             "logic": [],
-            "modality": [],
+            "modality": [
+              "を見せるしか → 社会は見せようがない: しか giới hạn phạm vi phủ định phương thức."
+            ],
             "presentation": {
               "skeleton": "～関係し合っているかを見せるしか、社会は見せようがない。",
               "components": [
@@ -986,17 +987,17 @@
                 {
                   "id": "part-3",
                   "text": "を見せるしか",
-                  "role": "Cách duy nhất được chấp nhận"
+                  "role": "Phương thức duy nhất được giữ lại bởi しか: cho thấy con người liên hệ cụ thể ra sao."
                 },
                 {
                   "id": "part-4",
                   "text": "社会は見せようがない",
-                  "role": "Ngoài cách đó không có phương thức"
+                  "role": "見せようがない phủ định mọi phương thức khác ngoài cách được nêu với しか."
                 }
               ],
               "scope": {
                 "label": "限定・否定",
-                "explanation": "しか gắn với phủ định 見せようがない, nêu phương thức duy nhất. Câu hỏi lồng là cách con người liên hệ với nhau."
+                "explanation": "Ngoài việc cho thấy cách con người liên hệ cụ thể với nhau, không có cách nào khác để cho thấy xã hội. Phủ định không loại trừ chính phương thức được nêu trước しか."
               },
               "structureMap": {
                 "nodes": [
@@ -1053,7 +1054,7 @@
                   {
                     "from": "part-3",
                     "to": "part-4",
-                    "kind": "dependency",
+                    "kind": "modality",
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
@@ -1068,8 +1069,7 @@
             "structure": "人と人の具体的な関係こそが社会だからだ。",
             "modifiers": [],
             "dependencies": [
-              "具体的な関係こそが → 社会だ",
-              "社会だ → からだ"
+              "具体的な関係こそが → 社会だからだ"
             ],
             "negationScope": [],
             "conditions": [],
@@ -1086,18 +1086,13 @@
                 },
                 {
                   "id": "part-2",
-                  "text": "社会だ",
-                  "role": "Vị ngữ đồng nhất về bản chất"
-                },
-                {
-                  "id": "part-3",
-                  "text": "からだ",
-                  "role": "Khung nêu lý do"
+                  "text": "社会だからだ",
+                  "role": "社会だ đồng nhất các quan hệ cụ thể với xã hội; から nêu lý do; だ cuối khép cấu trúc giải thích."
                 }
               ],
               "scope": {
                 "label": "強調・理由",
-                "explanation": "こそ nhấn các quan hệ cụ thể; からだ giải thích vì sao phải cho xem chúng."
+                "explanation": "こそ nhấn chính các quan hệ cụ thể. 社会だ là mệnh đề đồng nhất; から đánh dấu lý do; だ cuối khép cấu trúc giải thích vì sao phải cho thấy chúng."
               },
               "structureMap": {
                 "nodes": [
@@ -1111,17 +1106,9 @@
                   },
                   {
                     "id": "part-2",
-                    "text": "社会だ",
+                    "text": "社会だからだ",
                     "x": 89,
                     "y": 88,
-                    "width": 182,
-                    "height": 47
-                  },
-                  {
-                    "id": "part-3",
-                    "text": "からだ",
-                    "x": 89,
-                    "y": 166,
                     "width": 182,
                     "height": 47
                   }
@@ -1134,17 +1121,9 @@
                     "fromSide": "bottom",
                     "toSide": "top",
                     "via": []
-                  },
-                  {
-                    "from": "part-2",
-                    "to": "part-3",
-                    "kind": "dependency",
-                    "fromSide": "bottom",
-                    "toSide": "top",
-                    "via": []
                   }
                 ],
-                "height": 223
+                "height": 145
               }
             }
           },
@@ -1260,7 +1239,7 @@
             "structure": "無数の行為の連関として社会は存在する。",
             "modifiers": [],
             "dependencies": [
-              "そうした人々の行為 → 無数の行為の連関として",
+              "そうした人々の → 行為 (trong 無数の行為の連関として)",
               "無数の行為の連関として → 社会は存在する"
             ],
             "negationScope": [],
@@ -1273,8 +1252,8 @@
               "components": [
                 {
                   "id": "part-1",
-                  "text": "そうした人々の行為",
-                  "role": "Các hành vi trong ví dụ vừa nêu"
+                  "text": "そうした人々の",
+                  "role": "そうした hồi chỉ những người trong ví dụ trước; cả cụm bổ nghĩa cho 行為."
                 },
                 {
                   "id": "part-2",
@@ -1289,13 +1268,13 @@
               ],
               "scope": {
                 "label": "指示・形態",
-                "explanation": "そうした gọi lại các vai đã nêu. として nói hình thức tồn tại của xã hội, không phải phép cộng hành động rời rạc."
+                "explanation": "そうした hồi chỉ các vai vừa nêu; そうした人々の bổ nghĩa cho 行為. 無数の行為の連関として chỉ dạng tồn tại của xã hội: sự liên kết các hành vi."
               },
               "structureMap": {
                 "nodes": [
                   {
                     "id": "part-1",
-                    "text": "そうした人々の行為",
+                    "text": "そうした人々の",
                     "x": 89,
                     "y": 10,
                     "width": 182,
@@ -2177,18 +2156,17 @@
             "dependencies": [
               "病気も鵺に似ていて → 多彩な症状を見せますが",
               "その症状を生み出している → 本体を捉えることは",
-              "本体を捉えることは → 容易ではありません"
+              "本体を捉えることは → 容易ではありません",
+              "多彩な症状を見せますが → 容易ではありません"
             ],
             "negationScope": [
               "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
             ],
             "conditions": [],
             "contrast": [
-              "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
+              "が đối chiếu sự đa dạng của triệu chứng nhìn thấy được với việc khó nắm bắt thực thể bệnh sinh ra chúng."
             ],
-            "logic": [
-              "多彩な症状を見せますが → 容易ではありません"
-            ],
+            "logic": [],
             "modality": [],
             "presentation": {
               "skeleton": "「病気」も「鵺」に似ていて、症状を見せますが、～「本体」を捉えることは容易ではありません。",
@@ -2201,7 +2179,7 @@
                 {
                   "id": "part-2",
                   "text": "多彩な症状を見せますが",
-                  "role": "Vế biểu hiện nối bằng が đối lập"
+                  "role": "Vế dẫn mang が tương phản: bệnh biểu hiện nhiều triệu chứng, nhưng khó nắm thực thể sinh ra chúng."
                 },
                 {
                   "id": "part-3",
@@ -2221,7 +2199,7 @@
               ],
               "scope": {
                 "label": "対比・否定",
-                "explanation": "症状 là cái bệnh cho thấy, 本体 là cái sinh ra triệu chứng. 容易ではない là khó, không phải bất khả."
+                "explanation": "Vế mang が dẫn vào nhận định chính theo quan hệ tương phản. Có nhiều triệu chứng quan sát được nhưng thực thể bệnh vẫn khó nhận diện; 容易ではありません không phủ định khả năng chẩn đoán."
               },
               "structureMap": {
                 "nodes": [
@@ -2278,7 +2256,7 @@
                   {
                     "from": "part-2",
                     "to": "part-5",
-                    "kind": "parallel",
+                    "kind": "dependency",
                     "fromSide": "left",
                     "toSide": "left",
                     "via": [
@@ -2793,7 +2771,7 @@
                   "Chuyển sang thử xét trường hợp không có chế độ."
                 ],
                 "logicModality": [
-                  "Kịch bản thiếu bảo hộ, dùng như phản chứng."
+                  "Kịch bản thiếu bảo hộ, dùng để đối chiếu."
                 ],
                 "cumulativeMeaning": "Nếu thiếu cơ chế bảo hộ vừa mô tả…",
                 "reanalysis": []
@@ -2848,7 +2826,7 @@
                   "Chờ kết luận về vai trò của chế độ."
                 ],
                 "updates": [
-                  "Trở lại chế độ sau kịch bản phản chứng."
+                  "Trở lại chế độ sau giả định thiếu cơ chế."
                 ],
                 "logicModality": [],
                 "cumulativeMeaning": "Xét vai trò của bằng sáng chế…",
@@ -3168,7 +3146,7 @@
                 {
                   "id": "part-1",
                   "text": "こうした制度がなければ",
-                  "role": "Điều kiện phản chứng: thiếu cơ chế"
+                  "role": "Giả định đối chiếu: thiếu cơ chế"
                 },
                 {
                   "id": "part-2",
@@ -3335,12 +3313,12 @@
           "roles": [
             "Câu 1. Định nghĩa bằng sáng chế theo hành vi bị chặn và thời hạn.",
             "Câu 2. Giải thích lý do và cách bảo hộ cho phép thu hồi vốn.",
-            "Câu 3. Xét phản chứng nếu thiếu bảo hộ: doanh nghiệp ngần ngại rồi xã hội bị cản trở.",
+            "Câu 3. Xét giả định nếu thiếu bảo hộ: doanh nghiệp ngần ngại rồi xã hội bị cản trở.",
             "Câu 4. Chốt mục đích thúc đẩy cạnh tranh phát triển công bằng."
           ],
           "argument": [
             "Nhu cầu vốn lớn giải thích cơ chế bán độc quyền có thời hạn.",
-            "Phản chứng nêu hệ quả thiếu bảo hộ; từ đó hiểu lợi ích là giảm ngần ngại khi đầu tư."
+            "Giả định thiếu bảo hộ làm rõ hệ quả của việc không có cơ chế; từ đó hiểu lợi ích là giảm ngần ngại khi đầu tư."
           ],
           "authorView": "Bảo hộ vốn bằng cơ chế thu hồi giúp doanh nghiệp dám phát triển sản phẩm rủi ro và khuyến khích cạnh tranh công bằng.",
           "implications": [
@@ -3403,7 +3381,7 @@
             },
             {
               "id": "3",
-              "explanation": "③ phù hợp. Khi được bảo hộ và có cơ hội thu hồi khoản đầu tư, doanh nghiệp bớt ngần ngại trước rủi ro. Đây là cách diễn đạt hệ quả của lập luận phản chứng, không phải lời hứa đầu tư sẽ thành công.",
+              "explanation": "③ phù hợp. Khi được bảo hộ và có cơ hội thu hồi khoản đầu tư, doanh nghiệp bớt ngần ngại trước rủi ro. Đây là cách diễn đạt hệ quả đối chiếu với giả định thiếu bảo hộ, không phải lời hứa đầu tư sẽ thành công.",
               "errorCodes": []
             },
             {
@@ -3610,9 +3588,9 @@
             "chunks": [
               {
                 "text": "そこで",
-                "meaning": "Ở đó, từ việc chú ý như thế",
+                "meaning": "Từ sự chú ý ấy",
                 "grammarSignals": [
-                  "そこで nối bước xử lý từ câu trước."
+                  "そこで là từ nối diễn ngôn, chuyển từ sự chú ý vừa nêu sang hành động tiếp theo."
                 ],
                 "dependencies": [],
                 "prediction": [
@@ -3937,7 +3915,7 @@
             "conditions": [],
             "contrast": [],
             "logic": [
-              "見つけ出し → それは本当にあたりまえなのか"
+              "あたりまえに受け入れていたことを → それは本当にあたりまえなのか"
             ],
             "modality": [],
             "presentation": {
@@ -3956,7 +3934,7 @@
                 {
                   "id": "part-3",
                   "text": "それは本当にあたりまえなのか",
-                  "role": "Câu hỏi lồng hồi chỉ đối tượng đã phát hiện"
+                  "role": "Câu hỏi lồng; それ hồi chỉ điều từng mặc nhiên chấp nhận và vừa được nhận diện."
                 },
                 {
                   "id": "part-4",
@@ -3966,7 +3944,7 @@
               ],
               "scope": {
                 "label": "指示・意志",
-                "explanation": "それ là điều đã mặc nhiên chấp nhận. ～ようとする là chủ ý thử làm, không phải mệnh lệnh với mọi người."
+                "explanation": "それ hồi chỉ điều người ta từng mặc nhiên chấp nhận và vừa nhận diện, không hồi chỉ hành động 見つけ出し. Câu hỏi lồng là nội dung được dẫn bằng と trong と疑おうとする. ～ようとする chỉ chủ ý thử làm."
               },
               "structureMap": {
                 "nodes": [
@@ -4013,12 +3991,21 @@
                     "via": []
                   },
                   {
-                    "from": "part-2",
+                    "from": "part-1",
                     "to": "part-3",
                     "kind": "reference",
-                    "fromSide": "bottom",
-                    "toSide": "top",
-                    "via": []
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 26,
+                        "y": 33
+                      },
+                      {
+                        "x": 26,
+                        "y": 189
+                      }
+                    ]
                   },
                   {
                     "from": "part-3",
@@ -4194,7 +4181,7 @@
             "Nhận ra vấn đề là kết quả nhận thức, chưa đồng nghĩa giải quyết được nó hay làm cuộc sống phong phú."
           ],
           "relationships": [
-            "がゆえに nối động lực với chú ý; そこで nối chú ý với tìm và nghi vấn.",
+            "がゆえに nối sự nhạy cảm với giới hạn hiểu biết với việc chú ý; そこで đưa sự chú ý ấy sang bước nhận diện và chất vấn điều mặc nhiên chấp nhận.",
             "このような仕方で hồi chỉ cách thực hành; điều kiện 積み重ねると dẫn tới thay đổi khả năng."
           ],
           "map": [
