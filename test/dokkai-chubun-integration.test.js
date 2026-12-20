@@ -3,6 +3,8 @@ import { createHash } from 'node:crypto'
 import test from 'node:test'
 import july from '../data/dokkai-training/v1/exams/2026-07.json' with {type:'json'}
 import december from '../data/dokkai-training/v1/exams/2025-12.json' with {type:'json'}
+import summer2025 from '../data/dokkai-training/v1/exams/2025-07.json' with {type:'json'}
+import winter2024 from '../data/dokkai-training/v1/exams/2024-12.json' with {type:'json'}
 import issues from '../data/dokkai-training/quality/issue-register.json' with {type:'json'}
 import { evidenceForQuestion } from '../src/dokkai-evidence.js'
 import { answerResult, errorLabels, moveReading, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
@@ -107,4 +109,22 @@ test('chubun falls back without sidecars and preserves source issues and mapping
   assert.deepEqual(evidenceForQuestion('n1-2026-07-q56').distractors.find(t=>t.optionId==='2'),{optionId:'2',targetId:null,status:'pending'})
   assert.deepEqual(issues.items.filter(e=>/^DATA-0[1-6]$/.test(e.id)).map(e=>e.status),
     ['open','open','closed','open','open','verified'])
+})
+
+test('consolidated inventory distinguishes protected short passages, question instances and unique passages', () => {
+  const short = [...july.items.slice(0,4),...december.items,...summer2025.items,...winter2024.items]
+  const all = [...short,...chubun]
+  const readingCounts = items => [
+    items.length,
+    items.flatMap(item=>item.analysis.sentences).length,
+    items.flatMap(item=>item.analysis.sentences).flatMap(sentence=>sentence.chunks).length,
+    items.flatMap(item=>item.analysis.syntax).filter(entry=>entry.presentation?.structureMap).length
+  ]
+  const counts = items => [...readingCounts(items),items.flatMap(item=>item.analysis.questionAnalysis.options).length]
+  const unique = items => [...new Map(items.map(item=>[item.passageId,item])).values()]
+  assert.deepEqual(counts(short),[16,80,287,80,64])
+  assert.deepEqual(counts(chubun),[8,96,348,96,32])
+  assert.deepEqual(counts(all),[24,176,635,176,96])
+  assert.deepEqual(readingCounts(unique(chubun)),[4,48,174,48])
+  assert.deepEqual(readingCounts(unique(all)),[20,128,461,128])
 })
