@@ -5,6 +5,7 @@ import july from '../data/dokkai-training/v1/exams/2026-07.json' with {type:'jso
 import december from '../data/dokkai-training/v1/exams/2025-12.json' with {type:'json'}
 import summer2025 from '../data/dokkai-training/v1/exams/2025-07.json' with {type:'json'}
 import winter2024 from '../data/dokkai-training/v1/exams/2024-12.json' with {type:'json'}
+import summer2024 from '../data/dokkai-training/v1/exams/2024-07.json' with {type:'json'}
 import issues from '../data/dokkai-training/quality/issue-register.json' with {type:'json'}
 import { evidenceForQuestion } from '../src/dokkai-evidence.js'
 import { answerResult, errorLabels, moveReading, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
@@ -112,7 +113,8 @@ test('chubun falls back without sidecars and preserves source issues and mapping
 })
 
 test('consolidated inventory distinguishes protected short passages, question instances and unique passages', () => {
-  const short = [...july.items.slice(0,4),...december.items,...summer2025.items,...winter2024.items]
+  const historical = [...july.items.slice(0,4),...december.items,...summer2025.items,...winter2024.items]
+  const short = [...historical,...summer2024.items]
   const all = [...short,...chubun]
   const readingCounts = items => [
     items.length,
@@ -122,9 +124,10 @@ test('consolidated inventory distinguishes protected short passages, question in
   ]
   const counts = items => [...readingCounts(items),items.flatMap(item=>item.analysis.questionAnalysis.options).length]
   const unique = items => [...new Map(items.map(item=>[item.passageId,item])).values()]
-  assert.deepEqual(counts(short),[16,80,287,80,64])
+  assert.deepEqual(counts(historical),[16,80,287,80,64])
+  assert.deepEqual(counts(short),[20,99,350,99,80])
   assert.deepEqual(counts(chubun),[8,96,348,96,32])
-  assert.deepEqual(counts(all),[24,176,635,176,96])
+  assert.deepEqual(counts(all),[28,195,698,195,112])
   assert.deepEqual(readingCounts(unique(chubun)),[4,48,174,48])
-  assert.deepEqual(readingCounts(unique(all)),[20,128,461,128])
+  assert.deepEqual(readingCounts(unique(all)),[24,147,524,147])
 })

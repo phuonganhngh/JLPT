@@ -127,8 +127,14 @@ test('production exams remain byte-identical and the five batches reconcile', ()
   ]
   const baseline = periods.flatMap((period,i)=>{
     const original=readExam(period)
-    assert.equal(sha(original),hashes[i])
-    return validateExam(JSON.parse(original),period).items
+    const exam=validateExam(JSON.parse(original),period)
+    if (period!=='2026-07') {
+      assert.equal(sha(original),hashes[i])
+      return exam.items
+    }
+    const approved=exam.items.filter(item=>item.number>=45 && item.number<=48)
+    assert.equal(sha(JSON.stringify({...exam,items:approved},null,2)+'\n'),hashes[i])
+    return approved
   })
   const counts = items => {
     const sentences=items.flatMap(item=>item.analysis.sentences)
@@ -168,8 +174,13 @@ test('new question work starts without prior protocol, answer, reveal or activit
 })
 
 test('all eight protected lessons resolve alongside Batch 05 fallback', () => {
-  const supported = ['2026-07','2025-12'].flatMap(period=>validateExam(JSON.parse(readExam(period)),period).items)
+  const july=validateExam(JSON.parse(readExam('2026-07')),'2026-07').items
+  const december=validateExam(JSON.parse(readExam('2025-12')),'2025-12').items
+  const supported=[...july,...december].filter(item=>item.number>=45 && item.number<=48)
+  const chubun=july.filter(item=>item.number>=49 && item.number<=56)
   assert.equal(supported.length,8)
   assert(supported.every(item=>resolvePedagogy(item)))
+  assert.equal(chubun.length,8)
+  assert(chubun.every(item=>resolvePedagogy(item)===null))
   assert(batch.items.every(item=>resolvePedagogy(item)===null))
 })
