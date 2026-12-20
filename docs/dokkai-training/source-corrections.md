@@ -29,3 +29,14 @@ Checkpoint `ec4bd2446bb7340d1ca71cf073be280f6f3f25f5`. Ảnh theo đường dẫ
 | B04-S04 | 15 | Xác nhận p015 bắt đầu 問題9・中文. Batch 04 kết thúc ở Q48 trên p014. |
 
 Đáp án ③④①② khớp `mondai-08.json` và `answers.json` tại checkpoint Master Library. Bảng đáp án tham chiếu nằm ở trang 30 của PDF đáp án riêng.
+
+## Batch 05 · N1・2024-07・問題8
+
+| Mã | Trang PDF | Đối chiếu và cách lưu |
+|---|---|---|
+| B05-S01 | 11 | Giữ chỉ dẫn in `次の(1)から(5)の文章` trong `sourceNotes` của Q45, chuẩn hóa khoảng trắng dàn trang. Phần này có bốn bài. |
+| B05-S02 | 13 | Tách furigana `うたぐ` khỏi thân bài. Giữ từ gốc `疑り深い`. |
+| B05-S03 | 14 | Khôi phục Q48 theo cột từ phải sang trái, đọc trong cột từ trên xuống. Giữ sáu câu, gồm `自立しているのだ、と考える` và chuỗi nguyên nhân ở câu cuối. |
+| B05-S04 | 15 | Xác nhận p015 bắt đầu 問題9・中文. Batch 05 chỉ lưu Q45–48 từ p011–p014. |
+
+Đáp án Q45–48 là ④③②③ theo `mondai-08.json` và `answers.json` tại checkpoint Master Library. Trang 29 là trang tham chiếu của PDF đáp án riêng.

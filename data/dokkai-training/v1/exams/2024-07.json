@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": "1.0",
+  "level": "N1",
+  "period": "2024-07",
+  "category": "短文",
+  "source": {
+    "checkpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+    "path": "data/n1-exam-master/exams/2024-07/mondai-08.json"
+  },
+  "items": [
+    {
+      "passageId": "n1-2024-07-s08-p01",
+      "questionId": "n1-2024-07-q45",
+      "number": 45,
+      "source": {
+        "pdf": "15. N1 7.2024.pdf",
+        "pages": [
+          11
+        ],
+        "images": [
+          "images/2024-07/p011.webp"
+        ],
+        "answerPages": [
+          29
+        ]
+      },
+      "passage": "(1)\n\n「練習ではできていなかったのに、試合では技を成功させられた」などという場合に「すごいね」とほめられると、「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」と思ってしまいがちです。\n\n本番に強いのは悪いことではありませんが、練習でしっかりできていないことを「本番になればきっとできるだろう」と考えるのは、甘いと言わざるを得ません。そのようなスタンスでは、トップクラスの結果を出すことはとうていできないでしょう。\n\n真の実力をつけるには、やはり練習でも常に全力投球する姿勢が必要です。",
+      "question": "筆者の考えに合うのはどれか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "本当に実力があれば、練習でできなかったことでも試合でできる。"
+        },
+        {
+          "id": "2",
+          "text": "全力で練習したから試合でも成功するというのは、甘い考えだ。"
+        },
+        {
+          "id": "3",
+          "text": "練習でしっかりできていても、試合で実力を発揮するのは難しい。"
+        },
+        {
+          "id": "4",
+          "text": "練習にも全力で取り組まなければ、試合でいい結果は出せない。"
+        }
+      ],
+      "correctAnswer": "4",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "「練習ではできていなかったのに、試合では技を成功させられた」などという場合に「すごいね」とほめられると、「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」と思ってしまいがちです。",
+            "chunks": [
+              {
+                "text": "「練習ではできていなかったのに、",
+                "meaning": "«Dù lúc tập chưa làm được,",
+                "grammarSignals": [
+                  "できていなかった phủ định việc đã làm được động tác khi tập trong quá khứ; のに báo vế nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều xảy ra ngoài dự kiến."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "«Dù lúc tập chưa làm được…",
+                "reanalysis": []
+              },
+              {
+                "text": "試合では技を成功させられた」などという場合に",
+                "meaning": "Lúc thi lại có thể thực hiện thành công động tác», trong những dịp như vậy",
+                "grammarSignals": [
+                  "では đối chiếu hai hoàn cảnh. などという場合に gói cả tình huống: lúc tập chưa làm được nhưng trong trận đã làm thành công."
+                ],
+                "dependencies": [
+                  "のに nối tình trạng chưa làm được khi tập với kết quả bất ngờ khi thi; cả hai nằm trong 場合に."
+                ],
+                "prediction": [
+                  "Chờ việc xảy ra với người trong tình huống ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong dịp tập chưa được nhưng lúc thi lại làm thành công…",
+                "reanalysis": []
+              },
+              {
+                "text": "「すごいね」とほめられると、",
+                "meaning": "Khi được khen «Giỏi quá!»",
+                "grammarSignals": [
+                  "と đầu dẫn lời khen; と sau đặt tác nhân khởi phát."
+                ],
+                "dependencies": [
+                  "場合に gắn với hoàn cảnh của ほめられる; と sau ほめられる mở phản ứng còn chờ."
+                ],
+                "prediction": [
+                  "Chờ phản ứng khi được khen."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi được khen vì thành công bất ngờ ở trận đấu…",
+                "reanalysis": []
+              },
+              {
+                "text": "「私は本番に強いから、",
+                "meaning": "«Vì mình giỏi lúc thi thật,",
+                "grammarSignals": [
+                  "Dấu mở trích dẫn đổi sang tiếng nói của người được khen; から đặt lý do họ tự nêu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết luận mà người ấy rút ra."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Được khen như vậy, người ấy tự lấy lý do «mình giỏi lúc thi thật…",
+                "reanalysis": []
+              },
+              {
+                "text": "練習はそこそこにして、本番で勝負をかければいい」と",
+                "meaning": "Cứ tập vừa phải rồi dốc vào cuộc thi là được».",
+                "grammarSignals": [
+                  "ばいい biểu thị mức được coi là đủ trong lời tự nhủ; と đánh dấu toàn bộ phát biểu đang chờ động từ dẫn."
+                ],
+                "dependencies": [
+                  "私は本番に強いから、 → 本番で勝負をかければいい: Lý do người được khen tự đưa ra.",
+                  "練習はそこそこにして、 → 本番で勝負をかければいい: Việc tập vừa phải nằm trong lời tự nhủ, nối với kế hoạch cho lúc thi."
+                ],
+                "prediction": [
+                  "Chờ động từ cho biết thái độ với lời tự nhủ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi được khen vì làm thành công trong trận dù lúc tập chưa được, câu đưa ra lời tự nhủ: «Mình mạnh lúc thi thật, nên cứ tập vừa phải rồi dốc vào lúc thi là đủ»…",
+                "reanalysis": []
+              },
+              {
+                "text": "思ってしまいがちです。",
+                "meaning": "Dễ rơi vào cách nghĩ ấy.",
+                "grammarSignals": [
+                  "がち nêu xu hướng; てしまう đánh dấu sự trượt vào cách nghĩ không mong muốn."
+                ],
+                "dependencies": [
+                  "から nêu lý do trong lời tự nhủ; toàn bộ 「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」 là bổ ngữ trích dẫn của 思う qua と."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời tự nhủ được đặt thành một xu hướng dễ mắc, chưa phải đánh giá của tác giả về lựa chọn ấy."
+                ],
+                "logicModality": [
+                  "Lời khen là điều kiện làm nảy sinh một cách tự biện hộ dễ mắc. Hai lời trích thuộc tình huống và suy nghĩ của người được khen, không phải lời khuyên của tác giả."
+                ],
+                "cumulativeMeaning": "Sau một lần thi thành công dù lúc tập chưa được, lời khen dễ khiến người ta tự nhủ chỉ cần tập vừa phải vì mình giỏi lúc thi thật.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "本番に強いのは悪いことではありませんが、練習でしっかりできていないことを「本番になればきっとできるだろう」と考えるのは、甘いと言わざるを得ません。",
+            "chunks": [
+              {
+                "text": "本番に強いのは悪いことではありませんが、",
+                "meaning": "Giỏi lúc thi thật không có gì xấu, nhưng…",
+                "grammarSignals": [
+                  "悪いことではありません phủ định đánh giá là xấu; が nối nhượng bộ với phần còn chờ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ giới hạn của sự nhượng bộ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tác giả thừa nhận giỏi lúc thi là ưu thế, nhưng…",
+                "reanalysis": []
+              },
+              {
+                "text": "練習でしっかりできていないことを",
+                "meaning": "Điều chưa làm thật chắc trong lúc tập",
+                "grammarSignals": [
+                  "しっかりできていない chỉ việc chưa làm chắc khi tập; こと danh hóa điều ấy và を để ngỏ cách nó được đánh giá."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách người tập nhìn nhận điểm còn yếu."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù giỏi khi thi, vẫn còn những điều lúc tập chưa làm chắc…",
+                "reanalysis": []
+              },
+              {
+                "text": "「本番になればきっとできるだろう」と考えるのは、",
+                "meaning": "Việc nghĩ «tới lúc thi chắc sẽ làm được»",
+                "grammarSignals": [
+                  "だろう nằm trong lời suy đoán được trích; のは đưa toàn bộ hành vi suy nghĩ lên làm đề mục."
+                ],
+                "dependencies": [
+                  "練習でしっかりできていないことを → 「本番になればきっとできるだろう」と考えるのは、: Đối tượng của suy nghĩ bị đánh giá."
+                ],
+                "prediction": [
+                  "Chờ tác giả đánh giá cách nghĩ đó."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Giỏi lúc thi thật không có gì xấu. Tuy nhiên, đối với điều chưa làm chắc lúc tập, câu đang đặt việc tự nghĩ «đến khi thi chắc sẽ làm được» làm đề mục…",
+                "reanalysis": []
+              },
+              {
+                "text": "甘いと言わざるを得ません。",
+                "meaning": "Phải nói là quá dễ dãi.",
+                "grammarSignals": [
+                  "甘い là nội dung đánh giá; 言わざるを得ない là cách nói «không thể không nói», biểu thị sự bắt buộc phải đánh giá."
+                ],
+                "dependencies": [
+                  "が nối nhượng bộ về ưu thế khi thi với đánh giá 甘い ở mệnh đề chính.",
+                  "練習でしっかりできていないことを là đối tượng của kỳ vọng trong 考える.",
+                  "～と考えるのは là đề mục được đánh giá 甘い."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Điều bị gọi là dễ dãi chính là dự báo thi sẽ được dù tập chưa chắc, không phải đặc điểm thi tốt."
+                ],
+                "logicModality": [
+                  "Tác giả nhận xét kỳ vọng chưa có cơ sở là dễ dãi. 言わざるを得ません biểu thị đánh giá khó tránh, không phủ định việc nói."
+                ],
+                "cumulativeMeaning": "Giỏi lúc thi không có gì xấu, nhưng trông chờ thi sẽ làm được việc chưa chắc lúc tập là quá dễ dãi.",
+                "reanalysis": [
+                  "Điều bị gọi là dễ dãi chính là dự báo thi sẽ được dù tập chưa chắc, không phải đặc điểm thi tốt."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "そのようなスタンスでは、トップクラスの結果を出すことはとうていできないでしょう。",
+            "chunks": [
+              {
+                "text": "そのようなスタンスでは、",
+                "meaning": "Với thái độ như vậy",
+                "grammarSignals": [
+                  "そのような gọi lại cách nghĩ vừa bị phê bình; では đặt hoàn cảnh."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hệ quả của cách nghĩ ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu giữ thái độ tập chưa chắc mà chỉ trông vào lúc thi…",
+                "reanalysis": []
+              },
+              {
+                "text": "トップクラスの結果を出すことは",
+                "meaning": "Việc đạt kết quả hàng đầu",
+                "grammarSignals": [
+                  "こと danh hóa việc đạt kết quả; は đặt việc ấy làm đề mục."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đánh giá khả năng đạt kết quả."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Với thái độ đó, xét khả năng đạt kết quả hàng đầu…",
+                "reanalysis": []
+              },
+              {
+                "text": "とうていできないでしょう。",
+                "meaning": "Hẳn khó lòng làm được.",
+                "grammarSignals": [
+                  "とうてい đi với phủ định mạnh; でしょう trình bày nhận định dự đoán."
+                ],
+                "dependencies": [
+                  "そのようなスタンスでは、 → とうていできないでしょう。: Hoàn cảnh, hồi chỉ thái độ tập không chắc mà trông vào lúc thi.",
+                  "トップクラスの結果を出すことは → とうていできないでしょう。: Đề mục: việc đạt kết quả hàng đầu."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Khả năng đạt kết quả hàng đầu bị phủ định mạnh trong đúng hoàn cảnh vừa hồi chỉ."
+                ],
+                "logicModality": [
+                  "そのような hồi chỉ thái độ xem nhẹ tập luyện và trông vào lúc thi. とうてい～ない phủ định mạnh khả năng đạt kết quả hàng đầu trong thái độ đó."
+                ],
+                "cumulativeMeaning": "Với thái độ trông cậy vào lúc thi thay vì tập chắc, hẳn khó lòng đạt kết quả hàng đầu.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "真の実力をつけるには、やはり練習でも常に全力投球する姿勢が必要です。",
+            "chunks": [
+              {
+                "text": "真の実力をつけるには、",
+                "meaning": "Để xây dựng thực lực thật sự",
+                "grammarSignals": [
+                  "には đặt mục tiêu cần đạt."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều cần cho mục tiêu ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Muốn có thực lực thật sự…",
+                "reanalysis": []
+              },
+              {
+                "text": "やはり練習でも常に全力投球する姿勢が",
+                "meaning": "Thái độ luôn dốc hết sức ngay cả khi luyện tập…",
+                "grammarSignals": [
+                  "でも mở phạm vi tới luyện tập; 全力投球する bổ nghĩa 姿勢; が chờ vị ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả xác định vai trò của thái độ này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Muốn xây dựng thực lực, điều đang được xét là thái độ luôn dốc sức ngay cả lúc tập…",
+                "reanalysis": []
+              },
+              {
+                "text": "必要です。",
+                "meaning": "Là điều cần thiết.",
+                "grammarSignals": [
+                  "必要 chỉ điều kiện cần cho mục đích đã nêu."
+                ],
+                "dependencies": [
+                  "真の実力をつけるには、 → 必要です。: Mục tiêu của điều kiện cần.",
+                  "練習でも常に全力投球する姿勢が → 必要です。: Chủ thể của 必要; định ngữ nêu thái độ dốc sức."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vị ngữ xác định sự dốc sức trong luyện tập là điều cần để có thực lực."
+                ],
+                "logicModality": [
+                  "には nêu mục tiêu, 必要 nêu điều cần để hình thành thực lực, không bảo đảm chiến thắng."
+                ],
+                "cumulativeMeaning": "Muốn có thực lực thật sự, cần thái độ luôn dốc hết sức cả khi tập luyện.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "「～のに、～られた」などという場合に～とほめられると、「～から、～にして、～ばいい」と思ってしまいがちです。",
+            "modifiers": [],
+            "dependencies": [
+              "のに nối nhượng bộ với thành công bất ngờ; toàn bộ lời dẫn thuộc などという場合に.",
+              "場合に gắn với việc được khen; ほめられると là tác nhân của 思う.",
+              "から nêu lý do trong lời tự nhủ; toàn bộ 「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」 là bổ ngữ trích dẫn của 思う qua と."
+            ],
+            "negationScope": [
+              "できていなかった phủ định việc đã làm được động tác khi luyện tập, trong quá khứ; không phủ định khả năng trong trận đấu."
+            ],
+            "conditions": [
+              "などという場合に đặt hoàn cảnh được khen; と sau ほめられる là yếu tố khởi phát suy nghĩ. ばいい là điều được coi là đủ bên trong suy nghĩ ấy."
+            ],
+            "contrast": [
+              "のに nhượng bộ kết quả chưa đạt khi tập trước thành công bất ngờ lúc thi; hai vế cùng nằm trong tình huống được dẫn."
+            ],
+            "logic": [
+              "Lời khen là điều kiện làm nảy sinh một cách tự biện hộ dễ mắc. Hai lời trích thuộc tình huống và suy nghĩ của người được khen, không phải lời khuyên của tác giả."
+            ],
+            "modality": [
+              "ばいい nêu sự đủ theo người tự nhủ. がち nêu xu hướng dễ mắc theo tác giả, chỉ xuất hiện ở cuối."
+            ],
+            "presentation": {
+              "skeleton": "「～のに、～られた」などという場合に～とほめられると、「～から、～にして、～ばいい」と思ってしまいがちです。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "練習ではできていなかったのに、",
+                  "role": "Chưa thực hiện được trong lúc tập; nhượng bộ."
+                },
+                {
+                  "id": "part-2",
+                  "text": "試合では技を成功させられた",
+                  "role": "Thành công bất ngờ trong trận đấu."
+                },
+                {
+                  "id": "part-3",
+                  "text": "などという場合に",
+                  "role": "Gói toàn bộ tình huống vừa dẫn, làm bối cảnh được khen."
+                },
+                {
+                  "id": "part-4",
+                  "text": "「すごいね」とほめられると、",
+                  "role": "Điều kiện khởi phát khi được khen."
+                },
+                {
+                  "id": "part-5",
+                  "text": "「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」と",
+                  "role": "Toàn bộ bổ ngữ của 思う: から nêu lý do tự gán; ばいい xem việc tập vừa phải và dốc vào trận là đủ; と dẫn toàn lời."
+                },
+                {
+                  "id": "part-6",
+                  "text": "思ってしまいがちです。",
+                  "role": "Vị ngữ chỉ xu hướng dễ nghĩ cả lời vừa dẫn."
+                }
+              ],
+              "scope": {
+                "label": "譲歩・場面・引用",
+                "explanation": "のに nhượng bộ trong tình huống được nêu bằng 場合に. Lời khen khởi phát toàn bộ suy nghĩ tự biện hộ; がち mới xác định xu hướng, không phải lời khuyên của tác giả."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "練習ではできていなかったのに、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "試合では技を成功させられた",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "などという場合に",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "「すごいね」とほめられると、",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "「私は本番に強いから、練習はそこそこにして、本番で勝負をかければいい」と",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 62
+                  },
+                  {
+                    "id": "part-6",
+                    "text": "思ってしまいがちです。",
+                    "x": 36,
+                    "y": 360,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-6",
+                    "kind": "condition",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 229
+                      },
+                      {
+                        "x": 12,
+                        "y": 381
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-5",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 412
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "～のは悪いことではありませんが、～と考えるのは、甘いと言わざるを得ません。",
+            "modifiers": [],
+            "dependencies": [
+              "が nối nhượng bộ về ưu thế khi thi với đánh giá 甘い ở mệnh đề chính.",
+              "練習でしっかりできていないことを là đối tượng của kỳ vọng trong 考える.",
+              "～と考えるのは là đề mục được đánh giá 甘い."
+            ],
+            "negationScope": [
+              "悪いことではありません phủ định đánh giá là xấu, không phủ định ưu thế khi thi.",
+              "しっかりできていない chỉ việc chưa thực hiện chắc chắn trong lúc tập."
+            ],
+            "conditions": [],
+            "contrast": [
+              "が nhượng bộ ưu thế khi thi, rồi phê phán kỳ vọng dùng ưu thế đó để bù cho việc chưa tập chắc."
+            ],
+            "logic": [
+              "が nhượng bộ về ưu thế khi thi, rồi bác phán đoán cho rằng động tác chưa làm chắc lúc tập sẽ tự nhiên thành công lúc thi."
+            ],
+            "modality": [
+              "だろう là suy đoán được trích. 言わざるを得ません là cách nói về sự bắt buộc phải đánh giá, không phải phủ định thông thường của 言う."
+            ],
+            "presentation": {
+              "skeleton": "～のは悪いことではありませんが、～と考えるのは、甘いと言わざるを得ません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "本番に強いのは悪いことではありませんが、",
+                  "role": "Nhượng bộ: việc giỏi lúc thi không bị đánh giá là xấu."
+                },
+                {
+                  "id": "part-2",
+                  "text": "練習でしっかりできていないことを",
+                  "role": "Đối tượng của suy nghĩ bị đánh giá"
+                },
+                {
+                  "id": "part-3",
+                  "text": "「本番になればきっとできるだろう」と考えるのは、",
+                  "role": "Đề mục là hành vi trông chờ vào lúc thi"
+                },
+                {
+                  "id": "part-4",
+                  "text": "甘いと言わざるを得ません。",
+                  "role": "Đánh giá của tác giả về hành vi suy nghĩ"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・評価",
+                "explanation": "が giữ sự thừa nhận ưu thế khi thi và chuyển sang phê phán việc ỷ vào lúc thi dù lúc tập chưa làm chắc. 言わざるを得ません diễn đạt đánh giá khó tránh khỏi."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "本番に強いのは悪いことではありませんが、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "練習でしっかりできていないことを",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "「本番になればきっとできるだろう」と考えるのは、",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "甘いと言わざるを得ません。",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 260
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "そのようなスタンスでは、～ことはとうていできないでしょう。",
+            "modifiers": [],
+            "dependencies": [
+              "そのようなスタンスでは、 → とうていできないでしょう。: Hoàn cảnh, hồi chỉ thái độ tập không chắc mà trông vào lúc thi.",
+              "トップクラスの結果を出すことは → とうていできないでしょう。: Đề mục: việc đạt kết quả hàng đầu.",
+              "そのような → thái độ xem nhẹ thực hành và trông vào lúc thi."
+            ],
+            "negationScope": [
+              "そのような hồi chỉ thái độ xem nhẹ tập luyện và trông vào lúc thi. とうてい～ない phủ định mạnh khả năng đạt kết quả hàng đầu trong thái độ đó."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "そのような hồi chỉ thái độ xem nhẹ tập luyện và trông vào lúc thi. とうてい～ない phủ định mạnh khả năng đạt kết quả hàng đầu trong thái độ đó."
+            ],
+            "modality": [
+              "そのような hồi chỉ thái độ xem nhẹ tập luyện và trông vào lúc thi. とうてい～ない phủ định mạnh khả năng đạt kết quả hàng đầu trong thái độ đó."
+            ],
+            "presentation": {
+              "skeleton": "そのようなスタンスでは、～ことはとうていできないでしょう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "そのようなスタンスでは、",
+                  "role": "Hoàn cảnh, hồi chỉ thái độ tập không chắc mà trông vào lúc thi"
+                },
+                {
+                  "id": "part-2",
+                  "text": "トップクラスの結果を出すことは",
+                  "role": "Đề mục: việc đạt kết quả hàng đầu"
+                },
+                {
+                  "id": "part-3",
+                  "text": "とうていできないでしょう。",
+                  "role": "Phủ định mạnh khả năng trong hoàn cảnh trước"
+                }
+              ],
+              "scope": {
+                "label": "指示・可能性",
+                "explanation": "そのような hồi chỉ thái độ xem nhẹ tập luyện và trông vào lúc thi. とうてい～ない phủ định mạnh khả năng đạt kết quả hàng đầu trong thái độ đó."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "そのようなスタンスでは、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "トップクラスの結果を出すことは",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "とうていできないでしょう。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 163
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 194
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "真の実力をつけるには、～する姿勢が必要です。",
+            "modifiers": [],
+            "dependencies": [
+              "真の実力をつけるには、 → 必要です。: Mục tiêu của điều kiện cần.",
+              "練習でも常に全力投球する姿勢が → 必要です。: Chủ thể của 必要; định ngữ nêu thái độ dốc sức."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "には nêu mục tiêu, 必要 nêu điều cần để hình thành thực lực, không bảo đảm chiến thắng."
+            ],
+            "contrast": [],
+            "logic": [
+              "には nêu mục tiêu, 必要 nêu điều cần để hình thành thực lực, không bảo đảm chiến thắng."
+            ],
+            "modality": [
+              "には nêu mục tiêu, 必要 nêu điều cần để hình thành thực lực, không bảo đảm chiến thắng."
+            ],
+            "presentation": {
+              "skeleton": "真の実力をつけるには、～する姿勢が必要です。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "真の実力をつけるには、",
+                  "role": "Mục tiêu của điều kiện cần"
+                },
+                {
+                  "id": "part-2",
+                  "text": "練習でも常に全力投球する姿勢が",
+                  "role": "Chủ thể của 必要; định ngữ nêu thái độ dốc sức"
+                },
+                {
+                  "id": "part-3",
+                  "text": "必要です。",
+                  "role": "Vị ngữ nêu tính cần thiết"
+                }
+              ],
+              "scope": {
+                "label": "必要条件",
+                "explanation": "には nêu mục tiêu, 必要 nêu điều cần để hình thành thực lực, không bảo đảm chiến thắng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "真の実力をつけるには、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "練習でも常に全力投球する姿勢が",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "必要です。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 163
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 194
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Đặt tình huống và lời tự nhủ dễ nảy sinh sau lời khen.",
+            "Câu 2. Tách việc giỏi khi thi khỏi việc trông chờ vào nó để bù cho tập chưa chắc.",
+            "Câu 3. Nêu hệ quả của thái độ bị bác đối với kết quả hàng đầu.",
+            "Câu 4. Chốt điều cần để có thực lực."
+          ],
+          "argument": [
+            "Tình huống và lời tự biện hộ được dẫn trước để tạo đối tượng phản biện.",
+            "Sau nhượng bộ, tác giả bác sự ỷ lại vào lúc thi rồi nêu thái độ cần thiết."
+          ],
+          "authorView": "Muốn hình thành thực lực, cần dốc hết sức cả khi luyện tập.",
+          "implications": [
+            "Đây là điều cần, không bảo đảm mọi người luyện hết sức đều thành công."
+          ],
+          "relationships": [
+            "そのような ở S3 gọi lại cách tự nhủ ở S1 đã được phê bình ở S2.",
+            "S1 là lời được dẫn; S2–S4 là đánh giá của tác giả."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "自己正当化への反論"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "そのような：態度から帰結"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "帰結から必要条件"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の主張",
+          "evidence": [
+            {
+              "quote": "「本番になればきっとできるだろう」と考えるのは、甘いと言わざるを得ません",
+              "note": "Tác giả bác việc trông cậy vào lúc thi dù lúc tập chưa chắc."
+            },
+            {
+              "quote": "トップクラスの結果を出すことはとうていできないでしょう",
+              "note": "Đánh giá hệ quả khi giữ thái độ đã nêu, không bảo đảm kết quả theo chiều ngược lại."
+            },
+            {
+              "quote": "練習でも常に全力投球する姿勢が必要です",
+              "note": "Nêu trực tiếp yêu cầu dốc hết sức cả khi luyện tập."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Lặp logic trong lời tự nhủ ở câu 1, trong khi câu 2 đánh giá trông chờ thi làm được điều chưa chắc lúc tập là 甘い.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đổi đối tượng bị phê bình. Tác giả gọi việc trông cậy vào lúc thi khi tập chưa chắc là dễ dãi, không phê bình việc đã tập hết sức.",
+              "errorCodes": [
+                "E07",
+                "E08"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Đưa vào khó khăn khi phát huy năng lực dù đã tập chắc; đoạn bàn về hậu quả của việc xem nhẹ tập luyện.",
+              "errorCodes": [
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Đúng. Tác giả cho rằng xem nhẹ luyện tập thì khó đạt kết quả cao và nhấn mạnh thái độ dốc sức cả khi tập.",
+              "errorCodes": []
+            }
+          ],
+          "errorCodes": [
+            "E07",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "本番",
+              "explanation": "Lúc làm thật hay thi thật, đối chiếu với luyện tập.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "そこそこ",
+              "explanation": "Ở mức vừa phải; trong lời tự nhủ, người nói tự cho mức tập ấy là đủ.",
+              "errorCodes": [
+                "E01",
+                "E08"
+              ]
+            },
+            {
+              "term": "全力投球",
+              "explanation": "Dốc toàn bộ sức lực vào việc đang làm.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～のに",
+              "explanation": "Nhượng bộ trong lời dẫn; kết quả thi được đặt đối lập với tình hình luyện tập.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～ざるを得ない",
+              "explanation": "Không thể tránh việc phải làm hoặc đánh giá như thế.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～には～が必要",
+              "explanation": "Đặt đích cần đạt rồi nêu điều cần thiết, không bảo đảm kết quả.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Muốn hình thành thực lực, cần dốc hết sức cả khi luyện tập.",
+          "checklist": [
+            {
+              "text": "Đọc lại và đánh dấu đâu là lời tự nhủ, đâu là đánh giá của tác giả.",
+              "errorCodes": [
+                "E07",
+                "E08"
+              ]
+            },
+            {
+              "text": "Giải thích điều kiện cần của câu cuối mà không biến thành bảo đảm thành công.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "問題 8 次の(1)から(5)の文章を読んで、後の問いに対する答えとして最もよいものを、 1・2・3・4 から一つ選びなさい。",
+        "B05-S01：印刷された指示は(1)から(5)だが、問題8の掲載本文は(1)から(4)まで。"
+      ]
+    },
+    {
+      "passageId": "n1-2024-07-s08-p02",
+      "questionId": "n1-2024-07-q46",
+      "number": 46,
+      "source": {
+        "pdf": "15. N1 7.2024.pdf",
+        "pages": [
+          12
+        ],
+        "images": [
+          "images/2024-07/p012.webp"
+        ],
+        "answerPages": [
+          29
+        ]
+      },
+      "passage": "(2)\n\n感情とは、単純な生理的な反応のことではありません。電車のなかで足を踏まれても、踏んだ相手の自分への対応によって、怒りになったりならなかったりします。自分が痛い思いをしても、ときに(注)相手の方に同情しさえします。人が感じる怒りとは、自分が傷つけられたという実感に加えて、その傷つける振る舞いが不当であるという判断も含まれているのです。このように感情は、じつは価値判断に基づいているのであり、すでにそこには思考があるのです。",
+      "question": "感情について、筆者はどのように述べているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "感情は生理的な反応より思考の影響が大きい。"
+        },
+        {
+          "id": "2",
+          "text": "感情は相手の対応ではなく自分の実感で決まる。"
+        },
+        {
+          "id": "3",
+          "text": "感情は実感だけではなく価値判断も含む。"
+        },
+        {
+          "id": "4",
+          "text": "感情は思考より先に生まれるものである。"
+        }
+      ],
+      "correctAnswer": "3",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "感情とは、単純な生理的な反応のことではありません。",
+            "chunks": [
+              {
+                "text": "感情とは、",
+                "meaning": "Nói đến cảm xúc",
+                "grammarSignals": [
+                  "とは đặt thuật ngữ làm đề mục định nghĩa."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả xác định phạm vi khái niệm."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nói đến cảm xúc…",
+                "reanalysis": []
+              },
+              {
+                "text": "単純な生理的な反応のことではありません。",
+                "meaning": "Không phải chỉ là một phản ứng sinh lý đơn giản.",
+                "grammarSignals": [
+                  "ではありません phủ định cách đồng nhất."
+                ],
+                "dependencies": [
+                  "感情とは、 → 単純な生理的な反応のことではありません。: Đề mục cần định nghĩa."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Tác giả bác sự đồng nhất với phản ứng sinh lý đơn thuần; bản chất cụ thể vẫn cần giải thích."
+                ],
+                "logicModality": [
+                  "ではありません phủ định việc đồng nhất cảm xúc với phản ứng sinh lý đơn thuần, không phủ nhận cơ thể có phản ứng."
+                ],
+                "cumulativeMeaning": "Cảm xúc không thể đồng nhất với phản ứng sinh lý đơn thuần.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "電車のなかで足を踏まれても、踏んだ相手の自分への対応によって、怒りになったりならなかったりします。",
+            "chunks": [
+              {
+                "text": "電車のなかで足を踏まれても、",
+                "meaning": "Dù bị giẫm chân trên tàu",
+                "grammarSignals": [
+                  "bị động 踏まれる đặt người chịu tác động; ても giữ tình huống nhưng mở khả năng khác nhau."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều biến đổi dù tình huống giống nhau."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù đều bị giẫm chân trên tàu…",
+                "reanalysis": []
+              },
+              {
+                "text": "踏んだ相手の自分への対応によって、",
+                "meaning": "Tùy cách người giẫm cư xử với mình",
+                "grammarSignals": [
+                  "踏んだ bổ nghĩa 相手; への chỉ đối tượng hướng tới của 対応."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết quả phụ thuộc cách đối xử."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Vẫn là bị giẫm chân, nhưng tùy người giẫm đối xử với mình ra sao…",
+                "reanalysis": []
+              },
+              {
+                "text": "怒りになったりならなかったりします。",
+                "meaning": "Có thể nổi giận hoặc không.",
+                "grammarSignals": [
+                  "たり～なかったり nêu hai khả năng đối lập."
+                ],
+                "dependencies": [
+                  "踏まれても giữ việc bị giẫm chân làm nền nhượng bộ.",
+                  "対応によって xác định cách đối xử là yếu tố làm kết quả giận hoặc không giận thay đổi."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cùng bị giẫm chân nhưng hệ quả giận có thể thay đổi theo cách đối phương cư xử."
+                ],
+                "logicModality": [
+                  "ならなかったり phủ định việc thành cơn giận ở một khả năng, đối chiếu với 怒りになったり; không phủ định bị giẫm chân hay cảm nhận đau."
+                ],
+                "cumulativeMeaning": "Dù bị giẫm chân trên tàu, phản ứng có thành giận hay không tùy cách người kia cư xử.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "自分が痛い思いをしても、ときに(注)相手の方に同情しさえします。",
+            "chunks": [
+              {
+                "text": "自分が痛い思いをしても、",
+                "meaning": "Dù chính mình bị đau",
+                "grammarSignals": [
+                  "自分が là chủ thể trải nghiệm; ても đặt nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ một phản ứng khác với điều dễ nghĩ từ cái đau."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù chính mình là người bị đau…",
+                "reanalysis": []
+              },
+              {
+                "text": "ときに(注)相手の方に",
+                "meaning": "Có lúc, đối với người kia",
+                "grammarSignals": [
+                  "ときに giới hạn tần suất; に chờ động từ hướng tới người kia."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ phản ứng hướng về đối phương."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù bị đau, có lúc người gặp chuyện lại hướng phản ứng về đối phương…",
+                "reanalysis": []
+              },
+              {
+                "text": "同情しさえします。",
+                "meaning": "Thậm chí còn cảm thông.",
+                "grammarSignals": [
+                  "さえ nhấn cả trường hợp cảm thông."
+                ],
+                "dependencies": [
+                  "痛い思いをしても giữ việc chính mình chịu đau làm nền nhượng bộ.",
+                  "相手の方に là đối tượng của 同情する.",
+                  "さえ nhấn cả phản ứng cảm thông vốn ngoài dự kiến."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Thêm trường hợp cảm thông dù đau, làm rõ rằng đau không bắt buộc dẫn đến giận."
+                ],
+                "logicModality": [
+                  "さえ đánh dấu mức ngoài dự kiến: dù chính mình chịu đau, đôi khi vẫn cảm thông với người kia."
+                ],
+                "cumulativeMeaning": "Dù chính mình đau, đôi khi còn có thể cảm thông với người kia.",
+                "reanalysis": [
+                  "Thêm trường hợp cảm thông dù đau, làm rõ rằng đau không bắt buộc dẫn đến giận."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "人が感じる怒りとは、自分が傷つけられたという実感に加えて、その傷つける振る舞いが不当であるという判断も含まれているのです。",
+            "chunks": [
+              {
+                "text": "人が感じる怒りとは、",
+                "meaning": "Xét sự giận mà con người cảm thấy",
+                "grammarSignals": [
+                  "人が感じる bổ nghĩa 怒り; とは đặt đối tượng giải thích."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ những yếu tố tạo nên cơn giận."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cơn giận mà người ta cảm thấy…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分が傷つけられたという実感に加えて、",
+                "meaning": "Ngoài cảm nhận mình đã bị tổn thương",
+                "grammarSignals": [
+                  "という nối mệnh đề bị động với 実感; に加えて báo thêm một yếu tố."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều ngoài cảm nhận bị tổn thương."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong cơn giận có cảm nhận mình bị tổn thương, và còn…",
+                "reanalysis": []
+              },
+              {
+                "text": "その傷つける振る舞いが不当である",
+                "meaning": "Hành vi gây tổn thương ấy là không chính đáng…",
+                "grammarSignals": [
+                  "その chỉ hành vi gây tổn thương vừa nhắc; が đánh dấu đối tượng được đánh giá trong mệnh đề."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách mệnh đề về hành vi được gắn vào cấu trúc bên ngoài."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Giữ cảm nhận mình bị tổn thương trong cơn giận; câu đưa thêm mệnh đề «hành vi gây tổn thương ấy là không chính đáng», còn chờ mệnh đề này được gắn vào thành phần nào.",
+                "reanalysis": []
+              },
+              {
+                "text": "という判断も含まれているのです。",
+                "meaning": "Cũng bao gồm phán đoán như thế.",
+                "grammarSignals": [
+                  "という đóng gói mệnh đề vào 判断; も cộng thêm vào 実感."
+                ],
+                "dependencies": [
+                  "自分が傷つけられた bổ nghĩa cho 実感 qua という.",
+                  "その傷つける振る舞いが不当である bổ nghĩa cho 判断 qua という."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Phần không chính đáng được xác định là phán đoán thêm vào cảm nhận bị tổn thương."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Cơn giận gồm cả cảm nhận mình bị tổn thương lẫn phán đoán rằng hành vi ấy không chính đáng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "このように感情は、じつは価値判断に基づいているのであり、すでにそこには思考があるのです。",
+            "chunks": [
+              {
+                "text": "このように感情は、",
+                "meaning": "Như vậy, cảm xúc",
+                "grammarSignals": [
+                  "このように hồi quy các ví dụ và phân tích vừa đọc."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ khái quát về cảm xúc."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Từ những ví dụ và phân tích cơn giận, xét cảm xúc nói chung…",
+                "reanalysis": []
+              },
+              {
+                "text": "じつは価値判断に基づいているのであり、",
+                "meaning": "Thực ra dựa trên phán đoán giá trị, và…",
+                "grammarSignals": [
+                  "に基づく chỉ cơ sở; のであり nối sang lời giải thích tiếp theo, không phải liên từ nguyên nhân ので."
+                ],
+                "dependencies": [
+                  "このように感情は、 → じつは価値判断に基づいているのであり、: Tổng kết các ví dụ và giải thích về cơn giận."
+                ],
+                "prediction": [
+                  "Chờ điều được suy ra từ việc có phán đoán giá trị."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cảm xúc thực ra dựa trên phán đoán giá trị, và nhận định này còn được triển khai…",
+                "reanalysis": []
+              },
+              {
+                "text": "すでにそこには思考があるのです。",
+                "meaning": "Trong đó đã có suy nghĩ.",
+                "grammarSignals": [
+                  "そこ chỉ trong cấu tạo cảm xúc vừa nêu; すでに đối lập với hiểu rằng suy nghĩ chỉ đến sau."
+                ],
+                "dependencies": [
+                  "のであり nối giải thích về cơ sở phán đoán giá trị với nhận định suy nghĩ đã có ngay trong cảm xúc.",
+                  "そこには là phạm vi tồn tại, hồi chỉ cảm xúc vừa phân tích.",
+                  "思考が là chủ thể của ある; のです đem sắc thái giải thích."
+                ],
+                "prediction": [],
+                "updates": [
+                  "そこ đặt suy nghĩ ngay trong cấu trúc cảm xúc, chứ không thiết lập bước suy nghĩ đến sau."
+                ],
+                "logicModality": [
+                  "このように tổng hợp ví dụ và lời giải thích về cơn giận; そこ chỉ trong chính cảm xúc dựa trên đánh giá ấy."
+                ],
+                "cumulativeMeaning": "Như vậy cảm xúc dựa trên phán đoán giá trị và ngay trong cảm xúc đã có suy nghĩ.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "感情とは、単純な生理的な反応のことではありません。",
+            "modifiers": [],
+            "dependencies": [
+              "感情とは、 → 単純な生理的な反応のことではありません。: Đề mục cần định nghĩa."
+            ],
+            "negationScope": [
+              "ではありません phủ định việc đồng nhất cảm xúc với phản ứng sinh lý đơn thuần, không phủ nhận cơ thể có phản ứng."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "ではありません phủ định việc đồng nhất cảm xúc với phản ứng sinh lý đơn thuần, không phủ nhận cơ thể có phản ứng."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "感情とは、単純な生理的な反応のことではありません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "感情とは、",
+                  "role": "Đề mục cần định nghĩa"
+                },
+                {
+                  "id": "part-2",
+                  "text": "単純な生理的な反応のことではありません。",
+                  "role": "Phủ định cách đồng nhất cảm xúc với phản ứng sinh lý đơn thuần"
+                }
+              ],
+              "scope": {
+                "label": "定義の否定",
+                "explanation": "ではありません phủ định việc đồng nhất cảm xúc với phản ứng sinh lý đơn thuần, không phủ nhận cơ thể có phản ứng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "感情とは、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "単純な生理的な反応のことではありません。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "～踏まれても、～対応によって、怒りになったりならなかったりします。",
+            "modifiers": [],
+            "dependencies": [
+              "踏まれても giữ việc bị giẫm chân làm nền nhượng bộ.",
+              "対応によって xác định cách đối xử là yếu tố làm kết quả giận hoặc không giận thay đổi."
+            ],
+            "negationScope": [
+              "ならなかったり phủ định việc thành cơn giận ở một khả năng, đối chiếu với 怒りになったり; không phủ định bị giẫm chân hay cảm nhận đau."
+            ],
+            "conditions": [],
+            "contrast": [
+              "ても giữ tình huống vật lý đã xảy ra và nêu kết quả không nhất thiết theo dự kiến."
+            ],
+            "logic": [
+              "Giữ cùng tình huống bị giẫm. によって chỉ yếu tố làm thay đổi kết quả; たり～なかったり chỉ hai khả năng."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～踏まれても、～対応によって、怒りになったりならなかったりします。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "電車のなかで足を踏まれても、",
+                  "role": "Nhượng bộ: sự việc vật lý được giữ cố định"
+                },
+                {
+                  "id": "part-2",
+                  "text": "踏んだ相手の自分への対応によって、",
+                  "role": "Yếu tố làm kết quả thay đổi"
+                },
+                {
+                  "id": "part-3",
+                  "text": "怒りになったりならなかったりします。",
+                  "role": "Hai khả năng của phản ứng cảm xúc"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・変動",
+                "explanation": "Việc bị giẫm chân giữ nguyên. Tùy cách người giẫm đáp lại, cảm giác có thể thành giận hoặc không. ならなかったり chỉ khả năng không thành giận."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "電車のなかで足を踏まれても、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "踏んだ相手の自分への対応によって、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "怒りになったりならなかったりします。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 163
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 194
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "～痛い思いをしても、～相手の方に同情しさえします。",
+            "modifiers": [],
+            "dependencies": [
+              "痛い思いをしても giữ việc chính mình chịu đau làm nền nhượng bộ.",
+              "相手の方に là đối tượng của 同情する.",
+              "さえ nhấn cả phản ứng cảm thông vốn ngoài dự kiến."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "ても giữ tình huống vật lý đã xảy ra và nêu kết quả không nhất thiết theo dự kiến."
+            ],
+            "logic": [
+              "ても giữ trải nghiệm đau; さえ nêu cả khả năng cảm thông vốn dễ bị bỏ qua."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～痛い思いをしても、～相手の方に同情しさえします。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "自分が痛い思いをしても、",
+                  "role": "Mệnh đề nhượng bộ, 自分 là chủ thể chịu đau"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ときに(注)相手の方に",
+                  "role": "Tần suất và đối tượng hướng tới"
+                },
+                {
+                  "id": "part-3",
+                  "text": "同情しさえします。",
+                  "role": "Vị ngữ biểu thị trường hợp vượt dự kiến"
+                }
+              ],
+              "scope": {
+                "label": "譲歩・極端例",
+                "explanation": "ても giữ trải nghiệm đau. さえ nhấn trường hợp không dễ đoán là thậm chí cảm thông với đối phương."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "自分が痛い思いをしても、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ときに(注)相手の方に",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "同情しさえします。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 163
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 194
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "人が感じる怒りとは、～という実感に加えて、～という判断も含まれているのです。",
+            "modifiers": [
+              "自分が傷つけられた bổ nghĩa cho 実感 qua という.",
+              "その傷つける振る舞いが不当である bổ nghĩa cho 判断 qua という."
+            ],
+            "dependencies": [
+              "人が感じる怒りとは、 → という判断も含まれているのです。: Đề mục được giải thích, 人が感じる bổ nghĩa 怒り.",
+              "自分が傷つけられたという実感に加えて、 → という判断も含まれているのです。: Lớp cảm nhận bị tổn thương.",
+              "その傷つける振る舞いが不当である → という判断も含まれているのです。: Mệnh đề bổ nghĩa cho 判断.",
+              "その傷つける振る舞い → hành vi làm người cảm nhận bị tổn thương."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "実感 là cảm nhận mình chịu tổn thương. 判断 đánh giá hành vi gây tổn thương là không chính đáng; も thêm lớp này."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "人が感じる怒りとは、～という実感に加えて、～という判断も含まれているのです。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "人が感じる怒りとは、",
+                  "role": "Đề mục được giải thích, 人が感じる bổ nghĩa 怒り"
+                },
+                {
+                  "id": "part-2",
+                  "text": "自分が傷つけられたという実感に加えて、",
+                  "role": "Lớp cảm nhận bị tổn thương"
+                },
+                {
+                  "id": "part-3",
+                  "text": "その傷つける振る舞いが不当である",
+                  "role": "Mệnh đề bổ nghĩa cho 判断"
+                },
+                {
+                  "id": "part-4",
+                  "text": "という判断も含まれているのです。",
+                  "role": "Lớp phán đoán được cộng vào cảm nhận"
+                }
+              ],
+              "scope": {
+                "label": "添加・判断",
+                "explanation": "実感 là cảm nhận mình chịu tổn thương. 判断 đánh giá hành vi gây tổn thương là không chính đáng; も thêm lớp này."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "人が感じる怒りとは、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "自分が傷つけられたという実感に加えて、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "その傷つける振る舞いが不当である",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "という判断も含まれているのです。",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 14,
+                        "y": 31
+                      },
+                      {
+                        "x": 14,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-4",
+                    "kind": "parallel",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 346,
+                        "y": 97
+                      },
+                      {
+                        "x": 346,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 260
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "このように感情は、～判断に基づいているのであり、すでにそこには思考があるのです。",
+            "modifiers": [],
+            "dependencies": [
+              "のであり nối giải thích về cơ sở phán đoán giá trị với nhận định suy nghĩ đã có ngay trong cảm xúc.",
+              "そこには là phạm vi tồn tại, hồi chỉ cảm xúc vừa phân tích.",
+              "思考が là chủ thể của ある; のです đem sắc thái giải thích."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "このように tổng hợp ví dụ và lời giải thích về cơn giận; そこ chỉ trong chính cảm xúc dựa trên đánh giá ấy."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "このように感情は、～判断に基づいているのであり、すでにそこには思考があるのです。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "このように感情は、",
+                  "role": "Tổng kết; cảm xúc là chủ đề."
+                },
+                {
+                  "id": "part-2",
+                  "text": "じつは価値判断に基づいているのであり、",
+                  "role": "Cơ sở phán đoán giá trị, mở phần triển khai."
+                },
+                {
+                  "id": "part-3",
+                  "text": "すでにそこには",
+                  "role": "Ngay trong cảm xúc ấy, phạm vi tồn tại."
+                },
+                {
+                  "id": "part-4",
+                  "text": "思考が",
+                  "role": "Chủ thể tồn tại."
+                },
+                {
+                  "id": "part-5",
+                  "text": "あるのです。",
+                  "role": "Vị ngữ tồn tại với sắc thái giải thích."
+                }
+              ],
+              "scope": {
+                "label": "総括・存在",
+                "explanation": "Vế cuối triển khai việc cảm xúc dựa trên phán đoán giá trị bằng cách nêu rằng ngay trong cảm xúc đã có suy nghĩ. そこには là phạm vi, 思考が là chủ thể, あるのです là vị ngữ tồn tại."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "このように感情は、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "じつは価値判断に基づいているのであり、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "すでにそこには",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "思考が",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "あるのです。",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 97
+                      },
+                      {
+                        "x": 12,
+                        "y": 295
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 163
+                      },
+                      {
+                        "x": 348,
+                        "y": 295
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 326
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Bác định nghĩa thuần sinh lý.",
+            "Câu 2. Giữ sự việc bị giẫm chân, đổi cách đối xử và kết quả giận.",
+            "Câu 3. Đẩy minh họa tới trường hợp còn cảm thông dù đau.",
+            "Câu 4. Phân tích hai lớp tạo nên cơn giận.",
+            "Câu 5. Khái quát cảm xúc dựa trên phán đoán và đã có suy nghĩ."
+          ],
+          "argument": [
+            "Sau khi bác cách đồng nhất cảm xúc với phản ứng sinh lý, tác giả dùng ví dụ để tách kích thích khỏi cách đánh giá.",
+            "Cơn giận minh họa hai lớp cùng có mặt, rồi được khái quát thành vai trò của phán đoán giá trị."
+          ],
+          "authorView": "Cảm xúc bao gồm cách đánh giá hành vi, ngoài cảm nhận về sự việc.",
+          "implications": [
+            "Không suy ra suy nghĩ có độ ảnh hưởng lớn hơn phản ứng sinh lý, cũng không phủ nhận phần cảm nhận."
+          ],
+          "relationships": [
+            "このように dẫn từ các ví dụ và phân tích cơn giận sang kết luận; そこ chỉ trong chính cảm xúc.",
+            "S2–S3 minh họa biến thiên; S4 gọi tên thành phần phán đoán."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "電車での具体例"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "反応の幅を具体化"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "事例から怒りの構成要素"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "このように：価値判断へ一般化"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "内容理解",
+          "evidence": [
+            {
+              "quote": "怒りになったりならなかったりします",
+              "note": "Cùng kích thích có thể cho kết quả cảm xúc khác nhau."
+            },
+            {
+              "quote": "自分が傷つけられたという実感に加えて",
+              "note": "Giữ lớp cảm nhận, rồi báo thêm một lớp khác."
+            },
+            {
+              "quote": "感情は、じつは価値判断に基づいているのであり、すでにそこには思考があるのです",
+              "note": "Tổng kết phán đoán giá trị và sự hiện diện của suy nghĩ trong cảm xúc."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đoạn nêu thêm phán đoán giá trị, không xếp độ ảnh hưởng của suy nghĩ cao hơn phản ứng sinh lý.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đảo vai trò của cách cư xử ở câu 2. Đoạn cũng không lấy cảm nhận riêng làm tiêu chí duy nhất.",
+              "errorCodes": [
+                "E06",
+                "E08"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Đúng. Cơn giận gồm cảm nhận bị tổn thương và đánh giá hành vi là không chính đáng; kết luận gọi lớp đánh giá đó là phán đoán giá trị.",
+              "errorCodes": []
+            },
+            {
+              "id": "4",
+              "explanation": "すでにそこには思考がある nói suy nghĩ đã có ngay trong cảm xúc, không xây dựng thứ tự cảm xúc rồi mới tới suy nghĩ.",
+              "errorCodes": [
+                "E05",
+                "E06"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E05",
+            "E06",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "生理的な反応",
+              "explanation": "Phản ứng sinh lý, phạm vi mà tác giả cho là chưa đủ để định nghĩa cảm xúc.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "不当",
+              "explanation": "Không chính đáng, tức một nhận định đánh giá hành vi.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "価値判断",
+              "explanation": "Phán đoán giá trị, chẳng hạn đánh giá hành vi gây tổn thương là không chính đáng.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～たり～なかったり",
+              "explanation": "Nêu hai khả năng thay đổi tùy hoàn cảnh.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～に加えて～も",
+              "explanation": "Giữ thành phần trước và cộng thêm thành phần sau.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Cảm xúc bao gồm cách đánh giá hành vi, ngoài cảm nhận về sự việc.",
+          "checklist": [
+            {
+              "text": "Tách cái đau, cách người kia đối xử và phán đoán hành vi có chính đáng hay không.",
+              "errorCodes": [
+                "E02",
+                "E05"
+              ]
+            },
+            {
+              "text": "Tìm そこ và giải thích suy nghĩ có mặt ở đâu.",
+              "errorCodes": [
+                "E07"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "(注) ときに: 時には"
+      ]
+    },
+    {
+      "passageId": "n1-2024-07-s08-p03",
+      "questionId": "n1-2024-07-q47",
+      "number": 47,
+      "source": {
+        "pdf": "15. N1 7.2024.pdf",
+        "pages": [
+          13
+        ],
+        "images": [
+          "images/2024-07/p013.webp"
+        ],
+        "answerPages": [
+          29
+        ]
+      },
+      "passage": "(3)\n\n科学者は、一般に疑り深い。原因と結果が単純に結ばれる場合はそうでもないが、複雑な経路でつながっている場合には、論理の道筋がちゃんとたどれない限り疑い続けるのが通例(注)である。だから、新聞のインタビューなどで意外な結果や思いがけない現象について意見を聞かれたとき、必ず「もしそれが事実とすれば」という前置きをしてから推測を述べることになっている。より重大な結果を主張した論に対しては、より確実でより強固な証拠を要求するのも、その理由からである。",
+      "question": "科学者について、筆者はどのように述べているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "原因と結果が単純に結ばれない限り、疑い続ける。"
+        },
+        {
+          "id": "2",
+          "text": "原因と結果が論理的に証明できなければ、受け入れない。"
+        },
+        {
+          "id": "3",
+          "text": "原因と結果の関係が複雑であるほど、より強固な証拠を要求する。"
+        },
+        {
+          "id": "4",
+          "text": "原因と結果の関係が意外な場合には、証拠がない限り推測を述べない。"
+        }
+      ],
+      "correctAnswer": "2",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "科学者は、一般に疑り深い。",
+            "chunks": [
+              {
+                "text": "科学者は、一般に",
+                "meaning": "Nói chung, các nhà khoa học",
+                "grammarSignals": [
+                  "は đặt chủ đề; 一般に nêu xu hướng chung."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đặc điểm được gán cho chủ đề."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nói chung, các nhà khoa học…",
+                "reanalysis": []
+              },
+              {
+                "text": "疑り深い。",
+                "meaning": "Hay hoài nghi.",
+                "grammarSignals": [
+                  "Tính từ kết câu xác lập đặc điểm; 疑り深い là từ nguyên văn."
+                ],
+                "dependencies": [
+                  "科学者は、一般に → 疑り深い。: Chủ đề và phạm vi xu hướng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Tính từ cuối xác định sự hoài nghi là xu hướng được nêu chung."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nói chung, các nhà khoa học hay hoài nghi.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "原因と結果が単純に結ばれる場合はそうでもないが、複雑な経路でつながっている場合には、論理の道筋がちゃんとたどれない限り疑い続けるのが通例(注)である。",
+            "chunks": [
+              {
+                "text": "原因と結果が単純に結ばれる場合は",
+                "meaning": "Khi nguyên nhân và kết quả nối với nhau đơn giản",
+                "grammarSignals": [
+                  "場合は tách một trường hợp; 単純に bổ nghĩa 結ばれる."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đánh giá riêng cho trường hợp này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu nguyên nhân và kết quả nối nhau đơn giản…",
+                "reanalysis": []
+              },
+              {
+                "text": "そうでもないが、",
+                "meaning": "Thì không hẳn như vậy, nhưng…",
+                "grammarSignals": [
+                  "そう hồi chỉ hay hoài nghi; が mở vế đối chiếu."
+                ],
+                "dependencies": [
+                  "原因と結果が単純に結ばれる場合は → そうでもないが、: Trường hợp liên kết đơn giản."
+                ],
+                "prediction": [
+                  "Chờ trường hợp khác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu liên kết đơn giản thì không hẳn hay hoài nghi, nhưng…",
+                "reanalysis": []
+              },
+              {
+                "text": "複雑な経路でつながっている場合には、",
+                "meaning": "Khi chúng liên kết qua một đường phức tạp",
+                "grammarSignals": [
+                  "で chỉ đường liên kết; 場合には đổi điều kiện đang xét."
+                ],
+                "dependencies": [
+                  "そうでもないが、 → 複雑な経路でつながっている場合には、: Ngoại lệ của xu hướng hoài nghi; が chuyển sang vế đối chiếu."
+                ],
+                "prediction": [
+                  "Chờ tiêu chí hoặc phản ứng trong trường hợp phức tạp."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khác với liên kết đơn giản, khi liên kết qua một đường phức tạp…",
+                "reanalysis": []
+              },
+              {
+                "text": "論理の道筋がちゃんとたどれない限り",
+                "meaning": "Chừng nào chưa lần được mạch suy luận rõ ràng",
+                "grammarSignals": [
+                  "ない限り giữ hoài nghi trong phạm vi chưa thỏa điều kiện; 道筋 là đường suy luận cần lần theo."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ chính hành vi tiếp diễn khi chưa lần được mạch."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Với đường liên kết phức tạp, chừng nào chưa lần được mạch suy luận…",
+                "reanalysis": []
+              },
+              {
+                "text": "疑い続けるのが通例(注)である。",
+                "meaning": "Thông thường vẫn tiếp tục hoài nghi.",
+                "grammarSignals": [
+                  "の danh hóa việc tiếp tục nghi; 通例 đánh dấu thông lệ."
+                ],
+                "dependencies": [
+                  "そう hồi chỉ 疑り深い.",
+                  "Ngoại lệ khi mối liên kết đơn giản đối chiếu với khuynh hướng tiếp tục nghi ngờ trong vế phức tạp.",
+                  "論理の道筋がちゃんとたどれない限り gắn trực tiếp với 疑い続ける."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế phức tạp bổ sung tiêu chí chưa lần được đường suy luận, không chỉ nêu độ phức tạp."
+                ],
+                "logicModality": [
+                  "そう thay 疑り深い. Với đường liên kết phức tạp, tiêu chí duy trì hoài nghi là chưa lần được đường suy luận, không phải chỉ vì quan hệ không đơn giản."
+                ],
+                "cumulativeMeaning": "Liên kết đơn giản là một trường hợp bớt hoài nghi. Với liên kết phức tạp, thường vẫn hoài nghi chừng nào chưa lần được mạch suy luận.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "だから、新聞のインタビューなどで意外な結果や思いがけない現象について意見を聞かれたとき、必ず「もしそれが事実とすれば」という前置きをしてから推測を述べることになっている。",
+            "chunks": [
+              {
+                "text": "だから、新聞のインタビューなどで",
+                "meaning": "Vì vậy, chẳng hạn trong phỏng vấn báo chí",
+                "grammarSignals": [
+                  "だから nối thông lệ hoài nghi với hệ quả thực hành; で đặt bối cảnh."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ ví dụ ứng xử của nhà khoa học."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì thận trọng với đường suy luận, trong dịp như phỏng vấn báo chí…",
+                "reanalysis": []
+              },
+              {
+                "text": "意外な結果や思いがけない現象について意見を聞かれたとき、",
+                "meaning": "Khi được hỏi ý kiến về kết quả hay hiện tượng bất ngờ",
+                "grammarSignals": [
+                  "について nêu đề tài; 聞かれた là bị động."
+                ],
+                "dependencies": [
+                  "だから nối sự thận trọng ở câu trước với cách trả lời.",
+                  "新聞のインタビューなどで gắn với 意見を聞かれたとき, là bối cảnh được hỏi."
+                ],
+                "prediction": [
+                  "Chờ cách trả lời trong tình huống ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi báo chí hỏi ý kiến về kết quả hay hiện tượng bất ngờ…",
+                "reanalysis": []
+              },
+              {
+                "text": "必ず「もしそれが事実とすれば」という",
+                "meaning": "Luôn với lời «giả sử điều đó là sự thật»",
+                "grammarSignals": [
+                  "それ gọi lại kết quả hoặc hiện tượng đang hỏi; もし～とすれば đưa vào giả định; という chờ danh từ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ lời giả định được dùng ở vị trí nào."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi được hỏi về điều bất ngờ, họ luôn đưa điều ấy vào khung «giả sử là thật»…",
+                "reanalysis": []
+              },
+              {
+                "text": "前置きをしてから推測を述べることになっている。",
+                "meaning": "Sau lời rào trước mới phát biểu suy đoán theo thông lệ.",
+                "grammarSignals": [
+                  "てから đánh dấu thứ tự; ことになっている nêu cách làm thông thường."
+                ],
+                "dependencies": [
+                  "もしそれが事実とすれば bổ nghĩa cho 前置き qua という; đó là giả định về điều bất ngờ vừa được hỏi.",
+                  "前置きをしてから đứng trước 推測を述べる về thời gian."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời giả định được xác định là lời rào trước khi nêu suy đoán."
+                ],
+                "logicModality": [
+                  "それ chỉ kết quả hoặc hiện tượng bất ngờ được hỏi. とすれば nói giả định, không xác nhận; てから đặt lời rào trước suy đoán."
+                ],
+                "cumulativeMeaning": "Khi được hỏi về điều bất ngờ, nhà khoa học rào «giả sử đó là thật» rồi mới phát biểu suy đoán.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "より重大な結果を主張した論に対しては、より確実でより強固な証拠を要求するのも、その理由からである。",
+            "chunks": [
+              {
+                "text": "より重大な結果を主張した論に対しては、",
+                "meaning": "Đối với lập luận tuyên bố kết quả hệ trọng hơn",
+                "grammarSignals": [
+                  "より tăng mức 重大 của 結果; に対しては đặt đối tượng đối xử."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ mức đáp ứng đối với lập luận ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét một lập luận tuyên bố kết quả hệ trọng hơn…",
+                "reanalysis": []
+              },
+              {
+                "text": "より確実でより強固な証拠を要求するのも、",
+                "meaning": "Việc đòi chứng cứ chắc chắn và vững hơn cũng…",
+                "grammarSignals": [
+                  "Hai より đặt yêu cầu chặt hơn cho 証拠; のも nối hành vi này với cách ứng xử đã nêu."
+                ],
+                "dependencies": [
+                  "より重大な結果を主張した論に対しては、 → より確実でより強固な証拠を要求するのも、: Đối tượng, mức hệ trọng thuộc kết quả được tuyên bố."
+                ],
+                "prediction": [
+                  "Chờ căn cứ chung của yêu cầu ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Việc đòi chứng cứ mạnh hơn trước kết quả hệ trọng hơn cũng…",
+                "reanalysis": []
+              },
+              {
+                "text": "その理由からである。",
+                "meaning": "Xuất phát từ lý do đó.",
+                "grammarSignals": [
+                  "その理由 hồi chỉ tiêu chuẩn thận trọng trước điều chưa làm rõ bằng suy luận."
+                ],
+                "dependencies": [
+                  "より確実でより強固な証拠を要求するのも、 → その理由からである。: Yêu cầu chứng cứ cao hơn."
+                ],
+                "prediction": [],
+                "updates": [
+                  "その理由 giữ yêu cầu chứng cứ trong cùng logic thận trọng, với chuẩn mức là tầm hệ trọng của kết quả."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi kết quả được tuyên bố càng hệ trọng, yêu cầu chứng cứ càng chắc, vì cùng lý do thận trọng trước kết luận chưa được làm rõ.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "科学者は、一般に疑り深い。",
+            "modifiers": [],
+            "dependencies": [
+              "科学者は、一般に → 疑り深い。: Chủ đề và phạm vi xu hướng."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "一般に giới hạn phát biểu thành xu hướng chung của giới khoa học."
+            ],
+            "modality": [
+              "一般に giới hạn phát biểu thành xu hướng chung của giới khoa học."
+            ],
+            "presentation": {
+              "skeleton": "科学者は、一般に疑り深い。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "科学者は、一般に",
+                  "role": "Chủ đề và phạm vi xu hướng"
+                },
+                {
+                  "id": "part-2",
+                  "text": "疑り深い。",
+                  "role": "Tính từ làm vị ngữ"
+                }
+              ],
+              "scope": {
+                "label": "一般化",
+                "explanation": "一般に giới hạn phát biểu thành xu hướng chung của giới khoa học."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "科学者は、一般に",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "疑り深い。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "～場合はそうでもないが、～場合には、論理の道筋が～たどれない限り疑い続けるのが通例である。",
+            "modifiers": [],
+            "dependencies": [
+              "そう hồi chỉ 疑り深い.",
+              "Ngoại lệ khi mối liên kết đơn giản đối chiếu với khuynh hướng tiếp tục nghi ngờ trong vế phức tạp.",
+              "論理の道筋がちゃんとたどれない限り gắn trực tiếp với 疑い続ける."
+            ],
+            "negationScope": [
+              "そうでもない chỉ ngoại lệ có mức độ đối với 疑り深い. たどれない phủ định khả năng lần ra đường suy luận."
+            ],
+            "conditions": [
+              "複雑な経路でつながっている場合には đặt bối cảnh; 論理の道筋がちゃんとたどれない限り mới giới hạn việc tiếp tục hoài nghi."
+            ],
+            "contrast": [
+              "が nối ngoại lệ trọn vẹn khi liên kết đơn giản với thông lệ ở vế đường liên kết phức tạp; phức tạp đơn thuần chưa đủ để quyết định tiếp tục nghi ngờ."
+            ],
+            "logic": [
+              "そう thay 疑り深い. Với đường liên kết phức tạp, tiêu chí duy trì hoài nghi là chưa lần được đường suy luận, không phải chỉ vì quan hệ không đơn giản."
+            ],
+            "modality": [
+              "そう thay 疑り深い. Với đường liên kết phức tạp, tiêu chí duy trì hoài nghi là chưa lần được đường suy luận, không phải chỉ vì quan hệ không đơn giản."
+            ],
+            "presentation": {
+              "skeleton": "～場合はそうでもないが、～場合には、論理の道筋が～たどれない限り疑い続けるのが通例である。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "原因と結果が単純に結ばれる場合はそうでもないが、",
+                  "role": "Ngoại lệ hoàn chỉnh; そう hồi chỉ 疑り深い."
+                },
+                {
+                  "id": "part-2",
+                  "text": "複雑な経路でつながっている場合には、",
+                  "role": "Bối cảnh của nhận định đối chiếu."
+                },
+                {
+                  "id": "part-3",
+                  "text": "論理の道筋がちゃんとたどれない限り",
+                  "role": "Điều kiện tiếp tục nghi ngờ."
+                },
+                {
+                  "id": "part-4",
+                  "text": "疑い続けるのが通例(注)である。",
+                  "role": "Thông lệ của vế phức tạp, với điều kiện chưa lần ra mạch."
+                }
+              ],
+              "scope": {
+                "label": "対比・条件",
+                "explanation": "が đối chiếu hai nhận định hoàn chỉnh. Vế phức tạp còn có たどれない限り: thông thường tiếp tục nghi ngờ chừng nào chưa lần được đường suy luận."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "原因と結果が単純に結ばれる場合はそうでもないが、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "複雑な経路でつながっている場合には、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "論理の道筋がちゃんとたどれない限り",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "疑い続けるのが通例(注)である。",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 31
+                      },
+                      {
+                        "x": 12,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 97
+                      },
+                      {
+                        "x": 348,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 260
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "～意見を聞かれたとき、必ず「もしそれが事実とすれば」という前置きをしてから推測を述べる。",
+            "modifiers": [],
+            "dependencies": [
+              "だから nối sự thận trọng ở câu trước với cách trả lời.",
+              "新聞のインタビューなどで gắn với 意見を聞かれたとき, là bối cảnh được hỏi.",
+              "もしそれが事実とすれば bổ nghĩa cho 前置き qua という; đó là giả định về điều bất ngờ vừa được hỏi.",
+              "前置きをしてから đứng trước 推測を述べる về thời gian."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "それ chỉ kết quả hoặc hiện tượng bất ngờ được hỏi. とすれば nói giả định, không xác nhận; てから đặt lời rào trước suy đoán."
+            ],
+            "contrast": [],
+            "logic": [
+              "それ chỉ kết quả hoặc hiện tượng bất ngờ được hỏi. とすれば nói giả định, không xác nhận; てから đặt lời rào trước suy đoán."
+            ],
+            "modality": [
+              "それ chỉ kết quả hoặc hiện tượng bất ngờ được hỏi. とすれば nói giả định, không xác nhận; てから đặt lời rào trước suy đoán."
+            ],
+            "presentation": {
+              "skeleton": "～意見を聞かれたとき、必ず「もしそれが事実とすれば」という前置きをしてから推測を述べる。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "だから、",
+                  "role": "Nối sang hành vi thận trọng khi phát biểu."
+                },
+                {
+                  "id": "part-2",
+                  "text": "新聞のインタビューなどで",
+                  "role": "Bối cảnh được hỏi ý kiến."
+                },
+                {
+                  "id": "part-3",
+                  "text": "意見を聞かれたとき、",
+                  "role": "Thời điểm của hành vi được mô tả."
+                },
+                {
+                  "id": "part-4",
+                  "text": "必ず「もしそれが事実とすれば」という",
+                  "role": "Mệnh đề giả định được dẫn làm lời mở đầu."
+                },
+                {
+                  "id": "part-5",
+                  "text": "前置きをしてから",
+                  "role": "Lời rào đứng trước suy đoán."
+                },
+                {
+                  "id": "part-6",
+                  "text": "推測を述べることになっている。",
+                  "role": "Thông lệ suy đoán sau khi đặt giả định."
+                }
+              ],
+              "scope": {
+                "label": "場面・仮定・順序",
+                "explanation": "だから tiếp nối nguyên tắc thận trọng. Phỏng vấn là nơi được hỏi. Lời mở đầu giữ mệnh đề ở mức giả định trước khi nêu suy đoán."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "だから、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "新聞のインタビューなどで",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "意見を聞かれたとき、",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "必ず「もしそれが事実とすれば」という",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "前置きをしてから",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-6",
+                    "text": "推測を述べることになっている。",
+                    "x": 36,
+                    "y": 340,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 31
+                      },
+                      {
+                        "x": 12,
+                        "y": 361
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-6",
+                    "kind": "condition",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 163
+                      },
+                      {
+                        "x": 348,
+                        "y": 361
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-5",
+                    "to": "part-6",
+                    "kind": "sequence",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 392
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "より重大な結果を主張した論に対しては、～証拠を要求するのも、その理由からである。",
+            "modifiers": [],
+            "dependencies": [
+              "より重大な結果を主張した論に対しては、 → より確実でより強固な証拠を要求するのも、: Đối tượng, mức hệ trọng thuộc kết quả được tuyên bố.",
+              "より確実でより強固な証拠を要求するのも、 → その理由からである。: Yêu cầu chứng cứ cao hơn.",
+              "その理由 → sự thận trọng đã giải thích, không chấp nhận kết luận thiếu đường suy luận rõ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "重大 mô tả kết quả được tuyên bố. Mức yêu cầu bằng chứng gia tăng theo tầm hệ trọng của kết quả; その理由 nối lại sự thận trọng đã giải thích."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "より重大な結果を主張した論に対しては、～証拠を要求するのも、その理由からである。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "より重大な結果を主張した論に対しては、",
+                  "role": "Đối tượng, mức hệ trọng thuộc kết quả được tuyên bố"
+                },
+                {
+                  "id": "part-2",
+                  "text": "より確実でより強固な証拠を要求するのも、",
+                  "role": "Yêu cầu chứng cứ cao hơn"
+                },
+                {
+                  "id": "part-3",
+                  "text": "その理由からである。",
+                  "role": "Lý do hồi chỉ sự thận trọng đã nêu"
+                }
+              ],
+              "scope": {
+                "label": "比較・理由",
+                "explanation": "重大 mô tả kết quả được tuyên bố. Mức yêu cầu bằng chứng gia tăng theo tầm hệ trọng của kết quả; その理由 nối lại sự thận trọng đã giải thích."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "より重大な結果を主張した論に対しては、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "より確実でより強固な証拠を要求するのも、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "その理由からである。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 194
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Khái quát xu hướng hoài nghi.",
+            "Câu 2. Nêu ngoại lệ và tiêu chí mạch suy luận ở trường hợp phức tạp.",
+            "Câu 3. Minh họa phép đặt giả định trước suy đoán.",
+            "Câu 4. Nêu mức chứng cứ tăng theo tầm hệ trọng của kết quả."
+          ],
+          "argument": [
+            "Từ xu hướng hoài nghi, tác giả cụ thể hóa lúc nào sự hoài nghi tiếp tục.",
+            "Hai ví dụ phân biệt nói giả định và chấp nhận một kết luận; kết quả hệ trọng đòi chứng cứ mạnh."
+          ],
+          "authorView": "Nhà khoa học thận trọng trước kết quả chưa theo được bằng mạch suy luận, nhưng vẫn có thể suy đoán có điều kiện.",
+          "implications": [
+            "Tầm hệ trọng của kết quả là tiêu chí tăng mức chứng cứ ở câu 4; độ phức tạp là điều kiện ngữ cảnh ở câu 2."
+          ],
+          "relationships": [
+            "そう chỉ khuynh hướng hoài nghi; それ chỉ điều bất ngờ đang được hỏi; その理由 gọi lại cùng sự thận trọng.",
+            "S2 dùng độ phức tạp làm bối cảnh, S4 dùng mức hệ trọng của kết quả làm chuẩn chứng cứ."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "一般論から限定"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "だから：条件付き推測の例"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "同じ理由で証拠要求"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "内容理解",
+          "evidence": [
+            {
+              "quote": "論理の道筋がちゃんとたどれない限り疑い続ける",
+              "note": "Tiêu chí là đường suy luận chưa lần được."
+            },
+            {
+              "quote": "「もしそれが事実とすれば」という前置きをしてから推測を述べる",
+              "note": "Suy đoán vẫn có thể được nêu với điều kiện."
+            },
+            {
+              "quote": "より重大な結果を主張した論に対しては、より確実でより強固な証拠を要求する",
+              "note": "Mức chứng cứ gắn với tầm hệ trọng của kết quả."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Thay điều kiện chưa lần được đường suy luận bằng điều kiện không liên kết đơn giản. Quan hệ phức tạp vẫn có thể lần được về mặt logic.",
+              "errorCodes": [
+                "E05",
+                "E06"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đúng. Không chấp nhận ngay nếu chưa theo được mạch suy luận nối nguyên nhân và kết quả; đây là nội dung của việc còn hoài nghi.",
+              "errorCodes": []
+            },
+            {
+              "id": "3",
+              "explanation": "Ghép độ phức tạp ở câu 2 với yêu cầu chứng cứ ở câu 4. Câu 4 dùng mức hệ trọng của kết quả.",
+              "errorCodes": [
+                "E02",
+                "E05"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Câu 3 nói vẫn nêu suy đoán sau lời rào giả định, không nói im lặng cho đến khi có bằng chứng.",
+              "errorCodes": [
+                "E06",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E06",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "疑り深い",
+              "explanation": "Có xu hướng hoài nghi và không dễ tin ngay.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "道筋",
+              "explanation": "Đường đi, ở đây là mạch suy luận có thể lần theo.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "前置き",
+              "explanation": "Lời rào trước khi vào ý chính.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～ない限り",
+              "explanation": "Chừng nào việc chưa xảy ra thì trạng thái sau vẫn giữ.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            },
+            {
+              "term": "もし～とすれば",
+              "explanation": "Đặt giả định trước khi suy đoán; chưa xác nhận sự thật.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Nhà khoa học thận trọng trước kết quả chưa theo được bằng mạch suy luận, nhưng vẫn có thể suy đoán có điều kiện.",
+          "checklist": [
+            {
+              "text": "So sánh độ phức tạp của đường liên kết với tầm hệ trọng của kết quả.",
+              "errorCodes": [
+                "E02",
+                "E05"
+              ]
+            },
+            {
+              "text": "Đọc lại câu 3 và chỉ ra mốc lời rào trước suy đoán.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "(注) 通例: ここでは、一般的",
+        "B05-S02：「疑り深い」の振り仮名「うたぐ」を本文から分離。"
+      ]
+    },
+    {
+      "passageId": "n1-2024-07-s08-p04",
+      "questionId": "n1-2024-07-q48",
+      "number": 48,
+      "source": {
+        "pdf": "15. N1 7.2024.pdf",
+        "pages": [
+          14
+        ],
+        "images": [
+          "images/2024-07/p014.webp"
+        ],
+        "answerPages": [
+          29
+        ]
+      },
+      "passage": "(4)\n\n人間は一人では生きていけない。誰かと依存し合っている。かつては、自立ということを単純に考え、依存を少なくするほど自立すると考えられたこともあった。しかし、現在の心理学はそれほど単純に自立と依存を一直線上にある対立概念としては見ていない。適切に依存し、そのことについてよく自覚している者こそ自立しているのだ、と考える。依存をなくそうと努力するあまり、人間は孤立してしまい、そのために生じる障害によって、かえって自立性を奪われてしまう。",
+      "question": "筆者の説明によると、自立した人とはどのような人か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "自立と依存が全く違うことだと認識している人"
+        },
+        {
+          "id": "2",
+          "text": "依存を少なくしたうえで、他者と生きようとする人"
+        },
+        {
+          "id": "3",
+          "text": "必要に応じて依存し、自身の依存をよく理解している人"
+        },
+        {
+          "id": "4",
+          "text": "孤立することを恐れず、依存をなくそうと努力している人"
+        }
+      ],
+      "correctAnswer": "3",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "人間は一人では生きていけない。",
+            "chunks": [
+              {
+                "text": "人間は一人では",
+                "meaning": "Con người, nếu chỉ một mình",
+                "grammarSignals": [
+                  "は đặt chủ đề; では giới hạn hoàn cảnh."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều tác giả nói về hoàn cảnh đơn độc."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Đối với con người, nếu chỉ sống một mình…",
+                "reanalysis": []
+              },
+              {
+                "text": "生きていけない。",
+                "meaning": "Không thể tiếp tục sống.",
+                "grammarSignals": [
+                  "ていく biểu thị duy trì về sau; いけない phủ định khả năng."
+                ],
+                "dependencies": [
+                  "人間は一人では → 生きていけない。: Chủ đề và hoàn cảnh giới hạn."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Phủ định khả năng sống trong riêng hoàn cảnh một mình."
+                ],
+                "logicModality": [
+                  "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+                ],
+                "cumulativeMeaning": "Con người không thể sống tiếp chỉ bằng một mình.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "誰かと依存し合っている。",
+            "chunks": [
+              {
+                "text": "誰かと",
+                "meaning": "Với ai đó",
+                "grammarSignals": [
+                  "と đánh dấu bên cùng tham gia, chưa nói quan hệ gì."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hành động hay quan hệ cùng người khác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Con người ở trong một quan hệ với ai đó…",
+                "reanalysis": []
+              },
+              {
+                "text": "依存し合っている。",
+                "meaning": "Đang dựa vào nhau.",
+                "grammarSignals": [
+                  "合う làm quan hệ trở thành hai chiều; ている nêu tình trạng."
+                ],
+                "dependencies": [
+                  "誰かと → 依存し合っている。: Bên tham gia quan hệ, chủ đề lược là con người."
+                ],
+                "prediction": [],
+                "updates": [
+                  "合う cho biết sự phụ thuộc là tương hỗ, thay vì chỉ có một chiều."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Con người dựa vào ai đó theo quan hệ phụ thuộc lẫn nhau.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "かつては、自立ということを単純に考え、依存を少なくするほど自立すると考えられたこともあった。",
+            "chunks": [
+              {
+                "text": "かつては、自立ということを単純に考え、",
+                "meaning": "Trước kia, từng nghĩ về tự lập một cách đơn giản",
+                "grammarSignals": [
+                  "かつては giới hạn thời; を đánh dấu đối tượng. 考え nối nội dung tiếp theo."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách nghĩ từng được sử dụng."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước kia, có cách nhìn đơn giản về tự lập…",
+                "reanalysis": []
+              },
+              {
+                "text": "依存を少なくするほど自立すると",
+                "meaning": "Càng giảm phụ thuộc thì càng tự lập",
+                "grammarSignals": [
+                  "ほど biểu thị tỷ lệ; と cuối báo đây là nội dung trích dẫn."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ chủ thể hoặc thời của cách nghĩ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Theo tỷ lệ vừa nêu, giảm phụ thuộc hơn thì tăng tự lập…",
+                "reanalysis": []
+              },
+              {
+                "text": "考えられたこともあった。",
+                "meaning": "Đã từng có lúc người ta nghĩ như vậy.",
+                "grammarSignals": [
+                  "Bị động 考えられた với こともあった không khẳng định luôn được tin."
+                ],
+                "dependencies": [
+                  "かつては giới hạn thời gian tồn tại của quan niệm.",
+                  "自立ということを単純に考え là cách lý giải dẫn vào mệnh đề tỷ lệ.",
+                  "依存を少なくするほど自立する là nội dung được dẫn bằng と dưới 考えられたこともあった."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cách nhìn tỷ lệ được quy vào quá khứ bằng こともあった."
+                ],
+                "logicModality": [
+                  "かつては và こともあった giữ toàn bộ tỷ lệ ほど trong tư tưởng từng tồn tại, không gán nó cho tác giả."
+                ],
+                "cumulativeMeaning": "Trước kia từng có quan niệm đơn giản rằng càng ít phụ thuộc thì càng tự lập.",
+                "reanalysis": [
+                  "Cách nhìn tỷ lệ được quy vào quá khứ bằng こともあった."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "しかし、現在の心理学はそれほど単純に自立と依存を一直線上にある対立概念としては見ていない。",
+            "chunks": [
+              {
+                "text": "しかし、現在の心理学は",
+                "meaning": "Nhưng tâm lý học hiện nay",
+                "grammarSignals": [
+                  "しかし đổi góc nhìn; 現在 đối chiếu với かつて."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách nhìn hiện nay."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khác với quan niệm trước kia, xét tâm lý học hiện nay…",
+                "reanalysis": []
+              },
+              {
+                "text": "それほど単純に自立と依存を",
+                "meaning": "Tự lập và phụ thuộc, theo kiểu đơn giản đến mức ấy",
+                "grammarSignals": [
+                  "それほど単純に chỉ cách nhìn; 自立と依存を riêng là hai đối tượng được xem xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ phương diện so sánh hai khái niệm."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tâm lý học hiện nay nhìn nhận tự lập và phụ thuộc trong quan hệ với mức đơn giản vừa nêu…",
+                "reanalysis": []
+              },
+              {
+                "text": "一直線上にある対立概念としては",
+                "meaning": "Như hai khái niệm đối lập trên cùng một trục",
+                "grammarSignals": [
+                  "一直線上にある bổ nghĩa 対立概念; としては đặt góc phân loại."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả xác nhận hay bác cách phân loại ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cách coi tự lập và phụ thuộc là hai cực đối lập cùng một trục…",
+                "reanalysis": []
+              },
+              {
+                "text": "見ていない。",
+                "meaning": "Không nhìn nhận như vậy.",
+                "grammarSignals": [
+                  "Phủ định 見る trong bình diện としては; không phủ định tồn tại của hai khái niệm."
+                ],
+                "dependencies": [
+                  "現在の心理学は là chủ đề của 見ていない.",
+                  "自立と依存を là đối tượng được xem xét.",
+                  "対立概念としては nêu góc phân loại bị phủ định.",
+                  "一直線上にある bổ nghĩa cho 対立概念.",
+                  "それほど単純に bổ nghĩa cho lối nhìn đang bị bác, không phải định ngữ của 自立と依存."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Phủ định cuối câu chỉ cách xem hai khái niệm là hai cực trên một trục."
+                ],
+                "logicModality": [
+                  "しかし đối chiếu lịch sử với tâm lý học hiện nay. としては giới hạn bình diện mà 見ていない phủ định."
+                ],
+                "cumulativeMeaning": "Tâm lý học hiện nay không giản lược tự lập và phụ thuộc thành hai khái niệm đối lập trên cùng một trục như quan niệm cũ.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "適切に依存し、そのことについてよく自覚している者こそ自立しているのだ、と考える。",
+            "chunks": [
+              {
+                "text": "適切に依存し、",
+                "meaning": "Dựa vào người khác một cách thích hợp",
+                "grammarSignals": [
+                  "適切に nêu cách phụ thuộc; し nối đặc điểm tiếp theo."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều được kết hợp với sự phụ thuộc phù hợp."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét việc dựa vào người khác khi thích hợp…",
+                "reanalysis": []
+              },
+              {
+                "text": "そのことについてよく自覚している者こそ",
+                "meaning": "Chính người ý thức rõ về sự phụ thuộc ấy",
+                "grammarSignals": [
+                  "そのこと hồi chỉ việc dựa vào người khác vừa nêu; こそ đánh dấu trọng tâm."
+                ],
+                "dependencies": [
+                  "適切に依存し và そのことについてよく自覚している cùng mô tả một 者.",
+                  "そのこと hồi chỉ việc dựa vào người khác khi thích hợp."
+                ],
+                "prediction": [
+                  "Chờ cách gọi người có cả hai đặc điểm."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Chính người biết phụ thuộc phù hợp và ý thức rõ điều đó…",
+                "reanalysis": []
+              },
+              {
+                "text": "自立しているのだ、と考える。",
+                "meaning": "Được xem là người đang tự lập.",
+                "grammarSignals": [
+                  "のだ kết lời khẳng định trong trích dẫn; と考える dẫn cách nhìn đang trình bày."
+                ],
+                "dependencies": [
+                  "者こそ đưa người có cả hai đặc điểm vào tiêu điểm của 自立している.",
+                  "自立しているのだ là nội dung được quy về cách nhìn đang trình bày qua と考える."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vị ngữ xác định người có cả hai nét là người tự lập theo cách nhìn đang dẫn."
+                ],
+                "logicModality": [
+                  "そのこと gọi lại việc phụ thuộc phù hợp. こそ nhấn người thỏa cả hai nét; mệnh đề trước と là cách nhìn hiện nay."
+                ],
+                "cumulativeMeaning": "Theo cách nhìn hiện nay, chính người dựa vào người khác một cách thích hợp và ý thức rõ điều đó mới là người tự lập.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "依存をなくそうと努力するあまり、人間は孤立してしまい、そのために生じる障害によって、かえって自立性を奪われてしまう。",
+            "chunks": [
+              {
+                "text": "依存をなくそうと努力するあまり、",
+                "meaning": "Vì cố quá mức nhằm xóa bỏ sự phụ thuộc",
+                "grammarSignals": [
+                  "ようと chỉ chủ định; あまり mở nguyên nhân do làm quá mức."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hậu quả ngoài ý định."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Vì quá cố loại bỏ sự phụ thuộc…",
+                "reanalysis": []
+              },
+              {
+                "text": "人間は孤立してしまい、",
+                "meaning": "Con người rơi vào cô lập, rồi…",
+                "grammarSignals": [
+                  "てしまう đánh dấu hệ quả bất lợi; dạng nối báo còn bước sau."
+                ],
+                "dependencies": [
+                  "依存をなくそうと努力するあまり、 → 人間は孤立してしまい、: Nguyên nhân: cố quá mức để bỏ phụ thuộc."
+                ],
+                "prediction": [
+                  "Chờ hậu quả phát sinh từ cô lập."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cố xóa bỏ phụ thuộc quá mức làm con người rơi vào cô lập…",
+                "reanalysis": []
+              },
+              {
+                "text": "そのために生じる障害によって、",
+                "meaning": "Do những trở ngại nảy sinh vì tình trạng đó",
+                "grammarSignals": [
+                  "そのために gọi lại cô lập; 生じる bổ nghĩa 障害; によって mở nguyên nhân trực tiếp."
+                ],
+                "dependencies": [
+                  "そのために hồi chỉ cô lập; 生じる bổ nghĩa cho 障害."
+                ],
+                "prediction": [
+                  "Chờ điều gì bị trở ngại ấy tác động."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cố xóa bỏ phụ thuộc dẫn tới cô lập, rồi các trở ngại do cô lập gây ra…",
+                "reanalysis": []
+              },
+              {
+                "text": "かえって自立性を奪われてしまう。",
+                "meaning": "Rốt cuộc lại bị mất khả năng tự chủ.",
+                "grammarSignals": [
+                  "かえって đảo hiệu quả mong muốn; 奪われる là bị động."
+                ],
+                "dependencies": [
+                  "障害によって dẫn đến 自立性を奪われてしまう; かえって nêu kết quả ngược."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Chuỗi cô lập và trở ngại khép lại bằng kết quả trái ý định ban đầu."
+                ],
+                "logicModality": [
+                  "あまり chỉ nguyên nhân do nỗ lực quá mức, dẫn đến cô lập. そのために gọi lại cô lập và bổ nghĩa cho 生じる. 障害によって là nguyên nhân trực tiếp khiến khả năng tự chủ bị tước mất, trái mục tiêu ban đầu."
+                ],
+                "cumulativeMeaning": "Cố quá mức để xóa bỏ phụ thuộc dẫn tới cô lập. Những trở ngại từ cô lập rốt cuộc lại tước mất khả năng tự chủ.",
+                "reanalysis": [
+                  "Chuỗi cô lập và trở ngại khép lại bằng kết quả trái ý định ban đầu."
+                ]
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "人間は一人では生きていけない。",
+            "modifiers": [],
+            "dependencies": [
+              "人間は一人では → 生きていけない。: Chủ đề và hoàn cảnh giới hạn."
+            ],
+            "negationScope": [
+              "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+            ],
+            "conditions": [
+              "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+            ],
+            "contrast": [],
+            "logic": [
+              "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+            ],
+            "modality": [
+              "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+            ],
+            "presentation": {
+              "skeleton": "人間は一人では生きていけない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "人間は一人では",
+                  "role": "Chủ đề và hoàn cảnh giới hạn"
+                },
+                {
+                  "id": "part-2",
+                  "text": "生きていけない。",
+                  "role": "Phủ định khả năng tiếp tục sống một mình"
+                }
+              ],
+              "scope": {
+                "label": "否定の範囲",
+                "explanation": "一人では đặt hoàn cảnh sống đơn độc; いけない phủ định khả năng tiếp tục sống trong hoàn cảnh ấy."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "人間は一人では",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "生きていけない。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "誰かと依存し合っている。",
+            "modifiers": [],
+            "dependencies": [
+              "誰かと → 依存し合っている。: Bên tham gia quan hệ, chủ đề lược là con người."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "と nêu bên cùng tham gia. 合う đánh dấu lệ thuộc lẫn nhau."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "誰かと依存し合っている。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "誰かと",
+                  "role": "Bên tham gia quan hệ, chủ đề lược là con người"
+                },
+                {
+                  "id": "part-2",
+                  "text": "依存し合っている。",
+                  "role": "Vị ngữ chỉ tình trạng phụ thuộc hai chiều"
+                }
+              ],
+              "scope": {
+                "label": "相互性",
+                "explanation": "と nêu bên cùng tham gia. 合う đánh dấu lệ thuộc lẫn nhau."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "誰かと",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "依存し合っている。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "かつては、～ほど自立すると考えられたこともあった。",
+            "modifiers": [],
+            "dependencies": [
+              "かつては giới hạn thời gian tồn tại của quan niệm.",
+              "自立ということを単純に考え là cách lý giải dẫn vào mệnh đề tỷ lệ.",
+              "依存を少なくするほど自立する là nội dung được dẫn bằng と dưới 考えられたこともあった."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "かつては và こともあった giữ toàn bộ tỷ lệ ほど trong tư tưởng từng tồn tại, không gán nó cho tác giả."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "かつては、～ほど自立すると考えられたこともあった。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "かつては、",
+                  "role": "Khung thời gian lịch sử."
+                },
+                {
+                  "id": "part-2",
+                  "text": "自立ということを単純に考え、",
+                  "role": "Cách lý giải giản lược dẫn vào nội dung tỷ lệ."
+                },
+                {
+                  "id": "part-3",
+                  "text": "依存を少なくするほど自立すると",
+                  "role": "Mệnh đề tỷ lệ được dẫn qua と."
+                },
+                {
+                  "id": "part-4",
+                  "text": "考えられたこともあった。",
+                  "role": "Đã từng có cách nghĩ đó."
+                }
+              ],
+              "scope": {
+                "label": "過去の見方",
+                "explanation": "かつては đặt khung thời gian. Mệnh đề tỷ lệ thuộc quan niệm từng tồn tại; 考えられたこともあった gán ý ấy cho cách nghĩ trước kia."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "かつては、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "自立ということを単純に考え、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "依存を少なくするほど自立すると",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "考えられたこともあった。",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 31
+                      },
+                      {
+                        "x": 12,
+                        "y": 229
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 260
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "しかし、現在の心理学は～を一直線上にある対立概念としては見ていない。",
+            "modifiers": [
+              "一直線上にある bổ nghĩa cho 対立概念.",
+              "それほど単純に bổ nghĩa cho lối nhìn đang bị bác, không phải định ngữ của 自立と依存."
+            ],
+            "dependencies": [
+              "現在の心理学は là chủ đề của 見ていない.",
+              "自立と依存を là đối tượng được xem xét.",
+              "対立概念としては nêu góc phân loại bị phủ định."
+            ],
+            "negationScope": [
+              "しかし đối chiếu lịch sử với tâm lý học hiện nay. としては giới hạn bình diện mà 見ていない phủ định."
+            ],
+            "conditions": [],
+            "contrast": [
+              "しかし đối chiếu lịch sử với tâm lý học hiện nay. としては giới hạn bình diện mà 見ていない phủ định."
+            ],
+            "logic": [
+              "しかし đối chiếu lịch sử với tâm lý học hiện nay. としては giới hạn bình diện mà 見ていない phủ định."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "しかし、現在の心理学は～を一直線上にある対立概念としては見ていない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "現在の心理学は",
+                  "role": "Chủ đề của 見ていない."
+                },
+                {
+                  "id": "part-2",
+                  "text": "それほど単純に",
+                  "role": "Cách nhìn giản lược như quan niệm trước."
+                },
+                {
+                  "id": "part-3",
+                  "text": "自立と依存を",
+                  "role": "Hai đối tượng được xem xét."
+                },
+                {
+                  "id": "part-4",
+                  "text": "一直線上にある",
+                  "role": "Định ngữ của 対立概念."
+                },
+                {
+                  "id": "part-5",
+                  "text": "対立概念としては",
+                  "role": "Góc phân loại bị phủ định."
+                },
+                {
+                  "id": "part-6",
+                  "text": "見ていない。",
+                  "role": "Vị ngữ phủ định việc nhìn nhận theo góc đó."
+                }
+              ],
+              "scope": {
+                "label": "対比・否定",
+                "explanation": "しかし đối chiếu lịch sử với tâm lý học hiện nay. としては giới hạn bình diện mà 見ていない phủ định."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "現在の心理学は",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "それほど単純に",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "自立と依存を",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "一直線上にある",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "対立概念としては",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-6",
+                    "text": "見ていない。",
+                    "x": 36,
+                    "y": 340,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 31
+                      },
+                      {
+                        "x": 12,
+                        "y": 361
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 97
+                      },
+                      {
+                        "x": 348,
+                        "y": 361
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 18,
+                        "y": 163
+                      },
+                      {
+                        "x": 18,
+                        "y": 361
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-5",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 392
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "適切に依存し、～自覚している者こそ自立しているのだ、と考える。",
+            "modifiers": [
+              "適切に依存し và そのことについてよく自覚している cùng mô tả một 者.",
+              "そのこと hồi chỉ việc dựa vào người khác khi thích hợp."
+            ],
+            "dependencies": [
+              "者こそ đưa người có cả hai đặc điểm vào tiêu điểm của 自立している.",
+              "自立しているのだ là nội dung được quy về cách nhìn đang trình bày qua と考える."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "そのこと gọi lại việc phụ thuộc phù hợp. こそ nhấn người thỏa cả hai nét; mệnh đề trước と là cách nhìn hiện nay."
+            ],
+            "modality": [
+              "そのこと gọi lại việc phụ thuộc phù hợp. こそ nhấn người thỏa cả hai nét; mệnh đề trước と là cách nhìn hiện nay."
+            ],
+            "presentation": {
+              "skeleton": "適切に依存し、～自覚している者こそ自立しているのだ、と考える。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "適切に依存し、",
+                  "role": "Đặc điểm thứ nhất của 者."
+                },
+                {
+                  "id": "part-2",
+                  "text": "そのことについてよく自覚している",
+                  "role": "Đặc điểm thứ hai của cùng 者; そのこと hồi chỉ đặc điểm đầu."
+                },
+                {
+                  "id": "part-3",
+                  "text": "者こそ",
+                  "role": "Người mang cả hai đặc điểm, tiêu điểm."
+                },
+                {
+                  "id": "part-4",
+                  "text": "自立しているのだ、",
+                  "role": "Nội dung xác định người ấy là tự lập."
+                },
+                {
+                  "id": "part-5",
+                  "text": "と考える。",
+                  "role": "Quy thuộc cho cách nhìn đang nói tới."
+                }
+              ],
+              "scope": {
+                "label": "定義・焦点",
+                "explanation": "Hai đặc điểm phụ thuộc thích hợp và ý thức rõ cùng mô tả 者. こそ nhấn người đó; と考える quy nhận định cho cách nhìn đang được trình bày."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "適切に依存し、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "そのことについてよく自覚している",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "者こそ",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "自立しているのだ、",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "と考える。",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 31
+                      },
+                      {
+                        "x": 12,
+                        "y": 163
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 326
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "依存をなくそうと努力するあまり、～孤立してしまい、そのために生じる障害によって、かえって自立性を奪われてしまう。",
+            "modifiers": [
+              "そのために gắn với 生じる, chỉ nguyên nhân gây ra trở ngại là cô lập. 生じる bổ nghĩa cho 障害."
+            ],
+            "dependencies": [
+              "努力するあまり dẫn đến 孤立してしまい.",
+              "そのために hồi chỉ cô lập; 生じる bổ nghĩa cho 障害.",
+              "障害によって dẫn đến 自立性を奪われてしまう; かえって nêu kết quả ngược."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "あまり là cố quá mức; そのために hồi chỉ cô lập, bổ nghĩa cho 生じる. によって nêu trở ngại là nguyên nhân trực tiếp làm giảm tự chủ."
+            ],
+            "logic": [
+              "あまり chỉ nguyên nhân do nỗ lực quá mức, dẫn đến cô lập. そのために gọi lại cô lập và bổ nghĩa cho 生じる. 障害によって là nguyên nhân trực tiếp khiến khả năng tự chủ bị tước mất, trái mục tiêu ban đầu."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "依存をなくそうと努力するあまり、～孤立してしまい、そのために生じる障害によって、かえって自立性を奪われてしまう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "依存をなくそうと努力するあまり、",
+                  "role": "Nguyên nhân: cố quá mức để bỏ phụ thuộc"
+                },
+                {
+                  "id": "part-2",
+                  "text": "人間は孤立してしまい、",
+                  "role": "Hậu quả thứ nhất: bị cô lập"
+                },
+                {
+                  "id": "part-3",
+                  "text": "そのために生じる",
+                  "role": "Định ngữ chỉ phát sinh từ tình trạng cô lập"
+                },
+                {
+                  "id": "part-4",
+                  "text": "障害によって、",
+                  "role": "Trở ngại là nguyên nhân trực tiếp của vế sau"
+                },
+                {
+                  "id": "part-5",
+                  "text": "かえって自立性を奪われてしまう。",
+                  "role": "Hệ quả nghịch: mất khả năng tự chủ"
+                }
+              ],
+              "scope": {
+                "label": "因果・逆効果",
+                "explanation": "あまり chỉ nguyên nhân do nỗ lực quá mức, dẫn đến cô lập. そのために gọi lại cô lập và bổ nghĩa cho 生じる. 障害によって là nguyên nhân trực tiếp khiến khả năng tự chủ bị tước mất, trái mục tiêu ban đầu."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "依存をなくそうと努力するあまり、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "人間は孤立してしまい、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "そのために生じる",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "障害によって、",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "かえって自立性を奪われてしまう。",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "reference",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 326
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Đặt giới hạn của việc sống đơn độc.",
+            "Câu 2. Nêu thực tế con người phụ thuộc lẫn nhau.",
+            "Câu 3. Dẫn quan niệm lịch sử theo tỷ lệ nghịch giữa phụ thuộc và tự lập.",
+            "Câu 4. Đối chiếu với cách nhìn tâm lý học hiện nay.",
+            "Câu 5. Định nghĩa người tự lập qua phụ thuộc phù hợp và tự nhận thức.",
+            "Câu 6. Giải thích hậu quả nghịch của việc cố xóa bỏ phụ thuộc."
+          ],
+          "argument": [
+            "Tác giả đặt nền bằng sự phụ thuộc lẫn nhau rồi phân biệt cách hiểu quá khứ với hiện nay.",
+            "Định nghĩa mới giữ cả hành vi phụ thuộc thích hợp lẫn ý thức về hành vi, sau đó giải thích phản ví dụ."
+          ],
+          "authorView": "Người tự lập có thể phụ thuộc phù hợp và hiểu rõ sự phụ thuộc ấy.",
+          "implications": [
+            "Cố đạt tự lập bằng cách loại hết phụ thuộc có thể làm mất tự chủ qua cô lập và trở ngại."
+          ],
+          "relationships": [
+            "そのこと chỉ phụ thuộc phù hợp ở S5; そのために chỉ cô lập ở S6.",
+            "Cách nhìn lịch sử ở S3 bị đối chiếu với tiêu chí tự lập hiện nay ở S4–S5."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "単独の限界から相互性"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "相互性を背景に旧来の考え方"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "しかし：現在の見方へ"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "自立の判定基準"
+            },
+            {
+              "from": "Câu 5",
+              "to": "Câu 6",
+              "relation": "依存排除の逆効果"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "意味・定義",
+          "evidence": [
+            {
+              "quote": "適切に依存し、そのことについてよく自覚している者こそ自立しているのだ",
+              "note": "Định nghĩa trực tiếp, gồm hai điều song song."
+            },
+            {
+              "quote": "それほど単純に自立と依存を一直線上にある対立概念としては見ていない",
+              "note": "Bác cách phân loại giản lược, không nói hai khái niệm hoàn toàn không liên hệ."
+            },
+            {
+              "quote": "かえって自立性を奪われてしまう",
+              "note": "Kết quả ngược khi quá nỗ lực loại phụ thuộc."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Tác giả bác một cách đặt hai khái niệm trên một trục; không định nghĩa người tự lập là người biết chúng hoàn toàn khác nhau.",
+              "errorCodes": [
+                "E05",
+                "E08"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Coi giảm phụ thuộc là bước bắt buộc, gần quan niệm lịch sử mà bài không còn chấp nhận.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Đúng. 必要に応じて依存 diễn đạt lại 適切に依存; 自身の依存をよく理解 giữ ý 自覚.",
+              "errorCodes": []
+            },
+            {
+              "id": "4",
+              "explanation": "Tán thành việc loại phụ thuộc dù cô lập, trong khi câu cuối mô tả chính chuỗi ấy làm mất tự chủ.",
+              "errorCodes": [
+                "E05",
+                "E08"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "依存し合う",
+              "explanation": "Phụ thuộc lẫn nhau; 合う đánh dấu tính tương hỗ.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "自覚する",
+              "explanation": "Tự ý thức được về chính tình trạng hay hành vi của mình.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "かえって",
+              "explanation": "Ngược lại điều định đạt, thường giới thiệu hệ quả trái mong muốn.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～ほど",
+              "explanation": "Tỷ lệ tăng giảm trong quan niệm cũ, cần giữ đúng phạm vi trích dẫn.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～するあまり",
+              "explanation": "Vì làm quá mức nên nảy sinh hệ quả ngoài dự định.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Người tự lập có thể phụ thuộc phù hợp và hiểu rõ sự phụ thuộc ấy.",
+          "checklist": [
+            {
+              "text": "Đọc câu 5 và xác định そのこと hồi chỉ điều gì.",
+              "errorCodes": [
+                "E07"
+              ]
+            },
+            {
+              "text": "Dựng lại chuỗi cố xóa bỏ phụ thuộc, cô lập, trở ngại và mất tự chủ.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "B05-S03：p014の縦書きを右列から左列へ復元。",
+        "B05-S04：p015は問題9（中文）の開始。問題8の範囲外。"
+      ]
+    }
+  ]
+}
