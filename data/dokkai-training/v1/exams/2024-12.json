@@ -1,0 +1,4235 @@
+{
+  "schemaVersion": "1.0",
+  "level": "N1",
+  "period": "2024-12",
+  "category": "短文",
+  "source": {
+    "checkpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+    "path": "data/n1-exam-master/exams/2024-12/mondai-08.json"
+  },
+  "items": [
+    {
+      "passageId": "n1-2024-12-s08-p01",
+      "questionId": "n1-2024-12-q45",
+      "number": 45,
+      "source": {
+        "pdf": "15. N1 12.2024 (update 260601).pdf",
+        "pages": [
+          11
+        ],
+        "images": [
+          "images/2024-12/p011.webp"
+        ],
+        "answerPages": [
+          30
+        ]
+      },
+      "passage": "(1)\n\nどんな社会にも、「情報通」と呼ばれる人がいます。「物知り（注）」とは違います。多くの場合は、「情報に通じた人」つまり、どこに行けば情報があるのかを知っている人を指します。\n\nどんなに知識の豊かな人でも、知っている分野や程度にはかぎりがあります。けれども、ある分野については、人並み以上によく知っている人は少なくありません。\n\n「この問題については、OO さんが詳しい」\n「この問題なら、OO さんに聞けばわかる」\nそうした引き出しを、人並み以上にもっている人が「情報通」なのです。",
+      "question": "筆者によると、「情報通」とはどのような人か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "幅広い分野で人並み以上の情報をもっている人。"
+        },
+        {
+          "id": "2",
+          "text": "何が自分にとって必要な情報かをよく理解している人。"
+        },
+        {
+          "id": "3",
+          "text": "誰が必要な情報をもっているかをよく把握している人。"
+        },
+        {
+          "id": "4",
+          "text": "情報をもっている人を見つけて、問題解決ができる人。"
+        }
+      ],
+      "correctAnswer": "3",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "どんな社会にも、「情報通」と呼ばれる人がいます。",
+            "chunks": [
+              {
+                "text": "どんな社会にも、",
+                "meaning": "Ở bất kỳ xã hội nào",
+                "grammarSignals": [
+                  "どんな～にも nêu phạm vi tồn tại bao quát mọi xã hội."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều được nhận xét là phổ biến."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù ở xã hội nào…",
+                "reanalysis": []
+              },
+              {
+                "text": "「情報通」と呼ばれる人がいます。",
+                "meaning": "Có những người được gọi là «người thạo tin».",
+                "grammarSignals": [
+                  "と đánh dấu tên gọi; 「情報通」と呼ばれる bổ nghĩa cho 人; が đánh dấu chủ thể của います."
+                ],
+                "dependencies": [
+                  "どんな社会にも giới hạn phạm vi của います.",
+                  "「情報通」と呼ばれる → 人.",
+                  "人が là chủ thể của います."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Tên gọi 情報通 đã xác định đối tượng được giới thiệu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù ở xã hội nào, cũng có những người được gọi là 情報通.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「物知り（注）」とは違います。",
+            "chunks": [
+              {
+                "text": "「物知り（注）」とは",
+                "meaning": "So với «người biết rộng»",
+                "grammarSignals": [
+                  "とは nêu đối tượng đối chiếu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ quan hệ giữa hai cách gọi."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét trong quan hệ với «người biết rộng»…",
+                "reanalysis": []
+              },
+              {
+                "text": "違います。",
+                "meaning": "Khác.",
+                "grammarSignals": [
+                  "違う hoàn tất phép phân biệt, chưa giải thích khác ở điểm nào."
+                ],
+                "dependencies": [
+                  "「物知り（注）」とは → 違います。: Vị ngữ so sánh với 情報通 đã nêu."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Khác biệt đã được xác nhận; tiêu chí phân biệt còn để ngỏ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Người thạo tin khác với người biết rộng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "多くの場合は、「情報に通じた人」つまり、どこに行けば情報があるのかを知っている人を指します。",
+            "chunks": [
+              {
+                "text": "多くの場合は、",
+                "meaning": "Trong nhiều trường hợp",
+                "grammarSignals": [
+                  "場合は giới hạn phạm vi nhận định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách dùng thường gặp của tên gọi."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong nhiều trường hợp…",
+                "reanalysis": []
+              },
+              {
+                "text": "「情報に通じた人」つまり、",
+                "meaning": "«Người am hiểu thông tin», tức là…",
+                "grammarSignals": [
+                  "つまり báo hiệu diễn giải."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nội dung cụ thể hơn cách gọi vừa nêu."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Thông thường, «người am hiểu thông tin» nghĩa là…",
+                "reanalysis": []
+              },
+              {
+                "text": "どこに行けば情報があるのかを",
+                "meaning": "Đi đâu thì có thông tin",
+                "grammarSignals": [
+                  "ば đặt điều kiện trong câu hỏi gián tiếp; のかを đóng gói nội dung nghi vấn."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ động từ chi phối nội dung nghi vấn."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nội dung được nói đến là nơi có thể tìm thấy thông tin…",
+                "reanalysis": []
+              },
+              {
+                "text": "知っている人を指します。",
+                "meaning": "Chỉ người biết điều đó.",
+                "grammarSignals": [
+                  "知っている bổ nghĩa cho 人; 人を là đối tượng của 指す."
+                ],
+                "dependencies": [
+                  "どこに行けば情報があるのかを → 知っている人を指します。: 知る nhận nội dung nghi vấn; 指す xác định người."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Biết địa chỉ của thông tin trở thành nội dung của định nghĩa."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Thông thường, tên gọi ấy chỉ người biết đi đâu để có thông tin.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "どんなに知識の豊かな人でも、知っている分野や程度にはかぎりがあります。",
+            "chunks": [
+              {
+                "text": "どんなに知識の豊かな人でも、",
+                "meaning": "Dù là người giàu kiến thức đến đâu",
+                "grammarSignals": [
+                  "どんなに～でも mở nhượng bộ theo mức độ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều vẫn đúng với người rất uyên bác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù là người uyên bác đến đâu…",
+                "reanalysis": []
+              },
+              {
+                "text": "知っている分野や程度には",
+                "meaning": "Xét lĩnh vực và mức độ họ biết",
+                "grammarSignals": [
+                  "や liệt kê; には chuyển sang bình diện nhận định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nhận định về phạm vi và chiều sâu hiểu biết."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ngay với người uyên bác, xét lĩnh vực và mức độ họ biết…",
+                "reanalysis": []
+              },
+              {
+                "text": "かぎりがあります。",
+                "meaning": "Vẫn có giới hạn.",
+                "grammarSignals": [
+                  "かぎりがある khẳng định giới hạn."
+                ],
+                "dependencies": [
+                  "どんなに知識の豊かな人でも、 → 知っている分野や程度にはかぎりがあります。: Giới hạn đối với phạm vi và mức độ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Giới hạn vẫn đúng cả với người có tri thức dồi dào."
+                ],
+                "logicModality": [
+                  "どんなに～でも thừa nhận tri thức rất phong phú nhưng vẫn giữ giới hạn về phạm vi và mức độ."
+                ],
+                "cumulativeMeaning": "Dù uyên bác đến đâu, lĩnh vực và mức độ hiểu biết vẫn có giới hạn.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "けれども、ある分野については、人並み以上によく知っている人は少なくありません。",
+            "chunks": [
+              {
+                "text": "けれども、ある分野については、",
+                "meaning": "Tuy vậy, về một lĩnh vực cụ thể",
+                "grammarSignals": [
+                  "けれども chuyển hướng; については giới hạn đề mục."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ một nhận định riêng cho một lĩnh vực."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy vậy, xét riêng một lĩnh vực…",
+                "reanalysis": []
+              },
+              {
+                "text": "人並み以上によく知っている人は",
+                "meaning": "Những người hiểu biết hơn mức thông thường",
+                "grammarSignals": [
+                  "人並み以上 là chuẩn so sánh mức độ; mệnh đề bổ nghĩa cho 人."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nhận định về nhóm người này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong một lĩnh vực, xét những người hiểu biết hơn mức thông thường…",
+                "reanalysis": []
+              },
+              {
+                "text": "少なくありません。",
+                "meaning": "Không ít.",
+                "grammarSignals": [
+                  "Phủ định 少ない, nói có khá nhiều người chứ không nói tất cả."
+                ],
+                "dependencies": [
+                  "ある分野については、 → 人並み以上によく知っている人は少なくありません。: Phủ định số lượng ít trong phạm vi ấy."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Giới hạn của kiến thức mỗi người không ngăn việc có khá nhiều người hiểu sâu một lĩnh vực."
+                ],
+                "logicModality": [
+                  "少なくありません phủ định 少ない. Số người hiểu trên mức thông thường về một lĩnh vực không ít. Phủ định không tác động đến 知っている và không hàm ý tất cả mọi người đều am hiểu."
+                ],
+                "cumulativeMeaning": "Tuy vậy, về một lĩnh vực cụ thể, có không ít người hiểu biết trên mức thông thường.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「この問題については、OO さんが詳しい」",
+            "chunks": [
+              {
+                "text": "「この問題については、",
+                "meaning": "Về vấn đề này thì",
+                "grammarSignals": [
+                  "については nêu phạm vi."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thông tin gắn với đúng vấn đề này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "«Riêng về vấn đề này…",
+                "reanalysis": []
+              },
+              {
+                "text": "OO さんが詳しい」",
+                "meaning": "Anh/chị OO am hiểu».",
+                "grammarSignals": [
+                  "が đánh dấu OO さん là chủ thể của tính từ 詳しい."
+                ],
+                "dependencies": [
+                  "この問題については giới hạn đề mục của 詳しい.",
+                  "OO さんが là chủ thể của 詳しい."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Trong lời dẫn, đúng vấn đề này được nối với đúng người am hiểu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "«Về vấn đề này thì anh/chị OO am hiểu».",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「この問題なら、OO さんに聞けばわかる」",
+            "chunks": [
+              {
+                "text": "「この問題なら、",
+                "meaning": "Nếu là vấn đề này",
+                "grammarSignals": [
+                  "なら đặt chủ đề dưới dạng điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc phù hợp trong tình huống ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "«Nếu là vấn đề này…",
+                "reanalysis": []
+              },
+              {
+                "text": "OO さんに聞けば",
+                "meaning": "Nếu hỏi anh/chị OO",
+                "grammarSignals": [
+                  "に nêu người được hỏi; ば để ngỏ kết quả."
+                ],
+                "dependencies": [
+                  "この問題なら、 → OO さんに聞けば: Điều kiện thao tác, hỏi đúng người."
+                ],
+                "prediction": [
+                  "Chờ kết quả của việc hỏi."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "«Nếu là vấn đề này, hỏi anh/chị OO thì…",
+                "reanalysis": []
+              },
+              {
+                "text": "わかる」",
+                "meaning": "Sẽ biết».",
+                "grammarSignals": [
+                  "わかる nêu kết quả nhận biết, chưa hàm ý giải quyết được vấn đề."
+                ],
+                "dependencies": [
+                  "OO さんに聞けば → わかる: Kết quả nhận biết."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề điều kiện được hoàn tất bằng kết quả biết thông tin."
+                ],
+                "logicModality": [
+                  "なら đặt tình huống; 聞けば nêu phương thức có điều kiện để biết thông tin."
+                ],
+                "cumulativeMeaning": "«Nếu là vấn đề này thì hỏi anh/chị OO sẽ biết».",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そうした引き出しを、人並み以上にもっている人が「情報通」なのです。",
+            "chunks": [
+              {
+                "text": "そうした引き出しを、",
+                "meaning": "Những «ngăn kéo» như thế",
+                "grammarSignals": [
+                  "そうした hồi chỉ hai lời dẫn trước; を chờ vị ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả xác định quan hệ với các đầu mối vừa nêu."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét những đầu mối kiểu biết ai am hiểu hoặc hỏi ai…",
+                "reanalysis": []
+              },
+              {
+                "text": "人並み以上にもっている人が",
+                "meaning": "Người có nhiều hơn mức thông thường",
+                "grammarSignals": [
+                  "もっている bổ nghĩa cho 人; が đặt nhóm người đó làm chủ thể."
+                ],
+                "dependencies": [
+                  "そうした引き出しを、 → 人並み以上にもっている人が: Mệnh đề bổ nghĩa và chủ thể của định nghĩa."
+                ],
+                "prediction": [
+                  "Chờ tên gọi cho nhóm người này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Người có nhiều đầu mối như thế hơn mức thông thường…",
+                "reanalysis": []
+              },
+              {
+                "text": "「情報通」なのです。",
+                "meaning": "Chính là «người thạo tin».",
+                "grammarSignals": [
+                  "Danh từ＋な＋のです chốt định nghĩa với sắc thái giải thích."
+                ],
+                "dependencies": [
+                  "人並み以上にもっている人が → 「情報通」なのです。: Vị ngữ danh từ có のです."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai lời dẫn cụ thể được tổng hợp thành năng lực biết các đầu mối."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Người có nhiều đầu mối thông tin như thế hơn mức thông thường chính là người thạo tin.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "どんな～にも、～と呼ばれる人がいます。",
+            "modifiers": [
+              "「情報通」と呼ばれる là mệnh đề định ngữ bổ nghĩa cho 人."
+            ],
+            "dependencies": [
+              "どんな社会にも giới hạn phạm vi của います.",
+              "「情報通」と呼ばれる → 人.",
+              "人が là chủ thể của います."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Mọi xã hội đều có người được gọi là 情報通."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "どんな～にも、～と呼ばれる人がいます。",
+              "components": [
+                {
+                  "id": "range",
+                  "text": "どんな社会にも",
+                  "role": "Phạm vi tồn tại, gắn với います"
+                },
+                {
+                  "id": "name",
+                  "text": "「情報通」と呼ばれる",
+                  "role": "Mệnh đề bổ nghĩa cho 人"
+                },
+                {
+                  "id": "person",
+                  "text": "人が",
+                  "role": "Chủ thể của vị ngữ tồn tại"
+                },
+                {
+                  "id": "exists",
+                  "text": "います",
+                  "role": "Vị ngữ tồn tại"
+                }
+              ],
+              "scope": {
+                "label": "存在",
+                "explanation": "どんな社会にも là phạm vi tồn tại. Người được gọi là 情報通 là chủ thể của います."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "range",
+                    "text": "どんな社会にも",
+                    "x": 16,
+                    "y": 70,
+                    "width": 150,
+                    "height": 40
+                  },
+                  {
+                    "id": "name",
+                    "text": "「情報通」と呼ばれる",
+                    "x": 194,
+                    "y": 10,
+                    "width": 150,
+                    "height": 40
+                  },
+                  {
+                    "id": "person",
+                    "text": "人が",
+                    "x": 194,
+                    "y": 70,
+                    "width": 150,
+                    "height": 40
+                  },
+                  {
+                    "id": "exists",
+                    "text": "います",
+                    "x": 105,
+                    "y": 140,
+                    "width": 150,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "name",
+                    "to": "person",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "person",
+                    "to": "exists",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "range",
+                    "to": "exists",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 190
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "「物知り（注）」とは違います。",
+            "modifiers": [],
+            "dependencies": [
+              "「物知り（注）」とは → 違います。: Vị ngữ so sánh với 情報通 đã nêu."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "Đối tượng lược bỏ là 情報通 vừa nêu. とは đánh dấu đối tượng được đem ra phân biệt."
+            ],
+            "logic": [
+              "Đối tượng lược bỏ là 情報通 vừa nêu. とは đánh dấu đối tượng được đem ra phân biệt."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「物知り（注）」とは違います。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "「物知り（注）」とは",
+                  "role": "Đối tượng được đem ra phân biệt"
+                },
+                {
+                  "id": "part-2",
+                  "text": "違います。",
+                  "role": "Vị ngữ so sánh với 情報通 đã nêu"
+                }
+              ],
+              "scope": {
+                "label": "区別",
+                "explanation": "Đối tượng lược bỏ là 情報通 vừa nêu. とは đánh dấu đối tượng được đem ra phân biệt."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "「物知り（注）」とは",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "違います。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "「情報に通じた人」つまり、～を知っている人を指します。",
+            "modifiers": [
+              "つまり mở lời diễn giải; mệnh đề nghi vấn どこに行けば情報があるのか làm nội dung của 知っている."
+            ],
+            "dependencies": [
+              "どこに行けば情報があるのかを → 知っている人を指します。: 知る nhận nội dung nghi vấn; 指す xác định người."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "つまり mở lời diễn giải; mệnh đề nghi vấn どこに行けば情報があるのか làm nội dung của 知っている."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「情報に通じた人」つまり、～を知っている人を指します。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "どこに行けば情報があるのかを",
+                  "role": "Câu hỏi gián tiếp về đầu mối thông tin"
+                },
+                {
+                  "id": "part-2",
+                  "text": "知っている人を指します。",
+                  "role": "知る nhận nội dung nghi vấn; 指す xác định người"
+                }
+              ],
+              "scope": {
+                "label": "言い換え",
+                "explanation": "つまり mở lời diễn giải; mệnh đề nghi vấn どこに行けば情報があるのか làm nội dung của 知っている."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "どこに行けば情報があるのかを",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "知っている人を指します。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "どんなに～でも、～にはかぎりがあります。",
+            "modifiers": [],
+            "dependencies": [
+              "どんなに知識の豊かな人でも、 → 知っている分野や程度にはかぎりがあります。: Giới hạn đối với phạm vi và mức độ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "どんなに～でも thừa nhận tri thức rất phong phú nhưng vẫn giữ giới hạn về phạm vi và mức độ."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "どんなに～でも、～にはかぎりがあります。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "どんなに知識の豊かな人でも、",
+                  "role": "Nhượng bộ, kể cả người uyên bác"
+                },
+                {
+                  "id": "part-2",
+                  "text": "知っている分野や程度にはかぎりがあります。",
+                  "role": "Giới hạn đối với phạm vi và mức độ"
+                }
+              ],
+              "scope": {
+                "label": "譲歩",
+                "explanation": "どんなに～でも thừa nhận tri thức rất phong phú nhưng vẫn giữ giới hạn về phạm vi và mức độ."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "どんなに知識の豊かな人でも、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "知っている分野や程度にはかぎりがあります。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "modality",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "けれども、～については、～人は少なくありません。",
+            "modifiers": [],
+            "dependencies": [
+              "ある分野については、 → 人並み以上によく知っている人は少なくありません。: Phủ định số lượng ít trong phạm vi ấy."
+            ],
+            "negationScope": [
+              "少なくありません phủ định 少ない. Số người hiểu trên mức thông thường về một lĩnh vực không ít. Phủ định không tác động đến 知っている và không hàm ý tất cả mọi người đều am hiểu."
+            ],
+            "conditions": [],
+            "contrast": [
+              "けれども chuyển từ giới hạn của kiến thức cá nhân sang số người am hiểu một lĩnh vực nhất định."
+            ],
+            "logic": [
+              "けれども chuyển từ giới hạn của kiến thức cá nhân sang số người am hiểu một lĩnh vực nhất định."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "けれども、～については、～人は少なくありません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "ある分野については、",
+                  "role": "Phạm vi hẹp đặt sau けれども"
+                },
+                {
+                  "id": "part-2",
+                  "text": "人並み以上によく知っている人は少なくありません。",
+                  "role": "Phủ định số lượng ít trong phạm vi ấy"
+                }
+              ],
+              "scope": {
+                "label": "否定の範囲",
+                "explanation": "少なくありません phủ định 少ない. Số người hiểu trên mức thông thường về một lĩnh vực không ít. Phủ định không tác động đến 知っている và không hàm ý tất cả mọi người đều am hiểu."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "ある分野については、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "人並み以上によく知っている人は少なくありません。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "「～については、OO さんが詳しい」",
+            "modifiers": [],
+            "dependencies": [
+              "この問題については giới hạn đề mục của 詳しい.",
+              "OO さんが là chủ thể của 詳しい."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "については giới hạn vấn đề; が nêu người am hiểu về vấn đề đó."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「～については、OO さんが詳しい」",
+              "components": [
+                {
+                  "id": "topic",
+                  "text": "この問題については",
+                  "role": "Đề mục giới hạn lĩnh vực am hiểu"
+                },
+                {
+                  "id": "subject",
+                  "text": "OO さんが",
+                  "role": "Chủ thể"
+                },
+                {
+                  "id": "predicate",
+                  "text": "詳しい",
+                  "role": "Vị ngữ tính từ"
+                }
+              ],
+              "scope": {
+                "label": "具体例",
+                "explanation": "については giới hạn vấn đề; が nêu người am hiểu về vấn đề đó."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "topic",
+                    "text": "この問題については",
+                    "x": 16,
+                    "y": 10,
+                    "width": 150,
+                    "height": 40
+                  },
+                  {
+                    "id": "subject",
+                    "text": "OO さんが",
+                    "x": 194,
+                    "y": 10,
+                    "width": 150,
+                    "height": 40
+                  },
+                  {
+                    "id": "predicate",
+                    "text": "詳しい",
+                    "x": 105,
+                    "y": 80,
+                    "width": 150,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "topic",
+                    "to": "predicate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "subject",
+                    "to": "predicate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 130
+              }
+            }
+          },
+          {
+            "sentence": 7,
+            "structure": "「この問題なら、～に聞けばわかる」",
+            "modifiers": [],
+            "dependencies": [
+              "この問題なら、 → OO さんに聞けば: Điều kiện thao tác, hỏi đúng người.",
+              "OO さんに聞けば → わかる: Kết quả nhận biết."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "なら đặt tình huống; 聞けば nêu phương thức có điều kiện để biết thông tin."
+            ],
+            "contrast": [],
+            "logic": [
+              "なら đặt tình huống; 聞けば nêu phương thức có điều kiện để biết thông tin."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "「この問題なら、～に聞けばわかる」",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "この問題なら、",
+                  "role": "Điều kiện đề mục"
+                },
+                {
+                  "id": "part-2",
+                  "text": "OO さんに聞けば",
+                  "role": "Điều kiện thao tác, hỏi đúng người"
+                },
+                {
+                  "id": "part-3",
+                  "text": "わかる",
+                  "role": "Kết quả nhận biết"
+                }
+              ],
+              "scope": {
+                "label": "条件",
+                "explanation": "なら đặt tình huống; 聞けば nêu phương thức có điều kiện để biết thông tin."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "この問題なら、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "OO さんに聞けば",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "わかる",
+                    "x": 36,
+                    "y": 146,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-2"
+                  }
+                ],
+                "height": 196
+              }
+            }
+          },
+          {
+            "sentence": 8,
+            "structure": "そうした引き出しを、～もっている人が「情報通」なのです。",
+            "modifiers": [],
+            "dependencies": [
+              "そうした引き出しを、 → 人並み以上にもっている人が: Mệnh đề bổ nghĩa và chủ thể của định nghĩa.",
+              "人並み以上にもっている人が → 「情報通」なのです。: Vị ngữ danh từ có のです."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "そうした hồi chỉ hai mẫu biết ai am hiểu hoặc hỏi ai. 引き出し là ẩn dụ cho các đầu mối có thể huy động."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "そうした引き出しを、～もっている人が「情報通」なのです。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "そうした引き出しを、",
+                  "role": "Tân ngữ ẩn dụ, hồi chỉ hai mẫu tìm nguồn"
+                },
+                {
+                  "id": "part-2",
+                  "text": "人並み以上にもっている人が",
+                  "role": "Mệnh đề bổ nghĩa và chủ thể của định nghĩa"
+                },
+                {
+                  "id": "part-3",
+                  "text": "「情報通」なのです。",
+                  "role": "Vị ngữ danh từ có のです"
+                }
+              ],
+              "scope": {
+                "label": "指示・定義",
+                "explanation": "そうした hồi chỉ hai mẫu biết ai am hiểu hoặc hỏi ai. 引き出し là ẩn dụ cho các đầu mối có thể huy động."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "そうした引き出しを、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "人並み以上にもっている人が",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "「情報通」なのです。",
+                    "x": 36,
+                    "y": 146,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-2"
+                  }
+                ],
+                "height": 196
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Mở bằng tên gọi.",
+            "Câu 2. Phân biệt với người biết rộng.",
+            "Câu 3. Diễn giải theo khả năng định vị nguồn.",
+            "Câu 4. Nhượng bộ: hiểu biết mỗi người có giới hạn.",
+            "Câu 5. Chuyển hướng: có người am hiểu sâu từng lĩnh vực.",
+            "Câu 6. Ví dụ biết ai giỏi về một vấn đề.",
+            "Câu 7. Ví dụ biết có thể hỏi ai.",
+            "Câu 8. Tổng hợp ẩn dụ về kho đầu mối."
+          ],
+          "argument": [
+            "Phân biệt tên gọi rồi minh họa bằng hai lời dẫn.",
+            "Khái quát hai ví dụ thành ẩn dụ 引き出し."
+          ],
+          "authorView": "Người thạo tin có nhiều đầu mối để biết nên tìm ở đâu hoặc hỏi ai.",
+          "implications": [
+            "Biết ai có thông tin không tự động đồng nghĩa với tự có kiến thức rộng hoặc giải quyết được vấn đề."
+          ],
+          "relationships": [
+            "Phân biệt tên gọi rồi minh họa bằng hai lời dẫn.",
+            "Khái quát hai ví dụ thành ẩn dụ 引き出し."
+          ],
+          "map": [
+            {
+              "to": "Câu 2",
+              "relation": "命名から区別",
+              "from": "Câu 1"
+            },
+            {
+              "to": "Câu 3",
+              "relation": "つまり：言い換え",
+              "from": "Câu 2"
+            },
+            {
+              "to": "Câu 4",
+              "relation": "知識の限界",
+              "from": "Câu 3"
+            },
+            {
+              "to": "Câu 5",
+              "relation": "けれども：対比",
+              "from": "Câu 4"
+            },
+            {
+              "to": "Câu 6",
+              "relation": "具体例①",
+              "from": "Câu 5"
+            },
+            {
+              "to": "Câu 7",
+              "relation": "具体例②",
+              "from": "Câu 6"
+            },
+            {
+              "to": "Câu 8",
+              "relation": "そうした：例をまとめる",
+              "from": "Câu 7"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "情報源の定義",
+          "evidence": [
+            {
+              "quote": "どこに行けば情報があるのかを知っている人",
+              "note": "Định nghĩa theo nơi tìm được thông tin."
+            },
+            {
+              "quote": "「この問題なら、OO さんに聞けばわかる」",
+              "note": "Ví dụ cụ thể về người có thể hỏi."
+            },
+            {
+              "quote": "そうした引き出しを、人並み以上にもっている人",
+              "note": "そうした nối hai đầu mối với định nghĩa cuối."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đảo trọng tâm từ biết nguồn sang sở hữu nhiều thông tin thuộc nhiều lĩnh vực, gần với 物知り mà bài đã phân biệt.",
+              "errorCodes": [
+                "E08",
+                "E02"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Bài nói biết nơi hoặc người có thông tin; không nói bản thân biết xác định thông tin nào mình cần.",
+              "errorCodes": [
+                "E08"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Đúng. Ai có thông tin là cách cụ thể hóa những đầu mối «đi đâu, hỏi ai» mà đoạn gọi là 引き出し.",
+              "errorCodes": []
+            },
+            {
+              "id": "4",
+              "explanation": "Thêm kết quả giải quyết vấn đề. Ví dụ 聞けばわかる chỉ nói có thể tìm hiểu bằng cách hỏi đúng người.",
+              "errorCodes": [
+                "E09",
+                "E05"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "情報通",
+              "explanation": "Người thạo các đầu mối thông tin, theo cách dùng của đoạn.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "引き出し",
+              "explanation": "Nghĩa bóng: kho đầu mối có thể lấy ra khi cần.",
+              "errorCodes": [
+                "E07"
+              ]
+            },
+            {
+              "term": "人並み以上",
+              "explanation": "Trên mức thông thường; cần xem thứ được đem đo là gì.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "どんなに～でも",
+              "explanation": "Nhượng bộ theo mức độ; mệnh đề sau vẫn đúng.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～なら、～ば",
+              "explanation": "Điều kiện đề mục rồi điều kiện phương thức.",
+              "errorCodes": [
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Người thạo tin có nhiều đầu mối để biết nên tìm ở đâu hoặc hỏi ai.",
+          "checklist": [
+            {
+              "text": "Đọc lại hai lời dẫn và chỉ ra そうした thay cho những gì.",
+              "errorCodes": [
+                "E07"
+              ]
+            },
+            {
+              "text": "Phân biệt biết nguồn, tự có kiến thức và có khả năng giải quyết vấn đề.",
+              "errorCodes": [
+                "E08"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "（注）物知り：物事を広くよく知っている人。",
+        "問題８ 次の(1)から(5)の文章を読んで、後の問いに対する答えとして最もよいものを、 1・2・3・4 から一つ選びなさい。",
+        "B04-S01：指示には(1)から(5)とあるが、問題8の本文は(1)から(4)まで。"
+      ]
+    },
+    {
+      "passageId": "n1-2024-12-s08-p02",
+      "questionId": "n1-2024-12-q46",
+      "number": 46,
+      "source": {
+        "pdf": "15. N1 12.2024 (update 260601).pdf",
+        "pages": [
+          12
+        ],
+        "images": [
+          "images/2024-12/p012.webp"
+        ],
+        "answerPages": [
+          30
+        ]
+      },
+      "passage": "(2)\n\n人間の感覚がいかにあてにならないものかを示す有名な実験があります。まず、三つの容器に冷たい水とぬるま湯、それに熱いお湯を用意します。はじめに右手に冷たい水に、左手を熱いお湯に、同時につけます。しばらくつけたら、今度は両手を同時にぬるま湯につけてみます。すると、冷たい水に慣れた右手は温かいと感じ、熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。人間の感覚は同じ身体の一部でさえも、ちがう意味を受け取ってしまうのです。",
+      "question": "手の感覚について、実験からどのようなことが分かったか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "熱いお湯や冷たい水につけ続けていると、温度が感じられなくなる。"
+        },
+        {
+          "id": "2",
+          "text": "冷たい水のあとより熱いお湯のあとにつけたほうが、ぬるま湯を温かく感じる。"
+        },
+        {
+          "id": "3",
+          "text": "先につけていた水やお湯の温度より、ぬるま湯の温度のほうが低く感じる。"
+        },
+        {
+          "id": "4",
+          "text": "先につけていた水やお湯の温度によって、ぬるま湯の温度の感じ方が変わる。"
+        }
+      ],
+      "correctAnswer": "4",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "人間の感覚がいかにあてにならないものかを示す有名な実験があります。",
+            "chunks": [
+              {
+                "text": "人間の感覚が",
+                "meaning": "Cảm giác của con người",
+                "grammarSignals": [
+                  "が đặt chủ thể trong mệnh đề đang mở."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nhận định về cảm giác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cảm giác của con người…",
+                "reanalysis": []
+              },
+              {
+                "text": "いかにあてにならないものかを示す",
+                "meaning": "Cho thấy kém đáng tin cậy đến mức nào",
+                "grammarSignals": [
+                  "いかに～か là nghi vấn gián tiếp về mức độ; 示す chờ danh từ được bổ nghĩa."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thứ cho thấy đặc điểm ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Có một cái gì đó cho thấy cảm giác của con người kém đáng tin đến mức nào…",
+                "reanalysis": []
+              },
+              {
+                "text": "有名な実験があります。",
+                "meaning": "Có một thí nghiệm nổi tiếng.",
+                "grammarSignals": [
+                  "実験 là danh từ được 示す bổ nghĩa."
+                ],
+                "dependencies": [
+                  "人間の感覚がいかにあてにならないものかを示す → 有名な実験があります。: Danh từ trung tâm và vị ngữ tồn tại."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Điều báo trước bởi 示す được xác định là một thí nghiệm."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Có một thí nghiệm nổi tiếng cho thấy cảm giác của con người kém đáng tin đến mức nào.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "まず、三つの容器に冷たい水とぬるま湯、それに熱いお湯を用意します。",
+            "chunks": [
+              {
+                "text": "まず、三つの容器に",
+                "meaning": "Trước hết, trong ba vật chứa",
+                "grammarSignals": [
+                  "まず báo hiệu bước chuẩn bị; に nêu nơi bố trí."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ các thứ được bố trí."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết, trong ba vật chứa…",
+                "reanalysis": []
+              },
+              {
+                "text": "冷たい水とぬるま湯、",
+                "meaning": "Nước lạnh và nước ấm vừa",
+                "grammarSignals": [
+                  "と nối hai mục trong danh sách."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ danh sách hoàn tất hoặc động từ thao tác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết, có nước lạnh, nước ấm vừa…",
+                "reanalysis": []
+              },
+              {
+                "text": "それに熱いお湯を用意します。",
+                "meaning": "Thêm nước nóng và chuẩn bị các thứ ấy.",
+                "grammarSignals": [
+                  "それに thêm nước nóng; を nối danh sách với 用意する."
+                ],
+                "dependencies": [
+                  "三つの容器に → 冷たい水とぬるま湯、それに熱いお湯を用意します。: Ba chất lỏng là đối tượng được chuẩn bị."
+                ],
+                "prediction": [],
+                "updates": [
+                  "それに hoàn tất danh sách ba thứ được chuẩn bị."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết, chuẩn bị nước lạnh, nước ấm vừa và nước nóng trong ba vật chứa.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "はじめに右手に冷たい水に、左手を熱いお湯に、同時につけます。",
+            "chunks": [
+              {
+                "text": "はじめに右手に冷たい水に、",
+                "meaning": "Ban đầu, tay phải và nước lạnh",
+                "grammarSignals": [
+                  "Nguồn có hai に liền cụm. Không phân tích 右手に như cách đánh dấu tân ngữ chuẩn."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ vế song song và động từ để xác định thao tác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ở bước đầu, nguồn ghép tay phải với nước lạnh, nhưng liên kết cú pháp có lỗi…",
+                "reanalysis": []
+              },
+              {
+                "text": "左手を熱いお湯に、",
+                "meaning": "Tay trái vào nước nóng",
+                "grammarSignals": [
+                  "を chỉ tay bị tác động, に chỉ đích. Mẫu này làm rõ cách hiểu vế trước."
+                ],
+                "dependencies": [
+                  "右手に冷たい水に、 → 左手を熱いお湯に、: Tân ngữ và đích ở vế chuẩn."
+                ],
+                "prediction": [
+                  "Chờ động từ áp dụng cho cả hai tay."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tay phải ứng với nước lạnh, tay trái với nước nóng…",
+                "reanalysis": []
+              },
+              {
+                "text": "同時につけます。",
+                "meaning": "Nhúng cùng lúc.",
+                "grammarSignals": [
+                  "つける hoàn tất thao tác; 同時に áp dụng cho cả hai tay."
+                ],
+                "dependencies": [
+                  "左手を熱いお湯に、 → 同時につけます。: Vị ngữ dùng chung; đồng thời áp dụng cho cả hai tay.",
+                  "右手に冷たい水に、 → 同時につけます。: Vị ngữ dùng chung; đồng thời áp dụng cho cả hai tay."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vị ngữ cuối xác nhận thao tác nhúng đồng thời; vế song song giúp nhận diện trợ từ in bất thường."
+                ],
+                "logicModality": [
+                  "Nguồn in 右手に冷たい水に. Căn cứ vế song song và trình tự thí nghiệm, cách nối chuẩn theo ngữ cảnh là 右手を冷たい水に; không thay nguyên văn."
+                ],
+                "cumulativeMeaning": "Đầu tiên nhúng tay phải vào nước lạnh và tay trái vào nước nóng cùng lúc, theo cách hiểu có căn cứ dù nguồn dùng nhầm trợ từ.",
+                "reanalysis": [
+                  "Nguồn in 右手に冷たい水に. Căn cứ vế song song và trình tự thí nghiệm, cách nối chuẩn theo ngữ cảnh là 右手を冷たい水に; không thay nguyên văn."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "しばらくつけたら、今度は両手を同時にぬるま湯につけてみます。",
+            "chunks": [
+              {
+                "text": "しばらくつけたら、",
+                "meaning": "Sau khi ngâm một lúc",
+                "grammarSignals": [
+                  "たら nối bước đã hoàn thành với bước kế."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ bước mới sau khoảng ngâm."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Sau khi ngâm một lúc…",
+                "reanalysis": []
+              },
+              {
+                "text": "今度は両手を同時に",
+                "meaning": "Lần này, cả hai tay cùng lúc",
+                "grammarSignals": [
+                  "今度は chuyển bước; を xác định đối tượng chung."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ môi trường mới và động từ thao tác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Sau khi ngâm một lúc, lần này thao tác với cả hai tay đồng thời…",
+                "reanalysis": []
+              },
+              {
+                "text": "ぬるま湯につけてみます。",
+                "meaning": "Thử nhúng vào nước ấm vừa.",
+                "grammarSignals": [
+                  "に chỉ đích chung; てみる biểu thị thử thực hiện."
+                ],
+                "dependencies": [
+                  "しばらくつけたら、 → 今度は両手を同時にぬるま湯につけてみます。: Thử thao tác tiếp theo với hai tay."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Đã xác lập cả hai tay được chuyển sang cùng một thứ nước."
+                ],
+                "logicModality": [
+                  "たら nêu mốc chuyển bước sau khi ngâm một lúc; đích mới là cùng nước ấm vừa."
+                ],
+                "cumulativeMeaning": "Sau khi ngâm một lúc, thử nhúng đồng thời cả hai tay vào nước ấm vừa.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "すると、冷たい水に慣れた右手は温かいと感じ、熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。",
+            "chunks": [
+              {
+                "text": "すると、冷たい水に慣れた右手は",
+                "meaning": "Khi đó, tay phải đã quen với nước lạnh",
+                "grammarSignals": [
+                  "すると chuyển từ thao tác sang kết quả; 慣れた bổ nghĩa cho 右手."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cảm nhận của tay phải."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Khi đó, xét tay phải đã quen nước lạnh…",
+                "reanalysis": []
+              },
+              {
+                "text": "温かいと感じ、",
+                "meaning": "Cảm thấy ấm",
+                "grammarSignals": [
+                  "と đánh dấu nội dung cảm giác; 感じ nối với vế còn lại."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đối chiếu với tay kia."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tay phải quen nước lạnh thấy ấm…",
+                "reanalysis": []
+              },
+              {
+                "text": "熱いお湯に慣れた左手は",
+                "meaning": "Còn tay trái đã quen nước nóng",
+                "grammarSignals": [
+                  "は đặt chủ đề đối chiếu; に đi với 慣れる."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cảm nhận của tay trái."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tay phải quen lạnh thấy ấm; còn tay trái quen nóng…",
+                "reanalysis": []
+              },
+              {
+                "text": "同じぬるま湯を冷たいと感じるでしょう。",
+                "meaning": "Tay trái thấy cùng nước ấm vừa là lạnh; でしょう cuối câu đặt cặp kết quả đối chiếu dưới sắc thái dự kiến.",
+                "grammarSignals": [
+                  "同じ xác định nước ấm vừa là cùng một kích thích; でしょう ở cuối có thể bao quát cả hai vế song song."
+                ],
+                "dependencies": [
+                  "冷たい水に慣れた右手は温かいと感じ、 → 熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。: Vế đối chiếu tay trái đã quen nóng, vẫn cùng nước."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Khi gặp でしょう, đọc lại cả hai cảm nhận đối chiếu như kết quả dự kiến của cùng một thao tác."
+                ],
+                "logicModality": [
+                  "でしょう ở cuối câu có thể bao quát dự báo về cả hai tay trong cùng nước ấm vừa: tay phải đã quen nước lạnh thấy ấm, tay trái đã quen nước nóng thấy lạnh. Khác biệt nằm ở cảm nhận, còn nhiệt độ vật lý của nước ở bước này giống nhau."
+                ],
+                "cumulativeMeaning": "Khi cả hai tay nhúng vào cùng nước ấm vừa, dự kiến tay phải đã quen nước lạnh thấy ấm, còn tay trái đã quen nước nóng thấy lạnh. Nhiệt độ nước là như nhau; cảm nhận ở hai tay khác nhau.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人間の感覚は同じ身体の一部でさえも、ちがう意味を受け取ってしまうのです。",
+            "chunks": [
+              {
+                "text": "人間の感覚は",
+                "meaning": "Cảm giác của con người",
+                "grammarSignals": [
+                  "は chuyển từ quan sát cụ thể sang chủ đề khái quát."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách tác giả khái quát kết quả."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cảm giác của con người…",
+                "reanalysis": []
+              },
+              {
+                "text": "同じ身体の一部でさえも、",
+                "meaning": "Ngay cả ở bộ phận của cùng một cơ thể",
+                "grammarSignals": [
+                  "でさえも nhấn trường hợp tưởng như có kết quả giống nhau."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ kết quả được nhấn mạnh."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ngay trong cùng một cơ thể, cảm giác…",
+                "reanalysis": []
+              },
+              {
+                "text": "ちがう意味を受け取ってしまうのです。",
+                "meaning": "Lại tiếp nhận những ý nghĩa khác nhau.",
+                "grammarSignals": [
+                  "ちがう nghĩa là cách diễn giải khác nhau; không nói mất khả năng cảm giác."
+                ],
+                "dependencies": [
+                  "同じ身体の一部でさえも、 → ちがう意味を受け取ってしまうのです。: Khái quát kết quả cảm nhận khác nhau."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai cảm nhận cụ thể được khái quát thành chênh lệch trong cùng cơ thể."
+                ],
+                "logicModality": [
+                  "でさえも nhấn trường hợp ngay cả trong một cơ thể; てしまう nêu kết quả khó tránh, のです giải thích."
+                ],
+                "cumulativeMeaning": "Ngay cả các bộ phận của cùng một cơ thể cũng có thể tiếp nhận cùng kích thích theo những cách khác nhau.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "～がいかにあてにならないものかを示す～があります。",
+            "modifiers": [
+              "いかに～か biểu thị mức độ, làm đối tượng của 示す; cả cụm bổ nghĩa cho 実験."
+            ],
+            "dependencies": [
+              "人間の感覚がいかにあてにならないものかを示す → 有名な実験があります。: Danh từ trung tâm và vị ngữ tồn tại."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "いかに～か biểu thị mức độ, làm đối tượng của 示す; cả cụm bổ nghĩa cho 実験."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～がいかにあてにならないものかを示す～があります。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "人間の感覚がいかにあてにならないものかを示す",
+                  "role": "Mệnh đề bổ nghĩa, chứa nghi vấn gián tiếp chỉ mức độ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "有名な実験があります。",
+                  "role": "Danh từ trung tâm và vị ngữ tồn tại"
+                }
+              ],
+              "scope": {
+                "label": "問題提起",
+                "explanation": "いかに～か biểu thị mức độ, làm đối tượng của 示す; cả cụm bổ nghĩa cho 実験."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "人間の感覚がいかにあてにならないものかを示す",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "有名な実験があります。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "三つの容器に～と～、それに～を用意します。",
+            "modifiers": [],
+            "dependencies": [
+              "三つの容器に → 冷たい水とぬるま湯、それに熱いお湯を用意します。: Ba chất lỏng là đối tượng được chuẩn bị."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "それに bổ sung vật thứ ba vào hai thứ đã liệt kê; cả ba thuộc đối tượng của 用意する."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "三つの容器に～と～、それに～を用意します。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "三つの容器に",
+                  "role": "Đích bố trí"
+                },
+                {
+                  "id": "part-2",
+                  "text": "冷たい水とぬるま湯、それに熱いお湯を用意します。",
+                  "role": "Ba chất lỏng là đối tượng được chuẩn bị"
+                }
+              ],
+              "scope": {
+                "label": "添加",
+                "explanation": "それに bổ sung vật thứ ba vào hai thứ đã liệt kê; cả ba thuộc đối tượng của 用意する."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "三つの容器に",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "冷たい水とぬるま湯、それに熱いお湯を用意します。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "右手に冷たい水に、左手を熱いお湯に、同時につけます。",
+            "modifiers": [],
+            "dependencies": [
+              "右手に冷たい水に、 → 左手を熱いお湯に、: Tân ngữ và đích ở vế chuẩn.",
+              "左手を熱いお湯に、 → 同時につけます。: Vị ngữ dùng chung; đồng thời áp dụng cho cả hai tay.",
+              "右手に冷たい水に、 → 同時につけます。: Vị ngữ dùng chung; đồng thời áp dụng cho cả hai tay."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Nguồn in 右手に冷たい水に. Căn cứ vế song song và trình tự thí nghiệm, cách nối chuẩn theo ngữ cảnh là 右手を冷たい水に; không thay nguyên văn."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "右手に冷たい水に、左手を熱いお湯に、同時につけます。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "右手に冷たい水に、",
+                  "role": "Vế nguồn có trợ từ bất thường; theo ngữ cảnh là tay phải vào nước lạnh"
+                },
+                {
+                  "id": "part-2",
+                  "text": "左手を熱いお湯に、",
+                  "role": "Tân ngữ và đích ở vế chuẩn"
+                },
+                {
+                  "id": "part-3",
+                  "text": "同時につけます。",
+                  "role": "Vị ngữ dùng chung; đồng thời áp dụng cho cả hai tay"
+                }
+              ],
+              "scope": {
+                "label": "原文の異常",
+                "explanation": "Nguồn in 右手に冷たい水に. Căn cứ vế song song và trình tự thí nghiệm, cách nối chuẩn theo ngữ cảnh là 右手を冷たい水に; không thay nguyên văn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "右手に冷たい水に、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "左手を熱いお湯に、",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "同時につけます。",
+                    "x": 36,
+                    "y": 146,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-2"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 16,
+                        "y": 30
+                      },
+                      {
+                        "x": 16,
+                        "y": 166
+                      }
+                    ],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 196
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "しばらくつけたら、～を～につけてみます。",
+            "modifiers": [],
+            "dependencies": [
+              "しばらくつけたら、 → 今度は両手を同時にぬるま湯につけてみます。: Thử thao tác tiếp theo với hai tay."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "たら nêu mốc chuyển bước sau khi ngâm một lúc; đích mới là cùng nước ấm vừa."
+            ],
+            "contrast": [],
+            "logic": [
+              "たら nêu mốc chuyển bước sau khi ngâm một lúc; đích mới là cùng nước ấm vừa."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "しばらくつけたら、～を～につけてみます。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "しばらくつけたら、",
+                  "role": "Mốc sau khi ngâm một lúc"
+                },
+                {
+                  "id": "part-2",
+                  "text": "今度は両手を同時にぬるま湯につけてみます。",
+                  "role": "Thử thao tác tiếp theo với hai tay"
+                }
+              ],
+              "scope": {
+                "label": "条件・順序",
+                "explanation": "たら nêu mốc chuyển bước sau khi ngâm một lúc; đích mới là cùng nước ấm vừa."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "しばらくつけたら、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "今度は両手を同時にぬるま湯につけてみます。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "すると、右手は温かいと感じ、左手は～を冷たいと感じるでしょう。",
+            "modifiers": [],
+            "dependencies": [
+              "冷たい水に慣れた右手は温かいと感じ、 → 熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。: Vế đối chiếu tay trái đã quen nóng, vẫn cùng nước."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "すると đưa kết quả; đối chiếu hai cảm nhận trong cùng nước. でしょう làm mềm dự báo kết quả."
+            ],
+            "logic": [
+              "すると đưa kết quả; đối chiếu hai cảm nhận trong cùng nước. でしょう làm mềm dự báo kết quả."
+            ],
+            "modality": [
+              "でしょう ở cuối câu có thể bao quát dự báo về cả hai tay trong cùng nước ấm vừa: tay phải đã quen nước lạnh thấy ấm, tay trái đã quen nước nóng thấy lạnh. Khác biệt nằm ở cảm nhận, còn nhiệt độ vật lý của nước ở bước này giống nhau."
+            ],
+            "presentation": {
+              "skeleton": "すると、右手は温かいと感じ、左手は～を冷たいと感じるでしょう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "冷たい水に慣れた右手は温かいと感じ、",
+                  "role": "Vế cảm nhận tay phải đã quen lạnh"
+                },
+                {
+                  "id": "part-2",
+                  "text": "熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。",
+                  "role": "Vế đối chiếu tay trái đã quen nóng, vẫn cùng nước"
+                }
+              ],
+              "scope": {
+                "label": "結果・対比",
+                "explanation": "でしょう ở cuối câu có thể bao quát dự báo về cả hai tay trong cùng nước ấm vừa: tay phải đã quen nước lạnh thấy ấm, tay trái đã quen nước nóng thấy lạnh. Khác biệt nằm ở cảm nhận, còn nhiệt độ vật lý của nước ở bước này giống nhau."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "冷たい水に慣れた右手は温かいと感じ、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "人間の感覚は～でさえも、～を受け取ってしまうのです。",
+            "modifiers": [],
+            "dependencies": [
+              "同じ身体の一部でさえも、 → ちがう意味を受け取ってしまうのです。: Khái quát kết quả cảm nhận khác nhau."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "でさえも nhấn trường hợp ngay cả trong một cơ thể; てしまう nêu kết quả khó tránh, のです giải thích."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "人間の感覚は～でさえも、～を受け取ってしまうのです。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "同じ身体の一部でさえも、",
+                  "role": "Phạm vi nhấn mạnh, ngay cả trong cùng cơ thể"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ちがう意味を受け取ってしまうのです。",
+                  "role": "Khái quát kết quả cảm nhận khác nhau"
+                }
+              ],
+              "scope": {
+                "label": "強調・帰結",
+                "explanation": "でさえも nhấn trường hợp ngay cả trong một cơ thể; てしまう nêu kết quả khó tránh, のです giải thích."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "同じ身体の一部でさえも、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ちがう意味を受け取ってしまうのです。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "modality",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Đặt vấn đề độ tin cậy của cảm giác.",
+            "Câu 2. Chuẩn bị ba loại nước.",
+            "Câu 3. Tạo hai điều kiện ban đầu khác nhau.",
+            "Câu 4. Đưa cả hai tay vào cùng nước ấm vừa.",
+            "Câu 5. Nêu hai cảm nhận ngược nhau.",
+            "Câu 6. Khái quát cảm nhận có thể khác dù trong cùng cơ thể."
+          ],
+          "argument": [
+            "Từ mục đích sang bố trí, thao tác, kết quả rồi khái quát.",
+            "Đối chiếu hai tay ở bước cuối và truy lại nhiệt độ ban đầu."
+          ],
+          "authorView": "Cảm nhận về cùng một nhiệt độ thay đổi theo điều kiện mỗi tay đã trải qua.",
+          "implications": [
+            "Nhiệt độ vật lý của nước ấm vừa được giữ chung; đoạn không đưa ra cơ chế sinh lý."
+          ],
+          "relationships": [
+            "Từ mục đích sang bố trí, thao tác, kết quả rồi khái quát.",
+            "Đối chiếu hai tay ở bước cuối và truy lại nhiệt độ ban đầu."
+          ],
+          "map": [
+            {
+              "to": "Câu 2",
+              "relation": "まず：準備",
+              "from": "Câu 1"
+            },
+            {
+              "to": "Câu 3",
+              "relation": "はじめに：初期条件",
+              "from": "Câu 2"
+            },
+            {
+              "to": "Câu 4",
+              "relation": "今度は：操作の移行",
+              "from": "Câu 3"
+            },
+            {
+              "to": "Câu 5",
+              "relation": "すると：実験結果",
+              "from": "Câu 4"
+            },
+            {
+              "to": "Câu 6",
+              "relation": "結果から一般化",
+              "from": "Câu 5"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "実験結果の理解",
+          "evidence": [
+            {
+              "quote": "両手を同時にぬるま湯につけてみます",
+              "note": "Hai tay tiếp xúc cùng loại nước ở bước cuối."
+            },
+            {
+              "quote": "冷たい水に慣れた右手は温かいと感じ",
+              "note": "Tay phải đã quen lạnh cảm thấy ấm."
+            },
+            {
+              "quote": "熱いお湯に慣れた左手は同じぬるま湯を冷たいと感じるでしょう",
+              "note": "Tay trái đã quen nóng cảm thấy lạnh trong cùng nước."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đoạn có hai cảm nhận trái nhau, không nói tay mất khả năng cảm nhận nhiệt.",
+              "errorCodes": [
+                "E06",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đảo chiều: sau nước nóng tay thấy lạnh, còn sau nước lạnh tay thấy ấm.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Không thể gom cả hai hướng thành «thấp hơn»; tay quen nước lạnh thấy nước ấm vừa là ấm.",
+              "errorCodes": [
+                "E05",
+                "E02"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Đúng. Cùng một nước ấm vừa nhưng hai điều kiện trước đó khác nhau dẫn đến hai cảm nhận khác nhau.",
+              "errorCodes": []
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E06",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "あてにならない",
+              "explanation": "Không thể hoàn toàn trông cậy; không đồng nghĩa với mất cảm giác.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "ぬるま湯",
+              "explanation": "Nước ấm vừa; đích chung của hai tay ở bước cuối.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "慣れる",
+              "explanation": "Quen với một điều kiện; đọc kèm trợ từ に.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～たら、今度は",
+              "explanation": "Chuyển sang thao tác tiếp sau khi đã ngâm một lúc.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "すると",
+              "explanation": "Giới thiệu kết quả sau bước nhúng cả hai tay.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Cảm nhận về cùng một nhiệt độ thay đổi theo điều kiện mỗi tay đã trải qua.",
+          "checklist": [
+            {
+              "text": "Đọc lại và tự dựng hai đường đi: lạnh → ấm vừa và nóng → ấm vừa.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Chỉ ra đâu là nhiệt độ của nước và đâu là cảm nhận.",
+              "errorCodes": [
+                "E02"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "B04-S02：原文「はじめに右手に冷たい水に、左手を熱いお湯に、同時につけます。」を保持。文脈上の標準的な表現は「右手を冷たい水に、左手を熱いお湯に、同時につけます。」。"
+      ]
+    },
+    {
+      "passageId": "n1-2024-12-s08-p03",
+      "questionId": "n1-2024-12-q47",
+      "number": 47,
+      "source": {
+        "pdf": "15. N1 12.2024 (update 260601).pdf",
+        "pages": [
+          13
+        ],
+        "images": [
+          "images/2024-12/p013.webp"
+        ],
+        "answerPages": [
+          30
+        ]
+      },
+      "passage": "(3)\n\n自動車が自動的に運転されることになれば、それは完全に単なる移動手段となり、運転することの娯楽性は存在しなくなる。人間が自分で自動車を運転する楽しさというものは、安全や利便性（注 1）とのトレードオフ（注２）として、なくなってしかるべきものなのだろうか。人間を害するリスクのある非合理な娯楽性は、自動運転車とともになくなってしまえばいいと割り切ってしまう前に、安全性と娯楽性が両立する解はあると信じたい。",
+      "question": "自動運転車の登場について、筆者はどのように考えているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "安全や便利さも重要ではあるが、自分で運転する楽しさは失いたくない。"
+        },
+        {
+          "id": "2",
+          "text": "安全性と娯楽性の共存が望ましいが、実現は難しい。"
+        },
+        {
+          "id": "3",
+          "text": "娯楽性がなくなるが、安全や便利さのためには許容せざるをえない。"
+        },
+        {
+          "id": "4",
+          "text": "娯楽性を犠牲にしてまで、運転の自動化を進めてはいけない。"
+        }
+      ],
+      "correctAnswer": "1",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "自動車が自動的に運転されることになれば、それは完全に単なる移動手段となり、運転することの娯楽性は存在しなくなる。",
+            "chunks": [
+              {
+                "text": "自動車が自動的に運転されることになれば、",
+                "meaning": "Nếu ô tô chuyển sang được vận hành tự động",
+                "grammarSignals": [
+                  "ことになる nêu tình huống; ば mở giả định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hệ quả của thay đổi này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu ô tô được vận hành tự động…",
+                "reanalysis": []
+              },
+              {
+                "text": "それは完全に単なる移動手段となり、",
+                "meaning": "Xe sẽ hoàn toàn chỉ còn là phương tiện đi lại",
+                "grammarSignals": [
+                  "それ hồi chỉ xe trong giả định; となり nối hệ quả."
+                ],
+                "dependencies": [
+                  "自動車が自動的に運転されることになれば、 → それは完全に単なる移動手段となり、: それ là chiếc xe trong giả định, hệ quả thứ nhất."
+                ],
+                "prediction": [
+                  "Chờ hệ quả tiếp theo."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu xe tự vận hành, nó sẽ chỉ còn là phương tiện đi lại…",
+                "reanalysis": []
+              },
+              {
+                "text": "運転することの娯楽性は存在しなくなる。",
+                "meaning": "Tính giải trí của việc lái xe sẽ không còn.",
+                "grammarSignals": [
+                  "すること danh hóa việc lái; なくなる chỉ sự mất đi, trong phạm vi giả định."
+                ],
+                "dependencies": [
+                  "それは完全に単なる移動手段となり、 → 運転することの娯楽性は存在しなくなる。: Hệ quả thứ hai, niềm vui lái không còn.",
+                  "自動車が自動的に運転されることになれば、 → 運転することの娯楽性は存在しなくなる。: Hệ quả thứ hai, niềm vui lái không còn."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai hệ quả của giả định giờ đều được xác định."
+                ],
+                "logicModality": [
+                  "それ chỉ chiếc xe trong giả định vận hành tự động. Cả hai hệ quả nằm trong phạm vi ば."
+                ],
+                "cumulativeMeaning": "Nếu xe vận hành tự động, xe chỉ còn là phương tiện đi lại và thú vui lái xe sẽ biến mất.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人間が自分で自動車を運転する楽しさというものは、安全や利便性（注 1）とのトレードオフ（注２）として、なくなってしかるべきものなのだろうか。",
+            "chunks": [
+              {
+                "text": "人間が自分で自動車を運転する楽しさというものは、",
+                "meaning": "Xét niềm vui khi con người tự lái ô tô",
+                "grammarSignals": [
+                  "というものは đưa cả khái niệm lên làm đề mục."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách đánh giá niềm vui ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Còn niềm vui tự mình lái ô tô…",
+                "reanalysis": []
+              },
+              {
+                "text": "安全や利便性（注 1）とのトレードオフ（注２）として、",
+                "meaning": "Như cái phải đánh đổi lấy an toàn và tiện lợi",
+                "grammarSignals": [
+                  "との nêu hai mặt đánh đổi; として đặt vai trò trong lập luận."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xem tác giả đánh giá giá phải trả thế nào."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét liệu thú vui tự lái có phải là phần đánh đổi lấy an toàn và tiện lợi…",
+                "reanalysis": []
+              },
+              {
+                "text": "なくなってしかるべきものなのだろうか。",
+                "meaning": "Có thật là thứ nên mất đi không?",
+                "grammarSignals": [
+                  "しかるべき là đánh giá «nên phải như vậy»; なのだろうか đặt đánh giá ấy thành câu hỏi."
+                ],
+                "dependencies": [
+                  "安全や利便性（注 1）とのトレードオフ（注２）として、 → なくなってしかるべきものなのだろうか。: Câu hỏi tu từ bao trùm toàn bộ phán đoán nên biến mất."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Câu hỏi cuối khiến nhận định nên mất đi trở thành điều bị chất vấn."
+                ],
+                "logicModality": [
+                  "なのだろうか hỏi về toàn bộ đánh giá なくなってしかるべき, không thừa nhận việc mất thú vui là đương nhiên."
+                ],
+                "cumulativeMeaning": "Liệu thú vui tự lái thực sự nên biến mất để đổi lấy an toàn và tiện lợi hay không?",
+                "reanalysis": [
+                  "なのだろうか hỏi về toàn bộ đánh giá なくなってしかるべき, không thừa nhận việc mất thú vui là đương nhiên."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "人間を害するリスクのある非合理な娯楽性は、自動運転車とともになくなってしまえばいいと割り切ってしまう前に、安全性と娯楽性が両立する解はあると信じたい。",
+            "chunks": [
+              {
+                "text": "人間を害するリスクのある非合理な娯楽性は、",
+                "meaning": "Xét tính giải trí phi lý có nguy cơ gây hại cho con người",
+                "grammarSignals": [
+                  "Mệnh đề リスクのある bổ nghĩa cho 娯楽性."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xem tác giả đặt khía cạnh rủi ro vào lập luận ra sao."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Đối với thú vui bị xem là phi lý và có nguy cơ gây hại…",
+                "reanalysis": []
+              },
+              {
+                "text": "自動運転車とともになくなってしまえばいいと",
+                "meaning": "Rằng cứ biến mất cùng sự xuất hiện của xe tự lái thì tốt",
+                "grammarSignals": [
+                  "ばいい nêu cách đánh giá; と báo lời sẽ được dẫn lại."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ động từ dẫn để biết vị thế của ý kiến này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Có cách nghĩ rằng cứ để thú vui có rủi ro ấy biến mất cùng thời xe tự lái…",
+                "reanalysis": []
+              },
+              {
+                "text": "割り切ってしまう前に、",
+                "meaning": "Trước khi dứt khoát chấp nhận cách nghĩ ấy",
+                "grammarSignals": [
+                  "前に treo quyết định vừa dẫn, chuẩn bị bước đánh giá khác."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ lập trường của tác giả trước khi chấp nhận đánh đổi."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước khi dứt khoát gạt bỏ thú vui có rủi ro…",
+                "reanalysis": []
+              },
+              {
+                "text": "安全性と娯楽性が両立する解はあると信じたい。",
+                "meaning": "Tác giả muốn tin có lời giải dung hòa an toàn và thú vui.",
+                "grammarSignals": [
+                  "両立する bổ nghĩa cho 解; たい nêu mong muốn tin, không phải xác nhận đã có lời giải."
+                ],
+                "dependencies": [
+                  "なくなってしまえばいいと割り切ってしまう前に、 → 安全性と娯楽性が両立する解はあると: Mệnh đề được muốn tin, không được khẳng định.",
+                  "安全性と娯楽性が両立する解はあると → 信じたい。: Thái độ mong muốn tin."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề muốn tin xác định thái độ của tác giả sau khi gác phương án loại bỏ."
+                ],
+                "logicModality": [
+                  "と đầu trích lập trường định gạt bỏ; 前に dẫn sang lựa chọn của tác giả. と信じたい là mong muốn, không xác nhận có lời giải."
+                ],
+                "cumulativeMeaning": "Trước khi chấp nhận gạt bỏ thú vui vì rủi ro, tác giả muốn tin có lời giải dung hòa an toàn và niềm vui.",
+                "reanalysis": [
+                  "と đầu trích lập trường định gạt bỏ; 前に dẫn sang lựa chọn của tác giả. と信じたい là mong muốn, không xác nhận có lời giải."
+                ]
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "～ことになれば、それは～となり、～は存在しなくなる。",
+            "modifiers": [],
+            "dependencies": [
+              "自動車が自動的に運転されることになれば、 → それは完全に単なる移動手段となり、: それ là chiếc xe trong giả định, hệ quả thứ nhất.",
+              "それは完全に単なる移動手段となり、 → 運転することの娯楽性は存在しなくなる。: Hệ quả thứ hai, niềm vui lái không còn.",
+              "自動車が自動的に運転されることになれば、 → 運転することの娯楽性は存在しなくなる。: Hệ quả thứ hai, niềm vui lái không còn."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "それ chỉ chiếc xe trong giả định vận hành tự động. Cả hai hệ quả nằm trong phạm vi ば."
+            ],
+            "contrast": [],
+            "logic": [
+              "それ chỉ chiếc xe trong giả định vận hành tự động. Cả hai hệ quả nằm trong phạm vi ば."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～ことになれば、それは～となり、～は存在しなくなる。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "自動車が自動的に運転されることになれば、",
+                  "role": "Giả định xe chuyển sang vận hành tự động"
+                },
+                {
+                  "id": "part-2",
+                  "text": "それは完全に単なる移動手段となり、",
+                  "role": "それ là chiếc xe trong giả định, hệ quả thứ nhất"
+                },
+                {
+                  "id": "part-3",
+                  "text": "運転することの娯楽性は存在しなくなる。",
+                  "role": "Hệ quả thứ hai, niềm vui lái không còn"
+                }
+              ],
+              "scope": {
+                "label": "仮定",
+                "explanation": "それ chỉ chiếc xe trong giả định vận hành tự động. Cả hai hệ quả nằm trong phạm vi ば."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "自動車が自動的に運転されることになれば、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "それは完全に単なる移動手段となり、",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "運転することの娯楽性は存在しなくなる。",
+                    "x": 36,
+                    "y": 146,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-2"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 344,
+                        "y": 30
+                      },
+                      {
+                        "x": 344,
+                        "y": 166
+                      }
+                    ],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 196
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "人間が自分で自動車を運転する楽しさというものは、～とのトレードオフとして、なくなってしかるべきものなのだろうか。",
+            "modifiers": [
+              "人間が自分で自動車を運転する bổ nghĩa cho 楽しさ."
+            ],
+            "dependencies": [
+              "人間が自分で自動車を運転する → 楽しさ.",
+              "楽しさというものは nêu chủ đề của なくなってしかるべき.",
+              "安全や利便性（注 1）とのトレードオフ（注２）として đặt sự mất đi trong quan hệ đánh đổi."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "なのだろうか hỏi về toàn bộ đánh giá なくなってしかるべき, không thừa nhận việc mất thú vui là đương nhiên."
+            ],
+            "modality": [
+              "ものなのだろうか chất vấn toàn bộ đánh giá なくなってしかるべき: liệu thú vui tự lái có nên mất đi để đổi lấy an toàn và tiện lợi hay không. Câu hỏi không thừa nhận sự đánh đổi là chính đáng."
+            ],
+            "presentation": {
+              "skeleton": "人間が自分で自動車を運転する楽しさというものは、～とのトレードオフとして、なくなってしかるべきものなのだろうか。",
+              "components": [
+                {
+                  "id": "drive",
+                  "text": "人間が自分で自動車を運転する",
+                  "role": "Mệnh đề bổ nghĩa cho 楽しさ"
+                },
+                {
+                  "id": "topic",
+                  "text": "楽しさというものは",
+                  "role": "Chủ đề được xem xét"
+                },
+                {
+                  "id": "tradeoff",
+                  "text": "安全や利便性（注 1）とのトレードオフ（注２）として、",
+                  "role": "Trong quan hệ đánh đổi với các lợi ích"
+                },
+                {
+                  "id": "judgment",
+                  "text": "なくなってしかるべき",
+                  "role": "Đánh giá đang bị chất vấn"
+                },
+                {
+                  "id": "question",
+                  "text": "ものなのだろうか。",
+                  "role": "Câu hỏi tu từ bao trùm đánh giá"
+                }
+              ],
+              "scope": {
+                "label": "問いの範囲",
+                "explanation": "ものなのだろうか chất vấn toàn bộ đánh giá なくなってしかるべき: liệu thú vui tự lái có nên mất đi để đổi lấy an toàn và tiện lợi hay không. Câu hỏi không thừa nhận sự đánh đổi là chính đáng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "drive",
+                    "text": "人間が自分で自動車を運転する",
+                    "x": 12,
+                    "y": 10,
+                    "width": 162,
+                    "height": 48
+                  },
+                  {
+                    "id": "topic",
+                    "text": "楽しさというものは",
+                    "x": 12,
+                    "y": 82,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "tradeoff",
+                    "text": "安全や利便性（注 1）とのトレードオフ（注２）として、",
+                    "x": 186,
+                    "y": 73,
+                    "width": 162,
+                    "height": 58
+                  },
+                  {
+                    "id": "judgment",
+                    "text": "なくなってしかるべき",
+                    "x": 89,
+                    "y": 154,
+                    "width": 182,
+                    "height": 40
+                  },
+                  {
+                    "id": "question",
+                    "text": "ものなのだろうか。",
+                    "x": 89,
+                    "y": 216,
+                    "width": 182,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "drive",
+                    "to": "topic",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "topic",
+                    "to": "judgment",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "tradeoff",
+                    "to": "judgment",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "question",
+                    "to": "judgment",
+                    "kind": "modality",
+                    "fromSide": "top",
+                    "toSide": "bottom",
+                    "via": []
+                  }
+                ],
+                "height": 266
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "～リスクのある非合理な娯楽性は、～なくなってしまえばいいと割り切ってしまう前に、～が両立する解はあると信じたい。",
+            "modifiers": [
+              "人間を害する → リスク.",
+              "リスクのある → 非合理な娯楽性.",
+              "安全性と娯楽性が両立する → 解."
+            ],
+            "dependencies": [
+              "非合理な娯楽性は là chủ đề của nội dung なくなってしまえばいい.",
+              "なくなってしまえばいい → 割り切ってしまう: trích dẫn qua と.",
+              "割り切ってしまう前に → 信じたい: mốc trước khi chấp nhận sự đánh đổi.",
+              "解はある → 信じたい: mệnh đề trích dẫn qua と."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "ばいい nằm trong nội dung được dẫn bằng と; không phải điều kiện do tác giả đặt cho lời kết."
+            ],
+            "contrast": [],
+            "logic": [
+              "と đầu trích lập trường định gạt bỏ; 前に dẫn sang lựa chọn của tác giả. と信じたい là mong muốn, không xác nhận có lời giải."
+            ],
+            "modality": [
+              "と sau いい dẫn nội dung đang được xem xét để dứt khoát chấp nhận; 前に đặt việc chấp nhận ấy làm mốc. と sau ある dẫn nội dung mà tác giả muốn tin. たい chỉ mong muốn tin, chưa xác nhận có lời giải."
+            ],
+            "presentation": {
+              "skeleton": "～リスクのある非合理な娯楽性は、～なくなってしまえばいいと割り切ってしまう前に、～が両立する解はあると信じたい。",
+              "components": [
+                {
+                  "id": "harm",
+                  "text": "人間を害する",
+                  "role": "Bổ nghĩa cho リスク"
+                },
+                {
+                  "id": "risk",
+                  "text": "リスクのある",
+                  "role": "Bổ nghĩa cho 非合理な娯楽性"
+                },
+                {
+                  "id": "topic",
+                  "text": "非合理な娯楽性は",
+                  "role": "Chủ đề bên trong trích dẫn"
+                },
+                {
+                  "id": "disappear",
+                  "text": "なくなってしまえばいいと",
+                  "role": "Ý kiến gạt bỏ thú vui khi xe tự lái xuất hiện, được dẫn bằng と"
+                },
+                {
+                  "id": "before",
+                  "text": "割り切ってしまう前に、",
+                  "role": "Mốc trước khi chấp nhận ý kiến ấy"
+                },
+                {
+                  "id": "coexist",
+                  "text": "安全性と娯楽性が両立する",
+                  "role": "Bổ nghĩa cho 解"
+                },
+                {
+                  "id": "solution",
+                  "text": "解はあると",
+                  "role": "Nội dung hướng tới 信じたい qua と"
+                },
+                {
+                  "id": "believe",
+                  "text": "信じたい。",
+                  "role": "Mong muốn tin, không xác nhận"
+                }
+              ],
+              "scope": {
+                "label": "引用・願望",
+                "explanation": "と sau いい dẫn nội dung đang được xem xét để dứt khoát chấp nhận; 前に đặt việc chấp nhận ấy làm mốc. と sau ある dẫn nội dung mà tác giả muốn tin. たい chỉ mong muốn tin, chưa xác nhận có lời giải."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "harm",
+                    "text": "人間を害する",
+                    "x": 12,
+                    "y": 10,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "risk",
+                    "text": "リスクのある",
+                    "x": 12,
+                    "y": 68,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "topic",
+                    "text": "非合理な娯楽性は",
+                    "x": 12,
+                    "y": 126,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "disappear",
+                    "text": "なくなってしまえばいいと",
+                    "x": 12,
+                    "y": 184,
+                    "width": 162,
+                    "height": 56
+                  },
+                  {
+                    "id": "before",
+                    "text": "割り切ってしまう前に、",
+                    "x": 12,
+                    "y": 260,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "coexist",
+                    "text": "安全性と娯楽性が両立する",
+                    "x": 186,
+                    "y": 184,
+                    "width": 162,
+                    "height": 56
+                  },
+                  {
+                    "id": "solution",
+                    "text": "解はあると",
+                    "x": 186,
+                    "y": 260,
+                    "width": 162,
+                    "height": 40
+                  },
+                  {
+                    "id": "believe",
+                    "text": "信じたい。",
+                    "x": 89,
+                    "y": 328,
+                    "width": 182,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "harm",
+                    "to": "risk",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "risk",
+                    "to": "topic",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "topic",
+                    "to": "disappear",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "disappear",
+                    "to": "before",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "before",
+                    "to": "believe",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "coexist",
+                    "to": "solution",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "solution",
+                    "to": "believe",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "believe",
+                    "to": "solution",
+                    "kind": "modality",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 354,
+                        "y": 348
+                      },
+                      {
+                        "x": 354,
+                        "y": 280
+                      }
+                    ]
+                  }
+                ],
+                "height": 378
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Đặt giả định xe được tự động lái và suy ra hai hệ quả.",
+            "Câu 2. Hỏi liệu thú vui tự lái có nên mất như phần đánh đổi.",
+            "Câu 3. Tạm gác sự chấp nhận đánh đổi, nêu mong muốn có lời giải dung hòa."
+          ],
+          "argument": [
+            "Giả định hậu quả của tự động hóa rồi chất vấn đánh giá về cái giá phải trả.",
+            "Câu cuối chuyển từ phương án gạt bỏ sang khả năng dung hòa được mong muốn."
+          ],
+          "authorView": "Tác giả muốn bảo toàn niềm vui lái xe đồng thời vẫn tính đến an toàn.",
+          "implications": [
+            "Câu cuối bày tỏ mong muốn tin, không nói giải pháp đã có hay cấm tự động hóa."
+          ],
+          "relationships": [
+            "Giả định hậu quả của tự động hóa rồi chất vấn đánh giá về cái giá phải trả.",
+            "Câu cuối chuyển từ phương án gạt bỏ sang khả năng dung hòa được mong muốn."
+          ],
+          "map": [
+            {
+              "to": "Câu 2",
+              "relation": "仮定から問い直し",
+              "from": "Câu 1"
+            },
+            {
+              "to": "Câu 3",
+              "relation": "問いから筆者の願望",
+              "from": "Câu 2"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の立場",
+          "evidence": [
+            {
+              "quote": "なくなってしかるべきものなのだろうか",
+              "note": "Tác giả chất vấn sự tất yếu về mặt đánh giá của việc mất thú vui."
+            },
+            {
+              "quote": "安全性と娯楽性が両立する解はあると信じたい",
+              "note": "Nêu mong muốn hai mặt cùng tồn tại."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đúng. Đoạn coi an toàn và tiện lợi là các lợi ích được đem cân nhắc, nhưng tác giả không muốn gạt bỏ thú vui tự lái và mong có cách dung hòa.",
+              "errorCodes": []
+            },
+            {
+              "id": "2",
+              "explanation": "Bài nêu mong muốn có giải pháp, không đánh giá việc thực hiện là khó.",
+              "errorCodes": [
+                "E09"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Biến điều bị chất vấn ở câu 2 và tạm gác ở câu 3 thành kết luận tác giả chấp nhận.",
+              "errorCodes": [
+                "E06",
+                "E08"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Từ mong muốn không mất thú vui suy ra lệnh cấm thúc đẩy tự động hóa, một bước bài không thực hiện.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E06",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "娯楽性",
+              "explanation": "Tính giải trí hay thú vui của việc tự lái xe.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "割り切る",
+              "explanation": "Chấp nhận dứt khoát một kết luận hoặc sự đánh đổi.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "両立",
+              "explanation": "Hai mặt có thể cùng được duy trì.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～になれば",
+              "explanation": "Đặt giả định, không mô tả một hậu quả đã xảy ra.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～べきものなのだろうか",
+              "explanation": "Hỏi liệu việc đó có nên được coi là đương nhiên.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "term": "～と信じたい",
+              "explanation": "Muốn tin một mệnh đề đúng; chưa xác nhận nó đúng.",
+              "errorCodes": [
+                "E08"
+              ]
+            }
+          ],
+          "summary": "Tác giả muốn bảo toàn niềm vui lái xe đồng thời vẫn tính đến an toàn.",
+          "checklist": [
+            {
+              "text": "Đọc lại và đánh dấu điểm kết thúc phạm vi của giả định và của câu hỏi tu từ.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "text": "So sánh 信じたい với một lời khẳng định rằng giải pháp chắc chắn tồn tại.",
+              "errorCodes": [
+                "E08"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "（注１）利便性：便利さ",
+        "（注２）～とのトレードオフとして：ここでは、～を得るかわりに"
+      ]
+    },
+    {
+      "passageId": "n1-2024-12-s08-p04",
+      "questionId": "n1-2024-12-q48",
+      "number": 48,
+      "source": {
+        "pdf": "15. N1 12.2024 (update 260601).pdf",
+        "pages": [
+          14
+        ],
+        "images": [
+          "images/2024-12/p014.webp"
+        ],
+        "answerPages": [
+          30
+        ]
+      },
+      "passage": "(4)\n\n翻訳という作業は音楽の演奏に似ている。作家は作曲家に訳家は演奏家に、それぞれたとえることができるのではないか。前から、ひそかにそう考えていた。\n\n新しい世界観を提示するために構成を練り、一つ一つの言葉や音を吟味して組み立てていく作業＝作曲家。\n\nかたや（注）作者に寄りそうようにして意を汲み、原作や楽譜を丹念にたどってその世界を再現してみせる翻訳家＝演奏家、楽譜をもとにしていても、演奏家によって、生み出される曲の印象がまるで違うことがあるように、小説や詩も、翻訳家の個性や解釈によって、何種類もの異なる翻訳が存在することがありうる。",
+      "question": "筆者は、翻訳のどのような点が音楽の演奏と似ていると述べているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "原作を丹念にたどっても、作家の世界観が再現されない可能性がある点。"
+        },
+        {
+          "id": "2",
+          "text": "同じ原作を翻訳しても、出来上がった翻訳が多様になりうる点。"
+        },
+        {
+          "id": "3",
+          "text": "翻訳家の個性により、異なる作家の作品でも似た印象になりうる点。"
+        },
+        {
+          "id": "4",
+          "text": "翻訳家次第で、さまざまな世界観が生み出される可能性がある点。"
+        }
+      ],
+      "correctAnswer": "2",
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "翻訳という作業は音楽の演奏に似ている。",
+            "chunks": [
+              {
+                "text": "翻訳という作業は",
+                "meaning": "Xét công việc dịch thuật",
+                "grammarSignals": [
+                  "という xác định tên gọi của 作業; は nêu đề mục."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ đặc điểm của công việc dịch thuật."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét công việc dịch thuật…",
+                "reanalysis": []
+              },
+              {
+                "text": "音楽の演奏に似ている。",
+                "meaning": "Giống việc biểu diễn âm nhạc.",
+                "grammarSignals": [
+                  "に nêu đối tượng của 似ている."
+                ],
+                "dependencies": [
+                  "翻訳という作業は → 音楽の演奏に似ている。: に đánh dấu đối tượng tương tự."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Đối tượng so sánh với công việc dịch thuật là biểu diễn âm nhạc."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Công việc dịch thuật giống việc biểu diễn âm nhạc.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "作家は作曲家に訳家は演奏家に、それぞれたとえることができるのではないか。",
+            "chunks": [
+              {
+                "text": "作家は作曲家に",
+                "meaning": "Nhà văn với nhà soạn nhạc",
+                "grammarSignals": [
+                  "は đặt vai thứ nhất; に để ngỏ động từ và quan hệ cụ thể."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ động từ cho biết hai vai được nối thế nào."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét cặp nhà văn và nhà soạn nhạc…",
+                "reanalysis": []
+              },
+              {
+                "text": "訳家は演奏家に、",
+                "meaning": "Người dịch với người biểu diễn",
+                "grammarSignals": [
+                  "Mẫu は～に lặp lại cho cặp thứ hai; giữ từ 訳家 đúng bản in."
+                ],
+                "dependencies": [
+                  "作家は作曲家に → 訳家は演奏家に、: Cặp tương ứng thứ hai."
+                ],
+                "prediction": [
+                  "Chờ quan hệ chung cho hai cặp."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nhà văn với nhà soạn nhạc, người dịch với người biểu diễn…",
+                "reanalysis": []
+              },
+              {
+                "text": "それぞれたとえることができるのではないか。",
+                "meaning": "Chẳng phải có thể lần lượt ví như vậy sao?",
+                "grammarSignals": [
+                  "それぞれ phân phối hai cặp; できる thể hiện khả năng, のではないか gợi đề xuất."
+                ],
+                "dependencies": [
+                  "作家は作曲家に và 訳家は演奏家に cùng gắn với それぞれたとえることができる. 作家 tương ứng 作曲家; 訳家 tương ứng 演奏家."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vị ngữ xác nhận hai cặp đã đọc thực sự là hai phép ví tương ứng."
+                ],
+                "logicModality": [
+                  "それぞれ phân phối hai cặp tương ứng. のではないか đưa ra một gợi ý so sánh."
+                ],
+                "cumulativeMeaning": "Có thể ví nhà văn với nhà soạn nhạc, và người dịch với người biểu diễn, phải không?",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "前から、ひそかにそう考えていた。",
+            "chunks": [
+              {
+                "text": "前から、ひそかに",
+                "meaning": "Từ trước, trong thầm lặng",
+                "grammarSignals": [
+                  "から là mốc thời gian; ひそかに chờ động từ được bổ nghĩa."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hoạt động đã kéo dài từ trước."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Từ trước, tác giả đã âm thầm…",
+                "reanalysis": []
+              },
+              {
+                "text": "そう考えていた。",
+                "meaning": "Nghĩ như vậy.",
+                "grammarSignals": [
+                  "そう gọi lại phép ví vừa đề xuất; ていた nêu trạng thái trong quá khứ."
+                ],
+                "dependencies": [
+                  "前から、ひそかに → そう考えていた。: そう thay nội dung phép ví ở câu trước."
+                ],
+                "prediction": [],
+                "updates": [
+                  "そう lấy phép ví vừa đọc làm nội dung suy nghĩ từ trước."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tác giả đã âm thầm nghĩ về phép ví ấy từ trước.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "新しい世界観を提示するために構成を練り、一つ一つの言葉や音を吟味して組み立てていく作業＝作曲家。",
+            "chunks": [
+              {
+                "text": "新しい世界観を提示するために",
+                "meaning": "Để trình bày một thế giới quan mới",
+                "grammarSignals": [
+                  "ために mở mục đích; chưa nêu thao tác."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc được làm để trình bày thế giới quan."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Để trình bày một thế giới quan mới…",
+                "reanalysis": []
+              },
+              {
+                "text": "構成を練り、",
+                "meaning": "Chăm chút cấu trúc",
+                "grammarSignals": [
+                  "練り là dạng nối, báo thêm hoạt động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thao tác tiếp theo trong quá trình xây dựng."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Để trình bày thế giới quan mới, chăm chút cấu trúc…",
+                "reanalysis": []
+              },
+              {
+                "text": "一つ一つの言葉や音を吟味して",
+                "meaning": "Cân nhắc từng từ hay âm thanh",
+                "grammarSignals": [
+                  "や nêu các mục; て nối cách làm với động từ tiếp theo."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ mục đích trực tiếp của việc cân nhắc."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Để trình bày thế giới quan mới, chăm chút cấu trúc, cân nhắc từng từ hay âm thanh…",
+                "reanalysis": []
+              },
+              {
+                "text": "組み立てていく作業＝作曲家。",
+                "meaning": "Công việc lắp ghép dần thành tác phẩm tương ứng với vai nhà soạn nhạc.",
+                "grammarSignals": [
+                  "ていく nêu tiến trình; ＝ là phép gắn việc với vai, không phải động từ."
+                ],
+                "dependencies": [
+                  "作業＝作曲家 gán công việc sáng tạo cho vai nhà soạn nhạc; ＝ biểu thị tương ứng vai."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Nhãn sau ＝ nối chuỗi thao tác sáng tạo với vai nhà soạn nhạc."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Vai nhà soạn nhạc được gắn với công việc trình bày thế giới quan mới qua thiết kế cấu trúc, cân nhắc và kết hợp từng chất liệu.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "かたや（注）作者に寄りそうようにして意を汲み、原作や楽譜を丹念にたどってその世界を再現してみせる翻訳家＝演奏家、楽譜をもとにしていても、演奏家によって、生み出される曲の印象がまるで違うことがあるように、小説や詩も、翻訳家の個性や解釈によって、何種類もの異なる翻訳が存在することがありうる。",
+            "chunks": [
+              {
+                "text": "かたや（注）作者に寄りそうようにして意を汲み、",
+                "meaning": "Mặt khác, như thể sát cánh với tác giả và nắm ý họ",
+                "grammarSignals": [
+                  "かたや đổi sang vai đối ứng; ようにして biểu thị cách thực hiện, 汲み nối tiếp."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc người ở vai đối ứng làm với ý của tác giả."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Mặt khác, có vai tiếp cận tác giả và nắm ý họ…",
+                "reanalysis": []
+              },
+              {
+                "text": "原作や楽譜を丹念にたどって",
+                "meaning": "Cẩn thận lần theo nguyên tác hoặc bản nhạc",
+                "grammarSignals": [
+                  "原作や楽譜 là chất liệu có sẵn; て nối phương thức với hành động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc thực hiện dựa trên nguồn ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Người ở vai đối ứng nắm ý tác giả rồi cẩn thận lần theo nguyên tác hoặc bản nhạc…",
+                "reanalysis": []
+              },
+              {
+                "text": "その世界を再現してみせる翻訳家＝演奏家、",
+                "meaning": "Người dịch tái hiện thế giới ấy, tương ứng người biểu diễn",
+                "grammarSignals": [
+                  "その世界 chỉ thế giới của tác phẩm vừa được lần theo; てみせる nêu hành động tái hiện. Dấu phẩy giữ đơn vị đọc mở."
+                ],
+                "dependencies": [
+                  "意を汲み và 原作や楽譜を丹念にたどって cùng dẫn tới その世界を再現してみせる; その世界 là thế giới của tác phẩm được lần theo.",
+                  "再現してみせる bổ nghĩa cho 翻訳家; ＝ nối với vai tương ứng 演奏家."
+                ],
+                "prediction": [
+                  "Chờ triển khai thêm về sự tương ứng."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Người dịch tái hiện thế giới có sẵn, tương ứng vai người biểu diễn…",
+                "reanalysis": []
+              },
+              {
+                "text": "楽譜をもとにしていても、",
+                "meaning": "Dù dựa trên bản nhạc",
+                "grammarSignals": [
+                  "ても thừa nhận cùng cơ sở; mở nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều vẫn có thể khác dù giữ cơ sở ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Người dịch tái hiện thế giới của nguyên tác như người biểu diễn. Xét phía biểu diễn, dù vẫn dựa trên cùng bản nhạc…",
+                "reanalysis": []
+              },
+              {
+                "text": "演奏家によって、生み出される曲の印象がまるで違うことがあるように、",
+                "meaning": "Ấn tượng về bản nhạc có khi khác hẳn tùy người biểu diễn",
+                "grammarSignals": [
+                  "によって đánh dấu yếu tố thay đổi; ように mở phép đối sánh từ hiện tượng đã nêu."
+                ],
+                "dependencies": [
+                  "楽譜をもとにしていても giữ nguồn chung trong vế nhượng bộ; 演奏家によって nêu yếu tố làm ấn tượng khác."
+                ],
+                "prediction": [
+                  "Chờ hiện tượng tương ứng ở phía suy luận."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ở vai tái hiện, dù dựa trên cùng bản nhạc, người biểu diễn khác nhau vẫn có thể tạo ấn tượng khác nhau. Hiện tượng ấy mở ra một phép so sánh…",
+                "reanalysis": []
+              },
+              {
+                "text": "小説や詩も、翻訳家の個性や解釈によって、",
+                "meaning": "Tiểu thuyết hay thơ cũng vậy, tùy cá tính và cách hiểu của người dịch",
+                "grammarSignals": [
+                  "も đưa văn học vào thế song song; によって nêu yếu tố thay đổi."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ điều thay đổi theo cách hiểu của người dịch."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cùng một bản nhạc có thể cho ấn tượng khác nhau tùy người tái hiện. Chuyển phép so sánh sang tiểu thuyết và thơ, cá tính và cách diễn giải của người dịch là yếu tố được xét…",
+                "reanalysis": []
+              },
+              {
+                "text": "何種類もの異なる翻訳が存在することがありうる。",
+                "meaning": "Có thể tồn tại nhiều bản dịch khác nhau.",
+                "grammarSignals": [
+                  "こと đóng gói việc tồn tại; ありうる là khả năng, không nói luôn luôn xảy ra."
+                ],
+                "dependencies": [
+                  "ように nối hiện tượng phía biểu diễn với hiện tượng phía dịch thuật; 小説や詩も đưa văn học vào phép tương tự.",
+                  "翻訳家の個性や解釈によって nêu yếu tố mà sự đa dạng bản dịch tùy thuộc."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế ứng dụng xác nhận hiện tượng đa dạng bản dịch tương ứng với đa dạng ấn tượng khi biểu diễn."
+                ],
+                "logicModality": [
+                  "かたや chuyển từ vai tạo tác phẩm sang vai diễn giải. ても giữ cùng bản nhạc; ように nối hiện tượng đó với đa dạng bản dịch. ありうる nêu khả năng."
+                ],
+                "cumulativeMeaning": "Người dịch tái hiện thế giới tác phẩm như người biểu diễn; cùng bản nhạc có thể cho ấn tượng khác nhau, và cùng tác phẩm văn học cũng có thể cho nhiều bản dịch tùy người.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "翻訳という作業は音楽の演奏に似ている。",
+            "modifiers": [
+              "に nêu đối tượng đem so với dịch thuật; 似ている nêu nét tương đồng, không đồng nhất hai việc."
+            ],
+            "dependencies": [
+              "翻訳という作業は → 音楽の演奏に似ている。: に đánh dấu đối tượng tương tự."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "に nêu đối tượng đem so với dịch thuật; 似ている nêu nét tương đồng, không đồng nhất hai việc."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "翻訳という作業は音楽の演奏に似ている。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "翻訳という作業は",
+                  "role": "Chủ đề được xác định bằng という"
+                },
+                {
+                  "id": "part-2",
+                  "text": "音楽の演奏に似ている。",
+                  "role": "に đánh dấu đối tượng tương tự"
+                }
+              ],
+              "scope": {
+                "label": "類比",
+                "explanation": "に nêu đối tượng đem so với dịch thuật; 似ている nêu nét tương đồng, không đồng nhất hai việc."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "翻訳という作業は",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "音楽の演奏に似ている。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "作家は作曲家に訳家は演奏家に、それぞれ～できるのではないか。",
+            "modifiers": [],
+            "dependencies": [
+              "作家は作曲家に và 訳家は演奏家に cùng gắn với それぞれたとえることができる. 作家 tương ứng 作曲家; 訳家 tương ứng 演奏家."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "それぞれ phân phối hai cặp tương ứng. のではないか đưa ra một gợi ý so sánh."
+            ],
+            "modality": [
+              "それぞれ phân phối hai cặp tương ứng. のではないか đưa ra một gợi ý so sánh."
+            ],
+            "presentation": {
+              "skeleton": "作家は作曲家に訳家は演奏家に、それぞれ～できるのではないか。",
+              "components": [
+                {
+                  "id": "writer",
+                  "text": "作家は作曲家に",
+                  "role": "Cặp tương ứng nhà văn – nhà soạn nhạc"
+                },
+                {
+                  "id": "translator",
+                  "text": "訳家は演奏家に、",
+                  "role": "Cặp tương ứng người dịch – người biểu diễn"
+                },
+                {
+                  "id": "compare",
+                  "text": "それぞれたとえることができるのではないか。",
+                  "role": "それぞれ phân phối cùng một phép ví cho hai cặp"
+                }
+              ],
+              "scope": {
+                "label": "対応・提案",
+                "explanation": "それぞれ phân phối hai cặp tương ứng. のではないか đưa ra một gợi ý so sánh."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "writer",
+                    "text": "作家は作曲家に",
+                    "x": 12,
+                    "y": 10,
+                    "width": 160,
+                    "height": 40
+                  },
+                  {
+                    "id": "translator",
+                    "text": "訳家は演奏家に、",
+                    "x": 188,
+                    "y": 10,
+                    "width": 160,
+                    "height": 40
+                  },
+                  {
+                    "id": "compare",
+                    "text": "それぞれたとえることができるのではないか。",
+                    "x": 36,
+                    "y": 82,
+                    "width": 288,
+                    "height": 46
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "writer",
+                    "to": "compare",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "translator",
+                    "to": "compare",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 138
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "前から、ひそかにそう考えていた。",
+            "modifiers": [],
+            "dependencies": [
+              "前から、ひそかに → そう考えていた。: そう thay nội dung phép ví ở câu trước."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "そう hồi chỉ phép ví hai cặp ở câu trước, không phải lời giải thích còn chưa xuất hiện."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "前から、ひそかにそう考えていた。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "前から、ひそかに",
+                  "role": "Mốc thời gian và cách thức của suy nghĩ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "そう考えていた。",
+                  "role": "そう thay nội dung phép ví ở câu trước"
+                }
+              ],
+              "scope": {
+                "label": "指示",
+                "explanation": "そう hồi chỉ phép ví hai cặp ở câu trước, không phải lời giải thích còn chưa xuất hiện."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "前から、ひそかに",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "そう考えていた。",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "～ために構成を練り、～を吟味して組み立てていく作業＝作曲家。",
+            "modifiers": [
+              "ために nêu mục đích; ＝ gắn công việc sáng tạo với vai người soạn nhạc bằng dạng viết tắt."
+            ],
+            "dependencies": [
+              "新しい世界観を提示するために → 構成を練り、一つ一つの言葉や音を吟味して組み立てていく作業: Chuỗi thao tác tạo tác phẩm.",
+              "作業＝作曲家 gán công việc sáng tạo cho vai nhà soạn nhạc; ＝ biểu thị tương ứng vai."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "ために nêu mục đích; ＝ gắn công việc sáng tạo với vai người soạn nhạc bằng dạng viết tắt."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "～ために構成を練り、～を吟味して組み立てていく作業＝作曲家。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "新しい世界観を提示するために",
+                  "role": "Mục đích của các thao tác tạo tác phẩm"
+                },
+                {
+                  "id": "part-2",
+                  "text": "構成を練り、一つ一つの言葉や音を吟味して組み立てていく作業",
+                  "role": "Chuỗi thao tác tạo tác phẩm"
+                },
+                {
+                  "id": "part-3",
+                  "text": "＝作曲家。",
+                  "role": "Vai nhà soạn nhạc tương ứng với công việc sáng tạo"
+                }
+              ],
+              "scope": {
+                "label": "目的・役割",
+                "explanation": "ために nêu mục đích. ＝ quy chiếu công việc sáng tạo về vai tương ứng là nhà soạn nhạc theo lối viết tắt, không phải hồi chỉ đại từ."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "新しい世界観を提示するために",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "構成を練り、一つ一つの言葉や音を吟味して組み立てていく作業",
+                    "x": 36,
+                    "y": 78,
+                    "width": 288,
+                    "height": 40
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "＝作曲家。",
+                    "x": 36,
+                    "y": 146,
+                    "width": 288,
+                    "height": 40
+                  }
+                ],
+                "edges": [
+                  {
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-1"
+                  },
+                  {
+                    "to": "part-3",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "from": "part-2"
+                  }
+                ],
+                "height": 196
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "かたや～その世界を再現してみせる翻訳家＝演奏家、楽譜をもとにしていても、～ことがあるように、小説や詩も、～異なる翻訳が存在することがありうる。",
+            "modifiers": [
+              "かたや chuyển từ vai tạo tác phẩm sang vai diễn giải. ても giữ cùng bản nhạc; ように nối hiện tượng đó với đa dạng bản dịch. ありうる nêu khả năng."
+            ],
+            "dependencies": [
+              "意を汲み và 原作や楽譜を丹念にたどって cùng dẫn tới その世界を再現してみせる; その世界 là thế giới của tác phẩm được lần theo.",
+              "再現してみせる bổ nghĩa cho 翻訳家; ＝ nối với vai tương ứng 演奏家.",
+              "楽譜をもとにしていても giữ nguồn chung trong vế nhượng bộ; 演奏家によって nêu yếu tố làm ấn tượng khác.",
+              "ように nối hiện tượng phía biểu diễn với hiện tượng phía dịch thuật; 小説や詩も đưa văn học vào phép tương tự.",
+              "翻訳家の個性や解釈によって nêu yếu tố mà sự đa dạng bản dịch tùy thuộc."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "かたや chuyển từ vai tạo tác phẩm sang vai diễn giải. ても giữ cùng bản nhạc; ように nối hiện tượng đó với đa dạng bản dịch. ありうる nêu khả năng."
+            ],
+            "logic": [
+              "かたや chuyển từ vai tạo tác phẩm sang vai diễn giải. ても giữ cùng bản nhạc; ように nối hiện tượng đó với đa dạng bản dịch. ありうる nêu khả năng."
+            ],
+            "modality": [
+              "かたや chuyển từ vai tạo tác phẩm sang vai diễn giải. ても giữ cùng bản nhạc; ように nối hiện tượng đó với đa dạng bản dịch. ありうる nêu khả năng."
+            ],
+            "presentation": {
+              "skeleton": "かたや～その世界を再現してみせる翻訳家＝演奏家、楽譜をもとにしていても、～ことがあるように、小説や詩も、～異なる翻訳が存在することがありうる。",
+              "components": [
+                {
+                  "id": "contrast",
+                  "text": "かたや",
+                  "role": "Chuyển sang vai tái hiện, đối ứng với sáng tạo ở S4"
+                },
+                {
+                  "id": "intent",
+                  "text": "作者に寄りそうようにして意を汲み、",
+                  "role": "Hiểu ý tác giả"
+                },
+                {
+                  "id": "follow",
+                  "text": "原作や楽譜を丹念にたどって",
+                  "role": "Lần theo nguồn có sẵn"
+                },
+                {
+                  "id": "recreate",
+                  "text": "その世界を再現してみせる",
+                  "role": "Tái hiện thế giới của tác phẩm được lần theo"
+                },
+                {
+                  "id": "roles",
+                  "text": "翻訳家＝演奏家、",
+                  "role": "Hai vai tái hiện tương ứng"
+                },
+                {
+                  "id": "score",
+                  "text": "楽譜をもとにしていても、",
+                  "role": "Nhượng bộ: giữ bản nhạc làm cơ sở chung"
+                },
+                {
+                  "id": "player",
+                  "text": "演奏家によって、",
+                  "role": "Người diễn giải là yếu tố thay đổi"
+                },
+                {
+                  "id": "impression",
+                  "text": "生み出される曲の印象がまるで違うことがある",
+                  "role": "Ấn tượng có thể khác nhau dù xuất phát từ bản nhạc"
+                },
+                {
+                  "id": "analogy",
+                  "text": "ように、",
+                  "role": "Chuyển từ hiện tượng biểu diễn sang trường hợp tương tự"
+                },
+                {
+                  "id": "literature",
+                  "text": "小説や詩も、",
+                  "role": "Đưa văn học vào phép tương tự"
+                },
+                {
+                  "id": "interpretation",
+                  "text": "翻訳家の個性や解釈によって、",
+                  "role": "Cá tính và cách diễn giải của người dịch"
+                },
+                {
+                  "id": "variants",
+                  "text": "何種類もの異なる翻訳が存在することがありうる。",
+                  "role": "Khả năng có nhiều bản dịch, không phải luôn luôn"
+                }
+              ],
+              "scope": {
+                "label": "対照・類比",
+                "explanation": "かたや chuyển từ sáng tạo sang tái hiện. Cùng dựa vào bản nhạc (ても), ấn tượng có thể khác tùy người biểu diễn. ように nối hiện tượng đó với phía dịch thuật, nơi ありうる biểu thị khả năng có nhiều bản dịch tùy cách diễn giải."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "contrast",
+                    "text": "かたや",
+                    "x": 116,
+                    "y": 8,
+                    "width": 128,
+                    "height": 36
+                  },
+                  {
+                    "id": "intent",
+                    "text": "作者に寄りそうようにして意を汲み、",
+                    "x": 12,
+                    "y": 64,
+                    "width": 160,
+                    "height": 50
+                  },
+                  {
+                    "id": "follow",
+                    "text": "原作や楽譜を丹念にたどって",
+                    "x": 188,
+                    "y": 64,
+                    "width": 160,
+                    "height": 50
+                  },
+                  {
+                    "id": "recreate",
+                    "text": "その世界を再現してみせる",
+                    "x": 74,
+                    "y": 136,
+                    "width": 212,
+                    "height": 40
+                  },
+                  {
+                    "id": "roles",
+                    "text": "翻訳家＝演奏家、",
+                    "x": 74,
+                    "y": 198,
+                    "width": 212,
+                    "height": 40
+                  },
+                  {
+                    "id": "score",
+                    "text": "楽譜をもとにしていても、",
+                    "x": 12,
+                    "y": 270,
+                    "width": 160,
+                    "height": 48
+                  },
+                  {
+                    "id": "player",
+                    "text": "演奏家によって、",
+                    "x": 188,
+                    "y": 270,
+                    "width": 160,
+                    "height": 48
+                  },
+                  {
+                    "id": "impression",
+                    "text": "生み出される曲の印象がまるで違うことがある",
+                    "x": 36,
+                    "y": 344,
+                    "width": 288,
+                    "height": 44
+                  },
+                  {
+                    "id": "analogy",
+                    "text": "ように、",
+                    "x": 96,
+                    "y": 410,
+                    "width": 168,
+                    "height": 36
+                  },
+                  {
+                    "id": "literature",
+                    "text": "小説や詩も、",
+                    "x": 12,
+                    "y": 472,
+                    "width": 160,
+                    "height": 48
+                  },
+                  {
+                    "id": "interpretation",
+                    "text": "翻訳家の個性や解釈によって、",
+                    "x": 188,
+                    "y": 472,
+                    "width": 160,
+                    "height": 48
+                  },
+                  {
+                    "id": "variants",
+                    "text": "何種類もの異なる翻訳が存在することがありうる。",
+                    "x": 36,
+                    "y": 548,
+                    "width": 288,
+                    "height": 46
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "contrast",
+                    "to": "intent",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "contrast",
+                    "to": "follow",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "intent",
+                    "to": "recreate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "follow",
+                    "to": "recreate",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "recreate",
+                    "to": "roles",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "roles",
+                    "to": "player",
+                    "kind": "reference",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "score",
+                    "to": "impression",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "player",
+                    "to": "impression",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "impression",
+                    "to": "analogy",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "analogy",
+                    "to": "literature",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "literature",
+                    "to": "variants",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "interpretation",
+                    "to": "variants",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "analogy",
+                    "to": "variants",
+                    "kind": "parallel",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 355,
+                        "y": 428
+                      },
+                      {
+                        "x": 355,
+                        "y": 571
+                      }
+                    ]
+                  }
+                ],
+                "height": 604
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Nêu phép ví dịch thuật với biểu diễn.",
+            "Câu 2. Đặt ra hai cặp vai tương ứng.",
+            "Câu 3. Người viết nói đã nghĩ như thế từ trước.",
+            "Câu 4. Mô tả vai sáng tạo nguyên tác qua hình ảnh nhà soạn nhạc.",
+            "Câu 5. Đối chiếu vai tái hiện và quy chiếu khác biệt về ấn tượng sang khác biệt giữa các bản dịch."
+          ],
+          "argument": [
+            "Thiết lập hai cặp vai, tách sáng tạo nguyên tác khỏi diễn giải chất liệu đã có.",
+            "Dùng sự đa dạng trong biểu diễn cùng bản nhạc để lý giải khả năng có nhiều bản dịch."
+          ],
+          "authorView": "Cùng một nguồn có thể tạo ra nhiều cách thể hiện tùy người diễn giải.",
+          "implications": [
+            "Tái hiện theo cách riêng khác với tạo một thế giới quan mới; không suy ra nguyên tác chắc chắn tái hiện thất bại."
+          ],
+          "relationships": [
+            "Thiết lập hai cặp vai, tách sáng tạo nguyên tác khỏi diễn giải chất liệu đã có.",
+            "Dùng sự đa dạng trong biểu diễn cùng bản nhạc để lý giải khả năng có nhiều bản dịch."
+          ],
+          "map": [
+            {
+              "to": "Câu 2",
+              "relation": "たとえの対応",
+              "from": "Câu 1"
+            },
+            {
+              "to": "Câu 3",
+              "relation": "そう：類比を指す",
+              "from": "Câu 2"
+            },
+            {
+              "to": "Câu 4",
+              "relation": "作曲家の役割",
+              "from": "Câu 3"
+            },
+            {
+              "to": "Câu 5",
+              "relation": "かたや：対照する役割と類比の結論",
+              "from": "Câu 4"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "類比の焦点",
+          "evidence": [
+            {
+              "quote": "楽譜をもとにしていても、演奏家によって、生み出される曲の印象がまるで違うことがある",
+              "note": "Cùng cơ sở nhưng ấn tượng có thể khác theo người biểu diễn."
+            },
+            {
+              "quote": "翻訳家の個性や解釈によって、何種類もの異なる翻訳が存在することがありうる",
+              "note": "Vế tương ứng nêu khả năng nhiều bản dịch từ cùng nguồn."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đoạn nói tái hiện và tạo ấn tượng khác nhau, không lấy khả năng tái hiện thất bại làm điểm giống.",
+              "errorCodes": [
+                "E09",
+                "E02"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đúng. Cùng nguồn mà cá tính và cách diễn giải khác nhau có thể cho các bản dịch khác nhau, như cùng bản nhạc được biểu diễn theo nhiều cách.",
+              "errorCodes": []
+            },
+            {
+              "id": "3",
+              "explanation": "Đổi điều kiện thành các tác phẩm khác nhau rồi suy ra ấn tượng tương tự, ngược trọng tâm cùng nguồn nhưng kết quả đa dạng.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Chuyển việc tạo thế giới quan mới từ vai sáng tạo nguyên tác sang vai tái hiện của người dịch.",
+              "errorCodes": [
+                "E02",
+                "E08"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "吟味する",
+              "explanation": "Cân nhắc, xem xét kỹ từng chất liệu.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "意を汲む",
+              "explanation": "Hiểu được ý của người khác.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "たどる",
+              "explanation": "Lần theo nguồn hoặc đường đi có sẵn.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "かたや",
+              "explanation": "Đặt vai đối ứng với vai đã nêu, không nhất thiết bác bỏ vế trước.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～ても、～ように",
+              "explanation": "Giữ nguyên cơ sở trong vế nhượng bộ rồi chuyển hiện tượng sang vế tương tự.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～ことがありうる",
+              "explanation": "Nêu khả năng xảy ra, không nói lúc nào cũng xảy ra.",
+              "errorCodes": [
+                "E06"
+              ]
+            }
+          ],
+          "summary": "Cùng một nguồn có thể tạo ra nhiều cách thể hiện tùy người diễn giải.",
+          "checklist": [
+            {
+              "text": "Ghép lại ba cặp vai và chất liệu trước khi đọc lại đơn vị cuối.",
+              "errorCodes": [
+                "E02"
+              ]
+            },
+            {
+              "text": "Theo dấu その世界, dấu phẩy sau ＝演奏家 và ように để phân biệt tái hiện với sáng tạo.",
+              "errorCodes": [
+                "E07"
+              ]
+            }
+          ]
+        }
+      },
+      "sourceNotes": [
+        "（注）かたや：一方",
+        "B04-S03：p014の縦書きに従って復元。汲の「く」は振り仮名。",
+        "B04-S04：p015から問題9。問題8の範囲外。"
+      ]
+    }
+  ]
+}
