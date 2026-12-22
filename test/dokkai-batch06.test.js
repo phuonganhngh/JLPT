@@ -123,6 +123,7 @@ test('all option analyses use exact evidence and keep the official answer gated'
 })
 
 test('Batch 06 extends the protected twenty short lessons without academic changes', () => {
+  assert.equal(sha(readExam('2023-12')),'6e266de11bbaeafcc30a3f140386cd02f6de6855c95d0807642e449db87fa302','Academically locked Batch 06 exam bytes')
   const baseline=[
     ['2026-07','74c1ed532170fea7aa86e66648b4446bb4d5775bc7739c1b52cd394a64acfb8d'],
     ['2025-12','8f566113e7e73d6ecc5a2d135165f33feb1fd65767f2098b391c77e26bec104f'],
@@ -131,8 +132,15 @@ test('Batch 06 extends the protected twenty short lessons without academic chang
     ['2024-07','5fc313dd0ca63712be191341be2611d48e61e57406ebd1b2fd0e9aed00b01e1a']
   ].flatMap(([period,hash])=>{
     const bytes=readExam(period)
-    assert.equal(sha(bytes),hash)
-    return validateExam(JSON.parse(bytes),period).items
+    const exam=validateExam(JSON.parse(bytes),period)
+    if (period!=='2026-07') {
+      assert.equal(sha(bytes),hash)
+      return exam.items
+    }
+    const items=exam.items.filter(item=>item.number>=45 && item.number<=48)
+    assert.deepEqual(items.map(item=>item.questionId),[45,46,47,48].map(n=>`n1-2026-07-q${n}`))
+    assert.equal(sha(JSON.stringify({...exam,items},null,2)+'\n'),hash)
+    return items
   })
   const counts=items=>{
     const units=items.flatMap(item=>item.analysis.sentences)
