@@ -189,7 +189,7 @@
                 ],
                 "prediction": [],
                 "updates": [
-                  "Vế chính giới hạn sự đổi khác ở vẻ ngoài; 本質 sẽ được làm rõ bằng đoạn sau."
+                  "Dù máy móc tiến hóa đến mức nào, vế chính vẫn khẳng định bản chất của máy móc không đổi. Đoạn sau sẽ làm rõ 本質."
                 ],
                 "logicModality": [],
                 "cumulativeMeaning": "Tuy nhiên, dù máy móc có tiến hóa đến mức nào thì bản chất của nó vẫn không thay đổi.",
@@ -925,7 +925,9 @@
               "使われたり và になったり là hai ví dụ cùng được たりするようなこと gom lại.",
               "あってはいけない bao trùm cả hai kiểu tình huống trong ようなこと."
             ],
-            "negationScope": [],
+            "negationScope": [
+              "あってはいけない cấm xảy ra toàn bộ kiểu tình huống được たり…たりするようなこと danh hóa: con người bị máy móc sử dụng hoặc con người trở thành người chỉ trông chừng máy. Đây là lời cấm, không phải lời phủ định rằng các tình huống ấy tồn tại."
+            ],
             "conditions": [],
             "contrast": [],
             "logic": [],
@@ -1023,7 +1025,7 @@
             "Sự tinh vi của thiết bị không làm đổi vai trò người sử dụng và công cụ. Đoạn không đề cập mức tăng kỹ năng cần có hay giới hạn phát triển máy móc."
           ],
           "relationships": [
-            "S2 kế thừa chủ đề 機械 ở S1. だが ở S3 đối chiếu sự phát triển bên ngoài với bản chất.",
+            "S2 kế thừa chủ đề 機械 ở S1. だが ở S3 chuyển từ ấn tượng do máy móc tạo ra sang nhận định rằng dù máy móc tiến hóa đến đâu, bản chất vẫn không đổi.",
             "S4 triển khai cách giữ vai trò chủ động; S5 nêu bản chất là công cụ và S6 gọi tên điều cần tránh."
           ],
           "map": [
@@ -1262,7 +1264,7 @@
               {
                 "text": "ある電気店から届いた",
                 "meaning": "Được gửi đến từ một cửa hàng điện máy nào đó",
-                "cumulativeMeaning": "Phần dưới đây có nguồn gửi là một cửa hàng điện máy…",
+                "cumulativeMeaning": "Phần dưới đây là một… được gửi đến từ một cửa hàng điện máy…",
                 "grammarSignals": [
                   "から chỉ nguồn, 届いた đứng trước danh từ được bổ nghĩa."
                 ],
@@ -2105,7 +2107,9 @@
             "dependencies": [
               "大変 → 申し訳ございません: mức độ của lời xin lỗi."
             ],
-            "negationScope": [],
+            "negationScope": [
+              "ございません là dạng phủ định trang trọng của ございます trong công thức 申し訳ございません. Cả cụm thực hiện lời xin lỗi, không phủ định một sự kiện hay thay đổi thông tin về tình trạng hàng."
+            ],
             "conditions": [],
             "contrast": [],
             "logic": [],
@@ -4038,7 +4042,7 @@
               },
               {
                 "text": "もちろんあるだろう。",
-                "meaning": "Dĩ nhiên là có lẽ có.",
+                "meaning": "Nỗi lo ấy hẳn là có.",
                 "grammarSignals": [
                   "もちろん đánh dấu sự thừa nhận. だろう đi với ある."
                 ],
@@ -4052,7 +4056,7 @@
                 "logicModality": [
                   "Suy đoán ở đây bao trùm sự tồn tại của nỗi lo."
                 ],
-                "cumulativeMeaning": "Dĩ nhiên có lẽ người ta vẫn lo rằng nếu để lộ mặt xấu của mình thì có thể bị ghét hoặc bị xa lánh.",
+                "cumulativeMeaning": "Hẳn người ta vẫn lo rằng nếu để lộ mặt xấu của mình, họ có thể bị ghét hoặc bị xa lánh.",
                 "reanalysis": []
               }
             ]
@@ -4323,7 +4327,7 @@
                   "自分 quy về từng người trong 誰もが皆."
                 ],
                 "logicModality": [],
-                "cumulativeMeaning": "Ai nấy đều bận tâm hết đầu óc vì chuyện của chính mình, rồi…",
+                "cumulativeMeaning": "Ai nấy đều bận tâm hết đầu óc vì chuyện của chính mình…",
                 "reanalysis": []
               },
               {
@@ -4355,7 +4359,9 @@
             "modifiers": [
               "Toàn bộ đoạn trong 「」 xác định nội dung của 不安 thông qua という."
             ],
-            "negationScope": [],
+            "negationScope": [
+              "のではないか nằm trong lời trích, diễn đạt nỗi e ngại có thể bị ghét hoặc bị xa lánh khi để lộ mặt xấu. ない trong công thức hỏi này không phủ định 嫌われる hay 敬遠される và không xác quyết hệ quả sẽ xảy ra. もちろんあるだろう là nhận định bên ngoài lời trích về sự tồn tại của nỗi lo."
+            ],
             "conditions": [
               "～すると nằm bên trong lời trích, nối việc để lộ mặt xấu với hệ quả mà người ta e ngại."
             ],
@@ -4366,7 +4372,7 @@
             ],
             "dependencies": [
               "「自分の悪い部分を露にすると、 → 嫌われたり、敬遠されたりするのではないか」: Điều kiện và hệ quả bên trong nỗi lo.",
-              "嫌われたり、敬遠されたりするのではないか」 → という不安は、: Toàn bộ lời trích bổ nghĩa 不安 qua という.",
+              "part-1 (điều kiện) và part-2 (hệ quả được e ngại) hợp thành toàn bộ lời trích. Mũi tên từ cuối lời trích đến という不安は、 biểu thị cả nội dung ấy bổ nghĩa cho 不安 qua という.",
               "という不安は、 → もちろんあるだろう。: 不安は là chủ đề của nhận định tồn tại."
             ],
             "presentation": {
@@ -4385,7 +4391,7 @@
                 {
                   "id": "part-3",
                   "text": "という不安は、",
-                  "role": "Danh từ trung tâm và chủ đề"
+                  "role": "という gắn toàn bộ lời trích, gồm cả điều kiện lẫn hệ quả bị lo ngại, làm nội dung cho 不安. は đưa nỗi lo này làm chủ đề."
                 },
                 {
                   "id": "part-4",
@@ -4395,7 +4401,7 @@
               ],
               "scope": {
                 "label": "引用・推量",
-                "explanation": "Nỗi lo chứa điều kiện và dự đoán bị xa lánh. あるだろう ở ngoài trích dẫn thừa nhận rằng nỗi lo ấy có lẽ tồn tại."
+                "explanation": "Mũi tên điều kiện nối hai phần bên trong lời trích: để lộ mặt xấu và e rằng sẽ bị ghét hoặc xa lánh. Mũi tên sang という不安 gắn cả lời trích với 不安. もちろんあるだろう thừa nhận rằng nỗi lo ấy hẳn là có."
               },
               "structureMap": {
                 "nodes": [
@@ -4626,7 +4632,7 @@
               ],
               "scope": {
                 "label": "比較判断",
-                "explanation": "くらいなら lấy lối sống bất an do quá nhạy cảm làm vế đem so. Vế kia là bị người khác ghét, được đánh giá là còn đỡ hơn nhiều trong phép so sánh ấy."
+                "explanation": "Mũi tên hồi chỉ cho thấy その trong そのせいで trỏ về việc quá nhạy cảm trước đánh giá và kỳ vọng. せいで đánh dấu hệ quả bất lợi: vì quá nhạy cảm mà luôn bất an. くらいなら lấy toàn bộ lối sống bất an đó làm vế đem so; bị người khác ghét được đánh giá là còn đỡ hơn nhiều."
               },
               "structureMap": {
                 "nodes": [
