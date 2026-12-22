@@ -19,3 +19,7 @@ N1 読解 có hai chế độ. 通常モード dùng luồng hiện có. N1 cầ
 Schema V1.0 hỗ trợ trường tùy chọn `syntax[].presentation`. Khi có trường này, tab 構文 dùng `skeleton`, `components` (ID, nguyên văn và vai trò), `structureMap` và `scope` đã biên tập. Khi thiếu trường này, tab giữ cách hiển thị hiện có. Không suy diễn khung câu cho dữ liệu cũ.
 
 Map rộng 360 đơn vị SVG. Mỗi node có ID và hộp trong map. Edge chỉ định ID đầu và cuối, cạnh nối vào hộp và điểm trung gian nếu cần. Kiểu quan hệ gồm `dependency`, `reference`, `condition`, `parallel`, `modality` và `sequence`. Đây là bản đồ phục vụ diễn giải. Quan hệ điều kiện, quy chiếu và phạm vi tình thái được phân biệt với quan hệ phụ thuộc ngữ pháp. Tab ② và ③ dùng cùng vị trí câu. Chuyển câu đặt lại cụm đầu, còn việc chuyển qua lại giữa hai tab giữ nguyên tiến độ của câu đang chọn.
+
+### N1・2026年7月・中文 Q49–56
+
+The July file keeps its original V1.0 exam category and root Master reference to Mondai 08. The shared checkpoint applies to both sections. For an individual question, the Evidence Registry keyed by question ID supplies the section category and Master section path. Q45–48 use Mondai 08 and Q49–56 use Mondai 09. Item-level source references retain their original PDF, passage page, image and answer key page. Q49–56 use the standard six-tab analysis without a Pedagogical Adapter sidecar.

@@ -19,11 +19,11 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 
 test('Q45 baseline fixtures and unsupported July 2025 fallback', () => {
   validateExam(july)
-  assert.deepEqual(Object.keys(pedagogyContent), [...july.items,...december.items].map(item=>item.questionId))
+  assert.deepEqual(Object.keys(pedagogyContent), [...july.items.filter(item=>item.number>=45 && item.number<=48),...december.items].map(item=>item.questionId))
   assert.equal(hash(pedagogyContent[july.items[0].questionId]), '27e72f8729bde8ac89f0a2ae29c8f808aac7f1a847c3c19e24a57faa28c2719c')
   assert.equal(hash(july.items[0]), 'ac8f8270259d1400048dda92be83e6f57fe7338042719a98a7fb7e1f395482c0')
   assert(prior.items.every(item=>resolvePedagogy(item)===null))
-  assert.equal(july.items.map(item=>item.correctAnswer).join(''),'4213')
+  assert.equal(july.items.filter(item=>item.number>=45 && item.number<=48).map(item=>item.correctAnswer).join(''),'4213')
   assert(july.items[2].passage.includes('受け止めて'))
 })
 

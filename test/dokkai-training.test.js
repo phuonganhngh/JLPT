@@ -23,11 +23,12 @@ const makeAnalysis = item => ({
 test('both batches validate against V1.0 and keep approved answers, original IDs and complete analyses', () => {
   for (const [period,key] of Object.entries({'2026-07':'4213','2025-12':'3124'})) {
     const exam=validateExam(load(period),period)
+    const shortItems=exam.items.filter(item=>item.number>=45 && item.number<=48)
     assert.equal(exam.source.checkpoint,'ec4bd2446bb7340d1ca71cf073be280f6f3f25f5')
-    assert.deepEqual(exam.items.map(q=>q.number),[45,46,47,48])
-    assert.deepEqual(exam.items.map(q=>q.questionId),[45,46,47,48].map(n=>`n1-${period}-q${n}`))
-    assert.equal(exam.items.map(q=>q.correctAnswer).join(''),key)
-    for (const item of exam.items) {
+    assert.deepEqual(shortItems.map(q=>q.number),[45,46,47,48])
+    assert.deepEqual(shortItems.map(q=>q.questionId),[45,46,47,48].map(n=>`n1-${period}-q${n}`))
+    assert.equal(shortItems.map(q=>q.correctAnswer).join(''),key)
+    for (const item of shortItems) {
       const { analysis } = item
       assert.equal(analysis.status, 'complete')
       const body = item.passage.replace(/^\(\d+\)\s*/, '').split('\n\n（注')[0].replaceAll('\n', '')
@@ -106,7 +107,7 @@ test('all 19 approved review terms use only unique exact readings from the bundl
     async url => new Response(fs.readFileSync(new URL(url))))
   const lookup = createReviewReadingLookup(dictionary)
   const terms = ['2026-07', '2025-12'].flatMap(period =>
-    load(period).items.flatMap(item => item.analysis.review.vocabulary.map(entry => entry.term)))
+    load(period).items.filter(item=>item.number>=45 && item.number<=48).flatMap(item => item.analysis.review.vocabulary.map(entry => entry.term)))
   assert.equal(terms.length, 19)
   assert.equal(terms.filter(term => expected.has(term)).length, 9)
   for (const term of terms) assert.equal(await lookup(term), expected.get(term) ?? null, term)
