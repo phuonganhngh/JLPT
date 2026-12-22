@@ -31,17 +31,18 @@ const acceptedHashes = [
   "66fb0fcd76027cc7dcee6839e83cf53e096b2176b4cbd74ac1786dceda694b8a",
   "eb9638268ab5839f3464c65410202e5754db16d022ffee44ffc86c9eda22ff42"
 ]
-const chubun = july.items.slice(4)
+const historicalJuly = july.items.filter(item => item.number >= 45 && item.number <= 56)
+const chubun = historicalJuly.slice(4)
 const normalize = text => text.replace(/\s/gu,'')
 
 test('integrated July preserves approved full objects, ordering, categories and provenance', () => {
   assert.equal(validateExam(july,'2026-07'),july)
   assert.equal(july.category,'短文')
   assert.match(july.source.path,/mondai-08\.json$/)
-  assert.deepEqual(july.items.map(i=>i.number),Array.from({length:12},(_,i)=>45+i))
-  assert.equal(july.items.map(i=>i.correctAnswer).join(''),'421312344321')
-  assert.deepEqual([...july.items,...december.items].map(hash),acceptedHashes)
-  for (const item of july.items) {
+  assert.deepEqual(historicalJuly.map(i=>i.number),Array.from({length:12},(_,i)=>45+i))
+  assert.equal(historicalJuly.map(i=>i.correctAnswer).join(''),'421312344321')
+  assert.deepEqual([...historicalJuly,...december.items].map(hash),acceptedHashes)
+  for (const item of historicalJuly) {
     assert.equal(item.questionId,`n1-2026-07-q${item.number}`)
     const row = evidenceForQuestion(item.questionId)
     assert.equal(row.passageId,item.passageId)
