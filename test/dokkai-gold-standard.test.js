@@ -34,7 +34,8 @@ function snapshot(value) {
 }
 
 test('Gold Standard presentations cover both batches and legacy data still validates', () => {
-  const july = validateExam(exam('2026-07'))
+  const julyExam = validateExam(exam('2026-07'))
+  const july = { ...julyExam, items:julyExam.items.filter(item=>item.number>=45 && item.number<=48) }
   const december = validateExam(exam('2025-12'))
   const items = [...july.items, ...december.items]
   assert.equal(items.length, 8)

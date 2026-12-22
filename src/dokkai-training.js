@@ -268,7 +268,7 @@ export function mountDokkaiTraining(host, lookupDictionary) {
       const data = validateExam(await exams[`../data/dokkai-training/v1/exams/${period}.json`](), period)
       if (!host.isConnected || sequence !== request) return
       exam = data
-      question.innerHTML = exam.items.map((item,index) => option(String(index), `${exam.category}・Q${item.number}`)).join('')
+      question.innerHTML = exam.items.map((item,index) => option(String(index), `${evidenceForQuestion(item.questionId)?.category ?? exam.category}・Q${item.number}`)).join('')
       group.hidden = false
       state = fresh()
       paint()
