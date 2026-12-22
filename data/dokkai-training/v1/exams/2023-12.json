@@ -1,0 +1,5127 @@
+{
+  "schemaVersion": "1.0",
+  "level": "N1",
+  "period": "2023-12",
+  "category": "短文",
+  "source": {
+    "checkpoint": "ec4bd2446bb7340d1ca71cf073be280f6f3f25f5",
+    "path": "data/n1-exam-master/exams/2023-12/mondai-08.json"
+  },
+  "items": [
+    {
+      "passageId": "n1-2023-12-s08-p01",
+      "questionId": "n1-2023-12-q45",
+      "number": 45,
+      "source": {
+        "pdf": "14. N1 12-2023.pdf",
+        "pages": [
+          11
+        ],
+        "images": [
+          "images/2023-12/p011.webp"
+        ],
+        "answerPages": [
+          28
+        ]
+      },
+      "passage": "(1)\n\n機械はどんどん精密化し、巨大に進化している。人間の介入を許さないかのような迫力さえ感じさせる。だが、どれほど機械が進化しようとも、本質は変わらない。熟練工(注1)が金槌やドライバーなどの道具を、自分の体の一部のように自在に使いこなすことで最大のパフォーマンスを発揮するように、精密機器や巨大な設備も、人間が活き活きと動かすことが必要である。機械も道具である、という当たり前のことを、私たちは忘れてはいないだろうか。人間が機械に使われたり、単なる番人(注2)になったりするようなことがあってはいけない。\n\n(注1) 熟練工：熟練した職人\n(注2) 番人：監視する人",
+      "question": "筆者の考えに合うのはどれか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "機械の進化に伴い、人間も技術や能力を向上させることが必要だ。"
+        },
+        {
+          "id": "2",
+          "text": "機械がどんなに進化しても、人間は機械に使われないようにすべきだ。"
+        },
+        {
+          "id": "3",
+          "text": "人間は機械も道具であるという認識を考え直したほうがいい。"
+        },
+        {
+          "id": "4",
+          "text": "人間はどこまで機械を進化させるべきかをよく考えたほうがいい。"
+        }
+      ],
+      "correctAnswer": "2",
+      "sourceNotes": [
+        "問題8 次の(1)から(4)の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+        "B06-S01：金槌の振り仮名（かなづち）は本文に重複挿入しない。"
+      ],
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "機械はどんどん精密化し、巨大に進化している。",
+            "chunks": [
+              {
+                "text": "機械はどんどん精密化し、",
+                "meaning": "Máy móc ngày càng trở nên tinh vi,",
+                "grammarSignals": [
+                  "は đặt chủ đề 機械; dạng し nối vị ngữ 精密化する sang vế còn chờ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ thêm một diễn biến cùng chủ đề."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Máy móc ngày càng tinh vi và…",
+                "reanalysis": []
+              },
+              {
+                "text": "巨大に進化している。",
+                "meaning": "Và đang phát triển theo hướng quy mô khổng lồ.",
+                "grammarSignals": [
+                  "巨大に bổ nghĩa cho 進化; ている trình bày diễn biến đang tiếp tục."
+                ],
+                "dependencies": [
+                  "精密化し và 進化している là hai vị ngữ cùng nhận chủ đề 機械."
+                ],
+                "prediction": [],
+                "updates": [
+                  "巨大に bổ sung quy mô; hai vị ngữ cùng nói về máy móc."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Máy móc ngày càng tinh vi và đang phát triển theo hướng quy mô khổng lồ.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人間の介入を許さないかのような迫力さえ感じさせる。",
+            "chunks": [
+              {
+                "text": "人間の介入を許さないかのような",
+                "meaning": "Như thể không cho phép con người can thiệp.",
+                "grammarSignals": [
+                  "許さない phủ định cho phép can thiệp bên trong かのような; な báo định ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ danh từ mang ấn tượng ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Như thể không để con người can thiệp…",
+                "reanalysis": []
+              },
+              {
+                "text": "迫力さえ",
+                "meaning": "Thậm chí cả vẻ áp đảo.",
+                "grammarSignals": [
+                  "さえ đánh dấu 迫力 là mức nổi bật đến bất ngờ."
+                ],
+                "dependencies": [
+                  "人間の介入を許さないかのような bổ nghĩa cho 迫力."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ cho biết vẻ áp đảo được biểu hiện hoặc cảm nhận ra sao."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Thậm chí cả vẻ áp đảo như thể không để con người can thiệp…",
+                "reanalysis": []
+              },
+              {
+                "text": "感じさせる。",
+                "meaning": "Khiến người ta cảm nhận được.",
+                "grammarSignals": [
+                  "感じさせる là dạng sai khiến của 感じる; chủ đề lược là 機械 từ S1."
+                ],
+                "dependencies": [
+                  "迫力さえ là nội dung cảm nhận mà 感じさせる gây ra."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Câu xác nhận điều được cảm thấy; vẻ không cho can thiệp vẫn nằm trong so sánh giả định."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Máy móc thậm chí khiến người ta cảm thấy một sức áp đảo như thể không cho phép con người can thiệp.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "だが、どれほど機械が進化しようとも、本質は変わらない。",
+            "chunks": [
+              {
+                "text": "だが、",
+                "meaning": "Tuy nhiên,",
+                "grammarSignals": [
+                  "だが báo chuyển hướng so với vẻ áp đảo ở câu trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xem khía cạnh nào sẽ được điều chỉnh."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên…",
+                "reanalysis": []
+              },
+              {
+                "text": "どれほど機械が進化しようとも、",
+                "meaning": "Dù máy móc có phát triển đến mức nào,",
+                "grammarSignals": [
+                  "どれほど đi với ようとも tạo nhượng bộ bất kể mức độ; が đánh dấu 機械 là chủ thể của 進化する."
+                ],
+                "dependencies": [
+                  "だが chuyển hướng sang lập luận nhượng bộ."
+                ],
+                "prediction": [
+                  "Chờ nhận định vẫn đứng vững bất kể mức tiến hóa."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy vậy, dù máy móc tiến hóa đến mức nào…",
+                "reanalysis": []
+              },
+              {
+                "text": "本質は変わらない。",
+                "meaning": "Bản chất không thay đổi.",
+                "grammarSignals": [
+                  "は đặt 本質 làm đề tài; ない phủ định 変わる."
+                ],
+                "dependencies": [
+                  "どれほど～ようとも dẫn nhượng bộ đặt trước khẳng định 本質は変わらない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Dù máy móc tiến hóa đến mức nào, vế chính vẫn khẳng định bản chất của máy móc không đổi. Đoạn sau sẽ làm rõ 本質."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, dù máy móc có tiến hóa đến mức nào thì bản chất của nó vẫn không thay đổi.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "熟練工(注1)が金槌やドライバーなどの道具を、自分の体の一部のように自在に使いこなすことで最大のパフォーマンスを発揮するように、精密機器や巨大な設備も、人間が活き活きと動かすことが必要である。",
+            "chunks": [
+              {
+                "text": "熟練工(注1)が金槌やドライバーなどの道具を、",
+                "meaning": "Thợ lành nghề, với những dụng cụ như búa và tua vít,",
+                "grammarSignals": [
+                  "が đánh dấu 熟練工 là chủ thể; を giữ 道具 làm tân ngữ chưa có động từ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ cách người thợ sử dụng các dụng cụ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Người thợ lành nghề, với những dụng cụ như búa và tua vít…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分の体の一部のように自在に使いこなすことで",
+                "meaning": "Bằng việc sử dụng thành thạo, linh hoạt như một phần cơ thể,",
+                "grammarSignals": [
+                  "自分の体の一部のように và 自在に bổ nghĩa cho 使いこなす; ことで mở quan hệ phương thức."
+                ],
+                "dependencies": [
+                  "道具を là tân ngữ của 使いこなす; 熟練工が là chủ thể thực hiện."
+                ],
+                "prediction": [
+                  "Chờ kết quả mà phương thức đó đạt được."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng việc người thợ lành nghề sử dụng búa, tua vít và các dụng cụ khác linh hoạt như một phần cơ thể…",
+                "reanalysis": []
+              },
+              {
+                "text": "最大のパフォーマンスを発揮するように、",
+                "meaning": "Giống như cách đó giúp phát huy hiệu suất tối đa,",
+                "grammarSignals": [
+                  "ように ở cuối vế lấy cả tình huống phát huy nhờ dùng dụng cụ làm chuẩn so sánh."
+                ],
+                "dependencies": [
+                  "自在に使いこなすことで nêu phương thức dẫn đến 最大のパフォーマンスを発揮する."
+                ],
+                "prediction": [
+                  "Chờ đối tượng được đem so với trường hợp người thợ."
+                ],
+                "updates": [
+                  "ように thứ hai mở phép so sánh giữa hai tình huống, khác với ように bên trong cách dùng công cụ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Giống như người thợ lành nghề phát huy tối đa hiệu suất nhờ dùng dụng cụ linh hoạt như một phần cơ thể…",
+                "reanalysis": []
+              },
+              {
+                "text": "精密機器や巨大な設備も、",
+                "meaning": "Các máy móc chính xác và thiết bị khổng lồ cũng vậy,",
+                "grammarSignals": [
+                  "や liệt kê đại diện; も đưa hai loại thiết bị vào đối chiếu với 道具 trong trường hợp trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nét tương ứng trong cách sử dụng thiết bị."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cũng như người thợ phát huy tối đa hiệu suất nhờ dùng thành thạo dụng cụ, với máy móc chính xác và thiết bị khổng lồ…",
+                "reanalysis": []
+              },
+              {
+                "text": "人間が活き活きと動かすことが",
+                "meaning": "Việc con người năng động vận hành chúng,",
+                "grammarSignals": [
+                  "人間が là chủ thể của 動かす; こと danh hóa toàn hành động; が ngoài đánh dấu chủ thể chờ đánh giá."
+                ],
+                "dependencies": [
+                  "精密機器や巨大な設備も nêu đối tượng được con người vận hành trong vế tương ứng."
+                ],
+                "prediction": [
+                  "Chờ nhận định về việc vận hành ấy."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Cũng như thợ lành nghề dùng thành thạo dụng cụ để đạt hiệu suất tối đa, với thiết bị chính xác hay cỡ lớn thì việc con người năng động vận hành chúng…",
+                "reanalysis": []
+              },
+              {
+                "text": "必要である。",
+                "meaning": "Là cần thiết.",
+                "grammarSignals": [
+                  "必要である đánh giá sự cần thiết của cả mệnh đề 人間が…動かすこと."
+                ],
+                "dependencies": [
+                  "ように dẫn toàn bộ ví dụ người thợ làm mẫu so sánh cho nhận định ở vế chính.",
+                  "必要である đánh giá toàn việc 人間が活き活きと動かすこと."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế chính xác nhận sự cần thiết, không đặt yêu cầu năng lực phải tăng cùng tốc độ tiến hóa của máy."
+                ],
+                "logicModality": [
+                  "必要である đánh giá toàn việc 人間が活き活きと動かすこと."
+                ],
+                "cumulativeMeaning": "Giống như thợ lành nghề phát huy tối đa hiệu suất nhờ dùng dụng cụ linh hoạt như phần cơ thể, thiết bị chính xác và máy móc khổng lồ cũng cần được con người vận hành một cách chủ động.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "機械も道具である、という当たり前のことを、私たちは忘れてはいないだろうか。",
+            "chunks": [
+              {
+                "text": "機械も道具である、",
+                "meaning": "Máy móc cũng là công cụ,",
+                "grammarSignals": [
+                  "も đặt 機械 vào cùng loại với các công cụ vừa được kể; である xác lập phân loại."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả gắn nhận định này với lập luận chính."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Máy móc cũng là công cụ…",
+                "reanalysis": []
+              },
+              {
+                "text": "という当たり前のことを、",
+                "meaning": "Điều hiển nhiên ấy,",
+                "grammarSignals": [
+                  "という bọc nhận định làm định ngữ cho こと; を đánh dấu tân ngữ còn chờ."
+                ],
+                "dependencies": [
+                  "機械も道具である là nội dung được という định danh thành 当たり前のこと."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ sẽ tác động lên điều đã nêu."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Điều hiển nhiên rằng máy móc cũng là công cụ…",
+                "reanalysis": []
+              },
+              {
+                "text": "私たちは忘れてはいないだろうか。",
+                "meaning": "Chúng ta chẳng phải đang quên hay sao?",
+                "grammarSignals": [
+                  "私たちは nêu chủ đề; てはいないだろうか hình thành lời tự vấn tu từ, nhắm vào quên nhận thức vừa nhắc."
+                ],
+                "dependencies": [
+                  "ことを là tân ngữ của 忘れる."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Tác giả nhắc duy trì nhận thức đã gọi là hiển nhiên, không đề nghị bác bỏ nó."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Chẳng phải chúng ta đang quên điều hiển nhiên rằng máy móc cũng là công cụ hay sao?",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人間が機械に使われたり、単なる番人(注2)になったりするようなことがあってはいけない。",
+            "chunks": [
+              {
+                "text": "人間が機械に使われたり、",
+                "meaning": "Con người bị máy móc sử dụng, chẳng hạn,",
+                "grammarSignals": [
+                  "人間が là chủ thể chịu tác động; に sau 機械 là tác nhân của bị động; たり mở chuỗi ví dụ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ dạng ví dụ tiếp theo hoặc nhận xét gom các ví dụ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Những việc như con người lại bị máy móc sử dụng…",
+                "reanalysis": []
+              },
+              {
+                "text": "単なる番人(注2)になったりするようなことが",
+                "meaning": "Hay chỉ trở thành người giám sát, những chuyện như thế,",
+                "grammarSignals": [
+                  "たりする gom các ví dụ; ようなこと danh hóa kiểu sự việc; が đánh dấu chủ thể của vị ngữ còn chờ."
+                ],
+                "dependencies": [
+                  "使われたり và になったり là hai ví dụ cùng được たりするようなこと gom lại."
+                ],
+                "prediction": [
+                  "Chờ tác giả đánh giá liệu những sự việc ấy có được chấp nhận."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Những chuyện như con người bị máy móc sử dụng hay chỉ còn là người giám sát…",
+                "reanalysis": []
+              },
+              {
+                "text": "あってはいけない。",
+                "meaning": "Không được phép xảy ra.",
+                "grammarSignals": [
+                  "あってはいけない cấm toàn bộ kiểu sự việc vừa được nêu."
+                ],
+                "dependencies": [
+                  "あってはいけない bao trùm cả hai kiểu tình huống trong ようなこと."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời cấm nhắm vào sự đảo vai trò, không phải việc dùng máy."
+                ],
+                "logicModality": [
+                  "あってはいけない bao trùm cả hai kiểu tình huống trong ようなこと."
+                ],
+                "cumulativeMeaning": "Không được để xảy ra chuyện con người bị máy móc sử dụng hoặc trở thành người chỉ trông chừng máy.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "機械は精密化し、進化している。",
+            "modifiers": [
+              "巨大に bổ nghĩa cho 進化している."
+            ],
+            "dependencies": [
+              "精密化し và 進化している là hai vị ngữ cùng nhận chủ đề 機械."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "機械は精密化し、進化している。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "機械はどんどん精密化し、",
+                  "role": "は đặt chủ đề 機械; dạng し nối vị ngữ 精密化する sang vế còn chờ."
+                },
+                {
+                  "id": "part-2",
+                  "text": "巨大に進化している。",
+                  "role": "巨大に bổ nghĩa cho 進化; ている trình bày diễn biến đang tiếp tục."
+                }
+              ],
+              "scope": {
+                "label": "主題・並列",
+                "explanation": "Cả hai diễn biến đều nói về máy móc. どんどん diễn tả nhịp thay đổi liên tục, không đặt quan hệ nguyên nhân."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "機械はどんどん精密化し、",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "巨大に進化している。",
+                    "x": 46,
+                    "y": 82,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 140
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "人間の介入を許さないかのような迫力さえ感じさせる。",
+            "modifiers": [],
+            "dependencies": [
+              "人間の介入を許さないかのような bổ nghĩa cho 迫力.",
+              "迫力さえ là nội dung cảm nhận mà 感じさせる gây ra."
+            ],
+            "negationScope": [
+              "許さない chỉ phủ định việc cho phép can thiệp trong điều được hình dung."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "かのような mô tả dáng vẻ «như thể», không xác nhận sự việc."
+            ],
+            "presentation": {
+              "skeleton": "人間の介入を許さないかのような迫力さえ感じさせる。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "人間の介入を許さないかのような",
+                  "role": "許さない phủ định cho phép can thiệp bên trong かのような; な báo định ngữ."
+                },
+                {
+                  "id": "part-2",
+                  "text": "迫力さえ",
+                  "role": "さえ đánh dấu 迫力 là mức nổi bật đến bất ngờ."
+                },
+                {
+                  "id": "part-3",
+                  "text": "感じさせる。",
+                  "role": "感じさせる là dạng sai khiến của 感じる; chủ đề lược là 機械 từ S1."
+                }
+              ],
+              "scope": {
+                "label": "見かけ・さえ",
+                "explanation": "Sắc thái «như thể» bao lấy 人間の介入を許さない. さえ nhấn vào 迫力 là mức cảm nhận được nêu, không khẳng định con người thực sự không thể can thiệp."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "人間の介入を許さないかのような",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "迫力さえ",
+                    "x": 46,
+                    "y": 82,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "感じさせる。",
+                    "x": 46,
+                    "y": 154,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 212
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "だが、どれほど機械が進化しようとも、本質は変わらない。",
+            "modifiers": [],
+            "dependencies": [
+              "だが chuyển hướng sang lập luận nhượng bộ.",
+              "どれほど～ようとも dẫn nhượng bộ đặt trước khẳng định 本質は変わらない."
+            ],
+            "negationScope": [
+              "変わらない phủ định thay đổi bản chất, không phủ định máy móc tiến hóa."
+            ],
+            "conditions": [],
+            "contrast": [
+              "だが đảo hướng từ ấn tượng ở S2 sang nguyên tắc vẫn giữ nguyên."
+            ],
+            "logic": [
+              "Tính bất biến ở vế chính có hiệu lực với mọi mức phát triển được thừa nhận."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "だが、どれほど機械が進化しようとも、本質は変わらない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "だが、",
+                  "role": "だが báo chuyển hướng so với vẻ áp đảo ở câu trước."
+                },
+                {
+                  "id": "part-2",
+                  "text": "どれほど機械が進化しようとも、",
+                  "role": "どれほど đi với ようとも tạo nhượng bộ bất kể mức độ; が đánh dấu 機械 là chủ thể của 進化する."
+                },
+                {
+                  "id": "part-3",
+                  "text": "本質は変わらない。",
+                  "role": "は đặt 本質 làm đề tài; ない phủ định 変わる."
+                }
+              ],
+              "scope": {
+                "label": "譲歩・否定",
+                "explanation": "どれほど～ようとも nhượng bộ mọi mức độ tiến hóa. Phủ định ở vế chính áp vào việc bản chất thay đổi."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "だが、",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "どれほど機械が進化しようとも、",
+                    "x": 46,
+                    "y": 82,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "本質は変わらない。",
+                    "x": 46,
+                    "y": 154,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 212
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "熟練工が道具を使いこなすことで最大のパフォーマンスを発揮するように、精密機器や巨大な設備も、人間が動かすことが必要である。",
+            "modifiers": [
+              "自分の体の一部のように và 自在に bổ nghĩa cho 使いこなす; 活き活きと bổ nghĩa cho 動かす."
+            ],
+            "dependencies": [
+              "道具を là tân ngữ của 使いこなす; 熟練工が là chủ thể thực hiện.",
+              "自在に使いこなすことで nêu phương thức dẫn đến 最大のパフォーマンスを発揮する.",
+              "ように dẫn toàn bộ ví dụ người thợ làm mẫu so sánh cho nhận định ở vế chính.",
+              "精密機器や巨大な設備も nêu đối tượng được con người vận hành trong vế tương ứng.",
+              "必要である đánh giá toàn việc 人間が活き活きと動かすこと."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "ことで nêu phương thức trong ví dụ. ように cuối vế liên kết toàn ví dụ với chủ trương vận hành máy."
+            ],
+            "modality": [
+              "必要 xác lập điều cần thiết, không khẳng định mọi thiết bị đã được người vận hành chủ động."
+            ],
+            "presentation": {
+              "skeleton": "熟練工が道具を使いこなすことで最大のパフォーマンスを発揮するように、精密機器や巨大な設備も、人間が動かすことが必要である。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "熟練工(注1)が金槌やドライバーなどの道具を、",
+                  "role": "が đánh dấu 熟練工 là chủ thể; を giữ 道具 làm tân ngữ chưa có động từ."
+                },
+                {
+                  "id": "part-2",
+                  "text": "自分の体の一部のように自在に使いこなすことで",
+                  "role": "自分の体の一部のように và 自在に bổ nghĩa cho 使いこなす; ことで mở quan hệ phương thức."
+                },
+                {
+                  "id": "part-3",
+                  "text": "最大のパフォーマンスを発揮するように、",
+                  "role": "ように ở cuối vế lấy cả tình huống phát huy nhờ dùng dụng cụ làm chuẩn so sánh."
+                },
+                {
+                  "id": "part-4",
+                  "text": "精密機器や巨大な設備も、",
+                  "role": "や liệt kê đại diện; も đưa hai loại thiết bị vào đối chiếu với 道具 trong trường hợp trước."
+                },
+                {
+                  "id": "part-5",
+                  "text": "人間が活き活きと動かすことが",
+                  "role": "人間が là chủ thể của 動かす; こと danh hóa toàn hành động; が ngoài đánh dấu chủ thể chờ đánh giá."
+                },
+                {
+                  "id": "part-6",
+                  "text": "必要である。",
+                  "role": "必要である đánh giá sự cần thiết của cả mệnh đề 人間が…動かすこと."
+                }
+              ],
+              "scope": {
+                "label": "手段・類比・必要",
+                "explanation": "Toàn bộ vế thợ lành nghề là mẫu so sánh. Bên trong mẫu ấy, sử dụng công cụ thành thạo là phương thức để phát huy tối đa hiệu suất. Vế chính nói việc con người chủ động vận hành thiết bị là cần thiết."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "熟練工(注1)が金槌やドライバーなどの道具を、",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 64
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "自分の体の一部のように自在に使いこなすことで",
+                    "x": 46,
+                    "y": 98,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "最大のパフォーマンスを発揮するように、",
+                    "x": 46,
+                    "y": 170,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "精密機器や巨大な設備も、",
+                    "x": 46,
+                    "y": 242,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "人間が活き活きと動かすことが",
+                    "x": 46,
+                    "y": 314,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-6",
+                    "text": "必要である。",
+                    "x": 46,
+                    "y": 386,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 16,
+                        "y": 194
+                      },
+                      {
+                        "x": 16,
+                        "y": 410
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-5",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-5",
+                    "to": "part-6",
+                    "kind": "modality",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 444
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "機械も道具である、ということを、私たちは忘れてはいないだろうか。",
+            "modifiers": [],
+            "dependencies": [
+              "機械も道具である là nội dung được という định danh thành 当たり前のこと.",
+              "ことを là tân ngữ của 忘れる."
+            ],
+            "negationScope": [
+              "てはいない là hình thức phủ định nằm trong câu nghi vấn tu từ, không phải tuyên bố chắc chắn chúng ta chưa quên."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "だろうか chất vấn khả năng đã quên."
+            ],
+            "presentation": {
+              "skeleton": "機械も道具である、ということを、私たちは忘れてはいないだろうか。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "機械も道具である、",
+                  "role": "も đặt 機械 vào cùng loại với các công cụ vừa được kể; である xác lập phân loại."
+                },
+                {
+                  "id": "part-2",
+                  "text": "という当たり前のことを、",
+                  "role": "という bọc nhận định làm định ngữ cho こと; を đánh dấu tân ngữ còn chờ."
+                },
+                {
+                  "id": "part-3",
+                  "text": "私たちは忘れてはいないだろうか。",
+                  "role": "私たちは nêu chủ đề; てはいないだろうか hình thành lời tự vấn tu từ, nhắm vào quên nhận thức vừa nhắc."
+                }
+              ],
+              "scope": {
+                "label": "引用・問いかけ",
+                "explanation": "Câu hỏi tu từ mời người đọc xem lại việc có đang quên nhận thức quen thuộc về máy móc hay không."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "機械も道具である、",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "という当たり前のことを、",
+                    "x": 46,
+                    "y": 82,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "私たちは忘れてはいないだろうか。",
+                    "x": 46,
+                    "y": 154,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 212
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "人間が機械に使われたり、番人になったりするようなことがあってはいけない。",
+            "modifiers": [],
+            "dependencies": [
+              "使われたり và になったり là hai ví dụ cùng được たりするようなこと gom lại.",
+              "あってはいけない bao trùm cả hai kiểu tình huống trong ようなこと."
+            ],
+            "negationScope": [
+              "あってはいけない cấm xảy ra toàn bộ kiểu tình huống được たり…たりするようなこと danh hóa: con người bị máy móc sử dụng hoặc con người trở thành người chỉ trông chừng máy. Đây là lời cấm, không phải lời phủ định rằng các tình huống ấy tồn tại."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "Lệnh cấm gắn với sự xuất hiện của các tình huống đảo vai trò, không phải với sự phát triển công nghệ."
+            ],
+            "presentation": {
+              "skeleton": "人間が機械に使われたり、番人になったりするようなことがあってはいけない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "人間が機械に使われたり、",
+                  "role": "人間が là chủ thể chịu tác động; に sau 機械 là tác nhân của bị động; たり mở chuỗi ví dụ."
+                },
+                {
+                  "id": "part-2",
+                  "text": "単なる番人(注2)になったりするようなことが",
+                  "role": "たりする gom các ví dụ; ようなこと danh hóa kiểu sự việc; が đánh dấu chủ thể của vị ngữ còn chờ."
+                },
+                {
+                  "id": "part-3",
+                  "text": "あってはいけない。",
+                  "role": "あってはいけない cấm toàn bộ kiểu sự việc vừa được nêu."
+                }
+              ],
+              "scope": {
+                "label": "例示・禁止",
+                "explanation": "Cấm cả kiểu tình huống con người bị máy sai khiến hoặc bị thu hẹp thành người canh chừng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "人間が機械に使われたり、",
+                    "x": 46,
+                    "y": 10,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "単なる番人(注2)になったりするようなことが",
+                    "x": 46,
+                    "y": 82,
+                    "width": 268,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "あってはいけない。",
+                    "x": 46,
+                    "y": 154,
+                    "width": 268,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "parallel",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "modality",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 212
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Nêu thực trạng máy móc ngày càng tinh vi và quy mô lớn.",
+            "Câu 2. Dẫn ấn tượng về sức áp đảo do máy móc tạo ra.",
+            "Câu 3. Dùng nhượng bộ để phân biệt sự tiến hóa với bản chất không đổi.",
+            "Câu 4. Lấy thợ lành nghề và công cụ làm mẫu cho cách con người vận hành thiết bị.",
+            "Câu 5. Chất vấn việc quên mất máy móc cũng chỉ thuộc loại công cụ.",
+            "Câu 6. Kết luận bằng lời cấm đảo ngược vai trò giữa con người và máy."
+          ],
+          "argument": [
+            "Từ thực trạng và ấn tượng, tác giả chuyển hướng bằng だが để bảo lưu nhận định về bản chất.",
+            "Ví dụ thợ lành nghề làm rõ vai trò chủ động. Câu hỏi tu từ và lời cấm cuối đoạn chuyển nhận thức ấy thành yêu cầu thực hành."
+          ],
+          "authorView": "Dù máy móc tiến hóa đến đâu, nó vẫn là công cụ cần con người chủ động vận hành. Không được để con người trở thành đối tượng bị máy sai khiến.",
+          "implications": [
+            "Sự tinh vi của thiết bị không làm đổi vai trò người sử dụng và công cụ. Đoạn không đề cập mức tăng kỹ năng cần có hay giới hạn phát triển máy móc."
+          ],
+          "relationships": [
+            "S2 kế thừa chủ đề 機械 ở S1. だが ở S3 chuyển từ ấn tượng do máy móc tạo ra sang nhận định rằng dù máy móc tiến hóa đến đâu, bản chất vẫn không đổi.",
+            "S4 triển khai cách giữ vai trò chủ động; S5 nêu bản chất là công cụ và S6 gọi tên điều cần tránh."
+          ],
+          "map": [
+            {
+              "to": "Câu 2",
+              "relation": "現状から印象",
+              "from": "Câu 1"
+            },
+            {
+              "to": "Câu 3",
+              "relation": "だが：印象と本質の転換",
+              "from": "Câu 2"
+            },
+            {
+              "to": "Câu 4",
+              "relation": "道具の使い方による例示",
+              "from": "Câu 3"
+            },
+            {
+              "to": "Câu 5",
+              "relation": "道具としての位置づけ",
+              "from": "Câu 4"
+            },
+            {
+              "to": "Câu 6",
+              "relation": "役割逆転の禁止",
+              "from": "Câu 5"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の主張",
+          "evidence": [
+            {
+              "quote": "どれほど機械が進化しようとも、本質は変わらない。",
+              "note": "Mọi mức tiến hóa đều nằm trong điều được nhượng bộ."
+            },
+            {
+              "quote": "人間が活き活きと動かすことが必要である。",
+              "note": "Vế chính của phép so sánh yêu cầu con người vận hành thiết bị một cách chủ động."
+            },
+            {
+              "quote": "人間が機械に使われたり、単なる番人(注2)になったりするようなことがあってはいけない。",
+              "note": "Lời cấm cuối đoạn nêu trực tiếp ý của phương án 2."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Từ việc máy tiến hóa và hình ảnh thợ lành nghề, phương án suy thêm rằng con người phải nâng cao kỹ năng và năng lực theo quá trình tiến hóa ấy. Tác giả bàn về vai trò chủ động khi vận hành, không đặt yêu cầu phát triển năng lực song hành.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đúng. Phương án kết hợp điều nhượng bộ どれほど機械が進化しようとも với kết luận 人間が機械に使われたり…あってはいけない: dù máy tiến hóa thế nào, người không nên trở thành kẻ bị máy sử dụng.",
+              "errorCodes": []
+            },
+            {
+              "id": "3",
+              "explanation": "Đảo hướng của câu hỏi tu từ. Tác giả gọi nhận thức máy móc cũng là công cụ là 当たり前 và nhắc đừng quên, không đề nghị xét lại tính đúng đắn của nhận thức ấy.",
+              "errorCodes": [
+                "E06",
+                "E08"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Tự thêm câu hỏi về mức giới hạn phát triển máy móc. Đoạn thừa nhận máy có thể tiến hóa tới bất kỳ mức nào rồi bàn bản chất công cụ và vai trò sử dụng, không đánh giá nên phát triển đến đâu.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E06",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "金槌",
+              "explanation": "かなづち — búa; chữ かなづち trên ảnh chỉ là cách đọc, không phải từ riêng trong câu.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "熟練工",
+              "explanation": "じゅくれんこう — thợ lành nghề, chủ thể trong ví dụ.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "使いこなす",
+              "explanation": "つかいこなす — sử dụng thành thạo; nhấn vào sự chủ động làm chủ công cụ.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "番人",
+              "explanation": "ばんにん — người canh chừng; trong đoạn chỉ vai trò bị giản lược còn theo dõi máy.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～かのような",
+              "explanation": "Như thể; giữ riêng điều được hình dung và mệnh đề khẳng định ấn tượng.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "どれほど～ようとも",
+              "explanation": "Nhượng bộ bất kể mức độ; đọc nhận định bất biến ở mệnh đề chính.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～ことで…ように",
+              "explanation": "ことで chỉ cách đạt hiệu suất trong ví dụ, rồi ように dùng cả ví dụ làm chuẩn so sánh.",
+              "errorCodes": [
+                "E03",
+                "E05"
+              ]
+            },
+            {
+              "term": "～てはいけない",
+              "explanation": "Không được; tìm toàn kiểu tình huống được gom bằng たり…たりする trước khi xác định phạm vi cấm.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            }
+          ],
+          "summary": "Máy móc càng tinh vi vẫn không đổi bản chất là công cụ. Cần giữ con người ở vị trí chủ động vận hành, không để máy đảo ngược vai trò.",
+          "checklist": [
+            {
+              "text": "Chỉ ra điều được cảm thấy sau かのような, rồi phân biệt với thực trạng ở câu đầu.",
+              "errorCodes": [
+                "E04",
+                "E09"
+              ]
+            },
+            {
+              "text": "Nối ことで với phát huy hiệu suất trong ví dụ, rồi đánh dấu phạm vi toàn vế đứng trước ように.",
+              "errorCodes": [
+                "E03",
+                "E05"
+              ]
+            },
+            {
+              "text": "Đọc câu hỏi tu từ và vế cấm cuối để phân biệt nhận thức cần giữ với tình huống phải tránh.",
+              "errorCodes": [
+                "E06",
+                "E08"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "passageId": "n1-2023-12-s08-p02",
+      "questionId": "n1-2023-12-q46",
+      "number": 46,
+      "source": {
+        "pdf": "14. N1 12-2023.pdf",
+        "pages": [
+          12
+        ],
+        "images": [
+          "images/2023-12/p012.webp"
+        ],
+        "answerPages": [
+          28
+        ]
+      },
+      "passage": "(2)\n\n以下は、ある電気店から届いたメールである。\n\n宛て先：syo_yasuhara@kfy.co.jp\n件名：イヤホン「AS-10」の件\n日時：9月13日 13：30\n\n安原 正一様\n\nLM電気大木店をご利用いただき、ありがとうございます。\n\nご予約いただいたイヤホン「AS-10」ですが、メーカーの生産が遅れているため、発売日(9月20日)当日に、すべてのお客様にお渡しすることが困難な状況です。本日、当店で9月20日にお渡しできる数が確定し、安原様のご注文分は確保できないことが分かりました。大変申し訳ございません。\n安原様へのお渡しは10月以降になってしまうのですが、いかがいたしましょうか。\nご注文のキャンセルも承っております。\n\nお忙しいところ恐縮ですが、ご返信お待ちしております。\n\nLM電気大木店\n担当：上田 映子",
+      "question": "イヤホン「AS-10」について、このメールで確認していることは何か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "今から予約しても発売日には渡せないが、予約するかどうか。"
+        },
+        {
+          "id": "2",
+          "text": "発売日が 10 月以降になってしまうが、予約するかどうか。"
+        },
+        {
+          "id": "3",
+          "text": "発売日に渡せるかは分からないが、予約したままでいいかどうか。"
+        },
+        {
+          "id": "4",
+          "text": "発売日ではなく 10 月以降に渡すことになるが、予約したままでいいかどうか。"
+        }
+      ],
+      "correctAnswer": "4",
+      "sourceNotes": [
+        "B06-S02: p012 ghi 安原 正一様. Dùng 様 đúng theo ảnh, thay cho 樣 trong OCR.",
+        "B06-S03: p012 là email. Giữ địa chỉ gửi đến, tiêu đề, thời điểm, dòng chào đích danh, các đoạn và chữ ký. Các dòng siêu dữ liệu và chữ ký không phải câu phân tích."
+      ],
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "以下は、ある電気店から届いたメールである。",
+            "chunks": [
+              {
+                "text": "以下は、",
+                "meaning": "Phần dưới đây",
+                "cumulativeMeaning": "Phần dưới đây…",
+                "grammarSignals": [
+                  "以下 là từ chỉ phần văn bản đứng sau."
+                ],
+                "prediction": [
+                  "Chờ lời giới thiệu về phần văn bản tiếp theo."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "ある電気店から届いた",
+                "meaning": "Được gửi đến từ một cửa hàng điện máy nào đó",
+                "cumulativeMeaning": "Phần dưới đây là một… được gửi đến từ một cửa hàng điện máy…",
+                "grammarSignals": [
+                  "から chỉ nguồn, 届いた đứng trước danh từ được bổ nghĩa."
+                ],
+                "prediction": [
+                  "Cụm đã đến từ cửa hàng đang chờ danh từ trung tâm."
+                ],
+                "updates": [],
+                "dependencies": [
+                  "ある電気店から → 届いた: nguồn gửi của vật được nói tới."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "メールである。",
+                "meaning": "Là một email.",
+                "cumulativeMeaning": "Dưới đây là email gửi đến từ một cửa hàng điện máy.",
+                "grammarSignals": [
+                  "である nối chủ đề với danh ngữ phân loại."
+                ],
+                "prediction": [],
+                "updates": [
+                  "メール hoàn tất danh ngữ và cho biết dạng văn bản sắp đọc."
+                ],
+                "dependencies": [
+                  "ある電気店から届いた → メール: mệnh đề bổ nghĩa danh từ."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "LM電気大木店をご利用いただき、ありがとうございます。",
+            "chunks": [
+              {
+                "text": "LM電気大木店をご利用いただき、",
+                "meaning": "Quý khách đã sử dụng dịch vụ của cửa hàng LM Điện máy Ōki",
+                "cumulativeMeaning": "Về việc quý khách đã sử dụng dịch vụ của cửa hàng LM Điện máy Ōki…",
+                "grammarSignals": [
+                  "ご利用いただく diễn đạt việc người viết được khách sử dụng dịch vụ bằng lối nói khiêm nhường."
+                ],
+                "prediction": [
+                  "Mệnh đề dạng nối đã nêu hành động của khách, còn chờ lời chính của cửa hàng."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "ありがとうございます。",
+                "meaning": "Xin chân thành cảm ơn.",
+                "cumulativeMeaning": "Xin chân thành cảm ơn quý khách đã sử dụng dịch vụ của cửa hàng LM Điện máy Ōki.",
+                "grammarSignals": [
+                  "ありがとうございます là công thức cảm ơn lịch sự."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời chính là cảm ơn về hành động vừa nêu."
+                ],
+                "dependencies": [
+                  "ご利用いただき → ありがとうございます: hành động làm căn cứ cho lời cảm ơn."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "ご予約いただいたイヤホン「AS-10」ですが、メーカーの生産が遅れているため、発売日(9月20日)当日に、すべてのお客様にお渡しすることが困難な状況です。",
+            "chunks": [
+              {
+                "text": "ご予約いただいたイヤホン「AS-10」ですが、",
+                "meaning": "Về tai nghe AS-10 mà quý khách đã đặt trước",
+                "cumulativeMeaning": "Về tai nghe AS-10 mà quý khách đã đặt trước…",
+                "grammarSignals": [
+                  "ご予約いただいた bổ nghĩa cho イヤホン. ですが mở đề mục để nêu thông tin tiếp theo."
+                ],
+                "prediction": [
+                  "Chờ tình hình mà cửa hàng sẽ thông báo về đơn đặt trước."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "メーカーの生産が遅れているため、",
+                "meaning": "Do phía nhà sản xuất đang chậm tiến độ",
+                "cumulativeMeaning": "Về tai nghe AS-10 quý khách đã đặt, do nhà sản xuất đang chậm tiến độ…",
+                "grammarSignals": [
+                  "ため gắn nguyên nhân với hậu quả còn chờ."
+                ],
+                "prediction": [
+                  "Chờ hậu quả cụ thể của việc chậm sản xuất."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [
+                  "Nguyên nhân đã được nêu như sự việc, hậu quả cụ thể chưa xuất hiện."
+                ],
+                "reanalysis": []
+              },
+              {
+                "text": "発売日(9月20日)当日に、",
+                "meaning": "Vào đúng ngày phát hành, 20/9",
+                "cumulativeMeaning": "Về tai nghe AS-10 quý khách đã đặt, do nhà sản xuất chậm tiến độ, vào đúng ngày phát hành 20/9…",
+                "grammarSignals": [
+                  "当日 nhấn đúng ngày được nêu trong ngoặc."
+                ],
+                "prediction": [
+                  "Chờ xem hoạt động nào vào mốc này chịu ảnh hưởng."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "すべてのお客様にお渡しすることが",
+                "meaning": "Việc giao cho tất cả khách hàng",
+                "cumulativeMeaning": "Về tai nghe AS-10 quý khách đã đặt, vì tiến độ sản xuất chậm, việc giao cho tất cả khách đúng ngày phát hành 20/9…",
+                "grammarSignals": [
+                  "こと danh hóa hành động giao. が đánh dấu cụm được đánh giá."
+                ],
+                "prediction": [
+                  "Chờ đánh giá khả năng giao cho toàn bộ khách tại mốc vừa nêu."
+                ],
+                "updates": [],
+                "dependencies": [
+                  "発売日(9月20日)当日に → お渡しする: thời gian giao."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "困難な状況です。",
+                "meaning": "Đang ở trong tình thế khó thực hiện.",
+                "cumulativeMeaning": "Về tai nghe AS-10 quý khách đã đặt, vì tiến độ sản xuất chậm nên khó giao cho tất cả khách đúng ngày phát hành 20/9.",
+                "grammarSignals": [
+                  "困難な状況です đánh giá tình hình thực hiện của cả cụm ～こと."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận trở ngại nằm ở việc giao đủ cho mọi khách vào ngày phát hành. Chưa cho biết đơn riêng sẽ thế nào."
+                ],
+                "dependencies": [
+                  "メーカーの生産が遅れているため → 困難な状況です: nguyên nhân dẫn đến tình trạng khó giao đủ."
+                ],
+                "logicModality": [
+                  "困難 chi phối việc giao cho toàn bộ khách đúng ngày, không có nghĩa tất cả đều không nhận được."
+                ],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "本日、当店で9月20日にお渡しできる数が確定し、安原様のご注文分は確保できないことが分かりました。",
+            "chunks": [
+              {
+                "text": "本日、当店で9月20日にお渡しできる数が確定し、",
+                "meaning": "Hôm nay đã chốt số lượng cửa hàng có thể giao vào ngày 20/9",
+                "cumulativeMeaning": "Hôm nay cửa hàng đã chốt số lượng có thể giao ngày 20/9…",
+                "grammarSignals": [
+                  "お渡しできる bổ nghĩa cho 数. 確定し nối sang thông tin rút ra sau khi chốt lượng."
+                ],
+                "prediction": [
+                  "Chờ cửa hàng cho biết kết quả liên quan đến đơn cụ thể."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "安原様のご注文分は",
+                "meaning": "Về phần hàng ông Yasuhara đã đặt",
+                "cumulativeMeaning": "Hôm nay đã chốt số lượng cửa hàng có thể giao ngày 20/9. Riêng phần hàng ông Yasuhara đã đặt…",
+                "grammarSignals": [
+                  "は chuyển sang chủ đề của phần thông tin đặt hàng riêng."
+                ],
+                "prediction": [
+                  "Chờ kết quả đối với phần hàng của khách này."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "確保できないことが",
+                "meaning": "Việc không thể dành được hàng cho đơn đó",
+                "cumulativeMeaning": "Hôm nay đã chốt số lượng có thể giao ngày 20/9. Riêng đơn của ông Yasuhara, việc không thể dành được hàng cho mốc đó…",
+                "grammarSignals": [
+                  "できない phủ định khả năng. こと danh hóa mệnh đề."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ cho biết cách cửa hàng trình bày kết quả này."
+                ],
+                "updates": [],
+                "dependencies": [
+                  "安原様のご注文分は → 確保できない: đặt phạm vi cho nhận định về khả năng giữ hàng."
+                ],
+                "logicModality": [
+                  "Xét theo mốc 20/9 đã nêu, phủ định khả năng dành hàng cho đơn này."
+                ],
+                "reanalysis": []
+              },
+              {
+                "text": "分かりました。",
+                "meaning": "Đã xác định được.",
+                "cumulativeMeaning": "Hôm nay đã chốt số lượng có thể giao ngày 20/9, qua đó xác định đơn ông Yasuhara không có hàng để giao vào mốc này.",
+                "grammarSignals": [
+                  "分かりました thông báo kết quả đã biết."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Phân biệt tình hình chung còn khó giao đủ với kết quả đã xác định của đúng đơn người nhận."
+                ],
+                "dependencies": [
+                  "確保できないことが → 分かりました: nội dung đã được xác định."
+                ],
+                "logicModality": [
+                  "Phủ định nằm trong nội dung được biết, phân bổ ngày phát hành không còn là câu hỏi bỏ ngỏ."
+                ],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "大変申し訳ございません。",
+            "chunks": [
+              {
+                "text": "大変",
+                "meaning": "Hết sức",
+                "cumulativeMeaning": "Hết sức…",
+                "grammarSignals": [
+                  "大変 làm phó từ chỉ mức độ."
+                ],
+                "prediction": [
+                  "Chờ biểu thức mà 大変 nhấn mạnh."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "申し訳ございません。",
+                "meaning": "Thành thật xin lỗi.",
+                "cumulativeMeaning": "Chúng tôi thành thật xin lỗi về việc này.",
+                "grammarSignals": [
+                  "申し訳ございません là công thức xin lỗi trang trọng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cửa hàng phản hồi lịch sự về việc không giữ được hàng cho ngày phát hành."
+                ],
+                "dependencies": [
+                  "大変 → 申し訳ございません: mức độ của lời xin lỗi."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "安原様へのお渡しは10月以降になってしまうのですが、いかがいたしましょうか。",
+            "chunks": [
+              {
+                "text": "安原様へのお渡しは",
+                "meaning": "Về việc giao cho ông Yasuhara",
+                "cumulativeMeaning": "Về thời điểm giao đơn cho ông Yasuhara…",
+                "grammarSignals": [
+                  "への chỉ người nhận của お渡し, は nêu đề mục."
+                ],
+                "prediction": [
+                  "Chờ mốc thời gian hoặc thông tin cho chính đơn hàng này."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "10月以降になってしまうのですが、",
+                "meaning": "Sẽ phải dời sang tháng 10 trở đi",
+                "cumulativeMeaning": "Việc giao cho ông Yasuhara sẽ phải dời đến tháng 10 trở đi…",
+                "grammarSignals": [
+                  "以降 tính từ mốc trở đi. てしまう biểu thị kết quả ngoài mong muốn; のですが mở đường sang phản hồi."
+                ],
+                "prediction": [
+                  "Sau thông tin bất tiện, chờ cửa hàng nói muốn khách làm gì."
+                ],
+                "updates": [
+                  "Mốc tháng 10 nằm ở việc giao đơn này, không phải ngày sản phẩm phát hành."
+                ],
+                "dependencies": [
+                  "安原様へのお渡しは → 10月以降になってしまう: mốc giao của đơn người nhận."
+                ],
+                "logicModality": [
+                  "以降 bao gồm tháng 10 hoặc muộn hơn, chưa hẹn ngày hoặc tháng giao cụ thể."
+                ],
+                "reanalysis": []
+              },
+              {
+                "text": "いかがいたしましょうか。",
+                "meaning": "Quý khách muốn chúng tôi xử lý thế nào ạ?",
+                "cumulativeMeaning": "Việc giao cho ông Yasuhara sẽ phải dời tới tháng 10 trở đi. Quý khách muốn chúng tôi xử lý đơn thế nào ạ?",
+                "grammarSignals": [
+                  "いかがいたしましょうか hỏi ý kiến khách về cách xử lý; いたす là khiêm nhường ngữ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Đây là yêu cầu khách quyết định về đơn đang có."
+                ],
+                "dependencies": [
+                  "10月以降になってしまうのですが → いかがいたしましょうか: tình hình giao muộn dẫn vào câu hỏi."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "ご注文のキャンセルも承っております。",
+            "chunks": [
+              {
+                "text": "ご注文のキャンセルも",
+                "meaning": "Việc hủy đơn cũng",
+                "cumulativeMeaning": "Về việc hủy đơn, đây cũng là một khả năng…",
+                "grammarSignals": [
+                  "ご注文の xác định đơn bị hủy. も bổ sung một lựa chọn."
+                ],
+                "prediction": [
+                  "Chờ cửa hàng nói có tiếp nhận việc hủy hay không."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "承っております。",
+                "meaning": "Chúng tôi có tiếp nhận.",
+                "cumulativeMeaning": "Cửa hàng cũng tiếp nhận yêu cầu hủy đơn.",
+                "grammarSignals": [
+                  "承る là khiêm nhường ngữ của việc tiếp nhận, ております nói về tình trạng đang áp dụng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hủy là một lựa chọn khách có thể yêu cầu, không phải hành động đã thực hiện với đơn này."
+                ],
+                "dependencies": [
+                  "ご注文のキャンセルも → 承っております: đối tượng tiếp nhận được đánh dấu bổ sung bằng も."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "お忙しいところ恐縮ですが、ご返信お待ちしております。",
+            "chunks": [
+              {
+                "text": "お忙しいところ恐縮ですが、",
+                "meaning": "Xin lỗi đã làm phiền khi quý khách đang bận",
+                "cumulativeMeaning": "Xin lỗi đã làm phiền trong lúc quý khách đang bận…",
+                "grammarSignals": [
+                  "お忙しいところ nêu hoàn cảnh của người nhận. 恐縮ですが là lời đệm lịch sự."
+                ],
+                "prediction": [
+                  "Sau lời đệm, chờ yêu cầu cụ thể của người gửi."
+                ],
+                "updates": [],
+                "dependencies": [],
+                "logicModality": [],
+                "reanalysis": []
+              },
+              {
+                "text": "ご返信お待ちしております。",
+                "meaning": "Chúng tôi mong nhận được hồi âm.",
+                "cumulativeMeaning": "Xin lỗi đã làm phiền khi quý khách đang bận. Chúng tôi mong nhận được hồi âm.",
+                "grammarSignals": [
+                  "お待ちしております là lối nói khiêm nhường cho việc chờ; ご返信 là đối tượng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Kết thúc email bằng đề nghị khách báo lại ý định xử lý đơn."
+                ],
+                "dependencies": [
+                  "恐縮ですが → ご返信お待ちしております: lời đệm giảm mức trực tiếp của đề nghị."
+                ],
+                "logicModality": [],
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "以下は、ある電気店から届いたメールである。",
+            "modifiers": [
+              "ある電気店から届いた bổ nghĩa cho メール."
+            ],
+            "dependencies": [
+              "ある電気店から → 届いた: nguồn gửi của vật được nói tới.",
+              "ある電気店から届いた → メール: mệnh đề bổ nghĩa danh từ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "以下は、ある電気店から届いたメールである。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "以下は、",
+                  "role": "Chủ đề chỉ phần văn bản sắp trình bày"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ある電気店から届いた",
+                  "role": "Mệnh đề quan hệ chỉ nguồn mail"
+                },
+                {
+                  "id": "part-3",
+                  "text": "メールである。",
+                  "role": "Danh ngữ trung tâm và vị ngữ phân loại"
+                }
+              ],
+              "scope": {
+                "label": "指示と修飾",
+                "explanation": "以下 chỉ phần văn bản bên dưới. ある電気店から届いた chỉ nguồn của メール, còn メールである phân loại toàn bộ phần trích."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "以下は、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ある電気店から届いた",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "メールである。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  },
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 16,
+                        "y": 31
+                      },
+                      {
+                        "x": 16,
+                        "y": 163
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-3"
+                  }
+                ],
+                "height": 194
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "LM電気大木店をご利用いただき、ありがとうございます。",
+            "modifiers": [],
+            "dependencies": [
+              "ご利用いただき → ありがとうございます: hành động làm căn cứ cho lời cảm ơn."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "LM電気大木店をご利用いただき、ありがとうございます。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "LM電気大木店をご利用いただき、",
+                  "role": "Hành động của khách khơi lời chào"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ありがとうございます。",
+                  "role": "Lời cảm ơn chính"
+                }
+              ],
+              "scope": {
+                "label": "行為と謝意",
+                "explanation": "Cửa hàng dùng ご～いただく cho hành động của khách, rồi biểu thị lời cảm ơn. Đây là phần chào, chưa đưa ra thông báo giao hàng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "LM電気大木店をご利用いただき、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ありがとうございます。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "ご予約いただいたイヤホン「AS-10」ですが、メーカーの生産が遅れているため、発売日(9月20日)当日に、すべてのお客様にお渡しすることが困難な状況です。",
+            "modifiers": [
+              "ご予約いただいた bổ nghĩa cho イヤホン「AS-10」.",
+              "(9月20日) ghi rõ ngày của 発売日."
+            ],
+            "dependencies": [
+              "発売日(9月20日)当日に → お渡しする: thời gian giao.",
+              "メーカーの生産が遅れているため → 困難な状況です: nguyên nhân dẫn đến tình trạng khó giao đủ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Chậm sản xuất dẫn đến khó giao cho mọi khách đúng ngày phát hành."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "ご予約いただいたイヤホンですが、生産が遅れているため、発売日当日にすべてのお客様にお渡しすることが困難な状況です。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "ご予約いただいたイヤホン「AS-10」ですが、",
+                  "role": "Đề mục và dấu hiệu có đặt trước"
+                },
+                {
+                  "id": "part-2",
+                  "text": "メーカーの生産が遅れているため、",
+                  "role": "Nguyên nhân thực tế"
+                },
+                {
+                  "id": "part-3",
+                  "text": "発売日(9月20日)当日に、",
+                  "role": "Mốc thời gian của hành động giao"
+                },
+                {
+                  "id": "part-4",
+                  "text": "すべてのお客様にお渡しすることが",
+                  "role": "Hành động danh hóa được đánh giá"
+                },
+                {
+                  "id": "part-5",
+                  "text": "困難な状況です。",
+                  "role": "Đánh giá về việc giao đồng loạt"
+                }
+              ],
+              "scope": {
+                "label": "原因と数量の範囲",
+                "explanation": "生産が遅れているため là lý do thực tế. 困難 áp dụng cho việc giao cho tất cả khách vào 9月20日. ですが đầu câu dùng để dẫn vào nội dung thông báo về AS-10 đã đặt."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "ご予約いただいたイヤホン「AS-10」ですが、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "メーカーの生産が遅れているため、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "発売日(9月20日)当日に、",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "すべてのお客様にお渡しすることが",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "困難な状況です。",
+                    "x": 36,
+                    "y": 274,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 16,
+                        "y": 31
+                      },
+                      {
+                        "x": 16,
+                        "y": 295
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 344,
+                        "y": 97
+                      },
+                      {
+                        "x": 344,
+                        "y": 295
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-3",
+                    "to": "part-4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-4",
+                    "to": "part-5"
+                  }
+                ],
+                "height": 326
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "本日、当店で9月20日にお渡しできる数が確定し、安原様のご注文分は確保できないことが分かりました。",
+            "modifiers": [
+              "当店で9月20日にお渡しできる bổ nghĩa cho 数."
+            ],
+            "dependencies": [
+              "安原様のご注文分は → 確保できない: đặt phạm vi cho nhận định về khả năng giữ hàng.",
+              "確保できないことが → 分かりました: nội dung đã được xác định."
+            ],
+            "negationScope": [
+              "ない thuộc 確保できない trong mệnh đề こと. Không phủ định 分かりました."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Chốt được số lượng mới xác định được tình trạng của đơn cá nhân."
+            ],
+            "modality": [
+              "分かりました là kết quả đã xác định."
+            ],
+            "presentation": {
+              "skeleton": "お渡しできる数が確定し、ご注文分は確保できないことが分かりました。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "本日、当店で9月20日にお渡しできる数が確定し、",
+                  "role": "Phân bổ giao ngày phát hành đã được chốt"
+                },
+                {
+                  "id": "part-2",
+                  "text": "安原様のご注文分は",
+                  "role": "Đề mục đơn hàng của người nhận"
+                },
+                {
+                  "id": "part-3",
+                  "text": "確保できないことが",
+                  "role": "Mệnh đề phủ định được danh hóa"
+                },
+                {
+                  "id": "part-4",
+                  "text": "分かりました。",
+                  "role": "Nhận biết đã hoàn thành"
+                }
+              ],
+              "scope": {
+                "label": "確定情報と否定",
+                "explanation": "確定 gắn với số lượng giao được vào 20/9. 分かりました xác nhận nội dung 確保できない đối với đơn của ông Yasuhara ở mốc đó, không phủ định khả năng giao hàng về sau."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "本日、当店で9月20日にお渡しできる数が確定し、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "安原様のご注文分は",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "確保できないことが",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "分かりました。",
+                    "x": 36,
+                    "y": 208,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 16,
+                        "y": 31
+                      },
+                      {
+                        "x": 16,
+                        "y": 229
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-3",
+                    "to": "part-4"
+                  }
+                ],
+                "height": 260
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "大変申し訳ございません。",
+            "modifiers": [
+              "大変 nhấn mức độ xin lỗi."
+            ],
+            "dependencies": [
+              "大変 → 申し訳ございません: mức độ của lời xin lỗi."
+            ],
+            "negationScope": [
+              "ございません là dạng phủ định trang trọng của ございます trong công thức 申し訳ございません. Cả cụm thực hiện lời xin lỗi, không phủ định một sự kiện hay thay đổi thông tin về tình trạng hàng."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [],
+            "presentation": {
+              "skeleton": "大変申し訳ございません。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "大変",
+                  "role": "Phó từ nhấn mức độ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "申し訳ございません。",
+                  "role": "Lời xin lỗi"
+                }
+              ],
+              "scope": {
+                "label": "謝罪の強調",
+                "explanation": "申し訳ございません là lời xin lỗi theo công thức, không thêm một phủ định mới về tình trạng hàng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "大変",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "申し訳ございません。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "安原様へのお渡しは10月以降になってしまうのですが、いかがいたしましょうか。",
+            "modifiers": [
+              "安原様への bổ nghĩa cho お渡し."
+            ],
+            "dependencies": [
+              "安原様へのお渡しは → 10月以降になってしまう: mốc giao của đơn người nhận.",
+              "10月以降になってしまうのですが → いかがいたしましょうか: tình hình giao muộn dẫn vào câu hỏi."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Thông báo giao muộn làm bối cảnh cho yêu cầu quyết định."
+            ],
+            "modality": [
+              "いかがいたしましょうか hỏi cách xử lý, chưa chốt quyết định."
+            ],
+            "presentation": {
+              "skeleton": "安原様へのお渡しは10月以降になってしまうのですが、いかがいたしましょうか。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "安原様へのお渡しは",
+                  "role": "Đề mục thời điểm giao cho người nhận"
+                },
+                {
+                  "id": "part-2",
+                  "text": "10月以降になってしまうのですが、",
+                  "role": "Mốc sớm nhất và lời mở vào việc hỏi ý kiến"
+                },
+                {
+                  "id": "part-3",
+                  "text": "いかがいたしましょうか。",
+                  "role": "Câu hỏi lựa chọn cách xử lý"
+                }
+              ],
+              "scope": {
+                "label": "受渡し時期と意向確認",
+                "explanation": "Cửa hàng đưa mốc sớm nhất của việc giao rồi xin ý kiến về đơn hiện hữu. のですが giúp dẫn vào câu hỏi lịch sự. 10月以降 chưa hứa giao trong tháng 10."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "安原様へのお渡しは",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "10月以降になってしまうのですが、",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "いかがいたしましょうか。",
+                    "x": 36,
+                    "y": 142,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  }
+                ],
+                "height": 194
+              }
+            }
+          },
+          {
+            "sentence": 7,
+            "structure": "ご注文のキャンセルも承っております。",
+            "modifiers": [
+              "ご注文の bổ nghĩa cho キャンセル."
+            ],
+            "dependencies": [
+              "ご注文のキャンセルも → 承っております: đối tượng tiếp nhận được đánh dấu bổ sung bằng も."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Bổ sung phương án xử lý sau câu hỏi いかが."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "ご注文のキャンセルも承っております。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "ご注文のキャンセルも",
+                  "role": "Lựa chọn thêm về đơn hiện có"
+                },
+                {
+                  "id": "part-2",
+                  "text": "承っております。",
+                  "role": "Thông báo tiếp nhận hủy theo yêu cầu"
+                }
+              ],
+              "scope": {
+                "label": "選択肢の追加",
+                "explanation": "も đưa việc hủy vào tập phương án. 承っております cho biết cửa hàng nhận yêu cầu hủy, không cho biết đơn đã bị hủy."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "ご注文のキャンセルも",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "承っております。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          },
+          {
+            "sentence": 8,
+            "structure": "お忙しいところ恐縮ですが、ご返信お待ちしております。",
+            "modifiers": [],
+            "dependencies": [
+              "恐縮ですが → ご返信お待ちしております: lời đệm giảm mức trực tiếp của đề nghị."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Lời đệm giảm tính trực tiếp của đề nghị."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "お忙しいところ恐縮ですが、ご返信お待ちしております。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "お忙しいところ恐縮ですが、",
+                  "role": "Lời đệm thừa nhận sự bất tiện cho người nhận"
+                },
+                {
+                  "id": "part-2",
+                  "text": "ご返信お待ちしております。",
+                  "role": "Lời yêu cầu hồi âm gián tiếp"
+                }
+              ],
+              "scope": {
+                "label": "依頼の前置き",
+                "explanation": "Khách bận là hoàn cảnh được người viết thừa nhận. 恐縮ですが dẫn vào lời mong hồi âm, không đặt điều kiện cho việc trả lời."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "お忙しいところ恐縮ですが、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ご返信お待ちしております。",
+                    "x": 36,
+                    "y": 76,
+                    "width": 288,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  }
+                ],
+                "height": 128
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Giới thiệu văn bản sắp đọc là email từ cửa hàng.",
+            "Câu 2. Mở email bằng lời cảm ơn khách hàng.",
+            "Câu 3. Nêu nguyên nhân chậm sản xuất và trở ngại giao đủ trong ngày phát hành.",
+            "Câu 4. Xác nhận phân bổ ngày 20/9 và kết quả cụ thể của đơn người nhận.",
+            "Câu 5. Xin lỗi về việc chưa thể giao đúng ngày phát hành.",
+            "Câu 6. Thông báo giao từ tháng 10 trở đi và đề nghị người nhận quyết định.",
+            "Câu 7. Bổ sung hủy đơn như phương án người nhận có thể yêu cầu.",
+            "Câu 8. Kết thư bằng lời đề nghị hồi âm."
+          ],
+          "argument": [
+            "Lời chào và cảm ơn đi trước thông báo. Lý do chậm sản xuất giải thích trở ngại chung, rồi kết quả phân bổ xác nhận cụ thể đơn của người nhận.",
+            "Sau lời xin lỗi, cửa hàng nêu mốc giao muộn và xin ý kiến về đơn hiện có. Hủy là lựa chọn được bổ sung. Lời đề nghị hồi âm khép lại yêu cầu."
+          ],
+          "authorView": "Cửa hàng cần khách quyết định có giữ đơn AS-10 đã đặt khi chỉ có thể giao từ tháng 10 trở đi, thay vì vào ngày phát hành 20/9.",
+          "implications": [
+            "Có thể đáp lại bằng việc giữ đơn hoặc yêu cầu hủy. Email không xác nhận khách đã chọn phương án nào.",
+            "Không có ngày giao cụ thể. Tháng 10 là mốc sớm nhất của việc giao, không phải ngày phát hành mới."
+          ],
+          "relationships": [
+            "Xác định rõ người nhận 安原様 là người đã đặt trước, cũng là người được hỏi về đơn đang có.",
+            "Tách mốc phát hành 20/9, số lượng đã chốt cho mốc đó và mốc giao muộn của đơn cụ thể.",
+            "ですが dẫn vào thông tin hoặc yêu cầu lịch sự tùy vị trí, không mặc định là đối lập logic."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "文書の導入から挨拶へ"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "挨拶から連絡事項へ"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "全体の事情から個別注文の確定へ"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "確定した事情に対する謝罪"
+            },
+            {
+              "from": "Câu 5",
+              "to": "Câu 6",
+              "relation": "謝罪から受渡し時期と意向確認へ"
+            },
+            {
+              "from": "Câu 6",
+              "to": "Câu 7",
+              "relation": "意向確認に選択肢を追加"
+            },
+            {
+              "from": "Câu 7",
+              "to": "Câu 8",
+              "relation": "選択を伝えるための返信依頼"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "内容理解",
+          "evidence": [
+            {
+              "quote": "ご予約いただいたイヤホン「AS-10」ですが",
+              "note": "Xác lập việc khách đã đặt AS-10 trước email."
+            },
+            {
+              "quote": "発売日(9月20日)当日に",
+              "note": "Ngày phát hành là 20/9."
+            },
+            {
+              "quote": "安原様のご注文分は確保できないことが分かりました",
+              "note": "Đã xác định phần hàng người nhận đặt không thể được dành cho ngày phát hành."
+            },
+            {
+              "quote": "安原様へのお渡しは10月以降になってしまうのですが、いかがいたしましょうか。",
+              "note": "Giao từ tháng 10 trở đi và xin ý kiến về việc xử lý đơn đang có."
+            },
+            {
+              "quote": "ご注文のキャンセルも承っております。",
+              "note": "Có thể yêu cầu hủy, song đơn chưa bị hủy."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "「今から予約」 chuyển thành đặt mới. ご予約いただいた và ご注文分 cho thấy khách đã đặt từ trước. Email xin quyết định về đơn đó.",
+              "errorCodes": [
+                "E02",
+                "E05"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đánh đồng lịch phát hành với lịch giao đơn. 発売日 là 20/9 còn 10月以降 gắn riêng với 安原様へのお渡し. Câu hỏi cũng không phải có đặt mới hay không.",
+              "errorCodes": [
+                "E03",
+                "E05"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Giữ đúng việc xét đơn đang có, nhưng đổi 確保できないことが分かりました thành 分からない. Cửa hàng đã xác định đơn này không được giao vào ngày phát hành. Chưa biết ngày giao cụ thể không làm mốc 20/9 trở lại bất định.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Phù hợp với email. Phần khách đã đặt không thể được giao ngày phát hành. Cửa hàng nêu mốc từ tháng 10 trở đi và hỏi muốn xử lý đơn thế nào, đồng thời cho biết khách có thể yêu cầu hủy.",
+              "errorCodes": []
+            }
+          ],
+          "errorCodes": [
+            "E02",
+            "E03",
+            "E04",
+            "E05",
+            "E06"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "発売日（はつばいび）",
+              "explanation": "Ngày phát hành sản phẩm. Email ghi 20/9 cho mốc này.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "確保（かくほ）",
+              "explanation": "Giữ sẵn đủ hàng cho một đơn hoặc một mục đích.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "以降（いこう）",
+              "explanation": "Từ mốc được nêu trở đi, bao gồm chính mốc đó.",
+              "errorCodes": [
+                "E01",
+                "E04"
+              ]
+            },
+            {
+              "term": "承る（うけたまわる）",
+              "explanation": "Tiếp nhận theo cách nói khiêm nhường. Ở đây là nhận yêu cầu hủy đơn.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "恐縮（きょうしゅく）",
+              "explanation": "恐縮ですが là lời đệm thừa nhận sự bất tiện khi nhờ người nhận hồi đáp.",
+              "errorCodes": [
+                "E01",
+                "E05"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～ことが困難",
+              "explanation": "Việc làm X gặp khó khăn. Khoanh cụm được danh hóa để xác định cái gì khó thực hiện.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            },
+            {
+              "term": "～ことが分かりました",
+              "explanation": "Đã xác định được X. Phân biệt phủ định bên trong X với trường hợp chưa biết X.",
+              "errorCodes": [
+                "E04",
+                "E06"
+              ]
+            },
+            {
+              "term": "～のですが、いかがいたしましょうか",
+              "explanation": "Nêu tình huống rồi lịch sự xin ý kiến về cách xử lý.",
+              "errorCodes": [
+                "E04",
+                "E05"
+              ]
+            },
+            {
+              "term": "～も承っております",
+              "explanation": "X cũng là một yêu cầu được tiếp nhận. Không hàm ý đã thực hiện X với đơn hiện tại.",
+              "errorCodes": [
+                "E04",
+                "E09"
+              ]
+            }
+          ],
+          "summary": "Vì tiến độ sản xuất chậm, cửa hàng đã xác nhận không thể giao đơn AS-10 của ông Yasuhara đúng ngày phát hành 20/9. Mốc giao lùi đến tháng 10 trở đi, nên cửa hàng xin khách trả lời muốn giữ đơn hay hủy.",
+          "checklist": [
+            {
+              "text": "Gạch riêng hành động đã diễn ra, kết quả vừa xác nhận và quyết định còn chờ người nhận.",
+              "errorCodes": [
+                "E05",
+                "E06"
+              ]
+            },
+            {
+              "text": "Nối 以降 với お渡し, rồi đối chiếu mốc này với 発売日.",
+              "errorCodes": [
+                "E01",
+                "E03"
+              ]
+            },
+            {
+              "text": "Tìm すべて và vị ngữ đánh giá trước khi suy luận phạm vi giao hàng.",
+              "errorCodes": [
+                "E02",
+                "E06"
+              ]
+            },
+            {
+              "text": "Chỉ ra câu hỏi chính và phân biệt nó với phương án hủy được nêu thêm.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "passageId": "n1-2023-12-s08-p03",
+      "questionId": "n1-2023-12-q47",
+      "number": 47,
+      "source": {
+        "pdf": "14. N1 12-2023.pdf",
+        "pages": [
+          13
+        ],
+        "images": [
+          "images/2023-12/p013.webp"
+        ],
+        "answerPages": [
+          28
+        ]
+      },
+      "passage": "(3)\n\n消費者ニーズの多様化が進む今日、「あらゆる人のための商品」はありえない。経営資源が限られるひとつの企業が、すべての顧客を満足させることは不可能だ。\n\n今の時代、すべての顧客の要望に応えようとすると、結局、誰の要望にも応えないことになってしまう。「万人受け(注)」という言葉はすでに死語かもしれない。\n\n「誰に売らないか」を決めることによって、経営資源を最大限に有効に活用し、「売るべき人」に集中することができる。\n\n(注) 万人受け：皆に受け入れられること",
+      "question": "筆者が最も言いたいことは何か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "顧客を限定して、その要望に応えた商品を作るべきだ。"
+        },
+        {
+          "id": "2",
+          "text": "顧客の要望に応えるために、経営資源を増やすべきだ。"
+        },
+        {
+          "id": "3",
+          "text": "多様なニーズに応えて、多くの消費者を満足させるべきだ。"
+        },
+        {
+          "id": "4",
+          "text": "ひとつの商品に焦点を当てて、経営資源を最大限に活用すべきだ。"
+        }
+      ],
+      "correctAnswer": "1",
+      "sourceNotes": [
+        "B06-S04：p013 に従って三段落、引用符、万人受けの注を保持。"
+      ],
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "消費者ニーズの多様化が進む今日、「あらゆる人のための商品」はありえない。",
+            "chunks": [
+              {
+                "text": "消費者ニーズの多様化が進む今日、",
+                "meaning": "Ngày nay, khi nhu cầu của người tiêu dùng ngày càng đa dạng,",
+                "grammarSignals": [
+                  "Mệnh đề có が làm chủ ngữ đứng trước danh từ thời gian 今日."
+                ],
+                "dependencies": [
+                  "消費者ニーズの多様化 là chủ ngữ của 進む; cả mệnh đề bổ nghĩa cho 今日."
+                ],
+                "prediction": [
+                  "Câu đã đặt bối cảnh hiện nay và còn chờ nhận định chính."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ngày nay, khi nhu cầu của người tiêu dùng ngày càng đa dạng, …",
+                "reanalysis": []
+              },
+              {
+                "text": "「あらゆる人のための商品」は",
+                "meaning": "Còn “sản phẩm dành cho mọi người”…",
+                "grammarSignals": [
+                  "のための chỉ đối tượng mà sản phẩm hướng tới; は đưa toàn bộ danh ngữ ra làm chủ đề."
+                ],
+                "dependencies": [
+                  "あらゆる人 đi với のための, bổ nghĩa cho 商品."
+                ],
+                "prediction": [
+                  "Chờ vị ngữ cho biết tác giả đánh giá thế nào về loại sản phẩm này."
+                ],
+                "updates": [
+                  "Tác giả chuyển từ bối cảnh nhu cầu sang đối tượng sẽ được đánh giá."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong bối cảnh nhu cầu ngày càng đa dạng, xét đến “sản phẩm dành cho mọi người”…",
+                "reanalysis": []
+              },
+              {
+                "text": "ありえない。",
+                "meaning": "Không thể có.",
+                "grammarSignals": [
+                  "ありえない là dạng phủ định khả năng của ありえる."
+                ],
+                "dependencies": [
+                  "「あらゆる人のための商品」は là chủ đề được đánh giá bằng ありえない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vị ngữ xác lập đánh giá phủ định khả năng tồn tại của loại sản phẩm vừa nêu."
+                ],
+                "logicModality": [
+                  "Phủ định nhắm vào khả năng có một sản phẩm cho mọi người, trong bối cảnh nhu cầu đa dạng."
+                ],
+                "cumulativeMeaning": "Ngày nay, khi nhu cầu của người tiêu dùng ngày càng đa dạng, không thể có “sản phẩm dành cho mọi người”.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "経営資源が限られるひとつの企業が、すべての顧客を満足させることは不可能だ。",
+            "chunks": [
+              {
+                "text": "経営資源が限られるひとつの企業が、",
+                "meaning": "Một doanh nghiệp có nguồn lực kinh doanh hữu hạn…",
+                "grammarSignals": [
+                  "が thứ nhất nằm trong mệnh đề bổ nghĩa; が thứ hai đánh dấu chủ ngữ của hành động sắp nêu."
+                ],
+                "dependencies": [
+                  "経営資源 là chủ ngữ của 限られる; cả mệnh đề bổ nghĩa cho ひとつの企業."
+                ],
+                "prediction": [
+                  "Cần đọc tiếp để biết doanh nghiệp sẽ là chủ thể của hành động nào."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét một doanh nghiệp có nguồn lực kinh doanh hữu hạn, …",
+                "reanalysis": []
+              },
+              {
+                "text": "すべての顧客を満足させることは",
+                "meaning": "Việc làm hài lòng tất cả khách hàng…",
+                "grammarSignals": [
+                  "満足させる là dạng sai khiến; こと danh hóa mệnh đề và は đưa hành động ra đánh giá."
+                ],
+                "dependencies": [
+                  "ひとつの企業が → 満足させる; すべての顧客を là đối tượng."
+                ],
+                "prediction": [
+                  "Sau ことは, chờ đánh giá về tính khả thi của hành động."
+                ],
+                "updates": [
+                  "Xác định được hành động của doanh nghiệp và đối tượng có lượng từ すべて."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Việc một doanh nghiệp có nguồn lực hữu hạn làm hài lòng tất cả khách hàng…",
+                "reanalysis": []
+              },
+              {
+                "text": "不可能だ。",
+                "meaning": "Là điều không thể.",
+                "grammarSignals": [
+                  "不可能だ là vị ngữ chỉ sự bất khả thi của mệnh đề đã danh hóa."
+                ],
+                "dependencies": [
+                  "企業がすべての顧客を満足させること là việc được đánh giá là 不可能."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Chốt đánh giá đối với mục tiêu làm hài lòng toàn bộ khách hàng."
+                ],
+                "logicModality": [
+                  "Không thể thỏa mãn tất cả khách hàng không đồng nghĩa với chẳng thể thỏa mãn bất kỳ khách hàng nào."
+                ],
+                "cumulativeMeaning": "Một doanh nghiệp có nguồn lực kinh doanh hữu hạn không thể làm hài lòng tất cả khách hàng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "今の時代、すべての顧客の要望に応えようとすると、結局、誰の要望にも応えないことになってしまう。",
+            "chunks": [
+              {
+                "text": "今の時代、",
+                "meaning": "Trong thời đại hiện nay,",
+                "grammarSignals": [
+                  "Cụm thời gian không kèm vị ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ nhận định mà tác giả giới hạn vào thời đại hiện nay."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong thời đại hiện nay, …",
+                "reanalysis": []
+              },
+              {
+                "text": "すべての顧客の要望に応えようとすると、",
+                "meaning": "Nếu cố gắng đáp ứng yêu cầu của tất cả khách hàng,",
+                "grammarSignals": [
+                  "応えようとする chỉ sự định làm hoặc cố làm; と sau する dẫn điều kiện và kết quả."
+                ],
+                "dependencies": [
+                  "すべての顧客の要望に gắn với 応える: đáp ứng các yêu cầu đó."
+                ],
+                "prediction": [
+                  "Tác giả đã nêu điều kiện, chưa cho biết hệ quả."
+                ],
+                "updates": [],
+                "logicModality": [
+                  "Ý định hoặc nỗ lực đáp ứng mọi yêu cầu vẫn nằm trong giả thiết."
+                ],
+                "cumulativeMeaning": "Trong thời đại hiện nay, nếu cố gắng đáp ứng yêu cầu của tất cả khách hàng, …",
+                "reanalysis": []
+              },
+              {
+                "text": "結局、誰の要望にも応えない",
+                "meaning": "Rốt cuộc không đáp ứng yêu cầu của bất kỳ ai,",
+                "grammarSignals": [
+                  "結局 báo kết quả; 誰の～にも kết hợp với 応えない để phủ định trên toàn nhóm."
+                ],
+                "dependencies": [
+                  "誰の要望にも → 応えない: bất kỳ người nào cũng không có yêu cầu được đáp ứng theo hệ quả đang nêu."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Xuất hiện hệ quả trái với mục đích, nhưng câu còn đang tiếp tục."
+                ],
+                "logicModality": [
+                  "Phạm vi của phủ định là yêu cầu của bất kỳ ai trong nhóm, trong vế kết quả của điều kiện."
+                ],
+                "cumulativeMeaning": "Trong thời đại hiện nay, nếu cố đáp ứng yêu cầu của tất cả khách hàng thì rốt cuộc lại không đáp ứng yêu cầu của ai…",
+                "reanalysis": []
+              },
+              {
+                "text": "ことになってしまう。",
+                "meaning": "Thành ra như vậy, với kết quả không mong muốn.",
+                "grammarSignals": [
+                  "ことになる diễn tả sự việc thành ra như vậy; てしまう cho thấy hậu quả không mong muốn trong ngữ cảnh này."
+                ],
+                "dependencies": [
+                  "誰の要望にも応えない bổ nghĩa cho こと; cả cụm nằm trong hệ quả của ～とすると."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Kết câu xác nhận cách tác giả nhìn hệ quả: trái mục đích và đáng tránh."
+                ],
+                "logicModality": [
+                  "Đây là nhận định về hệ quả của một cách làm giả định, không phải báo cáo rằng doanh nghiệp nào đó đã thất bại."
+                ],
+                "cumulativeMeaning": "Trong thời đại hiện nay, nếu cố đáp ứng yêu cầu của tất cả khách hàng thì rốt cuộc lại thành ra không đáp ứng yêu cầu của ai.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「万人受け(注)」という言葉はすでに死語かもしれない。",
+            "chunks": [
+              {
+                "text": "「万人受け(注)」という言葉は",
+                "meaning": "Còn cụm từ “được mọi người đón nhận”,",
+                "grammarSignals": [
+                  "という đưa từ được trích làm nội dung của 言葉; は nêu chủ đề."
+                ],
+                "dependencies": [
+                  "「万人受け(注)」 → 言葉 qua という."
+                ],
+                "prediction": [
+                  "Chờ tác giả nhận định về chính cụm từ này."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét đến cụm từ “được mọi người đón nhận”, …",
+                "reanalysis": []
+              },
+              {
+                "text": "すでに死語",
+                "meaning": "Đã là từ lỗi thời…",
+                "grammarSignals": [
+                  "すでに đánh dấu thời điểm đã tới; 死語 là danh từ làm phần nội dung nhận định."
+                ],
+                "dependencies": [
+                  "すでに đi với nội dung 死語."
+                ],
+                "prediction": [
+                  "Chờ kết câu để biết tác giả xác quyết hay nêu khả năng."
+                ],
+                "updates": [
+                  "Nội dung đánh giá đã rõ, mức độ khẳng định vẫn chưa chốt."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Cụm từ “được mọi người đón nhận” đã là từ lỗi thời…",
+                "reanalysis": []
+              },
+              {
+                "text": "かもしれない。",
+                "meaning": "Có lẽ như vậy.",
+                "grammarSignals": [
+                  "かもしれない đánh dấu khả năng trên cả nội dung phía trước."
+                ],
+                "dependencies": [
+                  "すでに死語 nằm trong phạm vi かもしれない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mức độ được chốt là phỏng đoán."
+                ],
+                "logicModality": [
+                  "Tác giả không khẳng định rằng từ ấy đã biến mất khỏi ngôn ngữ."
+                ],
+                "cumulativeMeaning": "Cụm từ “được mọi người đón nhận” có lẽ đã là từ lỗi thời.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "「誰に売らないか」を決めることによって、経営資源を最大限に有効に活用し、「売るべき人」に集中することができる。",
+            "chunks": [
+              {
+                "text": "「誰に売らないか」を",
+                "meaning": "Câu hỏi “không bán cho ai”…",
+                "grammarSignals": [
+                  "疑問詞 誰 và か tạo câu hỏi lồng; を đánh dấu cả câu hỏi là tân ngữ."
+                ],
+                "dependencies": [
+                  "誰に là đối tượng của 売る; phủ định 売らない nằm trong câu hỏi được trích."
+                ],
+                "prediction": [
+                  "Chờ động từ nhận câu hỏi này làm tân ngữ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Về câu hỏi “không bán cho ai”, …",
+                "reanalysis": []
+              },
+              {
+                "text": "決めることによって、",
+                "meaning": "Bằng việc quyết định,",
+                "grammarSignals": [
+                  "決める kết hợp với こと để danh hóa; によって giới thiệu phương tiện."
+                ],
+                "dependencies": [
+                  "「誰に売らないか」を → 決める; cả việc quyết định đi với ことによって."
+                ],
+                "prediction": [
+                  "Chờ kết quả mà phương tiện này có thể tạo ra."
+                ],
+                "updates": [
+                  "Câu hỏi lồng là nội dung cần quyết định, còn việc quyết định là phương tiện."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng cách xác định không bán cho ai, …",
+                "reanalysis": []
+              },
+              {
+                "text": "経営資源を最大限に有効に活用し、",
+                "meaning": "Tận dụng nguồn lực kinh doanh hữu hiệu nhất,",
+                "grammarSignals": [
+                  "最大限に và 有効に bổ nghĩa cho 活用する; 活用し nối sang vế tiếp theo."
+                ],
+                "dependencies": [
+                  "経営資源を là tân ngữ của 活用する."
+                ],
+                "prediction": [
+                  "活用し chưa kết câu; cần xem hành động tiếp theo và sắc thái vị ngữ cuối."
+                ],
+                "updates": [
+                  "Vế đầu nêu cách dùng nguồn lực; đích tập trung vẫn chưa được nêu."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng cách xác định không bán cho ai, tận dụng nguồn lực kinh doanh hữu hiệu nhất, và …",
+                "reanalysis": []
+              },
+              {
+                "text": "「売るべき人」に",
+                "meaning": "Vào “những người nên bán cho”,",
+                "grammarSignals": [
+                  "売るべき đứng trước 人; に đánh dấu đích của hành động tiếp theo."
+                ],
+                "dependencies": [
+                  "売るべき bổ nghĩa cho 人. 人 là nhóm nên bán cho, không phải chủ thể bắt buộc phải đi bán."
+                ],
+                "prediction": [
+                  "Chờ động từ cho biết hành động hướng vào nhóm người này."
+                ],
+                "updates": [
+                  "Xác định đích là một nhóm khách hàng, không phải một loại sản phẩm."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Bằng cách xác định không bán cho ai, tận dụng nguồn lực hữu hiệu nhất và hướng vào “những người nên bán cho”…",
+                "reanalysis": []
+              },
+              {
+                "text": "集中することができる。",
+                "meaning": "Có thể tập trung.",
+                "grammarSignals": [
+                  "集中する nhận đích với に; ことができる chốt sắc thái có thể thực hiện."
+                ],
+                "dependencies": [
+                  "「売るべき人」に → 集中する; 活用し nối hai mặt của kết quả do lựa chọn khách hàng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Xác nhận kết quả là sử dụng hiệu quả nguồn lực và tập trung đúng nhóm khách hàng."
+                ],
+                "logicModality": [
+                  "によって diễn tả phương tiện. できる nói khả năng; べき chỉ giới hạn nhóm khách hàng trong danh ngữ."
+                ],
+                "cumulativeMeaning": "Bằng cách xác định không bán cho ai, doanh nghiệp có thể tận dụng nguồn lực kinh doanh hữu hiệu nhất và tập trung vào những người nên bán cho.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "～が進む今日、「～のための商品」はありえない。",
+            "modifiers": [
+              "消費者ニーズの多様化が進む bổ nghĩa cho 今日.",
+              "あらゆる人のための bổ nghĩa cho 商品."
+            ],
+            "dependencies": [
+              "今日 đặt khung thời gian cho ありえない.",
+              "「あらゆる人のための商品」は là chủ đề của vị ngữ."
+            ],
+            "negationScope": [
+              "Không thể có loại sản phẩm dành cho mọi người; không phải phủ định nhu cầu đa dạng."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "ありえない biểu thị đánh giá mạnh về khả năng tồn tại."
+            ],
+            "presentation": {
+              "skeleton": "～が進む今日、「～のための商品」はありえない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "消費者ニーズの多様化が進む",
+                  "role": "Mệnh đề bổ nghĩa cho danh từ thời gian."
+                },
+                {
+                  "id": "part-2",
+                  "text": "今日、",
+                  "role": "Khung thời gian của nhận định."
+                },
+                {
+                  "id": "part-3",
+                  "text": "「あらゆる人のための商品」は",
+                  "role": "Đối tượng được nhận định; は đánh dấu chủ đề."
+                },
+                {
+                  "id": "part-4",
+                  "text": "ありえない。",
+                  "role": "Không thể tồn tại, phủ định khả năng."
+                }
+              ],
+              "scope": {
+                "label": "可能性の否定",
+                "explanation": "Chủ đề là sản phẩm dành cho mọi người. ありえない phủ định khả năng tồn tại của sản phẩm ấy trong khung thời gian đã nêu."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "消費者ニーズの多様化が進む",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "今日、",
+                    "x": 36,
+                    "y": 80,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "「あらゆる人のための商品」は",
+                    "x": 36,
+                    "y": 150,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "ありえない。",
+                    "x": 36,
+                    "y": 220,
+                    "width": 288,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  },
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 104
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "modality",
+                    "from": "part-3",
+                    "to": "part-4"
+                  }
+                ],
+                "height": 278
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "～が限られる企業が、すべての顧客を満足させることは不可能だ。",
+            "modifiers": [
+              "経営資源が限られる bổ nghĩa cho ひとつの企業."
+            ],
+            "dependencies": [
+              "企業が và すべての顧客を lần lượt là chủ ngữ và đối tượng của 満足させる.",
+              "ことは đưa toàn bộ hành động ra làm chủ đề của 不可能だ."
+            ],
+            "negationScope": [
+              "不可能だ phủ định khả năng đạt mục tiêu toàn thể, chưa phủ định khả năng làm hài lòng từng nhóm."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "Đánh giá bất khả thi dựa trên giới hạn nguồn lực đã đặt trong mệnh đề bổ nghĩa."
+            ],
+            "presentation": {
+              "skeleton": "～が限られる企業が、すべての顧客を満足させることは不可能だ。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "経営資源が限られる",
+                  "role": "Mệnh đề hạn chế nguồn lực của doanh nghiệp."
+                },
+                {
+                  "id": "part-2",
+                  "text": "ひとつの企業が、",
+                  "role": "Chủ ngữ của hành động làm hài lòng."
+                },
+                {
+                  "id": "part-3",
+                  "text": "すべての顧客を",
+                  "role": "Đối tượng của hành động, có lượng từ toàn thể."
+                },
+                {
+                  "id": "part-4",
+                  "text": "満足させることは",
+                  "role": "Danh hóa hành động và đặt làm chủ đề."
+                },
+                {
+                  "id": "part-5",
+                  "text": "不可能だ。",
+                  "role": "Đánh giá tính bất khả thi của hành động đã nêu."
+                }
+              ],
+              "scope": {
+                "label": "全体を満足させる可能性",
+                "explanation": "Bất khả thi là mục tiêu làm hài lòng tất cả khách hàng đối với một doanh nghiệp có nguồn lực hữu hạn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "経営資源が限られる",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "ひとつの企業が、",
+                    "x": 36,
+                    "y": 80,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "すべての顧客を",
+                    "x": 36,
+                    "y": 150,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "満足させることは",
+                    "x": 36,
+                    "y": 220,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "不可能だ。",
+                    "x": 36,
+                    "y": 290,
+                    "width": 288,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  },
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 104
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-3",
+                    "to": "part-4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "modality",
+                    "from": "part-4",
+                    "to": "part-5"
+                  }
+                ],
+                "height": 348
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "今の時代、すべての要望に応えようとすると、誰の要望にも応えないことになってしまう。",
+            "modifiers": [
+              "すべての顧客の bổ nghĩa cho 要望 trong điều kiện."
+            ],
+            "dependencies": [
+              "要望に gắn với 応える ở vế điều kiện.",
+              "結局 định vị vế sau là hệ quả."
+            ],
+            "negationScope": [
+              "誰の要望にも thuộc phạm vi của 応えない, không thuộc vế điều kiện."
+            ],
+            "conditions": [
+              "と trong ～ようとすると kích hoạt vế kết quả. Không nói rằng đã đáp ứng tất cả."
+            ],
+            "contrast": [
+              "Mục đích đáp ứng tất cả trái với hệ quả không đáp ứng được ai."
+            ],
+            "logic": [
+              "Vế điều kiện nói một cách làm, vế kết quả nêu nguy cơ của cách làm ấy."
+            ],
+            "modality": [
+              "ようとする là ý định hoặc nỗ lực; ～てしまう tô đậm kết quả không mong muốn."
+            ],
+            "presentation": {
+              "skeleton": "今の時代、すべての要望に応えようとすると、誰の要望にも応えないことになってしまう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "今の時代、",
+                  "role": "Khung thời gian."
+                },
+                {
+                  "id": "part-2",
+                  "text": "すべての顧客の要望に",
+                  "role": "Đối tượng của hành động đáp ứng trong giả thiết."
+                },
+                {
+                  "id": "part-3",
+                  "text": "応えようとすると、",
+                  "role": "Nếu cố gắng đáp ứng, điều kiện kích hoạt hệ quả."
+                },
+                {
+                  "id": "part-4",
+                  "text": "結局、誰の要望にも",
+                  "role": "Kết quả cuối cùng có phạm vi phủ định đến yêu cầu của bất kỳ ai."
+                },
+                {
+                  "id": "part-5",
+                  "text": "応えないことになってしまう。",
+                  "role": "Hệ quả trái mục đích và không mong muốn."
+                }
+              ],
+              "scope": {
+                "label": "試みと望ましくない帰結",
+                "explanation": "Vế trước đặt một nỗ lực giả định. Kết quả bất lợi, nếu đi theo cách đó, là không đáp ứng yêu cầu của ai."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "今の時代、",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "すべての顧客の要望に",
+                    "x": 36,
+                    "y": 80,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "応えようとすると、",
+                    "x": 36,
+                    "y": 150,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "結局、誰の要望にも",
+                    "x": 36,
+                    "y": 220,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "応えないことになってしまう。",
+                    "x": 36,
+                    "y": 290,
+                    "width": 288,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 34
+                      },
+                      {
+                        "x": 12,
+                        "y": 314
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  },
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 174
+                      },
+                      {
+                        "x": 348,
+                        "y": 314
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "part-3",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "modality",
+                    "from": "part-4",
+                    "to": "part-5"
+                  }
+                ],
+                "height": 348
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "「～」という言葉はすでに死語かもしれない。",
+            "modifiers": [
+              "「万人受け(注)」という bổ nghĩa cho 言葉."
+            ],
+            "dependencies": [
+              "言葉は nêu đối tượng của nhận định すでに死語."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "かもしれない bao trùm すでに死語; câu không xác minh từ này đã hết dùng."
+            ],
+            "presentation": {
+              "skeleton": "「～」という言葉はすでに死語かもしれない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "「万人受け(注)」という",
+                  "role": "Tên gọi được trích, bổ nghĩa cho 言葉."
+                },
+                {
+                  "id": "part-2",
+                  "text": "言葉は",
+                  "role": "Cụm từ được đem ra đánh giá."
+                },
+                {
+                  "id": "part-3",
+                  "text": "すでに死語",
+                  "role": "Nội dung nhận định, đã là từ lỗi thời."
+                },
+                {
+                  "id": "part-4",
+                  "text": "かもしれない。",
+                  "role": "Dấu hiệu phỏng đoán bao phủ nhận định."
+                }
+              ],
+              "scope": {
+                "label": "推量の範囲",
+                "explanation": "すでに nằm trong nhận định 死語; かもしれない giữ toàn bộ nhận định ở mức khả năng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "「万人受け(注)」という",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "言葉は",
+                    "x": 36,
+                    "y": 80,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "すでに死語",
+                    "x": 36,
+                    "y": 150,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "かもしれない。",
+                    "x": 36,
+                    "y": 220,
+                    "width": 288,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "modality",
+                    "from": "part-3",
+                    "to": "part-4"
+                  }
+                ],
+                "height": 278
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "「誰に売らないか」を決めることによって、資源を活用し、「売るべき人」に集中することができる。",
+            "modifiers": [
+              "売るべき bổ nghĩa cho 人, chỉ người nên được bán sản phẩm cho.",
+              "最大限に và 有効に bổ nghĩa cho 活用する."
+            ],
+            "dependencies": [
+              "「誰に売らないか」を là tân ngữ của 決める.",
+              "「売るべき人」に là đích của 集中する."
+            ],
+            "negationScope": [
+              "売らない nằm trong câu hỏi lồng, chỉ phạm vi đối tượng được cân nhắc loại ra."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Quyết định loại trừ là phương tiện để dùng nguồn lực tốt và tập trung đúng khách hàng."
+            ],
+            "modality": [
+              "べき gắn với 売る trong cụm chỉ đối tượng. ことができる xác lập khả năng, không phải bảo đảm kết quả."
+            ],
+            "presentation": {
+              "skeleton": "「誰に売らないか」を決めることによって、資源を活用し、「売るべき人」に集中することができる。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "「誰に売らないか」を",
+                  "role": "Câu hỏi lồng làm tân ngữ, xác định ai bị loại khỏi đối tượng bán."
+                },
+                {
+                  "id": "part-2",
+                  "text": "決めることによって、",
+                  "role": "Danh hóa việc quyết định rồi đưa ra làm phương tiện."
+                },
+                {
+                  "id": "part-3",
+                  "text": "経営資源を最大限に有効に活用し、",
+                  "role": "Kết quả thứ nhất: dùng hiệu quả nguồn lực sẵn có."
+                },
+                {
+                  "id": "part-4",
+                  "text": "「売るべき人」に",
+                  "role": "Đích tập trung: nhóm khách hàng nên bán cho."
+                },
+                {
+                  "id": "part-5",
+                  "text": "集中することができる。",
+                  "role": "Kết quả còn lại, hoàn tất cách diễn đạt khả năng."
+                }
+              ],
+              "scope": {
+                "label": "手段・対象・可能",
+                "explanation": "ことによって chỉ phương tiện. 活用し nối hai mặt của kết quả, không bắt buộc một trình tự thời gian. べき giới hạn 人, còn できる nói kết quả có thể thực hiện."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "「誰に売らないか」を",
+                    "x": 36,
+                    "y": 10,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "決めることによって、",
+                    "x": 36,
+                    "y": 80,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "経営資源を最大限に有効に活用し、",
+                    "x": 36,
+                    "y": 150,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "「売るべき人」に",
+                    "x": 36,
+                    "y": 220,
+                    "width": 288,
+                    "height": 48
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "集中することができる。",
+                    "x": 36,
+                    "y": 290,
+                    "width": 288,
+                    "height": 48
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-1",
+                    "to": "part-2"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-3"
+                  },
+                  {
+                    "fromSide": "left",
+                    "toSide": "left",
+                    "via": [
+                      {
+                        "x": 12,
+                        "y": 104
+                      },
+                      {
+                        "x": 12,
+                        "y": 314
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "part-2",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 348,
+                        "y": 174
+                      },
+                      {
+                        "x": 348,
+                        "y": 314
+                      }
+                    ],
+                    "kind": "parallel",
+                    "from": "part-3",
+                    "to": "part-5"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "part-4",
+                    "to": "part-5"
+                  }
+                ],
+                "height": 348
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Đặt bối cảnh nhu cầu phân hóa và bác bỏ khả năng có sản phẩm cho mọi người.",
+            "Câu 2. Giải thích giới hạn: một doanh nghiệp hữu hạn nguồn lực không thể làm hài lòng tất cả.",
+            "Câu 3. Đưa ra hệ quả trái mục đích nếu cố chạy theo mọi yêu cầu.",
+            "Câu 4. Dùng phỏng đoán về cụm 万人受け để nhấn mạnh rằng cách đặt mục tiêu phổ quát đã mất sức thuyết phục.",
+            "Câu 5. Nêu giải pháp: định rõ ai không phải khách hàng rồi dồn sức vào nhóm nên phục vụ."
+          ],
+          "argument": [
+            "Tác giả đi từ nhu cầu đa dạng đến giới hạn nguồn lực của một doanh nghiệp, rồi nêu hậu quả của việc cố đáp ứng toàn bộ.",
+            "Sau nhận xét có tính phỏng đoán về 万人受け, tác giả chuyển sang cách chọn khách hàng để sử dụng nguồn lực hiệu quả."
+          ],
+          "authorView": "Thay vì nhắm tới mọi khách hàng, doanh nghiệp nên xác định nhóm khách hàng cần phục vụ và dùng nguồn lực hữu hạn để đáp ứng nhóm đó.",
+          "implications": [
+            "Đối tượng tập trung là người nên bán cho. Bài không quy định chỉ làm một sản phẩm hay đề nghị tăng nguồn lực."
+          ],
+          "relationships": [
+            "Câu 2 cung cấp căn cứ cho nhận định ở câu 1. Câu 3 thêm một hệ quả có điều kiện.",
+            "「誰に売らないか」và「売るべき人」là hai mặt của cùng việc khoanh nhóm khách hàng."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "Bối cảnh và nhận định → căn cứ về nguồn lực"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "Giới hạn thực tế → hệ quả nếu vẫn chạy theo mọi yêu cầu"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "Hệ quả trái mục đích → nhận xét về lý tưởng được lòng tất cả"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "Nhận xét về mục tiêu phổ quát → giải pháp chọn khách hàng"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の主張",
+          "evidence": [
+            {
+              "quote": "経営資源が限られるひとつの企業が、すべての顧客を満足させることは不可能だ。",
+              "note": "Nguồn lực hữu hạn là căn cứ để thu hẹp nhóm phục vụ."
+            },
+            {
+              "quote": "すべての顧客の要望に応えようとすると、結局、誰の要望にも応えないことになってしまう。",
+              "note": "Đáp ứng mọi yêu cầu là cách làm tác giả cảnh báo; vế sau nói hệ quả trái mục đích."
+            },
+            {
+              "quote": "「誰に売らないか」を決めることによって、経営資源を最大限に有効に活用し、「売るべき人」に集中することができる。",
+              "note": "Tiêu chí trọng tâm là giới hạn đối tượng phục vụ, rồi tập trung nguồn lực vào họ."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Đúng. 顧客を限定して tương ứng với việc quyết định ai không phải đối tượng bán, còn その要望 chỉ yêu cầu của nhóm khách hàng đã chọn. Đây là cách diễn đạt lại giải pháp tập trung vào 「売るべき人」.",
+              "errorCodes": []
+            },
+            {
+              "id": "2",
+              "explanation": "Bẫy T05. Giới hạn nguồn lực là căn cứ cho việc chọn khách hàng. Bài đề nghị dùng hiệu quả nguồn lực sẵn có, không nêu giải pháp gia tăng nguồn lực để đáp ứng yêu cầu.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "Bẫy T10. Phương án biến việc cố đáp ứng yêu cầu rộng thành lời khuyên. Tác giả dùng nỗ lực phục vụ mọi người làm điều kiện dẫn tới hệ quả trái mục đích, rồi đề xuất thu hẹp đối tượng.",
+              "errorCodes": [
+                "E05",
+                "E08"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Bẫy T05. Vế tận dụng tối đa nguồn lực bám sát bài, nhưng phương án tự thay đích 「売るべき人」 bằng ひとつの商品. Tác giả thu hẹp nhóm khách hàng, không nói phải dồn vào một sản phẩm.",
+              "errorCodes": [
+                "E03",
+                "E08"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E03",
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "多様化",
+              "explanation": "たようか: Quá trình trở nên đa dạng hơn, ở đây nói về nhu cầu người tiêu dùng.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "経営資源",
+              "explanation": "けいえいしげん: Nguồn lực doanh nghiệp dùng cho hoạt động kinh doanh.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "要望",
+              "explanation": "ようぼう: Mong muốn hoặc yêu cầu cụ thể của khách hàng.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "万人受け",
+              "explanation": "ばんにんうけ: Được mọi người đón nhận. Chú thích nguyên văn là 皆に受け入れられること.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "死語",
+              "explanation": "しご: Từ đã lỗi thời; trong bài nằm trong nhận định có lẽ.",
+              "errorCodes": [
+                "E01",
+                "E08"
+              ]
+            },
+            {
+              "term": "活用",
+              "explanation": "かつよう: Vận dụng, khai thác hữu hiệu nguồn lực hiện có.",
+              "errorCodes": [
+                "E01",
+                "E09"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～ようとすると",
+              "explanation": "Đặt điều kiện là định hoặc cố làm một việc, rồi chuyển sang kết quả. Không suy ra hành động đã được thực hiện.",
+              "errorCodes": [
+                "E04",
+                "E05"
+              ]
+            },
+            {
+              "term": "誰の～にも～ない",
+              "explanation": "Phủ định đối với mọi người trong phạm vi câu. Phân biệt với mục tiêu すべて ở vế trước.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "term": "～ことになってしまう",
+              "explanation": "Thành ra một kết quả; てしまう làm nổi bật hệ quả trái ý trong ngữ cảnh.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～かもしれない",
+              "explanation": "Chỉ khả năng, không bảo đảm sự việc là thật.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "誰に～かを決める",
+              "explanation": "Câu hỏi có か được lồng nguyên cụm làm tân ngữ cho 決める.",
+              "errorCodes": [
+                "E03",
+                "E04"
+              ]
+            },
+            {
+              "term": "～ことによって",
+              "explanation": "Danh hóa việc làm rồi nêu nó như phương tiện dẫn đến kết quả.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～べき人に集中する",
+              "explanation": "べき bổ nghĩa cho 人 cùng với động từ đứng trước. に sau 人 chỉ đích tập trung.",
+              "errorCodes": [
+                "E03"
+              ]
+            }
+          ],
+          "summary": "Thay vì nhắm tới mọi khách hàng, doanh nghiệp nên xác định nhóm khách hàng cần phục vụ và dùng nguồn lực hữu hạn để đáp ứng nhóm đó.",
+          "checklist": [
+            {
+              "text": "Chỉ ra hai cấp phủ định: 不可能 đối với việc làm hài lòng tất cả và 誰の要望にも応えない trong hệ quả giả định.",
+              "errorCodes": [
+                "E06"
+              ]
+            },
+            {
+              "text": "Gạch dưới điều kiện ～とすると và hệ quả ～ことになってしまう trước khi chọn đáp án.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Tìm bổ ngữ có に của 集中する rồi phân biệt chọn người mua với chọn một sản phẩm.",
+              "errorCodes": [
+                "E03",
+                "E08"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "passageId": "n1-2023-12-s08-p04",
+      "questionId": "n1-2023-12-q48",
+      "number": 48,
+      "source": {
+        "pdf": "14. N1 12-2023.pdf",
+        "pages": [
+          14
+        ],
+        "images": [
+          "images/2023-12/p014.webp"
+        ],
+        "answerPages": [
+          28
+        ]
+      },
+      "passage": "(4)\n\n「自分の悪い部分を露にすると、嫌われたり、敬遠されたりするのではないか」という不安は、もちろんあるだろう。見せ方がまずいと、実際にそうなる危険性もないとは言えない。しかし、世間からの評価や期待に対して神経質になりすぎ、そのせいで常に不安を抱えながら生きていくくらいなら、他人から嫌われるほうがよほどましである。\n\nそもそも他人は、あなたが思っているほどあなたに対して期待などしていない。誰もが皆、自分のことで頭がいっぱいで、他人のことなど気にかけてはいない。",
+      "question": "筆者が言いたいことは何か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "他人に嫌われることなく生きることは難しい。"
+        },
+        {
+          "id": "2",
+          "text": "世間の評価や期待を気にしながら生きる必要はない。"
+        },
+        {
+          "id": "3",
+          "text": "自分の悪い部分を見せなければ、他人に嫌われることはない。"
+        },
+        {
+          "id": "4",
+          "text": "自分の悪い部分を見せて他人から嫌われるほうが、楽に生きられる。"
+        }
+      ],
+      "correctAnswer": "2",
+      "sourceNotes": [
+        "B06-S05：p014の縦書きを右列から左列へ復元。「露」の読みは「あらわ」。",
+        "B06-S06：p015は問題9（中文）の開始。問題8の範囲外。"
+      ],
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "「自分の悪い部分を露にすると、嫌われたり、敬遠されたりするのではないか」という不安は、もちろんあるだろう。",
+            "chunks": [
+              {
+                "text": "「自分の悪い部分を露にすると、",
+                "meaning": "Nếu để lộ mặt xấu của mình,",
+                "grammarSignals": [
+                  "露にする nghĩa là công khai điều vốn che giấu. と dựng khung điều kiện trong dấu ngoặc mở."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ hệ quả mà người có nỗi lo hình dung."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu để lộ mặt xấu của mình…",
+                "reanalysis": []
+              },
+              {
+                "text": "嫌われたり、敬遠されたりするのではないか」",
+                "meaning": "Liệu có bị ghét, bị người khác tránh mặt hay không?",
+                "grammarSignals": [
+                  "Vたり、Vたりする nêu hai khả năng tiêu biểu. のではないか đặt chúng trong câu hỏi phỏng đoán bên trong lời trích."
+                ],
+                "dependencies": [
+                  "「自分の悪い部分を露にすると、 → 嫌われたり、敬遠されたりするのではないか」: Điều kiện và hệ quả bên trong nỗi lo."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời trích đã khép lại. Hai hệ quả thuộc suy nghĩ đang được dẫn."
+                ],
+                "logicModality": [
+                  "Lời trích đã khép lại. Hai hệ quả thuộc suy nghĩ đang được dẫn."
+                ],
+                "cumulativeMeaning": "“Nếu để lộ mặt xấu của mình, liệu có bị ghét hoặc bị người ta tránh mặt không?”",
+                "reanalysis": []
+              },
+              {
+                "text": "という不安は、",
+                "meaning": "Nỗi lo rằng như vậy,",
+                "grammarSignals": [
+                  "という dẫn lời trích ngay trước nó để bổ nghĩa 不安. は đặt nỗi lo làm chủ đề."
+                ],
+                "dependencies": [
+                  "嫌われたり、敬遠されたりするのではないか」 → という不安は、: Toàn bộ lời trích bổ nghĩa 不安 qua という."
+                ],
+                "prediction": [
+                  "Chờ lời nhận định về nỗi lo ấy."
+                ],
+                "updates": [
+                  "Lời trích trở thành nội dung của 不安."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Còn nỗi lo rằng mình có thể bị ghét hay bị tránh mặt nếu để lộ mặt xấu thì…",
+                "reanalysis": [
+                  "Khi gặp という不安, đọc lại toàn bộ câu hỏi trong 「」 như nội dung bổ nghĩa 不安."
+                ]
+              },
+              {
+                "text": "もちろんあるだろう。",
+                "meaning": "Nỗi lo ấy hẳn là có.",
+                "grammarSignals": [
+                  "もちろん đánh dấu sự thừa nhận. だろう đi với ある."
+                ],
+                "dependencies": [
+                  "という不安は、 → もちろんあるだろう。: 不安は là chủ đề của nhận định tồn tại."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Suy đoán ở đây bao trùm sự tồn tại của nỗi lo."
+                ],
+                "logicModality": [
+                  "Suy đoán ở đây bao trùm sự tồn tại của nỗi lo."
+                ],
+                "cumulativeMeaning": "Hẳn người ta vẫn lo rằng nếu để lộ mặt xấu của mình, họ có thể bị ghét hoặc bị xa lánh.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "見せ方がまずいと、実際にそうなる危険性もないとは言えない。",
+            "chunks": [
+              {
+                "text": "見せ方がまずいと、",
+                "meaning": "Nếu cách để lộ thiếu khéo léo,",
+                "grammarSignals": [
+                  "が nối 見せ方 với まずい. と mở điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xem cách để lộ như vậy dẫn tới điều gì."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu cách để lộ mặt xấu thiếu khéo léo…",
+                "reanalysis": []
+              },
+              {
+                "text": "実際にそうなる危険性も",
+                "meaning": "Thì cả nguy cơ chuyện ấy thực sự xảy ra cũng…",
+                "grammarSignals": [
+                  "そう hồi chỉ việc bị ghét hay bị tránh mặt. なる bổ nghĩa 危険性."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ phán đoán về nguy cơ ấy."
+                ],
+                "updates": [
+                  "実際に đưa việc đã nêu trong nỗi lo sang bình diện có thể xảy ra trên thực tế."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu cách để lộ thiếu khéo léo thì nguy cơ thực sự bị ghét hoặc bị tránh mặt cũng…",
+                "reanalysis": []
+              },
+              {
+                "text": "ないとは言えない。",
+                "meaning": "Không thể nói là không có.",
+                "grammarSignals": [
+                  "と dẫn mệnh đề 危険性もない. 言えない phủ định khả năng khẳng định mệnh đề đó."
+                ],
+                "dependencies": [
+                  "見せ方がまずいと、 → ないとは言えない。: Cách để lộ thiếu khéo léo đặt điều kiện cho nhận định về nguy cơ.",
+                  "実際にそうなる危険性も → ないとは言えない。: 危険性も là đề mục của mệnh đề phủ định được dẫn."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Tác giả để ngỏ khả năng xảy ra. Mức độ chắc chắn dừng ở chỗ chưa loại trừ được nguy cơ."
+                ],
+                "logicModality": [
+                  "Tác giả để ngỏ khả năng xảy ra. Mức độ chắc chắn dừng ở chỗ chưa loại trừ được nguy cơ."
+                ],
+                "cumulativeMeaning": "Nếu cách để lộ thiếu khéo léo thì không thể loại trừ nguy cơ thực sự bị ghét hoặc bị tránh mặt.",
+                "reanalysis": [
+                  "Đọc ないとは言えない thành một cụm lồng nhau: ない thuộc mệnh đề dẫn bằng と."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "しかし、世間からの評価や期待に対して神経質になりすぎ、そのせいで常に不安を抱えながら生きていくくらいなら、他人から嫌われるほうがよほどましである。",
+            "chunks": [
+              {
+                "text": "しかし、世間からの評価や期待に対して",
+                "meaning": "Tuy nhiên, trước sự đánh giá và kỳ vọng từ xã hội,",
+                "grammarSignals": [
+                  "しかし chuyển hướng từ điều đã thừa nhận. に対して xác định đối tượng của thái độ sắp nêu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ xem người ta có thái độ thế nào trước sự đánh giá và kỳ vọng."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, trước sự đánh giá và kỳ vọng của xã hội…",
+                "reanalysis": []
+              },
+              {
+                "text": "神経質になりすぎ、",
+                "meaning": "Trở nên quá nhạy cảm,",
+                "grammarSignals": [
+                  "～すぎ gắn với なる, đánh dấu mức độ thái quá."
+                ],
+                "dependencies": [
+                  "しかし、世間からの評価や期待に対して → 神経質になりすぎ、: に対して đánh dấu đối tượng của trạng thái quá nhạy cảm."
+                ],
+                "prediction": [
+                  "Chờ diễn biến hoặc hệ quả của việc quá nhạy cảm."
+                ],
+                "updates": [
+                  "Sự đánh giá và kỳ vọng là đối tượng của thái độ nhạy cảm quá mức."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, quá nhạy cảm trước sự đánh giá và kỳ vọng của xã hội…",
+                "reanalysis": []
+              },
+              {
+                "text": "そのせいで常に不安を抱えながら",
+                "meaning": "Và vì thế mà luôn mang nỗi bất an khi…",
+                "grammarSignals": [
+                  "そのせいで chỉ hệ quả bất lợi của việc quá nhạy cảm. ながら đặt sự bất an làm trạng thái đi kèm hành động tiếp theo."
+                ],
+                "dependencies": [
+                  "神経質になりすぎ、 → そのせいで常に不安を抱えながら: そのせいで hồi chỉ việc quá nhạy cảm."
+                ],
+                "prediction": [
+                  "Chờ hành động đi kèm với việc luôn bất an."
+                ],
+                "updates": [
+                  "Quá nhạy cảm dẫn đến việc luôn mang nỗi bất an."
+                ],
+                "logicModality": [
+                  "Quá nhạy cảm dẫn đến việc luôn mang nỗi bất an."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, quá nhạy cảm trước sự đánh giá và kỳ vọng của xã hội, rồi vì thế mà luôn mang nỗi bất an khi…",
+                "reanalysis": []
+              },
+              {
+                "text": "生きていくくらいなら、",
+                "meaning": "Nếu đến mức phải tiếp tục sống như vậy,",
+                "grammarSignals": [
+                  "くらいなら gắn với cả lối sống được miêu tả đến 生きていく."
+                ],
+                "dependencies": [
+                  "そのせいで常に不安を抱えながら → 生きていくくらいなら、: ながら bổ nghĩa cho 生きていく; chuỗi nguyên nhân và hệ quả được gói trong vế くらいなら."
+                ],
+                "prediction": [
+                  "Chờ vế tác giả chọn khi đặt cạnh lối sống ấy."
+                ],
+                "updates": [
+                  "Mạch quá nhạy cảm và bất an trở thành một phương án để so sánh."
+                ],
+                "logicModality": [
+                  "Mạch quá nhạy cảm và bất an trở thành một phương án để so sánh."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, nếu vì quá nhạy cảm trước đánh giá và kỳ vọng của xã hội mà phải sống trong bất an triền miên thì…",
+                "reanalysis": []
+              },
+              {
+                "text": "他人から嫌われるほうが",
+                "meaning": "Thì việc bị người khác ghét…",
+                "grammarSignals": [
+                  "ほうが xác lập phương án đem so. から chỉ phía thực hiện hành động trong câu bị động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ mức đánh giá của tác giả đối với phương án này."
+                ],
+                "updates": [
+                  "Hai vế so sánh đã hiện rõ."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, nếu vì quá nhạy cảm trước đánh giá và kỳ vọng của xã hội mà phải sống trong bất an triền miên, thì việc bị người khác ghét…",
+                "reanalysis": []
+              },
+              {
+                "text": "よほどましである。",
+                "meaning": "Còn đỡ hơn nhiều.",
+                "grammarSignals": [
+                  "よほど chỉ mức chênh lệch lớn đối với まし."
+                ],
+                "dependencies": [
+                  "生きていくくらいなら、 → よほどましである。: くらいなら đặt lối sống bất an làm vế so sánh.",
+                  "他人から嫌われるほうが → よほどましである。: ほうが đánh dấu phương án được đánh giá là đỡ hơn."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Lời đánh giá ưu tiên vế sau so với lối sống được nêu ở くらいなら."
+                ],
+                "logicModality": [
+                  "Lời đánh giá ưu tiên vế sau so với lối sống được nêu ở くらいなら."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, nếu vì quá nhạy cảm trước sự đánh giá và kỳ vọng của xã hội mà cứ phải sống trong lo âu triền miên, thì bị người khác ghét vẫn còn đỡ hơn nhiều.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そもそも他人は、あなたが思っているほどあなたに対して期待などしていない。",
+            "chunks": [
+              {
+                "text": "そもそも他人は、",
+                "meaning": "Xét ngay từ đầu thì người khác,",
+                "grammarSignals": [
+                  "そもそも dẫn trở về nền tảng của vấn đề. は đặt người khác làm chủ đề."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ tác giả điều chỉnh cách nhìn nào về người khác."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét ngay từ đầu thì người khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "あなたが思っているほど",
+                "meaning": "Đến mức mà bạn tưởng,",
+                "grammarSignals": [
+                  "あなたが思っている bổ nghĩa cho ほど và cung cấp mốc để so sánh."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ chính xác điều được so mức độ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Xét ngay từ đầu thì người khác, đến mức mà bạn tưởng…",
+                "reanalysis": []
+              },
+              {
+                "text": "あなたに対して期待などしていない。",
+                "meaning": "Chẳng kỳ vọng vào bạn đến vậy.",
+                "grammarSignals": [
+                  "に対して chỉ đối tượng hướng tới. ほど đi với phủ định していない. など hạ nhẹ tầm quan trọng của 期待."
+                ],
+                "dependencies": [
+                  "そもそも他人は、 → あなたに対して期待などしていない。: 他人は là chủ đề của nhận định về kỳ vọng.",
+                  "あなたが思っているほど → あなたに対して期待などしていない。: ほど đặt mốc so sánh cho 期待などしていない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Kỳ vọng thực tế được hạ xuống so với mức người đọc hình dung."
+                ],
+                "logicModality": [
+                  "Kỳ vọng thực tế được hạ xuống so với mức người đọc hình dung."
+                ],
+                "cumulativeMeaning": "Xét ngay từ đầu, người khác chẳng kỳ vọng ở bạn đến mức bạn tưởng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "誰もが皆、自分のことで頭がいっぱいで、他人のことなど気にかけてはいない。",
+            "chunks": [
+              {
+                "text": "誰もが皆、",
+                "meaning": "Ai nấy đều,",
+                "grammarSignals": [
+                  "誰もが đi với 皆 để nhấn mạnh phạm vi bao quát."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Chờ việc ai nấy đều làm hoặc trạng thái chung của họ."
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Ai nấy đều…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分のことで頭がいっぱいで、",
+                "meaning": "Đầu óc đầy chuyện của chính mình,",
+                "grammarSignals": [
+                  "で trong 自分のことで chỉ nội dung chiếm hết đầu óc. で sau いっぱい nối sang phần nhận định tiếp theo."
+                ],
+                "dependencies": [
+                  "誰もが皆、 → 自分のことで頭がいっぱいで、: 誰もが皆 xác định những người mà 自分 quy về, đồng thời làm chủ thể xuyên suốt."
+                ],
+                "prediction": [
+                  "Chờ xem trạng thái này dẫn tới nhận định gì về sự chú ý của họ."
+                ],
+                "updates": [
+                  "自分 quy về từng người trong 誰もが皆."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Ai nấy đều bận tâm hết đầu óc vì chuyện của chính mình…",
+                "reanalysis": []
+              },
+              {
+                "text": "他人のことなど気にかけてはいない。",
+                "meaning": "Chẳng để tâm tới chuyện người khác.",
+                "grammarSignals": [
+                  "など hạ mức chú ý dành cho chuyện người khác. 気にかけてはいない phủ định trạng thái để tâm."
+                ],
+                "dependencies": [
+                  "自分のことで頭がいっぱいで、 → 他人のことなど気にかけてはいない。: Trạng thái bận chuyện mình giải thích cho vị ngữ về sự ít để tâm."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Việc đầu óc đầy chuyện riêng giải thích sự ít để tâm tới chuyện người khác."
+                ],
+                "logicModality": [
+                  "Việc đầu óc đầy chuyện riêng giải thích sự ít để tâm tới chuyện người khác."
+                ],
+                "cumulativeMeaning": "Ai nấy đều bận tâm hết đầu óc vì chuyện của chính mình và chẳng để tâm tới chuyện người khác.",
+                "reanalysis": []
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "「自分の悪い部分を露にすると、嫌われたり、敬遠されたりするのではないか」という不安は、もちろんあるだろう。",
+            "modifiers": [
+              "Toàn bộ đoạn trong 「」 xác định nội dung của 不安 thông qua という."
+            ],
+            "negationScope": [
+              "のではないか nằm trong lời trích, diễn đạt nỗi e ngại có thể bị ghét hoặc bị xa lánh khi để lộ mặt xấu. ない trong công thức hỏi này không phủ định 嫌われる hay 敬遠される và không xác quyết hệ quả sẽ xảy ra. もちろんあるだろう là nhận định bên ngoài lời trích về sự tồn tại của nỗi lo."
+            ],
+            "conditions": [
+              "～すると nằm bên trong lời trích, nối việc để lộ mặt xấu với hệ quả mà người ta e ngại."
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "のではないか là câu hỏi phỏng đoán của người lo. だろう nằm ngoài lời trích, ở nhận định của tác giả về sự tồn tại của nỗi lo."
+            ],
+            "dependencies": [
+              "「自分の悪い部分を露にすると、 → 嫌われたり、敬遠されたりするのではないか」: Điều kiện và hệ quả bên trong nỗi lo.",
+              "part-1 (điều kiện) và part-2 (hệ quả được e ngại) hợp thành toàn bộ lời trích. Mũi tên từ cuối lời trích đến という不安は、 biểu thị cả nội dung ấy bổ nghĩa cho 不安 qua という.",
+              "という不安は、 → もちろんあるだろう。: 不安は là chủ đề của nhận định tồn tại."
+            ],
+            "presentation": {
+              "skeleton": "「～と、～のではないか」という不安は、あるだろう。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "「自分の悪い部分を露にすると、",
+                  "role": "Điều kiện bên trong lời trích dẫn"
+                },
+                {
+                  "id": "part-2",
+                  "text": "嫌われたり、敬遠されたりするのではないか」",
+                  "role": "Hệ quả bị lo ngại"
+                },
+                {
+                  "id": "part-3",
+                  "text": "という不安は、",
+                  "role": "という gắn toàn bộ lời trích, gồm cả điều kiện lẫn hệ quả bị lo ngại, làm nội dung cho 不安. は đưa nỗi lo này làm chủ đề."
+                },
+                {
+                  "id": "part-4",
+                  "text": "もちろんあるだろう。",
+                  "role": "Vị ngữ tồn tại và suy đoán"
+                }
+              ],
+              "scope": {
+                "label": "引用・推量",
+                "explanation": "Mũi tên điều kiện nối hai phần bên trong lời trích: để lộ mặt xấu và e rằng sẽ bị ghét hoặc xa lánh. Mũi tên sang という不安 gắn cả lời trích với 不安. もちろんあるだろう thừa nhận rằng nỗi lo ấy hẳn là có."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "「自分の悪い部分を露にすると、",
+                    "x": 38,
+                    "y": 12,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "嫌われたり、敬遠されたりするのではないか」",
+                    "x": 38,
+                    "y": 78,
+                    "width": 284,
+                    "height": 58
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "という不安は、",
+                    "x": 38,
+                    "y": 160,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "もちろんあるだろう。",
+                    "x": 38,
+                    "y": 226,
+                    "width": 284,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "condition",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 280
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "見せ方がまずいと、実際にそうなる危険性もないとは言えない。",
+            "modifiers": [
+              "実際にそうなる xác định nguy cơ xảy ra chuyện gì."
+            ],
+            "negationScope": [
+              "Phủ định trong ない thuộc mệnh đề được dẫn. Phủ định trong 言えない chi phối khả năng nói rằng nguy cơ không có."
+            ],
+            "conditions": [
+              "見せ方がまずいと là điều kiện có thể làm phát sinh nguy cơ."
+            ],
+            "contrast": [],
+            "logic": [],
+            "modality": [
+              "ないとは言えない biểu thị không thể loại trừ nguy cơ."
+            ],
+            "dependencies": [
+              "見せ方がまずいと、 → ないとは言えない。: Cách để lộ thiếu khéo léo đặt điều kiện cho nhận định về nguy cơ.",
+              "実際にそうなる危険性も → ないとは言えない。: 危険性も là đề mục của mệnh đề phủ định được dẫn."
+            ],
+            "presentation": {
+              "skeleton": "～と、そうなる危険性もないとは言えない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "見せ方がまずいと、",
+                  "role": "Điều kiện"
+                },
+                {
+                  "id": "part-2",
+                  "text": "実際にそうなる危険性も",
+                  "role": "Nguy cơ được nêu làm đề mục"
+                },
+                {
+                  "id": "part-3",
+                  "text": "ないとは言えない。",
+                  "role": "Phủ định khả năng khẳng định mệnh đề phủ định"
+                }
+              ],
+              "scope": {
+                "label": "否定の範囲",
+                "explanation": "ない phủ định sự tồn tại của nguy cơ. とは言えない phủ định khả năng khẳng định mệnh đề ấy, nên nguy cơ vẫn có thể xảy ra."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "見せ方がまずいと、",
+                    "x": 38,
+                    "y": 12,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "実際にそうなる危険性も",
+                    "x": 38,
+                    "y": 78,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "ないとは言えない。",
+                    "x": 38,
+                    "y": 144,
+                    "width": 284,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "condition",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 335,
+                        "y": 33
+                      },
+                      {
+                        "x": 335,
+                        "y": 165
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 198
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "しかし、世間からの評価や期待に対して神経質になりすぎ、そのせいで常に不安を抱えながら生きていくくらいなら、他人から嫌われるほうがよほどましである。",
+            "modifiers": [
+              "世間からの xác định nguồn của 評価や期待. 常に bổ nghĩa cho việc mang nỗi bất an."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "くらいなら có phạm vi toàn bộ viễn cảnh sống tiếp trong nỗi bất an do quá nhạy cảm."
+            ],
+            "contrast": [
+              "しかし chuyển từ chỗ thừa nhận rủi ro sang cân nhắc chi phí của việc quá nhạy cảm."
+            ],
+            "logic": [
+              "Chuỗi nguyên nhân: nhạy cảm quá mức → bất an thường trực → phải sống trong trạng thái ấy. Chuỗi này là chuẩn để đánh giá vế bị ghét."
+            ],
+            "modality": [
+              "ほうがよほどまし là đánh giá tương đối trong phép so sánh vừa đặt ra."
+            ],
+            "dependencies": [
+              "しかし、世間からの評価や期待に対して → 神経質になりすぎ、: に対して đánh dấu đối tượng của trạng thái quá nhạy cảm.",
+              "神経質になりすぎ、 → そのせいで常に不安を抱えながら: そのせいで hồi chỉ việc quá nhạy cảm.",
+              "そのせいで常に不安を抱えながら → 生きていくくらいなら、: ながら bổ nghĩa cho 生きていく; chuỗi nguyên nhân và hệ quả được gói trong vế くらいなら.",
+              "生きていくくらいなら、 → よほどましである。: くらいなら đặt lối sống bất an làm vế so sánh.",
+              "他人から嫌われるほうが → よほどましである。: ほうが đánh dấu phương án được đánh giá là đỡ hơn."
+            ],
+            "presentation": {
+              "skeleton": "しかし、～になりすぎ、そのせいで～ながら生きていくくらいなら、～ほうがよほどましである。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "しかし、世間からの評価や期待に対して",
+                  "role": "Chuyển hướng và đối tượng của thái độ"
+                },
+                {
+                  "id": "part-2",
+                  "text": "神経質になりすぎ、",
+                  "role": "Trạng thái quá mức"
+                },
+                {
+                  "id": "part-3",
+                  "text": "そのせいで常に不安を抱えながら",
+                  "role": "Hệ quả và trạng thái đi kèm"
+                },
+                {
+                  "id": "part-4",
+                  "text": "生きていくくらいなら、",
+                  "role": "Vế điều kiện đưa vào so sánh"
+                },
+                {
+                  "id": "part-5",
+                  "text": "他人から嫌われるほうが",
+                  "role": "Vế còn lại và chủ thể của đánh giá"
+                },
+                {
+                  "id": "part-6",
+                  "text": "よほどましである。",
+                  "role": "Đánh giá tương đối"
+                }
+              ],
+              "scope": {
+                "label": "比較判断",
+                "explanation": "Mũi tên hồi chỉ cho thấy その trong そのせいで trỏ về việc quá nhạy cảm trước đánh giá và kỳ vọng. せいで đánh dấu hệ quả bất lợi: vì quá nhạy cảm mà luôn bất an. くらいなら lấy toàn bộ lối sống bất an đó làm vế đem so; bị người khác ghét được đánh giá là còn đỡ hơn nhiều."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "しかし、世間からの評価や期待に対して",
+                    "x": 38,
+                    "y": 12,
+                    "width": 284,
+                    "height": 58
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "神経質になりすぎ、",
+                    "x": 38,
+                    "y": 94,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "そのせいで常に不安を抱えながら",
+                    "x": 38,
+                    "y": 160,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-4",
+                    "text": "生きていくくらいなら、",
+                    "x": 38,
+                    "y": 226,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-5",
+                    "text": "他人から嫌われるほうが",
+                    "x": 38,
+                    "y": 292,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-6",
+                    "text": "よほどましである。",
+                    "x": 38,
+                    "y": 358,
+                    "width": 284,
+                    "height": 42
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "reference",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-3",
+                    "to": "part-4",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-4",
+                    "to": "part-6",
+                    "kind": "condition",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 347,
+                        "y": 247
+                      },
+                      {
+                        "x": 347,
+                        "y": 379
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-5",
+                    "to": "part-6",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 412
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "そもそも他人は、あなたが思っているほどあなたに対して期待などしていない。",
+            "modifiers": [
+              "あなたが思っている làm chuẩn so sánh với kỳ vọng thực tế."
+            ],
+            "negationScope": [
+              "～ほど～ない phủ định việc đạt tới mức người đọc tưởng tượng."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "そもそも củng cố phán đoán ở câu trước bằng cách xét lại tiền đề về mức độ người khác kỳ vọng."
+            ],
+            "modality": [],
+            "dependencies": [
+              "そもそも他人は、 → あなたに対して期待などしていない。: 他人は là chủ đề của nhận định về kỳ vọng.",
+              "あなたが思っているほど → あなたに対して期待などしていない。: ほど đặt mốc so sánh cho 期待などしていない."
+            ],
+            "presentation": {
+              "skeleton": "他人は、あなたが思っているほどあなたに対して期待などしていない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "そもそも他人は、",
+                  "role": "Chuyển về tiền đề và đặt chủ đề"
+                },
+                {
+                  "id": "part-2",
+                  "text": "あなたが思っているほど",
+                  "role": "Chuẩn mức độ"
+                },
+                {
+                  "id": "part-3",
+                  "text": "あなたに対して期待などしていない。",
+                  "role": "Vị ngữ phủ định theo thang độ"
+                }
+              ],
+              "scope": {
+                "label": "否定の範囲",
+                "explanation": "ほど đặt mức kỳ vọng mà người đọc tưởng là chuẩn so sánh. Phủ định hạ mức kỳ vọng thực tế xuống dưới chuẩn tưởng tượng ấy."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "そもそも他人は、",
+                    "x": 38,
+                    "y": 12,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "あなたが思っているほど",
+                    "x": 38,
+                    "y": 78,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "あなたに対して期待などしていない。",
+                    "x": 38,
+                    "y": 144,
+                    "width": 284,
+                    "height": 58
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 335,
+                        "y": 33
+                      },
+                      {
+                        "x": 335,
+                        "y": 173
+                      }
+                    ]
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 214
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "誰もが皆、自分のことで頭がいっぱいで、他人のことなど気にかけてはいない。",
+            "modifiers": [],
+            "negationScope": [
+              "気にかけてはいない phủ định hành vi để tâm đến 他人のこと."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Tập trung vào chuyện của mình lý giải vì sao mức chú ý dành cho người khác thấp."
+            ],
+            "modality": [],
+            "dependencies": [
+              "誰もが皆、 → 自分のことで頭がいっぱいで、: 誰もが皆 xác định những người mà 自分 quy về, đồng thời làm chủ thể xuyên suốt.",
+              "自分のことで頭がいっぱいで、 → 他人のことなど気にかけてはいない。: Trạng thái bận chuyện mình giải thích cho vị ngữ về sự ít để tâm."
+            ],
+            "presentation": {
+              "skeleton": "誰もが皆、～で頭がいっぱいで、～など気にかけてはいない。",
+              "components": [
+                {
+                  "id": "part-1",
+                  "text": "誰もが皆、",
+                  "role": "Chủ thể khái quát"
+                },
+                {
+                  "id": "part-2",
+                  "text": "自分のことで頭がいっぱいで、",
+                  "role": "Trạng thái và mối nối giải thích"
+                },
+                {
+                  "id": "part-3",
+                  "text": "他人のことなど気にかけてはいない。",
+                  "role": "Vị ngữ phủ định"
+                }
+              ],
+              "scope": {
+                "label": "理由・否定",
+                "explanation": "で nối việc bận tâm chuyện của chính mình với sự ít để tâm tới chuyện của người khác. Phủ định thuộc 気にかけてはいない."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "part-1",
+                    "text": "誰もが皆、",
+                    "x": 38,
+                    "y": 12,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-2",
+                    "text": "自分のことで頭がいっぱいで、",
+                    "x": 38,
+                    "y": 78,
+                    "width": 284,
+                    "height": 42
+                  },
+                  {
+                    "id": "part-3",
+                    "text": "他人のことなど気にかけてはいない。",
+                    "x": 38,
+                    "y": 144,
+                    "width": 284,
+                    "height": 58
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "part-1",
+                    "to": "part-2",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  },
+                  {
+                    "from": "part-2",
+                    "to": "part-3",
+                    "kind": "dependency",
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": []
+                  }
+                ],
+                "height": 214
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. Nêu và thừa nhận nỗi lo bị xa lánh khi để lộ mặt xấu.",
+            "Câu 2. Thừa nhận rủi ro thực tế trong một điều kiện cụ thể.",
+            "Câu 3. Chuyển sang phán đoán chính bằng cách cân nhắc hai phương án.",
+            "Câu 4. Xét lại tiền đề rằng người khác kỳ vọng nhiều ở mình.",
+            "Câu 5. Giải thích sự chú ý ít ỏi của người khác bằng việc họ bận tâm chuyện riêng."
+          ],
+          "argument": [
+            "Tác giả bắt đầu bằng mối lo có thể hiểu được và để ngỏ rủi ro khi cách thể hiện thiếu khéo léo.",
+            "しかし chuyển trọng tâm sang cái giá của việc quá nhạy cảm: sống trong lo âu thường trực. Tác giả so cái giá ấy với việc bị người khác ghét.",
+            "そもそも mở phần xét lại tiền đề: người khác ít kỳ vọng vào mình hơn mình tưởng vì họ bận lo chuyện riêng."
+          ],
+          "authorView": "Không cần sống trong lo âu vì quá bận tâm đến đánh giá và kỳ vọng của xã hội.",
+          "implications": [
+            "Thừa nhận rủi ro bị ghét vẫn tương thích với việc giảm sự bận tâm quá mức. Phán đoán so sánh chỉ có ý nghĩa với chuẩn mà くらいなら đặt ra."
+          ],
+          "relationships": [
+            "そうなる hồi chỉ việc bị ghét hoặc bị xa lánh ở Câu 1. そのせいで hồi chỉ sự quá nhạy cảm ở Câu 3.",
+            "Câu 4–5 giải thích vì sao kỳ vọng và sự chú ý thực tế của người khác thấp hơn mình tưởng."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "懸念と現実の可能性"
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "しかし：許容できる代償の比較"
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "そもそも：期待の前提を見直す"
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "他人が期待しない理由"
+            }
+          ]
+        },
+        "questionAnalysis": {
+          "type": "筆者の主張",
+          "evidence": [
+            {
+              "quote": "見せ方がまずいと、実際にそうなる危険性もないとは言えない。",
+              "note": "Rủi ro có điều kiện được thừa nhận làm nền cho bước chuyển sau đó."
+            },
+            {
+              "quote": "世間からの評価や期待に対して神経質になりすぎ、そのせいで常に不安を抱えながら生きていくくらいなら、他人から嫌われるほうがよほどましである。",
+              "note": "Kết luận so sánh trực tiếp: cái giá của một đời lo âu vì quá nhạy cảm còn tệ hơn bị ghét."
+            },
+            {
+              "quote": "あなたが思っているほどあなたに対して期待などしていない。",
+              "note": "Căn cứ để không cần sống quá bận tâm đến kỳ vọng từ bên ngoài."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "Lấy rủi ro ở đoạn đầu thành kết luận khái quát về sự khó khăn khi muốn sống mà không bị ghét. Trọng tâm của tác giả là cái giá của việc quá bận tâm tới đánh giá và kỳ vọng.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "Đúng. Câu có しかし hạ thấp giá trị của việc sống triền miên trong lo âu vì đánh giá và kỳ vọng. Hai câu cuối giải thích rằng mức người khác kỳ vọng và để tâm thấp hơn mình hình dung.",
+              "errorCodes": []
+            },
+            {
+              "id": "3",
+              "explanation": "Đảo chiều một khả năng thành lời bảo đảm. Tác giả chỉ nói cách để lộ thiếu khéo léo có thể dẫn đến bị ghét. Bài không cho phép suy ra rằng che mặt xấu sẽ bảo đảm tránh được việc ấy.",
+              "errorCodes": [
+                "E05",
+                "E08"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "Thêm việc chủ động để lộ mặt xấu như một cách sống thảnh thơi. Vế được đánh giá là còn đỡ hơn chỉ là bị ghét, trong phép so với viễn cảnh sống triền miên trong bất an đã nêu ở くらいなら.",
+              "errorCodes": [
+                "E05",
+                "E08",
+                "E09"
+              ]
+            }
+          ],
+          "errorCodes": [
+            "E05",
+            "E08",
+            "E09"
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "露にする",
+              "explanation": "あらわにする. Để lộ điều trước đó còn giấu hoặc chưa biểu lộ.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "敬遠する",
+              "explanation": "けいえんする. Tránh tiếp xúc hoặc giữ khoảng cách.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "神経質",
+              "explanation": "しんけいしつ. Quá nhạy cảm hoặc hay lo về những điều mình để tâm.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "よほどまし",
+              "explanation": "Còn đỡ hơn nhiều so với phương án đem đặt cạnh.",
+              "errorCodes": [
+                "E01",
+                "E05"
+              ]
+            },
+            {
+              "term": "気にかける",
+              "explanation": "Để tâm, dành sự chú ý hoặc quan tâm tới việc gì.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～ないとは言えない",
+              "explanation": "Không thể nói rằng điều ấy không có. Giữ hai tầng phủ định và chừa khả năng xảy ra.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～くらいなら、～ほうがまし",
+              "explanation": "Nếu đến mức phải chọn viễn cảnh A, thì B còn đỡ hơn. Đọc hết vế A trước khi diễn giải mức đánh giá ở B.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～ほど～ない",
+              "explanation": "Mức thực tế không đạt đến chuẩn nêu ở ほど. Trong bài, chuẩn là mức mà người đọc tưởng người khác kỳ vọng.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "term": "～など",
+              "explanation": "Trong 期待など và 他人のことなど, など góp phần hạ thấp tầm quan trọng của đối tượng.",
+              "errorCodes": [
+                "E05"
+              ]
+            }
+          ],
+          "summary": "Tác giả thừa nhận rằng việc để lộ mặt xấu có thể khiến mình bị ghét. Tuy vậy, sống trong lo âu vì quá nhạy cảm với đánh giá của xã hội còn tệ hơn, nhất là khi người khác không kỳ vọng và để tâm nhiều như mình tưởng.",
+          "checklist": [
+            {
+              "text": "Tách nỗi sợ trong 「」 khỏi lời thừa nhận của tác giả sau という不安.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            },
+            {
+              "text": "Nêu hai vế được so sánh và dựng lại chuỗi nhạy cảm quá mức → lo âu thường xuyên.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Giải thích vai trò của そもそも và xác định chuẩn của ほど.",
+              "errorCodes": [
+                "E05",
+                "E09"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

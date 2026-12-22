@@ -40,3 +40,16 @@ Checkpoint `ec4bd2446bb7340d1ca71cf073be280f6f3f25f5`. Ảnh theo đường dẫ
 | B05-S04 | 15 | Xác nhận p015 bắt đầu 問題9・中文. Batch 05 chỉ lưu Q45–48 từ p011–p014. |
 
 Đáp án Q45–48 là ④③②③ theo `mondai-08.json` và `answers.json` tại checkpoint Master Library. Trang 29 là trang tham chiếu của PDF đáp án riêng.
+
+## Batch 06 · N1・2023-12・問題8
+
+| Mã | Trang PDF | Đối chiếu và cách lưu |
+|---|---|---|
+| B06-S01 | 11 | Giữ 金槌 trong thân bài. Furigana かなづち được lưu ở mục từ vựng. Chỉ dẫn in `(1)から(4)` khớp bốn bài. |
+| B06-S02 | 12 | Đọc 正一様 theo ảnh p012 và sửa dạng trích xuất 正一樣. |
+| B06-S03 | 12 | Giữ phần dẫn, thông tin người nhận, tiêu đề, ngày giờ, lời xưng hô, các đoạn trong thư và chữ ký. Chỉ phân tích câu dẫn và bảy câu trong nội dung thư. |
+| B06-S04 | 13 | Giữ các đoạn văn, dấu ngoặc trích dẫn và chú thích 万人受け. |
+| B06-S05 | 14 | Khôi phục hai đoạn chữ dọc theo cột từ phải sang trái. Giữ chữ 露 trong thân bài và cách đọc あらわ trong mục từ vựng. |
+| B06-S06 | 15 | p015 bắt đầu 問題9・中文 và không thuộc phạm vi Batch 06. |
+
+Đáp án ②④①② khớp `mondai-08.json` và `answers.json` tại checkpoint Master Library. Nguồn đáp án tham chiếu trang 28 của PDF bảng đáp án.
