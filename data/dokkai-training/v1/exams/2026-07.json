@@ -40958,6 +40958,4894 @@
         "P03-S07: Q57 ➀ chuẩn hóa thành ① theo ảnh.",
         "Answer key 223 theo Master Library; PDF đáp án riêng p33 chưa truy cập được."
       ]
+    },
+    {
+      "passageId": "n1-2026-07-s11-p01",
+      "questionId": "n1-2026-07-q60",
+      "number": 60,
+      "passage": "A\n\nやりたい仕事のために必死に努力している時に、行き詰まりを感じることがある。そういう時にまずすべきことは、なぜそのような状態になっているのかを考えることだ。必要な知識やスキルが足りていないのかもしれないし、これまでの努力のしかたが間違っていたのかもしれない。原因を把握し、自分にできることはすべてやってみる。もちろん、最善を尽くしたとしても成功できない可能性もある。しかし、努力を通して身につけたことこそが自分の強みになるのだ。その努力は、いつか別の道に進むことになっても生きてくるだろう。\n\n行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、そう簡単に努力するのをやめてしまったらよい結果には結びつかない。まずは一つの分野で努力し続けることが重要だ。\n\nB\n\n人は必死になって努力をしていると、どうしても一つのことしか目に入らなくなりがちです。それはそれで間違っていませんし、努力とはそういうものだと思います。\n\nしかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。（中略）\n\nもちろん、方向転換して成功するためには、その別の分野に手を出す以前にどれだけ努力していたかが大切です。そこでつくった蓄積がなければ、別の分野へ移ったところでそれが武器になることはありません。単純にまた一からやり直しになるだけで、余計時間がかかり、混迷していくことになるでしょう。でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+      "question": "行き詰まった時の対処のしかたについて、A と B はどのように述べているか。",
+      "options": [
+        {
+          "id": "1",
+          "text": "A も B も、原因を把握したうえで、異なるやり方で取り組んでみるべきだと述べている。"
+        },
+        {
+          "id": "2",
+          "text": "A も B も、一つの分野にこだわらず、新しいことに挑戦してもいいと述べている。"
+        },
+        {
+          "id": "3",
+          "text": "A は自分に対処できることをすべてやってみたほうがいいと述べ、B はこれまでに身につけたことを生かせる分野を探すべきだと述べている。"
+        },
+        {
+          "id": "4",
+          "text": "A はうまくいかない原因を追究するべきだと述べ、B は思い切ってほかの分野にチャレンジしてもいいと述べている。"
+        }
+      ],
+      "correctAnswer": "4",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          26,
+          27
+        ],
+        "images": [
+          "images/2026-07/p026.webp",
+          "images/2026-07/p027.webp"
+        ],
+        "answerPages": [
+          33
+        ]
+      },
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "やりたい仕事のために必死に努力している時に、行き詰まりを感じることがある。",
+            "chunks": [
+              {
+                "text": "やりたい仕事のために必死に努力している時に、",
+                "meaning": "Vào lúc đang hết sức cố gắng vì công việc mình muốn làm…",
+                "grammarSignals": [
+                  "やりたい bổ nghĩa cho 仕事; ために chỉ mục đích, 時に dựng khung thời gian."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Trong thời gian ấy, hiện tượng nào được nêu?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Vào lúc đang hết sức cố gắng vì công việc mình muốn làm…",
+                "reanalysis": []
+              },
+              {
+                "text": "行き詰まりを感じることがある。",
+                "meaning": "Có lúc cảm thấy bế tắc.",
+                "grammarSignals": [
+                  "を nối 行き詰まり với 感じる; ことがある nêu khả năng xảy ra đôi lúc."
+                ],
+                "dependencies": [
+                  "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                ],
+                "logicModality": [
+                  "ことがある: có lúc, không phải luôn luôn."
+                ],
+                "cumulativeMeaning": "Khi đang cố hết sức vì công việc mình muốn làm, có lúc ta cảm thấy bế tắc.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そういう時にまずすべきことは、なぜそのような状態になっているのかを考えることだ。",
+            "chunks": [
+              {
+                "text": "そういう時にまずすべきことは、",
+                "meaning": "Việc nên làm trước tiên khi ấy…",
+                "grammarSignals": [
+                  "そういう chỉ lúc bế tắc; べき bổ nghĩa こと; は mở chủ đề."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Việc nào sẽ điền vào vị trí sau は?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "そういう chỉ lúc bế tắc; べき bổ nghĩa こと; は mở chủ đề."
+                ],
+                "cumulativeMeaning": "Khi rơi vào bế tắc như vừa nêu, việc nên làm trước tiên là…",
+                "reanalysis": []
+              },
+              {
+                "text": "なぜそのような状態になっているのかを考えることだ。",
+                "meaning": "Suy nghĩ tại sao mình lâm vào tình trạng đó.",
+                "grammarSignals": [
+                  "なぜ～のか là câu hỏi lồng, を nối với 考える; ことだ định danh việc cần làm."
+                ],
+                "dependencies": [
+                  "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                ],
+                "logicModality": [
+                  "べき: ưu tiên chẩn đoán."
+                ],
+                "cumulativeMeaning": "Khi bế tắc, trước hết cần nghĩ vì sao mình lại ở trong tình trạng ấy.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "必要な知識やスキルが足りていないのかもしれないし、これまでの努力のしかたが間違っていたのかもしれない。",
+            "chunks": [
+              {
+                "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                "meaning": "Có thể còn thiếu kiến thức hay kỹ năng cần thiết…",
+                "grammarSignals": [
+                  "足りていない phủ định trạng thái đủ; かもしれない đánh dấu giả thuyết; し còn mở liệt kê."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vế し sẽ bổ sung giả thuyết nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "足りていない phủ định trạng thái đủ; かもしれない đánh dấu giả thuyết; し còn mở liệt kê."
+                ],
+                "cumulativeMeaning": "Một khả năng là kiến thức hoặc kỹ năng cần thiết còn thiếu…",
+                "reanalysis": []
+              },
+              {
+                "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                "meaning": "Cũng có thể cách cố gắng lâu nay chưa đúng.",
+                "grammarSignals": [
+                  "これまでの努力の bổ nghĩa cho しかた; かもしれない giữ vế thứ hai ở mức giả thuyết."
+                ],
+                "dependencies": [
+                  "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                ],
+                "logicModality": [
+                  "かもしれない áp riêng cho cả hai giả thuyết."
+                ],
+                "cumulativeMeaning": "Có thể còn thiếu kiến thức hay kỹ năng cần thiết, cũng có thể cách nỗ lực lâu nay chưa đúng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "原因を把握し、自分にできることはすべてやってみる。",
+            "chunks": [
+              {
+                "text": "原因を把握し、",
+                "meaning": "Nắm được nguyên nhân…",
+                "grammarSignals": [
+                  "を đánh dấu đối tượng của 把握する; dạng し nối hành động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Hành động nào tiếp theo sau bước nắm nguyên nhân?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết nắm được nguyên nhân…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分にできることはすべてやってみる。",
+                "meaning": "Thử làm mọi điều trong khả năng.",
+                "grammarSignals": [
+                  "自分にできる bổ nghĩa cho こと; すべて giới hạn tập hành động ấy; てみる chỉ thử làm."
+                ],
+                "dependencies": [
+                  "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                ],
+                "prediction": [],
+                "updates": [
+                  "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                ],
+                "logicModality": [
+                  "てみる: thử làm, không bảo đảm kết quả."
+                ],
+                "cumulativeMeaning": "Nắm được nguyên nhân rồi thử làm hết những gì mình có thể làm.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "もちろん、最善を尽くしたとしても成功できない可能性もある。",
+            "chunks": [
+              {
+                "text": "もちろん、最善を尽くしたとしても",
+                "meaning": "Dĩ nhiên, ngay cả giả sử đã làm hết sức…",
+                "grammarSignals": [
+                  "としても nêu giả định nhượng bộ; もちろん báo phần thừa nhận."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì vẫn có thể xảy ra bất chấp giả định ấy?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "としても nêu giả định nhượng bộ; もちろん báo phần thừa nhận."
+                ],
+                "cumulativeMeaning": "Dĩ nhiên, kể cả giả sử đã dốc hết sức…",
+                "reanalysis": []
+              },
+              {
+                "text": "成功できない可能性もある。",
+                "meaning": "Vẫn có khả năng không thành công.",
+                "grammarSignals": [
+                  "できない phủ định khả năng thành công trong mệnh đề bổ nghĩa 可能性; もある thừa nhận khả năng ấy tồn tại."
+                ],
+                "dependencies": [
+                  "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                ],
+                "logicModality": [
+                  "可能性もある: thừa nhận khả năng thất bại."
+                ],
+                "cumulativeMeaning": "Dĩ nhiên, ngay cả khi đã làm hết sức thì vẫn có thể không thành công.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "しかし、努力を通して身につけたことこそが自分の強みになるのだ。",
+            "chunks": [
+              {
+                "text": "しかし、努力を通して身につけたことこそが",
+                "meaning": "Tuy nhiên, chính những điều đạt được qua nỗ lực…",
+                "grammarSignals": [
+                  "を通して chỉ quá trình; 身につけた bổ nghĩa こと; こそが nhấn chủ ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vị ngữ sẽ đánh giá những gì đã rèn được như thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, chính những gì rèn được qua nỗ lực…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分の強みになるのだ。",
+                "meaning": "Trở thành thế mạnh của bản thân.",
+                "grammarSignals": [
+                  "に chỉ trạng thái kết quả của なる; のだ nhấn lời giải thích."
+                ],
+                "dependencies": [
+                  "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, chính những gì rèn được qua nỗ lực trở thành thế mạnh của mình.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "その努力は、いつか別の道に進むことになっても生きてくるだろう。",
+            "chunks": [
+              {
+                "text": "その努力は、いつか別の道に進むことになっても",
+                "meaning": "Những nỗ lực ấy, ngay cả nếu sau này phải đi con đường khác…",
+                "grammarSignals": [
+                  "その hồi chỉ nỗ lực vừa nêu; ことになる diễn đạt diễn biến; ても nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vị ngữ sẽ nêu điều gì vẫn đúng khi đổi đường?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Về nỗ lực ấy, ngay cả nếu về sau chuyển sang con đường khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "生きてくるだろう。",
+                "meaning": "Có lẽ sẽ phát huy giá trị.",
+                "grammarSignals": [
+                  "生きてくる dùng nghĩa phát huy tác dụng; だろう biểu thị nhận định dự đoán."
+                ],
+                "dependencies": [
+                  "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                ],
+                "logicModality": [
+                  "だろう: dự đoán lợi ích."
+                ],
+                "cumulativeMeaning": "Những nỗ lực ấy có lẽ vẫn phát huy tác dụng ngay cả nếu sau này đi con đường khác.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、そう簡単に努力するのをやめてしまったらよい結果には結びつかない。",
+            "chunks": [
+              {
+                "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                "meaning": "Có ý kiến cho rằng khi bế tắc cứ dứt khoát chuyển lĩnh vực, nhưng…",
+                "grammarSignals": [
+                  "時は dựng bối cảnh bên trong quan điểm; ばいい là lời khuyên được dẫn qua という; が báo đối chiếu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Sau が, tác giả sẽ đối chiếu với điều gì?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Có cả ý kiến nói gặp bế tắc thì cứ dứt khoát đổi lĩnh vực, nhưng…",
+                "reanalysis": []
+              },
+              {
+                "text": "そう簡単に努力するのをやめてしまったら",
+                "meaning": "Nếu dễ dàng thôi cố gắng như thế…",
+                "grammarSignals": [
+                  "のを danh hóa hành động nỗ lực làm đối tượng của やめる; たら mở điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Hệ quả nào được gắn với việc thôi cố gắng quá dễ dàng?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù có ý kiến khuyên đổi lĩnh vực, nếu dễ dàng từ bỏ nỗ lực như vậy…",
+                "reanalysis": []
+              },
+              {
+                "text": "よい結果には結びつかない。",
+                "meaning": "Sẽ không dẫn tới kết quả tốt.",
+                "grammarSignals": [
+                  "には nêu đích kết quả dưới phủ định 結びつかない."
+                ],
+                "dependencies": [
+                  "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A.",
+                  "Vế やめてしまったら là điều kiện của 結びつかない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế やめてしまったら là điều kiện của 結びつかない."
+                ],
+                "logicModality": [
+                  "ばいい là khuyến nghị của quan điểm được dẫn."
+                ],
+                "cumulativeMeaning": "Dù có ý kiến khuyên đổi lĩnh vực khi bế tắc, nếu dễ dàng thôi nỗ lực như vậy thì sẽ không dẫn tới kết quả tốt.",
+                "reanalysis": [
+                  "Quan điểm đổi ngay ở đầu câu là ý kiến được dẫn. Vế kết xác định lời phản biện của A."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "まずは一つの分野で努力し続けることが重要だ。",
+            "chunks": [
+              {
+                "text": "まずは一つの分野で努力し続けることが",
+                "meaning": "Trước hết, việc tiếp tục nỗ lực trong một lĩnh vực…",
+                "grammarSignals": [
+                  "まずは đánh dấu ưu tiên; し続ける chỉ tiếp diễn; ことが danh hóa và đánh dấu chủ ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Tác giả đánh giá việc ấy thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết, việc tiếp tục nỗ lực trong một lĩnh vực…",
+                "reanalysis": []
+              },
+              {
+                "text": "重要だ。",
+                "meaning": "Là điều quan trọng.",
+                "grammarSignals": [
+                  "重要だ là vị ngữ đánh giá cụm việc đứng trước が."
+                ],
+                "dependencies": [
+                  "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                ],
+                "logicModality": [
+                  "重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+                ],
+                "cumulativeMeaning": "Trước hết, tiếp tục nỗ lực trong một lĩnh vực là điều quan trọng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人は必死になって努力をしていると、どうしても一つのことしか目に入らなくなりがちです。",
+            "chunks": [
+              {
+                "text": "人は必死になって努力をしていると、",
+                "meaning": "Khi người ta dốc sức cố gắng…",
+                "grammarSignals": [
+                  "人は mở chủ đề mới của B; と mở bối cảnh có xu hướng đi kèm."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Xu hướng nào xuất hiện trong bối cảnh đó?"
+                ],
+                "updates": [
+                  "Rời phần A và bắt đầu mô hình lập luận riêng của B; chưa suy ra lập trường của B từ A."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "B: Khi người ta dốc sức cố gắng…",
+                "reanalysis": []
+              },
+              {
+                "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                "meaning": "Có xu hướng chỉ còn để mắt tới một việc.",
+                "grammarSignals": [
+                  "しか kết hợp なく giới hạn phạm vi chú ý; がち nói xu hướng, không phải quy luật tất yếu."
+                ],
+                "dependencies": [
+                  "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                ],
+                "logicModality": [
+                  "がち: xu hướng."
+                ],
+                "cumulativeMeaning": "Theo B, khi dốc sức cố gắng, người ta dễ chỉ còn để mắt tới một việc.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "それはそれで間違っていませんし、努力とはそういうものだと思います。",
+            "chunks": [
+              {
+                "text": "それはそれで間違っていませんし、",
+                "meaning": "Xét riêng điều ấy thì không sai…",
+                "grammarSignals": [
+                  "それ hồi chỉ xu hướng ở câu trước; ません phủ định sai; し nối thêm nhận xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "B còn đánh giá điều đó như thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "それ hồi chỉ xu hướng ở câu trước; ません phủ định sai; し nối thêm nhận xét."
+                ],
+                "cumulativeMeaning": "Riêng trạng thái tập trung vừa nêu thì không có gì sai…",
+                "reanalysis": []
+              },
+              {
+                "text": "努力とはそういうものだと思います。",
+                "meaning": "Tôi nghĩ nỗ lực vốn là như vậy.",
+                "grammarSignals": [
+                  "とは nêu khái niệm; と dẫn mệnh đề そういうものだ làm nội dung của 思います."
+                ],
+                "dependencies": [
+                  "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                ],
+                "prediction": [],
+                "updates": [
+                  "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                ],
+                "logicModality": [
+                  "と思います đánh dấu quan điểm B."
+                ],
+                "cumulativeMeaning": "Riêng tình trạng ấy không sai, và B nghĩ nỗ lực vốn có mặt như vậy.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "しかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。",
+            "chunks": [
+              {
+                "text": "しかし、どうしてもそれが実らなかったり、",
+                "meaning": "Tuy nhiên, nếu nỗ lực mãi không đơm kết quả…",
+                "grammarSignals": [
+                  "しかし báo chuyển hướng; それ chỉ nỗ lực; たり mở liệt kê tình huống."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "たり còn chờ tình huống nào đi cùng?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "しかし báo chuyển hướng; それ chỉ nỗ lực; たり mở liệt kê tình huống."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, có trường hợp nỗ lực mãi vẫn không sinh kết quả…",
+                "reanalysis": []
+              },
+              {
+                "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                "meaning": "Hoặc lúc bế tắc đến mức không biết tiếp theo nên làm gì…",
+                "grammarSignals": [
+                  "何をしていいのか là câu hỏi lồng trong わからない; たりした時 gom hai tình huống."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Trong những lúc ấy, B nêu cách ứng xử nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "何をしていいのか là câu hỏi lồng trong わからない; たりした時 gom hai tình huống."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, khi nỗ lực mãi không có kết quả hoặc bế tắc không biết phải làm gì tiếp…",
+                "reanalysis": []
+              },
+              {
+                "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                "meaning": "Việc thử linh hoạt đổi hướng sang lĩnh vực khác cũng…",
+                "grammarSignals": [
+                  "て chỉ cách thức; てみる nêu thử; のも danh hóa và mở nhận định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Đổi hướng sẽ được đánh giá ở mức nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "て chỉ cách thức; てみる nêu thử; のも danh hóa và mở nhận định."
+                ],
+                "cumulativeMeaning": "Trong những lúc ấy, việc linh hoạt thử đổi sang lĩnh vực khác cũng…",
+                "reanalysis": []
+              },
+              {
+                "text": "一つの方法です。",
+                "meaning": "Là một cách.",
+                "grammarSignals": [
+                  "一つ giới hạn đây là một cách trong số các cách có thể."
+                ],
+                "dependencies": [
+                  "Hai tình huống たり được gom dưới 時.",
+                  "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá.",
+                  "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                ],
+                "logicModality": [
+                  "一つの方法 chỉ nêu một phương án."
+                ],
+                "cumulativeMeaning": "Khi cố mãi không có kết quả hoặc bế tắc không biết làm gì tiếp, linh hoạt thử đổi lĩnh vực là một cách.",
+                "reanalysis": [
+                  "Thừa nhận sự tập trung ở đoạn trước không loại khả năng thử đổi hướng khi bế tắc."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "もちろん、方向転換して成功するためには、その別の分野に手を出す以前にどれだけ努力していたかが大切です。",
+            "chunks": [
+              {
+                "text": "もちろん、方向転換して成功するためには、",
+                "meaning": "Dĩ nhiên, để đổi hướng và thành công…",
+                "grammarSignals": [
+                  "ためには mở mục đích và khung nêu điều kiện cần xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì được nêu là quan trọng cho mục tiêu ấy?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dĩ nhiên, để thành công khi đổi hướng…",
+                "reanalysis": []
+              },
+              {
+                "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                "meaning": "Mức độ nỗ lực trước khi bước sang lĩnh vực khác…",
+                "grammarSignals": [
+                  "以前に đặt mốc trước khi chuyển; どれだけ～か là câu hỏi lồng làm chủ ngữ qua が."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Mức nỗ lực trước đó được đánh giá thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Để thành công khi đổi hướng, mức độ nỗ lực trước khi bước sang lĩnh vực mới…",
+                "reanalysis": []
+              },
+              {
+                "text": "大切です。",
+                "meaning": "Rất quan trọng.",
+                "grammarSignals": [
+                  "大切です đánh giá toàn bộ mệnh đề どれだけ～か."
+                ],
+                "dependencies": [
+                  "ためには dựng mục đích cho phép đánh giá điều kiện nền.",
+                  "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                ],
+                "logicModality": [
+                  "大切です nêu tầm quan trọng, không bảo đảm thành công."
+                ],
+                "cumulativeMeaning": "Để thành công khi đổi hướng, mức độ đã nỗ lực trước khi bước sang lĩnh vực mới là điều quan trọng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そこでつくった蓄積がなければ、別の分野へ移ったところでそれが武器になることはありません。",
+            "chunks": [
+              {
+                "text": "そこでつくった蓄積がなければ、",
+                "meaning": "Nếu không có tích lũy đã tạo ở lĩnh vực trước…",
+                "grammarSignals": [
+                  "そこで chỉ lĩnh vực trước khi đổi; つくった bổ nghĩa 蓄積; なければ mở điều kiện thiếu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Thiếu vốn đó sẽ dẫn đến kết quả gì?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "そこで chỉ lĩnh vực trước khi đổi; つくった bổ nghĩa 蓄積; なければ mở điều kiện thiếu."
+                ],
+                "cumulativeMeaning": "Nếu không có vốn tích lũy đã tạo ở lĩnh vực trước…",
+                "reanalysis": []
+              },
+              {
+                "text": "別の分野へ移ったところで",
+                "meaning": "Dẫu có chuyển sang lĩnh vực khác…",
+                "grammarSignals": [
+                  "たところで báo nhượng bộ, hàm ý sự đổi chỗ không đủ để giải quyết thiếu hụt."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì vẫn không thay đổi sau chuyển hướng?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "たところで báo nhượng bộ, hàm ý sự đổi chỗ không đủ để giải quyết thiếu hụt."
+                ],
+                "cumulativeMeaning": "Nếu không có tích lũy trước đó, dẫu có chuyển sang lĩnh vực khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "それが武器になることはありません。",
+                "meaning": "Cái vốn ấy không thể thành lợi thế.",
+                "grammarSignals": [
+                  "それ hồi chỉ phần tích lũy; ことはありません phủ định việc trở thành 武器."
+                ],
+                "dependencies": [
+                  "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器.",
+                  "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                ],
+                "prediction": [],
+                "updates": [
+                  "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu thiếu vốn tích lũy ở lĩnh vực trước thì chuyển sang lĩnh vực khác cũng không có vốn ấy làm lợi thế.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "単純にまた一からやり直しになるだけで、余計時間がかかり、混迷していくことになるでしょう。",
+            "chunks": [
+              {
+                "text": "単純にまた一からやり直しになるだけで、",
+                "meaning": "Chỉ đơn thuần phải làm lại từ đầu…",
+                "grammarSignals": [
+                  "一から chỉ điểm xuất phát; だけ giới hạn lợi ích của việc đổi hướng trong tình huống trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "B còn dự đoán hệ quả nào của việc làm lại?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong tình huống thiếu tích lũy, chỉ đơn thuần phải làm lại từ đầu…",
+                "reanalysis": []
+              },
+              {
+                "text": "余計時間がかかり、",
+                "meaning": "Mất thêm thời gian…",
+                "grammarSignals": [
+                  "余計 bổ nghĩa mức thời gian; かかり nối tiếp nhận xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vế nối còn nêu hệ quả nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Chỉ phải làm lại từ đầu, mất thêm thời gian…",
+                "reanalysis": []
+              },
+              {
+                "text": "混迷していくことになるでしょう。",
+                "meaning": "Có lẽ sẽ ngày càng rơi vào rối ren.",
+                "grammarSignals": [
+                  "ていく chỉ diễn tiến; ことになるでしょう dự đoán kết cục."
+                ],
+                "dependencies": [
+                  "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn.",
+                  "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                ],
+                "prediction": [],
+                "updates": [
+                  "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                ],
+                "logicModality": [
+                  "でしょう dự đoán kết cục."
+                ],
+                "cumulativeMeaning": "Nếu đổi hướng mà thiếu vốn, chỉ phải làm lại từ đầu, tốn thêm thời gian và có lẽ sẽ càng rối ren.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+            "chunks": [
+              {
+                "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                "meaning": "Nhưng nếu thực sự cố gắng và nắm vững lĩnh vực cũ…",
+                "grammarSignals": [
+                  "でも đối chiếu; もし và いれば mở giả định có vốn; しっかりと bổ nghĩa 身につける."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vốn vững ấy sẽ được đặt vào tình huống nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "でも đối chiếu; もし và いれば mở giả định có vốn; しっかりと bổ nghĩa 身につける."
+                ],
+                "cumulativeMeaning": "Trái lại, nếu đã thực sự cố gắng và nắm vững lĩnh vực cũ…",
+                "reanalysis": []
+              },
+              {
+                "text": "別の分野への挑戦を果たした時、",
+                "meaning": "Khi thực hiện được thử thách ở lĩnh vực khác…",
+                "grammarSignals": [
+                  "別の分野への bổ nghĩa 挑戦; 時 đặt mốc áp dụng."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vốn trước đó có thể đem lại điều gì ở mốc này?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu đã nắm vững lĩnh vực cũ, khi thực hiện được thử thách ở lĩnh vực khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "それがとても大きな武器となることがあるのです。",
+                "meaning": "Vốn ấy có thể trở thành lợi thế rất lớn.",
+                "grammarSignals": [
+                  "それ chỉ những gì đã nắm vững; ことがある nêu khả năng; のです đóng lời giải thích."
+                ],
+                "dependencies": [
+                  "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế.",
+                  "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                ],
+                "prediction": [],
+                "updates": [
+                  "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                ],
+                "logicModality": [
+                  "ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+                ],
+                "cumulativeMeaning": "Nếu đã thật sự nắm vững lĩnh vực cũ, khi thử sức ở lĩnh vực khác, vốn ấy có thể trở thành một lợi thế rất lớn.",
+                "reanalysis": [
+                  "Sau trường hợp thiếu vốn, điều kiện có vốn làm thay đổi kết quả có thể đạt khi chuyển."
+                ]
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "努力している時に、行き詰まりを感じることがある。",
+            "modifiers": [
+              "やりたい → 仕事",
+              "努力している → 時"
+            ],
+            "dependencies": [
+              "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "時に dựng mốc đang nỗ lực."
+            ],
+            "contrast": [],
+            "logic": [
+              "Nêu hiện tượng bế tắc trong khi nỗ lực."
+            ],
+            "modality": [
+              "ことがある: có lúc, không phải luôn luôn."
+            ],
+            "presentation": {
+              "skeleton": "努力している時に、行き詰まりを感じることがある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "やりたい仕事のために必死に努力している時に、",
+                  "role": "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                },
+                {
+                  "id": "c2",
+                  "text": "行き詰まりを感じることがある。",
+                  "role": "を nối 行き詰まり với 感じる; ことがある nêu khả năng xảy ra đôi lúc."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある. 時に dựng mốc đang nỗ lực. ことがある: có lúc, không phải luôn luôn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "やりたい仕事のために必死に努力している時に、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "行き詰まりを感じることがある。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "まずすべきことは、なぜ～のかを考えることだ。",
+            "modifiers": [
+              "そういう → 時",
+              "まずすべき → こと",
+              "そのような → 状態"
+            ],
+            "dependencies": [
+              "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Đề xuất trước hết tìm nguyên nhân."
+            ],
+            "modality": [
+              "べき: ưu tiên chẩn đoán."
+            ],
+            "presentation": {
+              "skeleton": "まずすべきことは、なぜ～のかを考えることだ。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "そういう時にまずすべきことは、",
+                  "role": "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                },
+                {
+                  "id": "c2",
+                  "text": "なぜそのような状態になっているのかを考えることだ。",
+                  "role": "なぜ～のか là câu hỏi lồng, を nối với 考える; ことだ định danh việc cần làm."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは. べき: ưu tiên chẩn đoán."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "そういう時にまずすべきことは、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "なぜそのような状態になっているのかを考えることだ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "知識やスキルが足りていないのかもしれないし、しかたが間違っていたのかもしれない。",
+            "modifiers": [
+              "必要な → 知識・スキル",
+              "これまでの努力の → しかた"
+            ],
+            "dependencies": [
+              "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+            ],
+            "negationScope": [
+              "足りていない chỉ thiếu mức cần thiết; hai vế đều nằm dưới phỏng đoán."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Nêu hai giả thuyết chẩn đoán."
+            ],
+            "modality": [
+              "かもしれない áp riêng cho cả hai giả thuyết."
+            ],
+            "presentation": {
+              "skeleton": "知識やスキルが足りていないのかもしれないし、しかたが間違っていたのかもしれない。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                  "role": "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                },
+                {
+                  "id": "c2",
+                  "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                  "role": "これまでの努力の bổ nghĩa cho しかた; かもしれない giữ vế thứ hai ở mức giả thuyết."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng. かもしれない áp riêng cho cả hai giả thuyết."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "原因を把握し、できることはすべてやってみる。",
+            "modifiers": [
+              "自分にできる → こと",
+              "すべて → やってみる"
+            ],
+            "dependencies": [
+              "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Từ chẩn đoán sang hành động trong tầm sức."
+            ],
+            "modality": [
+              "てみる: thử làm, không bảo đảm kết quả."
+            ],
+            "presentation": {
+              "skeleton": "原因を把握し、できることはすべてやってみる。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "原因を把握し、",
+                  "role": "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                },
+                {
+                  "id": "c2",
+                  "text": "自分にできることはすべてやってみる。",
+                  "role": "自分にできる bổ nghĩa cho こと; すべて giới hạn tập hành động ấy; てみる chỉ thử làm."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể. てみる: thử làm, không bảo đảm kết quả."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "原因を把握し、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c2",
+                    "text": "自分にできることはすべてやってみる。",
+                    "x": 28,
+                    "y": 103,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "sequence",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "最善を尽くしたとしても成功できない可能性もある。",
+            "modifiers": [
+              "成功できない → 可能性"
+            ],
+            "dependencies": [
+              "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+            ],
+            "negationScope": [
+              "成功できない bổ nghĩa 可能性; chỉ nêu khả năng không thành công."
+            ],
+            "conditions": [
+              "としても nhượng bộ giả định đã làm hết sức."
+            ],
+            "contrast": [
+              "もちろん thừa nhận khả năng thất bại."
+            ],
+            "logic": [
+              "Thừa nhận giới hạn của nỗ lực."
+            ],
+            "modality": [
+              "可能性もある: thừa nhận khả năng thất bại."
+            ],
+            "presentation": {
+              "skeleton": "最善を尽くしたとしても成功できない可能性もある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "もちろん、最善を尽くしたとしても",
+                  "role": "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                },
+                {
+                  "id": "c2",
+                  "text": "成功できない可能性もある。",
+                  "role": "できない phủ định khả năng thành công trong mệnh đề bổ nghĩa 可能性; もある thừa nhận khả năng ấy tồn tại."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính. としても nhượng bộ giả định đã làm hết sức. 可能性もある: thừa nhận khả năng thất bại."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "もちろん、最善を尽くしたとしても",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "成功できない可能性もある。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "身につけたことこそが自分の強みになる。",
+            "modifiers": [
+              "努力を通して → 身につけた",
+              "身につけた → こと"
+            ],
+            "dependencies": [
+              "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "しかし chuyển từ kết quả bất định sang thế mạnh tích lũy."
+            ],
+            "logic": [
+              "Đối lập với khả năng thất bại bằng giá trị tích lũy."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "身につけたことこそが自分の強みになる。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "しかし、努力を通して身につけたことこそが",
+                  "role": "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                },
+                {
+                  "id": "c2",
+                  "text": "自分の強みになるのだ。",
+                  "role": "に chỉ trạng thái kết quả của なる; のだ nhấn lời giải thích."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "しかし、努力を通して身につけたことこそが",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "自分の強みになるのだ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 7,
+            "structure": "その努力は、別の道に進むことになっても生きてくるだろう。",
+            "modifiers": [
+              "その → 努力",
+              "別の → 道"
+            ],
+            "dependencies": [
+              "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "ても nhượng bộ giả định sẽ đi con đường khác."
+            ],
+            "contrast": [],
+            "logic": [
+              "Mở rộng giá trị đã tích lũy sang con đường khác."
+            ],
+            "modality": [
+              "だろう: dự đoán lợi ích."
+            ],
+            "presentation": {
+              "skeleton": "その努力は、別の道に進むことになっても生きてくるだろう。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "その努力は、いつか別の道に進むことになっても",
+                  "role": "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                },
+                {
+                  "id": "c2",
+                  "text": "生きてくるだろう。",
+                  "role": "生きてくる dùng nghĩa phát huy tác dụng; だろう biểu thị nhận định dự đoán."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ. ても nhượng bộ giả định sẽ đi con đường khác. だろう: dự đoán lợi ích."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "その努力は、いつか別の道に進むことになっても",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "生きてくるだろう。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 8,
+            "structure": "方向転換すればいいという考えもあるが、やめてしまったらよい結果には結びつかない。",
+            "modifiers": [
+              "行き詰まりを感じた → 時",
+              "方向転換すればいいという → 考え",
+              "そう簡単に → やめる"
+            ],
+            "dependencies": [
+              "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A.",
+              "Vế やめてしまったら là điều kiện của 結びつかない."
+            ],
+            "negationScope": [
+              "結びつかない áp vào điều kiện bỏ nỗ lực quá dễ dàng."
+            ],
+            "conditions": [
+              "ばいい nằm trong lời dẫn; たら mới mở điều kiện cho kết luận của A."
+            ],
+            "contrast": [
+              "が chuyển từ quan điểm được dẫn sang phản biện bỏ nỗ lực quá dễ."
+            ],
+            "logic": [
+              "Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng."
+            ],
+            "modality": [
+              "ばいい là khuyến nghị của quan điểm được dẫn."
+            ],
+            "presentation": {
+              "skeleton": "方向転換すればいいという考えもあるが、やめてしまったらよい結果には結びつかない。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                  "role": "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A."
+                },
+                {
+                  "id": "c2",
+                  "text": "そう簡単に努力するのをやめてしまったら",
+                  "role": "Vế やめてしまったら là điều kiện của 結びつかない."
+                },
+                {
+                  "id": "c3",
+                  "text": "よい結果には結びつかない。",
+                  "role": "には nêu đích kết quả dưới phủ định 結びつかない."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A. Vế やめてしまったら là điều kiện của 結びつかない. ばいい nằm trong lời dẫn; たら mới mở điều kiện cho kết luận của A. ばいい là khuyến nghị của quan điểm được dẫn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c2",
+                    "text": "そう簡単に努力するのをやめてしまったら",
+                    "x": 28,
+                    "y": 143,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "よい結果には結びつかない。",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 64
+                      },
+                      {
+                        "x": 326,
+                        "y": 290
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 334
+              }
+            }
+          },
+          {
+            "sentence": 9,
+            "structure": "まずは一つの分野で努力し続けることが重要だ。",
+            "modifiers": [
+              "一つの分野で → 努力し続ける"
+            ],
+            "dependencies": [
+              "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Kết luận của A về thứ tự ưu tiên."
+            ],
+            "modality": [
+              "重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+            ],
+            "presentation": {
+              "skeleton": "まずは一つの分野で努力し続けることが重要だ。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "まずは一つの分野で努力し続けることが",
+                  "role": "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                },
+                {
+                  "id": "c2",
+                  "text": "重要だ。",
+                  "role": "重要だ là vị ngữ đánh giá cụm việc đứng trước が."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ. 重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "まずは一つの分野で努力し続けることが",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "重要だ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 10,
+            "structure": "努力していると、一つのことしか目に入らなくなりがちです。",
+            "modifiers": [
+              "必死になって → 努力をしている",
+              "一つのことしか → 目に入らなく"
+            ],
+            "dependencies": [
+              "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+            ],
+            "negationScope": [
+              "しか…なく hạn chế đối tượng chú ý ở một việc, がち giảm sức khẳng định."
+            ],
+            "conditions": [
+              "と nối bối cảnh với xu hướng."
+            ],
+            "contrast": [],
+            "logic": [
+              "B mở lập luận riêng bằng xu hướng thu hẹp tầm nhìn."
+            ],
+            "modality": [
+              "がち: xu hướng."
+            ],
+            "presentation": {
+              "skeleton": "努力していると、一つのことしか目に入らなくなりがちです。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "人は必死になって努力をしていると、",
+                  "role": "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                },
+                {
+                  "id": "c2",
+                  "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                  "role": "しか kết hợp なく giới hạn phạm vi chú ý; がち nói xu hướng, không phải quy luật tất yếu."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち. と nối bối cảnh với xu hướng. がち: xu hướng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "人は必死になって努力をしていると、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 11,
+            "structure": "それは間違っていませんし、努力とはそういうものだと思います。",
+            "modifiers": [
+              "そういう → もの"
+            ],
+            "dependencies": [
+              "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+            ],
+            "negationScope": [
+              "間違っていません phủ định đánh giá sai đối với trạng thái ở B1."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "B không xem trạng thái tập trung ấy là sai."
+            ],
+            "modality": [
+              "と思います đánh dấu quan điểm B."
+            ],
+            "presentation": {
+              "skeleton": "それは間違っていませんし、努力とはそういうものだと思います。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "それはそれで間違っていませんし、",
+                  "role": "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                },
+                {
+                  "id": "c2",
+                  "text": "努力とはそういうものだと思います。",
+                  "role": "とは nêu khái niệm; と dẫn mệnh đề そういうものだ làm nội dung của 思います."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy. と思います đánh dấu quan điểm B."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "それはそれで間違っていませんし、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "努力とはそういうものだと思います。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 12,
+            "structure": "結果が出なかったり、行き詰まったりした時、方向転換してみるのも一つの方法です。",
+            "modifiers": [
+              "何をしていいのか → わからない",
+              "頭を柔軟にして → 方向転換してみる"
+            ],
+            "dependencies": [
+              "Hai tình huống たり được gom dưới 時.",
+              "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá.",
+              "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+            ],
+            "negationScope": [
+              "実らない và わからない là hai tình huống trong vế 時."
+            ],
+            "conditions": [
+              "Hai vế たり cùng thuộc phạm vi 時."
+            ],
+            "contrast": [
+              "しかし chuyển từ thừa nhận sự tập trung sang cách ứng xử khi bế tắc."
+            ],
+            "logic": [
+              "B đề xuất đổi hướng như một khả năng trong bế tắc."
+            ],
+            "modality": [
+              "一つの方法 chỉ nêu một phương án."
+            ],
+            "presentation": {
+              "skeleton": "結果が出なかったり、行き詰まったりした時、方向転換してみるのも一つの方法です。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "しかし、どうしてもそれが実らなかったり、",
+                  "role": "Hai tình huống たり được gom dưới 時."
+                },
+                {
+                  "id": "c2",
+                  "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                  "role": "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá."
+                },
+                {
+                  "id": "c3",
+                  "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                  "role": "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                },
+                {
+                  "id": "c4",
+                  "text": "一つの方法です。",
+                  "role": "一つ giới hạn đây là một cách trong số các cách có thể."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Hai tình huống たり được gom dưới 時. Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá. Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です. Hai vế たり cùng thuộc phạm vi 時. 一つの方法 chỉ nêu một phương án."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "しかし、どうしてもそれが実らなかったり、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c3",
+                    "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c4",
+                    "text": "一つの方法です。",
+                    "x": 28,
+                    "y": 369,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  },
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 332,
+                        "y": 177
+                      },
+                      {
+                        "x": 332,
+                        "y": 403
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c2",
+                    "to": "c4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c3",
+                    "to": "c4"
+                  }
+                ],
+                "height": 447
+              }
+            }
+          },
+          {
+            "sentence": 13,
+            "structure": "成功するためには、以前にどれだけ努力していたかが大切です。",
+            "modifiers": [
+              "その別の分野に手を出す → 以前",
+              "どれだけ → 努力していた"
+            ],
+            "dependencies": [
+              "ためには dựng mục đích cho phép đánh giá điều kiện nền.",
+              "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "ためには dựng mục đích thành công khi đổi hướng."
+            ],
+            "contrast": [],
+            "logic": [
+              "Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công."
+            ],
+            "modality": [
+              "大切です nêu tầm quan trọng, không bảo đảm thành công."
+            ],
+            "presentation": {
+              "skeleton": "成功するためには、以前にどれだけ努力していたかが大切です。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "もちろん、方向転換して成功するためには、",
+                  "role": "ためには dựng mục đích cho phép đánh giá điều kiện nền."
+                },
+                {
+                  "id": "c2",
+                  "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                  "role": "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                },
+                {
+                  "id": "c3",
+                  "text": "大切です。",
+                  "role": "大切です đánh giá toàn bộ mệnh đề どれだけ～か."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "ためには dựng mục đích cho phép đánh giá điều kiện nền. Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です. ためには dựng mục đích thành công khi đổi hướng. 大切です nêu tầm quan trọng, không bảo đảm thành công."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "もちろん、方向転換して成功するためには、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "大切です。",
+                    "x": 28,
+                    "y": 236,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 270
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 14,
+            "structure": "蓄積がなければ、移ったところで武器になることはありません。",
+            "modifiers": [
+              "そこでつくった → 蓄積"
+            ],
+            "dependencies": [
+              "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器.",
+              "たところで là nhượng bộ gắn với phủ định ở vế chính."
+            ],
+            "negationScope": [
+              "なければ phủ định có tích lũy; ことはありません phủ định việc vốn ấy thành lợi thế trong điều kiện này."
+            ],
+            "conditions": [
+              "なければ mở điều kiện thiếu vốn; たところで nêu chuyển hướng giả định bất chấp điều kiện đó."
+            ],
+            "contrast": [],
+            "logic": [
+              "Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "蓄積がなければ、移ったところで武器になることはありません。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "そこでつくった蓄積がなければ、",
+                  "role": "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器."
+                },
+                {
+                  "id": "c2",
+                  "text": "別の分野へ移ったところで",
+                  "role": "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                },
+                {
+                  "id": "c3",
+                  "text": "それが武器になることはありません。",
+                  "role": "それ hồi chỉ phần tích lũy; ことはありません phủ định việc trở thành 武器."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器. たところで là nhượng bộ gắn với phủ định ở vế chính. なければ mở điều kiện thiếu vốn; たところで nêu chuyển hướng giả định bất chấp điều kiện đó."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "そこでつくった蓄積がなければ、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "別の分野へ移ったところで",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c3",
+                    "text": "それが武器になることはありません。",
+                    "x": 28,
+                    "y": 216,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 260
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 15,
+            "structure": "一からやり直しになるだけで、余計時間がかかり、混迷することになるでしょう。",
+            "modifiers": [
+              "一から → やり直しになる",
+              "余計 → 時間がかかる"
+            ],
+            "dependencies": [
+              "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn.",
+              "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Nêu hệ quả dự kiến của đổi hướng thiếu vốn."
+            ],
+            "modality": [
+              "でしょう dự đoán kết cục."
+            ],
+            "presentation": {
+              "skeleton": "一からやり直しになるだけで、余計時間がかかり、混迷することになるでしょう。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "単純にまた一からやり直しになるだけで、",
+                  "role": "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn."
+                },
+                {
+                  "id": "c2",
+                  "text": "余計時間がかかり、",
+                  "role": "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                },
+                {
+                  "id": "c3",
+                  "text": "混迷していくことになるでしょう。",
+                  "role": "ていく chỉ diễn tiến; ことになるでしょう dự đoán kết cục."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn. 時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận. でしょう dự đoán kết cục."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "単純にまた一からやり直しになるだけで、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "余計時間がかかり、",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c3",
+                    "text": "混迷していくことになるでしょう。",
+                    "x": 28,
+                    "y": 216,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 260
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 16,
+            "structure": "身につけていれば、別分野に挑戦した時、武器となることがある。",
+            "modifiers": [
+              "しっかりと → 身につける",
+              "別の分野への → 挑戦",
+              "とても大きな → 武器"
+            ],
+            "dependencies": [
+              "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế.",
+              "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "もし…ていれば mở giả định có vốn; 時 nêu mốc phát huy lợi thế."
+            ],
+            "contrast": [
+              "でも đối chiếu với trường hợp thiếu tích lũy."
+            ],
+            "logic": [
+              "Kết luận có điều kiện về giá trị chuyển giao."
+            ],
+            "modality": [
+              "ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+            ],
+            "presentation": {
+              "skeleton": "身につけていれば、別分野に挑戦した時、武器となることがある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                  "role": "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế."
+                },
+                {
+                  "id": "c2",
+                  "text": "別の分野への挑戦を果たした時、",
+                  "role": "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                },
+                {
+                  "id": "c3",
+                  "text": "それがとても大きな武器となることがあるのです。",
+                  "role": "それ chỉ những gì đã nắm vững; ことがある nêu khả năng; のです đóng lời giải thích."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế. 時 đặt thời điểm ứng dụng của vốn đã nắm vững. もし…ていれば mở giả định có vốn; 時 nêu mốc phát huy lợi thế. ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c2",
+                    "text": "別の分野への挑戦を果たした時、",
+                    "x": 28,
+                    "y": 143,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "それがとても大きな武器となることがあるのです。",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 64
+                      },
+                      {
+                        "x": 326,
+                        "y": 300
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 354
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. A · Nêu hiện tượng bế tắc trong khi nỗ lực.",
+            "Câu 2. A · Đề xuất trước hết tìm nguyên nhân.",
+            "Câu 3. A · Nêu hai giả thuyết chẩn đoán.",
+            "Câu 4. A · Từ chẩn đoán sang hành động trong tầm sức.",
+            "Câu 5. A · Thừa nhận giới hạn của nỗ lực.",
+            "Câu 6. A · Đối lập với khả năng thất bại bằng giá trị tích lũy.",
+            "Câu 7. A · Mở rộng giá trị đã tích lũy sang con đường khác.",
+            "Câu 8. A · Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng.",
+            "Câu 9. A · Kết luận của A về thứ tự ưu tiên.",
+            "Câu 10. B · B mở lập luận riêng bằng xu hướng thu hẹp tầm nhìn.",
+            "Câu 11. B · B không xem trạng thái tập trung ấy là sai.",
+            "Câu 12. B · B đề xuất đổi hướng như một khả năng trong bế tắc.",
+            "Câu 13. B · Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công.",
+            "Câu 14. B · Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế.",
+            "Câu 15. B · Nêu hệ quả dự kiến của đổi hướng thiếu vốn.",
+            "Câu 16. B · Kết luận có điều kiện về giá trị chuyển giao."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "Đề xuất trước hết tìm nguyên nhân."
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "Nêu hai giả thuyết chẩn đoán."
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "Từ chẩn đoán sang hành động trong tầm sức."
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "Thừa nhận giới hạn của nỗ lực."
+            },
+            {
+              "from": "Câu 5",
+              "to": "Câu 6",
+              "relation": "Đối lập với khả năng thất bại bằng giá trị tích lũy."
+            },
+            {
+              "from": "Câu 6",
+              "to": "Câu 7",
+              "relation": "Mở rộng giá trị đã tích lũy sang con đường khác."
+            },
+            {
+              "from": "Câu 7",
+              "to": "Câu 8",
+              "relation": "Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng."
+            },
+            {
+              "from": "Câu 8",
+              "to": "Câu 9",
+              "relation": "Kết luận của A về thứ tự ưu tiên."
+            },
+            {
+              "from": "Câu 10",
+              "to": "Câu 11",
+              "relation": "B không xem trạng thái tập trung ấy là sai."
+            },
+            {
+              "from": "Câu 11",
+              "to": "Câu 12",
+              "relation": "B đề xuất đổi hướng như một khả năng trong bế tắc."
+            },
+            {
+              "from": "Câu 12",
+              "to": "Câu 13",
+              "relation": "Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công."
+            },
+            {
+              "from": "Câu 13",
+              "to": "Câu 14",
+              "relation": "Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế."
+            },
+            {
+              "from": "Câu 14",
+              "to": "Câu 15",
+              "relation": "Nêu hệ quả dự kiến của đổi hướng thiếu vốn."
+            },
+            {
+              "from": "Câu 15",
+              "to": "Câu 16",
+              "relation": "Kết luận có điều kiện về giá trị chuyển giao."
+            }
+          ],
+          "argument": [
+            "A (1–9), dòng riêng L3.03: bế tắc → chẩn đoán nguyên nhân → thử hết lựa chọn trong tầm sức → chấp nhận giới hạn thành công → tích lũy thế mạnh → ưu tiên bền bỉ trước khi bỏ.",
+            "B (10–16), dòng riêng L3.03: nỗ lực thu hẹp chú ý → công nhận sự tập trung → khi không có kết quả, đổi hướng là một cách → sau （中略）, mức tích lũy cũ quyết định việc chuyển hướng có lợi hay phải làm lại."
+          ],
+          "relationships": [
+            "Điểm đối chiếu là cách ứng xử trước bế tắc: A ưu tiên chẩn đoán và cố gắng trong lĩnh vực hiện tại; B chấp nhận thử đổi hướng khi không tiến triển.",
+            "A → B là đổi người phát ngôn, không phải liên kết nhân quả. （中略） đánh dấu phần bị lược của B và không được tái dựng.",
+            "Tương đương liên văn bản (diễn giải): A「強み」 ↔ B「武器」 chỉ lợi thế; A「別の道」 ↔ B「別の分野」 chỉ bối cảnh mới; A「努力を通して身につけたこと」 ↔ năng lực được tích lũy và nắm vững ở B."
+          ],
+          "authorView": "A: trước hết tìm nguyên nhân và bền bỉ. B: nếu bế tắc, linh hoạt thử đổi lĩnh vực là một phương án. Cả hai nhìn nhận giá trị có thể chuyển giao của vốn đã rèn được.",
+          "implications": [
+            "Không có đối lập tuyệt đối: A thừa nhận một ngày có thể đổi đường, B đặt trọng tâm vào nỗ lực trước khi đổi.",
+            "Giữ sức khẳng định: dự đoán だろう của A và khả năng ことがある của B không phải bảo đảm thành công."
+          ]
+        },
+        "questionAnalysis": {
+          "type": "統合理解・相違点",
+          "errorCodes": [
+            "E07",
+            "E08",
+            "E09"
+          ],
+          "evidence": [
+            {
+              "quote": "そういう時にまずすべきことは、なぜそのような状態になっているのかを考えることだ。",
+              "note": "A2 · A ưu tiên tìm nguyên nhân."
+            },
+            {
+              "quote": "原因を把握し、自分にできることはすべてやってみる。",
+              "note": "A4 · A thử hết việc trong khả năng."
+            },
+            {
+              "quote": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、そう簡単に努力するのをやめてしまったらよい結果には結びつかない。",
+              "note": "A8 · Đổi hướng là quan điểm A dẫn lại; A phản biện việc bỏ quá dễ."
+            },
+            {
+              "quote": "まずは一つの分野で努力し続けることが重要だ。",
+              "note": "A9 · A ưu tiên bền bỉ trong một lĩnh vực."
+            },
+            {
+              "quote": "しかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。",
+              "note": "B3 · B chấp nhận thử đổi lĩnh vực như một cách."
+            },
+            {
+              "quote": "でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+              "note": "B7 · B nói vốn cũ có thể thành lợi thế sau khi đổi, không buộc tìm lĩnh vực phù hợp."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "A2 ủng hộ phần tìm nguyên nhân và A3 chỉ giả thuyết phương pháp cũ có thể sai, chưa buộc dùng cách khác. B3 đưa ra đổi lĩnh vực như một phương án, không đòi tìm nguyên nhân rồi đổi phương pháp. も…も và べき nói quá cả phạm vi lẫn sức khẳng định. T05 theo Registry.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "A8 nêu lời khuyên đổi lĩnh vực như một quan điểm được dẫn lại rồi phản biện việc bỏ quá dễ; A9 đặt ưu tiên ở nỗ lực trong một lĩnh vực. B3 cho phép thử đổi hướng, nhưng chỉ trong tình huống đang xét. T08 áp vào việc lấy quan điểm A dẫn lại làm lập trường A, không phải nhãn chung cho mọi nhầm lẫn A/B.",
+              "errorCodes": [
+                "E07",
+                "E08"
+              ]
+            },
+            {
+              "id": "3",
+              "explanation": "A4 xác nhận nên thử mọi việc trong khả năng. B7 nói vốn rèn được có thể trở thành lợi thế khi sang lĩnh vực khác; không có yêu cầu phải tìm lĩnh vực nào sử dụng được vốn ấy. Một nửa đúng không đủ: mệnh đề B thêm nghĩa vụ べき không có trong bài. T05 theo Registry.",
+              "errorCodes": [
+                "E08",
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "A2 xác nhận nên tìm nguyên nhân trước; B3 cho phép linh hoạt thử đổi lĩnh vực khi bế tắc. べき giữ độ ưu tiên của A còn してもいい phù hợp với 一つの方法 của B. Đây là khác biệt trên cùng trục ứng xử, không phải đối lập tuyệt đối.",
+              "errorCodes": []
+            }
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "行き詰まり",
+              "explanation": "いきづまり: tình trạng bế tắc.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "潔く",
+              "explanation": "いさぎよく: dứt khoát. Ở A8 nằm trong quan điểm được dẫn.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "蓄積",
+              "explanation": "ちくせき: vốn đã tích lũy trước khi đổi lĩnh vực.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "武器",
+              "explanation": "ぶき: lợi thế theo nghĩa bóng ở B.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "混迷",
+              "explanation": "こんめい: tình trạng ngày càng rối ren.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～としても",
+              "explanation": "Nhượng bộ giả định. A5 giữ khả năng thất bại.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～たところで",
+              "explanation": "Nhượng bộ bất lợi. B5 đổi chỗ không tự sinh lợi thế.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～ことがある",
+              "explanation": "Ở B7 biểu thị khả năng, không phải hệ quả chắc chắn.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～しか…ない",
+              "explanation": "Giới hạn chú ý ở B1. がち nói xu hướng.",
+              "errorCodes": [
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Đặt hai tác giả trên cùng trục. A ưu tiên chẩn đoán và bền bỉ trước khi bỏ; B cho phép đổi hướng trong bế tắc. Cả hai công nhận vốn đã rèn có thể hữu ích ở môi trường mới.",
+          "checklist": [
+            {
+              "text": "Ghi riêng hai chuỗi lập luận trước khi so sánh.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Chia phương án thành mệnh đề A và B. Nếu một nửa sai, loại cả phương án.",
+              "errorCodes": [
+                "E08"
+              ]
+            },
+            {
+              "text": "Tìm tương đương ngữ nghĩa như 強み và 武器. Giữ sức khẳng định của だろう và ことがある.",
+              "errorCodes": [
+                "E09"
+              ]
+            },
+            {
+              "text": "Phân biệt ý kiến được dẫn với lời tác giả. Không suy đoán phần （中略）.",
+              "errorCodes": [
+                "E07"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "passageId": "n1-2026-07-s11-p01",
+      "questionId": "n1-2026-07-q61",
+      "number": 61,
+      "passage": "A\n\nやりたい仕事のために必死に努力している時に、行き詰まりを感じることがある。そういう時にまずすべきことは、なぜそのような状態になっているのかを考えることだ。必要な知識やスキルが足りていないのかもしれないし、これまでの努力のしかたが間違っていたのかもしれない。原因を把握し、自分にできることはすべてやってみる。もちろん、最善を尽くしたとしても成功できない可能性もある。しかし、努力を通して身につけたことこそが自分の強みになるのだ。その努力は、いつか別の道に進むことになっても生きてくるだろう。\n\n行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、そう簡単に努力するのをやめてしまったらよい結果には結びつかない。まずは一つの分野で努力し続けることが重要だ。\n\nB\n\n人は必死になって努力をしていると、どうしても一つのことしか目に入らなくなりがちです。それはそれで間違っていませんし、努力とはそういうものだと思います。\n\nしかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。（中略）\n\nもちろん、方向転換して成功するためには、その別の分野に手を出す以前にどれだけ努力していたかが大切です。そこでつくった蓄積がなければ、別の分野へ移ったところでそれが武器になることはありません。単純にまた一からやり直しになるだけで、余計時間がかかり、混迷していくことになるでしょう。でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+      "question": "A と B の認識で共通していることは何か。",
+      "options": [
+        {
+          "id": "1",
+          "text": "必死に努力している時は、広い視野で物事を見ることが難しい。"
+        },
+        {
+          "id": "2",
+          "text": "必死に努力して身につけたことは、状況が変わっても役に立つ。"
+        },
+        {
+          "id": "3",
+          "text": "必死に努力し続ければ、困難があっても乗り越えられる。"
+        },
+        {
+          "id": "4",
+          "text": "必死に努力し続けなければ、よい結果につながらない。"
+        }
+      ],
+      "correctAnswer": "2",
+      "source": {
+        "pdf": "18. N1 - 7.2026.pdf",
+        "pages": [
+          26,
+          27
+        ],
+        "images": [
+          "images/2026-07/p026.webp",
+          "images/2026-07/p027.webp"
+        ],
+        "answerPages": [
+          33
+        ]
+      },
+      "analysis": {
+        "status": "complete",
+        "sentences": [
+          {
+            "text": "やりたい仕事のために必死に努力している時に、行き詰まりを感じることがある。",
+            "chunks": [
+              {
+                "text": "やりたい仕事のために必死に努力している時に、",
+                "meaning": "Vào lúc đang hết sức cố gắng vì công việc mình muốn làm…",
+                "grammarSignals": [
+                  "やりたい bổ nghĩa cho 仕事; ために chỉ mục đích, 時に dựng khung thời gian."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Trong thời gian ấy, hiện tượng nào được nêu?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Vào lúc đang hết sức cố gắng vì công việc mình muốn làm…",
+                "reanalysis": []
+              },
+              {
+                "text": "行き詰まりを感じることがある。",
+                "meaning": "Có lúc cảm thấy bế tắc.",
+                "grammarSignals": [
+                  "を nối 行き詰まり với 感じる; ことがある nêu khả năng xảy ra đôi lúc."
+                ],
+                "dependencies": [
+                  "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                ],
+                "logicModality": [
+                  "ことがある: có lúc, không phải luôn luôn."
+                ],
+                "cumulativeMeaning": "Khi đang cố hết sức vì công việc mình muốn làm, có lúc ta cảm thấy bế tắc.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そういう時にまずすべきことは、なぜそのような状態になっているのかを考えることだ。",
+            "chunks": [
+              {
+                "text": "そういう時にまずすべきことは、",
+                "meaning": "Việc nên làm trước tiên khi ấy…",
+                "grammarSignals": [
+                  "そういう chỉ lúc bế tắc; べき bổ nghĩa こと; は mở chủ đề."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Việc nào sẽ điền vào vị trí sau は?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "そういう chỉ lúc bế tắc; べき bổ nghĩa こと; は mở chủ đề."
+                ],
+                "cumulativeMeaning": "Khi rơi vào bế tắc như vừa nêu, việc nên làm trước tiên là…",
+                "reanalysis": []
+              },
+              {
+                "text": "なぜそのような状態になっているのかを考えることだ。",
+                "meaning": "Suy nghĩ tại sao mình lâm vào tình trạng đó.",
+                "grammarSignals": [
+                  "なぜ～のか là câu hỏi lồng, を nối với 考える; ことだ định danh việc cần làm."
+                ],
+                "dependencies": [
+                  "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                ],
+                "logicModality": [
+                  "べき: ưu tiên chẩn đoán."
+                ],
+                "cumulativeMeaning": "Khi bế tắc, trước hết cần nghĩ vì sao mình lại ở trong tình trạng ấy.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "必要な知識やスキルが足りていないのかもしれないし、これまでの努力のしかたが間違っていたのかもしれない。",
+            "chunks": [
+              {
+                "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                "meaning": "Có thể còn thiếu kiến thức hay kỹ năng cần thiết…",
+                "grammarSignals": [
+                  "足りていない phủ định trạng thái đủ; かもしれない đánh dấu giả thuyết; し còn mở liệt kê."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vế し sẽ bổ sung giả thuyết nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "足りていない phủ định trạng thái đủ; かもしれない đánh dấu giả thuyết; し còn mở liệt kê."
+                ],
+                "cumulativeMeaning": "Một khả năng là kiến thức hoặc kỹ năng cần thiết còn thiếu…",
+                "reanalysis": []
+              },
+              {
+                "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                "meaning": "Cũng có thể cách cố gắng lâu nay chưa đúng.",
+                "grammarSignals": [
+                  "これまでの努力の bổ nghĩa cho しかた; かもしれない giữ vế thứ hai ở mức giả thuyết."
+                ],
+                "dependencies": [
+                  "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                ],
+                "logicModality": [
+                  "かもしれない áp riêng cho cả hai giả thuyết."
+                ],
+                "cumulativeMeaning": "Có thể còn thiếu kiến thức hay kỹ năng cần thiết, cũng có thể cách nỗ lực lâu nay chưa đúng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "原因を把握し、自分にできることはすべてやってみる。",
+            "chunks": [
+              {
+                "text": "原因を把握し、",
+                "meaning": "Nắm được nguyên nhân…",
+                "grammarSignals": [
+                  "を đánh dấu đối tượng của 把握する; dạng し nối hành động."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Hành động nào tiếp theo sau bước nắm nguyên nhân?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết nắm được nguyên nhân…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分にできることはすべてやってみる。",
+                "meaning": "Thử làm mọi điều trong khả năng.",
+                "grammarSignals": [
+                  "自分にできる bổ nghĩa cho こと; すべて giới hạn tập hành động ấy; てみる chỉ thử làm."
+                ],
+                "dependencies": [
+                  "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                ],
+                "prediction": [],
+                "updates": [
+                  "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                ],
+                "logicModality": [
+                  "てみる: thử làm, không bảo đảm kết quả."
+                ],
+                "cumulativeMeaning": "Nắm được nguyên nhân rồi thử làm hết những gì mình có thể làm.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "もちろん、最善を尽くしたとしても成功できない可能性もある。",
+            "chunks": [
+              {
+                "text": "もちろん、最善を尽くしたとしても",
+                "meaning": "Dĩ nhiên, ngay cả giả sử đã làm hết sức…",
+                "grammarSignals": [
+                  "としても nêu giả định nhượng bộ; もちろん báo phần thừa nhận."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì vẫn có thể xảy ra bất chấp giả định ấy?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "としても nêu giả định nhượng bộ; もちろん báo phần thừa nhận."
+                ],
+                "cumulativeMeaning": "Dĩ nhiên, kể cả giả sử đã dốc hết sức…",
+                "reanalysis": []
+              },
+              {
+                "text": "成功できない可能性もある。",
+                "meaning": "Vẫn có khả năng không thành công.",
+                "grammarSignals": [
+                  "できない phủ định khả năng thành công trong mệnh đề bổ nghĩa 可能性; もある thừa nhận khả năng ấy tồn tại."
+                ],
+                "dependencies": [
+                  "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                ],
+                "logicModality": [
+                  "可能性もある: thừa nhận khả năng thất bại."
+                ],
+                "cumulativeMeaning": "Dĩ nhiên, ngay cả khi đã làm hết sức thì vẫn có thể không thành công.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "しかし、努力を通して身につけたことこそが自分の強みになるのだ。",
+            "chunks": [
+              {
+                "text": "しかし、努力を通して身につけたことこそが",
+                "meaning": "Tuy nhiên, chính những điều đạt được qua nỗ lực…",
+                "grammarSignals": [
+                  "を通して chỉ quá trình; 身につけた bổ nghĩa こと; こそが nhấn chủ ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vị ngữ sẽ đánh giá những gì đã rèn được như thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, chính những gì rèn được qua nỗ lực…",
+                "reanalysis": []
+              },
+              {
+                "text": "自分の強みになるのだ。",
+                "meaning": "Trở thành thế mạnh của bản thân.",
+                "grammarSignals": [
+                  "に chỉ trạng thái kết quả của なる; のだ nhấn lời giải thích."
+                ],
+                "dependencies": [
+                  "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Tuy nhiên, chính những gì rèn được qua nỗ lực trở thành thế mạnh của mình.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "その努力は、いつか別の道に進むことになっても生きてくるだろう。",
+            "chunks": [
+              {
+                "text": "その努力は、いつか別の道に進むことになっても",
+                "meaning": "Những nỗ lực ấy, ngay cả nếu sau này phải đi con đường khác…",
+                "grammarSignals": [
+                  "その hồi chỉ nỗ lực vừa nêu; ことになる diễn đạt diễn biến; ても nhượng bộ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vị ngữ sẽ nêu điều gì vẫn đúng khi đổi đường?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Về nỗ lực ấy, ngay cả nếu về sau chuyển sang con đường khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "生きてくるだろう。",
+                "meaning": "Có lẽ sẽ phát huy giá trị.",
+                "grammarSignals": [
+                  "生きてくる dùng nghĩa phát huy tác dụng; だろう biểu thị nhận định dự đoán."
+                ],
+                "dependencies": [
+                  "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                ],
+                "logicModality": [
+                  "だろう: dự đoán lợi ích."
+                ],
+                "cumulativeMeaning": "Những nỗ lực ấy có lẽ vẫn phát huy tác dụng ngay cả nếu sau này đi con đường khác.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、そう簡単に努力するのをやめてしまったらよい結果には結びつかない。",
+            "chunks": [
+              {
+                "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                "meaning": "Có ý kiến cho rằng khi bế tắc cứ dứt khoát chuyển lĩnh vực, nhưng…",
+                "grammarSignals": [
+                  "時は dựng bối cảnh bên trong quan điểm; ばいい là lời khuyên được dẫn qua という; が báo đối chiếu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Sau が, tác giả sẽ đối chiếu với điều gì?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Có cả ý kiến nói gặp bế tắc thì cứ dứt khoát đổi lĩnh vực, nhưng…",
+                "reanalysis": []
+              },
+              {
+                "text": "そう簡単に努力するのをやめてしまったら",
+                "meaning": "Nếu dễ dàng thôi cố gắng như thế…",
+                "grammarSignals": [
+                  "のを danh hóa hành động nỗ lực làm đối tượng của やめる; たら mở điều kiện."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Hệ quả nào được gắn với việc thôi cố gắng quá dễ dàng?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dù có ý kiến khuyên đổi lĩnh vực, nếu dễ dàng từ bỏ nỗ lực như vậy…",
+                "reanalysis": []
+              },
+              {
+                "text": "よい結果には結びつかない。",
+                "meaning": "Sẽ không dẫn tới kết quả tốt.",
+                "grammarSignals": [
+                  "には nêu đích kết quả dưới phủ định 結びつかない."
+                ],
+                "dependencies": [
+                  "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A.",
+                  "Vế やめてしまったら là điều kiện của 結びつかない."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Vế やめてしまったら là điều kiện của 結びつかない."
+                ],
+                "logicModality": [
+                  "ばいい là khuyến nghị của quan điểm được dẫn."
+                ],
+                "cumulativeMeaning": "Dù có ý kiến khuyên đổi lĩnh vực khi bế tắc, nếu dễ dàng thôi nỗ lực như vậy thì sẽ không dẫn tới kết quả tốt.",
+                "reanalysis": [
+                  "Quan điểm đổi ngay ở đầu câu là ý kiến được dẫn. Vế kết xác định lời phản biện của A."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "まずは一つの分野で努力し続けることが重要だ。",
+            "chunks": [
+              {
+                "text": "まずは一つの分野で努力し続けることが",
+                "meaning": "Trước hết, việc tiếp tục nỗ lực trong một lĩnh vực…",
+                "grammarSignals": [
+                  "まずは đánh dấu ưu tiên; し続ける chỉ tiếp diễn; ことが danh hóa và đánh dấu chủ ngữ."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Tác giả đánh giá việc ấy thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trước hết, việc tiếp tục nỗ lực trong một lĩnh vực…",
+                "reanalysis": []
+              },
+              {
+                "text": "重要だ。",
+                "meaning": "Là điều quan trọng.",
+                "grammarSignals": [
+                  "重要だ là vị ngữ đánh giá cụm việc đứng trước が."
+                ],
+                "dependencies": [
+                  "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                ],
+                "logicModality": [
+                  "重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+                ],
+                "cumulativeMeaning": "Trước hết, tiếp tục nỗ lực trong một lĩnh vực là điều quan trọng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "人は必死になって努力をしていると、どうしても一つのことしか目に入らなくなりがちです。",
+            "chunks": [
+              {
+                "text": "人は必死になって努力をしていると、",
+                "meaning": "Khi người ta dốc sức cố gắng…",
+                "grammarSignals": [
+                  "人は mở chủ đề mới của B; と mở bối cảnh có xu hướng đi kèm."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Xu hướng nào xuất hiện trong bối cảnh đó?"
+                ],
+                "updates": [
+                  "Rời phần A và bắt đầu mô hình lập luận riêng của B; chưa suy ra lập trường của B từ A."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "B: Khi người ta dốc sức cố gắng…",
+                "reanalysis": []
+              },
+              {
+                "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                "meaning": "Có xu hướng chỉ còn để mắt tới một việc.",
+                "grammarSignals": [
+                  "しか kết hợp なく giới hạn phạm vi chú ý; がち nói xu hướng, không phải quy luật tất yếu."
+                ],
+                "dependencies": [
+                  "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                ],
+                "logicModality": [
+                  "がち: xu hướng."
+                ],
+                "cumulativeMeaning": "Theo B, khi dốc sức cố gắng, người ta dễ chỉ còn để mắt tới một việc.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "それはそれで間違っていませんし、努力とはそういうものだと思います。",
+            "chunks": [
+              {
+                "text": "それはそれで間違っていませんし、",
+                "meaning": "Xét riêng điều ấy thì không sai…",
+                "grammarSignals": [
+                  "それ hồi chỉ xu hướng ở câu trước; ません phủ định sai; し nối thêm nhận xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "B còn đánh giá điều đó như thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "それ hồi chỉ xu hướng ở câu trước; ません phủ định sai; し nối thêm nhận xét."
+                ],
+                "cumulativeMeaning": "Riêng trạng thái tập trung vừa nêu thì không có gì sai…",
+                "reanalysis": []
+              },
+              {
+                "text": "努力とはそういうものだと思います。",
+                "meaning": "Tôi nghĩ nỗ lực vốn là như vậy.",
+                "grammarSignals": [
+                  "とは nêu khái niệm; と dẫn mệnh đề そういうものだ làm nội dung của 思います."
+                ],
+                "dependencies": [
+                  "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                ],
+                "prediction": [],
+                "updates": [
+                  "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                ],
+                "logicModality": [
+                  "と思います đánh dấu quan điểm B."
+                ],
+                "cumulativeMeaning": "Riêng tình trạng ấy không sai, và B nghĩ nỗ lực vốn có mặt như vậy.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "しかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。",
+            "chunks": [
+              {
+                "text": "しかし、どうしてもそれが実らなかったり、",
+                "meaning": "Tuy nhiên, nếu nỗ lực mãi không đơm kết quả…",
+                "grammarSignals": [
+                  "しかし báo chuyển hướng; それ chỉ nỗ lực; たり mở liệt kê tình huống."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "たり còn chờ tình huống nào đi cùng?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "しかし báo chuyển hướng; それ chỉ nỗ lực; たり mở liệt kê tình huống."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, có trường hợp nỗ lực mãi vẫn không sinh kết quả…",
+                "reanalysis": []
+              },
+              {
+                "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                "meaning": "Hoặc lúc bế tắc đến mức không biết tiếp theo nên làm gì…",
+                "grammarSignals": [
+                  "何をしていいのか là câu hỏi lồng trong わからない; たりした時 gom hai tình huống."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Trong những lúc ấy, B nêu cách ứng xử nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "何をしていいのか là câu hỏi lồng trong わからない; たりした時 gom hai tình huống."
+                ],
+                "cumulativeMeaning": "Tuy nhiên, khi nỗ lực mãi không có kết quả hoặc bế tắc không biết phải làm gì tiếp…",
+                "reanalysis": []
+              },
+              {
+                "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                "meaning": "Việc thử linh hoạt đổi hướng sang lĩnh vực khác cũng…",
+                "grammarSignals": [
+                  "て chỉ cách thức; てみる nêu thử; のも danh hóa và mở nhận định."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Đổi hướng sẽ được đánh giá ở mức nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "て chỉ cách thức; てみる nêu thử; のも danh hóa và mở nhận định."
+                ],
+                "cumulativeMeaning": "Trong những lúc ấy, việc linh hoạt thử đổi sang lĩnh vực khác cũng…",
+                "reanalysis": []
+              },
+              {
+                "text": "一つの方法です。",
+                "meaning": "Là một cách.",
+                "grammarSignals": [
+                  "一つ giới hạn đây là một cách trong số các cách có thể."
+                ],
+                "dependencies": [
+                  "Hai tình huống たり được gom dưới 時.",
+                  "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá.",
+                  "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                ],
+                "logicModality": [
+                  "一つの方法 chỉ nêu một phương án."
+                ],
+                "cumulativeMeaning": "Khi cố mãi không có kết quả hoặc bế tắc không biết làm gì tiếp, linh hoạt thử đổi lĩnh vực là một cách.",
+                "reanalysis": [
+                  "Thừa nhận sự tập trung ở đoạn trước không loại khả năng thử đổi hướng khi bế tắc."
+                ]
+              }
+            ]
+          },
+          {
+            "text": "もちろん、方向転換して成功するためには、その別の分野に手を出す以前にどれだけ努力していたかが大切です。",
+            "chunks": [
+              {
+                "text": "もちろん、方向転換して成功するためには、",
+                "meaning": "Dĩ nhiên, để đổi hướng và thành công…",
+                "grammarSignals": [
+                  "ためには mở mục đích và khung nêu điều kiện cần xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì được nêu là quan trọng cho mục tiêu ấy?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Dĩ nhiên, để thành công khi đổi hướng…",
+                "reanalysis": []
+              },
+              {
+                "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                "meaning": "Mức độ nỗ lực trước khi bước sang lĩnh vực khác…",
+                "grammarSignals": [
+                  "以前に đặt mốc trước khi chuyển; どれだけ～か là câu hỏi lồng làm chủ ngữ qua が."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Mức nỗ lực trước đó được đánh giá thế nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Để thành công khi đổi hướng, mức độ nỗ lực trước khi bước sang lĩnh vực mới…",
+                "reanalysis": []
+              },
+              {
+                "text": "大切です。",
+                "meaning": "Rất quan trọng.",
+                "grammarSignals": [
+                  "大切です đánh giá toàn bộ mệnh đề どれだけ～か."
+                ],
+                "dependencies": [
+                  "ためには dựng mục đích cho phép đánh giá điều kiện nền.",
+                  "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                ],
+                "prediction": [],
+                "updates": [
+                  "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                ],
+                "logicModality": [
+                  "大切です nêu tầm quan trọng, không bảo đảm thành công."
+                ],
+                "cumulativeMeaning": "Để thành công khi đổi hướng, mức độ đã nỗ lực trước khi bước sang lĩnh vực mới là điều quan trọng.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "そこでつくった蓄積がなければ、別の分野へ移ったところでそれが武器になることはありません。",
+            "chunks": [
+              {
+                "text": "そこでつくった蓄積がなければ、",
+                "meaning": "Nếu không có tích lũy đã tạo ở lĩnh vực trước…",
+                "grammarSignals": [
+                  "そこで chỉ lĩnh vực trước khi đổi; つくった bổ nghĩa 蓄積; なければ mở điều kiện thiếu."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Thiếu vốn đó sẽ dẫn đến kết quả gì?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "そこで chỉ lĩnh vực trước khi đổi; つくった bổ nghĩa 蓄積; なければ mở điều kiện thiếu."
+                ],
+                "cumulativeMeaning": "Nếu không có vốn tích lũy đã tạo ở lĩnh vực trước…",
+                "reanalysis": []
+              },
+              {
+                "text": "別の分野へ移ったところで",
+                "meaning": "Dẫu có chuyển sang lĩnh vực khác…",
+                "grammarSignals": [
+                  "たところで báo nhượng bộ, hàm ý sự đổi chỗ không đủ để giải quyết thiếu hụt."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Điều gì vẫn không thay đổi sau chuyển hướng?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "たところで báo nhượng bộ, hàm ý sự đổi chỗ không đủ để giải quyết thiếu hụt."
+                ],
+                "cumulativeMeaning": "Nếu không có tích lũy trước đó, dẫu có chuyển sang lĩnh vực khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "それが武器になることはありません。",
+                "meaning": "Cái vốn ấy không thể thành lợi thế.",
+                "grammarSignals": [
+                  "それ hồi chỉ phần tích lũy; ことはありません phủ định việc trở thành 武器."
+                ],
+                "dependencies": [
+                  "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器.",
+                  "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                ],
+                "prediction": [],
+                "updates": [
+                  "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                ],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu thiếu vốn tích lũy ở lĩnh vực trước thì chuyển sang lĩnh vực khác cũng không có vốn ấy làm lợi thế.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "単純にまた一からやり直しになるだけで、余計時間がかかり、混迷していくことになるでしょう。",
+            "chunks": [
+              {
+                "text": "単純にまた一からやり直しになるだけで、",
+                "meaning": "Chỉ đơn thuần phải làm lại từ đầu…",
+                "grammarSignals": [
+                  "一から chỉ điểm xuất phát; だけ giới hạn lợi ích của việc đổi hướng trong tình huống trước."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "B còn dự đoán hệ quả nào của việc làm lại?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Trong tình huống thiếu tích lũy, chỉ đơn thuần phải làm lại từ đầu…",
+                "reanalysis": []
+              },
+              {
+                "text": "余計時間がかかり、",
+                "meaning": "Mất thêm thời gian…",
+                "grammarSignals": [
+                  "余計 bổ nghĩa mức thời gian; かかり nối tiếp nhận xét."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vế nối còn nêu hệ quả nào?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Chỉ phải làm lại từ đầu, mất thêm thời gian…",
+                "reanalysis": []
+              },
+              {
+                "text": "混迷していくことになるでしょう。",
+                "meaning": "Có lẽ sẽ ngày càng rơi vào rối ren.",
+                "grammarSignals": [
+                  "ていく chỉ diễn tiến; ことになるでしょう dự đoán kết cục."
+                ],
+                "dependencies": [
+                  "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn.",
+                  "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                ],
+                "prediction": [],
+                "updates": [
+                  "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                ],
+                "logicModality": [
+                  "でしょう dự đoán kết cục."
+                ],
+                "cumulativeMeaning": "Nếu đổi hướng mà thiếu vốn, chỉ phải làm lại từ đầu, tốn thêm thời gian và có lẽ sẽ càng rối ren.",
+                "reanalysis": []
+              }
+            ]
+          },
+          {
+            "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+            "chunks": [
+              {
+                "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                "meaning": "Nhưng nếu thực sự cố gắng và nắm vững lĩnh vực cũ…",
+                "grammarSignals": [
+                  "でも đối chiếu; もし và いれば mở giả định có vốn; しっかりと bổ nghĩa 身につける."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vốn vững ấy sẽ được đặt vào tình huống nào?"
+                ],
+                "updates": [],
+                "logicModality": [
+                  "でも đối chiếu; もし và いれば mở giả định có vốn; しっかりと bổ nghĩa 身につける."
+                ],
+                "cumulativeMeaning": "Trái lại, nếu đã thực sự cố gắng và nắm vững lĩnh vực cũ…",
+                "reanalysis": []
+              },
+              {
+                "text": "別の分野への挑戦を果たした時、",
+                "meaning": "Khi thực hiện được thử thách ở lĩnh vực khác…",
+                "grammarSignals": [
+                  "別の分野への bổ nghĩa 挑戦; 時 đặt mốc áp dụng."
+                ],
+                "dependencies": [],
+                "prediction": [
+                  "Vốn trước đó có thể đem lại điều gì ở mốc này?"
+                ],
+                "updates": [],
+                "logicModality": [],
+                "cumulativeMeaning": "Nếu đã nắm vững lĩnh vực cũ, khi thực hiện được thử thách ở lĩnh vực khác…",
+                "reanalysis": []
+              },
+              {
+                "text": "それがとても大きな武器となることがあるのです。",
+                "meaning": "Vốn ấy có thể trở thành lợi thế rất lớn.",
+                "grammarSignals": [
+                  "それ chỉ những gì đã nắm vững; ことがある nêu khả năng; のです đóng lời giải thích."
+                ],
+                "dependencies": [
+                  "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế.",
+                  "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                ],
+                "prediction": [],
+                "updates": [
+                  "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                ],
+                "logicModality": [
+                  "ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+                ],
+                "cumulativeMeaning": "Nếu đã thật sự nắm vững lĩnh vực cũ, khi thử sức ở lĩnh vực khác, vốn ấy có thể trở thành một lợi thế rất lớn.",
+                "reanalysis": [
+                  "Sau trường hợp thiếu vốn, điều kiện có vốn làm thay đổi kết quả có thể đạt khi chuyển."
+                ]
+              }
+            ]
+          }
+        ],
+        "syntax": [
+          {
+            "sentence": 1,
+            "structure": "努力している時に、行き詰まりを感じることがある。",
+            "modifiers": [
+              "やりたい → 仕事",
+              "努力している → 時"
+            ],
+            "dependencies": [
+              "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "時に dựng mốc đang nỗ lực."
+            ],
+            "contrast": [],
+            "logic": [
+              "Nêu hiện tượng bế tắc trong khi nỗ lực."
+            ],
+            "modality": [
+              "ことがある: có lúc, không phải luôn luôn."
+            ],
+            "presentation": {
+              "skeleton": "努力している時に、行き詰まりを感じることがある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "やりたい仕事のために必死に努力している時に、",
+                  "role": "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある."
+                },
+                {
+                  "id": "c2",
+                  "text": "行き詰まりを感じることがある。",
+                  "role": "を nối 行き詰まり với 感じる; ことがある nêu khả năng xảy ra đôi lúc."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Khung thời gian 時に bổ nghĩa cho toàn bộ nhận định 感じることがある. 時に dựng mốc đang nỗ lực. ことがある: có lúc, không phải luôn luôn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "やりたい仕事のために必死に努力している時に、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "行き詰まりを感じることがある。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 2,
+            "structure": "まずすべきことは、なぜ～のかを考えることだ。",
+            "modifiers": [
+              "そういう → 時",
+              "まずすべき → こと",
+              "そのような → 状態"
+            ],
+            "dependencies": [
+              "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Đề xuất trước hết tìm nguyên nhân."
+            ],
+            "modality": [
+              "べき: ưu tiên chẩn đoán."
+            ],
+            "presentation": {
+              "skeleton": "まずすべきことは、なぜ～のかを考えることだ。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "そういう時にまずすべきことは、",
+                  "role": "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは."
+                },
+                {
+                  "id": "c2",
+                  "text": "なぜそのような状態になっているのかを考えることだ。",
+                  "role": "なぜ～のか là câu hỏi lồng, を nối với 考える; ことだ định danh việc cần làm."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Nội dung 考えること xác định việc được nêu làm chủ đề べきことは. べき: ưu tiên chẩn đoán."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "そういう時にまずすべきことは、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "なぜそのような状態になっているのかを考えることだ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 3,
+            "structure": "知識やスキルが足りていないのかもしれないし、しかたが間違っていたのかもしれない。",
+            "modifiers": [
+              "必要な → 知識・スキル",
+              "これまでの努力の → しかた"
+            ],
+            "dependencies": [
+              "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+            ],
+            "negationScope": [
+              "足りていない chỉ thiếu mức cần thiết; hai vế đều nằm dưới phỏng đoán."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Nêu hai giả thuyết chẩn đoán."
+            ],
+            "modality": [
+              "かもしれない áp riêng cho cả hai giả thuyết."
+            ],
+            "presentation": {
+              "skeleton": "知識やスキルが足りていないのかもしれないし、しかたが間違っていたのかもしれない。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                  "role": "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng."
+                },
+                {
+                  "id": "c2",
+                  "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                  "role": "これまでの努力の bổ nghĩa cho しかた; かもしれない giữ vế thứ hai ở mức giả thuyết."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Hai mệnh đề phỏng đoán nối song song bằng し; không suy ra đồng thời cùng đúng. かもしれない áp riêng cho cả hai giả thuyết."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "必要な知識やスキルが足りていないのかもしれないし、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "これまでの努力のしかたが間違っていたのかもしれない。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 4,
+            "structure": "原因を把握し、できることはすべてやってみる。",
+            "modifiers": [
+              "自分にできる → こと",
+              "すべて → やってみる"
+            ],
+            "dependencies": [
+              "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Từ chẩn đoán sang hành động trong tầm sức."
+            ],
+            "modality": [
+              "てみる: thử làm, không bảo đảm kết quả."
+            ],
+            "presentation": {
+              "skeleton": "原因を把握し、できることはすべてやってみる。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "原因を把握し、",
+                  "role": "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể."
+                },
+                {
+                  "id": "c2",
+                  "text": "自分にできることはすべてやってみる。",
+                  "role": "自分にできる bổ nghĩa cho こと; すべて giới hạn tập hành động ấy; てみる chỉ thử làm."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "把握し nối bước xác định nguyên nhân với hành động thử làm điều có thể. てみる: thử làm, không bảo đảm kết quả."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "原因を把握し、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c2",
+                    "text": "自分にできることはすべてやってみる。",
+                    "x": 28,
+                    "y": 103,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "sequence",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 5,
+            "structure": "最善を尽くしたとしても成功できない可能性もある。",
+            "modifiers": [
+              "成功できない → 可能性"
+            ],
+            "dependencies": [
+              "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+            ],
+            "negationScope": [
+              "成功できない bổ nghĩa 可能性; chỉ nêu khả năng không thành công."
+            ],
+            "conditions": [
+              "としても nhượng bộ giả định đã làm hết sức."
+            ],
+            "contrast": [
+              "もちろん thừa nhận khả năng thất bại."
+            ],
+            "logic": [
+              "Thừa nhận giới hạn của nỗ lực."
+            ],
+            "modality": [
+              "可能性もある: thừa nhận khả năng thất bại."
+            ],
+            "presentation": {
+              "skeleton": "最善を尽くしたとしても成功できない可能性もある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "もちろん、最善を尽くしたとしても",
+                  "role": "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính."
+                },
+                {
+                  "id": "c2",
+                  "text": "成功できない可能性もある。",
+                  "role": "できない phủ định khả năng thành công trong mệnh đề bổ nghĩa 可能性; もある thừa nhận khả năng ấy tồn tại."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Vế nhượng bộ としても bao quanh khả năng thất bại ở vế chính. としても nhượng bộ giả định đã làm hết sức. 可能性もある: thừa nhận khả năng thất bại."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "もちろん、最善を尽くしたとしても",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "成功できない可能性もある。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 6,
+            "structure": "身につけたことこそが自分の強みになる。",
+            "modifiers": [
+              "努力を通して → 身につけた",
+              "身につけた → こと"
+            ],
+            "dependencies": [
+              "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [
+              "しかし chuyển từ kết quả bất định sang thế mạnh tích lũy."
+            ],
+            "logic": [
+              "Đối lập với khả năng thất bại bằng giá trị tích lũy."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "身につけたことこそが自分の強みになる。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "しかし、努力を通して身につけたことこそが",
+                  "role": "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+                },
+                {
+                  "id": "c2",
+                  "text": "自分の強みになるのだ。",
+                  "role": "に chỉ trạng thái kết quả của なる; のだ nhấn lời giải thích."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Cụm 身につけたことこそが là chủ ngữ được nhấn của 強みになる."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "しかし、努力を通して身につけたことこそが",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "自分の強みになるのだ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 7,
+            "structure": "その努力は、別の道に進むことになっても生きてくるだろう。",
+            "modifiers": [
+              "その → 努力",
+              "別の → 道"
+            ],
+            "dependencies": [
+              "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "ても nhượng bộ giả định sẽ đi con đường khác."
+            ],
+            "contrast": [],
+            "logic": [
+              "Mở rộng giá trị đã tích lũy sang con đường khác."
+            ],
+            "modality": [
+              "だろう: dự đoán lợi ích."
+            ],
+            "presentation": {
+              "skeleton": "その努力は、別の道に進むことになっても生きてくるだろう。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "その努力は、いつか別の道に進むことになっても",
+                  "role": "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ."
+                },
+                {
+                  "id": "c2",
+                  "text": "生きてくるだろう。",
+                  "role": "生きてくる dùng nghĩa phát huy tác dụng; だろう biểu thị nhận định dự đoán."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "その努力は làm chủ đề của 生きてくる; ても đặt điều kiện nhượng bộ. ても nhượng bộ giả định sẽ đi con đường khác. だろう: dự đoán lợi ích."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "その努力は、いつか別の道に進むことになっても",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "生きてくるだろう。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 8,
+            "structure": "方向転換すればいいという考えもあるが、やめてしまったらよい結果には結びつかない。",
+            "modifiers": [
+              "行き詰まりを感じた → 時",
+              "方向転換すればいいという → 考え",
+              "そう簡単に → やめる"
+            ],
+            "dependencies": [
+              "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A.",
+              "Vế やめてしまったら là điều kiện của 結びつかない."
+            ],
+            "negationScope": [
+              "結びつかない áp vào điều kiện bỏ nỗ lực quá dễ dàng."
+            ],
+            "conditions": [
+              "ばいい nằm trong lời dẫn; たら mới mở điều kiện cho kết luận của A."
+            ],
+            "contrast": [
+              "が chuyển từ quan điểm được dẫn sang phản biện bỏ nỗ lực quá dễ."
+            ],
+            "logic": [
+              "Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng."
+            ],
+            "modality": [
+              "ばいい là khuyến nghị của quan điểm được dẫn."
+            ],
+            "presentation": {
+              "skeleton": "方向転換すればいいという考えもあるが、やめてしまったらよい結果には結びつかない。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                  "role": "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A."
+                },
+                {
+                  "id": "c2",
+                  "text": "そう簡単に努力するのをやめてしまったら",
+                  "role": "Vế やめてしまったら là điều kiện của 結びつかない."
+                },
+                {
+                  "id": "c3",
+                  "text": "よい結果には結びつかない。",
+                  "role": "には nêu đích kết quả dưới phủ định 結びつかない."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Quan điểm すればいい được dẫn trong 考えもあるが, khác với lời A. Vế やめてしまったら là điều kiện của 結びつかない. ばいい nằm trong lời dẫn; たら mới mở điều kiện cho kết luận của A. ばいい là khuyến nghị của quan điểm được dẫn."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "行き詰まりを感じた時は、潔く別の分野に方向転換すればいいという考えもあるが、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c2",
+                    "text": "そう簡単に努力するのをやめてしまったら",
+                    "x": 28,
+                    "y": 143,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "よい結果には結びつかない。",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 64
+                      },
+                      {
+                        "x": 326,
+                        "y": 290
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 334
+              }
+            }
+          },
+          {
+            "sentence": 9,
+            "structure": "まずは一つの分野で努力し続けることが重要だ。",
+            "modifiers": [
+              "一つの分野で → 努力し続ける"
+            ],
+            "dependencies": [
+              "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Kết luận của A về thứ tự ưu tiên."
+            ],
+            "modality": [
+              "重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+            ],
+            "presentation": {
+              "skeleton": "まずは一つの分野で努力し続けることが重要だ。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "まずは一つの分野で努力し続けることが",
+                  "role": "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ."
+                },
+                {
+                  "id": "c2",
+                  "text": "重要だ。",
+                  "role": "重要だ là vị ngữ đánh giá cụm việc đứng trước が."
+                }
+              ],
+              "scope": {
+                "label": "A · 構文・意味範囲",
+                "explanation": "Cụm danh hóa 努力し続けることが là chủ ngữ của 重要だ. 重要だ đánh giá thứ tự ưu tiên, không hứa thành công."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "まずは一つの分野で努力し続けることが",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "重要だ。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 201
+              }
+            }
+          },
+          {
+            "sentence": 10,
+            "structure": "努力していると、一つのことしか目に入らなくなりがちです。",
+            "modifiers": [
+              "必死になって → 努力をしている",
+              "一つのことしか → 目に入らなく"
+            ],
+            "dependencies": [
+              "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+            ],
+            "negationScope": [
+              "しか…なく hạn chế đối tượng chú ý ở một việc, がち giảm sức khẳng định."
+            ],
+            "conditions": [
+              "と nối bối cảnh với xu hướng."
+            ],
+            "contrast": [],
+            "logic": [
+              "B mở lập luận riêng bằng xu hướng thu hẹp tầm nhìn."
+            ],
+            "modality": [
+              "がち: xu hướng."
+            ],
+            "presentation": {
+              "skeleton": "努力していると、一つのことしか目に入らなくなりがちです。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "人は必死になって努力をしていると、",
+                  "role": "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち."
+                },
+                {
+                  "id": "c2",
+                  "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                  "role": "しか kết hợp なく giới hạn phạm vi chú ý; がち nói xu hướng, không phải quy luật tất yếu."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Mệnh đề 努力をしていると dựng bối cảnh cho xu hướng 目に入らなくなりがち. と nối bối cảnh với xu hướng. がち: xu hướng."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "人は必死になって努力をしていると、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "どうしても一つのことしか目に入らなくなりがちです。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 11,
+            "structure": "それは間違っていませんし、努力とはそういうものだと思います。",
+            "modifiers": [
+              "そういう → もの"
+            ],
+            "dependencies": [
+              "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+            ],
+            "negationScope": [
+              "間違っていません phủ định đánh giá sai đối với trạng thái ở B1."
+            ],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "B không xem trạng thái tập trung ấy là sai."
+            ],
+            "modality": [
+              "と思います đánh dấu quan điểm B."
+            ],
+            "presentation": {
+              "skeleton": "それは間違っていませんし、努力とはそういうものだと思います。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "それはそれで間違っていませんし、",
+                  "role": "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy."
+                },
+                {
+                  "id": "c2",
+                  "text": "努力とはそういうものだと思います。",
+                  "role": "とは nêu khái niệm; と dẫn mệnh đề そういうものだ làm nội dung của 思います."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "し phối hợp phủ định đánh giá sai và ý kiến của B rằng nỗ lực vốn như vậy. と思います đánh dấu quan điểm B."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "それはそれで間違っていませんし、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "努力とはそういうものだと思います。",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  }
+                ],
+                "height": 221
+              }
+            }
+          },
+          {
+            "sentence": 12,
+            "structure": "結果が出なかったり、行き詰まったりした時、方向転換してみるのも一つの方法です。",
+            "modifiers": [
+              "何をしていいのか → わからない",
+              "頭を柔軟にして → 方向転換してみる"
+            ],
+            "dependencies": [
+              "Hai tình huống たり được gom dưới 時.",
+              "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá.",
+              "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+            ],
+            "negationScope": [
+              "実らない và わからない là hai tình huống trong vế 時."
+            ],
+            "conditions": [
+              "Hai vế たり cùng thuộc phạm vi 時."
+            ],
+            "contrast": [
+              "しかし chuyển từ thừa nhận sự tập trung sang cách ứng xử khi bế tắc."
+            ],
+            "logic": [
+              "B đề xuất đổi hướng như một khả năng trong bế tắc."
+            ],
+            "modality": [
+              "一つの方法 chỉ nêu một phương án."
+            ],
+            "presentation": {
+              "skeleton": "結果が出なかったり、行き詰まったりした時、方向転換してみるのも一つの方法です。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "しかし、どうしてもそれが実らなかったり、",
+                  "role": "Hai tình huống たり được gom dưới 時."
+                },
+                {
+                  "id": "c2",
+                  "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                  "role": "Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá."
+                },
+                {
+                  "id": "c3",
+                  "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                  "role": "Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です."
+                },
+                {
+                  "id": "c4",
+                  "text": "一つの方法です。",
+                  "role": "一つ giới hạn đây là một cách trong số các cách có thể."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Hai tình huống たり được gom dưới 時. Cặp tình huống ấy giới hạn phạm vi việc đổi hướng được đánh giá. Cụm danh hóa 方向転換してみるのも là chủ đề của 一つの方法です. Hai vế たり cùng thuộc phạm vi 時. 一つの方法 chỉ nêu một phương án."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "しかし、どうしてもそれが実らなかったり、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "行き詰まってこれから先何をしていいのかわからなくなったりした時、",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c3",
+                    "text": "一度頭を柔軟にして別の分野へ方向転換してみるのも",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c4",
+                    "text": "一つの方法です。",
+                    "x": 28,
+                    "y": 369,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c1",
+                    "to": "c2"
+                  },
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 332,
+                        "y": 177
+                      },
+                      {
+                        "x": 332,
+                        "y": 403
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c2",
+                    "to": "c4"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c3",
+                    "to": "c4"
+                  }
+                ],
+                "height": 447
+              }
+            }
+          },
+          {
+            "sentence": 13,
+            "structure": "成功するためには、以前にどれだけ努力していたかが大切です。",
+            "modifiers": [
+              "その別の分野に手を出す → 以前",
+              "どれだけ → 努力していた"
+            ],
+            "dependencies": [
+              "ためには dựng mục đích cho phép đánh giá điều kiện nền.",
+              "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "ためには dựng mục đích thành công khi đổi hướng."
+            ],
+            "contrast": [],
+            "logic": [
+              "Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công."
+            ],
+            "modality": [
+              "大切です nêu tầm quan trọng, không bảo đảm thành công."
+            ],
+            "presentation": {
+              "skeleton": "成功するためには、以前にどれだけ努力していたかが大切です。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "もちろん、方向転換して成功するためには、",
+                  "role": "ためには dựng mục đích cho phép đánh giá điều kiện nền."
+                },
+                {
+                  "id": "c2",
+                  "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                  "role": "Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です."
+                },
+                {
+                  "id": "c3",
+                  "text": "大切です。",
+                  "role": "大切です đánh giá toàn bộ mệnh đề どれだけ～か."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "ためには dựng mục đích cho phép đánh giá điều kiện nền. Mệnh đề nhúng どれだけ努力していたかが là chủ ngữ của 大切です. ためには dựng mục đích thành công khi đổi hướng. 大切です nêu tầm quan trọng, không bảo đảm thành công."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "もちろん、方向転換して成功するためには、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "その別の分野に手を出す以前にどれだけ努力していたかが",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "大切です。",
+                    "x": 28,
+                    "y": 236,
+                    "width": 284,
+                    "height": 68
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 270
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 14,
+            "structure": "蓄積がなければ、移ったところで武器になることはありません。",
+            "modifiers": [
+              "そこでつくった → 蓄積"
+            ],
+            "dependencies": [
+              "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器.",
+              "たところで là nhượng bộ gắn với phủ định ở vế chính."
+            ],
+            "negationScope": [
+              "なければ phủ định có tích lũy; ことはありません phủ định việc vốn ấy thành lợi thế trong điều kiện này."
+            ],
+            "conditions": [
+              "なければ mở điều kiện thiếu vốn; たところで nêu chuyển hướng giả định bất chấp điều kiện đó."
+            ],
+            "contrast": [],
+            "logic": [
+              "Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế."
+            ],
+            "modality": [],
+            "presentation": {
+              "skeleton": "蓄積がなければ、移ったところで武器になることはありません。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "そこでつくった蓄積がなければ、",
+                  "role": "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器."
+                },
+                {
+                  "id": "c2",
+                  "text": "別の分野へ移ったところで",
+                  "role": "たところで là nhượng bộ gắn với phủ định ở vế chính."
+                },
+                {
+                  "id": "c3",
+                  "text": "それが武器になることはありません。",
+                  "role": "それ hồi chỉ phần tích lũy; ことはありません phủ định việc trở thành 武器."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Điều kiện không có tích lũy bao trùm toàn kết luận về việc không thành 武器. たところで là nhượng bộ gắn với phủ định ở vế chính. なければ mở điều kiện thiếu vốn; たところで nêu chuyển hướng giả định bất chấp điều kiện đó."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "そこでつくった蓄積がなければ、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "別の分野へ移ったところで",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c3",
+                    "text": "それが武器になることはありません。",
+                    "x": 28,
+                    "y": 216,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 260
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 15,
+            "structure": "一からやり直しになるだけで、余計時間がかかり、混迷することになるでしょう。",
+            "modifiers": [
+              "一から → やり直しになる",
+              "余計 → 時間がかかる"
+            ],
+            "dependencies": [
+              "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn.",
+              "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+            ],
+            "negationScope": [],
+            "conditions": [],
+            "contrast": [],
+            "logic": [
+              "Nêu hệ quả dự kiến của đổi hướng thiếu vốn."
+            ],
+            "modality": [
+              "でしょう dự đoán kết cục."
+            ],
+            "presentation": {
+              "skeleton": "一からやり直しになるだけで、余計時間がかかり、混迷することになるでしょう。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "単純にまた一からやり直しになるだけで、",
+                  "role": "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn."
+                },
+                {
+                  "id": "c2",
+                  "text": "余計時間がかかり、",
+                  "role": "時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận."
+                },
+                {
+                  "id": "c3",
+                  "text": "混迷していくことになるでしょう。",
+                  "role": "ていく chỉ diễn tiến; ことになるでしょう dự đoán kết cục."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "だけで giới hạn kết quả đổi hướng trong bối cảnh thiếu vốn. 時間がかかる và 混迷する là các hệ quả được nêu nối tiếp trên cùng lập luận. でしょう dự đoán kết cục."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "単純にまた一からやり直しになるだけで、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c2",
+                    "text": "余計時間がかかり、",
+                    "x": 28,
+                    "y": 123,
+                    "width": 284,
+                    "height": 68
+                  },
+                  {
+                    "id": "c3",
+                    "text": "混迷していくことになるでしょう。",
+                    "x": 28,
+                    "y": 216,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 54
+                      },
+                      {
+                        "x": 326,
+                        "y": 260
+                      }
+                    ],
+                    "kind": "dependency",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "parallel",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 314
+              }
+            }
+          },
+          {
+            "sentence": 16,
+            "structure": "身につけていれば、別分野に挑戦した時、武器となることがある。",
+            "modifiers": [
+              "しっかりと → 身につける",
+              "別の分野への → 挑戦",
+              "とても大きな → 武器"
+            ],
+            "dependencies": [
+              "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế.",
+              "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+            ],
+            "negationScope": [],
+            "conditions": [
+              "もし…ていれば mở giả định có vốn; 時 nêu mốc phát huy lợi thế."
+            ],
+            "contrast": [
+              "でも đối chiếu với trường hợp thiếu tích lũy."
+            ],
+            "logic": [
+              "Kết luận có điều kiện về giá trị chuyển giao."
+            ],
+            "modality": [
+              "ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+            ],
+            "presentation": {
+              "skeleton": "身につけていれば、別分野に挑戦した時、武器となることがある。",
+              "components": [
+                {
+                  "id": "c1",
+                  "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                  "role": "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế."
+                },
+                {
+                  "id": "c2",
+                  "text": "別の分野への挑戦を果たした時、",
+                  "role": "時 đặt thời điểm ứng dụng của vốn đã nắm vững."
+                },
+                {
+                  "id": "c3",
+                  "text": "それがとても大きな武器となることがあるのです。",
+                  "role": "それ chỉ những gì đã nắm vững; ことがある nêu khả năng; のです đóng lời giải thích."
+                }
+              ],
+              "scope": {
+                "label": "B · 構文・意味範囲",
+                "explanation": "Điều kiện từng tích lũy áp vào khả năng trở thành lợi thế. 時 đặt thời điểm ứng dụng của vốn đã nắm vững. もし…ていれば mở giả định có vốn; 時 nêu mốc phát huy lợi thế. ことがある đánh dấu khả năng có lợi thế, không phải bảo đảm."
+              },
+              "structureMap": {
+                "nodes": [
+                  {
+                    "id": "c1",
+                    "text": "でももし本当に努力してその分野のことをしっかりと身につけていれば、",
+                    "x": 28,
+                    "y": 10,
+                    "width": 284,
+                    "height": 108
+                  },
+                  {
+                    "id": "c2",
+                    "text": "別の分野への挑戦を果たした時、",
+                    "x": 28,
+                    "y": 143,
+                    "width": 284,
+                    "height": 88
+                  },
+                  {
+                    "id": "c3",
+                    "text": "それがとても大きな武器となることがあるのです。",
+                    "x": 28,
+                    "y": 256,
+                    "width": 284,
+                    "height": 88
+                  }
+                ],
+                "edges": [
+                  {
+                    "fromSide": "right",
+                    "toSide": "right",
+                    "via": [
+                      {
+                        "x": 326,
+                        "y": 64
+                      },
+                      {
+                        "x": 326,
+                        "y": 300
+                      }
+                    ],
+                    "kind": "condition",
+                    "from": "c1",
+                    "to": "c3"
+                  },
+                  {
+                    "fromSide": "bottom",
+                    "toSide": "top",
+                    "via": [],
+                    "kind": "dependency",
+                    "from": "c2",
+                    "to": "c3"
+                  }
+                ],
+                "height": 354
+              }
+            }
+          }
+        ],
+        "discourse": {
+          "roles": [
+            "Câu 1. A · Nêu hiện tượng bế tắc trong khi nỗ lực.",
+            "Câu 2. A · Đề xuất trước hết tìm nguyên nhân.",
+            "Câu 3. A · Nêu hai giả thuyết chẩn đoán.",
+            "Câu 4. A · Từ chẩn đoán sang hành động trong tầm sức.",
+            "Câu 5. A · Thừa nhận giới hạn của nỗ lực.",
+            "Câu 6. A · Đối lập với khả năng thất bại bằng giá trị tích lũy.",
+            "Câu 7. A · Mở rộng giá trị đã tích lũy sang con đường khác.",
+            "Câu 8. A · Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng.",
+            "Câu 9. A · Kết luận của A về thứ tự ưu tiên.",
+            "Câu 10. B · B mở lập luận riêng bằng xu hướng thu hẹp tầm nhìn.",
+            "Câu 11. B · B không xem trạng thái tập trung ấy là sai.",
+            "Câu 12. B · B đề xuất đổi hướng như một khả năng trong bế tắc.",
+            "Câu 13. B · Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công.",
+            "Câu 14. B · Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế.",
+            "Câu 15. B · Nêu hệ quả dự kiến của đổi hướng thiếu vốn.",
+            "Câu 16. B · Kết luận có điều kiện về giá trị chuyển giao."
+          ],
+          "map": [
+            {
+              "from": "Câu 1",
+              "to": "Câu 2",
+              "relation": "Đề xuất trước hết tìm nguyên nhân."
+            },
+            {
+              "from": "Câu 2",
+              "to": "Câu 3",
+              "relation": "Nêu hai giả thuyết chẩn đoán."
+            },
+            {
+              "from": "Câu 3",
+              "to": "Câu 4",
+              "relation": "Từ chẩn đoán sang hành động trong tầm sức."
+            },
+            {
+              "from": "Câu 4",
+              "to": "Câu 5",
+              "relation": "Thừa nhận giới hạn của nỗ lực."
+            },
+            {
+              "from": "Câu 5",
+              "to": "Câu 6",
+              "relation": "Đối lập với khả năng thất bại bằng giá trị tích lũy."
+            },
+            {
+              "from": "Câu 6",
+              "to": "Câu 7",
+              "relation": "Mở rộng giá trị đã tích lũy sang con đường khác."
+            },
+            {
+              "from": "Câu 7",
+              "to": "Câu 8",
+              "relation": "Nêu một quan điểm khác rồi giới hạn việc bỏ cuộc quá dễ dàng."
+            },
+            {
+              "from": "Câu 8",
+              "to": "Câu 9",
+              "relation": "Kết luận của A về thứ tự ưu tiên."
+            },
+            {
+              "from": "Câu 10",
+              "to": "Câu 11",
+              "relation": "B không xem trạng thái tập trung ấy là sai."
+            },
+            {
+              "from": "Câu 11",
+              "to": "Câu 12",
+              "relation": "B đề xuất đổi hướng như một khả năng trong bế tắc."
+            },
+            {
+              "from": "Câu 12",
+              "to": "Câu 13",
+              "relation": "Sau phần lược, B nêu điều kiện nền của chuyển hướng thành công."
+            },
+            {
+              "from": "Câu 13",
+              "to": "Câu 14",
+              "relation": "Thiếu tích lũy thì đổi lĩnh vực cũng không tạo lợi thế."
+            },
+            {
+              "from": "Câu 14",
+              "to": "Câu 15",
+              "relation": "Nêu hệ quả dự kiến của đổi hướng thiếu vốn."
+            },
+            {
+              "from": "Câu 15",
+              "to": "Câu 16",
+              "relation": "Kết luận có điều kiện về giá trị chuyển giao."
+            }
+          ],
+          "argument": [
+            "A (1–9), dòng riêng L3.03: bế tắc → chẩn đoán nguyên nhân → thử hết lựa chọn trong tầm sức → chấp nhận giới hạn thành công → tích lũy thế mạnh → ưu tiên bền bỉ trước khi bỏ.",
+            "B (10–16), dòng riêng L3.03: nỗ lực thu hẹp chú ý → công nhận sự tập trung → khi không có kết quả, đổi hướng là một cách → sau （中略）, mức tích lũy cũ quyết định việc chuyển hướng có lợi hay phải làm lại."
+          ],
+          "relationships": [
+            "Điểm đối chiếu là cách ứng xử trước bế tắc: A ưu tiên chẩn đoán và cố gắng trong lĩnh vực hiện tại; B chấp nhận thử đổi hướng khi không tiến triển.",
+            "A → B là đổi người phát ngôn, không phải liên kết nhân quả. （中略） đánh dấu phần bị lược của B và không được tái dựng.",
+            "Tương đương liên văn bản (diễn giải): A「強み」 ↔ B「武器」 chỉ lợi thế; A「別の道」 ↔ B「別の分野」 chỉ bối cảnh mới; A「努力を通して身につけたこと」 ↔ năng lực được tích lũy và nắm vững ở B."
+          ],
+          "authorView": "A: trước hết tìm nguyên nhân và bền bỉ. B: nếu bế tắc, linh hoạt thử đổi lĩnh vực là một phương án. Cả hai nhìn nhận giá trị có thể chuyển giao của vốn đã rèn được.",
+          "implications": [
+            "Không có đối lập tuyệt đối: A thừa nhận một ngày có thể đổi đường, B đặt trọng tâm vào nỗ lực trước khi đổi.",
+            "Giữ sức khẳng định: dự đoán だろう của A và khả năng ことがある của B không phải bảo đảm thành công."
+          ]
+        },
+        "questionAnalysis": {
+          "type": "統合理解・共通点",
+          "errorCodes": [
+            "E06",
+            "E07",
+            "E08",
+            "E09"
+          ],
+          "evidence": [
+            {
+              "quote": "もちろん、最善を尽くしたとしても成功できない可能性もある。",
+              "note": "A5 · A bác cách hiểu nỗ lực bảo đảm thành công."
+            },
+            {
+              "quote": "しかし、努力を通して身につけたことこそが自分の強みになるのだ。",
+              "note": "A6 · Năng lực đã rèn thành thế mạnh."
+            },
+            {
+              "quote": "その努力は、いつか別の道に進むことになっても生きてくるだろう。",
+              "note": "A7 · Nỗ lực có thể phát huy khi đổi đường."
+            },
+            {
+              "quote": "まずは一つの分野で努力し続けることが重要だ。",
+              "note": "A9 · Mức ưu tiên của A."
+            },
+            {
+              "quote": "人は必死になって努力をしていると、どうしても一つのことしか目に入らなくなりがちです。",
+              "note": "B1 · Tầm nhìn hẹp là nhận xét của B."
+            },
+            {
+              "quote": "しかし、どうしてもそれが実らなかったり、行き詰まってこれから先何をしていいのかわからなくなったりした時、一度頭を柔軟にして別の分野へ方向転換してみるのも一つの方法です。",
+              "note": "B3 · B coi đổi hướng là một phương án."
+            },
+            {
+              "quote": "そこでつくった蓄積がなければ、別の分野へ移ったところでそれが武器になることはありません。",
+              "note": "B5 · Điều kiện thiếu tích lũy không tạo lợi thế."
+            },
+            {
+              "quote": "でももし本当に努力してその分野のことをしっかりと身につけていれば、別の分野への挑戦を果たした時、それがとても大きな武器となることがあるのです。",
+              "note": "B7 · Vốn đã nắm vững có thể hữu ích khi đổi lĩnh vực."
+            }
+          ],
+          "options": [
+            {
+              "id": "1",
+              "explanation": "B1 nêu xu hướng chỉ chú ý một việc khi cố hết sức. A1 chỉ mô tả có lúc bế tắc, không xác lập tầm nhìn hẹp. A và B không cùng nêu mệnh đề này. T01 theo Registry: gán nhận xét của B cho phạm vi cả hai.",
+              "errorCodes": [
+                "E07",
+                "E08"
+              ]
+            },
+            {
+              "id": "2",
+              "explanation": "A6–A7: vốn đã rèn thành thế mạnh và có thể phát huy khi đổi đường. B7: vốn đã nắm vững có thể thành lợi thế ở lĩnh vực mới. Hai vế độc lập đều hỗ trợ giá trị chuyển giao; không cần hai tác giả dùng cùng từ và không suy ra luôn thành công.",
+              "errorCodes": []
+            },
+            {
+              "id": "3",
+              "explanation": "A5 nói rõ cố hết sức vẫn có thể thất bại. B3 thừa nhận nỗ lực có lúc không sinh kết quả, B7 chỉ nêu khả năng vốn cũ thành lợi thế. Phương án biến điều kiện thuận lợi thành bảo đảm vượt khó. T04 theo Registry.",
+              "errorCodes": [
+                "E06",
+                "E09"
+              ]
+            },
+            {
+              "id": "4",
+              "explanation": "A8–A9 phê phán bỏ quá dễ và ưu tiên bền bỉ. B3 cho phép đổi hướng trong bế tắc; B không khẳng định phải tiếp tục ở một lĩnh vực mới có kết quả. Registry giữ T08: không biến khuyến nghị gắn với quan điểm của A thành nhận định chung của hai tác giả. Đây là ứng dụng mở rộng phạm vi quy thuộc, không phải đổi định nghĩa chính thức.",
+              "errorCodes": [
+                "E07",
+                "E08",
+                "E09"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "vocabulary": [
+            {
+              "term": "行き詰まり",
+              "explanation": "いきづまり: tình trạng bế tắc.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "潔く",
+              "explanation": "いさぎよく: dứt khoát. Ở A8 nằm trong quan điểm được dẫn.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "蓄積",
+              "explanation": "ちくせき: vốn đã tích lũy trước khi đổi lĩnh vực.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "武器",
+              "explanation": "ぶき: lợi thế theo nghĩa bóng ở B.",
+              "errorCodes": [
+                "E01"
+              ]
+            },
+            {
+              "term": "混迷",
+              "explanation": "こんめい: tình trạng ngày càng rối ren.",
+              "errorCodes": [
+                "E01"
+              ]
+            }
+          ],
+          "grammar": [
+            {
+              "term": "～としても",
+              "explanation": "Nhượng bộ giả định. A5 giữ khả năng thất bại.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～たところで",
+              "explanation": "Nhượng bộ bất lợi. B5 đổi chỗ không tự sinh lợi thế.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～ことがある",
+              "explanation": "Ở B7 biểu thị khả năng, không phải hệ quả chắc chắn.",
+              "errorCodes": [
+                "E04"
+              ]
+            },
+            {
+              "term": "～しか…ない",
+              "explanation": "Giới hạn chú ý ở B1. がち nói xu hướng.",
+              "errorCodes": [
+                "E04"
+              ]
+            }
+          ],
+          "summary": "Đặt hai tác giả trên cùng trục. A ưu tiên chẩn đoán và bền bỉ trước khi bỏ; B cho phép đổi hướng trong bế tắc. Cả hai công nhận vốn đã rèn có thể hữu ích ở môi trường mới.",
+          "checklist": [
+            {
+              "text": "Ghi riêng hai chuỗi lập luận trước khi so sánh.",
+              "errorCodes": [
+                "E05"
+              ]
+            },
+            {
+              "text": "Chia phương án thành mệnh đề A và B. Nếu một nửa sai, loại cả phương án.",
+              "errorCodes": [
+                "E08"
+              ]
+            },
+            {
+              "text": "Tìm tương đương ngữ nghĩa như 強み và 武器. Giữ sức khẳng định của だろう và ことがある.",
+              "errorCodes": [
+                "E09"
+              ]
+            },
+            {
+              "text": "Phân biệt ý kiến được dẫn với lời tác giả. Không suy đoán phần （中略）.",
+              "errorCodes": [
+                "E07"
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }

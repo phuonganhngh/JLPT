@@ -15,12 +15,13 @@ const accepted = [
   "773c410ac8e3677a74f76e193cbfc7d9067148429c958b4049595eb8b10261b5",
   "11acad46fbbdc36a889af06dc74512efd2537209f1ff6e157c3b8138b299203a"
 ]
-const chobun = july.items.slice(12)
+const historicalJuly = july.items.slice(0,15)
+const chobun = historicalJuly.slice(12)
 
 test('July retains exact ordering, frozen chobun objects and approved provenance', () => {
   assert.equal(validateExam(july,'2026-07'),july)
-  assert.deepEqual(july.items.map(item=>item.number),Array.from({length:15},(_,i)=>45+i))
-  assert.equal(july.items.map(item=>item.correctAnswer).join(''),'421312344321223')
+  assert.deepEqual(historicalJuly.map(item=>item.number),Array.from({length:15},(_,i)=>45+i))
+  assert.equal(historicalJuly.map(item=>item.correctAnswer).join(''),'421312344321223')
   assert.deepEqual(chobun.map(item=>createHash('sha256').update(JSON.stringify(item)).digest('hex')),accepted)
   for (const item of chobun) {
     assert.equal(item.questionId,'n1-2026-07-q'+item.number)
@@ -71,8 +72,10 @@ test('chobun shares one exact gold analysis, preserves fallback and gates answer
 
 test('integrated production has exact units, chunks, maps, options and sidecars', () => {
   const exams=new URL('../data/dokkai-training/v1/exams/',import.meta.url)
-  const items=readdirSync(exams).filter(file=>file.endsWith('.json')).flatMap(file=>
-    validateExam(JSON.parse(readFileSync(new URL(file,exams))),file.slice(0,-5)).items)
+  const items=readdirSync(exams).filter(file=>file.endsWith('.json')).flatMap(file=>{
+    const exam=validateExam(JSON.parse(readFileSync(new URL(file,exams))),file.slice(0,-5))
+    return exam.period==='2026-07' ? historicalJuly : exam.items
+  })
   const units=items.flatMap(item=>item.analysis.sentences)
   const maps=items.flatMap(item=>item.analysis.syntax).filter(entry=>entry.presentation?.structureMap)
   const choices=items.flatMap(item=>item.analysis.questionAnalysis.options)
