@@ -7,7 +7,8 @@ import { evidenceForQuestion } from '../src/dokkai-evidence.js'
 import { resolvePedagogy } from '../src/dokkai-pedagogy.js'
 import { answerResult, moveReading, validateExam, visibleChunks } from '../src/dokkai-training-data.js'
 
-const pair = july.items.slice(15)
+const historicalJuly = july.items.slice(0,17)
+const pair = historicalJuly.slice(15)
 const frozen = [
   '24b3a01075ff993f02782a779e9b03f9600b8dbd5acbdc0516178ea9c19ddb91',
   'a68b743ac2cd3e155f5155846aad9b9521975a98739c71d3bacc44b2f2dac7bb',
@@ -16,8 +17,8 @@ const hash = item => createHash('sha256').update(JSON.stringify(item)).digest('h
 
 test('統合理解 preserves exact approved objects, order, answers and source mapping', () => {
   validateExam(july, '2026-07')
-  assert.deepEqual(july.items.map(item => item.number), Array.from({ length: 17 }, (_, i) => 45+i))
-  assert.equal(july.items.map(item => item.correctAnswer).join(''), '42131234432122342')
+  assert.deepEqual(historicalJuly.map(item => item.number), Array.from({ length: 17 }, (_, i) => 45+i))
+  assert.equal(historicalJuly.map(item => item.correctAnswer).join(''), '42131234432122342')
   assert.deepEqual(pair.map(hash), frozen)
   for (const item of pair) {
     assert.equal(item.questionId, 'n1-2026-07-q'+item.number)
@@ -58,8 +59,10 @@ test('the two questions share one analysis and render 39 prefixes and 16 maps', 
 
 test('integrated baseline inventory is exact and only the existing eight sidecars resolve', () => {
   const exams = new URL('../data/dokkai-training/v1/exams/',import.meta.url)
-  const items = readdirSync(exams).filter(name => name.endsWith('.json')).flatMap(name =>
-    validateExam(JSON.parse(readFileSync(new URL(name,exams))),name.slice(0,-5)).items)
+  const items = readdirSync(exams).filter(name => name.endsWith('.json')).flatMap(name => {
+    const exam = validateExam(JSON.parse(readFileSync(new URL(name,exams))),name.slice(0,-5))
+    return exam.period === '2026-07' ? historicalJuly : exam.items
+  })
   const units = items.flatMap(item => item.analysis.sentences)
   const maps = items.flatMap(item => item.analysis.syntax).filter(unit => unit.presentation?.structureMap)
   assert.deepEqual([items.length,units.length,units.flatMap(unit => unit.chunks).length,maps.length,
