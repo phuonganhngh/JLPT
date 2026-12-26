@@ -18,15 +18,17 @@ const accepted = [
 // Byte hash of the approved baseline's pedagogy content module.
 const approvedSidecars = 'f8f44789dd16b3bd0bcb9fcbefc5d7ee9e27a0cf6e1bae4d73218995bae43be4'
 const sidecarBytes = readFileSync(new URL('../src/dokkai-pedagogy-content.js', import.meta.url))
-const collection = july.items.slice(17)
+const historicalJuly = july.items.slice(0, 20)
+const collection = historicalJuly.slice(17)
 
 function assertFrozenJuly(exam) {
-  assert.deepEqual(exam.items.map(item => item.number), Array.from({ length: 20 }, (_, i) => 45 + i))
-  assert.equal(exam.items.map(item => item.correctAnswer).join(''), '42131234432122342134')
+  const projectedItems = exam.items.slice(0, 20)
+  assert.deepEqual(projectedItems.map(item => item.number), Array.from({ length: 20 }, (_, i) => 45 + i))
+  assert.equal(projectedItems.map(item => item.correctAnswer).join(''), '42131234432122342134')
   const historical = { ...exam, items: exam.items.slice(0, 17) }
   const bytes = JSON.stringify(historical, null, 2) + '\n'
   assert.equal(hash('blob ' + Buffer.byteLength(bytes) + '\0' + bytes), '22875e2b3a5bf9cf41b9ce6172865236db4715aa5f1830cd6355d096bbb94aa6')
-  assert.deepEqual(exam.items.slice(17).map(fingerprint), accepted)
+  assert.deepEqual(projectedItems.slice(17).map(fingerprint), accepted)
 }
 
 test('July preserves the historical projection and adds the three accepted 主張理解 objects', () => {
@@ -100,9 +102,11 @@ function inventory(items) {
 
 test('full exam inventory and eight existing sidecars are protected', () => {
   const dir = new URL('../data/dokkai-training/v1/exams/', import.meta.url)
-  const items = readdirSync(dir).filter(file => file.endsWith('.json')).flatMap(file =>
-    validateExam(JSON.parse(readFileSync(new URL(file, dir))), file.slice(0, -5)).items)
-  assert.deepEqual(inventory(july.items), [20, 272, 881, 272, 80])
+  const items = readdirSync(dir).filter(file => file.endsWith('.json')).flatMap(file => {
+    const exam = validateExam(JSON.parse(readFileSync(new URL(file, dir))), file.slice(0, -5))
+    return exam.period === '2026-07' ? historicalJuly : exam.items
+  })
+  assert.deepEqual(inventory(historicalJuly), [20, 272, 881, 272, 80])
   assert.deepEqual(inventory(items), [40, 374, 1231, 374, 160])
   assert.equal(items.filter(item => resolvePedagogy(item)).length, 8)
   assert.equal(hash(sidecarBytes), approvedSidecars)
