@@ -893,7 +893,7 @@
       "explanation": "Kết luận không đổi dù giả định bất lợi.",
       "form": "たとえ～ても",
       "production": {
-        "question": "たとえ遠く（　）、会いに行く。",
+        "question": "たとえ遠く離れてい（　）、会いに行く。",
         "answer": "ても"
       }
     },
@@ -1099,7 +1099,7 @@
       "explanation": "Bác bỏ kết luận tuyệt đối.",
       "form": "～とは限らない",
       "production": {
-        "question": "若い人が皆ゲームが好きだ（　）。",
+        "question": "若い人が皆ゲームを好む（　）。",
         "answer": "とは限らない"
       }
     },
@@ -1216,10 +1216,10 @@
           "Tôi muốn thầy xem bài văn giúp."
         ]
       ],
-      "question": "友達に写真を撮って（　）。",
+      "question": "自分では撮れないので、友達に写真を撮って（　）。",
       "choices": [
         "もらいたい",
-        "しまいたい"
+        "あげたい"
       ],
       "answer": 0,
       "explanation": "Mong người khác làm việc cho mình.",
@@ -1243,7 +1243,7 @@
       ],
       "question": "私にも意見を言わせて（　）。",
       "choices": [
-        "おきたい",
+        "あげたい",
         "もらいたい"
       ],
       "answer": 1,
@@ -1951,7 +1951,7 @@
       "question": "入社した（　）なので、まだ仕事に慣れていない。",
       "choices": [
         "ばかり",
-        "きり"
+        "とおり"
       ],
       "answer": 0,
       "explanation": "Mới xảy ra theo cảm nhận.",
@@ -2691,7 +2691,7 @@
       "en": "be completed",
       "form": "V ます＋上がる",
       "production": {
-        "question": "原稿が書き（　）。",
+        "question": "原稿がようやく書き（　）。",
         "answer": "上がった"
       }
     },
