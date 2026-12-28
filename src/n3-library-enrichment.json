@@ -287,7 +287,10 @@
       "form": "とおり（に/だ）",
       "production": {
         "question": "教わった（　）料理を作った。",
-        "answer": "とおりに"
+        "answer": "とおりに",
+        "acceptedAnswers": [
+          "通りに"
+        ]
       }
     },
     {
@@ -312,7 +315,10 @@
       "form": "たびに～:",
       "production": {
         "question": "会う（　）、彼は同じ話をする。",
-        "answer": "たびに"
+        "answer": "たびに",
+        "acceptedAnswers": [
+          "度に"
+        ]
       }
     },
     {
@@ -388,7 +394,10 @@
       "form": "ぐらい",
       "production": {
         "question": "せめて挨拶（　）しよう。",
-        "answer": "ぐらい"
+        "answer": "ぐらい",
+        "acceptedAnswers": [
+          "くらい"
+        ]
       }
     },
     {
@@ -438,7 +447,10 @@
       "form": "くらい～N はない",
       "production": {
         "question": "休日（　）楽しみな日はない。",
-        "answer": "くらい"
+        "answer": "くらい",
+        "acceptedAnswers": [
+          "ぐらい"
+        ]
       }
     },
     {
@@ -615,7 +627,10 @@
       "form": "～かわりに",
       "production": {
         "question": "私が料理する（　）、皿を洗ってね。",
-        "answer": "かわりに"
+        "answer": "かわりに",
+        "acceptedAnswers": [
+          "代わりに"
+        ]
       }
     },
     {
@@ -1117,7 +1132,7 @@
       ],
       "question": "患者を残して帰る（　）。",
       "choices": [
-        "ことはない",
+        "に限り",
         "わけにはいかない"
       ],
       "answer": 1,
@@ -1724,7 +1739,7 @@
       ],
       "question": "まだ締切まで一週間ある。慌てる（　）。",
       "choices": [
-        "わけがない",
+        "ずつ",
         "ことはない"
       ],
       "answer": 1,
@@ -2160,7 +2175,10 @@
       "form": "～最中に",
       "production": {
         "question": "試験の（　）、停電した。",
-        "answer": "最中に"
+        "answer": "最中に",
+        "acceptedAnswers": [
+          "さいちゅうに"
+        ]
       }
     },
     {
@@ -2177,7 +2195,7 @@
       ],
       "question": "窓を開けた（　）、強い風が入ってきた。",
       "choices": [
-        "ために",
+        "にとって",
         "とたん"
       ],
       "answer": 1,
@@ -2313,7 +2331,10 @@
       "form": "～おそれがある",
       "production": {
         "question": "道路が凍結する（　）。",
-        "answer": "おそれがある"
+        "answer": "おそれがある",
+        "acceptedAnswers": [
+          "恐れがある"
+        ]
       }
     },
     {
@@ -2515,7 +2536,10 @@
       "form": "N+きり",
       "production": {
         "question": "親子二人（　）で暮らしている。",
-        "answer": "きり"
+        "answer": "きり",
+        "acceptedAnswers": [
+          "っきり"
+        ]
       }
     },
     {
@@ -2631,7 +2655,7 @@
           "Tôi đặt cuốn sách đang đọc dở lên bàn."
         ]
       ],
-      "question": "飲み（　）のコーヒーを置いたまま出た。",
+      "question": "あと一口残った飲み（　）のコーヒーを置いたまま出た。",
       "choices": [
         "切った",
         "かけ"
@@ -2692,7 +2716,10 @@
       "form": "V ます＋上がる",
       "production": {
         "question": "セーターが編み（　）。",
-        "answer": "上がった"
+        "answer": "上がった",
+        "acceptedAnswers": [
+          "あがった"
+        ]
       }
     },
     {
@@ -2717,7 +2744,10 @@
       "form": "V ます＋きる/切れる",
       "production": {
         "question": "最後まで走り（　）。",
-        "answer": "切った"
+        "answer": "切った",
+        "acceptedAnswers": [
+          "きった"
+        ]
       }
     }
   ]

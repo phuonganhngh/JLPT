@@ -45,3 +45,20 @@ test('library notes resolve for verified forms and reject mismatched forms', () 
     assert.equal(n3VocabularyStudy({...item,kana:'unrelated-reading'}),undefined,n.id)
   }
 })
+
+import { acceptsGrammarProduction, grammarMemory } from '../src/grammar-memory.js'
+import { readFileSync } from 'node:fs'
+
+test('library grammar renders its independent production prompt and grades authored answers', () => {
+  const views = readFileSync(new URL('../src/views.js', import.meta.url), 'utf8')
+  assert.ok(views.includes('escape(memory.production?.question ?? memory.question)'))
+  for (const { id, form, production } of library.grammar) {
+    const memory = grammarMemory({ id, jp: form, kind: 'grammar' }, 'N3')
+    assert.deepEqual(memory.production, production, id)
+    assert.ok(acceptsGrammarProduction(memory, ` ${production.answer}。 `), id)
+    for (const variant of production.acceptedAnswers ?? []) {
+      assert.ok(acceptsGrammarProduction(memory, variant), id)
+    }
+    assert.equal(acceptsGrammarProduction(memory, 'これは対象外'), false, id)
+  }
+})
