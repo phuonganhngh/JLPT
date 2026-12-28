@@ -18,6 +18,10 @@ export const horrorVocabulary = new Map([
         [
           "突然の電話",
           "Cuộc gọi bất ngờ"
+        ],
+        [
+          "突然の出来事",
+          "Sự việc bất ngờ"
         ]
       ]
     }
@@ -36,6 +40,10 @@ export const horrorVocabulary = new Map([
         [
           "音がする",
           "Có tiếng động"
+        ],
+        [
+          "音が止まる",
+          "Âm thanh dừng lại"
         ]
       ]
     }
@@ -54,6 +62,10 @@ export const horrorVocabulary = new Map([
         [
           "学校の先輩",
           "Tiền bối ở trường"
+        ],
+        [
+          "先輩に相談する",
+          "Hỏi ý kiến tiền bối"
         ]
       ]
     }
@@ -72,6 +84,10 @@ export const horrorVocabulary = new Map([
         [
           "後輩を助ける",
           "Giúp hậu bối"
+        ],
+        [
+          "後輩に教える",
+          "Chỉ bảo hậu bối"
         ]
       ]
     }
@@ -90,6 +106,10 @@ export const horrorVocabulary = new Map([
         [
           "相手の名前",
           "Tên đối phương"
+        ],
+        [
+          "相手の話を聞く",
+          "Lắng nghe đối phương"
         ]
       ]
     }
@@ -108,6 +128,10 @@ export const horrorVocabulary = new Map([
         [
           "友人に会う",
           "Gặp bạn"
+        ],
+        [
+          "友人と話す",
+          "Trò chuyện với bạn"
         ]
       ]
     }
@@ -126,6 +150,10 @@ export const horrorVocabulary = new Map([
         [
           "生年月日を確認する",
           "Xác nhận ngày tháng năm sinh"
+        ],
+        [
+          "生年月日を記入する",
+          "Điền ngày tháng năm sinh"
         ]
       ]
     }
@@ -135,80 +163,104 @@ export const horrorGrammar = new Map([
   [
     "～はずだ",
     {
-      "connection": "Thể thường + はずだ; Nの／ナ形容詞な + はずだ",
-      "tip": "Có căn cứ để kỳ vọng; khác かもしれない chỉ khả năng.",
+      "connection": "V/Aイ thể thường + はずだ; Aナな／Nの + はずだ (quá khứ và phủ định theo dạng tương ứng).",
+      "tip": "Dựa vào căn cứ hoặc thông tin đã biết để dự đoán có cơ sở. かもしれない chỉ khả năng, mức khẳng định thấp hơn. Không phải lời khuyên bắt buộc.",
       "examples": [
         [
           "誰もいない",
           "はずだ",
           "。",
           "Đáng lẽ không có ai."
+        ],
+        [
+          "予定では、先生はもう来ている",
+          "はずだ",
+          "。",
+          "Theo lịch thì đáng lẽ thầy đã đến rồi."
         ]
       ],
-      "question": "電気を消したから、部屋は暗い（　）。",
+      "question": "予定表では会議は十時からだ。今は十時半だから、もう始まっている（　）。",
       "choices": [
         "はずだ",
         "ふりをする"
       ],
       "answer": 0,
-      "explanation": "Có căn cứ là đã tắt đèn."
+      "explanation": "Lịch họp và giờ hiện tại là căn cứ cho kỳ vọng đã bắt đầu."
     }
   ],
   [
     "～ふりをする",
     {
       "connection": "V thể thường + ふりをする; Nのふりをする",
-      "tip": "Bề ngoài khác sự thật.",
+      "tip": "Cố ý tạo vẻ ngoài khác thực tế; không phải hành động vô tình. V thể thường + ふり, gồm Vない và Vている; Nのふり.",
       "examples": [
         [
           "寝ている",
           "ふりをした",
           "。",
           "Tôi giả vờ ngủ."
+        ],
+        [
+          "異変に気づいたが、気づかない",
+          "ふりをした",
+          "。",
+          "Tuy nhận ra điều bất thường nhưng tôi giả vờ không biết."
         ]
       ],
-      "question": "起きていたが、寝ている（　）。",
+      "question": "本当は話を聞いていたが、何も聞こえなかった（　）。",
       "choices": [
         "ふりをした",
         "はずだ"
       ],
       "answer": 0,
-      "explanation": "Thực tế đang thức nhưng giả vờ ngủ."
+      "explanation": "Người nói thực sự nghe thấy nhưng cố ý tỏ ra không nghe."
     }
   ],
   [
     "～出す",
     {
       "connection": "V bỏ ます + 出す",
-      "tip": "Nhấn mạnh sự khởi phát, thường đột ngột; 始める trung tính hơn.",
+      "tip": "V bỏ ます + 出す chỉ giai đoạn bắt đầu ở các động từ ghép như 鳴り出す、泣き出す, thường đột ngột. Không phải mọi nghĩa của 出す đều là bắt đầu (ví dụ 取り出す).",
       "examples": [
         [
           "急に笑い",
           "出した",
           "。",
           "Đột nhiên bật cười."
+        ],
+        [
+          "静かな廊下で電話が鳴り",
+          "出した",
+          "。",
+          "Điện thoại bất chợt reo trên hành lang yên tĩnh."
         ]
       ],
       "question": "静かだった子が急に泣き（　）。",
       "choices": [
         "出した",
-        "だらけ"
+        "終えた"
       ],
       "answer": 0,
-      "explanation": "泣き出す là bật khóc."
+      "explanation": "Câu có trạng thái ban đầu yên lặng và chuyển đổi bất ngờ; 泣き出す là bắt đầu khóc."
     }
   ],
   [
     "～たまま",
     {
-      "connection": "Vた／Vない + まま",
-      "tip": "Trạng thái giữ nguyên khi hành động khác xảy ra.",
+      "connection": "Vた／Vない + まま; Nのまま／Aイ thể thường + まま／Aナなまま.",
+      "tip": "Trạng thái trước đó vẫn tồn tại khi hành động khác xảy ra; phân biệt với てから chỉ trình tự.",
       "examples": [
         [
           "窓を開けた",
           "まま",
           "出かけた。",
           "Ra ngoài mà vẫn để cửa sổ mở."
+        ],
+        [
+          "相手は名前を言わない",
+          "まま",
+          "電話を切った。",
+          "Người gọi cúp máy mà vẫn chưa nói tên."
         ]
       ],
       "question": "靴を履いた（　）、部屋に入った。",
@@ -217,73 +269,91 @@ export const horrorGrammar = new Map([
         "ふり"
       ],
       "answer": 0,
-      "explanation": "Giày vẫn đang được mang."
+      "explanation": "Giày vẫn được mang khi vào phòng; まま nối trạng thái tiếp tục với hành động sau."
     }
   ],
   [
     "～始める",
     {
       "connection": "V bỏ ます + 始める",
-      "tip": "Bắt đầu hành động, không nhất thiết đột ngột.",
+      "tip": "Nhấn thời điểm bắt đầu một hành động; thường trung tính, dùng được với hành động chủ ý hoặc diễn tiến. So với ～出す, không nhất thiết mang sắc thái bất ngờ.",
       "examples": [
         [
           "本を読み",
           "始めた",
           "。",
           "Tôi bắt đầu đọc sách."
+        ],
+        [
+          "二人は階段を上り",
+          "始めた",
+          "。",
+          "Hai người bắt đầu đi lên cầu thang."
         ]
       ],
-      "question": "毎日少しずつ本を読み（　）。",
+      "question": "今日から毎日少しずつ本を読み（　）ことにした。",
       "choices": [
-        "始めた",
-        "だらけ"
+        "始める",
+        "終える"
       ],
       "answer": 0,
-      "explanation": "読み始める là bắt đầu đọc."
+      "explanation": "今日から và 毎日少しずつ chỉ kế hoạch bắt đầu đọc từng ít một."
     }
   ],
   [
     "～て初めて",
     {
       "connection": "Vて + 初めて",
-      "tip": "Chỉ sau trải nghiệm đó mới nhận ra hoặc có kết quả.",
+      "tip": "Chỉ sau trải nghiệm hoặc điều kiện đó mới nhận ra/đạt điều gì. Điểm nhấn là trước đó chưa có kết quả, khác てから chỉ thứ tự.",
       "examples": [
         [
           "地図を見",
           "て初めて",
           "場所が分かった。",
           "Chỉ sau khi xem bản đồ mới biết vị trí."
+        ],
+        [
+          "地図の目印と廊下の番号を比べ",
+          "て初めて",
+          "、鏡の場所が分かった。",
+          "Chỉ sau khi so sánh ký hiệu trên bản đồ với số hành lang mới biết vị trí gương."
         ]
       ],
-      "question": "実際に行って（　）、広さが分かった。",
+      "question": "写真だけでは分からなかったが、実際に行って（　）、広さが分かった。",
       "choices": [
         "初めて",
-        "だらけ"
+        "も"
       ],
       "answer": 0,
-      "explanation": "Trải nghiệm thực tế dẫn đến nhận thức."
+      "explanation": "Trước đó nhìn ảnh vẫn không hiểu; trải nghiệm trực tiếp là điều kiện dẫn tới nhận thức."
     }
   ],
   [
     "～だらけ",
     {
       "connection": "N + だらけ",
-      "tip": "Đầy thứ gì, thường không mong muốn; いっぱい trung tính hơn.",
+      "tip": "N + だらけ nói nhiều thứ bám trên bề mặt hoặc xuất hiện khắp nơi, thường không mong muốn. いっぱい nói số lượng nhiều trung tính hơn.",
       "examples": [
         [
           "部屋はほこり",
           "だらけ",
           "だった。",
           "Phòng đầy bụi."
+        ],
+        [
+          "机の上は古い紙",
+          "だらけ",
+          "だった。",
+          "Trên bàn đầy những tờ giấy cũ."
         ]
       ],
       "question": "転んで服が泥（　）になった。",
       "choices": [
         "だらけ",
-        "はず"
+        "ばかり"
       ],
       "answer": 0,
-      "explanation": "泥だらけ là đầy bùn."
+      "explanation": "泥だらけ mô tả quần áo phủ đầy bùn. 泥ばかり không tự nhiên trong cấu trúc 泥（　）になった để diễn tả trạng thái bám bẩn."
     }
   ]
 ])
