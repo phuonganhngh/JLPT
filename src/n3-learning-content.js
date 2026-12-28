@@ -1,4 +1,8 @@
 // Original N3 adventure study notes; not textbook transcriptions.
+import enrichment from './n3-adventure-enrichment.json' with { type: 'json' }
+
+const expansionVocabulary = new Map(enrichment.vocabulary.map(note => [note.label, note]))
+const expansionGrammar = enrichment.grammar
 export const horrorVocabulary = new Map([
   [
     "突然",
@@ -297,7 +301,14 @@ export function n3VocabularyStudy(item) {
   if (!item?.id?.startsWith('v-n3-') || item.kind !== 'vocabulary') return
   const note = horrorVocabulary.get(item.jp)
   const metadata = vocabularyMetadata[item.jp]
-  if (!note || !metadata || item.kana !== note.kana) return
+  if (!note || !metadata || item.kana !== note.kana) {
+    const extra = expansionVocabulary.get(item.jp)
+    // Keep the catalog's verified reading; do not attach a note to a homograph of a different reading.
+    if (!extra || !extra.readingCandidates.includes(item.kana)) return
+    const { en, pos, related, contrast, cue, example, usage, vi } = extra
+    return { kana: item.kana, vi, en, pos, related, contrast, cue, example, usage,
+      memory: { reading: [item.kana], method: 'collocation', cue, example, collocation: [usage[0][0], '', usage[0][1]] } }
+  }
   const [en, pos, related] = metadata
   return { ...note, en, pos, related, contrast: vocabularyContrast[item.jp], memory: { reading: [note.kana], method: 'collocation', cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
 }
@@ -318,9 +329,18 @@ const normalize = value => value.normalize('NFKC').replace(/[~〜\s]/gu,'')
 export function n3GrammarStudy(item) {
   if (!item?.id?.startsWith('g-n3-') || item.kind !== 'grammar') return
   const matches = [...horrorGrammar].filter(([label]) => normalize(grammarForms.get(label) ?? label) === normalize(item.jp))
-  if (matches.length !== 1) return
-  const [label, note] = matches[0]
-  return { ...note, aliases: [label], note: note.connection }
+  if (matches.length === 1) {
+    const [label, note] = matches[0]
+    return { ...note, aliases: [label], note: note.connection }
+  }
+  if (matches.length !== 0) return
+  // Only attach to exact, normalized forms. Extra source forms/IDs need the unlocked catalog audit.
+  const extraMatches = expansionGrammar.filter(entry =>
+    normalize(entry.sourceForm ?? entry.label) === normalize(item.jp))
+  if (extraMatches.length !== 1) return
+  const { label, connection, tip, examples, question, choices, answer, explanation, en, vi } = extraMatches[0]
+  return { connection, tip, examples, question, choices, answer, explanation, en, vi,
+    aliases: [label], note: connection }
 }
 
 // These original items use the normal course schema. Add them only after the hosted N3 pack is installed.
