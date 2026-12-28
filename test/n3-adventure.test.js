@@ -239,3 +239,46 @@ test('N3 expansion authors all 22 remaining unique targets without changing Horr
   assert.equal(n3GrammarStudy({id:'g-n3-riki-106',kind:'grammar',jp:'V ます＋上がる'}),undefined)
   // Fixture coverage is not proof of identity in the encrypted production curriculum.
 })
+
+test('academic revision preserves existing answer indexes, task contracts and writing field IDs', async () => {
+  const previous = [
+    ["school-1",1,[["choice",1]],["日本語"]],
+    ["school-2",1,[["sort",[0,1]]],["日本語"]],
+    ["school-3",0,[["order",[1,2,0]]],["日本語"]],
+    ["school-4",2,[["order",[1,2,0]]],["日本語"]],
+    ["school-5",1,[["sort",[1,0]]],["日本語"]],
+    ["school-6",0,[["evidence",2]],["日本語"]],
+    ["school-7",2,[["order",[1,3,0,2]],["choice",0]],["日本語"]],
+    ["mars-1",0,[["lunar",null]],["日本語"]],
+    ["ancient-city-1",0,[["compare",1]],["日本語"]],
+    ["yokai-1",1,[["sort",[0,1]]],["日本語"]],
+    ["future-1",0,[["sort",[0,1]]],["日本語"]],
+    ["time-travel-1",1,[["sort",[1,0]]],["日本語"]],
+    ["island-1",2,[["order",[2,1,0]]],["日本語"]],
+    ["midnight-call-1",0,[["evidence",1]],["日本語"]],
+    ["moon-1",1,[["sort",[0,1]]],["日本語"]],
+    ["customs-1",2,[["sort",[0,1]]],["日本語"]],
+    ["mystery-file",null,[["sort",[0,0,0,1]],["evidence",1]],null],
+    ["lunar-gravity",null,[["lunar",null],["choice",0]],null],
+    ["escape-lock",null,[["lock",[0,1,2]]],["日本語"]],
+    ["grammar-diary",null,[["order",[2,0,1]],["gap","まま"]],["日本語"]],
+    ["world-mystery",null,[["compare",[0,1]]],["日本語"]],
+    ["what-if",null,[["branch",null]],["日本語"]],
+    ["yokai-guide",null,[["sort",[0,1]]],["名前","住む場所","特徴"]],
+    ["future-news",null,[["sort",[1,0]]],["見出し","本文"]],
+    ["fact-hypothesis",null,[["sort",[0,1,2]]],null],
+    ["story-sequence",null,[["order",[3,5,2,6,0,1,4]],["choice",0]],["日本語"]]
+  ]
+  const actual = [...episodes,...activities].map(item => [
+    item.id, item.answer ?? null, item.tasks.map(task => [task.type,task.expected ?? null]),item.writing?.fields ?? null,
+  ])
+  assert.deepEqual(actual,previous)
+  for (const ep of episodes) {
+    assert.ok(ep.passage.length >= 150 && ep.passage.length <= 230,ep.id)
+    assert.ok(ep.understandingFeedback.length >= 50,ep.id)
+    assert.equal(ep.options.length,3,ep.id)
+  }
+  const { horrorVocabulary,horrorGrammar } = await import('../src/n3-learning-content.js')
+  for (const [label,note] of horrorVocabulary) assert.ok(note.usage.length >= 2,label)
+  for (const [label,note] of horrorGrammar) assert.ok(note.examples.length >= 2 && note.choices[note.answer],label)
+})
