@@ -254,7 +254,7 @@
       "question": "今、昼ご飯を食べ終わった（　）です。",
       "choices": [
         "ところ",
-        "つもり"
+        "ために"
       ],
       "answer": 0,
       "explanation": "Ba dạng chỉ ngay trước, trong và ngay sau hành động; khác たばかり vốn có thể chỉ thời gian dài hơn.",
@@ -557,7 +557,7 @@
       "question": "兄は慎重な（　）、弟は大胆だ。",
       "choices": [
         "一方で",
-        "せいで"
+        "おかげで"
       ],
       "answer": 0,
       "explanation": "Hai hoạt động hoặc đặc điểm song song.",
@@ -868,7 +868,7 @@
       "en": "even",
       "form": "Ｎ＋さえ",
       "production": {
-        "question": "名前（　）書けないほど手が震えた。",
+        "question": "緊張して自分の名前（　）言えなかった。",
         "answer": "さえ"
       }
     },
@@ -909,7 +909,7 @@
           "Theo thông báo, cuộc họp đã được hoãn."
         ]
       ],
-      "question": "担当者のメールによると、明日は休館だ（　）。",
+      "question": "担当者のメールによると、明日は休館（　）。",
       "choices": [
         "とのことだ",
         "べきだ"
@@ -919,7 +919,7 @@
       "en": "reportedly",
       "form": "～ということだ／～とのことだ",
       "production": {
-        "question": "案内によると、受付は九時からだ（　）。",
+        "question": "案内によると、受付は九時から（　）。",
         "answer": "とのことだ"
       }
     },
@@ -996,7 +996,7 @@
       "explanation": "Trích dẫn thân mật.",
       "form": "って～",
       "production": {
-        "question": "今日は寒くなる（　）聞いたよ。",
+        "question": "「今日は寒くなる」（　）聞いたよ。",
         "answer": "って"
       }
     },
@@ -1099,7 +1099,7 @@
       "explanation": "Bác bỏ kết luận tuyệt đối.",
       "form": "～とは限らない",
       "production": {
-        "question": "若い人が皆ゲームを好きだ（　）。",
+        "question": "若い人が皆ゲームが好きだ（　）。",
         "answer": "とは限らない"
       }
     },
@@ -1219,7 +1219,7 @@
       "question": "友達に写真を撮って（　）。",
       "choices": [
         "もらいたい",
-        "あげたい"
+        "しまいたい"
       ],
       "answer": 0,
       "explanation": "Mong người khác làm việc cho mình.",
@@ -1243,7 +1243,7 @@
       ],
       "question": "私にも意見を言わせて（　）。",
       "choices": [
-        "あげたい",
+        "おきたい",
         "もらいたい"
       ],
       "answer": 1,
@@ -1875,7 +1875,7 @@
       ],
       "question": "弟は肉（　）食べて、野菜はほとんど食べない。",
       "choices": [
-        "しか",
+        "ずつ",
         "ばかり"
       ],
       "answer": 1,
@@ -1951,7 +1951,7 @@
       "question": "入社した（　）なので、まだ仕事に慣れていない。",
       "choices": [
         "ばかり",
-        "はず"
+        "きり"
       ],
       "answer": 0,
       "explanation": "Mới xảy ra theo cảm nhận.",
@@ -2287,7 +2287,7 @@
       "explanation": "Suy đoán chắc chắn dựa trên căn cứ.",
       "form": "～に違いない",
       "production": {
-        "question": "店の前に行列がある。人気の店（　）。",
+        "question": "店の前に行列がある。人気がある（　）。",
         "answer": "に違いない"
       }
     },
@@ -2539,7 +2539,7 @@
       "explanation": "Sau sự kiện trạng thái không thay đổi.",
       "form": "V たきり",
       "production": {
-        "question": "貸した（　）、本が返ってこない。",
+        "question": "本を貸した（　）、相手から連絡がない。",
         "answer": "きり"
       }
     },
