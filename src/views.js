@@ -342,7 +342,7 @@ export function detail(ctx, item) {
   const statusLabels = Object.entries(dimensionsJa).map(([dimension, title]) =>
     [title, statusesJa[statusFor(state, learnedId(ctx, item.id, dimension) ?? item.id, dimension)]])
   const original = item.id.startsWith('g-n3-original-') ? '<small lang="ja">Kitsune オリジナル</small>' : ''
-  const english = item.en || wordUsage?.en
+  const english = item.en || wordUsage?.en || (ctx.level === 'N3' ? memory?.en : undefined)
   const metadata = `${familyMeaning && familyMeaning !== item.vi ? label(ui.vietnamese, item.vi, 'vi') : ''}${item.kana ? label(ui.kana, item.kana, 'ja') : ''}${item.han ? label(ui.hanViet, item.han, 'vi') : ''}
     ${item.suruForm ? label(ui.verbForm, `${item.suruForm}（${item.suruKana}）`) : ''}
     ${english ? label(ui.english, english, 'en') : ''}${connection ? label(ui.connection, { N: ui.noun, V: ui.verb, A: ui.adjective }[connection]) : ''}
