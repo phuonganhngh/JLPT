@@ -1,7 +1,7 @@
 import { detail } from './views.js'
 import { attachVocabularyDetail } from './vocabulary-detail-view.js'
 
-const nonblank = node => Boolean(node?.textContent.trim())
+const nonblank = node => Boolean(node?.textContent?.trim())
 const paired = (root, selector) => [...root.querySelectorAll(selector)].some(row =>
   nonblank(row.querySelector('[lang="ja"]')) && nonblank(row.querySelector('[lang="vi"]')))
 const han = value => [...new Set(String(value ?? '').match(/\p{Script=Han}/gu) ?? [])]
@@ -36,13 +36,16 @@ async function kanji(items) {
 }
 export async function effectiveAudit(ctx) {
   if(ctx.level!=='N3' || !ctx.data.packs['kitsune-n3']) throw new Error('Open unlocked N3 first')
-  const report={schema:'kitsune-n3-effective-audit-v2',revision:ctx.data.packs['kitsune-n3'].contentRevision??null,
+  const report={schema:'kitsune-n3-effective-audit-v2',revision:Number.isInteger(ctx.data.packs['kitsune-n3'].contentRevision) ? ctx.data.packs['kitsune-n3'].contentRevision : null,
+    inventory:{active:ctx.items.length,eligible:ctx.items.filter(i=>safe(i.id)).length,excluded:ctx.items.filter(i=>!safe(i.id)).length},
     vocabulary:{},grammar:{},errors:[],kanji:{status:'unavailable'}}
   const record=(group,key,ok,id)=>{
     const m=group[key]??={total:0,present:0,missing:0,missingIds:[]}
     m.total++; if(ok)m.present++;else {m.missing++;if(safe(id))m.missingIds.push(id)}
   }
   for(const item of ctx.items.filter(i=>safe(i.id))) {
+    const checks = []
+    const stage = (...args) => checks.push(args)
     try {
       const host=document.createElement('div')
       host.innerHTML=detail(ctx,item)
@@ -51,23 +54,24 @@ export async function effectiveAudit(ctx) {
       if(item.kind==='vocabulary'){
         attachVocabularyDetail(dialog,item,ctx.items,()=>{})
         const group=report.vocabulary
-        record(group,'english',nonblank(dialog.querySelector('.vocab-english [lang="en"]')),item.id)
+        stage(group,'english',nonblank(dialog.querySelector('.vocab-english [lang="en"]')),item.id)
         for(const tab of ['meaning','usage','examples','related','practice']){
           dialog.querySelector('[data-vocab-tab="'+tab+'"]').click()
           const panel=dialog.querySelector('#vocab-panel')
           const ok=tab==='examples'?paired(panel,'li'):tab==='usage'?[...panel.querySelectorAll('tr')].some(row=>nonblank(row.querySelector('td[lang="vi"]'))&&row.querySelector('td').textContent.trim()!=='Chưa có bản dịch'):tab==='practice'?Boolean(panel.querySelector('form')):nonblank(panel)&&!panel.querySelector('.vocab-unavailable')
-          record(group,tab,ok,item.id)
+          stage(group,tab,ok,item.id)
         }
       } else {
-        record(report.grammar,'bilingualExample',paired(dialog,'.example'),item.id)
-        record(report.grammar,'english',[...dialog.querySelectorAll('[lang="en"]')].some(nonblank),item.id)
-        record(report.grammar,'memory',Boolean(dialog.querySelector('.grammar-memory')),item.id)
-        record(report.grammar,'production',Boolean(dialog.querySelector('[data-form="n3-grammar-production"]')),item.id)
+        stage(report.grammar,'bilingualExample',paired(dialog,'.example, .gf-usage dd'),item.id)
+        stage(report.grammar,'english',[...dialog.querySelectorAll('[lang="en"]')].some(nonblank),item.id)
+        stage(report.grammar,'memory',Boolean(dialog.querySelector('.grammar-memory')),item.id)
+        stage(report.grammar,'production',Boolean(dialog.querySelector('[data-form="n3-grammar-production"]')),item.id)
       }
+      for (const args of checks) record(...args)
     } catch {report.errors.push(item.id)}
   }
   try {report.kanji=await kanji(ctx.items.filter(i=>i.kind==='vocabulary'&&safe(i.id)))}catch{}
-  report.limitations=['Detached renderer presence checks, not semantic correctness. Grammar family examples may use other markup. Kanji local index excludes protected catalog-only groups. Dictionary reference counts remain in v1 report. No personal progress or curriculum text exported.']
+  report.limitations=['Detached renderer presence checks, not semantic correctness. Grammar family example rows included; semantic correctness not assessed. Kanji local index excludes protected catalog-only groups. Dictionary reference counts remain in v1 report. No personal progress or curriculum text exported.']
   const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
   const a=document.createElement('a');a.href=url;a.download='n3-effective-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
