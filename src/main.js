@@ -974,3 +974,12 @@ initialize().catch(error => {
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register(new URL('./sw.js', document.baseURI)).catch(() => {}), { once: true })
 }
+
+// Explicit local diagnostic; no audit runs automatically or on other levels.
+if (new URLSearchParams(location.search).get('n3-audit') === '1') {
+  window.runN3EffectiveAudit = async () => {
+    if (!data || level !== 'N3' || !data.packs[hostedN3Id]) throw new Error('Open unlocked N3 first')
+    const { effectiveAudit } = await import('./n3-effective-audit.js')
+    await effectiveAudit(context())
+  }
+}
