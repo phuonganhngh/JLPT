@@ -760,7 +760,7 @@ root.addEventListener('submit', event => {
       const memory = grammarMemory(item, level)
       if (!memory || !item) return
       const normalize = text => text.normalize('NFKC').trim().replace(/[。．]$/u, '')
-      const answer = memory.choices[memory.answer]
+      const answer = memory.production?.answer ?? memory.choices[memory.answer]
       const correct = normalize(String(values.get('answer') ?? '')) === normalize(answer)
       form.querySelector('[role="status"]').textContent = (correct ? 'Đúng. ' : 'Đáp án mẫu ' + answer + '. ') + memory.explanation
       await save(next => practice(next, [item.id], 'grammar-detail', { correct, dimension: 'production' }, 'typed'))
