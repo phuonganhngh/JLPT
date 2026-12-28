@@ -1,3 +1,4 @@
+import { createJMdict, createDictionarySupplement, lookupDictionary, dictionaryKey, dictionaryShard } from './shared-dictionary.js'
 import { detail } from './views.js'
 import { attachVocabularyDetail } from './vocabulary-detail-view.js'
 
@@ -34,7 +35,32 @@ async function kanji(items) {
       textMentions:count(new Set(mentions.filter(m=>ids.has(m.book_id)).flatMap(m=>han(m.character))))}
   } finally {db.close()}
 }
-export async function effectiveAudit(ctx) {
+export function dictionaryEvidence(result, item) {
+  const entries = result.entries ?? []
+  return {
+    linked: entries.some(e => e.refs?.some(ref => ref.level === 'N3' && ref.id === item.id)),
+    externalExact: entries.some(e => dictionaryKey(e.jp) === dictionaryKey(item.jp) && dictionaryKey(e.kana) === dictionaryKey(item.kana) && e.senses?.length),
+    unavailable: Boolean(result.unavailable),
+  }
+}
+async function dictionaryAudit(items, catalogs) {
+  const base = new URL('./dictionary/', document.baseURI).href
+  const lookup = createJMdict(base)
+  const supplement = createDictionarySupplement(base)
+  const report = {total:items.length,linked:0,externalExact:0,unavailable:0,errors:0,missingLinkIds:[],missingExternalIds:[]}
+  // Group by shard to reduce repeated downloads; all requests are static same-origin assets.
+  const ordered = [...items].sort((a,b)=>dictionaryShard(dictionaryKey(a.jp)).localeCompare(dictionaryShard(dictionaryKey(b.jp))))
+  for (const item of ordered) {
+    try {
+      const evidence = dictionaryEvidence(await lookupDictionary(item.jp,catalogs,lookup,supplement),item)
+      if(evidence.linked) report.linked++; else if(!evidence.unavailable) report.missingLinkIds.push(item.id)
+      if(evidence.externalExact) report.externalExact++; else if(!evidence.unavailable) report.missingExternalIds.push(item.id)
+      if(evidence.unavailable) report.unavailable++
+    } catch {report.errors++}
+  }
+  return report
+}
+export async function effectiveAudit(ctx, catalogs = {N3:ctx.items}) {
   if(ctx.level!=='N3' || !ctx.data.packs['kitsune-n3']) throw new Error('Open unlocked N3 first')
   const report={schema:'kitsune-n3-effective-audit-v2',revision:Number.isInteger(ctx.data.packs['kitsune-n3'].contentRevision) ? ctx.data.packs['kitsune-n3'].contentRevision : null,
     inventory:{active:ctx.items.length,eligible:ctx.items.filter(i=>safe(i.id)).length,excluded:ctx.items.filter(i=>!safe(i.id)).length},
@@ -71,7 +97,14 @@ export async function effectiveAudit(ctx) {
     } catch {report.errors.push(item.id)}
   }
   try {report.kanji=await kanji(ctx.items.filter(i=>i.kind==='vocabulary'&&safe(i.id)))}catch{}
-  report.limitations=['Detached renderer presence checks, not semantic correctness. Grammar family example rows included; semantic correctness not assessed. Kanji local index excludes protected catalog-only groups. Dictionary reference counts remain in v1 report. No personal progress or curriculum text exported.']
+  const words=ctx.items.filter(i=>i.kind==='vocabulary'&&safe(i.id))
+  report.dictionary=await dictionaryAudit(words,catalogs)
+  try {
+    const url=new URL('./net-kanji/static/protected-library.js',document.baseURI).href
+    const { auditSavedCatalog }=await import(/* @vite-ignore */ url)
+    report.kanjiCatalog=await auditSavedCatalog([...new Set(words.flatMap(i=>han(i.jp)))])
+  } catch {report.kanjiCatalog={status:'unavailable'}}
+  report.limitations=['Detached renderer presence checks, not semantic correctness. Grammar family example rows included; semantic correctness not assessed. Kanji local index excludes protected catalog-only groups. Dictionary exact spelling/reading evidence is not sense correctness; unavailable results are not confirmed gaps. No personal progress or curriculum text exported.']
   const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
   const a=document.createElement('a');a.href=url;a.download='n3-effective-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
