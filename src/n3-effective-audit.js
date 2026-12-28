@@ -5,7 +5,7 @@ import { attachVocabularyDetail } from './vocabulary-detail-view.js'
 
 const nonblank = node => Boolean(node?.textContent?.trim())
 const paired = (root, selector) => [...root.querySelectorAll(selector)].some(row =>
-  nonblank(row.querySelector('[lang="ja"]')) && nonblank(row.querySelector('[lang="vi"]')))
+  nonblank(row.querySelector('strong[lang="ja"], span[lang="ja"]')) && nonblank(row.querySelector('span[lang="vi"], p[lang="vi"]')))
 const han = value => [...new Set(String(value ?? '').match(/\p{Script=Han}/gu) ?? [])]
 const safe = id => /^[vg]-n3-(?:mimi-\d+|riki-\d+|original-[a-z0-9-]+)$/.test(id)
 async function kanji(items) {
@@ -79,7 +79,7 @@ export async function effectiveAudit(ctx, catalogs = {N3:ctx.items}) {
         for(const tab of ['meaning','usage','examples','related','practice']){
           dialog.querySelector('[data-vocab-tab="'+tab+'"]').click()
           const panel=dialog.querySelector('#vocab-panel')
-          const ok=tab==='examples'?paired(panel,'li'):tab==='usage'?[...panel.querySelectorAll('tr')].some(row=>nonblank(row.querySelector('td[lang="vi"]'))&&row.querySelector('td[lang="vi"]').textContent.trim()!=='Chưa có bản dịch'):tab==='practice'?Boolean(panel.querySelector('form')):nonblank(panel)&&!panel.querySelector('.vocab-unavailable')
+          const ok=tab==='examples'?paired(panel,'li'):tab==='usage'?[...panel.querySelectorAll('tr')].some(row=>nonblank(row.querySelector('td[lang="vi"]'))&&row.querySelector('td[lang="vi"]').textContent.trim()!=='Chưa có bản dịch'):tab==='practice'?Boolean(panel.querySelector('form.vocab-practice .vocab-practice-question [name="answer"]')):nonblank(panel)&&!panel.querySelector('.vocab-unavailable')
           stage(group,tab,ok,item.id)
         }
       } else {
