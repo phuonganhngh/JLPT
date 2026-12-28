@@ -35,14 +35,6 @@ async function kanji(items) {
       textMentions:count(new Set(mentions.filter(m=>ids.has(m.book_id)).flatMap(m=>han(m.character))))}
   } finally {db.close()}
 }
-export function dictionaryEvidence(result, item) {
-  const entries = result.entries ?? []
-  return {
-    linked: entries.some(e => e.refs?.some(ref => ref.level === 'N3' && ref.id === item.id)),
-    externalExact: entries.some(e => dictionaryKey(e.jp) === dictionaryKey(item.jp) && dictionaryKey(e.kana) === dictionaryKey(item.kana) && e.senses?.length),
-    unavailable: Boolean(result.unavailable),
-  }
-}
 async function dictionaryAudit(items, catalogs) {
   const base = new URL('./dictionary/', document.baseURI).href
   const lookup = createJMdict(base)
