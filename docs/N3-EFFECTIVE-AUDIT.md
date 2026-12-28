@@ -13,3 +13,9 @@ Confirmed fix: N3 grammar English detail falls back to existing grammar memory E
 
 ## Release gates
 CI for latest commit, actual unlocked browser audit, review missing IDs, academic corrections, regression and production verification. Do not merge as completed Library release until gates pass. Adventure, IDs, FSRS and encrypted packs unchanged.
+
+## Phase 03.3 technical checks
+
+The meaning metric checks the Vietnamese gloss. Meaning support is measured separately, and production requires a rendered response control for a production or translation task. Grammar family examples are counted only for the selected form, with both languages in the same row. Failed render steps are reported by ID and stage without exception messages or curriculum text.
+
+Audit assets resolve relative to the application page, including the GitHub Pages project directory. JMdict and supplement failures have separate counters. A supplement failure can coexist with successful external sense lookup. The Kanji local index requires an initialized local library. The protected catalog requires a separate authorized Nét Kanji unlock on the same origin.

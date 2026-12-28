@@ -8,3 +8,9 @@ export function dictionaryEvidence(result, item) {
     unavailable: Boolean(result.unavailable),
   }
 }
+
+// Vite uses a relative base in the hosted build. Resolve against the page,
+// including its deployment subdirectory.
+export function auditAssetURL(path, base, pageURL) {
+  return new URL(base + path, pageURL).href
+}

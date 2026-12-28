@@ -377,10 +377,10 @@ export function n3VocabularyStudy(item) {
     if (!extra || !extra.readingCandidates.includes(item.kana)) return
     const { en, pos, related, contrast, cue, example, usage, vi } = extra
     return { kana: item.kana, vi, en, pos, related, contrast, cue, example, usage,
-      memory: { reading: [item.kana], method: 'collocation', cue, example, collocation: [usage[0][0], '', usage[0][1]] } }
+      memory: { reading: [item.kana], methods: ['collocation'], cue, example, collocation: [usage[0][0], '', usage[0][1]] } }
   }
   const [en, pos, related] = metadata
-  return { ...note, en, pos, related, contrast: vocabularyContrast[item.jp], memory: { reading: [note.kana], method: 'collocation', cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
+  return { ...note, en, pos, related, contrast: vocabularyContrast[item.jp], memory: { reading: [note.kana], methods: ['collocation'], cue: note.cue, example: note.example, collocation: [note.usage[0][0], '', note.usage[0][1]] } }
 }
 const vocabularyContrast = {
   '突然': '突然 diễn tả sự việc xảy ra bất ngờ. Trong 突然音がした, 音 là tiếng động xuất hiện.',
