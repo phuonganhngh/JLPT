@@ -418,7 +418,7 @@ export function n3GrammarStudy(item) {
   if (extraMatches.length !== 1) {
     if (extraMatches.length === 0) {
       const entry = libraryGrammar.get(item.id)
-      if (entry) return { ...entry, aliases: [], note: entry.connection }
+      if (entry && typeof item.jp === 'string' && normalize(entry.form) === normalize(item.jp)) return { ...entry, aliases: [], note: entry.connection }
     }
     return
   }
