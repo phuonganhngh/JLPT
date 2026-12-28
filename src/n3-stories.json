@@ -9,107 +9,107 @@
       {
         "id": "school-1",
         "title": "誰もいない音楽室",
-        "question": "先生がドアを開けたとき、何が起こったか。",
+        "question": "先生がドアを開けたとき、二人が不思議に思ったのはなぜか。",
         "options": [
-          "音が大きくなった。",
-          "音が止まった。",
-          "誰かが部屋に入った。"
+          "ピアノの音がもっと大きくなったから。",
+          "音が止まり、部屋の中にも誰もいなかったから。",
+          "知らない人が音楽室に入ったから。"
         ],
         "answer": 1,
-        "explanation": "突然止まった: đột nhiên dừng lại.",
+        "explanation": "「誰もいないはずだった」という予想と「音が聞こえた」という事実が食い違い、ドアを開けると音が止まった。",
         "assetKey": "ep-school-01",
-        "passage": "夜の学校には誰もいないはずだった。先輩と後輩は忘れ物を取りに来た。音楽室からピアノの音が聞こえてきたので、先生を呼んだ。先生がドアを開けると、音は突然止まった。部屋には誰もいなかった。二人は廊下に出た。",
-        "translation": "Đáng lẽ trường không có ai vào ban đêm. Tiền bối và hậu bối đến lấy đồ bỏ quên. Nghe tiếng piano từ phòng nhạc, họ gọi giáo viên. Khi giáo viên mở cửa, tiếng đàn đột ngột dừng. Trong phòng không có ai. Hai người ra hành lang."
+        "passage": "放課後、忘れ物に気づいた先輩と後輩は、夜の学校に戻った。職員室には先生が一人いたが、音楽室には誰もいないはずだった。ところが、廊下を歩いていると、音楽室からピアノの音が聞こえてきた。二人は勝手に部屋に入らず、先生を呼んだ。先生がドアを開けたとたん、音は突然止まった。部屋の中には誰もいなかった。二人は不思議に思いながら廊下に出た。",
+        "translation": "Sau giờ học, tiền bối và hậu bối nhận ra mình bỏ quên đồ nên quay lại trường vào buổi tối. Trong phòng giáo viên có một thầy giáo, nhưng đáng lẽ phòng nhạc không có ai. Vậy mà khi đi dọc hành lang, họ nghe tiếng piano vọng ra từ phòng nhạc. Hai người không tự ý vào phòng mà gọi thầy giáo. Ngay khi thầy mở cửa, tiếng đàn đột ngột dừng lại. Trong phòng không có ai. Hai người ra hành lang, vẫn cảm thấy kỳ lạ."
       },
       {
         "id": "school-2",
         "title": "動く肖像画",
-        "question": "二人はどうしたか。",
+        "question": "肖像画の目が動いたとき、二人はどうしたか。",
         "options": [
-          "絵を外した。",
-          "気づかないふりをした。",
-          "家に帰った。"
+          "すぐに絵を壁から外した。",
+          "実際には気づいたが、気づかないふりをした。",
+          "怖くなってそのまま家に帰った。"
         ],
         "answer": 1,
-        "explanation": "ふりをする: giả vờ.",
+        "explanation": "「気づかないふり」は実際に気づいていないという意味ではない。二人は異変に気づいた上で態度に出さなかった。",
         "assetKey": "ep-school-02",
-        "passage": "先輩と後輩は音楽室を出た。廊下の肖像画の目が動き出した。後輩は驚いたが、二人は気づかないふりをした。絵の下には小さな紙があった。紙には電話の絵が描いてあった。",
-        "translation": "Tiền bối và hậu bối rời phòng nhạc. Mắt bức chân dung bắt đầu chuyển động. Hậu bối giật mình nhưng hai người giả vờ không nhận ra. Dưới tranh có tờ giấy nhỏ vẽ điện thoại."
+        "passage": "音楽室を出た先輩と後輩は、壁に並んだ肖像画の前を通った。すると、一枚の絵に描かれた人物の目がゆっくり動き出した。後輩は驚いて声を上げそうになったが、先輩は静かにしているよう合図した。二人は気づかないふりをして、絵の前を通り過ぎた。そのあと少し離れた場所から絵を調べると、下に小さな紙が落ちていた。紙には電話の絵が描いてあった。",
+        "translation": "Rời phòng nhạc, tiền bối và hậu bối đi ngang qua những bức chân dung treo trên tường. Bỗng đôi mắt của nhân vật trong một bức tranh bắt đầu chuyển động chậm rãi. Hậu bối giật mình, suýt kêu lên, nhưng tiền bối ra hiệu giữ im lặng. Hai người giả vờ không nhận ra và đi qua bức tranh. Sau đó, khi quan sát từ một vị trí cách đó một chút, họ thấy bên dưới có tờ giấy nhỏ bị rơi. Trên giấy có hình chiếc điện thoại."
       },
       {
         "id": "school-3",
         "title": "夜中の電話",
-        "question": "相手は何を頼んだか。",
+        "question": "電話の相手が二人にしてほしかったことは何か。",
         "options": [
           "鏡を探すこと。",
-          "名前を書くこと。",
-          "電話を切ること。"
+          "自分たちの名前を書くこと。",
+          "電話を切らずに待つこと。"
         ],
         "answer": 0,
-        "explanation": "頼まれたのは鏡を探すこと。",
+        "explanation": "相手の言葉「鏡を探してほしい」が依頼の内容。名前を言わないまま切ったのは相手自身の行動。",
         "assetKey": "ep-school-03",
-        "passage": "廊下の電話が突然鳴り出した。先輩が電話に出ると、相手は名前を言わないまま、鏡を探してほしいと言った。電話が切れた。二人は鏡を探すために階段へ向かった。",
-        "translation": "Điện thoại hành lang bất chợt reo. Khi tiền bối nghe máy, người bên kia không nói tên mà nhờ tìm gương. Cuộc gọi kết thúc. Hai người đi về cầu thang để tìm gương."
+        "passage": "電話の絵が描かれた紙を持って、二人は廊下の古い電話のところへ向かった。誰も触っていないのに、電話が突然鳴り出した。先輩が電話に出ると、相手は「鏡を探してほしい」と言った。先輩が名前を聞いても、相手は名前を言わないまま電話を切った。後輩は紙の電話が次の手掛かりだったのではないかと考えた。二人は鏡を探すために階段へ向かった。",
+        "translation": "Cầm tờ giấy có hình điện thoại, hai người đi tới chiếc điện thoại cũ ngoài hành lang. Dù không ai chạm vào, điện thoại đột ngột reo. Tiền bối nhấc máy, người bên kia nói: “Hãy tìm chiếc gương giúp tôi.” Dù tiền bối hỏi tên, người đó vẫn không nói tên mà cúp máy. Hậu bối nghĩ có lẽ hình chiếc điện thoại trên giấy là manh mối tiếp theo. Hai người đi về phía cầu thang để tìm gương."
       },
       {
         "id": "school-4",
         "title": "消えた階段",
-        "question": "先輩は何を見つけたか。",
+        "question": "二人が安全な道を選べたのは、先輩が何を見つけたからか。",
         "options": [
-          "電話。",
-          "鏡。",
-          "地図。"
+          "鏡の場所を知らせる電話。",
+          "階段の途中に置かれた鏡。",
+          "別の廊下が描かれた地図。"
         ],
         "answer": 2,
-        "explanation": "壁に地図があった。",
+        "explanation": "壁の地図が別の経路を示していた。「上り始めた」は行動の開始、「地図を確認してから」は次の行動の前にしたこと。",
         "assetKey": "ep-school-04",
-        "passage": "二人は階段を上り始めた。しかし、途中で上の階段が見えなくなった。先輩は壁の小さな地図を見つけた。地図には別の廊下が描いてあった。二人は安全な道を選んだ。",
-        "translation": "Hai người bắt đầu lên cầu thang. Nhưng giữa chừng không còn nhìn thấy phần cầu thang phía trên. Tiền bối tìm thấy bản đồ nhỏ trên tường, vẽ một hành lang khác. Họ chọn đường an toàn."
+        "passage": "鏡を探すために、先輩と後輩は階段を上り始めた。ところが、明かりが消え、途中から上の階段が見えなくなった。後輩はそのまま進もうとしたが、先輩は危ないから待とうと言った。壁をよく見ると、小さな古い地図が貼ってあった。地図には今いる階段のほかに、別の廊下を通って上の階へ行く道が描いてあった。二人は地図を確認してから、安全な道を選んだ。",
+        "translation": "Để tìm gương, tiền bối và hậu bối bắt đầu lên cầu thang. Tuy nhiên, đèn tắt và từ giữa đường họ không còn nhìn thấy phần cầu thang phía trên. Hậu bối định đi tiếp, nhưng tiền bối bảo hãy đợi vì nguy hiểm. Quan sát kỹ bức tường, họ thấy một bản đồ nhỏ cũ được dán ở đó. Ngoài cầu thang hiện tại, bản đồ còn vẽ lối đi qua hành lang khác để lên tầng trên. Sau khi kiểm tra bản đồ, hai người chọn lối đi an toàn."
       },
       {
         "id": "school-5",
         "title": "鏡の中の世界",
-        "question": "いつ鏡の場所が分かったか。",
+        "question": "鏡の場所が分かるきっかけになったことは何か。",
         "options": [
-          "地図を見る前。",
-          "地図を見た後。",
-          "友人に会った後。"
+          "地図を見る前に友人から聞いたこと。",
+          "地図の目印と廊下の番号を比べたこと。",
+          "鏡の前で友人に直接会ったこと。"
         ],
         "answer": 1,
-        "explanation": "～て初めて: chỉ sau khi làm mới biết.",
+        "explanation": "「比べて初めて」は比較するという経験を経た後、ようやく場所が分かったことを表す。",
         "assetKey": "ep-school-05",
-        "passage": "地図を見て初めて、鏡の場所が分かった。鏡には友人の姿が映っていたが、友人はそこにいなかった。鏡の横には矢印があった。二人は鏡の裏を調べることにした。",
-        "translation": "Chỉ sau khi xem bản đồ họ mới biết vị trí gương. Trong gương hiện bóng người bạn nhưng bạn ấy không có ở đó. Bên gương có mũi tên. Hai người quyết định kiểm tra phía sau."
+        "passage": "二人は地図に描かれた廊下を通った。途中には同じようなドアがいくつもあり、どこに鏡があるか分からなかった。しかし、地図の目印と廊下の番号を比べて初めて、鏡の場所が分かった。鏡の前に立つと、そこには友人の姿が映っていた。振り返ってみても、友人はそこにいなかった。鏡の横には小さな矢印があり、何かを示しているようだった。二人は鏡の裏を調べることにした。",
+        "translation": "Hai người đi qua hành lang được vẽ trên bản đồ. Trên đường có nhiều cánh cửa giống nhau nên họ không biết gương ở đâu. Tuy nhiên, chỉ sau khi so sánh ký hiệu trên bản đồ với số hiệu hành lang, họ mới xác định được vị trí gương. Đứng trước gương, họ thấy bóng người bạn phản chiếu. Dù quay lại nhìn, người bạn không có ở đó. Cạnh gương có mũi tên nhỏ, dường như đang chỉ một thứ gì đó. Hai người quyết định kiểm tra mặt sau của gương."
       },
       {
         "id": "school-6",
         "title": "秘密の教室",
-        "question": "紙には何が書いてあったか。",
+        "question": "古い紙と違っていた一枚には、何が書いてあったか。",
         "options": [
-          "生年月日。",
-          "給料。",
-          "出身。"
+          "ある人の生年月日。",
+          "ある人の給料。",
+          "ある人の出身地。"
         ],
         "answer": 0,
-        "explanation": "生年月日: ngày tháng năm sinh.",
+        "explanation": "古い紙だらけの中で一枚だけ新しく、その紙の内容が次の手掛かりになる。生年月日は生まれた年・月・日。",
         "assetKey": "ep-school-06",
-        "passage": "鏡の裏には鍵があった。鍵で開けた教室は古い紙だらけだった。一枚の紙に生年月日が書いてあった。そこへ眼鏡をかけた友人が入ってきた。先輩は紙をもう一度見た。",
-        "translation": "Sau gương có chìa khóa. Phòng mở bằng chìa khóa đầy giấy cũ. Một tờ ghi ngày tháng năm sinh. Lúc đó người bạn đeo kính bước vào. Tiền bối nhìn lại tờ giấy."
+        "passage": "鏡の裏を調べると、小さな鍵が見つかった。鍵についた番号と、近くの教室の番号が同じだった。先輩が鍵でドアを開けると、教室の机の上は古い紙だらけだった。後輩は最初、紙はただのごみだと思った。しかし、一枚だけ新しい紙があり、そこには生年月日が書いてあった。二人がその日付を確かめようとしたとき、眼鏡をかけた友人が教室に入ってきた。先輩は紙をもう一度見た。",
+        "translation": "Kiểm tra phía sau gương, họ tìm thấy một chiếc chìa khóa nhỏ. Số trên chìa khóa trùng với số của phòng học gần đó. Tiền bối dùng chìa khóa mở cửa, trên bàn trong lớp đầy giấy cũ. Ban đầu hậu bối nghĩ những tờ giấy chỉ là rác. Tuy nhiên, có đúng một tờ giấy mới, trên đó ghi ngày tháng năm sinh. Khi hai người định kiểm tra ngày ấy, người bạn đeo kính bước vào lớp. Tiền bối nhìn lại tờ giấy."
       },
       {
         "id": "school-7",
         "title": "最後の謎",
-        "question": "仕掛けを作ったのは誰か。",
+        "question": "話全体から分かる、仕掛けを作った中心人物は誰か。",
         "options": [
           "先生。",
           "後輩。",
           "友人。"
         ],
         "answer": 2,
-        "explanation": "友人が仕掛けを作った。",
+        "explanation": "友人自身が仕掛けを作り、先生は協力した。箱の道具と一連の手掛かりが、それまでの謎を説明する。",
         "assetKey": "ep-school-07",
-        "passage": "その生年月日は先輩のものだった。友人は机の上の小さな箱を開けた。中には仕掛けに使った道具が入っていた。実は友人が二人を驚かせるために仕掛けを作っていたのだ。友人が説明すると、三人は笑い出した。",
-        "translation": "Ngày sinh ấy là của tiền bối. Người bạn mở hộp nhỏ trên bàn. Trong đó có dụng cụ dùng để tạo các trò bí ẩn. Thực ra người bạn đã sắp đặt để làm hai người bất ngờ. Khi bạn giải thích, cả ba bật cười."
+        "passage": "その生年月日は先輩のものだった。先輩が驚いていると、友人は机の上の小さな箱を開けた。中には音を出す機械や、肖像画を動かすための道具が入っていた。実は友人が二人を驚かせるために、先生にも協力してもらい、仕掛けを作っていたのだ。地図や紙は秘密の教室まで案内するための手掛かりだった。すべての謎がつながったと分かり、後輩は安心した。友人が最後まで説明すると、三人は笑い出した。",
+        "translation": "Ngày tháng năm sinh ấy là của tiền bối. Khi tiền bối còn ngạc nhiên, người bạn mở chiếc hộp nhỏ trên bàn. Bên trong có máy phát âm thanh và dụng cụ dùng để làm bức chân dung chuyển động. Thực ra, để khiến hai người bất ngờ, người bạn đã nhờ thầy giáo hợp tác và dàn dựng các trò bí ẩn. Bản đồ và những tờ giấy là manh mối dẫn tới lớp học bí mật. Hậu bối yên tâm khi hiểu rằng tất cả bí ẩn đều liên kết với nhau. Khi người bạn giải thích xong, cả ba bật cười."
       }
     ]
   },
@@ -123,17 +123,17 @@
       {
         "id": "mars-1",
         "title": "月の重力：出発前の実験",
-        "question": "月ではどうなるか。",
+        "question": "空気の影響を無視して地球と月で同じ速さで跳ぶと、月ではどうなるか。",
         "options": [
           "地球より高く跳べる。",
-          "体が重くなる。",
-          "全く動けなくなる。"
+          "体に働く重力が大きくなる。",
+          "質量がなくなって全く動けなくなる。"
         ],
         "answer": 0,
-        "explanation": "地球より高く跳べる: có thể nhảy cao hơn trên Trái Đất.",
+        "explanation": "同じ初速なら重力加速度が小さい月のほうが高く跳べる。月の実験であり、火星の重力が地球の6分の1という意味ではない。",
         "assetKey": "ep-mars",
-        "passage": "火星へ行く前に、月の重力について実験する。月の重力は地球の約6分の1だ。地球と月で同じ速さで上に跳ぶと、月のほうが高く跳べる。質量は変わらないが、重さは変わる。",
-        "translation": "Trước khi đi sao Hỏa, tiến hành thí nghiệm về trọng lực Mặt Trăng. Trọng lực Mặt Trăng khoảng 1/6 Trái Đất. Nếu bật lên với cùng vận tốc ban đầu, trên Mặt Trăng sẽ nhảy cao hơn. Khối lượng không đổi nhưng trọng lượng thay đổi."
+        "passage": "火星へ出発する前に、宇宙飛行士たちは、重力が違う場所での動き方を学ぶことになった。まず月の重力について実験した。月の表面の重力加速度は地球の約6分の1だ。空気などの影響を無視し、地球と月で同じ速さで真上に跳ぶと、月のほうが高く跳べる。また、月では体に働く重力は小さくなるが、体そのものの質量は変わらない。この実験は火星の条件を計算するための準備の一つだ。",
+        "translation": "Trước khi khởi hành đến Sao Hỏa, các phi hành gia được học cách di chuyển ở nơi có trọng lực khác nhau. Trước tiên, họ làm thí nghiệm về Mặt Trăng. Gia tốc trọng trường trên bề mặt Mặt Trăng bằng khoảng một phần sáu trên Trái Đất. Nếu bỏ qua ảnh hưởng của không khí và bật thẳng lên với cùng vận tốc ban đầu trên cả hai thiên thể, trên Mặt Trăng sẽ nhảy cao hơn. Lực hấp dẫn tác dụng lên cơ thể trên Mặt Trăng nhỏ hơn, nhưng khối lượng của cơ thể không đổi. Thí nghiệm này là một bước chuẩn bị để tính toán điều kiện trên Sao Hỏa."
       }
     ]
   },
@@ -147,17 +147,17 @@
       {
         "id": "ancient-city-1",
         "title": "故郷の地図",
-        "question": "地図から何が分かったか。",
+        "question": "二人が資料館で記録をさらに調べようとした理由は何か。",
         "options": [
-          "町の下に別の町がある。",
-          "友人が帰国した。",
-          "地図が新しい。"
+          "昔の町が今の町の下に残っている可能性を確かめたいから。",
+          "友人が海外から帰国したか確かめたいから。",
+          "古い地図が今の地図より新しいと分かったから。"
         ],
         "answer": 0,
-        "explanation": "町の下に別の町がある。",
+        "explanation": "川の位置と過去の記録は仮説の根拠だが、地下の町の存在を証明するものではない。さらに記録を調べる目的は仮説の確認。",
         "assetKey": "ep-lost-city",
-        "passage": "友人は故郷の古い地図を持ってきた。今の地図と比べると、川の位置が違っていた。地図を見て初めて、町の下に別の町があると気づいた。二人は資料館で昔の記録を調べることにした。",
-        "translation": "Bạn mang bản đồ cũ của quê hương. So với bản đồ hiện tại, vị trí sông khác nhau. Chỉ khi xem bản đồ mới nhận ra có một thị trấn khác bên dưới. Họ quyết định tra hồ sơ cũ tại bảo tàng tư liệu."
+        "passage": "友人は故郷の資料館で見つけた古い地図を持ってきた。今の地図と比べると、川の位置だけでなく、町の中心も違っていた。古い記録には、大雨のあと町の一部が土に埋まったと書いてあった。二枚の地図と記録を合わせて調べて初めて、昔の町の一部が今の町の下に残っている可能性に気づいた。ただし、まだ証拠は十分ではない。二人は資料館で別の記録も調べることにした。",
+        "translation": "Người bạn mang đến tấm bản đồ cũ tìm thấy ở bảo tàng tư liệu quê hương. So với bản đồ hiện tại, không chỉ vị trí dòng sông mà cả trung tâm thị trấn cũng khác. Trong tài liệu cũ có ghi rằng sau một trận mưa lớn, một phần thị trấn bị đất vùi lấp. Chỉ sau khi kết hợp hai bản đồ với tài liệu, họ mới nhận ra khả năng một phần thị trấn xưa còn nằm bên dưới thị trấn hiện tại. Tuy nhiên, bằng chứng vẫn chưa đủ. Hai người quyết định tìm thêm tài liệu khác ở bảo tàng."
       }
     ]
   },
@@ -171,17 +171,17 @@
       {
         "id": "yokai-1",
         "title": "年上の案内人",
-        "question": "石の像は何をしていたか。",
+        "question": "案内人が語った物語の中で、狐は人が来たとき何をしていたか。",
         "options": [
-          "走っていた。",
-          "眠っているふりをしていた。",
-          "歌っていた。"
+          "人の前を走っていた。",
+          "眠っているふりをしながら様子を観察していた。",
+          "人に向かって歌っていた。"
         ],
         "answer": 1,
-        "explanation": "ふりをする: giả vờ.",
+        "explanation": "実際に眠ったのではなく、眠っているように見せた。石像が動く話はこの教材の架空の物語で、実在の神社の伝承として扱わない。",
         "assetKey": "ep-yokai",
-        "passage": "年上の知り合いが森を案内してくれた。神社の近くに狐の石の像があった。物語の中では、その像は眠っているふりをしていた。案内人は狐にまつわる伝説を話してくれた。",
-        "translation": "Một người quen lớn tuổi dẫn đường trong rừng. Gần đền có tượng cáo bằng đá. Trong câu chuyện, tượng giả vờ ngủ. Người dẫn đường kể truyền thuyết liên quan đến cáo."
+        "passage": "年上の知り合いが、地元の森にある神社を案内してくれた。神社の近くには狐の石の像があり、案内人はその土地に伝わるという話を聞かせてくれた。物語の中では、夜になるとその狐は人が来ても眠っているふりをして、静かに様子を観察するそうだ。私は本当の石像が動くのかと聞いた。案内人は笑って、これは物語であって事実とは違うと説明した。伝説を通じて土地の文化を学べることが面白かった。",
+        "translation": "Một người quen lớn tuổi dẫn tôi tới một ngôi đền trong khu rừng địa phương. Gần đền có tượng cáo bằng đá, và người dẫn đường kể một câu chuyện được truyền lại ở vùng đó. Trong câu chuyện, khi đêm xuống, dù có người đến, con cáo vẫn giả vờ ngủ và lặng lẽ quan sát. Tôi hỏi liệu tượng đá thật có chuyển động không. Người dẫn đường cười và giải thích rằng đây là câu chuyện, không phải sự thật. Tôi thấy thú vị khi có thể học văn hóa địa phương qua truyền thuyết."
       }
     ]
   },
@@ -195,17 +195,17 @@
       {
         "id": "future-1",
         "title": "未来の生活",
-        "question": "どんな問題があるか。",
+        "question": "本文で筆者が心配している問題は何か。",
         "options": [
-          "運動不足。",
-          "給料がない。",
-          "学校がない。"
+          "外出する機会が減り、運動不足になりがちなこと。",
+          "全員が給料をもらえなくなること。",
+          "学校がすべてなくなること。"
         ],
         "answer": 0,
-        "explanation": "～がち: thường có xu hướng.",
+        "explanation": "家事の効率化には利点があるが、外出機会が減ると運動不足になる傾向がある。～がち は必ず起こるという断定ではない。",
         "assetKey": "ep-future-world",
-        "passage": "未来の生活では、ロボットが家事をすると、人は自由な時間を楽しめる。しかし、家で過ごす時間が長くなると、運動不足になりがちだ。便利な生活でも、自分で体を動かすことが大切だ。",
-        "translation": "Trong cuộc sống tương lai, khi robot làm việc nhà, con người có thể tận hưởng thời gian rảnh. Tuy nhiên, nếu ở nhà lâu hơn thì dễ thiếu vận động. Dù sống tiện lợi, tự vận động vẫn quan trọng."
+        "passage": "百年後の生活を想像してみよう。ロボットが掃除や料理をするようになれば、人は家事に使っていた時間を趣味や家族との交流に使えるかもしれない。一方、買い物や仕事まで家の中でできるようになると、外に出る機会が減り、運動不足になりがちだ。便利な生活は必ずしも健康な生活を意味しない。例えば、散歩の時間をあらかじめ決めるなど、人が自分で体を動かす機会を作ることも大切になるだろう。",
+        "translation": "Hãy tưởng tượng cuộc sống sau một trăm năm. Nếu robot làm việc dọn dẹp và nấu ăn, con người có thể dùng thời gian từng dành cho việc nhà để theo đuổi sở thích hoặc giao lưu với gia đình. Mặt khác, nếu có thể mua sắm và làm việc ngay tại nhà, cơ hội ra ngoài sẽ giảm, dễ thiếu vận động. Cuộc sống tiện lợi không nhất thiết có nghĩa là cuộc sống khỏe mạnh. Chẳng hạn, việc chủ động tạo cơ hội vận động như định trước thời gian đi dạo cũng có lẽ sẽ trở nên quan trọng."
       }
     ]
   },
@@ -219,17 +219,17 @@
       {
         "id": "time-travel-1",
         "title": "帰省の日",
-        "question": "何を持ったまま外に出たか。",
+        "question": "「私」が最初に昔の景色を見たとき、何を持った状態だったか。",
         "options": [
-          "地図。",
-          "時計。",
-          "手紙。"
+          "古い町の地図。",
+          "祖父の家で見つけた時計。",
+          "昔の写真と手紙。"
         ],
         "answer": 1,
-        "explanation": "時計を持ったまま。",
+        "explanation": "時計を持ったまま外に出たので、外に出る時も時計は手元にあった。～たままは状態の継続。",
         "assetKey": "ep-time-travel",
-        "passage": "帰省した日、古い時計が突然動き出した。時計を持ったまま外に出ると、昔の故郷が見えた。駅の場所は同じだったが、建物は違っていた。私は見たことを日記に書いた。",
-        "translation": "Ngày về quê, chiếc đồng hồ cũ đột nhiên chạy. Ra ngoài vẫn cầm đồng hồ, tôi thấy quê hương ngày xưa. Vị trí ga vẫn vậy nhưng các tòa nhà khác. Tôi ghi điều nhìn thấy vào nhật ký."
+        "passage": "久しぶりに帰省した日、祖父の家で見つけた古い時計が突然動き出した。時計を持ったまま外に出ると、見慣れた故郷の景色が変わっていた。駅の場所は同じだったが、駅前には昔の建物が並び、車の数も少なかった。私は昔に戻ったのかもしれないと思った。しばらく町を歩いたあと、時計が止まると元の景色に戻った。夢だったのか確かめるために、私は見たことを日記に書き、古い写真も探すことにした。",
+        "translation": "Ngày về thăm quê sau một thời gian dài, chiếc đồng hồ cũ tìm thấy ở nhà ông đột nhiên chạy. Ra ngoài mà vẫn cầm đồng hồ, tôi thấy cảnh quê hương quen thuộc đã thay đổi. Vị trí ga vẫn vậy, nhưng trước ga có những tòa nhà xưa và số ô tô cũng ít hơn. Tôi nghĩ có lẽ mình đã trở về quá khứ. Sau khi đi quanh thị trấn một lúc, đồng hồ dừng và cảnh vật trở lại như cũ. Để xác định liệu đó có phải giấc mơ không, tôi ghi những gì nhìn thấy vào nhật ký và quyết định tìm ảnh cũ."
       }
     ]
   },
@@ -243,17 +243,17 @@
       {
         "id": "island-1",
         "title": "仲間との約束",
-        "question": "日が暮れる前に何をしたか。",
+        "question": "日が暮れる前に、二人が救助のために完了したことは何か。",
         "options": [
-          "帰国した。",
-          "休憩した。",
+          "船で島を出て帰国した。",
+          "海岸で休憩した。",
           "目印を作り上げた。"
         ],
         "answer": 2,
-        "explanation": "Họ hoàn thành dấu hiệu để người cứu hộ nhìn thấy.",
+        "explanation": "「作り上げた」は作業が完了したことを表す。「集め始めた」は作業を開始したことで、完了とは異なる。",
         "assetKey": "ep-desert-island",
-        "passage": "友人と島に着いた。船が壊れたので、二人は助けを待つことにした。水を確認してから、木を集め始めた。日が暮れる前に、救助の人に見せる大きな目印を作り上げた。",
-        "translation": "Hai người bạn đến đảo. Thuyền hỏng nên họ quyết định chờ cứu hộ. Sau khi kiểm tra nước, họ bắt đầu gom gỗ. Trước khi trời tối họ hoàn thành dấu hiệu lớn cho người cứu hộ nhìn thấy."
+        "passage": "友人と小さな島に着いたが、船の故障で帰れなくなった。二人はむやみに海へ出ず、救助を待つことにした。まず安全な場所で水の残りを確認してから、海岸に落ちている木を集め始めた。救助の人から見えやすい場所を選び、協力して大きな目印を作った。途中で雨が降りそうになったが、日が暮れる前に目印を作り上げた。夜は安全な場所に戻り、助けが来るのを待った。",
+        "translation": "Hai người bạn đến một hòn đảo nhỏ nhưng không thể trở về vì thuyền bị hỏng. Họ quyết định không tùy tiện ra biển mà chờ cứu hộ. Trước hết, họ kiểm tra lượng nước còn lại ở nơi an toàn rồi bắt đầu thu gom gỗ rơi trên bờ biển. Họ chọn nơi dễ được người cứu hộ nhìn thấy, hợp tác làm một dấu hiệu lớn. Giữa chừng trời có vẻ sắp mưa, nhưng trước khi tối họ đã hoàn thành dấu hiệu. Ban đêm họ quay lại nơi an toàn và chờ người đến giúp."
       }
     ]
   },
@@ -267,17 +267,17 @@
       {
         "id": "midnight-call-1",
         "title": "知らない声",
-        "question": "なぜ相手を疑ったか。",
+        "question": "「私」が電話の相手を疑った直接の手掛かりは何か。",
         "options": [
-          "名前を知らなかったから。",
-          "電話が壊れたから。",
-          "友人が来たから。"
+          "友人だと言うのに、私の名前を知らなかったこと。",
+          "電話が壊れていて声が聞こえなかったこと。",
+          "本当の友人が家に来たこと。"
         ],
         "answer": 0,
-        "explanation": "相手は私の名前を知らなかった。",
+        "explanation": "友人だという主張と名前を知らない事実が一致しない。住所を聞かれたことも注意すべき点。",
         "assetKey": "ep-midnight-call",
-        "passage": "夜中に電話が鳴り出した。相手は友人のふりをしていたが、私の名前を知らなかった。住所を聞かれたので、私は答えずに電話を切った。次の日、本当の友人に確認した。",
-        "translation": "Nửa đêm điện thoại reo. Người bên kia giả làm bạn tôi nhưng không biết tên tôi. Vì bị hỏi địa chỉ, tôi không trả lời và cúp máy. Hôm sau tôi xác nhận với người bạn thật."
+        "passage": "ある夜、家で本を読んでいると、電話が突然鳴り出した。相手は「久しぶり。昔の友達だよ」と言ったが、私の名前を知らなかった。さらに、今住んでいる住所を教えてほしいと言った。私は、友人なら少なくとも私の名前を知っているはずだと思った。相手は友人のふりをしているのかもしれない。そこで住所を答えずに電話を切った。次の日、以前から知っている連絡先を使って、本当の友人に確認した。",
+        "translation": "Một đêm, khi đang đọc sách ở nhà, điện thoại đột nhiên reo. Người gọi nói: “Lâu rồi không gặp, tôi là bạn cũ đây”, nhưng không biết tên tôi. Hơn nữa, họ yêu cầu tôi cho biết địa chỉ hiện tại. Tôi nghĩ nếu là bạn thì ít nhất phải biết tên mình. Có lẽ người gọi đang giả làm bạn tôi. Vì thế tôi không trả lời địa chỉ mà cúp máy. Hôm sau, tôi dùng thông tin liên lạc đã biết từ trước để xác nhận với người bạn thật."
       }
     ]
   },
@@ -291,17 +291,17 @@
       {
         "id": "moon-1",
         "title": "海の変化",
-        "question": "潮の満ち引きはどうなると考えられるか。",
+        "question": "この仮説では、月が消えた場合の潮の満ち引きをどう考えているか。",
         "options": [
-          "完全になくなる。",
-          "今より小さくなる。",
-          "必ず大きくなる。"
+          "すべての場所で完全になくなる。",
+          "多くの場所で今より小さくなるが、なくなるわけではない。",
+          "どこでも必ず今より大きくなる。"
         ],
         "answer": 1,
-        "explanation": "太陽の影響も残る。",
+        "explanation": "太陽も潮汐に寄与する。～わけではない は「完全になくなる」という結論を否定する。地域の地形などでも潮汐は異なる。",
         "assetKey": "ep-missing-moon",
-        "passage": "もし月が消えたら、海の潮の満ち引きは今より小さくなると考えられる。太陽も潮の満ち引きに影響するため、完全になくなるわけではない。これは実際に起きた事件ではなく、仮説だ。",
-        "translation": "Nếu Mặt Trăng biến mất, thủy triều được dự đoán yếu hơn hiện nay. Vì Mặt Trời cũng ảnh hưởng nên thủy triều không biến mất hoàn toàn. Đây là giả thuyết, không phải sự kiện đã xảy ra."
+        "passage": "観測所で、二人の研究者が「もし月が消えたら、海はどう変わるか」という仮説について話し合った。潮の満ち引きには月だけでなく太陽の引力も関係している。そのため、月がなくなれば、多くの場所で潮の満ち引きは今より小さくなると考えられる。しかし、太陽の影響が残るので、潮の満ち引きが完全になくなるわけではない。これは実際に起きた事件ではなく、条件を変えた場合の予測である。場所による違いも調べる必要がある。",
+        "translation": "Tại đài quan sát, hai nhà nghiên cứu thảo luận giả thuyết: “Nếu Mặt Trăng biến mất, biển sẽ thay đổi thế nào?” Thủy triều liên quan không chỉ tới lực hút của Mặt Trăng mà cả Mặt Trời. Vì vậy, nếu không còn Mặt Trăng, người ta dự đoán biên độ thủy triều ở nhiều nơi sẽ nhỏ hơn hiện nay. Tuy nhiên, vì ảnh hưởng của Mặt Trời vẫn còn nên không có nghĩa thủy triều sẽ biến mất hoàn toàn. Đây không phải sự kiện thực tế đã xảy ra mà là dự đoán khi thay đổi điều kiện. Cũng cần nghiên cứu sự khác biệt giữa các địa điểm."
       }
     ]
   },
@@ -315,17 +315,17 @@
       {
         "id": "customs-1",
         "title": "あいさつの違い",
-        "question": "何が国や地域によって違うか。",
+        "question": "友人があいさつについて最も伝えたかったことは何か。",
         "options": [
-          "生年月日。",
-          "給料。",
-          "あいさつの仕方。"
+          "生年月日を必ず確認すること。",
+          "給料によって相手への態度を決めること。",
+          "相手や場面に応じてあいさつの仕方を考えること。"
         ],
         "answer": 2,
-        "explanation": "目上の人へのあいさつの仕方。",
+        "explanation": "国・地域だけでなく相手との関係や場面が重要。特定の国の習慣をすべての人に当てはめない。",
         "assetKey": "ep-world-customs",
-        "passage": "友人が帰国した後、外国のあいさつについて話してくれた。国や地域によって、目上の人へのあいさつの仕方も違うそうだ。同じ地域でも、相手や場面によって違うことがある。分からないときは相手に聞いてみよう。",
-        "translation": "Sau khi về nước, bạn kể về cách chào hỏi ở nước ngoài. Nghe nói tùy quốc gia và vùng miền, cách chào người bề trên cũng khác. Ngay trong một vùng, cách chào có thể khác tùy người và tình huống. Khi không biết, hãy hỏi đối phương."
+        "passage": "外国で生活していた友人が帰国し、現地でのあいさつについて話してくれた。ある場所では、目上の人にも名前で親しく呼びかける場面があったそうだ。しかし、それがその国のすべての人に当てはまるわけではない。国や地域によってあいさつの仕方は違い、同じ地域でも相手との関係や場面によって変わる。友人は、分からないときは相手の様子を見たり、丁寧に尋ねたりするとよいと言った。",
+        "translation": "Một người bạn từng sống ở nước ngoài đã về nước và kể về cách chào hỏi tại nơi đó. Nghe nói ở một nơi, có tình huống người ta gọi thân mật bằng tên cả với người có vai vế cao hơn. Tuy nhiên, điều đó không có nghĩa áp dụng cho tất cả mọi người trong nước ấy. Cách chào khác nhau tùy quốc gia và khu vực, và ngay trong một khu vực cũng thay đổi tùy quan hệ với đối phương và tình huống. Người bạn nói rằng khi không rõ, nên quan sát người đối diện hoặc hỏi một cách lịch sự."
       }
     ]
   }

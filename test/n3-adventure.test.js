@@ -41,6 +41,17 @@ test('target resolution verifies ID, kind and exact textbook headword before fol
   assert.equal(resolveN3Target('先輩', data), undefined)
 })
 
+test('fallback vocabulary distinguishes the intended reading before checking ambiguity', () => {
+  const month = { id: 'v-n3-fixture-month', kind: 'vocabulary', jp: '月', kana: 'げつ' }
+  const moon = { id: 'v-n3-fixture-moon', kind: 'vocabulary', jp: '月', kana: 'つき' }
+  const items = new Map([[month.id, month]])
+  assert.equal(resolveN3Target('月', items), undefined)
+  items.set(moon.id, moon)
+  assert.equal(resolveN3Target('月', items), moon)
+  items.set('v-n3-fixture-second', { ...moon, id: 'v-n3-fixture-second' })
+  assert.equal(resolveN3Target('月', items), undefined)
+})
+
 test('the legacy maps keep completions and writing across repeat migration and old backup restore', () => {
   const data = new Map([
     ['kitsune-n3-adventure-v1', '{"0-0":true,"0-6":true,"1-0":false,"0-8":true}'],
@@ -189,7 +200,13 @@ test('horror learning points use the original 11 IDs and three validated author-
   const pack = { format:'kotoba-curriculum',version:1,datasetId:'kitsune-n3',level:'N3',items:fixtures }
   assert.equal(installN3HorrorOriginals(pack),true)
   assert.equal(installN3HorrorOriginals(pack),false)
-  assert.equal(validatePack(pack).items.length,14)
+  const supplemental = validatePack(pack).items.slice(14)
+  assert.deepEqual(supplemental.map(item => item.jp), [
+    '重力', '約', '実験', '月', '海', '～上げる', '～より', '～前に', 'もし～たら', '～てから', '～かもしれない',
+  ])
+  for (const item of supplemental) {
+    assert.ok(n3VocabularyStudy(item) || n3GrammarStudy(item), item.jp)
+  }
   assert.deepEqual(pack.items.slice(0,11),fixtures)
   const episodesInScope = episodes.filter(ep => ['school','midnight-call'].includes(ep.series))
   assert.equal(episodesInScope.length,8)
@@ -206,4 +223,79 @@ test('horror learning points use the original 11 IDs and three validated author-
   assert.ok(installN3HorrorOriginals(existing))
   assert.equal(existing.items.filter(item => item.jp === '突然').length,1)
   assert.equal(installN3HorrorOriginals({ ...pack, datasetId:'n1', level:'N1' }),false)
+})
+
+test('N3 expansion authors all 22 remaining unique targets without changing Horror scope', async () => {
+  const { default: enrichment } = await import('../src/n3-adventure-enrichment.json', { with: { type: 'json' } })
+  const { n3VocabularyStudy, n3GrammarStudy } = await import('../src/n3-learning-content.js')
+  const horror = new Set(episodes.filter(ep => ['school','midnight-call'].includes(ep.series)).flatMap(ep => ep.targets))
+  const all = new Set([...episodes,...activities].flatMap(item => item.targets))
+  const remaining = [...all].filter(label => !horror.has(label)).sort()
+  const authored = [...enrichment.vocabulary,...enrichment.grammar]
+  assert.equal(all.size, 36)
+  assert.equal(horror.size, 14)
+  assert.equal(enrichment.vocabulary.length, 13)
+  assert.equal(enrichment.grammar.length, 9)
+  assert.deepEqual(authored.map(note => note.label).sort(), remaining)
+  for (const [i,note] of enrichment.vocabulary.entries()) {
+    const item = { id: note.sourceId ?? 'v-n3-fixture-' + i, kind:'vocabulary', jp:note.label, kana:note.kana }
+    const study = n3VocabularyStudy(item)
+    assert.ok(study?.cue && study?.contrast && study?.example?.length === 2, note.label)
+    assert.ok(study.usage.length >= 2 && study.related.length > 0, note.label)
+    assert.equal(study.memory.reading.join(''), item.kana)
+    assert.equal(n3VocabularyStudy({...item,kana:'ちがう'}),undefined)
+    assert.equal(n3VocabularyStudy({...item,id:'v-n1-fixture-' + i}),undefined)
+  }
+  for (const [i,note] of enrichment.grammar.entries()) {
+    const item = { id:note.sourceId ?? 'g-n3-fixture-' + i,kind:'grammar',jp:note.sourceForm ?? note.label }
+    const study = n3GrammarStudy(item)
+    assert.ok(study?.tip && study?.connection && study?.examples?.length === 2,note.label)
+    assert.ok(study.question.includes('（　）') && study.choices[study.answer],note.label)
+    assert.equal(n3GrammarStudy({...item,id:'g-n1-fixture-' + i}),undefined)
+  }
+  assert.equal(n3GrammarStudy({id:'g-n3-riki-106',kind:'grammar',jp:'V ます＋上がる'}),undefined)
+  // Fixture coverage is not proof of identity in the encrypted production curriculum.
+})
+
+test('academic revision preserves existing answer indexes, task contracts and writing field IDs', async () => {
+  const previous = [
+    ["school-1",1,[["choice",1]],["日本語"]],
+    ["school-2",1,[["sort",[0,1]]],["日本語"]],
+    ["school-3",0,[["order",[1,2,0]]],["日本語"]],
+    ["school-4",2,[["order",[1,2,0]]],["日本語"]],
+    ["school-5",1,[["sort",[1,0]]],["日本語"]],
+    ["school-6",0,[["evidence",2]],["日本語"]],
+    ["school-7",2,[["order",[1,3,0,2]],["choice",0]],["日本語"]],
+    ["mars-1",0,[["lunar",null]],["日本語"]],
+    ["ancient-city-1",0,[["compare",1]],["日本語"]],
+    ["yokai-1",1,[["sort",[0,1]]],["日本語"]],
+    ["future-1",0,[["sort",[0,1]]],["日本語"]],
+    ["time-travel-1",1,[["sort",[1,0]]],["日本語"]],
+    ["island-1",2,[["order",[2,1,0]]],["日本語"]],
+    ["midnight-call-1",0,[["evidence",1]],["日本語"]],
+    ["moon-1",1,[["sort",[0,1]]],["日本語"]],
+    ["customs-1",2,[["sort",[0,1]]],["日本語"]],
+    ["mystery-file",null,[["sort",[0,0,0,1]],["evidence",1]],null],
+    ["lunar-gravity",null,[["lunar",null],["choice",0]],null],
+    ["escape-lock",null,[["lock",[0,1,2]]],["日本語"]],
+    ["grammar-diary",null,[["order",[2,0,1]],["gap","まま"]],["日本語"]],
+    ["world-mystery",null,[["compare",[0,1]]],["日本語"]],
+    ["what-if",null,[["branch",null]],["日本語"]],
+    ["yokai-guide",null,[["sort",[0,1]]],["名前","住む場所","特徴"]],
+    ["future-news",null,[["sort",[1,0]]],["見出し","本文"]],
+    ["fact-hypothesis",null,[["sort",[0,1,2]]],null],
+    ["story-sequence",null,[["order",[3,5,2,6,0,1,4]],["choice",0]],["日本語"]]
+  ]
+  const actual = [...episodes,...activities].map(item => [
+    item.id, item.answer ?? null, item.tasks.map(task => [task.type,task.expected ?? null]),item.writing?.fields ?? null,
+  ])
+  assert.deepEqual(actual,previous)
+  for (const ep of episodes) {
+    assert.ok(ep.passage.length >= 150 && ep.passage.length <= 230,ep.id)
+    assert.ok(ep.understandingFeedback.length >= 50,ep.id)
+    assert.equal(ep.options.length,3,ep.id)
+  }
+  const { horrorVocabulary,horrorGrammar } = await import('../src/n3-learning-content.js')
+  for (const [label,note] of horrorVocabulary) assert.ok(note.usage.length >= 2,label)
+  for (const [label,note] of horrorGrammar) assert.ok(note.examples.length >= 2 && note.choices[note.answer],label)
 })

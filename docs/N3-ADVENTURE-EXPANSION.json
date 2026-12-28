@@ -1,0 +1,460 @@
+{
+  "format": "kitsune-n3-adventure-target-audit-v1",
+  "baseCommit": "8e7fd1364c16cc5e14b76d45ef6e512d0dae3648",
+  "status": "authored-not-catalog-verified",
+  "contentFile": "../src/n3-adventure-enrichment.json",
+  "counts": {
+    "episodes": 16,
+    "activities": 10,
+    "distinctTargets": 36,
+    "existingHorror": 14,
+    "newVocabulary": 13,
+    "newGrammar": 9,
+    "explicitResolverIds": 21,
+    "existingHorrorOriginalIds": 3,
+    "exactCatalogLookupRequired": 12
+  },
+  "targetAudit": [
+    {
+      "label": "突然",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": "v-n3-original-totsuzen",
+      "scope": "existing-horror",
+      "references": [
+        "school-1"
+      ],
+      "verification": "existing original registration; verify effective installed pack"
+    },
+    {
+      "label": "音",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": "v-n3-original-oto",
+      "scope": "existing-horror",
+      "references": [
+        "school-1"
+      ],
+      "verification": "existing original registration; verify effective installed pack"
+    },
+    {
+      "label": "～はずだ",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": "g-n3-original-hazu-da",
+      "scope": "existing-horror",
+      "references": [
+        "school-1",
+        "mystery-file"
+      ],
+      "verification": "existing original registration; verify effective installed pack"
+    },
+    {
+      "label": "先輩",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-006",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-2",
+        "school-4",
+        "school-7"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "後輩",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-007",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-2"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～ふりをする",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-098",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-2",
+        "midnight-call-1",
+        "yokai-1",
+        "yokai-guide"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～出す",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-108",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-2",
+        "school-3",
+        "school-7",
+        "midnight-call-1",
+        "time-travel-1",
+        "story-sequence"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "相手",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-009",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-3",
+        "midnight-call-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～たまま",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-095",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-3",
+        "time-travel-1",
+        "mystery-file",
+        "grammar-diary"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～始める",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-101",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-4",
+        "island-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "友人",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-011",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-5",
+        "school-7",
+        "midnight-call-1",
+        "ancient-city-1",
+        "island-1",
+        "customs-1",
+        "future-news"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～て初めて",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-102",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-5",
+        "ancient-city-1",
+        "story-sequence"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "生年月日",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-013",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-6"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～だらけ",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-111",
+      "horrorOriginalId": null,
+      "scope": "existing-horror",
+      "references": [
+        "school-6",
+        "story-sequence"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "故郷",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-017",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "ancient-city-1",
+        "time-travel-1",
+        "world-mystery",
+        "what-if"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～上げる",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "island-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "重力",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "mars-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "約",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "mars-1",
+        "lunar-gravity"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "実験",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "mars-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "～より",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "mars-1",
+        "lunar-gravity"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "～前に",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "mars-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "月",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "moon-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "海",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "moon-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "太陽",
+      "kind": "vocabulary",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "moon-1"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "もし～たら",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "moon-1",
+        "lunar-gravity",
+        "what-if",
+        "fact-hypothesis"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "年上",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-004",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "yokai-1",
+        "yokai-guide"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "知り合い",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-010",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "yokai-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "帰国",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-034",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "customs-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "目上",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-005",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "customs-1",
+        "yokai-guide"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～によって",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-006",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "customs-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "帰省",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-035",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "time-travel-1"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "生活",
+      "kind": "vocabulary",
+      "existingResolverId": "v-n3-mimi-027",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "future-1",
+        "what-if",
+        "future-news"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～がち",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-110",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "future-1",
+        "future-news"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    },
+    {
+      "label": "～てから",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "escape-lock"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "～かもしれない",
+      "kind": "grammar",
+      "existingResolverId": null,
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "world-mystery"
+      ],
+      "verification": "no explicit ID in source resolver; exact catalog lookup required"
+    },
+    {
+      "label": "～わけではない",
+      "kind": "grammar",
+      "existingResolverId": "g-n3-riki-039",
+      "horrorOriginalId": null,
+      "scope": "new-content",
+      "references": [
+        "fact-hypothesis"
+      ],
+      "verification": "source-id-known-in-resolver; verify actual current decrypted item"
+    }
+  ],
+  "integrationConstraints": {
+    "scope": "All existing 16 episodes and 10 activities; no new episodes or UI redesign.",
+    "catalog": "Use decrypted current hosted pack locally; preserve original IDs and source fields; do not publish credentials or plaintext source. Only add independently authored original items when no exact unambiguous equivalent exists, following existing Horror pattern.",
+    "resolution": "Unknown IDs and headword forms are intentionally null; do not treat current resolver candidates as confirmed catalog matches. Never map ～上げる to ～上がる. Verify 月 reading つき and 約 sense before resolving; check 故郷 actual reading. Do not fuzzy-match grammar or use first ambiguous match.",
+    "preserve": "Existing Horror notes, episode IDs, activity IDs, artwork, original narrative, N1/N2, progress and existing FSRS/XP rules. Completion alone must not produce XP or FSRS rating.",
+    "acceptance": "36/36 distinct target labels resolve to correct N3 detail items after unlock; every resolved target has authored notes through shared detail adapters; enrollment and reload persistence; no duplicate originals or changed existing IDs; tests and hosted-locked build pass; mobile and desktop smoke test all 16 episodes and 10 activities."
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "vocabulary": [
+    {
+      "label": "故郷",
+      "kana": "こきょう",
+      "en": "hometown; native place",
+      "pos": "名詞",
+      "vi": "Quê hương, nơi mình sinh ra hoặc lớn lên",
+      "cue": "故 là xưa, 郷 là quê: hình dung nơi chốn gắn với ký ức. 故郷 có thể đọc こきょう hoặc ふるさと tùy mục từ, không thay cách đọc của giáo trình.",
+      "example": [
+        "久しぶりに故郷の町を訪ねた。",
+        "Tôi trở lại thị trấn quê hương sau một thời gian dài."
+      ],
+      "usage": [
+        [
+          "故郷に帰る",
+          "Trở về quê hương"
+        ],
+        [
+          "故郷を離れる",
+          "Rời quê hương"
+        ]
+      ],
+      "related": [
+        "帰省",
+        "帰国",
+        "出身"
+      ],
+      "contrast": "故郷 là nơi gắn bó với ký ức; 出身 là xuất thân, nơi gốc gác; 帰省 là hành động về thăm quê hoặc nhà cha mẹ.",
+      "sourceId": "v-n3-mimi-017",
+      "readingCandidates": [
+        "こきょう",
+        "ふるさと"
+      ]
+    },
+    {
+      "label": "重力",
+      "kana": "じゅうりょく",
+      "en": "gravity",
+      "pos": "名詞",
+      "vi": "Trọng lực",
+      "cue": "重 (nặng) + 力 (lực): lực hấp dẫn tác dụng lên vật. Không đồng nhất với khối lượng.",
+      "example": [
+        "月の重力は地球の重力より弱い。",
+        "Trọng lực trên Mặt Trăng yếu hơn trọng lực trên Trái Đất."
+      ],
+      "usage": [
+        [
+          "重力の影響",
+          "Ảnh hưởng của trọng lực"
+        ],
+        [
+          "重力が弱い",
+          "Trọng lực yếu"
+        ]
+      ],
+      "related": [
+        "実験",
+        "月",
+        "太陽"
+      ],
+      "contrast": "重力 là lực hút; 質量 là khối lượng, còn 重さ trong ngữ cảnh khoa học nói về trọng lượng.",
+      "sourceId": null,
+      "readingCandidates": [
+        "じゅうりょく"
+      ]
+    },
+    {
+      "label": "約",
+      "kana": "やく",
+      "en": "approximately; about",
+      "pos": "接頭辞・数詞の前",
+      "vi": "Khoảng, xấp xỉ",
+      "cue": "Đặt 約 ngay trước số để báo rằng đây là giá trị gần đúng.",
+      "example": [
+        "実験には約十分かかった。",
+        "Thí nghiệm mất khoảng mười phút."
+      ],
+      "usage": [
+        [
+          "約六分の一",
+          "Khoảng một phần sáu"
+        ],
+        [
+          "約三キロ",
+          "Khoảng ba kilômét"
+        ]
+      ],
+      "related": [
+        "実験",
+        "重力"
+      ],
+      "contrast": "約 đứng trước số; ぐらい thường đứng sau số, mang sắc thái hội thoại.",
+      "sourceId": null,
+      "readingCandidates": [
+        "やく"
+      ]
+    },
+    {
+      "label": "実験",
+      "kana": "じっけん",
+      "en": "experiment",
+      "pos": "名詞・サ変動詞",
+      "vi": "Thí nghiệm",
+      "cue": "実 + 験: thực hiện phép thử để kiểm chứng điều mình dự đoán.",
+      "example": [
+        "二人は同じ条件で実験をした。",
+        "Hai người tiến hành thí nghiệm trong cùng điều kiện."
+      ],
+      "usage": [
+        [
+          "実験をする",
+          "Tiến hành thí nghiệm"
+        ],
+        [
+          "実験の結果",
+          "Kết quả thí nghiệm"
+        ]
+      ],
+      "related": [
+        "重力",
+        "約"
+      ],
+      "contrast": "実験 kiểm tra hiện tượng bằng phép thử; 経験 là trải nghiệm đã có; 試験 có thể là kỳ thi hoặc phép kiểm tra.",
+      "sourceId": null,
+      "readingCandidates": [
+        "じっけん"
+      ]
+    },
+    {
+      "label": "月",
+      "kana": "つき",
+      "en": "the Moon",
+      "pos": "名詞",
+      "vi": "Mặt Trăng",
+      "cue": "Trong câu 月が見える, 月 là thiên thể nhìn thấy trên bầu trời.",
+      "example": [
+        "雲が消えると、月が見えた。",
+        "Khi mây tan, Mặt Trăng hiện ra."
+      ],
+      "usage": [
+        [
+          "月が出る",
+          "Trăng mọc"
+        ],
+        [
+          "月の重力",
+          "Trọng lực Mặt Trăng"
+        ]
+      ],
+      "related": [
+        "太陽",
+        "海",
+        "重力"
+      ],
+      "contrast": "月 đọc つき khi chỉ Mặt Trăng. Trong 三月 đọc がつ; khi đếm tháng như 一か月 đọc げつ.",
+      "sourceId": null,
+      "readingCandidates": [
+        "つき"
+      ]
+    },
+    {
+      "label": "海",
+      "kana": "うみ",
+      "en": "sea; ocean",
+      "pos": "名詞",
+      "vi": "Biển",
+      "cue": "海 là vùng nước mặn rộng lớn; liên tưởng 海岸 (bờ biển).",
+      "example": [
+        "朝早く海の様子を観察した。",
+        "Tôi quan sát tình trạng biển từ sáng sớm."
+      ],
+      "usage": [
+        [
+          "海に面する",
+          "Giáp biển"
+        ],
+        [
+          "海の変化",
+          "Sự thay đổi của biển"
+        ]
+      ],
+      "related": [
+        "月",
+        "太陽"
+      ],
+      "contrast": "海 là biển nói chung; 海岸 là dải đất tiếp giáp biển; 川 là sông.",
+      "sourceId": null,
+      "readingCandidates": [
+        "うみ"
+      ]
+    },
+    {
+      "label": "太陽",
+      "kana": "たいよう",
+      "en": "the Sun",
+      "pos": "名詞",
+      "vi": "Mặt Trời",
+      "cue": "太 là lớn, 陽 gợi ánh sáng: thiên thể phát sáng ban ngày.",
+      "example": [
+        "太陽が沈む前に観察を終えた。",
+        "Tôi kết thúc quan sát trước khi Mặt Trời lặn."
+      ],
+      "usage": [
+        [
+          "太陽の光",
+          "Ánh sáng Mặt Trời"
+        ],
+        [
+          "太陽の影響",
+          "Ảnh hưởng của Mặt Trời"
+        ]
+      ],
+      "related": [
+        "月",
+        "海",
+        "重力"
+      ],
+      "contrast": "太陽 chỉ thiên thể; 日光 là ánh nắng từ Mặt Trời, 日 có nhiều nghĩa tùy ngữ cảnh.",
+      "sourceId": null,
+      "readingCandidates": [
+        "たいよう"
+      ]
+    },
+    {
+      "label": "年上",
+      "kana": "としうえ",
+      "en": "older in age",
+      "pos": "名詞",
+      "vi": "Người nhiều tuổi hơn",
+      "cue": "年 là tuổi, 上 là hơn: chỉ so sánh số tuổi, không phải chức vụ.",
+      "example": [
+        "彼は私より三歳年上だ。",
+        "Anh ấy hơn tôi ba tuổi."
+      ],
+      "usage": [
+        [
+          "年上の知り合い",
+          "Người quen lớn tuổi hơn"
+        ],
+        [
+          "年上の人",
+          "Người nhiều tuổi hơn"
+        ]
+      ],
+      "related": [
+        "目上",
+        "先輩",
+        "後輩"
+      ],
+      "contrast": "年上 dựa vào tuổi; 目上 dựa vào địa vị; 先輩 dựa vào thứ tự gia nhập.",
+      "sourceId": "v-n3-mimi-004",
+      "readingCandidates": [
+        "としうえ"
+      ]
+    },
+    {
+      "label": "知り合い",
+      "kana": "しりあい",
+      "en": "acquaintance",
+      "pos": "名詞",
+      "vi": "Người quen",
+      "cue": "知る + 合う: biết nhau, nhưng chưa nhất thiết thân thiết.",
+      "example": [
+        "旅行先で知り合いに会った。",
+        "Tôi gặp người quen ở điểm du lịch."
+      ],
+      "usage": [
+        [
+          "知り合いになる",
+          "Trở thành người quen"
+        ],
+        [
+          "知り合いに頼む",
+          "Nhờ người quen"
+        ]
+      ],
+      "related": [
+        "友人",
+        "相手",
+        "年上"
+      ],
+      "contrast": "知り合い là người quen; 友人 là bạn; 相手 là người đối diện trong một trao đổi.",
+      "sourceId": "v-n3-mimi-010",
+      "readingCandidates": [
+        "しりあい"
+      ]
+    },
+    {
+      "label": "帰国",
+      "kana": "きこく",
+      "en": "return to one's country",
+      "pos": "名詞・サ変動詞",
+      "vi": "Trở về nước",
+      "cue": "帰 là về, 国 là nước: từ nước ngoài trở về nước mình.",
+      "example": [
+        "留学を終えて来月帰国する。",
+        "Tôi kết thúc du học và tháng sau sẽ về nước."
+      ],
+      "usage": [
+        [
+          "帰国する",
+          "Về nước"
+        ],
+        [
+          "帰国後",
+          "Sau khi về nước"
+        ]
+      ],
+      "related": [
+        "帰省",
+        "故郷"
+      ],
+      "contrast": "帰国 nhấn vào trở về nước; 帰省 là về thăm quê hoặc nhà cha mẹ; 帰宅 là về nhà.",
+      "sourceId": "v-n3-mimi-034",
+      "readingCandidates": [
+        "きこく"
+      ]
+    },
+    {
+      "label": "目上",
+      "kana": "めうえ",
+      "en": "someone of higher status",
+      "pos": "名詞",
+      "vi": "Người có vai vế cao hơn",
+      "cue": "目上 là người ở vị trí cao hơn trong quan hệ xã hội, không nhất thiết nhiều tuổi hơn.",
+      "example": [
+        "目上の人には丁寧な言葉を使う。",
+        "Dùng lời nói lịch sự với người có vai vế cao hơn."
+      ],
+      "usage": [
+        [
+          "目上の人",
+          "Người có vai vế cao hơn"
+        ],
+        [
+          "目上の人へのあいさつ",
+          "Cách chào người trên"
+        ]
+      ],
+      "related": [
+        "年上",
+        "先輩",
+        "後輩"
+      ],
+      "contrast": "目上 là vai vế; 年上 là tuổi; 先輩 là người gia nhập trước.",
+      "sourceId": "v-n3-mimi-005",
+      "readingCandidates": [
+        "めうえ"
+      ]
+    },
+    {
+      "label": "帰省",
+      "kana": "きせい",
+      "en": "visit one's hometown or family home",
+      "pos": "名詞・サ変動詞",
+      "vi": "Về thăm quê hoặc nhà cha mẹ",
+      "cue": "帰 là trở về; nhớ lịch nghỉ lễ về thăm gia đình.",
+      "example": [
+        "年末に実家へ帰省する予定だ。",
+        "Tôi dự định về thăm nhà cha mẹ vào cuối năm."
+      ],
+      "usage": [
+        [
+          "年末に帰省する",
+          "Về quê dịp cuối năm"
+        ],
+        [
+          "帰省の予定",
+          "Kế hoạch về thăm quê"
+        ]
+      ],
+      "related": [
+        "故郷",
+        "帰国"
+      ],
+      "contrast": "帰省 nhấn vào về thăm quê/nhà cha mẹ; 帰国 nhấn vào trở về nước.",
+      "sourceId": "v-n3-mimi-035",
+      "readingCandidates": [
+        "きせい"
+      ]
+    },
+    {
+      "label": "生活",
+      "kana": "せいかつ",
+      "en": "daily life; living",
+      "pos": "名詞・サ変動詞",
+      "vi": "Đời sống, sinh hoạt",
+      "cue": "生 là sống, 活 là hoạt động: những hoạt động duy trì cuộc sống hằng ngày.",
+      "example": [
+        "便利な生活でも運動は必要だ。",
+        "Dù cuộc sống tiện lợi, vận động vẫn cần thiết."
+      ],
+      "usage": [
+        [
+          "生活を送る",
+          "Sống một cuộc sống"
+        ],
+        [
+          "生活習慣",
+          "Thói quen sinh hoạt"
+        ]
+      ],
+      "related": [
+        "故郷",
+        "帰省",
+        "帰国"
+      ],
+      "contrast": "生活 thiên về sinh hoạt thường ngày; 人生 là cả cuộc đời; 暮らし nhấn cách sống và sinh hoạt.",
+      "sourceId": "v-n3-mimi-027",
+      "readingCandidates": [
+        "せいかつ"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "label": "～上げる",
+      "en": "finish doing; complete",
+      "vi": "Làm cho xong, hoàn thành",
+      "connection": "V bỏ ます + 上げる",
+      "tip": "Vます-stem + 上げる chỉ một số động từ kết hợp được, nhấn kết quả hoàn thành sau quá trình: 作り上げる、書き上げる. Không phải mọi V đều ghép tự nhiên; phân biệt 上がる (tự động từ) như 仕上がる.",
+      "examples": [
+        [
+          "二人で地図を作り",
+          "上げた",
+          "。",
+          "Hai người cùng hoàn thành bản đồ."
+        ],
+        [
+          "一日で報告書を書き",
+          "上げた",
+          "。",
+          "Tôi viết xong báo cáo trong một ngày."
+        ]
+      ],
+      "question": "何度も修正して、ついに作品を作り（　）。",
+      "choices": [
+        "始めた",
+        "上げた"
+      ],
+      "answer": 1,
+      "explanation": "何度も修正して、ついに nêu quá trình dẫn đến kết quả; 作り上げる là hoàn thành, 作り始める là bắt đầu.",
+      "related": [
+        "～始める",
+        "～出す"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "～より",
+      "en": "than; compared with",
+      "vi": "So với, hơn",
+      "connection": "AはBより + tính từ/động từ (mốc B); BよりAのほうが…",
+      "tip": "より đánh dấu đối tượng so sánh. So sánh cùng loại: 月の重力 và 地球の重力; không nhầm với より trước một tính từ mang nghĩa 'hơn nữa'.",
+      "examples": [
+        [
+          "月の重力は地球の重力",
+          "より",
+          "弱い。",
+          "Trọng lực Mặt Trăng yếu hơn trọng lực Trái Đất."
+        ],
+        [
+          "今日は昨日",
+          "より",
+          "寒い。",
+          "Hôm nay lạnh hơn hôm qua."
+        ]
+      ],
+      "question": "この道はあの道（　）短い。",
+      "choices": [
+        "より",
+        "まで"
+      ],
+      "answer": 0,
+      "explanation": "より đánh dấu con đường dùng làm mốc so sánh.",
+      "related": [
+        "～によって"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "～前に",
+      "en": "before",
+      "vi": "Trước khi",
+      "connection": "V từ điển + 前に; N + の + 前に; thời lượng + 前に",
+      "tip": "Hành động phía sau được thực hiện trước mốc nêu ở 前に.",
+      "examples": [
+        [
+          "日が暮れる",
+          "前に",
+          "目印を作った。",
+          "Họ làm dấu hiệu trước khi trời tối."
+        ],
+        [
+          "出発の",
+          "前に",
+          "地図を確認した。",
+          "Tôi kiểm tra bản đồ trước khi xuất phát."
+        ]
+      ],
+      "question": "寝る（　）、明日の予定を確認する。",
+      "choices": [
+        "あとで",
+        "前に"
+      ],
+      "answer": 1,
+      "explanation": "寝る là thể từ điển và cần kiểm tra lịch trước khi đi ngủ. Khi nói sau khi ngủ phải dùng 寝たあとで, không ghép 寝るあとで.",
+      "related": [
+        "～てから",
+        "～て初めて"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "もし～たら",
+      "en": "if; supposing",
+      "vi": "Nếu, giả sử",
+      "connection": "もし + V/Aイ/Aナ/N ở dạng điều kiện たら (Vたら、Aイかったら、Aナ/Nだったら); もし có thể lược bỏ",
+      "tip": "もし báo khả năng giả định; たら nêu điều kiện. Mệnh đề sau có thể là dự đoán, ý định hoặc lời khuyên; không nhất thiết là khẳng định chắc chắn.",
+      "examples": [
+        [
+          "もし月が消え",
+          "たら",
+          "、潮の満ち引きは変化するだろう。",
+          "Nếu Mặt Trăng biến mất, thủy triều có lẽ sẽ thay đổi."
+        ],
+        [
+          "もし時間があっ",
+          "たら",
+          "、資料館へ行こう。",
+          "Nếu có thời gian, hãy đi bảo tàng tư liệu."
+        ]
+      ],
+      "question": "もし雨が降っ（　）、予定を変えよう。",
+      "choices": [
+        "たら",
+        "たまま"
+      ],
+      "answer": 0,
+      "explanation": "たら đặt điều kiện; kết quả là đổi kế hoạch nếu trời mưa.",
+      "related": [
+        "～かもしれない",
+        "～わけではない"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "～によって",
+      "en": "depending on; by",
+      "vi": "Tùy theo (ngữ cảnh Adventure)",
+      "connection": "N + によって + vị ngữ",
+      "tip": "Ở đây によって chỉ tiêu chí làm kết quả thay đổi. Ngoài ra mẫu còn có cách dùng phương tiện, nguyên nhân hoặc tác nhân; không gộp các nghĩa khi học câu này.",
+      "examples": [
+        [
+          "国や地域",
+          "によって",
+          "、あいさつが違う。",
+          "Cách chào khác nhau tùy quốc gia và khu vực."
+        ],
+        [
+          "季節",
+          "によって",
+          "、営業時間が変わる。",
+          "Giờ mở cửa thay đổi tùy mùa."
+        ]
+      ],
+      "question": "相手（　）、言葉の使い方を変える。",
+      "choices": [
+        "だらけ",
+        "によって"
+      ],
+      "answer": 1,
+      "explanation": "相手によって chỉ người đối diện là yếu tố làm cách nói thay đổi. Không suy ra tuổi hay vị trí là tiêu chí duy nhất.",
+      "related": [
+        "～より"
+      ],
+      "sourceId": "g-n3-riki-006",
+      "sourceForm": null
+    },
+    {
+      "label": "～がち",
+      "en": "tend to; be prone to",
+      "vi": "Thường có xu hướng, dễ rơi vào",
+      "connection": "V bỏ ます + がち; N + がち",
+      "tip": "Hay có xu hướng lặp lại, thường không mong muốn: 忘れがち、病気がち. Không phải mọi danh từ đều kết hợp tự nhiên với がち; phân biệt 必ず (chắc chắn) và かもしれない (khả năng).",
+      "examples": [
+        [
+          "忙しいと、食事が不規則になり",
+          "がち",
+          "だ。",
+          "Khi bận, bữa ăn thường dễ thất thường."
+        ],
+        [
+          "休みの日は家にこもり",
+          "がち",
+          "だ。",
+          "Ngày nghỉ tôi thường có xu hướng ở lì trong nhà."
+        ]
+      ],
+      "question": "忙しい時期は運動を忘れ（　）だ。",
+      "choices": [
+        "がち",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "忘れがち là thường hay quên.",
+      "related": [
+        "～だらけ",
+        "～かもしれない"
+      ],
+      "sourceId": "g-n3-riki-110",
+      "sourceForm": "V ます＋がち"
+    },
+    {
+      "label": "～てから",
+      "en": "after doing",
+      "vi": "Sau khi làm",
+      "connection": "Vて + から",
+      "tip": "Thực hiện hành động thứ nhất rồi mới làm hành động thứ hai; không nhất thiết có phát hiện mới như て初めて.",
+      "examples": [
+        [
+          "水を確認し",
+          "てから",
+          "、木を集めた。",
+          "Sau khi kiểm tra nước, họ đi gom gỗ."
+        ],
+        [
+          "予約を確認し",
+          "てから",
+          "、出発した。",
+          "Tôi xuất phát sau khi kiểm tra đặt chỗ."
+        ]
+      ],
+      "question": "手を洗っ（　）、食事をする。洗い終わるまで食事は始めない。",
+      "choices": [
+        "ている間に",
+        "てから"
+      ],
+      "answer": 1,
+      "explanation": "洗い終わるまで…ない xác định hành động rửa tay phải hoàn tất trước; ている間に là xảy ra trong khi đang làm.",
+      "related": [
+        "～前に",
+        "～て初めて"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "～かもしれない",
+      "en": "might; may",
+      "vi": "Có thể, có lẽ",
+      "connection": "Thể thường + かもしれない; N/Na không dùng だ trước mẫu",
+      "tip": "Diễn đạt khả năng chưa chắc chắn. Không mạnh như はずだ, vốn dựa vào căn cứ để kỳ vọng.",
+      "examples": [
+        [
+          "この地図は古い",
+          "かもしれない",
+          "。",
+          "Bản đồ này có thể đã cũ."
+        ],
+        [
+          "明日は雨が降る",
+          "かもしれない",
+          "。",
+          "Ngày mai có thể trời mưa."
+        ]
+      ],
+      "question": "原因が不明なので、可能性の一つとして、機械が故障している（　）。",
+      "choices": [
+        "かもしれない",
+        "に違いない"
+      ],
+      "answer": 0,
+      "explanation": "まだ原因は分からない cho biết thiếu căn cứ để khẳng định mạnh. かもしれない phù hợp với khả năng chưa chắc chắn; に違いない là suy đoán rất mạnh.",
+      "related": [
+        "～はずだ",
+        "もし～たら"
+      ],
+      "sourceId": null,
+      "sourceForm": null
+    },
+    {
+      "label": "～わけではない",
+      "en": "it does not mean that; not necessarily",
+      "vi": "Không hẳn là, không có nghĩa là",
+      "connection": "V/Aイ thể thường + わけではない; Aナな／である + わけではない; Nである + わけではない (Nな trong một số ngữ cảnh).",
+      "tip": "Phủ định một cách hiểu hoặc kết luận, không nhất thiết phủ định mọi trường hợp. ～とは限らない cũng phủ định tính tất yếu, nhưng không luôn hoán đổi máy móc.",
+      "examples": [
+        [
+          "太陽の影響もあるので、潮の満ち引きが完全になくなる",
+          "わけではない",
+          "。",
+          "Vì còn ảnh hưởng của Mặt Trời nên không có nghĩa thủy triều biến mất hoàn toàn."
+        ],
+        [
+          "便利だからといって、問題がない",
+          "わけではない",
+          "。",
+          "Tiện lợi không có nghĩa là không có vấn đề."
+        ]
+      ],
+      "question": "日本語が好きだからといって、漢字が全部読める（　）。",
+      "choices": [
+        "はずだ",
+        "わけではない"
+      ],
+      "answer": 1,
+      "explanation": "好きだからといって…わけではない bác bỏ kết luận rằng hễ thích tiếng Nhật là đọc được mọi chữ Hán.",
+      "related": [
+        "もし～たら",
+        "～かもしれない"
+      ],
+      "sourceId": "g-n3-riki-039",
+      "sourceForm": "～わけではない／～というわけではない"
+    }
+  ]
+}
