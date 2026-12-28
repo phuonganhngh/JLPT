@@ -6,7 +6,7 @@
       "en": "hometown; native place",
       "pos": "名詞",
       "vi": "Quê hương, nơi mình sinh ra hoặc lớn lên",
-      "cue": "故 là xưa, 郷 là quê: hình dung nơi chốn gắn với ký ức thuở nhỏ.",
+      "cue": "故 là xưa, 郷 là quê: hình dung nơi chốn gắn với ký ức. 故郷 có thể đọc こきょう hoặc ふるさと tùy mục từ, không thay cách đọc của giáo trình.",
       "example": [
         "久しぶりに故郷の町を訪ねた。",
         "Tôi trở lại thị trấn quê hương sau một thời gian dài."
@@ -39,7 +39,7 @@
       "en": "gravity",
       "pos": "名詞",
       "vi": "Trọng lực",
-      "cue": "重 là nặng, 力 là lực: lực hút khiến vật có trọng lượng.",
+      "cue": "重 (nặng) + 力 (lực): lực hấp dẫn tác dụng lên vật. Không đồng nhất với khối lượng.",
       "example": [
         "月の重力は地球の重力より弱い。",
         "Trọng lực trên Mặt Trăng yếu hơn trọng lực trên Trái Đất."
@@ -69,7 +69,7 @@
       "label": "約",
       "kana": "やく",
       "en": "approximately; about",
-      "pos": "接頭辞",
+      "pos": "接頭辞・数詞の前",
       "vi": "Khoảng, xấp xỉ",
       "cue": "Đặt 約 ngay trước số để báo rằng đây là giá trị gần đúng.",
       "example": [
@@ -419,7 +419,7 @@
       "en": "finish doing; complete",
       "vi": "Làm cho xong, hoàn thành",
       "connection": "V bỏ ます + 上げる",
-      "tip": "Trong 作り上げる, 上げる nhấn hoàn thành sản phẩm sau quá trình làm; không nhầm với 上がる (tự động từ).",
+      "tip": "Vます-stem + 上げる chỉ một số động từ kết hợp được, nhấn kết quả hoàn thành sau quá trình: 作り上げる、書き上げる. Không phải mọi V đều ghép tự nhiên; phân biệt 上がる (tự động từ) như 仕上がる.",
       "examples": [
         [
           "二人で地図を作り",
@@ -440,7 +440,7 @@
         "上げた"
       ],
       "answer": 1,
-      "explanation": "ついに và nhiều lần sửa cho thấy sản phẩm đã hoàn thành.",
+      "explanation": "何度も修正して、ついに nêu quá trình dẫn đến kết quả; 作り上げる là hoàn thành, 作り始める là bắt đầu.",
       "related": [
         "～始める",
         "～出す"
@@ -452,8 +452,8 @@
       "label": "～より",
       "en": "than; compared with",
       "vi": "So với, hơn",
-      "connection": "N + より + tính từ/động từ; AはBより…",
-      "tip": "より đánh dấu mốc so sánh B; A là đối tượng được mô tả.",
+      "connection": "AはBより + tính từ/động từ (mốc B); BよりAのほうが…",
+      "tip": "より đánh dấu đối tượng so sánh. So sánh cùng loại: 月の重力 và 地球の重力; không nhầm với より trước một tính từ mang nghĩa 'hơn nữa'.",
       "examples": [
         [
           "月の重力は地球の重力",
@@ -503,11 +503,11 @@
       ],
       "question": "寝る（　）、明日の予定を確認する。",
       "choices": [
-        "てから",
+        "あとで",
         "前に"
       ],
       "answer": 1,
-      "explanation": "寝る là dạng từ điển; kiểm tra lịch trước khi ngủ.",
+      "explanation": "寝る là thể từ điển và cần kiểm tra lịch trước khi đi ngủ. Khi nói sau khi ngủ phải dùng 寝たあとで, không ghép 寝るあとで.",
       "related": [
         "～てから",
         "～て初めて"
@@ -519,8 +519,8 @@
       "label": "もし～たら",
       "en": "if; supposing",
       "vi": "Nếu, giả sử",
-      "connection": "もし + mệnh đề thể たら; もし có thể lược bỏ",
-      "tip": "もし báo điều kiện giả định; kết quả có thể là dự đoán, ý định hoặc lời khuyên.",
+      "connection": "もし + V/Aイ/Aナ/N ở dạng điều kiện たら (Vたら、Aイかったら、Aナ/Nだったら); もし có thể lược bỏ",
+      "tip": "もし báo khả năng giả định; たら nêu điều kiện. Mệnh đề sau có thể là dự đoán, ý định hoặc lời khuyên; không nhất thiết là khẳng định chắc chắn.",
       "examples": [
         [
           "もし月が消え",
@@ -575,7 +575,7 @@
         "によって"
       ],
       "answer": 1,
-      "explanation": "Cách dùng từ thay đổi tùy đối tượng giao tiếp.",
+      "explanation": "相手によって chỉ người đối diện là yếu tố làm cách nói thay đổi. Không suy ra tuổi hay vị trí là tiêu chí duy nhất.",
       "related": [
         "～より"
       ],
@@ -587,7 +587,7 @@
       "en": "tend to; be prone to",
       "vi": "Thường có xu hướng, dễ rơi vào",
       "connection": "V bỏ ます + がち; N + がち",
-      "tip": "Thường nói về xu hướng không mong muốn hoặc lặp lại; không có nghĩa lúc nào cũng vậy.",
+      "tip": "Hay có xu hướng lặp lại, thường không mong muốn: 忘れがち、病気がち. Không phải mọi danh từ đều kết hợp tự nhiên với がち; phân biệt 必ず (chắc chắn) và かもしれない (khả năng).",
       "examples": [
         [
           "忙しいと、食事が不規則になり",
@@ -636,13 +636,13 @@
           "Tôi xuất phát sau khi kiểm tra đặt chỗ."
         ]
       ],
-      "question": "手を洗っ（　）、食事をする。",
+      "question": "手を洗っ（　）、食事をする。洗い終わるまで食事は始めない。",
       "choices": [
-        "て初めて",
+        "ている間に",
         "てから"
       ],
       "answer": 1,
-      "explanation": "Câu mô tả thứ tự hai hành động thông thường.",
+      "explanation": "洗い終わるまで…ない xác định hành động rửa tay phải hoàn tất trước; ている間に là xảy ra trong khi đang làm.",
       "related": [
         "～前に",
         "～て初めて"
@@ -670,13 +670,13 @@
           "Ngày mai có thể trời mưa."
         ]
       ],
-      "question": "まだ理由は分からないが、機械の故障（　）。",
+      "question": "原因が不明なので、可能性の一つとして、機械が故障している（　）。",
       "choices": [
         "かもしれない",
-        "だらけだ"
+        "に違いない"
       ],
       "answer": 0,
-      "explanation": "Chưa biết nguyên nhân nên chỉ nêu một khả năng.",
+      "explanation": "まだ原因は分からない cho biết thiếu căn cứ để khẳng định mạnh. かもしれない phù hợp với khả năng chưa chắc chắn; に違いない là suy đoán rất mạnh.",
       "related": [
         "～はずだ",
         "もし～たら"
@@ -688,8 +688,8 @@
       "label": "～わけではない",
       "en": "it does not mean that; not necessarily",
       "vi": "Không hẳn là, không có nghĩa là",
-      "connection": "Thể thông thường + わけではない; Nの／Naな + わけではない",
-      "tip": "Phủ định cách hiểu hoặc kết luận tuyệt đối, không nhất thiết phủ định toàn bộ sự việc.",
+      "connection": "V/Aイ thể thường + わけではない; Aナな／である + わけではない; Nである + わけではない (Nな trong một số ngữ cảnh).",
+      "tip": "Phủ định một cách hiểu hoặc kết luận, không nhất thiết phủ định mọi trường hợp. ～とは限らない cũng phủ định tính tất yếu, nhưng không luôn hoán đổi máy móc.",
       "examples": [
         [
           "太陽の影響もあるので、潮の満ち引きが完全になくなる",
@@ -710,7 +710,7 @@
         "わけではない"
       ],
       "answer": 1,
-      "explanation": "Không thể suy ra đọc được mọi chữ Hán chỉ từ việc thích tiếng Nhật.",
+      "explanation": "好きだからといって…わけではない bác bỏ kết luận rằng hễ thích tiếng Nhật là đọc được mọi chữ Hán.",
       "related": [
         "もし～たら",
         "～かもしれない"
