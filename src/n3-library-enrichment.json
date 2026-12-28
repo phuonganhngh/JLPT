@@ -113,10 +113,11 @@
       "question": "明るい（　）帰ろう。",
       "choices": [
         "うちに",
-        "までに"
+        "だらけ"
       ],
       "answer": 0,
-      "explanation": "Tranh thủ trước khi trạng thái thay đổi."
+      "explanation": "Tranh thủ trước khi trạng thái thay đổi.",
+      "form": "うちに~"
     },
     {
       "id": "g-n3-riki-002",
@@ -132,11 +133,12 @@
       ],
       "question": "母が旅行している（　）、毎日犬の世話をした。",
       "choices": [
-        "まで",
+        "に限り",
         "間"
       ],
       "answer": 1,
-      "explanation": "Hành động kéo dài suốt khoảng thời gian."
+      "explanation": "Hành động kéo dài suốt khoảng thời gian.",
+      "form": "間"
     },
     {
       "id": "g-n3-riki-003",
@@ -156,7 +158,8 @@
         "からこそ"
       ],
       "answer": 0,
-      "explanation": "Điều kiện tiên quyết, vế sau thường phủ định."
+      "explanation": "Điều kiện tiên quyết, vế sau thường phủ định.",
+      "form": "てからでないと:"
     },
     {
       "id": "g-n3-riki-004",
@@ -173,11 +176,12 @@
       "question": "今、駅に着いた（　）です。",
       "choices": [
         "ところ",
-        "ため"
+        "ばかりに"
       ],
       "answer": 0,
       "explanation": "Ba dạng chỉ ngay trước, trong và ngay sau hành động; khác たばかり vốn có thể chỉ thời gian dài hơn.",
-      "en": "just about to / in the middle of / just finished"
+      "en": "just about to / in the middle of / just finished",
+      "form": "Vる／Vている／Vた＋ところ"
     },
     {
       "id": "g-n3-riki-005",
@@ -197,7 +201,8 @@
         "とおりに"
       ],
       "answer": 1,
-      "explanation": "Làm đúng theo mẫu hoặc chỉ dẫn."
+      "explanation": "Làm đúng theo mẫu hoặc chỉ dẫn.",
+      "form": "とおり（に/だ）"
     },
     {
       "id": "g-n3-riki-007",
@@ -217,7 +222,8 @@
         "ために"
       ],
       "answer": 0,
-      "explanation": "Hai sự kiện lặp lại tương ứng."
+      "explanation": "Hai sự kiện lặp lại tương ứng.",
+      "form": "たびに～:"
     },
     {
       "id": "g-n3-riki-008",
@@ -238,7 +244,8 @@
       ],
       "answer": 1,
       "explanation": "Hai vế biến đổi cùng chiều; lặp cùng động từ hoặc tính từ.",
-      "en": "the more, the more"
+      "en": "the more, the more",
+      "form": "～ば、～ほど。"
     },
     {
       "id": "g-n3-riki-009",
@@ -258,7 +265,8 @@
         "ついでに"
       ],
       "answer": 1,
-      "explanation": "Tận dụng dịp làm việc chính."
+      "explanation": "Tận dụng dịp làm việc chính.",
+      "form": "ついでに～"
     },
     {
       "id": "g-n3-riki-010",
@@ -278,7 +286,8 @@
         "しか"
       ],
       "answer": 0,
-      "explanation": "Chỉ mức tối thiểu hoặc xấp xỉ."
+      "explanation": "Chỉ mức tối thiểu hoặc xấp xỉ.",
+      "form": "ぐらい"
     },
     {
       "id": "g-n3-riki-011",
@@ -298,7 +307,8 @@
         "ほど"
       ],
       "answer": 1,
-      "explanation": "Diễn tả cường độ bằng một mức độ cụ thể."
+      "explanation": "Diễn tả cường độ bằng một mức độ cụ thể.",
+      "form": "くらい／ ほど"
     },
     {
       "id": "g-n3-riki-012",
@@ -318,7 +328,8 @@
         "に対して"
       ],
       "answer": 0,
-      "explanation": "So sánh cực cấp theo đánh giá cá nhân."
+      "explanation": "So sánh cực cấp theo đánh giá cá nhân.",
+      "form": "くらい～N はない"
     },
     {
       "id": "g-n3-riki-013",
@@ -339,7 +350,8 @@
       ],
       "answer": 0,
       "explanation": "So sánh hai lựa chọn, lựa chọn đầu bị xem là không đáng chấp nhận.",
-      "en": "rather than"
+      "en": "rather than",
+      "form": "くらいなら"
     },
     {
       "id": "g-n3-riki-014",
@@ -359,7 +371,8 @@
         "に限る"
       ],
       "answer": 1,
-      "explanation": "Lựa chọn tốt nhất theo kinh nghiệm."
+      "explanation": "Lựa chọn tốt nhất theo kinh nghiệm.",
+      "form": "N に限る"
     },
     {
       "id": "g-n3-riki-015",
@@ -379,7 +392,8 @@
         "による"
       ],
       "answer": 0,
-      "explanation": "Đối tượng hướng tới hoặc đối chiếu."
+      "explanation": "Đối tượng hướng tới hoặc đối chiếu.",
+      "form": "～に 対して"
     },
     {
       "id": "g-n3-riki-016",
@@ -399,7 +413,8 @@
         "反面"
       ],
       "answer": 1,
-      "explanation": "Hai mặt trái ngược của cùng sự vật."
+      "explanation": "Hai mặt trái ngược của cùng sự vật.",
+      "form": "～反面"
     },
     {
       "id": "g-n3-riki-017",
@@ -419,7 +434,8 @@
         "せいで"
       ],
       "answer": 0,
-      "explanation": "Hai hoạt động hoặc đặc điểm song song."
+      "explanation": "Hai hoạt động hoặc đặc điểm song song.",
+      "form": "～ 一方(で)"
     },
     {
       "id": "g-n3-riki-018",
@@ -439,7 +455,8 @@
         "というより"
       ],
       "answer": 1,
-      "explanation": "Y là cách diễn đạt chính xác hơn X."
+      "explanation": "Y là cách diễn đạt chính xác hơn X.",
+      "form": "～というより"
     },
     {
       "id": "g-n3-riki-019",
@@ -455,12 +472,13 @@
       ],
       "question": "車で行く（　）、電車で行こう。",
       "choices": [
-        "おかげで",
+        "せいで",
         "かわりに"
       ],
       "answer": 1,
       "explanation": "Thay thế hoặc đánh đổi; xác định quan hệ giữa hai vế.",
-      "en": "instead of"
+      "en": "instead of",
+      "form": "～かわりに"
     },
     {
       "id": "g-n3-riki-020",
@@ -480,7 +498,8 @@
         "ふりだ"
       ],
       "answer": 0,
-      "explanation": "Giải thích nguyên nhân của kết quả."
+      "explanation": "Giải thích nguyên nhân của kết quả.",
+      "form": "～ためだ。"
     },
     {
       "id": "g-n3-riki-021",
@@ -500,7 +519,8 @@
         "によって"
       ],
       "answer": 1,
-      "explanation": "Chỉ nguyên nhân hoặc phương tiện."
+      "explanation": "Chỉ nguyên nhân hoặc phương tiện.",
+      "form": "～によって／～による"
     },
     {
       "id": "g-n3-riki-022",
@@ -521,7 +541,8 @@
       ],
       "answer": 0,
       "explanation": "Nêu lý do trực tiếp, dùng được trước lời đề nghị.",
-      "en": "because"
+      "en": "because",
+      "form": "から"
     },
     {
       "id": "g-n3-riki-023",
@@ -537,12 +558,13 @@
       ],
       "question": "合格できたのは先生の（　）。",
       "choices": [
-        "ために",
+        "ふりだ",
         "おかげだ"
       ],
       "answer": 1,
       "explanation": "Gắn kết quả thuận lợi với nguyên nhân; cuối câu dùng おかげだ.",
-      "en": "thanks to"
+      "en": "thanks to",
+      "form": "おかげだ"
     },
     {
       "id": "g-n3-riki-024",
@@ -562,7 +584,8 @@
         "ついでに"
       ],
       "answer": 0,
-      "explanation": "Nguyên nhân của kết quả bất lợi."
+      "explanation": "Nguyên nhân của kết quả bất lợi.",
+      "form": "せいで"
     },
     {
       "id": "g-n3-riki-025",
@@ -582,7 +605,8 @@
         "のだから"
       ],
       "answer": 1,
-      "explanation": "Tiền đề đã rõ làm căn cứ cho nhận định."
+      "explanation": "Tiền đề đã rõ làm căn cứ cho nhận định.",
+      "form": "のだから"
     },
     {
       "id": "g-n3-riki-026",
@@ -603,7 +627,8 @@
       ],
       "answer": 0,
       "explanation": "Lấy giả định hoặc thông tin của đối phương làm tiền đề.",
-      "en": "if"
+      "en": "if",
+      "form": "～(の)なら"
     },
     {
       "id": "g-n3-riki-027",
@@ -623,7 +648,8 @@
         "だらけ"
       ],
       "answer": 0,
-      "explanation": "Điều kiện dẫn tới hậu quả bất lợi."
+      "explanation": "Điều kiện dẫn tới hậu quả bất lợi.",
+      "form": "～ては"
     },
     {
       "id": "g-n3-riki-028",
@@ -639,11 +665,12 @@
       ],
       "question": "時間さえあれ（　）、参加できる。",
       "choices": [
-        "まで",
+        "ほど",
         "ば"
       ],
       "answer": 1,
-      "explanation": "Một điều kiện tối thiểu đủ."
+      "explanation": "Một điều kiện tối thiểu đủ.",
+      "form": "～さえ～ば"
     },
     {
       "id": "g-n3-riki-029",
@@ -664,7 +691,8 @@
       ],
       "answer": 1,
       "explanation": "Nêu trường hợp cực đoan để nhấn mạnh; không đồng nhất với さえ～ば.",
-      "en": "even"
+      "en": "even",
+      "form": "Ｎ＋さえ"
     },
     {
       "id": "g-n3-riki-030",
@@ -684,7 +712,8 @@
         "たら"
       ],
       "answer": 0,
-      "explanation": "Kết luận không đổi dù giả định bất lợi."
+      "explanation": "Kết luận không đổi dù giả định bất lợi.",
+      "form": "たとえ～ても"
     },
     {
       "id": "g-n3-riki-031",
@@ -705,7 +734,8 @@
       ],
       "answer": 0,
       "explanation": "Truyền đạt thông tin từ nguồn khác; とのことだ thường dùng trong thông báo.",
-      "en": "reportedly"
+      "en": "reportedly",
+      "form": "～ということだ／～とのことだ"
     },
     {
       "id": "g-n3-riki-032",
@@ -726,7 +756,8 @@
       ],
       "answer": 1,
       "explanation": "Diễn đạt nhận định lưu truyền, không nhất thiết là sự thật đã kiểm chứng.",
-      "en": "it is said that"
+      "en": "it is said that",
+      "form": "～と言われている"
     },
     {
       "id": "g-n3-riki-033",
@@ -747,7 +778,8 @@
       ],
       "answer": 0,
       "explanation": "Truyền tin chưa chắc chắn, thường trong hội thoại.",
-      "en": "I hear that"
+      "en": "I hear that",
+      "form": "～とか"
     },
     {
       "id": "g-n3-riki-034",
@@ -767,7 +799,8 @@
         "って"
       ],
       "answer": 1,
-      "explanation": "Trích dẫn thân mật."
+      "explanation": "Trích dẫn thân mật.",
+      "form": "って～"
     },
     {
       "id": "g-n3-riki-035",
@@ -788,7 +821,8 @@
       ],
       "answer": 1,
       "explanation": "Cuối câu có thể dẫn lại thông tin, thường gặp trong văn viết.",
-      "en": "it is reported that"
+      "en": "it is reported that",
+      "form": "～という"
     },
     {
       "id": "g-n3-riki-036",
@@ -809,7 +843,8 @@
       ],
       "answer": 0,
       "explanation": "Kết luận hợp lý từ căn cứ vừa biết, không phải nghĩa vụ.",
-      "en": "that explains why"
+      "en": "that explains why",
+      "form": "わけだ"
     },
     {
       "id": "g-n3-riki-037",
@@ -830,7 +865,8 @@
       ],
       "answer": 1,
       "explanation": "Phủ định khả năng dựa vào căn cứ hoặc lập luận.",
-      "en": "cannot possibly"
+      "en": "cannot possibly",
+      "form": "～はずがない／～わけがない"
     },
     {
       "id": "g-n3-riki-038",
@@ -850,7 +886,8 @@
         "に決まっている"
       ],
       "answer": 0,
-      "explanation": "Bác bỏ kết luận tuyệt đối."
+      "explanation": "Bác bỏ kết luận tuyệt đối.",
+      "form": "～とは限らない"
     },
     {
       "id": "g-n3-riki-040",
@@ -870,7 +907,8 @@
         "わけにはいかない"
       ],
       "answer": 1,
-      "explanation": "Không thể làm vì trách nhiệm."
+      "explanation": "Không thể làm vì trách nhiệm.",
+      "form": "わけにはいかない"
     },
     {
       "id": "g-n3-riki-041",
@@ -890,7 +928,8 @@
         "ことにした"
       ],
       "answer": 0,
-      "explanation": "Không thể tránh nghĩa vụ."
+      "explanation": "Không thể tránh nghĩa vụ.",
+      "form": "ないわけにはいかない"
     },
     {
       "id": "g-n3-riki-042",
@@ -907,11 +946,12 @@
       "question": "一人で行け（　）が、少し不安だ。",
       "choices": [
         "ないことはない",
-        "たばかりだ"
+        "るわけがない"
       ],
       "answer": 0,
       "explanation": "Phủ định kép: vẫn có khả năng nhưng thường kèm dè dặt.",
-      "en": "not impossible"
+      "en": "not impossible",
+      "form": "～ないことはない"
     },
     {
       "id": "g-n3-riki-043",
@@ -931,7 +971,8 @@
         "ことは読めるが"
       ],
       "answer": 1,
-      "explanation": "Thừa nhận một phần rồi nêu hạn chế."
+      "explanation": "Thừa nhận một phần rồi nêu hạn chế.",
+      "form": "～ことは～が～"
     },
     {
       "id": "g-n3-riki-044",
@@ -951,7 +992,8 @@
         "あげたい"
       ],
       "answer": 0,
-      "explanation": "Mong người khác làm việc cho mình."
+      "explanation": "Mong người khác làm việc cho mình.",
+      "form": "V てもらいたい"
     },
     {
       "id": "g-n3-riki-045",
@@ -971,7 +1013,8 @@
         "もらいたい"
       ],
       "answer": 1,
-      "explanation": "Mong được cho phép làm việc gì."
+      "explanation": "Mong được cho phép làm việc gì.",
+      "form": "させてもらいたい"
     },
     {
       "id": "g-n3-riki-046",
@@ -991,7 +1034,8 @@
         "べきだ"
       ],
       "answer": 0,
-      "explanation": "Mong kết quả tốt hoặc khuyên nhẹ."
+      "explanation": "Mong kết quả tốt hoặc khuyên nhẹ.",
+      "form": "～といい"
     },
     {
       "id": "g-n3-riki-047",
@@ -1011,7 +1055,8 @@
         "な"
       ],
       "answer": 1,
-      "explanation": "Mệnh lệnh trực tiếp hoặc cấm đoán."
+      "explanation": "Mệnh lệnh trực tiếp hoặc cấm đoán.",
+      "form": "命令（しろ）"
     },
     {
       "id": "g-n3-riki-048",
@@ -1032,7 +1077,8 @@
       ],
       "answer": 1,
       "explanation": "Cuối câu quy định, yêu cầu bằng văn bản; không phải danh từ hóa thông thường.",
-      "en": "must / must not"
+      "en": "must / must not",
+      "form": "～こと"
     },
     {
       "id": "g-n3-riki-049",
@@ -1052,7 +1098,8 @@
         "ふりだ"
       ],
       "answer": 0,
-      "explanation": "Điều nên làm theo chuẩn mực."
+      "explanation": "Điều nên làm theo chuẩn mực.",
+      "form": "～べきだ"
     },
     {
       "id": "g-n3-riki-050",
@@ -1073,7 +1120,8 @@
       ],
       "answer": 0,
       "explanation": "Đưa ra gợi ý; dùng どうですか để lịch sự hơn.",
-      "en": "why not"
+      "en": "why not",
+      "form": "～たらどうか"
     },
     {
       "id": "g-n3-riki-051",
@@ -1094,7 +1142,8 @@
       ],
       "answer": 1,
       "explanation": "Quyết định của chủ thể, khác ことになる là quyết định hoặc diễn biến từ bên ngoài.",
-      "en": "decide to"
+      "en": "decide to",
+      "form": "ことにする"
     },
     {
       "id": "g-n3-riki-052",
@@ -1114,7 +1163,8 @@
         "ようにしている"
       ],
       "answer": 1,
-      "explanation": "Cố gắng duy trì thói quen."
+      "explanation": "Cố gắng duy trì thói quen.",
+      "form": "～ようにする"
     },
     {
       "id": "g-n3-riki-053",
@@ -1134,7 +1184,8 @@
         "にした"
       ],
       "answer": 0,
-      "explanation": "Định hoặc thử làm."
+      "explanation": "Định hoặc thử làm.",
+      "form": "(よ)うとする"
     },
     {
       "id": "g-n3-riki-054",
@@ -1154,7 +1205,8 @@
         "つもりだった"
       ],
       "answer": 1,
-      "explanation": "Tự cho rằng đã hoặc đang làm."
+      "explanation": "Tự cho rằng đã hoặc đang làm.",
+      "form": "～つもりだ"
     },
     {
       "id": "g-n3-riki-055",
@@ -1174,7 +1226,8 @@
         "しか"
       ],
       "answer": 0,
-      "explanation": "Nhấn mạnh chính đối tượng đó."
+      "explanation": "Nhấn mạnh chính đối tượng đó.",
+      "form": "こそ"
     },
     {
       "id": "g-n3-riki-056",
@@ -1194,7 +1247,8 @@
         "でも"
       ],
       "answer": 1,
-      "explanation": "Đưa ví dụ nhẹ nhàng hoặc cực đoan."
+      "explanation": "Đưa ví dụ nhẹ nhàng hoặc cực đoan.",
+      "form": "でも"
     },
     {
       "id": "g-n3-riki-057",
@@ -1214,7 +1268,8 @@
         "ずつ"
       ],
       "answer": 0,
-      "explanation": "Không có dù chỉ một đơn vị."
+      "explanation": "Không có dù chỉ một đơn vị.",
+      "form": "も"
     },
     {
       "id": "g-n3-riki-058",
@@ -1235,7 +1290,8 @@
       ],
       "answer": 0,
       "explanation": "Mở rộng phạm vi đến trường hợp bất ngờ, không chỉ giới hạn thời gian.",
-      "en": "even"
+      "en": "even",
+      "form": "まで"
     },
     {
       "id": "g-n3-riki-059",
@@ -1255,7 +1311,8 @@
         "など"
       ],
       "answer": 1,
-      "explanation": "Nêu ví dụ không đầy đủ."
+      "explanation": "Nêu ví dụ không đầy đủ.",
+      "form": "など"
     },
     {
       "id": "g-n3-riki-060",
@@ -1276,7 +1333,8 @@
       ],
       "answer": 1,
       "explanation": "Đánh dấu chủ đề của lời nói, nghiên cứu hoặc suy nghĩ.",
-      "en": "about"
+      "en": "about",
+      "form": "～について"
     },
     {
       "id": "g-n3-riki-061",
@@ -1296,7 +1354,8 @@
         "によって"
       ],
       "answer": 0,
-      "explanation": "Đánh giá từ lập trường của ai đó."
+      "explanation": "Đánh giá từ lập trường của ai đó.",
+      "form": "～にとって"
     },
     {
       "id": "g-n3-riki-062",
@@ -1316,7 +1375,8 @@
         "として"
       ],
       "answer": 1,
-      "explanation": "Chỉ tư cách hoặc vai trò."
+      "explanation": "Chỉ tư cách hoặc vai trò.",
+      "form": "～として"
     },
     {
       "id": "g-n3-riki-063",
@@ -1337,7 +1397,8 @@
       ],
       "answer": 0,
       "explanation": "Thỉnh thoảng xảy ra; phân biệt Vたことがある chỉ kinh nghiệm.",
-      "en": "sometimes"
+      "en": "sometimes",
+      "form": "ことがある"
     },
     {
       "id": "g-n3-riki-064",
@@ -1358,7 +1419,8 @@
       ],
       "answer": 1,
       "explanation": "Không cần làm, thường dùng để trấn an.",
-      "en": "there is no need to"
+      "en": "there is no need to",
+      "form": "ことはない"
     },
     {
       "id": "g-n3-riki-065",
@@ -1378,7 +1440,8 @@
         "ためだ"
       ],
       "answer": 0,
-      "explanation": "So sánh hình ảnh."
+      "explanation": "So sánh hình ảnh.",
+      "form": "(かの)ようだ"
     },
     {
       "id": "g-n3-riki-066",
@@ -1398,7 +1461,8 @@
         "ように"
       ],
       "answer": 1,
-      "explanation": "So sánh cách thức hành động."
+      "explanation": "So sánh cách thức hành động.",
+      "form": "～ように"
     },
     {
       "id": "g-n3-riki-067",
@@ -1418,7 +1482,8 @@
         "せいで"
       ],
       "answer": 0,
-      "explanation": "Làm đúng theo điều đã nói hoặc thấy."
+      "explanation": "Làm đúng theo điều đã nói hoặc thấy.",
+      "form": "ように"
     },
     {
       "id": "g-n3-riki-068",
@@ -1438,7 +1503,8 @@
         "ように"
       ],
       "answer": 1,
-      "explanation": "Mục tiêu là trạng thái cần đạt hoặc tránh."
+      "explanation": "Mục tiêu là trạng thái cần đạt hoặc tránh.",
+      "form": "～ように"
     },
     {
       "id": "g-n3-riki-069",
@@ -1458,7 +1524,8 @@
         "せいで"
       ],
       "answer": 0,
-      "explanation": "Truyền đạt yêu cầu gián tiếp."
+      "explanation": "Truyền đạt yêu cầu gián tiếp.",
+      "form": "～よう（に）言う／注意する／頼む"
     },
     {
       "id": "g-n3-riki-070",
@@ -1478,7 +1545,8 @@
         "ばかり"
       ],
       "answer": 1,
-      "explanation": "Tập trung quá mức vào một nhóm."
+      "explanation": "Tập trung quá mức vào một nhóm.",
+      "form": "N (+trợ từ) ばかり"
     },
     {
       "id": "g-n3-riki-071",
@@ -1498,7 +1566,8 @@
         "初めている"
       ],
       "answer": 0,
-      "explanation": "Lặp hành động quá mức."
+      "explanation": "Lặp hành động quá mức.",
+      "form": "Ｖてばかりいる"
     },
     {
       "id": "g-n3-riki-072",
@@ -1518,7 +1587,8 @@
         "ばかりか"
       ],
       "answer": 1,
-      "explanation": "Mở rộng từ A sang B."
+      "explanation": "Mở rộng từ A sang B.",
+      "form": "ばかりか"
     },
     {
       "id": "g-n3-riki-073",
@@ -1538,7 +1608,8 @@
         "はずがない"
       ],
       "answer": 0,
-      "explanation": "Mới xảy ra theo cảm nhận."
+      "explanation": "Mới xảy ra theo cảm nhận.",
+      "form": "Ｖたばかりだ"
     },
     {
       "id": "g-n3-riki-074",
@@ -1558,7 +1629,8 @@
         "ばかりだ"
       ],
       "answer": 1,
-      "explanation": "Xu hướng một chiều hoặc chỉ còn bước cuối."
+      "explanation": "Xu hướng một chiều hoặc chỉ còn bước cuối.",
+      "form": "Ｖるばかりだ"
     },
     {
       "id": "g-n3-riki-075",
@@ -1578,7 +1650,8 @@
         "ついでに"
       ],
       "answer": 0,
-      "explanation": "Nguyên nhân dẫn đến kết quả đáng tiếc."
+      "explanation": "Nguyên nhân dẫn đến kết quả đáng tiếc.",
+      "form": "ばかりに"
     },
     {
       "id": "g-n3-riki-076",
@@ -1599,7 +1672,8 @@
       ],
       "answer": 0,
       "explanation": "Liệt kê hai đặc điểm hoặc nhóm song song.",
-      "en": "both ... and"
+      "en": "both ... and",
+      "form": "。。も。。ば。。も"
     },
     {
       "id": "g-n3-riki-077",
@@ -1619,7 +1693,8 @@
         "といった"
       ],
       "answer": 1,
-      "explanation": "Ví dụ đại diện trước danh từ khái quát."
+      "explanation": "Ví dụ đại diện trước danh từ khái quát.",
+      "form": "...といった"
     },
     {
       "id": "g-n3-riki-078",
@@ -1639,7 +1714,8 @@
         "もの"
       ],
       "answer": 0,
-      "explanation": "Hỏi lại điều từng biết."
+      "explanation": "Hỏi lại điều từng biết.",
+      "form": "～っけ？"
     },
     {
       "id": "g-n3-riki-079",
@@ -1659,7 +1735,8 @@
         "がっている"
       ],
       "answer": 1,
-      "explanation": "Biểu hiện cảm xúc quan sát được."
+      "explanation": "Biểu hiện cảm xúc quan sát được.",
+      "form": "～がる"
     },
     {
       "id": "g-n3-riki-080",
@@ -1679,7 +1756,8 @@
         "はならない"
       ],
       "answer": 0,
-      "explanation": "Cảm xúc mạnh khó kiềm chế."
+      "explanation": "Cảm xúc mạnh khó kiềm chế.",
+      "form": "～てたまらない"
     },
     {
       "id": "g-n3-riki-081",
@@ -1700,7 +1778,8 @@
       ],
       "answer": 1,
       "explanation": "Nhấn mạnh đúng giữa một hoạt động đang diễn ra.",
-      "en": "in the middle of"
+      "en": "in the middle of",
+      "form": "～最中に"
     },
     {
       "id": "g-n3-riki-082",
@@ -1720,7 +1799,8 @@
         "とたん"
       ],
       "answer": 1,
-      "explanation": "Sự kiện bất ngờ xảy ra ngay sau hành động."
+      "explanation": "Sự kiện bất ngờ xảy ra ngay sau hành động.",
+      "form": "～たとたん"
     },
     {
       "id": "g-n3-riki-083",
@@ -1741,7 +1821,8 @@
       ],
       "answer": 0,
       "explanation": "Khoảng thời gian hoặc không gian có ranh giới tương đối.",
-      "en": "from ... through"
+      "en": "from ... through",
+      "form": "～から～にかけて"
     },
     {
       "id": "g-n3-riki-084",
@@ -1762,7 +1843,8 @@
       ],
       "answer": 1,
       "explanation": "Lý do mang sắc thái giải thích hoặc biện hộ, もん thân mật.",
-      "en": "because (informal)"
+      "en": "because (informal)",
+      "form": "～(んだ)もの/もん"
     },
     {
       "id": "g-n3-riki-085",
@@ -1783,7 +1865,8 @@
       ],
       "answer": 0,
       "explanation": "Khẳng định mạnh theo niềm tin chủ quan.",
-      "en": "surely"
+      "en": "surely",
+      "form": "～に決まっている"
     },
     {
       "id": "g-n3-riki-086",
@@ -1803,7 +1886,8 @@
         "ことはない"
       ],
       "answer": 0,
-      "explanation": "Suy đoán chắc chắn dựa trên căn cứ."
+      "explanation": "Suy đoán chắc chắn dựa trên căn cứ.",
+      "form": "～に違いない"
     },
     {
       "id": "g-n3-riki-087",
@@ -1823,7 +1907,8 @@
         "おそれがある"
       ],
       "answer": 1,
-      "explanation": "Cảnh báo khả năng xảy ra kết quả xấu."
+      "explanation": "Cảnh báo khả năng xảy ra kết quả xấu.",
+      "form": "～おそれがある"
     },
     {
       "id": "g-n3-riki-088",
@@ -1844,7 +1929,8 @@
       ],
       "answer": 1,
       "explanation": "Giới hạn mức độ, nhấn mạnh chỉ có vậy.",
-      "en": "merely"
+      "en": "merely",
+      "form": "～にすぎない"
     },
     {
       "id": "g-n3-riki-089",
@@ -1864,7 +1950,8 @@
         "ことはない"
       ],
       "answer": 0,
-      "explanation": "Cảm thán mức độ mạnh."
+      "explanation": "Cảm thán mức độ mạnh.",
+      "form": "ことか"
     },
     {
       "id": "g-n3-riki-090",
@@ -1884,7 +1971,8 @@
         "ものか"
       ],
       "answer": 1,
-      "explanation": "Phủ định ý chí mạnh."
+      "explanation": "Phủ định ý chí mạnh.",
+      "form": "～ものか/もんか"
     },
     {
       "id": "g-n3-riki-091",
@@ -1904,7 +1992,8 @@
         "せいで"
       ],
       "answer": 0,
-      "explanation": "Đặt tình huống giả định."
+      "explanation": "Đặt tình huống giả định.",
+      "form": "～としたら"
     },
     {
       "id": "g-n3-riki-092",
@@ -1924,7 +2013,8 @@
         "を通して"
       ],
       "answer": 1,
-      "explanation": "Thông qua phương tiện hoặc trải nghiệm."
+      "explanation": "Thông qua phương tiện hoặc trải nghiệm.",
+      "form": "～を通して"
     },
     {
       "id": "g-n3-riki-093",
@@ -1944,7 +2034,8 @@
         "ことはない"
       ],
       "answer": 0,
-      "explanation": "Không còn lựa chọn khả thi."
+      "explanation": "Không còn lựa chọn khả thi.",
+      "form": "～しかない"
     },
     {
       "id": "g-n3-riki-094",
@@ -1965,7 +2056,8 @@
       ],
       "answer": 0,
       "explanation": "Đưa tình cảm hoặc mong muốn vào hành động.",
-      "en": "with feeling"
+      "en": "with feeling",
+      "form": "～をこめて"
     },
     {
       "id": "g-n3-riki-096",
@@ -1985,7 +2077,8 @@
         "きり"
       ],
       "answer": 1,
-      "explanation": "Giới hạn số lượng hoặc người."
+      "explanation": "Giới hạn số lượng hoặc người.",
+      "form": "N+きり"
     },
     {
       "id": "g-n3-riki-097",
@@ -2002,10 +2095,11 @@
       "question": "彼は出かけた（　）、戻ってこない。",
       "choices": [
         "きり",
-        "ところ"
+        "ため"
       ],
       "answer": 0,
-      "explanation": "Sau sự kiện trạng thái không thay đổi."
+      "explanation": "Sau sự kiện trạng thái không thay đổi.",
+      "form": "V たきり"
     },
     {
       "id": "g-n3-riki-099",
@@ -2025,7 +2119,8 @@
         "くせに"
       ],
       "answer": 1,
-      "explanation": "Trái kỳ vọng kèm phê phán."
+      "explanation": "Trái kỳ vọng kèm phê phán.",
+      "form": "～くせに"
     },
     {
       "id": "g-n3-riki-100",
@@ -2045,7 +2140,8 @@
         "しか"
       ],
       "answer": 0,
-      "explanation": "N1 hiển nhiên, bổ sung N2."
+      "explanation": "N1 hiển nhiên, bổ sung N2.",
+      "form": "N1 はもちろん, N2 も"
     },
     {
       "id": "g-n3-riki-103",
@@ -2066,7 +2162,8 @@
       ],
       "answer": 1,
       "explanation": "Nêu đại diện nổi bật rồi mở rộng sang nhóm cùng loại.",
-      "en": "starting with / including"
+      "en": "starting with / including",
+      "form": "Ｎをはじめ(として)"
     },
     {
       "id": "g-n3-riki-104",
@@ -2082,11 +2179,12 @@
       ],
       "question": "読み（　）の本を机に置いた。",
       "choices": [
-        "たて",
+        "切った",
         "かけ"
       ],
       "answer": 1,
-      "explanation": "Hành động còn dang dở."
+      "explanation": "Hành động còn dang dở.",
+      "form": "Ｖます＋かけ"
     },
     {
       "id": "g-n3-riki-105",
@@ -2103,10 +2201,11 @@
       "question": "焼き（　）のパンを買った。",
       "choices": [
         "たて",
-        "かけ"
+        "切る"
       ],
       "answer": 0,
-      "explanation": "Trạng thái mới hoàn thành."
+      "explanation": "Trạng thái mới hoàn thành.",
+      "form": "Ｖます＋たて"
     },
     {
       "id": "g-n3-riki-106",
@@ -2127,7 +2226,8 @@
       ],
       "answer": 0,
       "explanation": "Chỉ sản phẩm hoặc quá trình đã hoàn tất; 上げる thường là dạng chủ động tương ứng.",
-      "en": "be completed"
+      "en": "be completed",
+      "form": "V ます＋上がる"
     },
     {
       "id": "g-n3-riki-107",
@@ -2147,7 +2247,8 @@
         "切った"
       ],
       "answer": 1,
-      "explanation": "Hoàn thành triệt để."
+      "explanation": "Hoàn thành triệt để.",
+      "form": "V ます＋きる/切れる"
     }
   ]
 }
