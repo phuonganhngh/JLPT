@@ -1,0 +1,2754 @@
+{
+  "vocabulary": [
+    {
+      "id": "v-n3-mimi-523",
+      "jp": "バイク",
+      "kana": "ばいく",
+      "en": "motorcycle",
+      "example": [
+        "兄はバイクで通勤している。",
+        "Anh trai tôi đi làm bằng xe máy."
+      ],
+      "usage": [
+        [
+          "バイクに乗る",
+          "Đi xe máy"
+        ],
+        [
+          "バイクで通勤する",
+          "Đi làm bằng xe máy"
+        ]
+      ],
+      "related": [
+        "自転車",
+        "車"
+      ],
+      "contrast": "バイク thường chỉ xe máy; 自転車 là xe đạp.",
+      "cue": "バイク thường chỉ xe máy; 自転車 là xe đạp.",
+      "pos": "名詞"
+    },
+    {
+      "id": "v-n3-mimi-525",
+      "jp": "コンタクトレンズ",
+      "kana": "こんたくとれんず",
+      "en": "contact lenses",
+      "example": [
+        "寝る前にコンタクトレンズを外す。",
+        "Tôi tháo kính áp tròng trước khi ngủ."
+      ],
+      "usage": [
+        [
+          "コンタクトレンズを外す",
+          "Tháo kính áp tròng"
+        ],
+        [
+          "コンタクトレンズをつける",
+          "Đeo kính áp tròng"
+        ]
+      ],
+      "related": [
+        "眼鏡",
+        "レンズ"
+      ],
+      "contrast": "つける là đeo, 外す là tháo.",
+      "cue": "つける là đeo, 外す là tháo.",
+      "pos": "名詞"
+    },
+    {
+      "id": "v-n3-mimi-534",
+      "jp": "コンビニエンスストア",
+      "kana": "こんびにえんすすとあ",
+      "en": "convenience store",
+      "example": [
+        "駅前のコンビニエンスストアで水を買った。",
+        "Tôi mua nước ở cửa hàng tiện lợi trước ga."
+      ],
+      "usage": [
+        [
+          "コンビニエンスストアで買う",
+          "Mua ở cửa hàng tiện lợi"
+        ],
+        [
+          "コンビニに寄る",
+          "Ghé cửa hàng tiện lợi"
+        ]
+      ],
+      "related": [
+        "スーパー",
+        "店"
+      ],
+      "contrast": "コンビニ là cách gọi tắt thông dụng.",
+      "cue": "コンビニ là cách gọi tắt thông dụng.",
+      "pos": "名詞"
+    },
+    {
+      "id": "v-n3-mimi-546",
+      "jp": "カード",
+      "kana": "かーど",
+      "en": "card",
+      "example": [
+        "この店ではカードで支払える。",
+        "Cửa hàng này có thể thanh toán bằng thẻ."
+      ],
+      "usage": [
+        [
+          "カードで払う",
+          "Trả bằng thẻ"
+        ],
+        [
+          "カードを提示する",
+          "Xuất trình thẻ"
+        ]
+      ],
+      "related": [
+        "現金",
+        "クレジットカード"
+      ],
+      "contrast": "カード có nhiều nghĩa; không phải lúc nào cũng là thẻ tín dụng.",
+      "cue": "カード có nhiều nghĩa; không phải lúc nào cũng là thẻ tín dụng.",
+      "pos": "名詞"
+    },
+    {
+      "id": "v-n3-mimi-550",
+      "jp": "パーセント",
+      "kana": "ぱーせんと",
+      "en": "percent",
+      "example": [
+        "売上が去年より十パーセント増えた。",
+        "Doanh thu tăng 10% so với năm ngoái."
+      ],
+      "usage": [
+        [
+          "十パーセント増える",
+          "Tăng 10%"
+        ],
+        [
+          "五パーセント減る",
+          "Giảm 5%"
+        ]
+      ],
+      "related": [
+        "割合",
+        "数字"
+      ],
+      "contrast": "Phân biệt phần trăm với điểm phần trăm.",
+      "cue": "Phân biệt phần trăm với điểm phần trăm.",
+      "pos": "名詞"
+    },
+    {
+      "id": "v-n3-mimi-813",
+      "jp": "オフィス",
+      "kana": "おふぃす",
+      "en": "office",
+      "example": [
+        "新しいオフィスは駅の近くにある。",
+        "Văn phòng mới nằm gần ga."
+      ],
+      "usage": [
+        [
+          "オフィスで働く",
+          "Làm việc tại văn phòng"
+        ],
+        [
+          "オフィスを移転する",
+          "Chuyển văn phòng"
+        ]
+      ],
+      "related": [
+        "事務所",
+        "職場"
+      ],
+      "contrast": "オフィス chỉ nơi làm việc văn phòng; 職場 rộng hơn.",
+      "cue": "オフィス chỉ nơi làm việc văn phòng; 職場 rộng hơn.",
+      "pos": "名詞"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-n3-riki-001",
+      "connection": "Vる・Vない・Vている／Aい／Aナな／Nの＋うちに",
+      "tip": "Tranh thủ trước khi trạng thái thay đổi.",
+      "examples": [
+        [
+          "明るい",
+          "うちに",
+          "帰ろう。",
+          "Hãy về khi trời còn sáng."
+        ]
+      ],
+      "question": "熱い（　）食べてください。",
+      "choices": [
+        "うちに",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "Tranh thủ trước khi trạng thái thay đổi.",
+      "form": "うちに~",
+      "production": {
+        "question": "日が暮れない（　）、家に帰ろう。",
+        "answer": "うちに"
+      }
+    },
+    {
+      "id": "g-n3-riki-002",
+      "connection": "Vている／Nの＋間",
+      "tip": "Hành động kéo dài suốt khoảng thời gian.",
+      "examples": [
+        [
+          "母が旅行している",
+          "間",
+          "、毎日犬の世話をした。",
+          "Suốt thời gian mẹ đi du lịch, tôi chăm chó mỗi ngày."
+        ]
+      ],
+      "question": "留守の（　）、ずっと猫を預かっていた。",
+      "choices": [
+        "以来",
+        "間"
+      ],
+      "answer": 1,
+      "explanation": "Hành động kéo dài suốt khoảng thời gian.",
+      "form": "間",
+      "production": {
+        "question": "夏休みの（　）、毎日泳いだ。",
+        "answer": "間"
+      }
+    },
+    {
+      "id": "g-n3-riki-003",
+      "connection": "Vて＋からでないと",
+      "tip": "Điều kiện tiên quyết, vế sau thường phủ định.",
+      "examples": [
+        [
+          "予約して",
+          "からでないと",
+          "入れない。",
+          "Nếu chưa đặt trước thì không vào được."
+        ]
+      ],
+      "question": "本人に確認して（　）、返事はできません。",
+      "choices": [
+        "からでないと",
+        "からこそ"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện tiên quyết, vế sau thường phủ định.",
+      "form": "てからでないと:",
+      "production": {
+        "question": "料金を払って（　）、利用できない。",
+        "answer": "からでないと"
+      }
+    },
+    {
+      "id": "g-n3-riki-004",
+      "connection": "Vる／Vている／Vた＋ところ",
+      "tip": "Ba dạng chỉ ngay trước, trong và ngay sau hành động; khác たばかり vốn có thể chỉ thời gian dài hơn.",
+      "examples": [
+        [
+          "今、駅に着いた",
+          "ところ",
+          "です。",
+          "Tôi vừa đến ga."
+        ]
+      ],
+      "question": "今、昼ご飯を食べ終わった（　）です。",
+      "choices": [
+        "ところ",
+        "ために"
+      ],
+      "answer": 0,
+      "explanation": "Ba dạng chỉ ngay trước, trong và ngay sau hành động; khác たばかり vốn có thể chỉ thời gian dài hơn.",
+      "en": "just about to / in the middle of / just finished",
+      "form": "Vる／Vている／Vた＋ところ",
+      "production": {
+        "question": "これから出発する（　）です。",
+        "answer": "ところ"
+      }
+    },
+    {
+      "id": "g-n3-riki-005",
+      "connection": "V thể thường／Nの＋とおりに",
+      "tip": "Làm đúng theo mẫu hoặc chỉ dẫn.",
+      "examples": [
+        [
+          "説明書の",
+          "とおりに",
+          "組み立てた。",
+          "Tôi lắp đúng theo hướng dẫn."
+        ]
+      ],
+      "question": "見本の（　）名前を書いてください。",
+      "choices": [
+        "せいで",
+        "とおりに"
+      ],
+      "answer": 1,
+      "explanation": "Làm đúng theo mẫu hoặc chỉ dẫn.",
+      "form": "とおり（に/だ）",
+      "production": {
+        "question": "教わった（　）料理を作った。",
+        "answer": "とおりに",
+        "acceptedAnswers": [
+          "通りに"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-007",
+      "connection": "Vる／Nの＋たびに",
+      "tip": "Hai sự kiện lặp lại tương ứng.",
+      "examples": [
+        [
+          "この曲を聞く",
+          "たびに",
+          "故郷を思い出す。",
+          "Mỗi lần nghe bài này tôi lại nhớ quê."
+        ]
+      ],
+      "question": "写真を見る（　）、旅行を思い出す。",
+      "choices": [
+        "たびに",
+        "ために"
+      ],
+      "answer": 0,
+      "explanation": "Hai sự kiện lặp lại tương ứng.",
+      "form": "たびに～:",
+      "production": {
+        "question": "会う（　）、彼は同じ話をする。",
+        "answer": "たびに",
+        "acceptedAnswers": [
+          "度に"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-008",
+      "connection": "Vば＋Vるほど／Aければ＋Aいほど",
+      "tip": "Hai vế biến đổi cùng chiều; lặp cùng động từ hoặc tính từ.",
+      "examples": [
+        [
+          "練習すればする",
+          "ほど",
+          "上手になる。",
+          "Càng luyện tập càng giỏi."
+        ]
+      ],
+      "question": "調べれば調べる（　）、疑問が増える。",
+      "choices": [
+        "まで",
+        "ほど"
+      ],
+      "answer": 1,
+      "explanation": "Hai vế biến đổi cùng chiều; lặp cùng động từ hoặc tính từ.",
+      "en": "the more, the more",
+      "form": "～ば、～ほど。",
+      "production": {
+        "question": "考えれば考える（　）、難しくなる。",
+        "answer": "ほど"
+      }
+    },
+    {
+      "id": "g-n3-riki-009",
+      "connection": "Vる・Vた／Nの＋ついでに",
+      "tip": "Tận dụng dịp làm việc chính.",
+      "examples": [
+        [
+          "買い物の",
+          "ついでに",
+          "郵便局に寄った。",
+          "Nhân tiện đi mua đồ tôi ghé bưu điện."
+        ]
+      ],
+      "question": "散歩の（　）、牛乳を買ってきた。",
+      "choices": [
+        "せいで",
+        "ついでに"
+      ],
+      "answer": 1,
+      "explanation": "Tận dụng dịp làm việc chính.",
+      "form": "ついでに～",
+      "production": {
+        "question": "銀行へ行く（　）、切手も買おう。",
+        "answer": "ついでに"
+      }
+    },
+    {
+      "id": "g-n3-riki-010",
+      "connection": "N＋ぐらい",
+      "tip": "Chỉ mức tối thiểu hoặc xấp xỉ.",
+      "examples": [
+        [
+          "名前",
+          "ぐらい",
+          "覚えてください。",
+          "Ít nhất hãy nhớ tên."
+        ]
+      ],
+      "question": "自分の住所（　）は書けるようにしよう。",
+      "choices": [
+        "ぐらい",
+        "しか"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ mức tối thiểu hoặc xấp xỉ.",
+      "form": "ぐらい",
+      "production": {
+        "question": "せめて挨拶（　）しよう。",
+        "answer": "ぐらい",
+        "acceptedAnswers": [
+          "くらい"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-011",
+      "connection": "Mệnh đề＋ほど・くらい",
+      "tip": "Diễn tả cường độ bằng một mức độ cụ thể.",
+      "examples": [
+        [
+          "声が出ない",
+          "ほど",
+          "驚いた。",
+          "Tôi ngạc nhiên đến mức không nói nên lời."
+        ]
+      ],
+      "question": "涙が出る（　）笑った。",
+      "choices": [
+        "について",
+        "ほど"
+      ],
+      "answer": 1,
+      "explanation": "Diễn tả cường độ bằng một mức độ cụ thể.",
+      "form": "くらい／ ほど",
+      "production": {
+        "question": "立てない（　）疲れた。",
+        "answer": "ほど"
+      }
+    },
+    {
+      "id": "g-n3-riki-012",
+      "connection": "N＋くらい＋Nはない",
+      "tip": "So sánh cực cấp theo đánh giá cá nhân.",
+      "examples": [
+        [
+          "家",
+          "くらい",
+          "落ち着く場所はない。",
+          "Không nơi nào thư thái bằng nhà."
+        ]
+      ],
+      "question": "母の料理（　）おいしいものはない。",
+      "choices": [
+        "くらい",
+        "に対して"
+      ],
+      "answer": 0,
+      "explanation": "So sánh cực cấp theo đánh giá cá nhân.",
+      "form": "くらい～N はない",
+      "production": {
+        "question": "休日（　）楽しみな日はない。",
+        "answer": "くらい",
+        "acceptedAnswers": [
+          "ぐらい"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-013",
+      "connection": "Vる＋くらいなら",
+      "tip": "So sánh hai lựa chọn, lựa chọn đầu bị xem là không đáng chấp nhận.",
+      "examples": [
+        [
+          "無理をする",
+          "くらいなら",
+          "、休んだほうがいい。",
+          "Thà nghỉ còn hơn cố quá sức."
+        ]
+      ],
+      "question": "嫌な仕事を続ける（　）、転職したい。",
+      "choices": [
+        "くらいなら",
+        "について"
+      ],
+      "answer": 0,
+      "explanation": "So sánh hai lựa chọn, lựa chọn đầu bị xem là không đáng chấp nhận.",
+      "en": "rather than",
+      "form": "くらいなら",
+      "production": {
+        "question": "徹夜する（　）、早起きしたほうがいい。",
+        "answer": "くらいなら"
+      }
+    },
+    {
+      "id": "g-n3-riki-014",
+      "connection": "N／Vる・Vない＋に限る",
+      "tip": "Lựa chọn tốt nhất theo kinh nghiệm.",
+      "examples": [
+        [
+          "寒い日は温かいスープ",
+          "に限る",
+          "。",
+          "Ngày lạnh thì súp nóng là nhất."
+        ]
+      ],
+      "question": "疲れた日は早く寝る（　）。",
+      "choices": [
+        "にすぎない",
+        "に限る"
+      ],
+      "answer": 1,
+      "explanation": "Lựa chọn tốt nhất theo kinh nghiệm.",
+      "form": "N に限る",
+      "production": {
+        "question": "夏は冷たい麦茶（　）。",
+        "answer": "に限る"
+      }
+    },
+    {
+      "id": "g-n3-riki-015",
+      "connection": "N＋に対して",
+      "tip": "Đối tượng hướng tới hoặc đối chiếu.",
+      "examples": [
+        [
+          "客",
+          "に対して",
+          "丁寧に説明した。",
+          "Tôi giải thích lịch sự với khách."
+        ]
+      ],
+      "question": "質問（　）、一つずつ答えた。",
+      "choices": [
+        "に対して",
+        "による"
+      ],
+      "answer": 0,
+      "explanation": "Đối tượng hướng tới hoặc đối chiếu.",
+      "form": "～に 対して",
+      "production": {
+        "question": "新人（　）、丁寧に指導した。",
+        "answer": "に対して"
+      }
+    },
+    {
+      "id": "g-n3-riki-016",
+      "connection": "V/A thể thường／Aナな／Nである＋反面",
+      "tip": "Hai mặt trái ngược của cùng sự vật.",
+      "examples": [
+        [
+          "この仕事は自由な",
+          "反面",
+          "、責任も重い。",
+          "Công việc tự do nhưng trách nhiệm cũng nặng."
+        ]
+      ],
+      "question": "都会は便利な（　）、生活費が高い。",
+      "choices": [
+        "たびに",
+        "反面"
+      ],
+      "answer": 1,
+      "explanation": "Hai mặt trái ngược của cùng sự vật.",
+      "form": "～反面",
+      "production": {
+        "question": "この薬はよく効く（　）、副作用もある。",
+        "answer": "反面"
+      }
+    },
+    {
+      "id": "g-n3-riki-017",
+      "connection": "Mệnh đề＋一方で",
+      "tip": "Hai hoạt động hoặc đặc điểm song song.",
+      "examples": [
+        [
+          "昼は働く",
+          "一方で",
+          "、夜は大学で学んでいる。",
+          "Ban ngày làm việc, ban đêm tôi học đại học."
+        ]
+      ],
+      "question": "兄は慎重な（　）、弟は大胆だ。",
+      "choices": [
+        "一方で",
+        "おかげで"
+      ],
+      "answer": 0,
+      "explanation": "Hai hoạt động hoặc đặc điểm song song.",
+      "form": "～ 一方(で)",
+      "production": {
+        "question": "彼女は医師として働く（　）、小説も書いている。",
+        "answer": "一方で"
+      }
+    },
+    {
+      "id": "g-n3-riki-018",
+      "connection": "X＋というより＋Y",
+      "tip": "Y là cách diễn đạt chính xác hơn X.",
+      "examples": [
+        [
+          "彼は上司",
+          "というより",
+          "、仲間のような存在だ。",
+          "Anh ấy giống đồng đội hơn là cấp trên."
+        ]
+      ],
+      "question": "これは失敗（　）、貴重な経験だ。",
+      "choices": [
+        "に限り",
+        "というより"
+      ],
+      "answer": 1,
+      "explanation": "Y là cách diễn đạt chính xác hơn X.",
+      "form": "～というより",
+      "production": {
+        "question": "彼は友達（　）、家族に近い存在だ。",
+        "answer": "というより"
+      }
+    },
+    {
+      "id": "g-n3-riki-019",
+      "connection": "V thể thường／Nの＋かわりに",
+      "tip": "Thay thế hoặc đánh đổi; xác định quan hệ giữa hai vế.",
+      "examples": [
+        [
+          "車で行く",
+          "かわりに",
+          "、電車で行こう。",
+          "Thay vì đi ô tô, hãy đi tàu."
+        ]
+      ],
+      "question": "今日は肉を使う（　）、豆腐を使おう。",
+      "choices": [
+        "せいで",
+        "かわりに"
+      ],
+      "answer": 1,
+      "explanation": "Thay thế hoặc đánh đổi; xác định quan hệ giữa hai vế.",
+      "en": "instead of",
+      "form": "～かわりに",
+      "production": {
+        "question": "私が料理する（　）、皿を洗ってね。",
+        "answer": "かわりに",
+        "acceptedAnswers": [
+          "代わりに"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-020",
+      "connection": "V/A thể thường／Aナな／Nの＋ためだ",
+      "tip": "Giải thích nguyên nhân của kết quả.",
+      "examples": [
+        [
+          "電車が遅れたのは雪の",
+          "ためだ",
+          "。",
+          "Tàu đến muộn là do tuyết."
+        ]
+      ],
+      "question": "試合が中止になったのは台風の（　）。",
+      "choices": [
+        "ためだ",
+        "ふりだ"
+      ],
+      "answer": 0,
+      "explanation": "Giải thích nguyên nhân của kết quả.",
+      "form": "～ためだ。",
+      "production": {
+        "question": "道が混んでいるのは工事の（　）。",
+        "answer": "ためだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-021",
+      "connection": "N＋によって／による＋N",
+      "tip": "Chỉ nguyên nhân hoặc phương tiện.",
+      "examples": [
+        [
+          "地震",
+          "によって",
+          "橋が壊れた。",
+          "Cây cầu hư hỏng do động đất."
+        ]
+      ],
+      "question": "火事（　）、多くの建物が焼けた。",
+      "choices": [
+        "にとって",
+        "によって"
+      ],
+      "answer": 1,
+      "explanation": "Chỉ nguyên nhân hoặc phương tiện.",
+      "form": "～によって／～による",
+      "production": {
+        "question": "インターネット（　）、情報を得られる。",
+        "answer": "によって"
+      }
+    },
+    {
+      "id": "g-n3-riki-022",
+      "connection": "Mệnh đề＋から",
+      "tip": "Nêu lý do trực tiếp, dùng được trước lời đề nghị.",
+      "examples": [
+        [
+          "雨が降っている",
+          "から",
+          "、傘を持っていこう。",
+          "Vì trời đang mưa nên hãy mang ô."
+        ]
+      ],
+      "question": "もう遅い（　）、帰りましょう。",
+      "choices": [
+        "から",
+        "のに"
+      ],
+      "answer": 0,
+      "explanation": "Nêu lý do trực tiếp, dùng được trước lời đề nghị.",
+      "en": "because",
+      "form": "から",
+      "production": {
+        "question": "寒い（　）、窓を閉めてください。",
+        "answer": "から"
+      }
+    },
+    {
+      "id": "g-n3-riki-023",
+      "connection": "V・Aイ普通形／Aナな／Nの＋おかげで・おかげだ",
+      "tip": "Gắn kết quả thuận lợi với nguyên nhân; cuối câu dùng おかげだ.",
+      "examples": [
+        [
+          "合格できたのは先生の",
+          "おかげだ",
+          "。",
+          "Tôi đỗ được là nhờ thầy cô."
+        ]
+      ],
+      "question": "元気になったのは皆さんの（　）。",
+      "choices": [
+        "ふりだ",
+        "おかげだ"
+      ],
+      "answer": 1,
+      "explanation": "Gắn kết quả thuận lợi với nguyên nhân; cuối câu dùng おかげだ.",
+      "en": "thanks to",
+      "form": "おかげだ",
+      "production": {
+        "question": "成功したのは仲間の協力の（　）。",
+        "answer": "おかげだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-024",
+      "connection": "V/A thể thường／Aナな／Nの＋せいで",
+      "tip": "Nguyên nhân của kết quả bất lợi.",
+      "examples": [
+        [
+          "寝不足の",
+          "せいで",
+          "集中できない。",
+          "Vì thiếu ngủ nên tôi không tập trung được."
+        ]
+      ],
+      "question": "渋滞の（　）、遅刻した。",
+      "choices": [
+        "せいで",
+        "ついでに"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên nhân của kết quả bất lợi.",
+      "form": "せいで",
+      "production": {
+        "question": "雨の（　）、靴がぬれた。",
+        "answer": "せいで"
+      }
+    },
+    {
+      "id": "g-n3-riki-025",
+      "connection": "V・Aイ普通形／N・Aナ＋なのだから",
+      "tip": "Tiền đề đã rõ làm căn cứ cho nhận định.",
+      "examples": [
+        [
+          "約束した",
+          "のだから",
+          "、守るべきだ。",
+          "Đã hứa rồi thì phải giữ lời."
+        ]
+      ],
+      "question": "自分で選んだ（　）、最後まで頑張ろう。",
+      "choices": [
+        "とたん",
+        "のだから"
+      ],
+      "answer": 1,
+      "explanation": "Tiền đề đã rõ làm căn cứ cho nhận định.",
+      "form": "のだから",
+      "production": {
+        "question": "もう大人な（　）、自分で決めなさい。",
+        "answer": "のだから"
+      }
+    },
+    {
+      "id": "g-n3-riki-026",
+      "connection": "V/A thể thường／N・Aナ＋なら",
+      "tip": "Lấy giả định hoặc thông tin của đối phương làm tiền đề.",
+      "examples": [
+        [
+          "京都へ行く",
+          "なら",
+          "、この地図を持っていくといい。",
+          "Nếu đi Kyoto thì nên mang bản đồ này."
+        ]
+      ],
+      "question": "北海道へ行く（　）、冬の服を持っていこう。",
+      "choices": [
+        "なら",
+        "について"
+      ],
+      "answer": 0,
+      "explanation": "Lấy giả định hoặc thông tin của đối phương làm tiền đề.",
+      "en": "if",
+      "form": "～(の)なら",
+      "production": {
+        "question": "日本語を学ぶ（　）、毎日少しずつ練習しよう。",
+        "answer": "なら"
+      }
+    },
+    {
+      "id": "g-n3-riki-027",
+      "connection": "Vて／Aくて／N・Aナで＋は",
+      "tip": "Điều kiện dẫn tới hậu quả bất lợi.",
+      "examples": [
+        [
+          "そんなに急い",
+          "では",
+          "危ない。",
+          "Nếu vội như vậy thì nguy hiểm."
+        ]
+      ],
+      "question": "ここで騒い（　）、ほかの客に迷惑だ。",
+      "choices": [
+        "では",
+        "だらけ"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện dẫn tới hậu quả bất lợi.",
+      "form": "～ては",
+      "production": {
+        "question": "そんなに食べ（　）、お腹を壊すよ。",
+        "answer": "ては"
+      }
+    },
+    {
+      "id": "g-n3-riki-028",
+      "connection": "Nさえ＋Vば",
+      "tip": "Một điều kiện tối thiểu đủ.",
+      "examples": [
+        [
+          "時間さえあれ",
+          "ば",
+          "、参加できる。",
+          "Chỉ cần có thời gian là tôi tham gia được."
+        ]
+      ],
+      "question": "お金さえあれ（　）、買えるのに。",
+      "choices": [
+        "ほど",
+        "ば"
+      ],
+      "answer": 1,
+      "explanation": "Một điều kiện tối thiểu đủ.",
+      "form": "～さえ～ば",
+      "production": {
+        "question": "住所さえ分かれ（　）、届けられる。",
+        "answer": "ば"
+      }
+    },
+    {
+      "id": "g-n3-riki-029",
+      "connection": "N＋さえ",
+      "tip": "Nêu trường hợp cực đoan để nhấn mạnh; không đồng nhất với さえ～ば.",
+      "examples": [
+        [
+          "忙しくて昼ご飯を食べる時間",
+          "さえ",
+          "なかった。",
+          "Bận đến mức ngay cả thời gian ăn trưa cũng không có."
+        ]
+      ],
+      "question": "疲れて立つこと（　）できなかった。",
+      "choices": [
+        "ずつ",
+        "さえ"
+      ],
+      "answer": 1,
+      "explanation": "Nêu trường hợp cực đoan để nhấn mạnh; không đồng nhất với さえ～ば.",
+      "en": "even",
+      "form": "Ｎ＋さえ",
+      "production": {
+        "question": "緊張して自分の名前（　）言えなかった。",
+        "answer": "さえ"
+      }
+    },
+    {
+      "id": "g-n3-riki-030",
+      "connection": "たとえ＋Vても／Aくても／Nでも",
+      "tip": "Kết luận không đổi dù giả định bất lợi.",
+      "examples": [
+        [
+          "たとえ失敗し",
+          "ても",
+          "、諦めない。",
+          "Dù thất bại tôi cũng không bỏ cuộc."
+        ]
+      ],
+      "question": "たとえ反対され（　）、続けるつもりだ。",
+      "choices": [
+        "ても",
+        "たら"
+      ],
+      "answer": 0,
+      "explanation": "Kết luận không đổi dù giả định bất lợi.",
+      "form": "たとえ～ても",
+      "production": {
+        "question": "たとえ遠く離れてい（　）、会いに行く。",
+        "answer": "ても"
+      }
+    },
+    {
+      "id": "g-n3-riki-031",
+      "connection": "Mệnh đề thể thường＋ということだ／とのことだ",
+      "tip": "Truyền đạt thông tin từ nguồn khác; とのことだ thường dùng trong thông báo.",
+      "examples": [
+        [
+          "連絡によると、会議は延期された",
+          "とのことだ",
+          "。",
+          "Theo thông báo, cuộc họp đã được hoãn."
+        ]
+      ],
+      "question": "担当者のメールによると、明日は休館（　）。",
+      "choices": [
+        "とのことだ",
+        "べきだ"
+      ],
+      "answer": 0,
+      "explanation": "Truyền đạt thông tin từ nguồn khác; とのことだ thường dùng trong thông báo.",
+      "en": "reportedly",
+      "form": "～ということだ／～とのことだ",
+      "production": {
+        "question": "案内によると、受付は九時から（　）。",
+        "answer": "とのことだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-032",
+      "connection": "Mệnh đề thể thường＋と言われている",
+      "tip": "Diễn đạt nhận định lưu truyền, không nhất thiết là sự thật đã kiểm chứng.",
+      "examples": [
+        [
+          "この寺は千年以上前に建てられた",
+          "と言われている",
+          "。",
+          "Người ta cho rằng ngôi chùa này được xây hơn nghìn năm trước."
+        ]
+      ],
+      "question": "この島には昔、珍しい鳥がいた（　）。",
+      "choices": [
+        "ようにする",
+        "と言われている"
+      ],
+      "answer": 1,
+      "explanation": "Diễn đạt nhận định lưu truyền, không nhất thiết là sự thật đã kiểm chứng.",
+      "en": "it is said that",
+      "form": "～と言われている",
+      "production": {
+        "question": "この薬草は昔から使われてきた（　）。",
+        "answer": "と言われている"
+      }
+    },
+    {
+      "id": "g-n3-riki-033",
+      "connection": "Mệnh đề thể thường＋とか",
+      "tip": "Truyền tin chưa chắc chắn, thường trong hội thoại.",
+      "examples": [
+        [
+          "田中さんは来月引っ越す",
+          "とか",
+          "。",
+          "Nghe đâu anh Tanaka tháng sau chuyển nhà."
+        ]
+      ],
+      "question": "聞いた話では、駅前に新しい店ができる（　）。",
+      "choices": [
+        "とか",
+        "にとって"
+      ],
+      "answer": 0,
+      "explanation": "Truyền tin chưa chắc chắn, thường trong hội thoại.",
+      "en": "I hear that",
+      "form": "～とか",
+      "production": {
+        "question": "うわさでは、彼は来年留学する（　）。",
+        "answer": "とか"
+      }
+    },
+    {
+      "id": "g-n3-riki-034",
+      "connection": "Mệnh đề＋って",
+      "tip": "Trích dẫn thân mật.",
+      "examples": [
+        [
+          "明日は休みだ",
+          "って",
+          "聞いたよ。",
+          "Tôi nghe nói ngày mai được nghỉ."
+        ]
+      ],
+      "question": "「また来る」（　）言っていたよ。",
+      "choices": [
+        "まで",
+        "って"
+      ],
+      "answer": 1,
+      "explanation": "Trích dẫn thân mật.",
+      "form": "って～",
+      "production": {
+        "question": "「今日は寒くなる」（　）聞いたよ。",
+        "answer": "って"
+      }
+    },
+    {
+      "id": "g-n3-riki-035",
+      "connection": "Mệnh đề thể thường＋という",
+      "tip": "Cuối câu có thể dẫn lại thông tin, thường gặp trong văn viết.",
+      "examples": [
+        [
+          "昔、この辺りには大きな湖があった",
+          "という",
+          "。",
+          "Nghe nói ngày xưa quanh đây có một hồ lớn."
+        ]
+      ],
+      "question": "記録によれば、昔ここには城があった（　）。",
+      "choices": [
+        "ために",
+        "という"
+      ],
+      "answer": 1,
+      "explanation": "Cuối câu có thể dẫn lại thông tin, thường gặp trong văn viết.",
+      "en": "it is reported that",
+      "form": "～という",
+      "production": {
+        "question": "伝説では、この山に神が住んでいた（　）。",
+        "answer": "という"
+      }
+    },
+    {
+      "id": "g-n3-riki-036",
+      "connection": "V・Aイ普通形／Nの・Nな／Aナな＋わけだ",
+      "tip": "Kết luận hợp lý từ căn cứ vừa biết, không phải nghĩa vụ.",
+      "examples": [
+        [
+          "彼は北海道出身なのか。寒さに強い",
+          "わけだ",
+          "。",
+          "Ra anh ấy quê Hokkaido. Thảo nào chịu lạnh giỏi."
+        ]
+      ],
+      "question": "毎日走っているのか。体力がある（　）。",
+      "choices": [
+        "わけだ",
+        "ことにする"
+      ],
+      "answer": 0,
+      "explanation": "Kết luận hợp lý từ căn cứ vừa biết, không phải nghĩa vụ.",
+      "en": "that explains why",
+      "form": "わけだ",
+      "production": {
+        "question": "昨日は徹夜したのか。眠そうな（　）。",
+        "answer": "わけだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-037",
+      "connection": "Mệnh đề thể thường＋はずがない／わけがない",
+      "tip": "Phủ định khả năng dựa vào căn cứ hoặc lập luận.",
+      "examples": [
+        [
+          "鍵は私が持っている。彼が中に入れる",
+          "はずがない",
+          "。",
+          "Chìa khóa tôi đang giữ. Anh ấy không thể vào trong được."
+        ]
+      ],
+      "question": "本人は海外にいる。ここにいる（　）。",
+      "choices": [
+        "ことにした",
+        "はずがない"
+      ],
+      "answer": 1,
+      "explanation": "Phủ định khả năng dựa vào căn cứ hoặc lập luận.",
+      "en": "cannot possibly",
+      "form": "～はずがない／～わけがない",
+      "production": {
+        "question": "本人は入院中だ。今ここにいる（　）。",
+        "answer": "はずがない"
+      }
+    },
+    {
+      "id": "g-n3-riki-038",
+      "connection": "Mệnh đề＋とは限らない",
+      "tip": "Bác bỏ kết luận tuyệt đối.",
+      "examples": [
+        [
+          "高い物が必ず良い",
+          "とは限らない",
+          "。",
+          "Đồ đắt chưa chắc tốt."
+        ]
+      ],
+      "question": "有名な店が必ずおいしい（　）。",
+      "choices": [
+        "とは限らない",
+        "に決まっている"
+      ],
+      "answer": 0,
+      "explanation": "Bác bỏ kết luận tuyệt đối.",
+      "form": "～とは限らない",
+      "production": {
+        "question": "若い人が皆ゲームを好む（　）。",
+        "answer": "とは限らない"
+      }
+    },
+    {
+      "id": "g-n3-riki-040",
+      "connection": "Vる＋わけにはいかない",
+      "tip": "Không thể làm vì trách nhiệm.",
+      "examples": [
+        [
+          "仕事中だから帰る",
+          "わけにはいかない",
+          "。",
+          "Đang làm việc nên tôi không thể về."
+        ]
+      ],
+      "question": "患者を残して帰る（　）。",
+      "choices": [
+        "に限り",
+        "わけにはいかない"
+      ],
+      "answer": 1,
+      "explanation": "Không thể làm vì trách nhiệm.",
+      "form": "わけにはいかない",
+      "production": {
+        "question": "秘密だから、人に話す（　）。",
+        "answer": "わけにはいかない"
+      }
+    },
+    {
+      "id": "g-n3-riki-041",
+      "connection": "Vない＋わけにはいかない",
+      "tip": "Không thể tránh nghĩa vụ.",
+      "examples": [
+        [
+          "約束した以上、行かない",
+          "わけにはいかない",
+          "。",
+          "Đã hứa thì không thể không đi."
+        ]
+      ],
+      "question": "責任者だから、説明しない（　）。",
+      "choices": [
+        "わけにはいかない",
+        "ことはない"
+      ],
+      "answer": 0,
+      "explanation": "Không thể tránh nghĩa vụ.",
+      "form": "ないわけにはいかない",
+      "production": {
+        "question": "借りた物は返さない（　）。",
+        "answer": "わけにはいかない"
+      }
+    },
+    {
+      "id": "g-n3-riki-042",
+      "connection": "Vない＋ことはない",
+      "tip": "Phủ định kép: vẫn có khả năng nhưng thường kèm dè dặt.",
+      "examples": [
+        [
+          "一人で行け",
+          "ないことはない",
+          "が、少し不安だ。",
+          "Không phải là không thể đi một mình, nhưng tôi hơi lo."
+        ]
+      ],
+      "question": "食べられ（　）が、あまり好きではない。",
+      "choices": [
+        "ないことはない",
+        "るはずがない"
+      ],
+      "answer": 0,
+      "explanation": "Phủ định kép: vẫn có khả năng nhưng thường kèm dè dặt.",
+      "en": "not impossible",
+      "form": "～ないことはない",
+      "production": {
+        "question": "使え（　）が、古くて不便だ。",
+        "answer": "ないことはない"
+      }
+    },
+    {
+      "id": "g-n3-riki-043",
+      "connection": "XことはXが",
+      "tip": "Thừa nhận một phần rồi nêu hạn chế.",
+      "examples": [
+        [
+          "読める",
+          "ことは読めるが",
+          "、意味は分からない。",
+          "Đọc thì đọc được nhưng không hiểu nghĩa."
+        ]
+      ],
+      "question": "行く（　）、長くはいられない。",
+      "choices": [
+        "にすぎない",
+        "ことは行くが"
+      ],
+      "answer": 1,
+      "explanation": "Thừa nhận một phần rồi nêu hạn chế.",
+      "form": "～ことは～が～",
+      "production": {
+        "question": "作れる（　）、時間がかかる。",
+        "answer": "ことは作れるが"
+      }
+    },
+    {
+      "id": "g-n3-riki-044",
+      "connection": "Vて＋もらいたい",
+      "tip": "Mong người khác làm việc cho mình.",
+      "examples": [
+        [
+          "先生に作文を見て",
+          "もらいたい",
+          "。",
+          "Tôi muốn thầy xem bài văn giúp."
+        ]
+      ],
+      "question": "自分では撮れないので、友達に写真を撮って（　）。",
+      "choices": [
+        "もらいたい",
+        "あげたい"
+      ],
+      "answer": 0,
+      "explanation": "Mong người khác làm việc cho mình.",
+      "form": "V てもらいたい",
+      "production": {
+        "question": "専門家に資料を確認して（　）。",
+        "answer": "もらいたい"
+      }
+    },
+    {
+      "id": "g-n3-riki-045",
+      "connection": "V sai khiến thể て＋もらいたい",
+      "tip": "Mong được cho phép làm việc gì.",
+      "examples": [
+        [
+          "私にも説明させて",
+          "もらいたい",
+          "。",
+          "Tôi cũng muốn được phép giải thích."
+        ]
+      ],
+      "question": "私にも意見を言わせて（　）。",
+      "choices": [
+        "あげたい",
+        "もらいたい"
+      ],
+      "answer": 1,
+      "explanation": "Mong được cho phép làm việc gì.",
+      "form": "させてもらいたい",
+      "production": {
+        "question": "一度この機械を使わせて（　）。",
+        "answer": "もらいたい"
+      }
+    },
+    {
+      "id": "g-n3-riki-046",
+      "connection": "Vる／Vない＋といい",
+      "tip": "Mong kết quả tốt hoặc khuyên nhẹ.",
+      "examples": [
+        [
+          "明日は晴れる",
+          "といい",
+          "ね。",
+          "Mong ngày mai trời nắng nhỉ."
+        ]
+      ],
+      "question": "試験に合格できる（　）ね。",
+      "choices": [
+        "といい",
+        "べきだ"
+      ],
+      "answer": 0,
+      "explanation": "Mong kết quả tốt hoặc khuyên nhẹ.",
+      "form": "～といい",
+      "production": {
+        "question": "早く元気になる（　）ね。",
+        "answer": "といい"
+      }
+    },
+    {
+      "id": "g-n3-riki-047",
+      "connection": "V mệnh lệnh／Vるな",
+      "tip": "Mệnh lệnh trực tiếp hoặc cấm đoán.",
+      "examples": [
+        [
+          "危ない！そこに入る",
+          "な",
+          "！",
+          "Nguy hiểm! Không được vào đó!"
+        ]
+      ],
+      "question": "危険！ここで泳ぐ（　）！",
+      "choices": [
+        "まで",
+        "な"
+      ],
+      "answer": 1,
+      "explanation": "Mệnh lệnh trực tiếp hoặc cấm đoán.",
+      "form": "命令（しろ）",
+      "production": {
+        "question": "触る（　）！熱いぞ。",
+        "answer": "な"
+      }
+    },
+    {
+      "id": "g-n3-riki-048",
+      "connection": "Vる／Vない＋こと",
+      "tip": "Cuối câu quy định, yêu cầu bằng văn bản; không phải danh từ hóa thông thường.",
+      "examples": [
+        [
+          "試験中は携帯電話を使わない",
+          "こと",
+          "。",
+          "Trong giờ thi không được dùng điện thoại."
+        ]
+      ],
+      "question": "入室前に手を洗う（　）。",
+      "choices": [
+        "ばかり",
+        "こと"
+      ],
+      "answer": 1,
+      "explanation": "Cuối câu quy định, yêu cầu bằng văn bản; không phải danh từ hóa thông thường.",
+      "en": "must / must not",
+      "form": "～こと",
+      "production": {
+        "question": "提出期限を守る（　）。",
+        "answer": "こと"
+      }
+    },
+    {
+      "id": "g-n3-riki-049",
+      "connection": "Vる＋べきだ／べきではない（する→すべき／するべき）",
+      "tip": "Điều nên làm theo chuẩn mực.",
+      "examples": [
+        [
+          "約束は守る",
+          "べきだ",
+          "。",
+          "Nên giữ lời hứa."
+        ]
+      ],
+      "question": "間違いはすぐに認める（　）。",
+      "choices": [
+        "べきだ",
+        "ふりだ"
+      ],
+      "answer": 0,
+      "explanation": "Điều nên làm theo chuẩn mực.",
+      "form": "～べきだ",
+      "production": {
+        "question": "人の話を最後まで聞く（　）。",
+        "answer": "べきだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-050",
+      "connection": "Vた＋らどうか",
+      "tip": "Đưa ra gợi ý; dùng どうですか để lịch sự hơn.",
+      "examples": [
+        [
+          "一度先生に相談し",
+          "たらどうですか",
+          "。",
+          "Bạn thử hỏi ý kiến thầy cô một lần xem sao?"
+        ]
+      ],
+      "question": "疲れているなら少し休ん（　）。",
+      "choices": [
+        "だらどうですか",
+        "だばかりです"
+      ],
+      "answer": 0,
+      "explanation": "Đưa ra gợi ý; dùng どうですか để lịch sự hơn.",
+      "en": "why not",
+      "form": "～たらどうか",
+      "production": {
+        "question": "分からなければ先生に聞い（　）。",
+        "answer": "たらどうですか"
+      }
+    },
+    {
+      "id": "g-n3-riki-051",
+      "connection": "Vる／Vない＋ことにする",
+      "tip": "Quyết định của chủ thể, khác ことになる là quyết định hoặc diễn biến từ bên ngoài.",
+      "examples": [
+        [
+          "毎朝歩く",
+          "ことにした",
+          "。",
+          "Tôi quyết định đi bộ mỗi sáng."
+        ]
+      ],
+      "question": "来月から電車で通う（　）。",
+      "choices": [
+        "ことがある",
+        "ことにした"
+      ],
+      "answer": 1,
+      "explanation": "Quyết định của chủ thể, khác ことになる là quyết định hoặc diễn biến từ bên ngoài.",
+      "en": "decide to",
+      "form": "ことにする",
+      "production": {
+        "question": "今日から日記を書く（　）。",
+        "answer": "ことにした"
+      }
+    },
+    {
+      "id": "g-n3-riki-052",
+      "connection": "Vる／Vない＋ようにする",
+      "tip": "Cố gắng duy trì thói quen.",
+      "examples": [
+        [
+          "毎日野菜を食べる",
+          "ようにしている",
+          "。",
+          "Tôi cố gắng ăn rau mỗi ngày."
+        ]
+      ],
+      "question": "健康のため、毎日歩く（　）。",
+      "choices": [
+        "ところだ",
+        "ようにしている"
+      ],
+      "answer": 1,
+      "explanation": "Cố gắng duy trì thói quen.",
+      "form": "～ようにする",
+      "production": {
+        "question": "忘れ物をしない（　）。",
+        "answer": "ようにしている"
+      }
+    },
+    {
+      "id": "g-n3-riki-053",
+      "connection": "V ý chí＋とする",
+      "tip": "Định hoặc thử làm.",
+      "examples": [
+        [
+          "出かけよう",
+          "とした",
+          "とき、電話が鳴った。",
+          "Khi tôi định ra ngoài thì điện thoại reo."
+        ]
+      ],
+      "question": "眠ろう（　）とき、犬がほえた。",
+      "choices": [
+        "とした",
+        "にした"
+      ],
+      "answer": 0,
+      "explanation": "Định hoặc thử làm.",
+      "form": "(よ)うとする",
+      "production": {
+        "question": "席を立とう（　）瞬間、名前を呼ばれた。",
+        "answer": "とした"
+      }
+    },
+    {
+      "id": "g-n3-riki-054",
+      "connection": "Vた／Vている＋つもりだ",
+      "tip": "Tự cho rằng đã hoặc đang làm.",
+      "examples": [
+        [
+          "説明した",
+          "つもりだった",
+          "が、伝わっていなかった。",
+          "Tôi tưởng đã giải thích nhưng người nghe chưa hiểu."
+        ]
+      ],
+      "question": "十分に準備した（　）が、忘れ物があった。",
+      "choices": [
+        "ためだった",
+        "つもりだった"
+      ],
+      "answer": 1,
+      "explanation": "Tự cho rằng đã hoặc đang làm.",
+      "form": "～つもりだ",
+      "production": {
+        "question": "丁寧に書いた（　）が、読みにくいと言われた。",
+        "answer": "つもりだった"
+      }
+    },
+    {
+      "id": "g-n3-riki-055",
+      "connection": "N＋こそ",
+      "tip": "Nhấn mạnh chính đối tượng đó.",
+      "examples": [
+        [
+          "今度",
+          "こそ",
+          "合格したい。",
+          "Lần này nhất định tôi muốn đỗ."
+        ]
+      ],
+      "question": "今年（　）目標を達成したい。",
+      "choices": [
+        "こそ",
+        "しか"
+      ],
+      "answer": 0,
+      "explanation": "Nhấn mạnh chính đối tượng đó.",
+      "form": "こそ",
+      "production": {
+        "question": "次回（　）勝ちたい。",
+        "answer": "こそ"
+      }
+    },
+    {
+      "id": "g-n3-riki-056",
+      "connection": "N＋でも",
+      "tip": "Đưa ví dụ nhẹ nhàng hoặc cực đoan.",
+      "examples": [
+        [
+          "お茶",
+          "でも",
+          "飲みませんか。",
+          "Bạn uống chút trà chẳng hạn nhé?"
+        ]
+      ],
+      "question": "少し休んで、コーヒー（　）飲みませんか。",
+      "choices": [
+        "しか",
+        "でも"
+      ],
+      "answer": 1,
+      "explanation": "Đưa ví dụ nhẹ nhàng hoặc cực đoan.",
+      "form": "でも",
+      "production": {
+        "question": "映画（　）見に行こうか。",
+        "answer": "でも"
+      }
+    },
+    {
+      "id": "g-n3-riki-057",
+      "connection": "Số lượng tối thiểu＋も＋phủ định",
+      "tip": "Không có dù chỉ một đơn vị.",
+      "examples": [
+        [
+          "一人",
+          "も",
+          "来なかった。",
+          "Không một ai đến."
+        ]
+      ],
+      "question": "一円（　）持っていない。",
+      "choices": [
+        "も",
+        "ずつ"
+      ],
+      "answer": 0,
+      "explanation": "Không có dù chỉ một đơn vị.",
+      "form": "も",
+      "production": {
+        "question": "一度（　）会ったことがない。",
+        "answer": "も"
+      }
+    },
+    {
+      "id": "g-n3-riki-058",
+      "connection": "N＋まで",
+      "tip": "Mở rộng phạm vi đến trường hợp bất ngờ, không chỉ giới hạn thời gian.",
+      "examples": [
+        [
+          "強い風で看板",
+          "まで",
+          "飛ばされた。",
+          "Gió mạnh đến mức cả biển hiệu cũng bị thổi bay."
+        ]
+      ],
+      "question": "大雪で電車だけでなくバス（　）止まった。",
+      "choices": [
+        "まで",
+        "しか"
+      ],
+      "answer": 0,
+      "explanation": "Mở rộng phạm vi đến trường hợp bất ngờ, không chỉ giới hạn thời gian.",
+      "en": "even",
+      "form": "まで",
+      "production": {
+        "question": "子供だけでなく大人（　）泣き出した。",
+        "answer": "まで"
+      }
+    },
+    {
+      "id": "g-n3-riki-059",
+      "connection": "N＋など",
+      "tip": "Nêu ví dụ không đầy đủ.",
+      "examples": [
+        [
+          "休日は読書",
+          "など",
+          "をして過ごす。",
+          "Ngày nghỉ tôi đọc sách và làm những việc tương tự."
+        ]
+      ],
+      "question": "机の上には本や雑誌（　）がある。",
+      "choices": [
+        "しか",
+        "など"
+      ],
+      "answer": 1,
+      "explanation": "Nêu ví dụ không đầy đủ.",
+      "form": "など",
+      "production": {
+        "question": "休日は掃除や洗濯（　）をする。",
+        "answer": "など"
+      }
+    },
+    {
+      "id": "g-n3-riki-060",
+      "connection": "N＋について",
+      "tip": "Đánh dấu chủ đề của lời nói, nghiên cứu hoặc suy nghĩ.",
+      "examples": [
+        [
+          "日本の観光",
+          "について",
+          "調べている。",
+          "Tôi đang tìm hiểu về du lịch Nhật Bản."
+        ]
+      ],
+      "question": "新しい制度（　）、説明します。",
+      "choices": [
+        "にとって",
+        "について"
+      ],
+      "answer": 1,
+      "explanation": "Đánh dấu chủ đề của lời nói, nghiên cứu hoặc suy nghĩ.",
+      "en": "about",
+      "form": "～について",
+      "production": {
+        "question": "環境問題（　）話し合った。",
+        "answer": "について"
+      }
+    },
+    {
+      "id": "g-n3-riki-061",
+      "connection": "N＋にとって",
+      "tip": "Đánh giá từ lập trường của ai đó.",
+      "examples": [
+        [
+          "私",
+          "にとって",
+          "家族は大切だ。",
+          "Đối với tôi, gia đình rất quan trọng."
+        ]
+      ],
+      "question": "子供（　）、遊びは大切な学びだ。",
+      "choices": [
+        "にとって",
+        "によって"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá từ lập trường của ai đó.",
+      "form": "～にとって",
+      "production": {
+        "question": "外国人（　）、敬語は難しいことがある。",
+        "answer": "にとって"
+      }
+    },
+    {
+      "id": "g-n3-riki-062",
+      "connection": "N＋として",
+      "tip": "Chỉ tư cách hoặc vai trò.",
+      "examples": [
+        [
+          "代表",
+          "として",
+          "会議に出席した。",
+          "Tôi dự họp với tư cách đại diện."
+        ]
+      ],
+      "question": "通訳（　）、会議に参加した。",
+      "choices": [
+        "にとって",
+        "として"
+      ],
+      "answer": 1,
+      "explanation": "Chỉ tư cách hoặc vai trò.",
+      "form": "～として",
+      "production": {
+        "question": "研修生（　）、工場で働いた。",
+        "answer": "として"
+      }
+    },
+    {
+      "id": "g-n3-riki-063",
+      "connection": "Vる／Vない＋ことがある",
+      "tip": "Thỉnh thoảng xảy ra; phân biệt Vたことがある chỉ kinh nghiệm.",
+      "examples": [
+        [
+          "忙しい日は朝食を抜く",
+          "ことがある",
+          "。",
+          "Những ngày bận đôi khi tôi bỏ bữa sáng."
+        ]
+      ],
+      "question": "冬は雪で電車が遅れる（　）。",
+      "choices": [
+        "ことがある",
+        "べきだ"
+      ],
+      "answer": 0,
+      "explanation": "Thỉnh thoảng xảy ra; phân biệt Vたことがある chỉ kinh nghiệm.",
+      "en": "sometimes",
+      "form": "ことがある",
+      "production": {
+        "question": "忙しくて昼食を忘れる（　）。",
+        "answer": "ことがある"
+      }
+    },
+    {
+      "id": "g-n3-riki-064",
+      "connection": "Vる＋ことはない",
+      "tip": "Không cần làm, thường dùng để trấn an.",
+      "examples": [
+        [
+          "まだ時間があるから、急ぐ",
+          "ことはない",
+          "。",
+          "Vẫn còn thời gian nên không cần vội."
+        ]
+      ],
+      "question": "まだ締切まで一週間ある。慌てる（　）。",
+      "choices": [
+        "ずつ",
+        "ことはない"
+      ],
+      "answer": 1,
+      "explanation": "Không cần làm, thường dùng để trấn an.",
+      "en": "there is no need to",
+      "form": "ことはない",
+      "production": {
+        "question": "無料だから、お金を払う（　）。",
+        "answer": "ことはない"
+      }
+    },
+    {
+      "id": "g-n3-riki-065",
+      "connection": "Nの／V thể thường＋ようだ",
+      "tip": "So sánh hình ảnh.",
+      "examples": [
+        [
+          "湖は鏡の",
+          "ようだ",
+          "。",
+          "Hồ nước như một tấm gương."
+        ]
+      ],
+      "question": "雲が綿の（　）。",
+      "choices": [
+        "ようだ",
+        "ためだ"
+      ],
+      "answer": 0,
+      "explanation": "So sánh hình ảnh.",
+      "form": "(かの)ようだ",
+      "production": {
+        "question": "まるで夢の（　）。",
+        "answer": "ようだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-066",
+      "connection": "Nの／V thể thường＋ように",
+      "tip": "So sánh cách thức hành động.",
+      "examples": [
+        [
+          "鳥の",
+          "ように",
+          "空を飛びたい。",
+          "Tôi muốn bay như chim."
+        ]
+      ],
+      "question": "魚の（　）水の中を泳ぎたい。",
+      "choices": [
+        "ために",
+        "ように"
+      ],
+      "answer": 1,
+      "explanation": "So sánh cách thức hành động.",
+      "form": "～ように",
+      "production": {
+        "question": "風の（　）速く走りたい。",
+        "answer": "ように"
+      }
+    },
+    {
+      "id": "g-n3-riki-067",
+      "connection": "V thể thường＋ように",
+      "tip": "Làm đúng theo điều đã nói hoặc thấy.",
+      "examples": [
+        [
+          "先生が言った",
+          "ように",
+          "書いてください。",
+          "Hãy viết đúng như thầy đã nói."
+        ]
+      ],
+      "question": "説明書に書いてある（　）、操作してください。",
+      "choices": [
+        "ように",
+        "せいで"
+      ],
+      "answer": 0,
+      "explanation": "Làm đúng theo điều đã nói hoặc thấy.",
+      "form": "ように",
+      "production": {
+        "question": "先ほど説明した（　）、記入してください。",
+        "answer": "ように"
+      }
+    },
+    {
+      "id": "g-n3-riki-068",
+      "connection": "V khả năng／Vない＋ように",
+      "tip": "Mục tiêu là trạng thái cần đạt hoặc tránh.",
+      "examples": [
+        [
+          "忘れない",
+          "ように",
+          "メモした。",
+          "Tôi ghi chú để không quên."
+        ]
+      ],
+      "question": "誰でも読める（　）、大きな字で書いた。",
+      "choices": [
+        "せいで",
+        "ように"
+      ],
+      "answer": 1,
+      "explanation": "Mục tiêu là trạng thái cần đạt hoặc tránh.",
+      "form": "～ように",
+      "production": {
+        "question": "風邪をひかない（　）、暖かくしている。",
+        "answer": "ように"
+      }
+    },
+    {
+      "id": "g-n3-riki-069",
+      "connection": "Vる／Vない＋ように＋頼む・言う",
+      "tip": "Truyền đạt yêu cầu gián tiếp.",
+      "examples": [
+        [
+          "静かにする",
+          "ように",
+          "頼んだ。",
+          "Tôi nhờ mọi người giữ yên lặng."
+        ]
+      ],
+      "question": "子供に道路で遊ばない（　）注意した。",
+      "choices": [
+        "ように",
+        "せいで"
+      ],
+      "answer": 0,
+      "explanation": "Truyền đạt yêu cầu gián tiếp.",
+      "form": "～よう（に）言う／注意する／頼む",
+      "production": {
+        "question": "明日早く来る（　）伝えた。",
+        "answer": "ように"
+      }
+    },
+    {
+      "id": "g-n3-riki-070",
+      "connection": "N＋ばかり",
+      "tip": "Tập trung quá mức vào một nhóm.",
+      "examples": [
+        [
+          "甘い物",
+          "ばかり",
+          "食べている。",
+          "Tôi toàn ăn đồ ngọt."
+        ]
+      ],
+      "question": "弟は肉（　）食べて、野菜はほとんど食べない。",
+      "choices": [
+        "ずつ",
+        "ばかり"
+      ],
+      "answer": 1,
+      "explanation": "Tập trung quá mức vào một nhóm.",
+      "form": "N (+trợ từ) ばかり",
+      "production": {
+        "question": "最近は同じ服（　）着ている。",
+        "answer": "ばかり"
+      }
+    },
+    {
+      "id": "g-n3-riki-071",
+      "connection": "Vて＋ばかりいる",
+      "tip": "Lặp hành động quá mức.",
+      "examples": [
+        [
+          "弟はゲームをして",
+          "ばかりいる",
+          "。",
+          "Em trai tôi suốt ngày chơi game."
+        ]
+      ],
+      "question": "休みの日は寝て（　）。",
+      "choices": [
+        "ばかりいる",
+        "初めている"
+      ],
+      "answer": 0,
+      "explanation": "Lặp hành động quá mức.",
+      "form": "Ｖてばかりいる",
+      "production": {
+        "question": "彼は文句を言って（　）。",
+        "answer": "ばかりいる"
+      }
+    },
+    {
+      "id": "g-n3-riki-072",
+      "connection": "N／mệnh đề＋ばかりか",
+      "tip": "Mở rộng từ A sang B.",
+      "examples": [
+        [
+          "彼は英語",
+          "ばかりか",
+          "、中国語も話せる。",
+          "Anh ấy không chỉ nói tiếng Anh mà còn nói tiếng Trung."
+        ]
+      ],
+      "question": "この店は安い（　）、サービスもよい。",
+      "choices": [
+        "にすぎず",
+        "ばかりか"
+      ],
+      "answer": 1,
+      "explanation": "Mở rộng từ A sang B.",
+      "form": "ばかりか",
+      "production": {
+        "question": "彼女は歌が上手な（　）、踊りも得意だ。",
+        "answer": "ばかりか"
+      }
+    },
+    {
+      "id": "g-n3-riki-073",
+      "connection": "Vた＋ばかりだ",
+      "tip": "Mới xảy ra theo cảm nhận.",
+      "examples": [
+        [
+          "先月引っ越した",
+          "ばかりだ",
+          "。",
+          "Tôi mới chuyển nhà tháng trước."
+        ]
+      ],
+      "question": "入社した（　）なので、まだ仕事に慣れていない。",
+      "choices": [
+        "ばかり",
+        "とおり"
+      ],
+      "answer": 0,
+      "explanation": "Mới xảy ra theo cảm nhận.",
+      "form": "Ｖたばかりだ",
+      "production": {
+        "question": "買った（　）の靴が壊れた。",
+        "answer": "ばかり"
+      }
+    },
+    {
+      "id": "g-n3-riki-074",
+      "connection": "Vる＋ばかりだ",
+      "tip": "Xu hướng một chiều hoặc chỉ còn bước cuối.",
+      "examples": [
+        [
+          "物価は上がる",
+          "ばかりだ",
+          "。",
+          "Giá cả cứ tăng mãi."
+        ]
+      ],
+      "question": "何もしないと状況は悪くなる（　）。",
+      "choices": [
+        "ふりだ",
+        "ばかりだ"
+      ],
+      "answer": 1,
+      "explanation": "Xu hướng một chiều hoặc chỉ còn bước cuối.",
+      "form": "Ｖるばかりだ",
+      "production": {
+        "question": "人口は減る（　）。",
+        "answer": "ばかりだ"
+      }
+    },
+    {
+      "id": "g-n3-riki-075",
+      "connection": "Mệnh đề＋ばかりに",
+      "tip": "Nguyên nhân dẫn đến kết quả đáng tiếc.",
+      "examples": [
+        [
+          "住所を間違えた",
+          "ばかりに",
+          "、荷物が届かなかった。",
+          "Chỉ vì ghi sai địa chỉ mà hàng không đến."
+        ]
+      ],
+      "question": "一言余計なことを言った（　）、友達を怒らせた。",
+      "choices": [
+        "ばかりに",
+        "ついでに"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên nhân dẫn đến kết quả đáng tiếc.",
+      "form": "ばかりに",
+      "production": {
+        "question": "確認しなかった（　）、大きな損をした。",
+        "answer": "ばかりに"
+      }
+    },
+    {
+      "id": "g-n3-riki-076",
+      "connection": "Nも＋Vば／Aければ／Nなら＋Nも",
+      "tip": "Liệt kê hai đặc điểm hoặc nhóm song song.",
+      "examples": [
+        [
+          "この町には山もあれ",
+          "ば",
+          "、海もある。",
+          "Thị trấn này có cả núi lẫn biển."
+        ]
+      ],
+      "question": "この店には和食もあれ（　）、洋食もある。",
+      "choices": [
+        "ば",
+        "ので"
+      ],
+      "answer": 0,
+      "explanation": "Liệt kê hai đặc điểm hoặc nhóm song song.",
+      "en": "both ... and",
+      "form": "。。も。。ば。。も",
+      "production": {
+        "question": "得意な人もいれ（　）、苦手な人もいる。",
+        "answer": "ば"
+      }
+    },
+    {
+      "id": "g-n3-riki-077",
+      "connection": "N1やN2＋といった＋N",
+      "tip": "Ví dụ đại diện trước danh từ khái quát.",
+      "examples": [
+        [
+          "野球やサッカー",
+          "といった",
+          "スポーツが好きだ。",
+          "Tôi thích thể thao như bóng chày và bóng đá."
+        ]
+      ],
+      "question": "京都や奈良（　）歴史のある町を訪れたい。",
+      "choices": [
+        "に対する",
+        "といった"
+      ],
+      "answer": 1,
+      "explanation": "Ví dụ đại diện trước danh từ khái quát.",
+      "form": "...といった",
+      "production": {
+        "question": "りんごや梨（　）果物を買った。",
+        "answer": "といった"
+      }
+    },
+    {
+      "id": "g-n3-riki-078",
+      "connection": "Mệnh đề＋っけ",
+      "tip": "Hỏi lại điều từng biết.",
+      "examples": [
+        [
+          "会議は何時からだ",
+          "っけ",
+          "？",
+          "Cuộc họp bắt đầu lúc mấy giờ ấy nhỉ?"
+        ]
+      ],
+      "question": "あの人の名前は何だ（　）？",
+      "choices": [
+        "っけ",
+        "もの"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi lại điều từng biết.",
+      "form": "～っけ？",
+      "production": {
+        "question": "明日は休みだ（　）？",
+        "answer": "っけ"
+      }
+    },
+    {
+      "id": "g-n3-riki-079",
+      "connection": "Aイ語幹／一部のAナ語幹／Vたいの語幹＋がる",
+      "tip": "Biểu hiện cảm xúc quan sát được.",
+      "examples": [
+        [
+          "子供が犬を怖",
+          "がっている",
+          "。",
+          "Đứa trẻ tỏ ra sợ chó."
+        ]
+      ],
+      "question": "妹は注射を嫌（　）。",
+      "choices": [
+        "くしている",
+        "がっている"
+      ],
+      "answer": 1,
+      "explanation": "Biểu hiện cảm xúc quan sát được.",
+      "form": "～がる",
+      "production": {
+        "question": "子供が新しいおもちゃを欲し（　）。",
+        "answer": "がっている"
+      }
+    },
+    {
+      "id": "g-n3-riki-080",
+      "connection": "Vて／Aくて／Aナで＋たまらない",
+      "tip": "Cảm xúc mạnh khó kiềm chế.",
+      "examples": [
+        [
+          "家族に会いたくて",
+          "たまらない",
+          "。",
+          "Tôi rất muốn gặp gia đình."
+        ]
+      ],
+      "question": "結果が気になって（　）。",
+      "choices": [
+        "たまらない",
+        "はならない"
+      ],
+      "answer": 0,
+      "explanation": "Cảm xúc mạnh khó kiềm chế.",
+      "form": "～てたまらない",
+      "production": {
+        "question": "眠くて（　）。",
+        "answer": "たまらない"
+      }
+    },
+    {
+      "id": "g-n3-riki-081",
+      "connection": "Vている／Nの＋最中に",
+      "tip": "Nhấn mạnh đúng giữa một hoạt động đang diễn ra.",
+      "examples": [
+        [
+          "会議の",
+          "最中に",
+          "電話が鳴った。",
+          "Điện thoại reo đúng lúc đang họp."
+        ]
+      ],
+      "question": "食事の（　）、地震が起きた。",
+      "choices": [
+        "ため",
+        "最中に"
+      ],
+      "answer": 1,
+      "explanation": "Nhấn mạnh đúng giữa một hoạt động đang diễn ra.",
+      "en": "in the middle of",
+      "form": "～最中に",
+      "production": {
+        "question": "試験の（　）、停電した。",
+        "answer": "最中に",
+        "acceptedAnswers": [
+          "さいちゅうに"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-082",
+      "connection": "Vた＋とたん",
+      "tip": "Sự kiện bất ngờ xảy ra ngay sau hành động.",
+      "examples": [
+        [
+          "外に出た",
+          "とたん",
+          "、雨が降り出した。",
+          "Vừa ra ngoài thì trời đổ mưa."
+        ]
+      ],
+      "question": "窓を開けた（　）、強い風が入ってきた。",
+      "choices": [
+        "にとって",
+        "とたん"
+      ],
+      "answer": 1,
+      "explanation": "Sự kiện bất ngờ xảy ra ngay sau hành động.",
+      "form": "～たとたん",
+      "production": {
+        "question": "立ち上がった（　）、めまいがした。",
+        "answer": "とたん"
+      }
+    },
+    {
+      "id": "g-n3-riki-083",
+      "connection": "N＋から＋N＋にかけて",
+      "tip": "Khoảng thời gian hoặc không gian có ranh giới tương đối.",
+      "examples": [
+        [
+          "今夜から明日の朝",
+          "にかけて",
+          "雪が降る見込みだ。",
+          "Dự kiến tuyết rơi từ tối nay đến sáng mai."
+        ]
+      ],
+      "question": "午後から夜（　）、雨が強くなる。",
+      "choices": [
+        "にかけて",
+        "について"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng thời gian hoặc không gian có ranh giới tương đối.",
+      "en": "from ... through",
+      "form": "～から～にかけて",
+      "production": {
+        "question": "九州から関東（　）、雨が降る。",
+        "answer": "にかけて"
+      }
+    },
+    {
+      "id": "g-n3-riki-084",
+      "connection": "Mệnh đề thể thường＋もの／もん",
+      "tip": "Lý do mang sắc thái giải thích hoặc biện hộ, もん thân mật.",
+      "examples": [
+        [
+          "行きたくないよ。疲れているんだ",
+          "もん",
+          "。",
+          "Tôi không muốn đi đâu. Vì tôi mệt mà."
+        ]
+      ],
+      "question": "もう歩けないよ。足が痛いんだ（　）。",
+      "choices": [
+        "にとって",
+        "もん"
+      ],
+      "answer": 1,
+      "explanation": "Lý do mang sắc thái giải thích hoặc biện hộ, もん thân mật.",
+      "en": "because (informal)",
+      "form": "～(んだ)もの/もん",
+      "production": {
+        "question": "だって、知らなかったんだ（　）。",
+        "answer": "もん"
+      }
+    },
+    {
+      "id": "g-n3-riki-085",
+      "connection": "Mệnh đề thể thường＋に決まっている",
+      "tip": "Khẳng định mạnh theo niềm tin chủ quan.",
+      "examples": [
+        [
+          "こんなに練習したんだから、うまくいく",
+          "に決まっている",
+          "。",
+          "Đã luyện tập nhiều thế này thì nhất định sẽ ổn."
+        ]
+      ],
+      "question": "こんなに安いのだから、すぐ売れる（　）。",
+      "choices": [
+        "に決まっている",
+        "ことにする"
+      ],
+      "answer": 0,
+      "explanation": "Khẳng định mạnh theo niềm tin chủ quan.",
+      "en": "surely",
+      "form": "～に決まっている",
+      "production": {
+        "question": "毎日徹夜したら疲れる（　）。",
+        "answer": "に決まっている"
+      }
+    },
+    {
+      "id": "g-n3-riki-086",
+      "connection": "Mệnh đề＋に違いない",
+      "tip": "Suy đoán chắc chắn dựa trên căn cứ.",
+      "examples": [
+        [
+          "電気がついている。誰かいる",
+          "に違いない",
+          "。",
+          "Đèn đang sáng. Chắc hẳn có ai đó."
+        ]
+      ],
+      "question": "足跡がある。誰かが通った（　）。",
+      "choices": [
+        "に違いない",
+        "ことはない"
+      ],
+      "answer": 0,
+      "explanation": "Suy đoán chắc chắn dựa trên căn cứ.",
+      "form": "～に違いない",
+      "production": {
+        "question": "店の前に行列がある。人気がある（　）。",
+        "answer": "に違いない"
+      }
+    },
+    {
+      "id": "g-n3-riki-087",
+      "connection": "Vる／Nの＋おそれがある",
+      "tip": "Cảnh báo khả năng xảy ra kết quả xấu.",
+      "examples": [
+        [
+          "大雨で川があふれる",
+          "おそれがある",
+          "。",
+          "Mưa lớn có nguy cơ làm sông tràn."
+        ]
+      ],
+      "question": "強風で屋根が飛ぶ（　）。",
+      "choices": [
+        "に限る",
+        "おそれがある"
+      ],
+      "answer": 1,
+      "explanation": "Cảnh báo khả năng xảy ra kết quả xấu.",
+      "form": "～おそれがある",
+      "production": {
+        "question": "道路が凍結する（　）。",
+        "answer": "おそれがある",
+        "acceptedAnswers": [
+          "恐れがある"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-088",
+      "connection": "V thể thường／N＋にすぎない",
+      "tip": "Giới hạn mức độ, nhấn mạnh chỉ có vậy.",
+      "examples": [
+        [
+          "これは一つの例",
+          "にすぎない",
+          "。",
+          "Đây chỉ là một ví dụ mà thôi."
+        ]
+      ],
+      "question": "この数字は推測（　）。",
+      "choices": [
+        "ようにする",
+        "にすぎない"
+      ],
+      "answer": 1,
+      "explanation": "Giới hạn mức độ, nhấn mạnh chỉ có vậy.",
+      "en": "merely",
+      "form": "～にすぎない",
+      "production": {
+        "question": "私はただの見習い（　）。",
+        "answer": "にすぎない"
+      }
+    },
+    {
+      "id": "g-n3-riki-089",
+      "connection": "Từ nghi vấn＋mệnh đề＋ことか",
+      "tip": "Cảm thán mức độ mạnh.",
+      "examples": [
+        [
+          "何度失敗した",
+          "ことか",
+          "。",
+          "Tôi đã thất bại biết bao lần!"
+        ]
+      ],
+      "question": "どれほど心配した（　）。",
+      "choices": [
+        "ことか",
+        "ことはない"
+      ],
+      "answer": 0,
+      "explanation": "Cảm thán mức độ mạnh.",
+      "form": "ことか",
+      "production": {
+        "question": "何度この日を夢見た（　）。",
+        "answer": "ことか"
+      }
+    },
+    {
+      "id": "g-n3-riki-090",
+      "connection": "Vる＋ものか",
+      "tip": "Phủ định ý chí mạnh.",
+      "examples": [
+        [
+          "もう二度と行く",
+          "ものか",
+          "。",
+          "Tôi nhất định không bao giờ đi nữa."
+        ]
+      ],
+      "question": "あんな店には二度と行く（　）。",
+      "choices": [
+        "ものだ",
+        "ものか"
+      ],
+      "answer": 1,
+      "explanation": "Phủ định ý chí mạnh.",
+      "form": "～ものか/もんか",
+      "production": {
+        "question": "もう絶対に負ける（　）。",
+        "answer": "ものか"
+      }
+    },
+    {
+      "id": "g-n3-riki-091",
+      "connection": "Mệnh đề＋としたら",
+      "tip": "Đặt tình huống giả định.",
+      "examples": [
+        [
+          "海外で働く",
+          "としたら",
+          "、どこがいいですか。",
+          "Giả sử làm việc ở nước ngoài thì bạn thích ở đâu?"
+        ]
+      ],
+      "question": "一週間休める（　）、何をしますか。",
+      "choices": [
+        "としたら",
+        "せいで"
+      ],
+      "answer": 0,
+      "explanation": "Đặt tình huống giả định.",
+      "form": "～としたら",
+      "production": {
+        "question": "百万円あった（　）、何に使いますか。",
+        "answer": "としたら"
+      }
+    },
+    {
+      "id": "g-n3-riki-092",
+      "connection": "N＋を通して",
+      "tip": "Thông qua phương tiện hoặc trải nghiệm.",
+      "examples": [
+        [
+          "留学",
+          "を通して",
+          "多くの人と出会った。",
+          "Qua việc du học tôi gặp nhiều người."
+        ]
+      ],
+      "question": "ボランティア活動（　）、地域の課題を知った。",
+      "choices": [
+        "に対して",
+        "を通して"
+      ],
+      "answer": 1,
+      "explanation": "Thông qua phương tiện hoặc trải nghiệm.",
+      "form": "～を通して",
+      "production": {
+        "question": "仕事（　）、多くのことを学んだ。",
+        "answer": "を通して"
+      }
+    },
+    {
+      "id": "g-n3-riki-093",
+      "connection": "Vる＋しかない",
+      "tip": "Không còn lựa chọn khả thi.",
+      "examples": [
+        [
+          "終電がないので歩く",
+          "しかない",
+          "。",
+          "Không còn chuyến tàu cuối nên đành đi bộ."
+        ]
+      ],
+      "question": "バスもタクシーもない。歩く（　）。",
+      "choices": [
+        "しかない",
+        "ことはない"
+      ],
+      "answer": 0,
+      "explanation": "Không còn lựa chọn khả thi.",
+      "form": "～しかない",
+      "production": {
+        "question": "データが消えたので、作り直す（　）。",
+        "answer": "しかない"
+      }
+    },
+    {
+      "id": "g-n3-riki-094",
+      "connection": "N＋を込めて",
+      "tip": "Đưa tình cảm hoặc mong muốn vào hành động.",
+      "examples": [
+        [
+          "感謝の気持ち",
+          "を込めて",
+          "手紙を書いた。",
+          "Tôi viết thư gửi gắm lòng biết ơn."
+        ]
+      ],
+      "question": "心（　）、料理を作った。",
+      "choices": [
+        "を込めて",
+        "にとって"
+      ],
+      "answer": 0,
+      "explanation": "Đưa tình cảm hoặc mong muốn vào hành động.",
+      "en": "with feeling",
+      "form": "～をこめて",
+      "production": {
+        "question": "願い（　）、折り鶴を折った。",
+        "answer": "を込めて"
+      }
+    },
+    {
+      "id": "g-n3-riki-096",
+      "connection": "N＋きり",
+      "tip": "Giới hạn số lượng hoặc người.",
+      "examples": [
+        [
+          "二人",
+          "きり",
+          "で話した。",
+          "Hai người nói chuyện riêng với nhau."
+        ]
+      ],
+      "question": "部屋に一人（　）で残った。",
+      "choices": [
+        "だらけ",
+        "きり"
+      ],
+      "answer": 1,
+      "explanation": "Giới hạn số lượng hoặc người.",
+      "form": "N+きり",
+      "production": {
+        "question": "親子二人（　）で暮らしている。",
+        "answer": "きり",
+        "acceptedAnswers": [
+          "っきり"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-097",
+      "connection": "Vた＋きり",
+      "tip": "Sau sự kiện trạng thái không thay đổi.",
+      "examples": [
+        [
+          "彼は出かけた",
+          "きり",
+          "、戻ってこない。",
+          "Anh ấy đi ra ngoài rồi vẫn chưa về."
+        ]
+      ],
+      "question": "一度会った（　）、連絡がない。",
+      "choices": [
+        "きり",
+        "ため"
+      ],
+      "answer": 0,
+      "explanation": "Sau sự kiện trạng thái không thay đổi.",
+      "form": "V たきり",
+      "production": {
+        "question": "彼は海外へ行った（　）、一度も帰国していない。",
+        "answer": "きり"
+      }
+    },
+    {
+      "id": "g-n3-riki-099",
+      "connection": "Mệnh đề＋くせに",
+      "tip": "Trái kỳ vọng kèm phê phán.",
+      "examples": [
+        [
+          "知っている",
+          "くせに",
+          "、教えてくれない。",
+          "Biết mà lại không chịu chỉ cho tôi."
+        ]
+      ],
+      "question": "何も知らない（　）、偉そうに話す。",
+      "choices": [
+        "おかげで",
+        "くせに"
+      ],
+      "answer": 1,
+      "explanation": "Trái kỳ vọng kèm phê phán.",
+      "form": "～くせに",
+      "production": {
+        "question": "自分も遅刻する（　）、人の遅刻には厳しい。",
+        "answer": "くせに"
+      }
+    },
+    {
+      "id": "g-n3-riki-100",
+      "connection": "N1はもちろん＋N2も",
+      "tip": "N1 hiển nhiên, bổ sung N2.",
+      "examples": [
+        [
+          "日本語は",
+          "もちろん",
+          "、英語も話せる。",
+          "Tiếng Nhật thì đương nhiên, tôi còn nói được tiếng Anh."
+        ]
+      ],
+      "question": "国内は（　）、海外でも人気がある。",
+      "choices": [
+        "もちろん",
+        "しか"
+      ],
+      "answer": 0,
+      "explanation": "N1 hiển nhiên, bổ sung N2.",
+      "form": "N1 はもちろん, N2 も",
+      "production": {
+        "question": "味は（　）、見た目もよい。",
+        "answer": "もちろん"
+      }
+    },
+    {
+      "id": "g-n3-riki-103",
+      "connection": "N＋をはじめ（として）",
+      "tip": "Nêu đại diện nổi bật rồi mở rộng sang nhóm cùng loại.",
+      "examples": [
+        [
+          "札幌",
+          "をはじめ",
+          "、道内の各地でイベントが開かれる。",
+          "Các sự kiện được tổ chức ở nhiều nơi tại Hokkaido, tiêu biểu là Sapporo."
+        ]
+      ],
+      "question": "東京（　）、全国で展覧会が開かれる。",
+      "choices": [
+        "にすぎない",
+        "をはじめ"
+      ],
+      "answer": 1,
+      "explanation": "Nêu đại diện nổi bật rồi mở rộng sang nhóm cùng loại.",
+      "en": "starting with / including",
+      "form": "Ｎをはじめ(として)",
+      "production": {
+        "question": "社長（　）、社員全員が参加した。",
+        "answer": "をはじめ"
+      }
+    },
+    {
+      "id": "g-n3-riki-104",
+      "connection": "V bỏ ます＋かけ",
+      "tip": "Hành động còn dang dở.",
+      "examples": [
+        [
+          "読み",
+          "かけ",
+          "の本を机に置いた。",
+          "Tôi đặt cuốn sách đang đọc dở lên bàn."
+        ]
+      ],
+      "question": "あと一口残った飲み（　）のコーヒーを置いたまま出た。",
+      "choices": [
+        "切った",
+        "かけ"
+      ],
+      "answer": 1,
+      "explanation": "Hành động còn dang dở.",
+      "form": "Ｖます＋かけ",
+      "production": {
+        "question": "まだ最後まで書いていない、書き（　）の手紙がある。",
+        "answer": "かけ"
+      }
+    },
+    {
+      "id": "g-n3-riki-105",
+      "connection": "V bỏ ます＋たて",
+      "tip": "Trạng thái mới hoàn thành.",
+      "examples": [
+        [
+          "焼き",
+          "たて",
+          "のパンを買った。",
+          "Tôi mua bánh mì mới nướng."
+        ]
+      ],
+      "question": "炊き（　）のご飯はおいしい。",
+      "choices": [
+        "たて",
+        "切る"
+      ],
+      "answer": 0,
+      "explanation": "Trạng thái mới hoàn thành.",
+      "form": "Ｖます＋たて",
+      "production": {
+        "question": "油から出したばかりの、揚げ（　）の天ぷらを食べた。",
+        "answer": "たて"
+      }
+    },
+    {
+      "id": "g-n3-riki-106",
+      "connection": "V bỏ ます＋上がる",
+      "tip": "Chỉ sản phẩm hoặc quá trình đã hoàn tất; 上げる thường là dạng chủ động tương ứng.",
+      "examples": [
+        [
+          "注文した服が縫い",
+          "上がった",
+          "。",
+          "Bộ quần áo đặt may đã hoàn thành."
+        ]
+      ],
+      "question": "原稿がようやく書き（　）。",
+      "choices": [
+        "上がった",
+        "上げた"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ sản phẩm hoặc quá trình đã hoàn tất; 上げる thường là dạng chủ động tương ứng.",
+      "en": "be completed",
+      "form": "V ます＋上がる",
+      "production": {
+        "question": "セーターが編み（　）。",
+        "answer": "上がった",
+        "acceptedAnswers": [
+          "あがった"
+        ]
+      }
+    },
+    {
+      "id": "g-n3-riki-107",
+      "connection": "V bỏ ます＋切る／切れる",
+      "tip": "Hoàn thành triệt để.",
+      "examples": [
+        [
+          "長い小説を一日で読み",
+          "切った",
+          "。",
+          "Tôi đọc hết cuốn tiểu thuyết dài trong một ngày."
+        ]
+      ],
+      "question": "大量の料理を全部食べ（　）。",
+      "choices": [
+        "かけた",
+        "切った"
+      ],
+      "answer": 1,
+      "explanation": "Hoàn thành triệt để.",
+      "form": "V ます＋きる/切れる",
+      "production": {
+        "question": "最後まで走り（　）。",
+        "answer": "切った",
+        "acceptedAnswers": [
+          "きった"
+        ]
+      }
+    }
+  ]
+}

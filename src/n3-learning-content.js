@@ -1,6 +1,10 @@
 // Original N3 adventure study notes; not textbook transcriptions.
 import enrichment from './n3-adventure-enrichment.json' with { type: 'json' }
 
+import library from './n3-library-enrichment.json' with { type: 'json' }
+const libraryVocabulary = new Map(library.vocabulary.map(note => [note.id, note]))
+const libraryGrammar = new Map(library.grammar.map(note => [note.id, note]))
+
 const expansionVocabulary = new Map(enrichment.vocabulary.map(note => [note.label, note]))
 const expansionGrammar = enrichment.grammar
 export const horrorVocabulary = new Map([
@@ -374,7 +378,11 @@ export function n3VocabularyStudy(item) {
   if (!note || !metadata || item.kana !== note.kana) {
     const extra = expansionVocabulary.get(item.jp)
     // Keep the catalog's verified reading; do not attach a note to a homograph of a different reading.
-    if (!extra || !extra.readingCandidates.includes(item.kana)) return
+    if (!extra || !extra.readingCandidates.includes(item.kana)) {
+      const entry = libraryVocabulary.get(item.id)
+      if (entry?.jp === item.jp && entry.kana === item.kana) return { ...entry, memory: { reading: [item.kana], methods: ['collocation'], cue: entry.usage[0][1], example: entry.example, collocation: [entry.usage[0][0], '', entry.usage[0][1]] } }
+      return
+    }
     const { en, pos, related, contrast, cue, example, usage, vi } = extra
     return { kana: item.kana, vi, en, pos, related, contrast, cue, example, usage,
       memory: { reading: [item.kana], methods: ['collocation'], cue, example, collocation: [usage[0][0], '', usage[0][1]] } }
@@ -407,7 +415,13 @@ export function n3GrammarStudy(item) {
   // Only attach to exact, normalized forms. Extra source forms/IDs need the unlocked catalog audit.
   const extraMatches = expansionGrammar.filter(entry =>
     normalize(entry.sourceForm ?? entry.label) === normalize(item.jp))
-  if (extraMatches.length !== 1) return
+  if (extraMatches.length !== 1) {
+    if (extraMatches.length === 0) {
+      const entry = libraryGrammar.get(item.id)
+      if (entry && typeof item.jp === 'string' && normalize(entry.form) === normalize(item.jp)) return { ...entry, aliases: [], note: entry.connection }
+    }
+    return
+  }
   const { label, connection, tip, examples, question, choices, answer, explanation, en, vi } = extraMatches[0]
   return { connection, tip, examples, question, choices, answer, explanation, en, vi,
     aliases: [label], note: connection }

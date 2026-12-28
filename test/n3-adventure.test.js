@@ -253,7 +253,11 @@ test('N3 expansion authors all 22 remaining unique targets without changing Horr
     assert.ok(study.question.includes('（　）') && study.choices[study.answer],note.label)
     assert.equal(n3GrammarStudy({...item,id:'g-n1-fixture-' + i}),undefined)
   }
-  assert.equal(n3GrammarStudy({id:'g-n3-riki-106',kind:'grammar',jp:'V ます＋上がる'}),undefined)
+  // Library enrichment now covers 上がる independently; it must not receive the Adventure 上げる note.
+  const libraryNote = n3GrammarStudy({id:'g-n3-riki-106',kind:'grammar',jp:'V ます＋上がる'})
+  assert.equal(libraryNote?.id,'g-n3-riki-106')
+  assert.ok(libraryNote.connection.includes('上がる'))
+  assert.ok(!libraryNote.aliases.includes('～上げる'))
   // Fixture coverage is not proof of identity in the encrypted production curriculum.
 })
 

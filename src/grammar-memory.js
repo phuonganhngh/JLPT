@@ -87,3 +87,10 @@ export function grammarMemory(item, level) {
   if (level === 'N3') return n3GrammarStudy(item)
   if (level === 'N1' && item?.kind === 'grammar') return byCard.get(item.id)
 }
+
+export function acceptsGrammarProduction(memory, input) {
+  const normalize = text => text.normalize('NFKC').trim().replace(/[。．]$/u, '')
+  const answer = memory.production?.answer ?? memory.choices[memory.answer]
+  const accepted = [answer, ...(memory.production?.acceptedAnswers ?? [])]
+  return accepted.some(value => normalize(value) === normalize(input))
+}

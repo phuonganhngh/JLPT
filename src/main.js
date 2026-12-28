@@ -28,7 +28,7 @@ import { emptyGame, growth, items as collectibles, updateGame } from './kitsune.
 import { companionDialog, learningPet } from './kitsune-views.js'
 import { createPetPlayer } from './pet-player.js'
 import { ui as uiLabels } from './ui-ja.js'
-import { grammarMemory } from './grammar-memory.js'
+import { acceptsGrammarProduction, grammarMemory } from './grammar-memory.js'
 import * as views from './views.js'
 import { choukaiView, mountChoukai } from './choukai-view.js'
 import { choukaiRoute } from './choukai-data.js'
@@ -759,9 +759,8 @@ root.addEventListener('submit', event => {
       const item = context().byId.get(form.dataset.id)
       const memory = grammarMemory(item, level)
       if (!memory || !item) return
-      const normalize = text => text.normalize('NFKC').trim().replace(/[。．]$/u, '')
-      const answer = memory.choices[memory.answer]
-      const correct = normalize(String(values.get('answer') ?? '')) === normalize(answer)
+      const answer = memory.production?.answer ?? memory.choices[memory.answer]
+      const correct = acceptsGrammarProduction(memory, String(values.get('answer') ?? ''))
       form.querySelector('[role="status"]').textContent = (correct ? 'Đúng. ' : 'Đáp án mẫu ' + answer + '. ') + memory.explanation
       await save(next => practice(next, [item.id], 'grammar-detail', { correct, dimension: 'production' }, 'typed'))
       return
