@@ -185,7 +185,7 @@
       "explanation": "Tranh thủ trước khi trạng thái thay đổi.",
       "form": "うちに~",
       "production": {
-        "question": "暗くならない（　）山を下りよう。",
+        "question": "日が暮れない（　）、家に帰ろう。",
         "answer": "うちに"
       }
     },
@@ -696,7 +696,7 @@
     },
     {
       "id": "g-n3-riki-023",
-      "connection": "V thể thường／Nの＋おかげで・おかげだ",
+      "connection": "V・Aイ普通形／Aナな／Nの＋おかげで・おかげだ",
       "tip": "Gắn kết quả thuận lợi với nguyên nhân; cuối câu dùng おかげだ.",
       "examples": [
         [
@@ -747,7 +747,7 @@
     },
     {
       "id": "g-n3-riki-025",
-      "connection": "Mệnh đề＋のだから",
+      "connection": "V・Aイ普通形／N・Aナ＋なのだから",
       "tip": "Tiền đề đã rõ làm căn cứ cho nhận định.",
       "examples": [
         [
@@ -1028,7 +1028,7 @@
     },
     {
       "id": "g-n3-riki-036",
-      "connection": "Mệnh đề thể thường＋わけだ（Nな／Aナな）",
+      "connection": "V・Aイ普通形／Nの・Nな／Aナな＋わけだ",
       "tip": "Kết luận hợp lý từ căn cứ vừa biết, không phải nghĩa vụ.",
       "examples": [
         [
@@ -1074,7 +1074,7 @@
       "en": "cannot possibly",
       "form": "～はずがない／～わけがない",
       "production": {
-        "question": "鍵をかけたから、誰も入れる（　）。",
+        "question": "本人は入院中だ。今ここにいる（　）。",
         "answer": "はずがない"
       }
     },
@@ -1332,7 +1332,7 @@
     },
     {
       "id": "g-n3-riki-049",
-      "connection": "Vる＋べきだ／べきではない",
+      "connection": "Vる＋べきだ／べきではない（する→すべき／するべき）",
       "tip": "Điều nên làm theo chuẩn mực.",
       "examples": [
         [
@@ -1932,7 +1932,7 @@
       "explanation": "Mở rộng từ A sang B.",
       "form": "ばかりか",
       "production": {
-        "question": "彼女は歌（　）、踊りも上手だ。",
+        "question": "彼女は歌が上手な（　）、踊りも得意だ。",
         "answer": "ばかりか"
       }
     },
@@ -2089,7 +2089,7 @@
     },
     {
       "id": "g-n3-riki-079",
-      "connection": "A bỏ い／Aナ／Vたい bỏ い＋がる",
+      "connection": "Aイ語幹／一部のAナ語幹／Vたいの語幹＋がる",
       "tip": "Biểu hiện cảm xúc quan sát được.",
       "examples": [
         [
@@ -2539,7 +2539,7 @@
       "explanation": "Sau sự kiện trạng thái không thay đổi.",
       "form": "V たきり",
       "production": {
-        "question": "本を貸した（　）、相手から連絡がない。",
+        "question": "彼は海外へ行った（　）、一度も帰国していない。",
         "answer": "きり"
       }
     },
@@ -2564,7 +2564,7 @@
       "explanation": "Trái kỳ vọng kèm phê phán.",
       "form": "～くせに",
       "production": {
-        "question": "自分も遅刻する（　）、人を注意する。",
+        "question": "自分も遅刻する（　）、人の遅刻には厳しい。",
         "answer": "くせに"
       }
     },
@@ -2640,7 +2640,7 @@
       "explanation": "Hành động còn dang dở.",
       "form": "Ｖます＋かけ",
       "production": {
-        "question": "書き（　）の手紙がある。",
+        "question": "まだ最後まで書いていない、書き（　）の手紙がある。",
         "answer": "かけ"
       }
     },
@@ -2665,7 +2665,7 @@
       "explanation": "Trạng thái mới hoàn thành.",
       "form": "Ｖます＋たて",
       "production": {
-        "question": "揚げ（　）の天ぷらを食べた。",
+        "question": "油から出したばかりの、揚げ（　）の天ぷらを食べた。",
         "answer": "たて"
       }
     },
@@ -2675,13 +2675,13 @@
       "tip": "Chỉ sản phẩm hoặc quá trình đã hoàn tất; 上げる thường là dạng chủ động tương ứng.",
       "examples": [
         [
-          "注文した写真が仕",
+          "注文した服が縫い",
           "上がった",
           "。",
-          "Ảnh tôi đặt đã làm xong."
+          "Bộ quần áo đặt may đã hoàn thành."
         ]
       ],
-      "question": "新しい服が縫い（　）。",
+      "question": "原稿がようやく書き（　）。",
       "choices": [
         "上がった",
         "上げた"
@@ -2691,7 +2691,7 @@
       "en": "be completed",
       "form": "V ます＋上がる",
       "production": {
-        "question": "原稿がようやく書き（　）。",
+        "question": "セーターが編み（　）。",
         "answer": "上がった"
       }
     },
