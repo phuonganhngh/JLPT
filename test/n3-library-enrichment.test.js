@@ -21,3 +21,20 @@ test('N3 library enrichment covers exactly the Revision 26 audit targets', () =>
     assert.ok(n.usage.every(e=>e.every(Boolean)))
   }
 })
+
+import { n3GrammarStudy, n3VocabularyStudy } from '../src/n3-learning-content.js'
+
+test('library notes resolve for verified forms and reject mismatched forms', () => {
+  for (const n of library.grammar) {
+    const item = { id:n.id, kind:'grammar', jp:n.form }
+    const note = n3GrammarStudy(item)
+    assert.ok(note, n.id)
+    assert.equal(note.question,n.question,n.id)
+    assert.equal(n3GrammarStudy({...item,jp:'unrelated-form'}),undefined,n.id)
+  }
+  for (const n of library.vocabulary) {
+    const item = {id:n.id,kind:'vocabulary',jp:n.jp,kana:n.kana}
+    assert.deepEqual(n3VocabularyStudy(item)?.example,n.example,n.id)
+    assert.equal(n3VocabularyStudy({...item,kana:'unrelated-reading'}),undefined,n.id)
+  }
+})
