@@ -37,7 +37,7 @@ async function kanji(items) {
   } finally {db.close()}
 }
 async function dictionaryAudit(items, catalogs) {
-  const base = new URL('./dictionary/', document.baseURI).href
+  const base = new URL(import.meta.env.BASE_URL + 'dictionary/', location.origin).href
   const lookup = createJMdict(base)
   const supplement = createDictionarySupplement(base)
   const report = {total:items.length,linked:0,externalExact:0,unavailable:0,errors:0,missingLinkIds:[],missingExternalIds:[]}
@@ -45,7 +45,9 @@ async function dictionaryAudit(items, catalogs) {
   const ordered = [...items].sort((a,b)=>dictionaryShard(dictionaryKey(a.jp)).localeCompare(dictionaryShard(dictionaryKey(b.jp))))
   for (const item of ordered) {
     try {
-      const evidence = dictionaryEvidence(await lookupDictionary(item.jp,catalogs,lookup,supplement),item)
+      const result = await lookupDictionary(item.jp,catalogs,lookup,supplement)
+      const evidence = dictionaryEvidence(result,item)
+      if(result.type === 'ignored') { report.ignored = (report.ignored ?? 0) + 1; continue }
       if(evidence.linked) report.linked++; else if(!evidence.unavailable) report.missingLinkIds.push(item.id)
       if(evidence.externalExact) report.externalExact++; else if(!evidence.unavailable) report.missingExternalIds.push(item.id)
       if(evidence.unavailable) report.unavailable++
@@ -77,7 +79,7 @@ export async function effectiveAudit(ctx, catalogs = {N3:ctx.items}) {
         for(const tab of ['meaning','usage','examples','related','practice']){
           dialog.querySelector('[data-vocab-tab="'+tab+'"]').click()
           const panel=dialog.querySelector('#vocab-panel')
-          const ok=tab==='examples'?paired(panel,'li'):tab==='usage'?[...panel.querySelectorAll('tr')].some(row=>nonblank(row.querySelector('td[lang="vi"]'))&&row.querySelector('td').textContent.trim()!=='Chưa có bản dịch'):tab==='practice'?Boolean(panel.querySelector('form')):nonblank(panel)&&!panel.querySelector('.vocab-unavailable')
+          const ok=tab==='examples'?paired(panel,'li'):tab==='usage'?[...panel.querySelectorAll('tr')].some(row=>nonblank(row.querySelector('td[lang="vi"]'))&&row.querySelector('td[lang="vi"]').textContent.trim()!=='Chưa có bản dịch'):tab==='practice'?Boolean(panel.querySelector('form')):nonblank(panel)&&!panel.querySelector('.vocab-unavailable')
           stage(group,tab,ok,item.id)
         }
       } else {
@@ -93,7 +95,7 @@ export async function effectiveAudit(ctx, catalogs = {N3:ctx.items}) {
   const words=ctx.items.filter(i=>i.kind==='vocabulary'&&safe(i.id))
   report.dictionary=await dictionaryAudit(words,catalogs)
   try {
-    const url=new URL('./net-kanji/static/protected-library.js',document.baseURI).href
+    const url=new URL(import.meta.env.BASE_URL + 'net-kanji/static/protected-library.js',location.origin).href
     const { auditSavedCatalog }=await import(/* @vite-ignore */ url)
     report.kanjiCatalog=await auditSavedCatalog([...new Set(words.flatMap(i=>han(i.jp)))])
   } catch {report.kanjiCatalog={status:'unavailable'}}
