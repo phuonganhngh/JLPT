@@ -414,17 +414,37 @@ export function n3GrammarStudy(item) {
 }
 
 // These original items use the normal course schema. Add them only after the hosted N3 pack is installed.
+const adventureVocabularyIds = {
+  '重力': 'juuryoku', '約': 'yaku', '実験': 'jikken', '月': 'tsuki', '海': 'umi',
+}
+const adventureGrammarIds = {
+  '～上げる': 'ageru', '～より': 'yori', '～前に': 'mae-ni',
+  'もし～たら': 'moshi-tara', '～てから': 'te-kara', '～かもしれない': 'kamo-shirenai',
+}
+const adventureVocabulary = Object.entries(adventureVocabularyIds).map(([jp, suffix]) => {
+  const { readingCandidates: [kana], en, pos, vi } = expansionVocabulary.get(jp)
+  return { id: 'v-n3-original-' + suffix, kind: 'vocabulary', jp, kana, en, pos, vi }
+})
+const adventureGrammar = Object.entries(adventureGrammarIds).map(([jp, suffix]) => {
+  const { en, vi } = expansionGrammar.find(note => note.label === jp)
+  return { id: 'g-n3-original-' + suffix, kind: 'grammar', jp, en, vi }
+})
+
 const originals = [
   { id: 'v-n3-original-totsuzen', kind: 'vocabulary', jp: '突然', kana: 'とつぜん', en: 'suddenly', pos: '副詞', vi: 'đột ngột, bất ngờ' },
   { id: 'v-n3-original-oto', kind: 'vocabulary', jp: '音', kana: 'おと', en: 'sound', pos: '名詞', vi: 'âm thanh, tiếng động' },
   { id: 'g-n3-original-hazu-da', kind: 'grammar', jp: '～はずだ', en: 'should; be expected to', vi: 'theo căn cứ hiện có thì đáng lẽ, lẽ ra phải như vậy' },
+  ...adventureVocabulary,
+  ...adventureGrammar,
 ].map(item => ({ ...item, sources: [{ location: 'Kitsune · オリジナル学習資料' }] }))
 
 export function installN3HorrorOriginals(pack) {
   if (pack?.datasetId !== 'kitsune-n3' || pack.level !== 'N3') return false
-  const existing = new Set(pack.items.map(item => item.kind + ':' + normalize(item.jp)))
-  const missing = originals.filter(item => !existing.has(item.kind + ':' + normalize(item.jp))
-    && !pack.items.some(entry => entry.id === item.id))
+  const missing = originals.filter(item => !pack.items.some(entry =>
+    entry.id === item.id || (
+      entry.kind === item.kind && normalize(entry.jp) === normalize(item.jp)
+      && (!item.kana || entry.kana === item.kana)
+    )))
   if (missing.length) pack.items = [...pack.items, ...missing]
   return Boolean(missing.length)
 }

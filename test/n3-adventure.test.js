@@ -200,7 +200,13 @@ test('horror learning points use the original 11 IDs and three validated author-
   const pack = { format:'kotoba-curriculum',version:1,datasetId:'kitsune-n3',level:'N3',items:fixtures }
   assert.equal(installN3HorrorOriginals(pack),true)
   assert.equal(installN3HorrorOriginals(pack),false)
-  assert.equal(validatePack(pack).items.length,14)
+  const supplemental = validatePack(pack).items.slice(14)
+  assert.deepEqual(supplemental.map(item => item.jp), [
+    '重力', '約', '実験', '月', '海', '～上げる', '～より', '～前に', 'もし～たら', '～てから', '～かもしれない',
+  ])
+  for (const item of supplemental) {
+    assert.ok(n3VocabularyStudy(item) || n3GrammarStudy(item), item.jp)
+  }
   assert.deepEqual(pack.items.slice(0,11),fixtures)
   const episodesInScope = episodes.filter(ep => ['school','midnight-call'].includes(ep.series))
   assert.equal(episodesInScope.length,8)
