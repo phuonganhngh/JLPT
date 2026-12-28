@@ -313,7 +313,7 @@ function grammarMemorySection(memory, itemId, isN3) {
   <div class="grammar-mini-feedback" role="status" aria-atomic="true"></div>
   ${isN3 ? `<form class="stack" data-form="n3-grammar-production" data-id="${escape(itemId)}">
     <h3>産出 / Vận dụng</h3><p lang="vi">Điền phần còn thiếu bằng tiếng Nhật.</p>
-    <label><span lang="ja">${escape(memory.question)}</span><input name="answer" lang="ja" required maxlength="80"></label>
+    <label><span lang="ja">${escape(memory.production?.question ?? memory.question)}</span><input name="answer" lang="ja" required maxlength="80"></label>
     <button type="submit" class="button secondary">答え合わせ / Kiểm tra</button>
     <p role="status" lang="vi"></p>
   </form>` : ''}
