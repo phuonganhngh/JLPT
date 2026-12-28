@@ -41,6 +41,17 @@ test('target resolution verifies ID, kind and exact textbook headword before fol
   assert.equal(resolveN3Target('先輩', data), undefined)
 })
 
+test('fallback vocabulary distinguishes the intended reading before checking ambiguity', () => {
+  const month = { id: 'v-n3-fixture-month', kind: 'vocabulary', jp: '月', kana: 'げつ' }
+  const moon = { id: 'v-n3-fixture-moon', kind: 'vocabulary', jp: '月', kana: 'つき' }
+  const items = new Map([[month.id, month]])
+  assert.equal(resolveN3Target('月', items), undefined)
+  items.set(moon.id, moon)
+  assert.equal(resolveN3Target('月', items), moon)
+  items.set('v-n3-fixture-second', { ...moon, id: 'v-n3-fixture-second' })
+  assert.equal(resolveN3Target('月', items), undefined)
+})
+
 test('the legacy maps keep completions and writing across repeat migration and old backup restore', () => {
   const data = new Map([
     ['kitsune-n3-adventure-v1', '{"0-0":true,"0-6":true,"1-0":false,"0-8":true}'],

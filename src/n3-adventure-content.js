@@ -1,4 +1,5 @@
 import storyData from './n3-stories.json' with { type: 'json' }
+import enrichment from './n3-adventure-enrichment.json' with { type: 'json' }
 
 export const worlds = [
   ['horror', '怪談・ホラー', 'Lần theo bằng chứng và suy luận.', ['school', 'midnight-call'], ['mystery-file', 'escape-lock', 'story-sequence']],
@@ -40,6 +41,8 @@ export const glosses = {
   '～かもしれない': 'Có thể, có lẽ.', '～わけではない': 'Không hẳn là, không có nghĩa là.',
 }
 
+const vocabularyReadings = new Map(enrichment.vocabulary.map(entry => [entry.label, entry.readingCandidates]))
+
 function canonical(label) {
   return label.normalize('NFKC').replace(/[~〜\s]/g, '')
 }
@@ -47,7 +50,11 @@ function canonical(label) {
 export function resolveN3Target(label, byId) {
   const id = knownTargets[label]
   const kind = id ? (id.startsWith('g-') ? 'grammar' : 'vocabulary') : (/^[～〜]|もし～/u.test(label) ? 'grammar' : 'vocabulary')
-  const matches = id ? [] : [...byId.values()].filter(item => item.id.startsWith(kind === 'grammar' ? 'g-n3-' : 'v-n3-') && item.kind === kind && canonical(item.jp) === canonical(sourceForms[label] ?? label))
+  const readings = vocabularyReadings.get(label)
+  const matches = id ? [] : [...byId.values()].filter(item =>
+    item.id.startsWith(kind === 'grammar' ? 'g-n3-' : 'v-n3-') && item.kind === kind
+    && canonical(item.jp) === canonical(sourceForms[label] ?? label)
+    && (!readings || readings.includes(item.kana)))
   const source = id ? byId.get(id) : matches.length === 1 ? matches[0] : undefined
   if (source?.kind !== kind || canonical(source.jp) !== canonical(sourceForms[label] ?? label)) return undefined
   if (!source.replacedBy) return source
