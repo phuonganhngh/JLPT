@@ -207,3 +207,35 @@ test('horror learning points use the original 11 IDs and three validated author-
   assert.equal(existing.items.filter(item => item.jp === '突然').length,1)
   assert.equal(installN3HorrorOriginals({ ...pack, datasetId:'n1', level:'N1' }),false)
 })
+
+test('N3 expansion authors all 22 remaining unique targets without changing Horror scope', async () => {
+  const { default: enrichment } = await import('../src/n3-adventure-enrichment.json', { with: { type: 'json' } })
+  const { n3VocabularyStudy, n3GrammarStudy } = await import('../src/n3-learning-content.js')
+  const horror = new Set(episodes.filter(ep => ['school','midnight-call'].includes(ep.series)).flatMap(ep => ep.targets))
+  const all = new Set([...episodes,...activities].flatMap(item => item.targets))
+  const remaining = [...all].filter(label => !horror.has(label)).sort()
+  const authored = [...enrichment.vocabulary,...enrichment.grammar]
+  assert.equal(all.size, 36)
+  assert.equal(horror.size, 14)
+  assert.equal(enrichment.vocabulary.length, 13)
+  assert.equal(enrichment.grammar.length, 9)
+  assert.deepEqual(authored.map(note => note.label).sort(), remaining)
+  for (const [i,note] of enrichment.vocabulary.entries()) {
+    const item = { id: note.sourceId ?? 'v-n3-fixture-' + i, kind:'vocabulary', jp:note.label, kana:note.kana }
+    const study = n3VocabularyStudy(item)
+    assert.ok(study?.cue && study?.contrast && study?.example?.length === 2, note.label)
+    assert.ok(study.usage.length >= 2 && study.related.length > 0, note.label)
+    assert.equal(study.memory.reading.join(''), item.kana)
+    assert.equal(n3VocabularyStudy({...item,kana:'ちがう'}),undefined)
+    assert.equal(n3VocabularyStudy({...item,id:'v-n1-fixture-' + i}),undefined)
+  }
+  for (const [i,note] of enrichment.grammar.entries()) {
+    const item = { id:note.sourceId ?? 'g-n3-fixture-' + i,kind:'grammar',jp:note.sourceForm ?? note.label }
+    const study = n3GrammarStudy(item)
+    assert.ok(study?.tip && study?.connection && study?.examples?.length === 2,note.label)
+    assert.ok(study.question.includes('（　）') && study.choices[study.answer],note.label)
+    assert.equal(n3GrammarStudy({...item,id:'g-n1-fixture-' + i}),undefined)
+  }
+  assert.equal(n3GrammarStudy({id:'g-n3-riki-106',kind:'grammar',jp:'V ます＋上がる'}),undefined)
+  // Fixture coverage is not proof of identity in the encrypted production curriculum.
+})
