@@ -11,7 +11,14 @@ test('N3 library enrichment covers exactly the Revision 26 audit targets', () =>
     assert.ok(n.examples.length)
     assert.ok(n.examples.every(e=>e.length===4 && e.every(Boolean)))
     assert.equal(new Set(n.choices).size,n.choices.length)
-    assert.equal(n.choices[n.answer],n.examples[0][1])
+    assert.ok(n.choices[n.answer])
+    assert.ok(n.production?.answer)
+    assert.ok(n.production.question.includes('（　）'))
+    assert.notEqual(n.question,n.production.question)
+    for (const [a,b,c] of n.examples) {
+      assert.notEqual(n.question.replace('（　）',n.choices[n.answer]),a+b+c)
+      assert.notEqual(n.production.question.replace('（　）',n.production.answer),a+b+c)
+    }
     assert.ok(n.question.includes('（　）'))
   }
   assert.deepEqual(library.vocabulary.map(n=>n.id), ['523','525','534','546','550','813'].map(n=>'v-n3-mimi-'+n))
