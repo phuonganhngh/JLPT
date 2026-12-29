@@ -146,7 +146,7 @@
         "passage": "鏡の裏に鍵があった。鍵と同じ番号の教室に入ると、机の上は古い紙だらけだった。一枚だけ新しい紙があり、生年月日と「卒業前の最後の冒険」という言葉が書かれていた。後輩は今日が誰かの誕生日ではないかと考えた。先輩は日付を見て驚いたが、何も言わなかった。そのとき、眼鏡をかけた友人が箱を持って入ってきた。後輩は箱の中身を尋ねた。",
         "translation": "Sau gương có chìa khóa. Vào phòng cùng số với khóa, họ thấy bàn đầy giấy cũ. Một tờ mới ghi ngày tháng năm sinh và cuộc phiêu lưu cuối trước tốt nghiệp. Hậu bối nghĩ hôm nay có thể là sinh nhật ai đó. Bạn đeo kính mang hộp bước vào. Tiền bối ngạc nhiên khi thấy ngày tháng nhưng không nói gì; hậu bối hỏi trong hộp có gì.",
         "hint": "Đọc cả hai chi tiết trên tờ giấy mới.",
-        "understandingFeedback": "「生年月日と『卒業前の最後の冒険』」 — Hai chi tiết gợi mối liên hệ với sinh nhật và lễ tốt nghiệp, nhưng chưa xác định được ngày sinh của ai.",
+        "understandingFeedback": "「生年月日と「卒業前の最後の冒険」」 — Hai chi tiết gợi mối liên hệ với sinh nhật và lễ tốt nghiệp, nhưng chưa xác định được ngày sinh của ai.",
         "writing": {
           "prompt": "Miêu tả thứ phủ đầy mặt bàn trong lớp học.",
           "sample": "机の上は古い紙だらけだった。",
@@ -477,7 +477,7 @@
         "passage": "海外から帰国した友人と交流会に参加した。友人は以前住んでいた町では目上の人を名前で呼ぶ場面もあったと話した。年上の参加者に会い、私は話し方に迷った。友人は「相手との関係や場面によって変わるよ」と教えてくれた。私はまず丁寧にあいさつし、希望する呼び方を聞いた。相手は年上だったが、同じ立場の参加者だった。私は年齢だけで話し方を決めないことも大切だと感じた。",
         "translation": "Tôi cùng bạn vừa về nước tham gia giao lưu. Bạn kể nơi từng sống có lúc gọi người vai vế cao hơn bằng tên. Gặp người lớn tuổi, tôi phân vân cách nói. Bạn bảo tùy quan hệ và hoàn cảnh. Tôi chào lịch sự rồi hỏi cách xưng hô họ muốn. Người kia lớn tuổi hơn nhưng có cùng vai trò người tham dự. Tôi nhận thấy không nên quyết định cách nói chỉ dựa vào tuổi.",
         "hint": "Liên hệ lời khuyên của người bạn với nhận xét cuối bài.",
-        "understandingFeedback": "「相手との関係や場面によって変わる」 — Không chỉ dựa vào tuổi; cần xem quan hệ, hoàn cảnh và cách xưng hô đối phương mong muốn.",
+        "understandingFeedback": "「相手との関係や場面によって変わる／年齢だけで話し方を決めない」 — Không chỉ dựa vào tuổi; cần xem quan hệ, hoàn cảnh và cách xưng hô đối phương mong muốn.",
         "writing": {
           "prompt": "Viết cách chào thay đổi tùy yếu tố nào.",
           "sample": "あいさつの仕方は場面によって変わる。",
