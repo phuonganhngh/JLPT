@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
-const browser = await chromium.launch({headless:true})
+import { checkPersistence, checkDocumentImport } from './n3-release-checks.mjs'
+const browser = await chromium.launch({ headless: true, executablePath: process.env.KITSUNE_TEST_CHROMIUM })
 try {
   for (const width of [390,1280]) {
     const page = await browser.newPage({viewport:{width,height:900}})
@@ -60,4 +61,6 @@ try {
     console.log('PASS viewport',width,result)
     await page.close()
   }
+  await checkPersistence(browser)
+  await checkDocumentImport(browser)
 } finally {await browser.close()}

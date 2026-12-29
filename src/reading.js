@@ -60,12 +60,9 @@ export async function extractFile(file) {
     return result.value
   }
   if (extension === 'pdf') {
-    const [{ getDocument, GlobalWorkerOptions }, { default: worker }] = await Promise.all([
-      import('pdfjs-dist'), import('pdfjs-dist/build/pdf.worker.min.mjs?url'),
-    ])
-    GlobalWorkerOptions.workerSrc = worker
-    const pdf = await getDocument({ data: await file.arrayBuffer(), isEvalSupported: false }).promise
+    const loadingTask = await loadReadingPdf(await file.arrayBuffer())
     try {
+      const pdf = await loadingTask.promise
       const pages = []
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n)
@@ -74,8 +71,16 @@ export async function extractFile(file) {
       }
       return pages.join('\n\n')
     } finally {
-      await pdf.destroy()
+      await loadingTask.destroy()
     }
   }
   throw new Error('Chọn tệp TXT, PDF có lớp chữ hoặc DOCX.')
+}
+
+export async function loadReadingPdf(data) {
+  const [{ getDocument, GlobalWorkerOptions }, { default: worker }] = await Promise.all([
+    import('pdfjs-dist'), import('pdfjs-dist/build/pdf.worker.min.mjs?url'),
+  ])
+  GlobalWorkerOptions.workerSrc = worker
+  return getDocument({ data })
 }
