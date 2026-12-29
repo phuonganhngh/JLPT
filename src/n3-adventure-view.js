@@ -1,5 +1,5 @@
 import art from './n3-art.json' with { type: 'json' }
-import { activities, episodes, glosses, resolveN3Target, series, worlds } from './n3-adventure-content.js'
+import { activities, adventureTargetNotes, episodes, glosses, resolveN3Target, series, worlds } from './n3-adventure-content.js'
 import { canComplete, freshAdventureRecord, mergeAdventureRecords, stages, taskPassed, validDraft } from './n3-adventure-state.js'
 import { feedbackTask, readTask, taskView, updateWidget } from './n3-adventure-tasks.js'
 import { courseDueQueue } from './suru-equivalents.js'
@@ -23,9 +23,7 @@ const bySeries = new Map(series.map(item => [item.id, item]))
 const byWorld = new Map(worlds.map(item => [item.id, item]))
 const worldOf = group => worlds.find(world => world.series.includes(group.id))
 const pending = new Map()
-const isHorror = item => item.id === 'horror' || ['school', 'midnight-call'].includes(item.series ?? item.id) || ['mystery-file', 'escape-lock', 'story-sequence'].includes(item.id)
-const bilingual = (item, ja, vi) => isHorror(item)
-  ? ja + ' / ' + vi : ja
+const bilingual = (ja, vi) => vi ? ja + ' / ' + vi : ja
 const storageKey = (kind, id) => kind + '/' + id
 const recordOf = (ctx, kind, id) => mergeAdventureRecords(ctx.data.adventure?.[kind]?.[id], pending.get(storageKey(kind, id)))
 const complete = (ctx, item) => Boolean(recordOf(ctx, 'episodes', item.id)?.completed)
@@ -46,11 +44,16 @@ function header(title, crumbs, actions = '') {
   return `${breadcrumbs(crumbs)}<header class="n3-heading"><h1>${e(title)}</h1><div class="actions">${actions}</div></header>`
 }
 
-const activityVi = { 'mystery-file': 'Hồ sơ chuyện kinh dị', 'escape-lock': 'Trò chơi thoát hiểm', 'story-sequence': 'Câu chuyện nhiều tập' }
+const activityVi = {
+  'mystery-file': 'Hồ sơ bí ẩn', 'lunar-gravity': 'Mô phỏng trọng lực', 'escape-lock': 'Trò chơi thoát hiểm',
+  'grammar-diary': 'Nhật ký phiêu lưu', 'world-mystery': 'Bí ẩn bản đồ', 'what-if': 'Nếu như…',
+  'yokai-guide': 'Sổ tay yêu quái', 'future-news': 'Tin tức tương lai',
+  'fact-hypothesis': 'Sự thật và giả thuyết', 'story-sequence': 'Chuỗi sự kiện',
+}
 function activityLinks(ids) {
   return ids.map(id => {
     const activity = byActivity.get(id)
-    return link(path('activity', id), bilingual(activity, activity.title, activityVi[id]))
+    return link(path('activity', id), bilingual(activity.title, activityVi[id]))
   }).join('')
 }
 
@@ -80,35 +83,38 @@ function home(ctx) {
 const rootCrumb = [path(), '未知の世界へ']
 
 function worldView(ctx, world) {
-  return `${header(world.title, [rootCrumb, [null, world.title]], link(path(), bilingual(world, '戻る', 'Quay lại')))}
-    <div class="n3-world-intro n3-world-${world.id}">${artwork(world.art, '(max-width: 600px) 95vw, 550px', true)}<div>${isHorror(world) ? '<p lang="ja">手がかりをたどり、推理しよう。</p>' : ''}<p lang="vi">${e(world.purpose)}</p></div></div>
+  return `${header(world.title, [rootCrumb, [null, world.title]], link(path(), bilingual('戻る', 'Quay lại')))}
+    <div class="n3-world-intro n3-world-${world.id}">${artwork(world.art, '(max-width: 600px) 95vw, 550px', true)}<div>${world.id === 'horror' ? '<p lang="ja">手がかりをたどり、推理しよう。</p>' : ''}<p lang="vi">${e(world.purpose)}</p></div></div>
     <div class="n3-series-grid">${world.series.map(id => {
       const group = bySeries.get(id)
       return `<a class="n3-card n3-series-card n3-world-${world.id}" href="${path('series', id)}">${artwork(group.cover, '180px')}<div><h2>${e(group.title)}</h2><p lang="vi">${e(group.vi)}</p><strong>${seriesCount(ctx, group)} 話</strong></div></a>`
-    }).join('')}</div><section><h2>${bilingual(world, '関連チャレンジ', 'Thử thách liên quan')}</h2><div class="actions">${activityLinks(world.activities)}</div></section>`
+    }).join('')}</div><section><h2>${bilingual('関連チャレンジ', 'Thử thách liên quan')}</h2><div class="actions">${activityLinks(world.activities)}</div></section>`
 }
 
 function seriesView(ctx, group) {
   const world = worldOf(group)
   const recommended = group.episodes.find(ep => !complete(ctx, ep)) ?? group.episodes[0]
-  return `${header(group.title, [rootCrumb, [path('world', world.id), world.title], [null, group.title]], link(path('world', world.id), bilingual(group, '戻る', 'Quay lại')))}
+  return `${header(group.title, [rootCrumb, [path('world', world.id), world.title], [null, group.title]], link(path('world', world.id), bilingual('戻る', 'Quay lại')))}
     <div class="n3-series-head n3-world-${world.id}">${artwork(group.cover, '172px', true)}<div><p lang="vi">${e(group.vi)}</p>
-      <p>${bilingual(group, '完了', 'Hoàn thành')} ${seriesCount(ctx, group)} 話</p>${link(path('episode', recommended.id), bilingual(group, '続ける', 'Tiếp tục'), 'primary')}</div></div>
+      <p>${bilingual('完了', 'Hoàn thành')} ${seriesCount(ctx, group)} 話</p>${link(path('episode', recommended.id), bilingual('続ける', 'Tiếp tục'), 'primary')}</div></div>
     <ol class="n3-episodes">${group.episodes.map((ep, index) => {
       const record = recordOf(ctx, 'episodes', ep.id)
       return `<li><a href="${path('episode', ep.id)}">${artwork(ep.assetKey, '160px')}<div><strong>第${index + 1}話　${e(ep.title)}</strong>
-      <span class="pill ${record?.completed ? 'green' : ''}">${record?.completed ? (record.legacy ? bilingual(group, '完了（旧記録）', 'Hoàn thành (bản ghi cũ)') : bilingual(group, '完了', 'Hoàn thành')) : record ? bilingual(group, '途中', 'Đang học') : bilingual(group, '未学習', 'Chưa học')}</span></div></a></li>`
+      <span class="pill ${record?.completed ? 'green' : ''}">${record?.completed ? (record.legacy ? bilingual('完了（旧記録）', 'Hoàn thành (bản ghi cũ)') : bilingual('完了', 'Hoàn thành')) : record ? bilingual('途中', 'Đang học') : bilingual('未学習', 'Chưa học')}</span></div></a></li>`
     }).join('')}</ol>`
 }
 
 function targetList(ctx, item, review = false) {
   const rows = [...new Set(item.targets)].map(label => {
     const linked = resolveN3Target(label, ctx.byId)
-    const status = bilingual(item, '教材を開くと学習できます。', 'Mở học liệu N3 để vào mục học.')
-    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span><p>${status}</p></details></li>`
+    const status = bilingual('教材を開くと学習できます。', 'Mở học liệu N3 để vào mục học.')
+    const [example, note] = adventureTargetNotes[label]
+    const support = `<p lang="ja">${e(example)}</p><p lang="vi">${e(note)}</p>`
+    if (!linked) return `<li><details><summary>${e(label)}</summary><span lang="vi">${e(glosses[label])}</span>${support}<p>${status}</p></details></li>`
     const enrolled = ['recognition', 'production'].filter(dimension =>
       ctx.data.cards[cardKey(linked.id, dimension)] || linked.suruId && ctx.data.cards[cardKey(linked.suruId, dimension)]).length
     return `<li><button type="button" class="button secondary" data-action="item" data-id="${e(linked.id)}">${e(label)}</button>
+    <details><summary>${bilingual('用例', 'Ví dụ')}</summary>${support}</details>
     ${review ? (enrolled === 2 ? '<small class="pill green">復習に登録済み</small>' : `<button type="button" class="button secondary" data-action="enroll-adventure" data-id="${e(linked.id)}">復習に追加</button>`) : ''}</li>`
   })
   return `<ul class="n3-targets">${rows.join('')}</ul>`
@@ -121,20 +127,20 @@ function storyText(episode) {
 
 function comprehension(ep, record) {
   return taskView({
-    bilingual: ['school', 'midnight-call'].includes(ep.series),
+    bilingual: true,
     type: 'choice', prompt: ep.question, options: ep.options, expected: ep.answer,
-    hint: '本文をもう一度読んで、関連する文を探そう。', feedback: ep.understandingFeedback,
+    hint: ep.hint, feedback: ep.understandingFeedback,
   }, 'reading', record.attempts?.reading ?? record.answers.reading, record.answers.reading === ep.answer)
 }
 
 function challenge(item, record) {
-  return item.tasks.map((task, index) => taskView({ ...task, bilingual: isHorror(item) }, index, record.attempts?.[index] ?? record.answers[index], taskPassed(task, record.answers[index]))).join('')
+  return item.tasks.map((task, index) => taskView({ ...task, bilingual: true }, index, record.attempts?.[index] ?? record.answers[index], taskPassed(task, record.answers[index]))).join('')
 }
 
-function writing(task, record, builder, episode) {
+function writing(task, record, builder) {
   if (!task) return ''
   const draft = record.draft ?? []
-  const label = (ja, vi) => episode ? bilingual(episode, ja, vi) : ja
+  const label = bilingual
   return `<form data-n3-writing class="n3-task n3-writing">
     <fieldset><legend>${label('実践', 'Thực hành')}</legend><p lang="vi">${e(task.prompt)}</p>
     ${task.fields.map((label, i) => `<label>${e(label)}<textarea maxlength="2000" rows="${task.fields.length === 1 ? 3 : 2}" data-n3-draft="${i}">${e(draft[i] ?? '')}</textarea></label>`).join('')}
@@ -149,7 +155,7 @@ function writing(task, record, builder, episode) {
 
 function stepBar(record, ep) {
   return `<nav class="n3-steps" aria-label="学習の段階">${stages.map((stage, index) =>
-    `<button type="button" data-n3-stage="${index}" ${index === record.stage ? 'aria-current="step"' : ''}>${index + 1}. ${bilingual(ep, stage, ['Đọc', 'Hiểu', 'Thử thách', 'Thực hành'][index])}</button>`).join('')}</nav>`
+    `<button type="button" data-n3-stage="${index}" ${index === record.stage ? 'aria-current="step"' : ''}>${index + 1}. ${bilingual(stage, ['Đọc', 'Hiểu', 'Thử thách', 'Thực hành'][index])}</button>`).join('')}</nav>`
 }
 
 function episodeView(ctx, ep, record) {
@@ -159,13 +165,13 @@ function episodeView(ctx, ep, record) {
   const previous = group.episodes[index - 1]
   const next = group.episodes[index + 1]
   const back = path('series', group.id)
-  const label = (ja, vi) => bilingual(ep, ja, vi)
+  const label = bilingual
   const body = [
     () => `<article class="n3-passage"><h2>${label('読む', 'Đọc')} <span class="pill">${label('補足ストーリー', 'Câu chuyện bổ sung')}</span></h2>
       <div lang="ja">${storyText(ep)}</div>
       <details data-n3-translation ${record.translated ? 'open' : ''}><summary>${label('訳を見る', 'Xem bản dịch')}</summary><p lang="vi">${e(ep.translation)}</p></details>
       <h3>${label('学習ポイント', 'Mục cần học')}</h3>${targetList(ctx, ep)}</article>`,
-    () => comprehension(ep, record), () => challenge(ep, record), () => writing(ep.writing, record, false, ep),
+    () => comprehension(ep, record), () => challenge(ep, record), () => writing(ep.writing, record, false),
   ]
   return `${header(ep.title, [rootCrumb, [path('world', world.id), world.title], [back, group.title], [null, ep.title]],
     `${previous ? link(path('episode', previous.id), label('前へ', 'Tập trước')) : ''}${next ? link(path('episode', next.id), label('次へ', 'Tập sau')) : ''}
@@ -186,14 +192,14 @@ function activityView(ctx, item, record) {
   const isSequence = item.id === 'story-sequence'
   const cards = isSequence ? seen.map(ep => ep.assetKey) : item.art
   const unlocked = !isSequence || seen.length === school.length
-  return `${header(item.title, [rootCrumb, [path('activities'), '冒険チャレンジ'], [null, item.title]], link(path('activities'), bilingual(item, '戻る', 'Quay lại')))}
+  return `${header(item.title, [rootCrumb, [path('activities'), '冒険チャレンジ'], [null, item.title]], link(path('activities'), bilingual('戻る', 'Quay lại')))}
     ${cards.length ? `<div class="n3-activity-art">${cards.map(key => artwork(key, '240px')).join('')}</div>` : ''}
     ${!unlocked ? `<section class="n3-task"><h2>ネタバレなし</h2><p lang="vi">Hoàn thành bảy tập để mở thử thách đủ manh mối.</p><ul>${seen.map(ep => `<li>${link(path('episode', ep.id), ep.title)}</li>`).join('')}</ul>${link(path('series', 'school'), '学校の七不思議')}</section>` :
-    `<div class="n3-stage">${item.id === 'yokai-guide' ? '<p class="pill">架空の妖怪</p>' : ''}${challenge(item, record)}${writing(item.writing, record, item.id === 'yokai-guide', item)}</div>
-    <h2>${bilingual(item, '学習ポイント', 'Mục cần học')}</h2>${targetList(ctx, item)}
-    <div class="actions"><button type="button" class="button secondary" data-n3-reset>${bilingual(item, 'やり直す', 'Làm lại')}</button>
-    <button type="button" class="button primary" data-n3-complete>${bilingual(item, 'まとめへ', 'Xem tổng kết')}</button>
-    ${record.completed ? link(path('summary', item.id), bilingual(item, '記録を見る', 'Xem kết quả')) : ''}</div><p role="status" data-n3-status lang="vi"></p>`}`
+    `<div class="n3-stage">${item.id === 'yokai-guide' ? '<p class="pill">架空の妖怪</p>' : ''}${challenge(item, record)}${writing(item.writing, record, item.id === 'yokai-guide')}</div>
+    <h2>${bilingual('学習ポイント', 'Mục cần học')}</h2>${targetList(ctx, item)}
+    <div class="actions"><button type="button" class="button secondary" data-n3-reset>${bilingual('やり直す', 'Làm lại')}</button>
+    <button type="button" class="button primary" data-n3-complete>${bilingual('まとめへ', 'Xem tổng kết')}</button>
+    ${record.completed ? link(path('summary', item.id), bilingual('記録を見る', 'Xem kết quả')) : ''}</div><p role="status" data-n3-status lang="vi"></p>`}`
 }
 
 function summaryView(ctx, item, record, kind) {
@@ -206,9 +212,9 @@ function summaryView(ctx, item, record, kind) {
       `<dl><dt>${kind === 'episode' ? '理解・挑戦' : '挑戦'}</dt><dd>${item.tasks.length + (kind === 'episode' ? 1 : 0)} 問確認済み</dd>${record.completion?.writing ? '<dt>実践</dt><dd>自己チェック済み</dd>' : ''}</dl>
       <p lang="vi">Đã hoàn thành nhiệm vụ. Bạn có thể ôn các mục đã có trong giáo trình.</p>`}</div>
     ${item.id === 'school-7' && !record.legacy ? `<p lang="vi">Các manh mối nằm trong truyện. Lời giải là người bạn đã sắp đặt mọi chuyện. Đã hoàn thành ${seriesCount(ctx, group)} tập.</p>` : ''}
-    <h2>${bilingual(item, '学習ポイント', 'Mục cần học')}</h2>${targetList(ctx, item, true)}
+    <h2>${bilingual('学習ポイント', 'Mục cần học')}</h2>${targetList(ctx, item, true)}
     <div class="actions">${next ? link(path('episode', next.id), '次の話', 'primary') : group ? link(path('series', group.id), 'シリーズへ') : link(path('activities'), 'チャレンジ一覧')}
-    ${link('#review/n3/summary/' + item.id, bilingual(item, '復習する', 'Ôn tập'))}${link(path(), bilingual(item, 'ホーム', 'Trang chủ'))}</div>`
+    ${link('#review/n3/summary/' + item.id, bilingual('復習する', 'Ôn tập'))}${link(path(), bilingual('ホーム', 'Trang chủ'))}</div>`
 }
 
 function viewParams(hash) {
@@ -285,7 +291,7 @@ export function mountAdventure(root, ctx, { save, redraw }) {
   })
   function taskFor(index) {
     return index === 'reading'
-      ? { type: 'choice', expected: item.answer, hint: '本文の証拠を確認しよう。', feedback: item.understandingFeedback }
+      ? { type: 'choice', expected: item.answer, hint: item.hint, feedback: item.understandingFeedback }
       : item.tasks[index]
   }
   function saveDraft(event) {

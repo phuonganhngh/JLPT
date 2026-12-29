@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readFile } from 'node:fs/promises'
-import { activities, episodes, glosses, resolveN3Target, series, worlds } from '../src/n3-adventure-content.js'
+import { activities, adventureTargetNotes, episodes, glosses, resolveN3Target, series, worlds } from '../src/n3-adventure-content.js'
 import { canComplete, combineAdventure, freshAdventureRecord, loadLegacyAdventure, lunarPrediction, migrateAdventure,
   storeAdventureRecord, taskPassed, validAdventure } from '../src/n3-adventure-state.js'
 import { emptyState, enroll, validateBackup } from '../src/model.js'
@@ -21,8 +21,8 @@ test('the LXD retains stable episode and activity IDs and the published story qu
     assert.ok(ep.passage && ep.translation && ep.explanation && ep.writing.sample)
     assert.ok(ep.targets.every(label => glosses[label]))
   }
-  assert.equal(episodes.find(ep => ep.id === 'island-1').options[2], '目印を作り上げた。')
-  assert.match(episodes.find(ep => ep.id === 'mars-1').passage, /同じ速さ/)
+  assert.equal(episodes.find(ep => ep.id === 'island-1').options[2], '目印を作り上げ、安全な場所へ戻った。')
+  assert.match(episodes.find(ep => ep.id === 'mars-1').passage, /同じ初速/)
 })
 
 test('target resolution verifies ID, kind and exact textbook headword before following a valid alias', () => {
@@ -295,11 +295,52 @@ test('academic revision preserves existing answer indexes, task contracts and wr
   ])
   assert.deepEqual(actual,previous)
   for (const ep of episodes) {
-    assert.ok(ep.passage.length >= 150 && ep.passage.length <= 230,ep.id)
+    assert.ok(ep.passage.length >= 150 && ep.passage.length <= 300,ep.id)
     assert.ok(ep.understandingFeedback.length >= 50,ep.id)
     assert.equal(ep.options.length,3,ep.id)
   }
   const { horrorVocabulary,horrorGrammar } = await import('../src/n3-learning-content.js')
   for (const [label,note] of horrorVocabulary) assert.ok(note.usage.length >= 2,label)
   for (const [label,note] of horrorGrammar) assert.ok(note.examples.length >= 2 && note.choices[note.answer],label)
+})
+
+test('V3 episodes have source-grounded bilingual feedback and all target notes', () => {
+  const targets = new Set([...episodes, ...activities].flatMap(item => item.targets))
+  assert.equal(targets.size, 36)
+  assert.deepEqual(Object.keys(adventureTargetNotes).sort(), [...targets].sort())
+  assert.equal([...targets].filter(label => /^[～]|もし～/u.test(label)).length, 16)
+  for (const note of Object.values(adventureTargetNotes)) {
+    assert.equal(note.length, 2)
+    assert.ok(note.every(Boolean))
+  }
+  for (const episode of episodes) {
+    assert.ok(episode.hint && episode.writing.prompt && episode.writing.cue, episode.id)
+    assert.equal(new Set(episode.options).size, 3, episode.id)
+    for (const quote of episode.explanation.split('／')) {
+      assert.ok(episode.passage.includes(quote), episode.id + ': ' + quote)
+    }
+    assert.ok(episode.understandingFeedback.includes(episode.explanation), episode.id)
+  }
+  const finale = episodes.find(episode => episode.id === 'school-7')
+  for (const clue of ['録音', '糸', '電話の声', '明かり', '安全な道', '録画', '鍵', '誕生日', '卒業前']) {
+    assert.ok(finale.passage.includes(clue), clue)
+  }
+  const mars = episodes.find(episode => episode.id === 'mars-1')
+  assert.match(mars.passage, /空気の影響を無視し、同じ初速/)
+  assert.match(mars.passage, /質量は変わらない/)
+})
+
+ test('What-if preserves all four answer pairs and distinct consequences', () => {
+  const task = activities.find(item => item.id === 'what-if').tasks[0]
+  const consequences = []
+  for (let branch = 0; branch < 2; branch++) {
+    for (let action = 0; action < 2; action++) {
+      assert.ok(taskPassed(task, [branch, action]))
+      const consequence = task.consequences[branch][action]
+      assert.equal(typeof consequence, 'string')
+      assert.ok(consequence.length > 0)
+      consequences.push(consequence)
+    }
+  }
+  assert.equal(new Set(consequences).size, 4)
 })

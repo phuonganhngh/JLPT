@@ -1,0 +1,30 @@
+name: N3 browser regression
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Audit locked dependencies (diagnostic)
+        run: npm audit --json || true
+      - name: Audit production dependencies (diagnostic)
+        run: npm audit --omit=dev --json || true
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          npm run dev > /tmp/kitsune-vite.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/n3-adventure-smoke.mjs
