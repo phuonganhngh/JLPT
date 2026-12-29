@@ -166,15 +166,15 @@ export const activities = [
   activity('grammar-diary', '冒険日記', ['11-field-journal'], '～たまま', [
     order('窓を開けた後で部屋を出た。それから友人に会った。出来事を並べよう。', ['部屋を出た', '友人に会った', '窓を開けた'], [2, 0, 1], 'Xác định hành động trước khi rời phòng.', 'Mở cửa sổ → rời phòng → gặp bạn. ～前に／～後で／それから xác định thứ tự; ～まま diễn tả trạng thái giữ nguyên.'),
     { type: 'gap', prompt: '友人は窓を開けた（　）、部屋を出た。', expected: 'まま', hint: 'Chú ý trạng thái vẫn giữ nguyên trong lúc rời phòng.', feedback: '窓を開けたまま: cửa sổ vẫn mở khi người bạn rời phòng. ～てから chỉ thứ tự, không đảm bảo trạng thái vẫn giữ nguyên.' },
-  ], production('Viết một dòng nhật ký dùng まま.', '地図を持ったまま森に入った。', 'Kiểm tra trạng thái nào vẫn giữ nguyên.')),
+  ], production('Viết nhật ký về chuyến trở về quê trong 帰省の日: nhân vật ra ngoài trong trạng thái nào?', '時計を持ったまま外に出た。', 'Kiểm tra trạng thái nào vẫn giữ nguyên.')),
   activity('world-mystery', '世界の謎', ['04-adventure-map', '06-ancient-ruins'], '故郷 ～かもしれない', [
     { ...multi('二枚の地図で異なる情報をすべて選ぼう。', ['川に対する町の位置', '町の名前', '人口'], [0, 1], 'Chỉ chọn thông tin nhìn thấy trên cả hai bản đồ.', 'Vị trí so với sông và tên thị trấn khác nhau. Không có dữ liệu dân số; nguyên nhân khác biệt vẫn là giả thuyết.'), type: 'compare', maps: [
       { title: '古い地図', description: '川の東に町Aがある。', town: '町A', bank: 'east' },
       { title: '今の地図', description: '川の西に町Bがある。', town: '町B', bank: 'west' },
     ] },
-  ], production('Đề xuất một cách giải thích có thể đúng.', '昔は二つの町があったのかもしれない。', 'Phân biệt thông tin nhìn thấy với giả thuyết của bạn.')),
+  ], production('Đề xuất giả thuyết từ hai bản đồ và nêu tư liệu cần kiểm tra để xác minh.', '昔は二つの町があったのかもしれない。古い記録を調べたい。', 'Phân biệt thông tin nhìn thấy với giả thuyết của bạn.')),
   activity('what-if', 'もしもシリーズ', ['09-time-portal', '07-mars'], '故郷 生活 もし～たら', [
-    { type: 'branch', prompt: 'もしも…どんな行動を選ぶ？', options: ['100年前に行く', '月が消える'], branches: [['故郷の昔の生活を見る（当時の日記を探す）', '昔の駅を調べる（古い地図と比べる）'], ['潮の満ち引きを調べる（潮位を比べる）', '夜の明るさを比べる（月明かりの影響を考える）']], consequences: ['その時代の記録を探そう。', '変化を観察しよう。'], hint: 'Chọn một giả định rồi một hành động phù hợp để tìm hiểu hệ quả.', feedback: 'Cả hai hành động trong mỗi nhánh đều hợp lệ. Dùng もし～たら để mô tả điều kiện và giải thích hệ quả hoặc mục đích.' },
+    { type: 'branch', prompt: 'もしも…どんな行動を選ぶ？', options: ['100年前に行く', '月が消える'], branches: [['故郷の昔の生活を見る（当時の日記を探す）', '昔の駅を調べる（古い地図と比べる）'], ['潮の満ち引きを調べる（潮位を比べる）', '夜の明るさを比べる（月明かりの影響を考える）']], consequences: [['日記から昔の暮らしを知る手掛かりが得られる。', '地図から駅の位置や周辺の変化を調べられる。'], ['潮位の記録から潮の高さの差を比較できる。', '月明かりがない夜の明るさを予想できる。']], hint: 'Chọn một giả định rồi một hành động phù hợp để tìm hiểu hệ quả.', feedback: 'Cả hai hành động trong mỗi nhánh đều hợp lệ. Dùng もし～たら để mô tả điều kiện và giải thích hệ quả hoặc mục đích.' },
   ], production('Viết điều kiện và hệ quả dùng もし～たら、～たい hoặc ～だろう.', 'もし100年前に行けたら、故郷の昔の生活を見てみたい。', 'Kiểm tra cả điều kiện lẫn hệ quả.')),
   activity('yokai-guide', '妖怪図鑑', ['10-kitsune-mask'], '年上 目上 ～ふりをする', [
     sort('年齢と立場の表現を確認しよう。', ['年上', '目上'], ['年齢', '立場'], [0, 1], 'Phân biệt tuổi và vai vế.', '年上 là tuổi cao hơn; 目上 là vai vế cao hơn. Một người có thể thuộc một nhóm mà không thuộc nhóm còn lại.'),
