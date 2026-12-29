@@ -120,7 +120,7 @@ export async function checkDocumentImport(browser) {
     }, { source: textPdf(), docx })
     assert.deepEqual(result, { pdfText: 'Kitsune PDF check', docxText: 'Kitsune DOCX check', painted: true })
     assert.ok(workers.length, 'PDF worker was fetched')
-    for (const level of ['N1', 'N2']) {
+    for (const level of ['N1', 'N3']) {
       await page.goto(base + '#reading')
       await page.evaluate(level => sessionStorage.setItem('kitsune-active-level', level), level)
       await page.reload()
@@ -137,7 +137,12 @@ export async function checkDocumentImport(browser) {
         assert.equal(await text.inputValue(), expected)
       }
     }
-    console.log('PASS PDF worker, canvas rendering and PDF/DOCX file import on N1 and N2')
+    await page.evaluate(() => sessionStorage.setItem('kitsune-active-level', 'N2'))
+    await page.reload()
+    await page.locator('[data-action=level][data-value=N2][aria-pressed=true]').waitFor()
+    await page.locator('[data-dokkai]').waitFor()
+    assert.equal(await page.locator('#article-file').count(), 0)
+    console.log('PASS PDF worker, canvas rendering, N1/N3 PDF and DOCX import, and N2 Dokkai route')
   } finally {
     await page.close()
   }
