@@ -153,12 +153,12 @@ const activity = (id, title, art, targets, tasks, writing = null) => ({
 
 export const activities = [
   activity('mystery-file', '怪談ファイル', ['03-investigation-board', '05-detective-clues'], '～たまま ～はずだ', [
-    sort('観察したことと推測を分けよう。', ['ピアノの音が聞こえた。', '音楽室には誰もいなかった。', '額の横に細い糸のようなものが見えた。', '幽霊がいるのかもしれない。'], ['記録', '推測'], [0, 0, 0, 1], 'Chọn nhóm theo điều trực tiếp nghe, nhìn và điều chỉ suy đoán.', 'Ba câu đầu ghi lại quan sát. かもしれない nêu một khả năng; はずだ nêu kỳ vọng có căn cứ. Cả hai đều cần thêm chứng cứ để xác nhận.'),
-    { ...choose('幽霊だと断定せず、肖像画の仕掛けを疑う根拠を選ぼう。', ['A 音楽室には誰もいなかった。', 'B 額の横に細い糸のようなものが見えた。', 'C 幽霊がいるのかもしれない。'], 1, 'Tìm một quan sát ngay cạnh khung tranh.', 'Vật giống sợi chỉ cạnh khung tranh là dấu hiệu quan sát được; chưa chứng minh cơ cấu hoạt động thế nào.'), type: 'evidence' },
+    sort('観察したことと推測を分けよう。', ['ピアノの音が聞こえた。', '音楽室には誰もいなかった。', '額の横に細い糸のようなものが見えた。', '幽霊がいるはずだ。'], ['記録', '推測'], [0, 0, 0, 1], 'Chọn nhóm theo điều trực tiếp nghe, nhìn và điều chỉ suy đoán.', 'Ba câu đầu ghi lại quan sát. はずだ biểu thị suy luận hoặc kỳ vọng; câu cuối không phải quan sát trực tiếp.'),
+    { ...choose('幽霊だと断定せず、肖像画の仕掛けを疑う根拠を選ぼう。', ['A 音楽室のドアは開いたままだった。', 'B 額の横に細い糸のようなものが見えた。', 'C 幽霊がいるはずだ。'], 1, 'Tìm một quan sát ngay cạnh khung tranh; 開いたまま chỉ trạng thái cửa vẫn mở.', 'Vật giống sợi chỉ cạnh khung tranh là dấu hiệu quan sát được; chưa chứng minh cơ cấu hoạt động thế nào.'), type: 'evidence' },
   ]),
   activity('lunar-gravity', '科学シミュレーション', ['01-science-lab', '07-mars'], '約 ～より もし～たら', [
     { type: 'lunar', prompt: '月で物体に働く重力をkgfで予想しよう。', hint: 'Chia lực hấp dẫn trên Trái Đất cho sáu theo mô hình gần đúng.', feedback: 'Với cùng khối lượng, lực hấp dẫn ở Mặt Trăng khoảng 1/6 giá trị ở Trái Đất. Khi bỏ qua không khí và giữ cùng vận tốc ban đầu thẳng đứng, 月では地球より高く跳べる。' },
-    choose('同じ初速なら、月では地球（　）高く跳べる。', ['より', 'まで'], 0, 'Tìm từ giới thiệu mốc so sánh.', 'より giới thiệu mốc so sánh, ở đây là trọng lực Trái Đất.'),
+    choose('同じ初速なら、月では地球（　）高く跳べる。', ['より', 'まで'], 0, 'Tìm từ giới thiệu mốc so sánh.', 'より giới thiệu mốc so sánh là Trái Đất: với cùng vận tốc ban đầu, độ cao đạt được trên Mặt Trăng lớn hơn.'),
   ]),
   activity('escape-lock', '脱出ゲーム', ['02-cipher-box', '12-decoder-wheel'], '～てから', [
     { type: 'lock', prompt: '青は2、赤は5、白は8。赤は白より先に押す。青を押してから赤を押す。', options: ['青', '赤', '白'], expected: [0, 1, 2], hint: 'Ghép hai quan hệ trước–sau rồi đổi thứ tự màu sang số.', feedback: 'Mã 258: 青を押してから赤を押し、最後に白を押す。～てから chỉ hành động thứ nhất hoàn tất trước hành động thứ hai.' },
