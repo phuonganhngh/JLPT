@@ -61,7 +61,7 @@ export function taskView(task, index, answer, result) {
   else if (type === 'branch') control = `<div class="n3-fields"><label>場面 ${select('branch', options, answer?.[0])}</label>
     <div data-n3-branch-actions>${branchActions(task, answer?.[0], answer?.[1])}</div></div>`
   else control = `${comparisonCards(task)}${choices(options, answer, Array.isArray(task.expected))}`
-  const consequence = type === 'branch' && result ? task.consequences[answer?.[0]] : ''
+  const consequence = type === 'branch' && result ? task.consequences[answer?.[0]]?.[answer?.[1]] : ''
   return `<form class="n3-task n3-task-${type}" data-n3-task="${index}" novalidate>
     <fieldset><legend>${e(prompt)}</legend>${control}</fieldset>
     <div class="actions"><button type="submit" class="button primary">${label('確認', 'Kiểm tra')}</button><button class="button secondary" type="button" data-n3-hint>${label('ヒント', 'Gợi ý')}</button>
@@ -121,7 +121,7 @@ export function feedbackTask(form, task, answer, success) {
   if (success && task.type === 'branch') {
     const consequence = document.createElement('span')
     consequence.lang = 'ja'
-    consequence.textContent = ' ' + task.consequences[answer[0]]
+    consequence.textContent = ' ' + (task.consequences[answer[0]]?.[answer[1]] ?? '')
     status.append(consequence)
   }
   if (task.type === 'lunar') {
