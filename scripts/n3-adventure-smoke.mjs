@@ -11,6 +11,7 @@ try {
       const {freshAdventureRecord} = await import('/src/n3-adventure-state.js')
       const {emptyState} = await import('/src/model.js')
       const data = emptyState()
+      data.game ??= {focus:false}
       data.adventure = {version:1,episodes:{},activities:{}}
       const root = document.createElement('main')
       document.body.replaceChildren(root)
