@@ -195,8 +195,8 @@ export const horrorGrammar = new Map([
   [
     "～ふりをする",
     {
-      "connection": "V thể thường + ふりをする; Nのふりをする",
-      "tip": "Cố ý tạo vẻ ngoài khác thực tế; không phải hành động vô tình. V thể thường + ふり, gồm Vない và Vている; Nのふり.",
+      "connection": "V thể thường + ふりをする; Aイ thể thường + ふりをする; Aナな + ふりをする; Nの + ふりをする",
+      "tip": "Cố ý tạo vẻ ngoài khác thực tế; không phải hành động vô tình. V thể thường + ふり, gồm Vない và Vている. Với tính từ: 平気なふりをする (giả vờ không sao), 忙しいふりをする (giả vờ bận). Với danh từ: Nのふり.",
       "examples": [
         [
           "寝ている",
