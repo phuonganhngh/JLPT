@@ -21,7 +21,7 @@
         "passage": "卒業式まであと一週間。先輩と後輩は忘れ物を取りに夜の学校へ戻った。音楽室には誰もいないはずだったが、ピアノの音が聞こえた。先生を呼ぶと、先生は時計を見てからドアを開けた。その瞬間、音が突然止まった。部屋には誰もいなかったが、ピアノの近くに小さな黒い箱があった。先輩は手帳に記録した。後輩は怖くなったが、先輩は「まず何が起きたか確かめよう」と言った。",
         "translation": "Còn một tuần đến lễ tốt nghiệp. Tiền bối và hậu bối quay lại trường buổi tối lấy đồ quên. Đáng lẽ phòng nhạc không có ai nhưng có tiếng piano. Họ gọi thầy. Thầy nhìn đồng hồ rồi mở cửa; tiếng đàn đột ngột dừng. Không có ai, nhưng cạnh đàn có hộp đen nhỏ. Tiền bối ghi vào sổ. Hậu bối thấy sợ, nhưng tiền bối nói: “Trước hết hãy xác minh chuyện gì đã xảy ra.”",
         "hint": "Khi thầy mở cửa, hãy đối chiếu điều hai người nghe với điều họ nhìn thấy.",
-        "understandingFeedback": "「音が突然止まった／部屋には誰もいなかった」 — Tiếng đàn dừng và phòng trống là hai điều quan sát được.",
+        "understandingFeedback": "「音が突然止まった／部屋には誰もいなかった」 — Tiếng đàn dừng và phòng trống là hai điều quan sát được. Hộp đen mới là manh mối, chưa xác định được nguồn âm thanh.",
         "writing": {
           "prompt": "Viết hai câu đối chiếu dự đoán về phòng nhạc và điều thực sự nghe thấy.",
           "sample": "音楽室には誰もいないはずだった。しかし、突然音が聞こえた。",
@@ -46,7 +46,7 @@
         "passage": "肖像画の目がゆっくり動き出した。先輩は後輩に「気づかないふりをしよう」とささやいた。二人は通り過ぎ、少し離れた場所から観察した。額の横には細い糸のようなものが見えた。後輩は何かの仕掛けかもしれないと思った。絵の下には電話の絵が描かれた紙が落ちていた。すぐに額に触れると仕掛けを見失うかもしれない。二人は糸の位置も記録した。",
         "translation": "Mắt bức chân dung bắt đầu chuyển động. Tiền bối bảo hậu bối giả vờ không nhận ra. Họ đi ngang qua rồi đứng cách một đoạn để quan sát, thấy vật giống sợi chỉ cạnh khung. Hậu bối nghĩ có thể là cơ cấu được bố trí. Dưới tranh có giấy vẽ điện thoại. Nếu chạm ngay vào khung tranh, họ có thể bỏ lỡ cơ cấu. Hai người ghi lại cả vị trí sợi chỉ.",
         "hint": "Xem hai người làm gì ngay sau khi đi qua tranh.",
-        "understandingFeedback": "「少し離れた場所から観察した」 — Họ đã nhận ra mắt tranh chuyển động và giả vờ để có thể quan sát từ xa.",
+        "understandingFeedback": "「少し離れた場所から観察した」 — Họ giả vờ không nhận ra để quan sát từ xa và tránh làm mất dấu cơ cấu.",
         "writing": {
           "prompt": "Viết một câu đối chiếu điều đã nhận ra và hành vi giả vờ.",
           "sample": "気づいたが、気づかないふりをした。",
@@ -146,7 +146,7 @@
         "passage": "鏡の裏に鍵があった。鍵と同じ番号の教室に入ると、机の上は古い紙だらけだった。一枚だけ新しい紙があり、生年月日と「卒業前の最後の冒険」という言葉が書かれていた。後輩は今日が誰かの誕生日ではないかと考えた。先輩は日付を見て驚いたが、何も言わなかった。そのとき、眼鏡をかけた友人が箱を持って入ってきた。後輩は箱の中身を尋ねた。",
         "translation": "Sau gương có chìa khóa. Vào phòng cùng số với khóa, họ thấy bàn đầy giấy cũ. Một tờ mới ghi ngày tháng năm sinh và cuộc phiêu lưu cuối trước tốt nghiệp. Hậu bối nghĩ hôm nay có thể là sinh nhật ai đó. Bạn đeo kính mang hộp bước vào. Tiền bối ngạc nhiên khi thấy ngày tháng nhưng không nói gì; hậu bối hỏi trong hộp có gì.",
         "hint": "Đọc cả hai chi tiết trên tờ giấy mới.",
-        "understandingFeedback": "「生年月日と「卒業前の最後の冒険」」 — Ngày sinh và dòng nhắn gợi mục đích của cuộc phiêu lưu.",
+        "understandingFeedback": "「生年月日と『卒業前の最後の冒険』」 — Hai chi tiết gợi mối liên hệ với sinh nhật và lễ tốt nghiệp, nhưng chưa xác định được ngày sinh của ai.",
         "writing": {
           "prompt": "Miêu tả thứ phủ đầy mặt bàn trong lớp học.",
           "sample": "机の上は古い紙だらけだった。",
@@ -404,12 +404,12 @@
           "昔の友人と名乗ったので、その電話番号で本人確認をした。"
         ],
         "answer": 0,
-        "explanation": "電話はしていないという返事が来た",
+        "explanation": "以前から知っている連絡先で友人に確認すると",
         "assetKey": "ep-midnight-call",
         "passage": "ある夜、電話が突然鳴り出した。相手は昔の友人だと言ったが、私の名前を知らなかった。今の住所を聞かれた。友人なら名前を知っているはずだ。誰かが友人のふりをしているのかもしれない。住所を教えないまま電話を切った。翌日、以前から知っている連絡先で友人に確認すると、電話はしていないという返事が来た。私は知らない相手に個人情報を伝えず、確認できる連絡先を使うことの大切さを改めて感じた。",
         "translation": "Một đêm điện thoại reo. Người gọi tự nhận là bạn cũ nhưng không biết tên tôi và hỏi địa chỉ hiện tại. Nếu là bạn thì phải biết tên. Có thể ai đó giả làm bạn. Tôi cúp máy không cung cấp địa chỉ. Hôm sau xác minh qua liên hệ đã biết, bạn nói không gọi. Tôi một lần nữa nhận ra tầm quan trọng của việc không cung cấp thông tin cá nhân cho người lạ và sử dụng thông tin liên hệ có thể xác minh.",
-        "hint": "Tìm điều người kể xác minh qua liên hệ đã biết vào hôm sau.",
-        "understandingFeedback": "「電話はしていないという返事が来た」 — Người bạn thật xác nhận mình không gọi. Việc người gọi không biết tên chỉ là dấu hiệu ban đầu.",
+        "hint": "Đối chiếu dấu hiệu khiến nhân vật nghi ngờ với cách xác minh vào hôm sau.",
+        "understandingFeedback": "「以前から知っている連絡先で友人に確認すると」 — Nhân vật không cung cấp địa chỉ, dùng liên hệ đã biết để xác minh và nhận được câu trả lời rằng người bạn không gọi.",
         "writing": {
           "prompt": "Viết điều bạn kỳ vọng ở một người bạn thật khi gọi điện.",
           "sample": "友人なら名前を知っているはずだ。",
