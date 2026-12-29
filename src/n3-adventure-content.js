@@ -187,6 +187,6 @@ export const activities = [
   ]),
   activity('story-sequence', '連続ストーリー', [], '～て初めて ～だらけ ～出す', [
     order('七つの出来事を順に並べよう。', ['鏡', '教室', '電話', '音楽室', '最後の謎', '肖像画', '階段'], [3, 5, 2, 6, 0, 1, 4], 'Bắt đầu ở phòng nhạc; theo từng manh mối dẫn sang cảnh kế tiếp.', 'Phòng nhạc → chân dung → điện thoại → cầu thang → gương → lớp học → lời giải. Mỗi manh mối tạo căn cứ cho hành động kế tiếp.'),
-    choose('教室を開けられた理由は？', ['鏡の裏に鍵があった', '肖像画が動いた'], 0, 'Tìm vị trí phát hiện chìa khóa dùng để mở lớp.', 'Chìa khóa sau gương là điều kiện trực tiếp giúp mở lớp học; bức chân dung chuyển động chỉ là manh mối trước đó.'),
-  ], production('Giải thích bằng lời của bạn vì sao xem bản đồ giúp tìm được gương.', '地図を見て初めて、鏡の場所が分かった。', 'Nêu hành động và phát hiện theo đúng quan hệ.')),
+    choose('鏡の裏の発見が次の行動につながった理由は？', ['鏡の裏に鍵があった', '肖像画が動いた'], 0, 'Tìm vị trí phát hiện chìa khóa dùng để mở lớp.', 'Chìa khóa sau gương là điều kiện trực tiếp giúp mở lớp học; bức chân dung chuyển động chỉ là manh mối trước đó.'),
+  ], production('Giải thích bằng hai câu cách bản đồ dẫn đến gương và chìa khóa dẫn đến lớp học.', '地図を見て初めて、鏡の場所が分かった。鏡の裏の鍵で教室を開けた。', 'Dùng ～て初めて cho phát hiện; giải thích tiếp quan hệ giữa chìa khóa và lớp học.')),
 ]
