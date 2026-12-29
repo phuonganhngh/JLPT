@@ -295,7 +295,7 @@ test('academic revision preserves existing answer indexes, task contracts and wr
   ])
   assert.deepEqual(actual,previous)
   for (const ep of episodes) {
-    assert.ok(ep.passage.length >= 110 && ep.passage.length <= 300,ep.id)
+    assert.ok(ep.passage.length >= 150 && ep.passage.length <= 300,ep.id)
     assert.ok(ep.understandingFeedback.length >= 50,ep.id)
     assert.equal(ep.options.length,3,ep.id)
   }
@@ -328,4 +328,19 @@ test('V3 episodes have source-grounded bilingual feedback and all target notes',
   const mars = episodes.find(episode => episode.id === 'mars-1')
   assert.match(mars.passage, /空気の影響を無視し、同じ初速/)
   assert.match(mars.passage, /質量は変わらない/)
+})
+
+ test('What-if preserves all four answer pairs and distinct consequences', () => {
+  const task = activities.find(item => item.id === 'what-if').tasks[0]
+  const consequences = []
+  for (let branch = 0; branch < 2; branch++) {
+    for (let action = 0; action < 2; action++) {
+      assert.ok(taskPassed(task, [branch, action]))
+      const consequence = task.consequences[branch][action]
+      assert.equal(typeof consequence, 'string')
+      assert.ok(consequence.length > 0)
+      consequences.push(consequence)
+    }
+  }
+  assert.equal(new Set(consequences).size, 4)
 })
