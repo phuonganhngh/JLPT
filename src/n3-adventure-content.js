@@ -164,7 +164,7 @@ export const activities = [
     { type: 'lock', prompt: '青は2、赤は5、白は8。赤は白より先に押す。青を押してから赤を押す。', options: ['青', '赤', '白'], expected: [0, 1, 2], hint: 'Ghép hai quan hệ trước–sau rồi đổi thứ tự màu sang số.', feedback: 'Mã 258: 青を押してから赤を押し、最後に白を押す。～てから chỉ hành động thứ nhất hoàn tất trước hành động thứ hai.' },
   ], production('Viết thứ tự bấm xanh trước, đỏ sau.', '青を押してから赤を押す。', 'てから nối hai hành động theo thứ tự.')),
   activity('grammar-diary', '冒険日記', ['11-field-journal'], '～たまま', [
-    order('窓を開けた後で部屋を出た。それから友人に会った。出来事を並べよう。', ['部屋を出た', '友人に会った', '窓を開けた'], [2, 0, 1], 'Xác định hành động trước khi rời phòng.', 'Mở cửa sổ → rời phòng → gặp bạn. ～前に／～後で／それから xác định thứ tự; ～まま diễn tả trạng thái giữ nguyên.'),
+    order('窓を開けた後で部屋を出た。それから友人に会った。出来事を並べよう。', ['部屋を出た', '友人に会った', '窓を開けた'], [2, 0, 1], 'Xác định hành động trước khi rời phòng.', 'Mở cửa sổ → rời phòng → gặp bạn. ～後で／それから xác định thứ tự; ～まま diễn tả trạng thái giữ nguyên.'),
     { type: 'gap', prompt: '友人は窓を開けた（　）、部屋を出た。', expected: 'まま', hint: 'Chú ý trạng thái vẫn giữ nguyên trong lúc rời phòng.', feedback: '窓を開けたまま: cửa sổ vẫn mở khi người bạn rời phòng. ～てから chỉ thứ tự, không đảm bảo trạng thái vẫn giữ nguyên.' },
   ], production('Viết nhật ký về chuyến trở về quê trong 帰省の日: nhân vật ra ngoài trong trạng thái nào?', '時計を持ったまま外に出た。', 'Kiểm tra trạng thái nào vẫn giữ nguyên.')),
   activity('world-mystery', '世界の謎', ['04-adventure-map', '06-ancient-ruins'], '故郷 ～かもしれない', [
@@ -178,7 +178,7 @@ export const activities = [
   ], production('Viết điều kiện và hệ quả dùng もし～たら、～たい hoặc ～だろう.', 'もし100年前に行けたら、故郷の昔の生活を見てみたい。', 'Kiểm tra cả điều kiện lẫn hệ quả.')),
   activity('yokai-guide', '妖怪図鑑', ['10-kitsune-mask'], '年上 目上 ～ふりをする', [
     sort('年齢と立場の表現を確認しよう。', ['年上', '目上'], ['年齢', '立場'], [0, 1], 'Phân biệt tuổi và vai vế.', '年上 là tuổi cao hơn; 目上 là vai vế cao hơn. Một người có thể thuộc một nhóm mà không thuộc nhóm còn lại.'),
-  ], production('Tạo hồ sơ yêu quái hư cấu: đặt tên, nơi sống và đặc điểm dùng ～ふりをする.', '名前：森の狐（架空）／住む場所：森の神社の近く／特徴：眠っているふりをして旅人を観察する。', 'Nêu đủ ba trường; đặc điểm cho thấy sự khác biệt giữa bản chất và vẻ ngoài: Nのふり hoặc V thể thường + ふり.', ['名前', '住む場所', '特徴'])),
+  ], production('Tạo hồ sơ yêu quái hư cấu: đặt tên, nơi sống và đặc điểm dùng ～ふりをする.', '名前：森の狐（架空）／住む場所：森の神社の近く／特徴：眠っているふりをして旅人を観察する。', 'Nêu đủ ba trường; đặc điểm cho thấy sự khác biệt giữa bản chất và vẻ ngoài: Nのふり, V/Aイ thể thường + ふり hoặc Aナな + ふり.', ['名前', '住む場所', '特徴'])),
   activity('future-news', '未来ニュース', ['ep-future-world'], '生活 ～がち 友人', [
     sort('架空のニュース：ロボットが家事をするようになった。利点と課題を分けよう。', ['運動不足になりがちだ', '自由な時間が増える'], ['利点', '課題'], [1, 0], 'Tách lợi ích về thời gian và nguy cơ cho sức khỏe.', 'Thời gian rảnh là lợi ích tiềm năng; ít vận động là nguy cơ giả định. ～がち không đồng nghĩa với 必ず.'),
   ], production('Viết tiêu đề và một câu dùng 生活 cùng がち hoặc 友人.', '見出し：ロボットで家事の時間が減少／本文：便利な生活でも運動不足になりがちだ。', 'Kiểm tra tiêu đề nêu lợi ích trong bản tin hư cấu; câu thân bài dùng がち để nêu xu hướng, không khẳng định chắc chắn.', ['見出し', '本文'])),

@@ -21,7 +21,8 @@ test('the LXD retains stable episode and activity IDs and the published story qu
     assert.ok(ep.passage && ep.translation && ep.explanation && ep.writing.sample)
     assert.ok(ep.targets.every(label => glosses[label]))
   }
-  assert.equal(episodes.find(ep => ep.id === 'island-1').options[2], '目印を作り上げ、安全な場所へ戻った。')
+  assert.equal(episodes.find(ep => ep.id === 'island-1').answer, 2)
+  assert.equal(episodes.find(ep => ep.id === 'island-1').options[2], '危険な岩場へ一人で行かず、安全な海岸で協力して目印を完成させた。')
   assert.match(episodes.find(ep => ep.id === 'mars-1').passage, /同じ初速/)
 })
 

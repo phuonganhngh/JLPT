@@ -9,11 +9,11 @@
       {
         "id": "school-1",
         "title": "誰もいない音楽室",
-        "question": "二人が確かめた事実はどれか。",
+        "question": "二人が確認した事実と、まだ分からないことの組み合わせはどれか。",
         "options": [
-          "ドアを開けると、ピアノの音が大きくなった。",
-          "音が止まり、部屋には誰もいなかった。",
-          "部屋の中でピアノを弾く人を見つけた。"
+          "音が止まったことは確認したが、部屋に人がいるかは分からない。",
+          "音が止まり、部屋には誰もいなかったが、音の原因はまだ分からない。",
+          "黒い箱を見つけ、その箱から音が出たことも確認した。"
         ],
         "answer": 1,
         "explanation": "音が突然止まった／部屋には誰もいなかった",
@@ -21,7 +21,7 @@
         "passage": "卒業式まであと一週間。先輩と後輩は忘れ物を取りに夜の学校へ戻った。音楽室には誰もいないはずだったが、ピアノの音が聞こえた。先生を呼ぶと、先生は時計を見てからドアを開けた。その瞬間、音が突然止まった。部屋には誰もいなかったが、ピアノの近くに小さな黒い箱があった。先輩は手帳に記録した。後輩は怖くなったが、先輩は「まず何が起きたか確かめよう」と言った。",
         "translation": "Còn một tuần đến lễ tốt nghiệp. Tiền bối và hậu bối quay lại trường buổi tối lấy đồ quên. Đáng lẽ phòng nhạc không có ai nhưng có tiếng piano. Họ gọi thầy. Thầy nhìn đồng hồ rồi mở cửa; tiếng đàn đột ngột dừng. Không có ai, nhưng cạnh đàn có hộp đen nhỏ. Tiền bối ghi vào sổ. Hậu bối thấy sợ, nhưng tiền bối nói: “Trước hết hãy xác minh chuyện gì đã xảy ra.”",
         "hint": "Khi thầy mở cửa, hãy đối chiếu điều hai người nghe với điều họ nhìn thấy.",
-        "understandingFeedback": "「音が突然止まった／部屋には誰もいなかった」 — Tiếng đàn dừng và phòng trống là hai điều quan sát được.",
+        "understandingFeedback": "「音が突然止まった／部屋には誰もいなかった」 — Tiếng đàn dừng và phòng trống là hai điều quan sát được. Hộp đen mới là manh mối, chưa xác định được nguồn âm thanh.",
         "writing": {
           "prompt": "Viết hai câu đối chiếu dự đoán về phòng nhạc và điều thực sự nghe thấy.",
           "sample": "音楽室には誰もいないはずだった。しかし、突然音が聞こえた。",
@@ -34,11 +34,11 @@
       {
         "id": "school-2",
         "title": "動く肖像画",
-        "question": "気づかないふりをした目的は何か。",
+        "question": "二人がすぐに額に触れなかった理由は何か。",
         "options": [
-          "額を外して裏を調べるため。",
-          "離れた場所から観察するため。",
-          "すぐ家に帰るため。"
+          "糸が電話につながっていると確認できたから。",
+          "仕掛けの手掛かりを失わず、離れて観察するため。",
+          "電話の絵が仕掛けの正体を説明していたから。"
         ],
         "answer": 1,
         "explanation": "少し離れた場所から観察した",
@@ -46,7 +46,7 @@
         "passage": "肖像画の目がゆっくり動き出した。先輩は後輩に「気づかないふりをしよう」とささやいた。二人は通り過ぎ、少し離れた場所から観察した。額の横には細い糸のようなものが見えた。後輩は何かの仕掛けかもしれないと思った。絵の下には電話の絵が描かれた紙が落ちていた。すぐに額に触れると仕掛けを見失うかもしれない。二人は糸の位置も記録した。",
         "translation": "Mắt bức chân dung bắt đầu chuyển động. Tiền bối bảo hậu bối giả vờ không nhận ra. Họ đi ngang qua rồi đứng cách một đoạn để quan sát, thấy vật giống sợi chỉ cạnh khung. Hậu bối nghĩ có thể là cơ cấu được bố trí. Dưới tranh có giấy vẽ điện thoại. Nếu chạm ngay vào khung tranh, họ có thể bỏ lỡ cơ cấu. Hai người ghi lại cả vị trí sợi chỉ.",
         "hint": "Xem hai người làm gì ngay sau khi đi qua tranh.",
-        "understandingFeedback": "「少し離れた場所から観察した」 — Họ đã nhận ra mắt tranh chuyển động và giả vờ để có thể quan sát từ xa.",
+        "understandingFeedback": "「少し離れた場所から観察した」 — Họ giả vờ không nhận ra để quan sát từ xa và tránh làm mất dấu cơ cấu.",
         "writing": {
           "prompt": "Viết một câu đối chiếu điều đã nhận ra và hành vi giả vờ.",
           "sample": "気づいたが、気づかないふりをした。",
@@ -59,11 +59,11 @@
       {
         "id": "school-3",
         "title": "夜中の電話",
-        "question": "相手について言えることは何か。",
+        "question": "電話の相手について、この時点でどこまで判断できるか。",
         "options": [
-          "声に聞き覚えはあるが、誰かは分からない。",
-          "相手は名前を名乗ったが、声に聞き覚えがない。",
-          "二人は声を聞いてすぐ相手の名前が分かった。"
+          "知っている人の可能性はあるが、誰かはまだ特定できない。",
+          "鏡の場所を知っているので、先生だと判断できる。",
+          "名前を言わなかったので、知らない人だと判断できる。"
         ],
         "answer": 0,
         "explanation": "声には聞き覚えがあったが、誰かは分からなかった",
@@ -84,11 +84,11 @@
       {
         "id": "school-4",
         "title": "消えた階段",
-        "question": "なぜ別の道を選んだか。",
+        "question": "先輩の判断を最もよく説明しているのはどれか。",
         "options": [
-          "電話をかけた相手を一階で待つため。",
-          "暗い階段の先で地図を探すため。",
-          "暗い階段を避け、安全に二階へ行くため。"
+          "鏡を探すよりも、電話の相手を待つことを優先した。",
+          "紙の指示があれば、地図を確認しなくても安全だと考えた。",
+          "目的地は変えず、足元が見える安全な道を選んだ。"
         ],
         "answer": 2,
         "explanation": "明るい廊下を通って二階へ行く道",
@@ -109,11 +109,11 @@
       {
         "id": "school-5",
         "title": "鏡の中の世界",
-        "question": "普通の鏡ではないと考える根拠は何か。",
+        "question": "録画ではないかという推測を最も強く支える事実は何か。",
         "options": [
-          "鏡の前で友人と直接会ったこと。",
-          "友人の映像が同じ動きを繰り返していたこと。",
-          "友人の映像が二人と同じように手を振ったこと。"
+          "地図と廊下の番号が一致していたこと。",
+          "二人の動きに関係なく、映像が同じ動きを繰り返したこと。",
+          "鏡の横に裏側を指す矢印があったこと。"
         ],
         "answer": 1,
         "explanation": "友人の映像は同じ動きを繰り返していた",
@@ -134,11 +134,11 @@
       {
         "id": "school-6",
         "title": "秘密の教室",
-        "question": "新しい紙が特別な手がかりなのはなぜか。",
+        "question": "新しい紙から、この時点で何が推測できるか。",
         "options": [
-          "日付と冒険の目的に関係する言葉があるから。",
-          "地図と二階への道順が描かれているから。",
-          "電話の相手の名前と住所が書かれているから。"
+          "冒険が誰かの誕生日や卒業前の出来事に関係している可能性がある。",
+          "紙に書かれた日付が卒業式の日だと確認できる。",
+          "箱を持ってきた友人の誕生日だと確認できる。"
         ],
         "answer": 0,
         "explanation": "生年月日と「卒業前の最後の冒険」",
@@ -146,7 +146,7 @@
         "passage": "鏡の裏に鍵があった。鍵と同じ番号の教室に入ると、机の上は古い紙だらけだった。一枚だけ新しい紙があり、生年月日と「卒業前の最後の冒険」という言葉が書かれていた。後輩は今日が誰かの誕生日ではないかと考えた。先輩は日付を見て驚いたが、何も言わなかった。そのとき、眼鏡をかけた友人が箱を持って入ってきた。後輩は箱の中身を尋ねた。",
         "translation": "Sau gương có chìa khóa. Vào phòng cùng số với khóa, họ thấy bàn đầy giấy cũ. Một tờ mới ghi ngày tháng năm sinh và cuộc phiêu lưu cuối trước tốt nghiệp. Hậu bối nghĩ hôm nay có thể là sinh nhật ai đó. Bạn đeo kính mang hộp bước vào. Tiền bối ngạc nhiên khi thấy ngày tháng nhưng không nói gì; hậu bối hỏi trong hộp có gì.",
         "hint": "Đọc cả hai chi tiết trên tờ giấy mới.",
-        "understandingFeedback": "「生年月日と「卒業前の最後の冒険」」 — Ngày sinh và dòng nhắn gợi mục đích của cuộc phiêu lưu.",
+        "understandingFeedback": "「生年月日と「卒業前の最後の冒険」」 — Hai chi tiết gợi mối liên hệ với sinh nhật và lễ tốt nghiệp, nhưng chưa xác định được ngày sinh của ai.",
         "writing": {
           "prompt": "Miêu tả thứ phủ đầy mặt bàn trong lớp học.",
           "sample": "机の上は古い紙だらけだった。",
@@ -159,10 +159,10 @@
       {
         "id": "school-7",
         "title": "最後の謎",
-        "question": "友人の目的は何か。",
+        "question": "生年月日の紙と箱の中身を合わせて考えると、友人の目的は何か。",
         "options": [
-          "二人に学校で一人で過ごさせるため。",
-          "卒業式の日を二人に知らせるため。",
+          "昔の写真を使って卒業式の日程を知らせるため。",
+          "先生と協力して学校の不思議を本物だと信じさせるため。",
           "先輩の誕生日を祝い、卒業前の思い出を作るため。"
         ],
         "answer": 2,
@@ -227,11 +227,11 @@
       {
         "id": "ancient-city-1",
         "title": "故郷の地図",
-        "question": "資料から言えることは何か。",
+        "question": "地図、記録、写真を合わせた判断として最も適切なのはどれか。",
         "options": [
-          "昔の町の一部が地下に残っている可能性がある。",
-          "昔の町全体が地下にあると証明できた。",
-          "古い地図と今の地図では川の位置が同じだった。"
+          "昔の町の一部が地下に残る可能性があり、さらに調査が必要だ。",
+          "石の壁の写真があるので、町全体の位置が確定した。",
+          "川の位置が変わったので、町が埋まった原因は川だと証明できた。"
         ],
         "answer": 0,
         "explanation": "地下に残っているかもしれない",
@@ -261,19 +261,19 @@
       {
         "id": "yokai-1",
         "title": "年上の案内人",
-        "question": "狐が眠っているふりをするのはなぜか。",
+        "question": "知り合いの話をどう理解するのが適切か。",
         "options": [
-          "旅人に石像を動かしてもらうため。",
-          "旅人の様子を観察するため。",
-          "旅人に道を尋ねるため。"
+          "石像が動いたという実際の観察記録だ。",
+          "旅人を観察して助ける狐を描いた創作で、人を助ける大切さを伝えている。",
+          "昔から伝わる伝説であることが確認された話だ。"
         ],
         "answer": 1,
-        "explanation": "眠っているふりをして旅人を観察する",
+        "explanation": "自分で作った物語／人を助ける大切さ",
         "assetKey": "ep-yokai",
         "passage": "年上の知り合いが森の神社を案内してくれた。狐の石像の前で、自分で作った物語を聞かせてくれた。物語の狐は眠っているふりをして旅人を観察する。道に迷った人を明るい道へ案内するという。石像が本当に動くわけではないが、物語を通じて人を助ける大切さを考えた。私はその話が昔から伝わる伝説なのか尋ねた。知り合いは「これは私が考えた話だよ」と答えた。",
         "translation": "Người quen lớn tuổi dẫn tôi đến đền trong rừng và kể truyện tự sáng tác trước tượng cáo. Cáo giả vờ ngủ để quan sát khách, dẫn người lạc đến đường sáng. Tượng không thực sự chuyển động; truyện gợi suy nghĩ về việc giúp người. Tôi hỏi đó có phải truyền thuyết lưu truyền từ xưa không. Người quen đáp: “Đây là chuyện tôi tự nghĩ ra.”",
-        "hint": "Tìm động từ chỉ hành động của cáo trong câu chuyện hư cấu.",
-        "understandingFeedback": "「眠っているふりをして旅人を観察する」 — Trong truyện hư cấu, cáo giả vờ ngủ để quan sát khách qua đường.",
+        "hint": "Phân biệt nội dung câu chuyện với nguồn gốc và thông điệp của nó.",
+        "understandingFeedback": "「自分で作った物語／人を助ける大切さ」 — Đây là truyện sáng tác về việc quan sát và giúp đỡ người đi đường, không phải truyền thuyết đã được xác minh.",
         "writing": {
           "prompt": "Viết cáo giả vờ làm gì và thực sự làm gì trong truyện.",
           "sample": "狐は眠っているふりをして旅人を観察する。",
@@ -363,19 +363,19 @@
       {
         "id": "island-1",
         "title": "仲間との約束",
-        "question": "日暮れまでに何を終えたか。",
+        "question": "二人の約束は救助を待つ行動にどう影響したか。",
         "options": [
-          "船を修理して島を出た。",
-          "救助船に乗って海岸を離れた。",
-          "目印を作り上げ、安全な場所へ戻った。"
+          "船の修理を優先し、別々の場所で作業した。",
+          "目印を作ることをやめ、岩場で救助を待った。",
+          "危険な岩場へ一人で行かず、安全な海岸で協力して目印を完成させた。"
         ],
         "answer": 2,
-        "explanation": "日が暮れる前に安全な場所へ戻った",
+        "explanation": "約束を思い出し、一緒に安全な海岸で作業を続けた",
         "assetKey": "ep-desert-island",
         "passage": "友人と島へ来たが、船が故障した。二人は一人で危険な場所へ行かないと約束した。水を確認してから海岸で木を集め始めた。救助する人から見える場所に大きな目印を作り上げた。日が暮れる前に安全な場所へ戻った。翌朝、目印に気づいた救助船が近づいてきた。二人は無事に島を出た。途中で友人が遠くの岩場へ行こうとしたが、二人は約束を思い出し、一緒に安全な海岸で作業を続けた。",
         "translation": "Tôi cùng bạn đến đảo nhưng thuyền hỏng. Hai người hứa không đi một mình đến nơi nguy hiểm. Kiểm tra nước rồi bắt đầu gom gỗ trên bờ biển. Họ hoàn thành dấu hiệu lớn dễ thấy với người cứu hộ. Trước tối họ về nơi an toàn. Sáng hôm sau tàu cứu hộ thấy dấu hiệu và đến gần. Họ rời đảo an toàn. Giữa chừng người bạn định đến bãi đá xa, nhưng cả hai nhớ lời hứa và tiếp tục làm việc cùng nhau trên bờ biển an toàn.",
-        "hint": "Tìm mốc trước khi trời tối và phân biệt với sáng hôm sau.",
-        "understandingFeedback": "「日が暮れる前に安全な場所へ戻った」 — Họ hoàn thành dấu hiệu rồi trở về nơi an toàn; được cứu vào sáng hôm sau.",
+        "hint": "Đối chiếu lời hứa ban đầu với quyết định khi người bạn định đến bãi đá.",
+        "understandingFeedback": "「約束を思い出し、一緒に安全な海岸で作業を続けた」 — Lời hứa giúp họ tránh tách nhau ở nơi nguy hiểm và hoàn thành công việc an toàn.",
         "writing": {
           "prompt": "Viết việc họ hoàn thành trước khi trời tối.",
           "sample": "日が暮れる前に目印を作り上げた。",
@@ -397,19 +397,19 @@
       {
         "id": "midnight-call-1",
         "title": "知らない声",
-        "question": "翌日確認できたことは何か。",
+        "question": "主人公の判断と翌日の確認を合わせて考えると、適切なのはどれか。",
         "options": [
-          "電話をかけたのは本当の友人ではなかった。",
-          "電話は古い連絡先にかかってきた。",
-          "本当の友人が私に住所を尋ねた。"
+          "名前を知らないことを疑う手掛かりとし、既知の連絡先で本人に確認した。",
+          "住所を聞かれた時点で相手の正体まで特定できた。",
+          "昔の友人と名乗ったので、その電話番号で本人確認をした。"
         ],
         "answer": 0,
-        "explanation": "電話はしていないという返事が来た",
+        "explanation": "以前から知っている連絡先で友人に確認すると",
         "assetKey": "ep-midnight-call",
         "passage": "ある夜、電話が突然鳴り出した。相手は昔の友人だと言ったが、私の名前を知らなかった。今の住所を聞かれた。友人なら名前を知っているはずだ。誰かが友人のふりをしているのかもしれない。住所を教えないまま電話を切った。翌日、以前から知っている連絡先で友人に確認すると、電話はしていないという返事が来た。私は知らない相手に個人情報を伝えず、確認できる連絡先を使うことの大切さを改めて感じた。",
         "translation": "Một đêm điện thoại reo. Người gọi tự nhận là bạn cũ nhưng không biết tên tôi và hỏi địa chỉ hiện tại. Nếu là bạn thì phải biết tên. Có thể ai đó giả làm bạn. Tôi cúp máy không cung cấp địa chỉ. Hôm sau xác minh qua liên hệ đã biết, bạn nói không gọi. Tôi một lần nữa nhận ra tầm quan trọng của việc không cung cấp thông tin cá nhân cho người lạ và sử dụng thông tin liên hệ có thể xác minh.",
-        "hint": "Tìm điều người kể xác minh qua liên hệ đã biết vào hôm sau.",
-        "understandingFeedback": "「電話はしていないという返事が来た」 — Người bạn thật xác nhận mình không gọi. Việc người gọi không biết tên chỉ là dấu hiệu ban đầu.",
+        "hint": "Đối chiếu dấu hiệu khiến nhân vật nghi ngờ với cách xác minh vào hôm sau.",
+        "understandingFeedback": "「以前から知っている連絡先で友人に確認すると」 — Nhân vật không cung cấp địa chỉ, dùng liên hệ đã biết để xác minh và nhận được câu trả lời rằng người bạn không gọi.",
         "writing": {
           "prompt": "Viết điều bạn kỳ vọng ở một người bạn thật khi gọi điện.",
           "sample": "友人なら名前を知っているはずだ。",
@@ -465,19 +465,19 @@
       {
         "id": "customs-1",
         "title": "あいさつの違い",
-        "question": "主人公はどうしたか。",
+        "question": "交流会での経験から主人公が得た考えは何か。",
         "options": [
-          "相手の生年月日を確かめた。",
-          "相手をすぐ名前で呼んだ。",
-          "丁寧にあいさつして、希望する呼び方を確認した。"
+          "海外では目上の人を必ず名前で呼ぶべきだ。",
+          "年上の人は同じ立場でも必ず目上として扱うべきだ。",
+          "年齢だけで決めず、関係や場面に応じて相手の希望も確認する。"
         ],
         "answer": 2,
-        "explanation": "丁寧にあいさつし、希望する呼び方を聞いた",
+        "explanation": "相手との関係や場面によって変わる／年齢だけで話し方を決めない",
         "assetKey": "ep-world-customs",
         "passage": "海外から帰国した友人と交流会に参加した。友人は以前住んでいた町では目上の人を名前で呼ぶ場面もあったと話した。年上の参加者に会い、私は話し方に迷った。友人は「相手との関係や場面によって変わるよ」と教えてくれた。私はまず丁寧にあいさつし、希望する呼び方を聞いた。相手は年上だったが、同じ立場の参加者だった。私は年齢だけで話し方を決めないことも大切だと感じた。",
         "translation": "Tôi cùng bạn vừa về nước tham gia giao lưu. Bạn kể nơi từng sống có lúc gọi người vai vế cao hơn bằng tên. Gặp người lớn tuổi, tôi phân vân cách nói. Bạn bảo tùy quan hệ và hoàn cảnh. Tôi chào lịch sự rồi hỏi cách xưng hô họ muốn. Người kia lớn tuổi hơn nhưng có cùng vai trò người tham dự. Tôi nhận thấy không nên quyết định cách nói chỉ dựa vào tuổi.",
-        "hint": "Đọc hai hành động của nhân vật ở cuối đoạn.",
-        "understandingFeedback": "「丁寧にあいさつし、希望する呼び方を聞いた」 — Nhân vật chào lịch sự rồi hỏi cách gọi đối phương mong muốn.",
+        "hint": "Liên hệ lời khuyên của người bạn với nhận xét cuối bài.",
+        "understandingFeedback": "「相手との関係や場面によって変わる／年齢だけで話し方を決めない」 — Không chỉ dựa vào tuổi; cần xem quan hệ, hoàn cảnh và cách xưng hô đối phương mong muốn.",
         "writing": {
           "prompt": "Viết cách chào thay đổi tùy yếu tố nào.",
           "sample": "あいさつの仕方は場面によって変わる。",
