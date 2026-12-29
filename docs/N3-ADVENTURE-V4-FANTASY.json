@@ -1,5 +1,5 @@
 {
-  "version": "V4.03A",
+  "version": "V4.03A.1",
   "scope": "fantasy",
   "status": "editorial-review",
   "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
@@ -14,7 +14,8 @@
     "existingReadingAndChallengeAnswerContracts": "unchanged",
     "existingWriting": "Replacement prompts are editorial only. Runtime adoption should preserve completed and in-progress V3.1 work by retaining the original task for stored records or using a versioned writing task. Do not display an old draft as a submission for a different prompt.",
     "newEpisodesArtwork": "No new artwork keys assigned in this editorial dataset. Existing episode and series artwork references are retained.",
-    "targets": "Reuse V3.1 resolver labels and existing curriculum mappings. No new curriculum IDs."
+    "targets": "Reuse V3.1 resolver labels and existing curriculum mappings. No new curriculum IDs.",
+    "challengeExtensions": "Editorial extensions only. Persist new challenge results by extension ID and revision if adopted. Keep the existing task-index namespace and saved answers intact; legacy tasks remain bound to their original source revision."
   },
   "series": [
     {
@@ -89,6 +90,27 @@
             "Sai. Vị trí ga giống nhau là điều nhân vật thấy khi cầm đồng hồ ra ngoài; đoạn văn không nói ảnh chứng minh điều đó.",
             "Đúng. 「その店が昔本当にあったと分かった」 xác nhận cửa hàng có tên ấy từng tồn tại.",
             "Sai. 「時計の秘密はまだ分からない」 cho thấy nhân vật chưa biết cơ chế của đồng hồ."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "time-travel-1-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "冒険日記：駅の場所は変わっていなかった。駅前には見たことのない店があった。時計が止まると、景色は元に戻った。祖父の写真：日記に書いた名前と同じ店が写っている。",
+                "vi": "Nhật ký: Vị trí ga không đổi. Trước ga có cửa hàng chưa từng thấy. Khi đồng hồ dừng, cảnh vật trở lại như cũ. Ảnh của ông: có cửa hàng trùng tên ghi trong nhật ký."
+              },
+              "prompt": "次に調べることとして、最も適切なのはどれか。",
+              "options": [
+                "駅が昔から移動していないと結論を出す。",
+                "写真が撮られた時期と店の歴史を調べる。",
+                "時計で自由に過去へ行けると判断する。"
+              ],
+              "expected": 1,
+              "hint": "写真だけで何が分かるか。",
+              "feedback": "Ảnh xác nhận cửa hàng từng tồn tại, không xác nhận lịch sử vị trí ga hay khả năng du hành thời gian. Cần kiểm tra thời điểm chụp và lịch sử cửa hàng."
+            }
           ]
         },
         {
@@ -97,17 +119,17 @@
           "title": "過去からの手紙",
           "titleVi": "Lá thư từ quá khứ",
           "setting": "fiction",
-          "passage": "祖父の写真の裏から、古い手紙が出てきた。手紙には「駅前の時計店は、広場を作るため、来月閉店する」と書いてあった。写真には店の名前と、落ちかけた看板が写っている。資料館で当時の新聞を調べると、店は翌月に閉まり、その場所が本当に広場になったと分かった。一方、「店の時計は夕方五時に止まったままだった」という店主の話は手紙にしかない。日記に書いた時刻も五時だった。私は、祖父の時計がその日の景色を見せたのかもしれないと思った。次に時計が動き出したら、看板の近くをよく見よう。",
-          "translation": "Tôi tìm thấy một lá thư cũ sau bức ảnh của ông. Thư viết cửa hàng đồng hồ trước ga sẽ đóng cửa vào tháng sau để nhường chỗ cho quảng trường. Trong ảnh có tên cửa hàng và tấm biển hiệu sắp rơi. Tra báo thời đó ở nhà tư liệu, tôi xác nhận cửa hàng đóng vào tháng kế tiếp và nơi ấy thật sự thành quảng trường. Riêng lời chủ tiệm kể rằng đồng hồ ở tiệm vẫn dừng ở năm giờ chiều chỉ xuất hiện trong thư. Giờ tôi ghi trong nhật ký cũng là năm giờ. Tôi nghĩ có lẽ đồng hồ của ông đã cho tôi thấy cảnh ngày ấy. Lần tới khi đồng hồ chạy, tôi sẽ nhìn kỹ khu vực gần biển hiệu.",
+          "passage": "祖父の写真の裏から、古い手紙が出てきた。手紙には「駅前の時計店は来月閉店する。あの日のことを忘れないため、この時計を作った」と書いてあった。写真には店の名前と、落ちかけた看板が写っている。資料館で昔の新聞を調べると、店は翌月に閉まり、その場所が広場になったと分かった。手紙には、看板が落ちた日の午後五時に店の時計が止まったとも書いてあった。日記の時刻も五時だった。時計の裏をよく見ると、写真の店と同じ名前が刻まれていた。祖父は何を忘れたくなかったのだろう。次に時計が動き出したら、看板の近くを調べよう。",
+          "translation": "Tôi tìm thấy một lá thư cũ phía sau bức ảnh của ông. Trong thư viết: “Cửa hàng đồng hồ trước ga sẽ đóng cửa vào tháng sau. Tôi đã làm chiếc đồng hồ này để không quên chuyện xảy ra ngày hôm ấy.” Trong ảnh có tên cửa hàng và một tấm biển hiệu sắp rơi. Khi tra cứu báo cũ tại nhà tư liệu, tôi biết cửa hàng đã đóng cửa vào tháng kế tiếp và nơi ấy trở thành quảng trường. Thư còn kể rằng đồng hồ của cửa hàng đã dừng lúc năm giờ chiều vào ngày tấm biển rơi xuống. Thời điểm ghi trong nhật ký cũng là năm giờ. Nhìn kỹ mặt sau chiếc đồng hồ, tôi thấy tên cửa hàng giống trong bức ảnh được khắc trên đó. Ông đã không muốn quên chuyện gì? Lần tới khi đồng hồ bắt đầu chạy, tôi sẽ tìm hiểu khu vực gần tấm biển.",
           "question": "新聞で確認できたことは何か。",
           "options": [
-            "店の時計が五時に止まったままだったこと。",
+            "看板が落ちた日の午後五時に時計が止まったこと。",
             "閉店後、店があった場所が広場になったこと。",
-            "祖父の時計がその日の景色を見せたこと。"
+            "祖父が過去へ戻るために時計を作ったこと。"
           ],
           "answer": 1,
-          "explanation": "店は翌月に閉まり、その場所が本当に広場になったと分かった",
-          "hint": "Gạch chân chi tiết đứng sau 新聞を調べると, rồi so với thông tin chỉ xuất hiện trong thư.",
+          "explanation": "店は翌月に閉まり、その場所が広場になったと分かった",
+          "hint": "新聞と手紙の情報を区別しよう。",
           "tasks": [
             {
               "type": "sort",
@@ -151,14 +173,42 @@
             "～かもしれない"
           ],
           "evidence": [
-            "店は翌月に閉まり、その場所が本当に広場になったと分かった"
+            "店は翌月に閉まり、その場所が広場になったと分かった"
           ],
           "optionFeedback": [
-            "Sai. Chuyện đồng hồ ở tiệm dừng lúc năm giờ chỉ có trong thư.",
-            "Đúng. Báo cho biết cửa hàng đóng và vị trí cửa hàng trở thành quảng trường.",
-            "Sai. 「かもしれない」 cho biết đây là giả thuyết của nhân vật."
+            "Thời điểm đồng hồ dừng được ghi trong thư, không phải báo.",
+            "Báo xác nhận cửa hàng đóng cửa và nơi ấy trở thành quảng trường.",
+            "Thư không nói ông chế tạo đồng hồ để trở về quá khứ."
           ],
-          "understandingFeedback": "1. Sai. Chuyện đồng hồ ở tiệm dừng lúc năm giờ chỉ có trong thư. 2. Đúng. Báo cho biết cửa hàng đóng và vị trí cửa hàng trở thành quảng trường. 3. Sai. 「かもしれない」 cho biết đây là giả thuyết của nhân vật."
+          "understandingFeedback": "「店は翌月に閉まり、その場所が広場になったと分かった」 — Báo xác nhận cửa hàng đóng cửa và nơi ấy trở thành quảng trường.",
+          "legacyChallenge": {
+            "sourceRevision": "V4.03A",
+            "taskIndexes": [
+              0
+            ],
+            "reason": "Original task refers to the V4.03A passage or its supporting details."
+          },
+          "editorialTaskExtensions": [
+            {
+              "id": "time-travel-2-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "手紙「看板が落ちた日の午後五時に、店の時計が止まった。」新聞「時計店が閉店し、跡地に広場ができた。」写真「店の名前と落ちかけた看板が写っている。」日記「午後五時、祖父の時計が止まった。」",
+                "vi": "Thư: Đồng hồ cửa hàng dừng lúc 5 giờ chiều ngày biển rơi. Báo: Cửa hàng đóng cửa, địa điểm trở thành quảng trường. Ảnh: tên cửa hàng và biển sắp rơi. Nhật ký: đồng hồ của ông dừng lúc 5 giờ chiều."
+              },
+              "prompt": "二つの資料に共通する時刻を手掛かりにすると、どの考えが最も適切か。",
+              "options": [
+                "新聞と写真から、看板が落ちた時刻が分かる。",
+                "手紙と日記から、二つの時計が止まった時刻が同じだと分かる。",
+                "写真と日記から、祖父が時計を作った日が分かる。"
+              ],
+              "expected": 1,
+              "hint": "時刻が書かれた資料を探そう。",
+              "feedback": "Thư và nhật ký cùng ghi năm giờ; báo và ảnh không xác nhận thời điểm biển rơi; ảnh và nhật ký không xác nhận ngày chế tạo. Đây chưa phải bằng chứng du hành thời gian."
+            }
+          ]
         },
         {
           "id": "time-travel-3",
@@ -166,17 +216,17 @@
           "title": "未来への選択",
           "titleVi": "Lựa chọn cho tương lai",
           "setting": "fiction",
-          "passage": "また五時に時計が動き出し、私はあの店の前に立っていた。落ちそうな看板の下で、子供が靴ひもを結んでいる。私は子供に声をかけ、店の中に入ってもらった。すると看板が落ちた。店から出てきた若い男は祖父だった。祖父は、止まった店の時計の前で私の腕時計を見て、「これは、危ないと気づいても何もしなかった自分に、別の選択を見せる時計だ」と言った。針が五時を過ぎると、景色は元に戻った。帰って新聞を調べても、記事は変わっていない。私は、過去を変えたのではなく、時計が見せた「もしも」の一場面だったのだと考えた。もし過去を本当に変えられたら、助かる人もいるが、予想外のことが起こるかもしれない。私は過去に戻るより、今の町の危険な場所を知らせることにした。",
-          "translation": "Đúng năm giờ, chiếc đồng hồ lại chạy và tôi đứng trước cửa hàng ấy. Một đứa trẻ đang buộc dây giày dưới tấm biển sắp rơi. Tôi gọi và nhờ em vào trong tiệm. Ngay sau đó tấm biển rơi xuống. Người đàn ông trẻ bước ra là ông tôi. Trước chiếc đồng hồ đã dừng của tiệm, ông nhìn đồng hồ đeo tay của tôi và nói rằng nó cho ông thấy một lựa chọn khác cho lần ông nhận ra nguy hiểm mà không hành động. Khi kim qua năm giờ, cảnh vật trở lại như cũ. Về nhà tra báo, tôi thấy bài báo vẫn y nguyên. Tôi nghĩ mình vừa xem một tình huống “nếu như” do đồng hồ cho thấy, chứ chưa thay đổi quá khứ. Nếu thật sự đổi được quá khứ, có thể cứu được người, nhưng cũng có thể phát sinh điều ngoài dự kiến. Tôi quyết định báo những nơi nguy hiểm trong thị trấn hiện tại thay vì quay về quá khứ.",
+          "passage": "午後五時、時計が再び動き出した。気がつくと、私は昔の時計店の前にいた。落ちそうな看板の下で、子供が靴ひもを結んでいる。私は子供を店の中へ呼んだ。直後に看板が落ちた。景色が元に戻った後、私は手紙の続きを見つけた。「あの日、私は危険に気づいたのに、声をかけるのが遅れた。幸い、子供は無事だった。もっと早く行動すればよかった。店の時計が止まった五時を忘れないように、腕時計を作った。」時計の裏の名前も、手紙の内容も、祖父がこの店で時計を作ったことを示している。私が見た景色は、本当の過去だったのだろうか。それとも、祖父の記憶から生まれた別の可能性だったのだろうか。答えはまだ分からない。もし過去を変えられたら、予想外のことも起こるかもしれない。私は過去に戻るより、今の町で危険な場所を見つけたら知らせることにした。",
+          "translation": "Năm giờ chiều, chiếc đồng hồ lại bắt đầu chạy. Khi định thần, tôi thấy mình đang đứng trước cửa hàng đồng hồ ngày xưa. Một đứa trẻ đang buộc dây giày dưới tấm biển sắp rơi. Tôi gọi em vào trong cửa hàng. Ngay sau đó, tấm biển rơi xuống. Sau khi cảnh vật trở lại như cũ, tôi tìm thấy phần tiếp theo của lá thư. “Ngày hôm ấy, dù nhận ra nguy hiểm, tôi đã lên tiếng quá muộn. May mắn là đứa trẻ không sao. Giá như tôi hành động sớm hơn. Tôi đã làm chiếc đồng hồ đeo tay để không quên thời điểm năm giờ, khi đồng hồ của cửa hàng dừng lại.” Tên khắc phía sau đồng hồ và nội dung lá thư đều cho thấy ông đã làm chiếc đồng hồ tại cửa hàng này. Cảnh vật tôi nhìn thấy có thật sự là quá khứ không? Hay đó là một khả năng khác được sinh ra từ ký ức của ông? Tôi vẫn chưa biết câu trả lời. Nếu có thể thay đổi quá khứ, những chuyện ngoài dự kiến cũng có thể xảy ra. Thay vì quay về quá khứ, tôi quyết định sẽ báo cho người có trách nhiệm khi phát hiện những nơi nguy hiểm trong thị trấn hiện tại.",
           "question": "最後に主人公が選んだことは何か。",
           "options": [
             "今の町で危険な場所を見つけたら知らせること。",
-            "時計を使ってもう一度過去を変えに行くこと。",
-            "新聞の記事が変わるまで同じ場面を調べること。"
+            "時計を使って過去の出来事を何度も変えること。",
+            "時計の仕組みが分かるまで何も行動しないこと。"
           ],
           "answer": 0,
-          "explanation": "私は過去に戻るより、今の町の危険な場所を知らせることにした",
-          "hint": "Tìm cấu trúc ～より trong câu cuối để phân biệt lựa chọn thực tế và điều nhân vật đặt lên bàn cân.",
+          "explanation": "私は過去に戻るより、今の町で危険な場所を見つけたら知らせることにした",
+          "hint": "最後の文に注目しよう。",
           "tasks": [
             {
               "type": "choice",
@@ -212,14 +262,42 @@
             "～より"
           ],
           "evidence": [
-            "私は過去に戻るより、今の町の危険な場所を知らせることにした"
+            "私は過去に戻るより、今の町で危険な場所を見つけたら知らせることにした"
           ],
           "optionFeedback": [
-            "Đúng. Nhân vật chọn hành động trong hiện tại.",
-            "Sai. Quay về để thay đổi quá khứ là khả năng được cân nhắc, không phải lựa chọn cuối.",
-            "Sai. Bài báo không đổi là căn cứ để nghĩ rằng những gì mình thấy chỉ là một kịch bản."
+            "Nhân vật chọn hành động hiện tại.",
+            "Thay đổi quá khứ chỉ là giả định.",
+            "Dù chưa hiểu cơ chế, nhân vật vẫn hành động."
           ],
-          "understandingFeedback": "1. Đúng. Nhân vật chọn hành động trong hiện tại. 2. Sai. Quay về để thay đổi quá khứ là khả năng được cân nhắc, không phải lựa chọn cuối. 3. Sai. Bài báo không đổi là căn cứ để nghĩ rằng những gì mình thấy chỉ là một kịch bản."
+          "understandingFeedback": "「私は過去に戻るより、今の町で危険な場所を見つけたら知らせることにした」 — Nhân vật chọn hành động hiện tại.",
+          "legacyChallenge": {
+            "sourceRevision": "V4.03A",
+            "taskIndexes": [
+              0
+            ],
+            "reason": "Original task refers to the V4.03A passage or its supporting details."
+          },
+          "editorialTaskExtensions": [
+            {
+              "id": "time-travel-3-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "調査記録：時計の裏には店の名前がある。手紙には時計を作った理由が書いてある。主人公が見た景色の仕組みは分からない。",
+                "vi": "Tên cửa hàng khắc trên đồng hồ; thư ghi lý do chế tạo; cơ chế cảnh vật chưa rõ."
+              },
+              "prompt": "調査の結論として、最も適切なのはどれか。",
+              "options": [
+                "祖父は過去を変えるために時計を作った。",
+                "時計の仕組みが分からないので、手紙の内容もすべて間違っている。",
+                "時計を作った理由は分かったが、過去を変えられるかどうかは分からない。"
+              ],
+              "expected": 2,
+              "hint": "分かったことと分からないことを分けよう。",
+              "feedback": "Thư ghi mục đích ghi nhớ, không phải thay đổi quá khứ.／Không hiểu cơ chế không phủ định nội dung thư.／Có căn cứ về mục đích chế tạo nhưng chưa xác minh khả năng thay đổi quá khứ."
+            }
+          ]
         }
       ]
     },
@@ -245,7 +323,7 @@
           "passage": "目を覚ますと百年後の世界にいた。ロボットが朝食を作り、買い物も家からできた。家事の時間が減り、遠くの友人ともゆっくり話せた。しかし夕方まで一度も外へ出ていなかった。このような生活では運動不足になりがちだ。便利だからといって健康に暮らせるわけではない。私は散歩に出ることにした。散歩の途中で友人に電話し、明日から一緒に運動する時間を決めようと提案した。",
           "translation": "Tỉnh dậy ở thế giới sau một trăm năm, robot làm bữa sáng, mua sắm tại nhà. Giảm việc nhà nên có thời gian trò chuyện với bạn xa. Nhưng đến chiều tôi chưa ra ngoài. Lối sống này dễ thiếu vận động. Tiện lợi không đồng nghĩa khỏe mạnh. Tôi quyết định đi dạo. Trong lúc đi dạo, tôi gọi bạn và đề nghị từ ngày mai cùng sắp xếp thời gian vận động.",
           "hint": "Đối chiếu lợi ích của robot với hành động cuối ngày của nhân vật.",
-          "understandingFeedback": "1. Đúng. Nhân vật tận dụng tiện ích nhưng vẫn chọn tự đi bộ để vận động. 2. Sai. Tiện ích không tự động giải quyết thiếu vận động, theo 「健康に暮らせるわけではない」. 3. Sai. Nhân vật có thêm thời gian nói chuyện với bạn, không phải ít đi.",
+          "understandingFeedback": "1. Đúng. Nhân vật tận dụng tiện ích nhưng vẫn chọn tự đi bộ để vận động. 2. Sai. Tiện ích không tự động giải quyết thiếu vận động, theo 「健康に暮らせるわけではない」. 3. Sai. Nhân vật có thêm thời gian nói chuyện với bạn, không phải ít đi. 「健康に暮らせるわけではない／散歩に出ることにした」",
           "writing": {
             "context": "Một học sinh dùng dịch vụ học trực tuyến trong tuần và muốn cải thiện sinh hoạt.",
             "prompt": "オンライン学習の利点と、起こりやすい問題への対策を一、二文で書こう。Nêu một xu hướng và cách khắc phục trong tình huống học trực tuyến.",
@@ -294,6 +372,32 @@
             "Đúng. Nhân vật tận dụng tiện ích nhưng vẫn chọn tự đi bộ để vận động.",
             "Sai. Tiện ích không tự động giải quyết thiếu vận động, theo 「健康に暮らせるわけではない」.",
             "Sai. Nhân vật có thêm thời gian nói chuyện với bạn, không phải ít đi."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "future-1-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "今日の目標：家事はロボットに任せる。午後は友人と話す時間を作る。夕方までに一度は外へ出て、体を動かす。",
+                "vi": "Giao việc nhà cho robot, trò chuyện với bạn buổi chiều, vận động ngoài trời trước buổi tối."
+              },
+              "prompt": "三つの目標をすべて満たすプランはどれか。",
+              "options": [
+                "A 家事／散歩／友人と話す",
+                "B ロボットが家事／友人と話す・散歩／自由時間",
+                "C ロボットが家事／友人と話す／家で映画を見る"
+              ],
+              "expected": 1,
+              "hint": "三つの条件を一つずつ確認しよう。",
+              "feedback": "A không giao việc nhà cho robot và trò chuyện sai giờ. B đạt cả ba mục tiêu. C thiếu vận động ngoài trời. Targets 生活・～がち remain in baseline reading/writing.",
+              "optionColumns": [
+                "朝",
+                "午後",
+                "夕方"
+              ]
+            }
           ]
         },
         {
@@ -302,17 +406,17 @@
           "title": "ロボットと人間",
           "titleVi": "Robot và con người",
           "setting": "fiction",
-          "passage": "翌朝、友人と公園で運動する約束をした。ところが、町の案内ロボットが故障し、駅の入口で同じ道を案内し続けていた。壁には「東口は工事中。十時まで西口を利用してください。ただし、階段を使えない方は、西口へ行く前に南口の係員に声をかけてください」とあった。友人は足をけがしていて、階段を使えない。私はロボットを直してから出かけることも考えたが、それでは待ち時間が長くなる。そこで、先に係員に相談し、階段を使わずに行ける道を教えてもらった。生活を助ける機械があっても、困ったときは人に確認することが大切だと思った。",
-          "translation": "Sáng hôm sau, tôi hẹn bạn vận động ở công viên. Nhưng robot chỉ đường của thị trấn bị hỏng, cứ lặp lại cùng một tuyến ở lối vào ga. Trên tường ghi “Cửa Đông đang thi công. Hãy dùng cửa Tây đến mười giờ. Tuy nhiên, ai không thể dùng cầu thang hãy báo nhân viên ở cửa Nam trước khi đi đến cửa Tây.” Bạn tôi bị thương ở chân nên không thể đi cầu thang. Tôi cũng nghĩ đến việc sửa robot rồi mới đi, nhưng như thế phải chờ lâu. Vì vậy, tôi hỏi nhân viên trước và được chỉ đường không cần dùng cầu thang. Tôi nhận ra máy móc hỗ trợ đời sống, còn khi gặp khó khăn thì việc xác nhận với con người rất quan trọng.",
+          "passage": "翌朝、友人と空中公園へ行くことにした。この町では、空を走る自動バスが人々の生活を支えている。ところが、駅の案内ロボットが故障し、閉鎖中の東口へ案内し続けていた。壁の画面には次の知らせが出ていた。「東口は工事中です。十時までは西口をご利用ください。ただし、階段を使えない方は、西口へ行く前に南口の係員にご相談ください。」友人は足をけがしていた。ロボットを直してから出かけることも考えたが、時間がかかりそうだ。南口で相談すると、係員は車いすでも乗れる小型の自動バスを手配してくれた。機械が発達しても、人の判断が必要な場面はあるのだと感じた。",
+          "translation": "Sáng hôm sau, tôi quyết định cùng bạn đến công viên trên không. Tại thị trấn này, những chiếc xe buýt tự động di chuyển trên không hỗ trợ cuộc sống của người dân. Tuy nhiên, robot hướng dẫn tại nhà ga bị hỏng và liên tục chỉ đường đến cửa Đông đang đóng. Màn hình trên tường hiển thị thông báo: “Cửa Đông đang thi công. Vui lòng sử dụng cửa Tây cho đến mười giờ. Tuy nhiên, những người không thể sử dụng cầu thang vui lòng trao đổi với nhân viên tại cửa Nam trước khi đến cửa Tây.” Bạn tôi bị thương ở chân. Tôi từng nghĩ đến việc sửa robot rồi mới đi, nhưng có vẻ sẽ mất nhiều thời gian. Khi chúng tôi hỏi tại cửa Nam, nhân viên đã sắp xếp một chiếc xe buýt tự động cỡ nhỏ có thể tiếp nhận cả người sử dụng xe lăn. Tôi nhận ra rằng dù máy móc phát triển, vẫn có những tình huống cần đến sự phán đoán của con người.",
           "question": "友人と出かけるために、主人公はどうしたか。",
           "options": [
-            "工事が終わる十時まで東口で待った。",
+            "東口が開くまで待った。",
             "先に南口の係員に相談した。",
-            "ロボットを直してから西口へ向かった。"
+            "案内ロボットを直してから出かけた。"
           ],
           "answer": 1,
-          "explanation": "そこで、先に係員に相談し、階段を使わずに行ける道を教えてもらった",
-          "hint": "Tách phương án nhân vật cân nhắc với hành động xuất hiện sau そこで.",
+          "explanation": "南口で相談すると、係員は車いすでも乗れる小型の自動バスを手配してくれた",
+          "hint": "実際にしたことを探そう。",
           "tasks": [
             {
               "type": "choice",
@@ -348,14 +452,35 @@
             "～てから"
           ],
           "evidence": [
-            "そこで、先に係員に相談し、階段を使わずに行ける道を教えてもらった"
+            "南口で相談すると、係員は車いすでも乗れる小型の自動バスを手配してくれた"
           ],
           "optionFeedback": [
-            "Sai. Biển hướng dẫn đi cửa Tây đến mười giờ và có ngoại lệ; nhân vật không chờ ở cửa Đông.",
-            "Đúng. Nhân vật hỏi nhân viên trước để tìm đường không cần cầu thang.",
-            "Sai. Sửa robot là phương án được cân nhắc rồi bỏ vì mất thời gian."
+            "Không chờ cửa Đông.",
+            "Hỏi nhân viên cửa Nam và được bố trí phương tiện.",
+            "Sửa robot chỉ là phương án cân nhắc."
           ],
-          "understandingFeedback": "1. Sai. Biển hướng dẫn đi cửa Tây đến mười giờ và có ngoại lệ; nhân vật không chờ ở cửa Đông. 2. Đúng. Nhân vật hỏi nhân viên trước để tìm đường không cần cầu thang. 3. Sai. Sửa robot là phương án được cân nhắc rồi bỏ vì mất thời gian."
+          "understandingFeedback": "「南口で相談すると、係員は車いすでも乗れる小型の自動バスを手配してくれた」 — Hỏi nhân viên cửa Nam và được bố trí phương tiện.",
+          "editorialTaskExtensions": [
+            {
+              "id": "future-2-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "空中バスの乗り換え. Map data: 東口 工事中; 南口 係員・小型バス; 西口 階段・通常バス. 運行案内：通常バス：9時10分発。西口の階段を利用。小型バス：9時20分発。南口で9時10分までに申し込むこと。公園までの所要時間：どちらも15分。",
+                "vi": "Xe thường 9:10 qua cầu thang cửa Tây; xe nhỏ 9:20 đăng ký tại cửa Nam trước hoặc đúng 9:10; cả hai đi 15 phút."
+              },
+              "prompt": "今は9時5分。友人は階段を使えない。9時40分までに公園に着くには、どうすればよいか。",
+              "options": [
+                "西口から9時10分のバスに乗る。",
+                "9時10分までに南口で申し込み、9時20分のバスに乗る。",
+                "9時15分に南口で小型バスを申し込む。"
+              ],
+              "expected": 1,
+              "hint": "階段、申込期限、到着時刻を確認しよう。",
+              "feedback": "Tuyến thường cần cầu thang.／Đăng ký đúng hạn, đến 9:35.／9:15 quá hạn."
+            }
+          ]
         },
         {
           "id": "future-3",
@@ -363,17 +488,17 @@
           "title": "理想の未来都市",
           "titleVi": "Thành phố tương lai lý tưởng",
           "setting": "fiction",
-          "passage": "駅で案内ロボットが止まった翌週、町は新しい計画について意見を集めた。Ａ案では、駅の案内を機械に任せる。夜でもすぐ答えが出るが、機械が止まった場合は近くに相談できる人がいない。Ｂ案では、朝と夕方に係員を置き、それ以外の時間は文字の案内を出す。困った人に合わせて説明できるが、夜に文字を読めない人は助けを求めにくい。私は友人と駅で困った経験を話し、仕事の後に駅を使う人の意見も聞いた。便利な機械があれば十分というわけではない。一方、いつも人を置くのは難しい。そこで、まず混む時間に係員を置き、夜は案内板に電話で相談できる番号を出すよう提案した。三か月試してから、問い合わせが多い時間によって係員の時間を変える。私たちは、どちらか一方だけに頼らない案を提出した。",
-          "translation": "Tuần sau khi robot chỉ đường ở ga ngừng hoạt động, thị trấn lấy ý kiến về kế hoạch mới. Phương án A giao việc chỉ đường cho máy. Ban đêm cũng trả lời ngay, nhưng khi máy ngừng thì không có ai gần đó để hỏi. Phương án B bố trí nhân viên sáng và chiều, ngoài các giờ ấy hiển thị hướng dẫn bằng chữ. Nhân viên có thể giải thích tùy nhu cầu, nhưng ban đêm người không đọc được hướng dẫn khó tìm trợ giúp. Tôi kể chuyện gặp khó khăn ở ga với bạn, rồi nghe cả ý kiến của người dùng ga sau giờ làm. Có máy tiện lợi chưa hẳn đã đủ, nhưng lúc nào cũng bố trí người thì khó. Tôi đề xuất ban đầu bố trí nhân viên vào giờ đông và ghi số điện thoại hỗ trợ trên bảng hướng dẫn ban đêm. Sau ba tháng thử nghiệm, sẽ điều chỉnh giờ nhân viên theo các khung giờ có nhiều yêu cầu hỗ trợ. Chúng tôi nộp đề xuất kết hợp hai cách.",
+          "passage": "翌週、町では未来の交通システムについて意見を集めることになった。Ａ案では、利用者に合わせて道を案内するＡＩを導入する。夜でも利用できるが、故障すると相談する相手がいなくなる。Ｂ案では、朝と夕方に係員を置き、それ以外の時間は画面に案内を表示する。しかし、文字を読むことが難しい人は困るかもしれない。私は友人と新しい案を考えた。利用者の状況によって、必要な支援は異なる。便利な機械があれば十分というわけではない。混む時間には係員を置き、夜は音声案内と、離れた場所にいる係員につながる呼び出しボタンを用意する。機械だけでは対応できない場合に備え、近くの係員を呼べる仕組みも作る。三か月試してから、問い合わせの多い時間帯に合わせて、係員の配置時間を調整する。誰もが安心して移動できる町を目指し、私たちはこの案を提出した。",
+          "translation": "Tuần sau, thị trấn quyết định thu thập ý kiến về hệ thống giao thông tương lai. Phương án A đưa vào sử dụng AI có khả năng hướng dẫn đường đi phù hợp với từng người. Hệ thống có thể hoạt động cả ban đêm, nhưng khi gặp sự cố sẽ không có người để hỏi. Phương án B bố trí nhân viên vào buổi sáng và chiều, ngoài những thời gian đó sẽ hiển thị hướng dẫn trên màn hình. Tuy nhiên, những người gặp khó khăn khi đọc chữ có thể gặp trở ngại. Tôi cùng bạn nghĩ ra một phương án mới. Tùy theo tình trạng của người sử dụng mà sự hỗ trợ cần thiết sẽ khác nhau. Chỉ có máy móc tiện lợi chưa hẳn đã đủ. Chúng tôi đề xuất bố trí nhân viên vào giờ đông khách. Ban đêm, hệ thống có hướng dẫn bằng giọng nói và nút gọi kết nối với nhân viên từ xa. Để chuẩn bị cho những trường hợp máy móc không thể tự xử lý, hệ thống cũng có cơ chế gọi nhân viên ở gần đến hỗ trợ. Sau ba tháng thử nghiệm, thời gian bố trí nhân viên sẽ được điều chỉnh phù hợp với những khung giờ có nhiều yêu cầu hỗ trợ. Với mục tiêu xây dựng một thị trấn nơi mọi người đều có thể di chuyển an tâm, chúng tôi đã nộp phương án này.",
           "question": "主人公たちの提案に合うのはどれか。",
           "options": [
-            "Ｂ案のまま、夜は文字の案内だけにする。",
-            "Ａ案を採用し、機械が止まった時間だけ記録する。",
-            "混む時間は人を置き、夜も相談手段を残して、試した後に調整する。"
+            "夜は文字による案内だけを残す。",
+            "すべての案内をＡＩに任せる。",
+            "機械と人の支援を組み合わせ、試した結果に合わせて調整する。"
           ],
           "answer": 2,
-          "explanation": "まず混む時間に係員を置き、夜は案内板に電話で相談できる番号を出すよう提案した／三か月試してから、問い合わせが多い時間によって係員の時間を変える",
-          "hint": "So sánh đoạn nêu A/B với phần sau そこで. Tìm ba thông tin: giờ đông, ban đêm và sau khi thử.",
+          "explanation": "混む時間には係員を置き、夜は音声案内と、離れた場所にいる係員につながる呼び出しボタンを用意する／三か月試してから、問い合わせの多い時間帯に合わせて、係員の配置時間を調整する",
+          "hint": "人の支援と試験後の調整に注目しよう。",
           "tasks": [
             {
               "type": "choice",
@@ -391,16 +516,18 @@
           "writing": {
             "context": "Một thư viện cân nhắc quầy trả sách tự động hoạt động cả ngày hoặc quầy có nhân viên chỉ mở khi đông khách.",
             "prompt": "図書館の二案の利点と弱点を比べ、三～五文で提案を書こう。Nêu điều cần đo trong giai đoạn thử và khi nào điều chỉnh.",
-            "sample": "自動の返却機なら夜でも使えるが、故障すると困る。職員がいれば説明を聞けるが、夜も置けるわけではない。混む時間は職員を置き、ほかの時間は返却機を使う案がよい。試してから、質問が多い時間によって職員の時間を変えたい。",
-            "cue": "Nêu ít nhất một lợi ích và một rủi ro cụ thể. Dùng ～わけではない để giới hạn một kết luận hoặc ～によって để nêu căn cứ điều chỉnh. Nêu lựa chọn cân bằng và thông tin cần theo dõi sau khi thử.",
+            "sample": "自動の返却機なら夜でも使えるが、故障すると困る。利用者の状況によって、必要な支援は異なる。便利な機械があれば十分というわけではない。混む時間は職員を置き、ほかの時間は返却機と呼び出しボタンを使う案がよい。試してから、質問の多い時間帯に合わせて職員の配置時間を調整したい。",
+            "cue": "lợi ích và hạn chế; ngữ pháp đúng nghĩa; giải pháp cân bằng; đánh giá sau thử nghiệm.",
             "selfAssessment": [
-              "Nêu ít nhất một lợi ích và một rủi ro cụ thể.",
-              "Dùng ～わけではない để giới hạn một kết luận hoặc ～によって để nêu căn cứ điều chỉnh.",
-              "Nêu lựa chọn cân bằng và thông tin cần theo dõi sau khi thử."
+              "lợi ích và hạn chế",
+              "ngữ pháp đúng nghĩa",
+              "giải pháp cân bằng",
+              "đánh giá sau thử nghiệm"
             ],
             "fields": [
               "日本語"
-            ]
+            ],
+            "sampleTranslation": "Máy trả sách tự động dùng được cả ban đêm nhưng sẽ bất tiện khi hỏng. Tùy tình trạng người dùng mà hỗ trợ cần thiết khác nhau. Chỉ có máy tiện lợi chưa hẳn đủ. Nên bố trí nhân viên giờ đông khách, các giờ khác dùng máy trả sách và nút gọi. Sau thử nghiệm, tôi muốn điều chỉnh thời gian bố trí nhân viên theo khung giờ có nhiều câu hỏi."
           },
           "targets": [
             "友人",
@@ -409,15 +536,43 @@
             "～によって"
           ],
           "evidence": [
-            "まず混む時間に係員を置き、夜は案内板に電話で相談できる番号を出すよう提案した",
-            "三か月試してから、問い合わせが多い時間によって係員の時間を変える"
+            "混む時間には係員を置き、夜は音声案内と、離れた場所にいる係員につながる呼び出しボタンを用意する",
+            "三か月試してから、問い合わせの多い時間帯に合わせて、係員の配置時間を調整する"
           ],
           "optionFeedback": [
-            "Sai. Đề xuất bổ sung kênh gọi điện ban đêm, không chỉ để hướng dẫn chữ như B.",
-            "Sai. Nhân vật muốn có nhân viên vào giờ đông và kênh hỏi khi cần, không giao toàn bộ cho máy.",
-            "Đúng. Có nhân viên giờ đông, số gọi trợ giúp ban đêm và điều chỉnh theo lượt hỏi sau ba tháng."
+            "Không chỉ hướng dẫn bằng chữ.",
+            "Không giao toàn bộ cho AI.",
+            "Kết hợp công nghệ và con người, điều chỉnh sau thử nghiệm."
           ],
-          "understandingFeedback": "1. Sai. Đề xuất bổ sung kênh gọi điện ban đêm, không chỉ để hướng dẫn chữ như B. 2. Sai. Nhân vật muốn có nhân viên vào giờ đông và kênh hỏi khi cần, không giao toàn bộ cho máy. 3. Đúng. Có nhân viên giờ đông, số gọi trợ giúp ban đêm và điều chỉnh theo lượt hỏi sau ba tháng."
+          "understandingFeedback": "「混む時間には係員を置き、夜は音声案内と、離れた場所にいる係員につながる呼び出しボタンを用意する／三か月試してから、問い合わせの多い時間帯に合わせて、係員の配置時間を調整する」 — Kết hợp công nghệ và con người, điều chỉnh sau thử nghiệm.",
+          "legacyChallenge": {
+            "sourceRevision": "V4.03A",
+            "taskIndexes": [
+              0
+            ],
+            "reason": "Original task refers to the V4.03A passage or its supporting details."
+          },
+          "editorialTaskExtensions": [
+            {
+              "id": "future-3-challenge-v403a1",
+              "version": "V4.03A.1",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "未来都市設計会議. Simulated three-month data: 時間帯別の問い合わせ件数 6–10時 120件; 10–17時 45件; 17–22時 150件; 22–6時 30件. 利用者からの意見：「夜は画面の文字が読みにくいです。」「耳が聞こえにくいので、音声だけでは困ります。」「夕方は係員を待つ時間が長いです。」",
+                "vi": "Ban đêm khó đọc chữ; người nghe kém gặp khó nếu chỉ có âm thanh; buổi chiều tối phải chờ nhân viên lâu."
+              },
+              "prompt": "データと利用者の意見を踏まえ、最も適切な改善案を選ぼう。",
+              "options": [
+                "夜の問い合わせが少ないので、夜の支援をすべてなくす。",
+                "夕方の係員を増やし、夜も音声・文字・呼び出しボタンによる支援を残す。",
+                "朝の係員だけを増やし、すべての画面を音声案内に変える。"
+              ],
+              "expected": 1,
+              "hint": "件数だけでなく利用者の意見も読もう。",
+              "feedback": "Ít yêu cầu không có nghĩa là không cần hỗ trợ.／Chiều tối có nhiều yêu cầu nhất; giữ nhiều phương thức hỗ trợ.／Chỉ tăng nhân viên sáng bỏ qua giờ cao điểm, chỉ dùng âm thanh gây khó cho người nghe kém."
+            }
+          ]
         }
       ]
     }
