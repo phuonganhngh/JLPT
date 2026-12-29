@@ -75,7 +75,7 @@
 .n3-passage details p { margin-top: 9px; }
 .n3-adventure .n3-inline-term { min-block-size: 0; }
 .n3-targets { display: flex; flex-wrap: wrap; list-style: none; padding: 0; margin: .5rem 0; gap: .4rem; }
-.n3-targets li { display: flex; gap: .4rem; align-items: center; }
+.n3-targets li { display: flex; flex-wrap: wrap; min-inline-size: 0; gap: .4rem; align-items: center; }
 .n3-targets details { background: #8881; border-radius: .45rem; padding: .4rem .55rem; }
 .n3-targets small { display: inline-block; }
 .n3-targets button[data-action="item"], .n3-targets summary { font-size: 16px; }

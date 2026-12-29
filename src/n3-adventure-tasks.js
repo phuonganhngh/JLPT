@@ -26,13 +26,13 @@ function lunar(task, answer, result) {
   const mass = task.fixedMass ?? answer?.[0] ?? 60
   const estimate = lunarPrediction(mass)
   return `<div class="n3-fields">
-    <label>地球での体重計（kg相当） <input name="mass" type="number" min="0" max="500" step="0.1" value="${e(mass)}" ${task.fixedMass === undefined ? '' : 'readonly'}></label>
-    <label>月での予想（kg相当） <input name="guess" type="number" min="0" max="500" step="any" inputmode="decimal" value="${e(answer?.[1] ?? '')}"></label>
+    <label>質量（kg） <input name="mass" type="number" min="0" max="500" step="0.1" value="${e(mass)}" ${task.fixedMass === undefined ? '' : 'readonly'}></label>
+    <label>月で働く重力の予想（kgf） <input name="guess" type="number" min="0" max="500" step="any" inputmode="decimal" value="${e(answer?.[1] ?? '')}"></label>
     </div>${result && estimate !== null ? lunarBars(mass, estimate) : ''}`
 }
 
 function lunarBars(mass, estimate) {
-  return `<div class="n3-weights"><label>地球 ${Number(mass).toFixed(1)} kg相当 <meter min="0" max="${Math.max(mass, 1)}" value="${mass}"></meter></label><label>月 約${estimate.toFixed(1)} kg相当 <meter min="0" max="${Math.max(mass, 1)}" value="${estimate}"></meter></label><p lang="vi">Khối lượng không đổi. Các số trên cân chỉ là giá trị tương đương, tính theo mô hình gần đúng 1/6.</p></div>`
+  return `<div class="n3-weights"><label>地球 ${Number(mass).toFixed(1)} kgf <meter min="0" max="${Math.max(mass, 1)}" value="${mass}"></meter></label><label>月 約${estimate.toFixed(1)} kgf <meter min="0" max="${Math.max(mass, 1)}" value="${estimate}"></meter></label><p lang="vi">Khối lượng không đổi. Biểu đồ so sánh lực hấp dẫn theo mô hình gần đúng 1/6. kgf là đơn vị lực, khác với kg là đơn vị khối lượng.</p></div>`
 }
 
 function branchActions(task, branch, choice) {
