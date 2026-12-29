@@ -5,7 +5,7 @@ Editorial dataset based on the approved Japanese–Vietnamese handoff and V4.03A
 | Episode | Japanese characters | Writing sample sentences | Reading answer | Extension answer |
 | --- | ---: | ---: | ---: | ---: |
 | `time-travel-1` | 193 | 2 | 1 | 1 |
-| `time-travel-2` | 251 | 3 | 1 | 1 |
+| `time-travel-2` | 260 | 3 | 1 | 1 |
 | `time-travel-3` | 354 | 4 | 0 | 2 |
 | `future-1` | 175 | 2 | 0 | 1 |
 | `future-2` | 268 | 2 | 1 | 1 |
@@ -19,6 +19,8 @@ Focused validation passed for all six episodes. It checked the four replacement 
 - The prior challenges for `time-travel-2`, `time-travel-3` and `future-3` refer to the previous passage or supporting details. Their metadata binds them to V4.03A for any future runtime adoption. The new editorial tasks use the revised materials.
 - V3.1 resolver labels were checked from source. No new curriculum entries or live curriculum verification were required for this editorial update. No runtime code changed and the full suite was not run.
 
-## Open editorial item
+## Final patch validation
 
-- `time-travel-2` retains the approved target ～たまま. The revised passage and challenge and the preserved writing sample do not contain the construction. The explicit 止まったままだった example remains in the V4.03A passage. Please confirm whether the revised episode should retain the target as review-only or receive an approved usage example. No new example or ～てから target was added.
+- The approved Japanese and Vietnamese sentence replacement in `time-travel-2` puts ～たまま in context. The target is retained and the existing evidence still matches exactly. The previous editorial item is resolved.
+- Future runtime integration must preserve legacy challenge records for `time-travel-2`, `time-travel-3` and `future-3` as historical data only. Do not show these old tasks in new learning sessions.
+- Focused validation confirmed the two exact text replacements and three metadata additions. A full JSON comparison after reversing those five edits matched the previous dataset.

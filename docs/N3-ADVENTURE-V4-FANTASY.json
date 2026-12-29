@@ -119,8 +119,8 @@
           "title": "過去からの手紙",
           "titleVi": "Lá thư từ quá khứ",
           "setting": "fiction",
-          "passage": "祖父の写真の裏から、古い手紙が出てきた。手紙には「駅前の時計店は来月閉店する。あの日のことを忘れないため、この時計を作った」と書いてあった。写真には店の名前と、落ちかけた看板が写っている。資料館で昔の新聞を調べると、店は翌月に閉まり、その場所が広場になったと分かった。手紙には、看板が落ちた日の午後五時に店の時計が止まったとも書いてあった。日記の時刻も五時だった。時計の裏をよく見ると、写真の店と同じ名前が刻まれていた。祖父は何を忘れたくなかったのだろう。次に時計が動き出したら、看板の近くを調べよう。",
-          "translation": "Tôi tìm thấy một lá thư cũ phía sau bức ảnh của ông. Trong thư viết: “Cửa hàng đồng hồ trước ga sẽ đóng cửa vào tháng sau. Tôi đã làm chiếc đồng hồ này để không quên chuyện xảy ra ngày hôm ấy.” Trong ảnh có tên cửa hàng và một tấm biển hiệu sắp rơi. Khi tra cứu báo cũ tại nhà tư liệu, tôi biết cửa hàng đã đóng cửa vào tháng kế tiếp và nơi ấy trở thành quảng trường. Thư còn kể rằng đồng hồ của cửa hàng đã dừng lúc năm giờ chiều vào ngày tấm biển rơi xuống. Thời điểm ghi trong nhật ký cũng là năm giờ. Nhìn kỹ mặt sau chiếc đồng hồ, tôi thấy tên cửa hàng giống trong bức ảnh được khắc trên đó. Ông đã không muốn quên chuyện gì? Lần tới khi đồng hồ bắt đầu chạy, tôi sẽ tìm hiểu khu vực gần tấm biển.",
+          "passage": "祖父の写真の裏から、古い手紙が出てきた。手紙には「駅前の時計店は来月閉店する。あの日のことを忘れないため、この時計を作った」と書いてあった。写真には店の名前と、落ちかけた看板が写っている。資料館で昔の新聞を調べると、店は翌月に閉まり、その場所が広場になったと分かった。手紙には、看板が落ちた日の午後五時に店の時計が止まったとも書いてあった。日記の時刻も五時だった。手紙を開いたまま、時計の裏をよく見ると、写真の店と同じ名前が刻まれていた。祖父は何を忘れたくなかったのだろう。次に時計が動き出したら、看板の近くを調べよう。",
+          "translation": "Tôi tìm thấy một lá thư cũ phía sau bức ảnh của ông. Trong thư viết: “Cửa hàng đồng hồ trước ga sẽ đóng cửa vào tháng sau. Tôi đã làm chiếc đồng hồ này để không quên chuyện xảy ra ngày hôm ấy.” Trong ảnh có tên cửa hàng và một tấm biển hiệu sắp rơi. Khi tra cứu báo cũ tại nhà tư liệu, tôi biết cửa hàng đã đóng cửa vào tháng kế tiếp và nơi ấy trở thành quảng trường. Thư còn kể rằng đồng hồ của cửa hàng đã dừng lúc năm giờ chiều vào ngày tấm biển rơi xuống. Thời điểm ghi trong nhật ký cũng là năm giờ. Vẫn để lá thư mở, tôi nhìn kỹ mặt sau chiếc đồng hồ và thấy tên cửa hàng giống trong bức ảnh được khắc trên đó. Ông đã không muốn quên chuyện gì? Lần tới khi đồng hồ bắt đầu chạy, tôi sẽ tìm hiểu khu vực gần tấm biển.",
           "question": "新聞で確認できたことは何か。",
           "options": [
             "看板が落ちた日の午後五時に時計が止まったこと。",
@@ -186,7 +186,11 @@
             "taskIndexes": [
               0
             ],
-            "reason": "Original task refers to the V4.03A passage or its supporting details."
+            "reason": "Original task refers to the V4.03A passage or its supporting details.",
+            "runtimePolicy": {
+              "preserveHistoricalData": true,
+              "showInNewSessions": false
+            }
           },
           "editorialTaskExtensions": [
             {
@@ -275,7 +279,11 @@
             "taskIndexes": [
               0
             ],
-            "reason": "Original task refers to the V4.03A passage or its supporting details."
+            "reason": "Original task refers to the V4.03A passage or its supporting details.",
+            "runtimePolicy": {
+              "preserveHistoricalData": true,
+              "showInNewSessions": false
+            }
           },
           "editorialTaskExtensions": [
             {
@@ -550,7 +558,11 @@
             "taskIndexes": [
               0
             ],
-            "reason": "Original task refers to the V4.03A passage or its supporting details."
+            "reason": "Original task refers to the V4.03A passage or its supporting details.",
+            "runtimePolicy": {
+              "preserveHistoricalData": true,
+              "showInNewSessions": false
+            }
           },
           "editorialTaskExtensions": [
             {
