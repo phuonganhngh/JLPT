@@ -2,7 +2,7 @@ import art from './n3-art.json' with { type: 'json' }
 import { v4Items, v4Meta, v4Targets, v4RecordId, adaptV4, targetPractice } from './n3-adventure-v4.js'
 import { freshAdventureRecord, taskPassed } from './n3-adventure-state.js'
 import { taskView, readTask, updateWidget } from './n3-adventure-tasks.js'
-import { resolveN3Target } from './n3-adventure-content.js'
+import { activities, resolveN3Target } from './n3-adventure-content.js'
 import { escape as e } from './markup.js'
 
 const pendingV4 = new Map()
@@ -43,7 +43,7 @@ export function v4View(ctx,id) {
   return '<section data-v4-item><h1>'+e(item.title??id)+'</h1>'+link('','一覧')+
     (legacyDone(ctx,id)?'<p>Đã hoàn thành V3.1; nhiệm vụ V4 là bổ sung.</p>':'')+
     (ctx.data.adventure?.[kindOf(id)]?.[id]?'<a href="#adventure/'+(kindOf(id)==='episodes'?'episode':'activity')+'/'+e(id)+'">V3.1 — bản ghi cũ</a>':'')+
-    artwork(item.assetKey)+ '<nav class="n3-steps">'+stages.map((label,i)=>'<button type="button" data-v4-stage="'+i+'" '+(r.stage===i?'aria-current="step"':'')+'>'+label+'</button>').join('')+'</nav>'+
+    (item.assetKey?artwork(item.assetKey):(activities.find(a=>a.id===id)?.art??[]).map(artwork).join(''))+ '<nav class="n3-steps">'+stages.map((label,i)=>'<button type="button" data-v4-stage="'+i+'" '+(r.stage===i?'aria-current="step"':'')+'>'+label+'</button>').join('')+'</nav>'+
     '<div data-v4-panel="0" '+(r.stage===0?'':'hidden')+'>'+
     (item.passage?'<article lang="ja"><h2>読む</h2><p>'+e(item.passage)+'</p><details><summary>訳を見る</summary><p lang="vi">'+e(item.translation)+'</p></details></article>':'')+
     '<div class="actions">'+targetLinks+'</div></div>'+[1,2].map(stage=>'<div data-v4-panel="'+stage+'" '+(r.stage===stage?'':'hidden')+'>'+tasks.map((t,i)=>((item.passage?i===0: id.startsWith('target-'))?1:2)!==stage?'':(t.material?'<p lang="ja">'+e(t.material.ja)+'</p>'+(t.material.vi?'<details><summary>訳を見る</summary><p lang="vi">'+e(t.material.vi)+'</p></details>':''):'')+taskView(t,i,r.attempts?.[i]??r.answers[i],false)).join('')+'</div>').join('')+
