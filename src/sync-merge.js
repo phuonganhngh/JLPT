@@ -176,6 +176,7 @@ function mergeAdventureRecord(a, b, base) {
     : a.stage !== b.stage ? (a.stage > b.stage ? a : b) : prefer(a, b))
   return {
     ...progressed,
+    ...(a.revealed || b.revealed ? { revealed: [...new Set([...(a.revealed ?? []), ...(b.revealed ?? [])])] } : {}),
     answers: mergeRecords(a.answers, b.answers, base?.answers),
     ...(a.attempts || b.attempts ? { attempts: mergeRecords(a.attempts, b.attempts, base?.attempts) } : {}),
     draft: mergeValue(a.draft, b.draft, base === missing ? [] : base.draft),
