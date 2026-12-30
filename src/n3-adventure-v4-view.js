@@ -45,6 +45,7 @@ export function mountV4(root,ctx,id,{save}) {
   const host=root.querySelector('[data-v4-item]'),item=getItem(id)
   if (!host||!item||gate(ctx,id)) return
   let r=recordOf(ctx,id), queue=Promise.resolve()
+  const revealed=new Set()
   const tasks=tasksOf(item), w=item.writing, status=host.querySelector('[data-v4-status]')
   const persist=patch=>{
     r={...r,...patch,updatedAt:new Date().toISOString()}
@@ -82,6 +83,7 @@ export function mountV4(root,ctx,id,{save}) {
     const form=ev.target
     if(form.matches('[data-n3-task]')){
       const i=Number(form.dataset.n3Task),t=tasks[i],answer=readTask(form,t),ok=taskPassed(t,answer)
+      if(revealed.has(i)){revealed.delete(i);status.textContent='Đã xem giải thích; hãy thử lại độc lập.';return}
       persist({attempts:{...r.attempts,[i]:answer},answers:{...r.answers,[i]:answer}})
       form.querySelector('[data-n3-feedback]').textContent=ok?t.feedback+(t.type==='branch'?' '+t.consequences[answer[0]][answer[1]]:''):'もう一度。 '+t.hint
     }else if(form.matches('[data-v4-writing]')){
@@ -96,7 +98,7 @@ export function mountV4(root,ctx,id,{save}) {
     if(form){
       const t=tasks[Number(form.dataset.n3Task)]
       if(b.hasAttribute('data-n3-hint'))form.querySelector('[data-n3-feedback]').textContent=t.hint
-      else if(b.hasAttribute('data-n3-reveal'))form.querySelector('[data-n3-feedback]').textContent=t.feedback
+      else if(b.hasAttribute('data-n3-reveal')){const i=Number(form.dataset.n3Task);revealed.add(i);const answers={...r.answers};delete answers[i];persist({answers});form.querySelector('[data-n3-feedback]').textContent=t.feedback}
       else if(updateWidget(form,t,b))attempt(form)
     }else if(b.hasAttribute('data-v4-complete')){
       if(!tasks.every((t,i)=>taskPassed(t,r.answers[i]))||!r.submitted||!r.selfChecked){status.textContent='Hoàn thành nhiệm vụ và tự kiểm tra bài viết.';return}
