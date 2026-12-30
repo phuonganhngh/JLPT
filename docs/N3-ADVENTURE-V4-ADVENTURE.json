@@ -1,0 +1,490 @@
+{
+  "version": "V4.03D",
+  "scope": "adventure",
+  "status": "editorial-accepted",
+  "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
+  "stageOrder": [
+    "読む",
+    "理解",
+    "挑戦",
+    "実践"
+  ],
+  "compatibility": {
+    "runtimeChanges": false,
+    "existingReadingAndChallengeAnswerContracts": "Preserve original answers, evidence and runtime tasks. Island-1 passage and translation reordered only; existing writing retained. New extensions versioned.",
+    "existingWriting": "Preserve original writing; use versioned editorialWritingExtensions for new sessions without reinterpreting historical drafts.",
+    "newEpisodesArtwork": "No new artwork keys assigned in this editorial dataset. Existing episode and series artwork references are retained.",
+    "targets": "Reuse V3.1 resolver labels and existing curriculum mappings. No new curriculum IDs.",
+    "challengeExtensions": "Preserve original tasks; new editorialTaskExtensions use stable IDs and version. New episodes use extensions as active challenge after runtime integration.",
+    "setting": "All locations, records and rescue scenarios fictional; not operational rescue guidance."
+  },
+  "series": [
+    {
+      "id": "ancient-city",
+      "title": "消えた古代都市",
+      "vi": "Thành phố cổ biến mất",
+      "world": "冒険・探検",
+      "cover": "series-lost-city",
+      "episodes": [
+        {
+          "id": "ancient-city-1",
+          "title": "故郷の地図",
+          "question": "地図、記録、写真を合わせた判断として最も適切なのはどれか。",
+          "options": [
+            "昔の町の一部が地下に残る可能性があり、さらに調査が必要だ。",
+            "石の壁の写真があるので、町全体の位置が確定した。",
+            "川の位置が変わったので、町が埋まった原因は川だと証明できた。"
+          ],
+          "answer": 0,
+          "explanation": "地下に残っているかもしれない",
+          "assetKey": "ep-lost-city",
+          "passage": "故郷の資料館で友人と古い地図を調べた。今の地図と比べると川の位置が違っていた。大雨のあと町の一部が土に埋まったという記録もあった。資料を合わせて調べて初めて、昔の町が地下に残っているかもしれないと気づいた。職員は工事で見つかった古い石の壁の写真を見せてくれた。町全体の存在はまだ証明できない。二人は壁が見つかった場所を地図に記し、次にどの資料を調べるか職員と相談した。",
+          "translation": "Tại bảo tàng quê hương, tôi và bạn xem bản đồ cũ. Vị trí sông khác bản đồ hiện tại. Có ghi chép một phần thị trấn bị vùi sau mưa lớn. Kết hợp tài liệu mới nhận ra thị trấn xưa có thể còn dưới đất. Nhân viên cho xem ảnh tường đá cổ tìm được khi thi công. Chưa chứng minh được toàn bộ thị trấn. Hai người đánh dấu nơi tìm thấy bức tường trên bản đồ và trao đổi với nhân viên về tài liệu cần xem tiếp.",
+          "hint": "Phân biệt điều tư liệu gợi ra với điều vẫn chưa chứng minh được.",
+          "understandingFeedback": "「地下に残っているかもしれない」 — Tư liệu gợi khả năng một phần thị trấn còn dưới đất; chưa chứng minh toàn bộ.",
+          "writing": {
+            "prompt": "Viết điều bạn nhận ra chỉ sau khi đối chiếu tài liệu.",
+            "sample": "資料を比べて初めて、昔の町が地下に残っている可能性に気づいた。",
+            "cue": "Kiểm tra ～て初めて và giữ kết luận ở mức khả năng.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "titleVi": "Bản đồ quê hương",
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "友人",
+            "故郷",
+            "～て初めて"
+          ],
+          "evidence": [
+            "地下に残っているかもしれない"
+          ],
+          "optionFeedback": [
+            "Đúng: giả thuyết cần khảo sát thêm.",
+            "Sai: ảnh không xác định toàn thị trấn.",
+            "Sai: thay đổi dòng sông không chứng minh nguyên nhân."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "ancient-city-1-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "資料Ａ：古地図では川は町の東。資料Ｂ：現在の地図では川は町の西。資料Ｃ：大雨のあと町の一部が埋まったという記録。",
+                "vi": "A bản đồ cũ: sông phía đông thị trấn; B hiện tại: phía tây; C ghi chép một phần thị trấn bị vùi sau mưa lớn."
+              },
+              "prompt": "資料から言えることはどれか。",
+              "options": [
+                "川の位置が変わったことは分かるが、埋没の原因は断定できない。",
+                "川が町を埋めたことが証明された。",
+                "町全体が地下にあると確認された。"
+              ],
+              "expected": 0,
+              "hint": "地図と記録が示す内容を区別。",
+              "feedback": "A đúng phạm vi bằng chứng; B và C suy rộng."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "ancient-city-1-writing-v403d",
+              "version": "V4.03D",
+              "context": "Bản đồ cũ có thư viện cạnh ga; bản đồ mới không còn thư viện ở đó.",
+              "prompt": "一、二文で気づいたことを書こう。",
+              "sample": "二つの地図を比べて初めて、図書館の位置が変わった可能性に気づいた。別の資料も調べたい。",
+              "sampleTranslation": "Đối chiếu hai bản đồ mới nhận ra khả năng vị trí thư viện thay đổi. Tôi muốn tra thêm tư liệu.",
+              "selfAssessment": [
+                "て初めて",
+                "kết luận ở mức khả năng"
+              ],
+              "cue": "て初めて; kết luận ở mức khả năng",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ancient-city-2",
+          "title": "地下への手掛かり",
+          "titleVi": "Manh mối dưới lòng đất",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "翌日、友人と資料館へ戻った。職員は工事の記録と写真を用意してくれた。記録には、石の壁が今の広場の北側で見つかったと書いてあった。古い地図では、その付近に市場があった。しかし、写真だけでは壁が市場の建物の一部だったかどうかは分からない。二人は地図と記録を比べて初めて、壁の位置と昔の市場の位置が近いことに気づいた。職員によると、壁が作られた時代を調べる専門家の報告はまだ完成していないという。二人は勝手に土を掘らず、報告が出てから次の資料を調べることにした。",
+          "translation": "Hôm sau tôi cùng bạn trở lại bảo tàng. Nhân viên chuẩn bị hồ sơ thi công và ảnh. Hồ sơ ghi tường đá được tìm thấy phía bắc quảng trường hiện nay. Bản đồ cũ cho thấy gần đó từng có chợ. Tuy nhiên chỉ từ ảnh không thể biết tường có thuộc công trình của chợ hay không. Sau khi đối chiếu bản đồ và hồ sơ, hai người mới nhận ra vị trí tường gần vị trí chợ xưa. Theo nhân viên, báo cáo chuyên gia về niên đại bức tường chưa hoàn thành. Hai người quyết định không tự ý đào đất mà đợi báo cáo rồi xem tư liệu tiếp.",
+          "question": "二人が専門家の報告を待つ理由は何か。",
+          "options": [
+            "壁の位置が記録されていないから。",
+            "市場との関係を判断するには壁の年代などの情報が必要だから。",
+            "古い地図が現在の地図と完全に同じだから。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "写真だけでは壁が市場の建物の一部だったかどうかは分からない",
+            "壁が作られた時代を調べる専門家の報告はまだ完成していない"
+          ],
+          "explanation": "写真だけでは壁が市場の建物の一部だったかどうかは分からない／壁が作られた時代を調べる専門家の報告はまだ完成していない",
+          "hint": "位置と年代を区別しよう。",
+          "optionFeedback": [
+            "Sai: hồ sơ có vị trí.",
+            "Đúng: gần vị trí không đủ xác nhận mối liên hệ.",
+            "Sai: không có kết luận hai bản đồ giống nhau."
+          ],
+          "understandingFeedback": "「写真だけでは壁が市場の建物の一部だったかどうかは分からない／壁が作られた時代を調べる専門家の報告はまだ完成していない」 — Đúng: gần vị trí không đủ xác nhận mối liên hệ.",
+          "targets": [
+            "友人",
+            "～て初めて",
+            "～てから",
+            "～によって"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "ancient-city-2-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "資料Ａ：古地図、市場は広場の北側付近。資料Ｂ：工事記録、壁は広場の北側で発見。資料Ｃ：壁の写真、年代不明。",
+                "vi": "Tư liệu A: bản đồ cũ, chợ gần phía bắc quảng trường. B: hồ sơ thi công, tường tìm thấy phía bắc quảng trường. C: ảnh tường, chưa rõ niên đại."
+              },
+              "prompt": "三つの資料から言えることはどれか。",
+              "options": [
+                "壁の年代と用途が確定した。",
+                "壁と市場の位置は近いが、関係はまだ確認できない。",
+                "市場全体が地下に残っていることが証明された。"
+              ],
+              "expected": 1,
+              "hint": "各資料が示す情報の範囲を確認。",
+              "feedback": "A và C vượt quá bằng chứng; B phân biệt vị trí với quan hệ chưa xác minh."
+            }
+          ],
+          "writing": {
+            "context": "Ảnh trường cũ cho thấy cổng gần cây lớn; bản đồ hiện nay có cây ở vị trí tương tự, nhưng chưa rõ cây có phải cây cũ.",
+            "prompt": "二、三文で分かったことと不明なことを書こう。",
+            "sample": "写真と地図を比べて初めて、門と木の位置が近かったことに気づいた。ただし、今の木が昔の木と同じかどうかは分からない。記録を調べてから判断したい。",
+            "sampleTranslation": "Đối chiếu ảnh và bản đồ mới nhận ra vị trí cổng và cây gần nhau. Tuy nhiên chưa biết cây hiện nay có phải cây xưa không. Tôi muốn tra hồ sơ rồi mới kết luận.",
+            "selfAssessment": [
+              "て初めて",
+              "giới hạn bằng chứng",
+              "bước xác minh"
+            ],
+            "cue": "て初めて; giới hạn bằng chứng; bước xác minh",
+            "fields": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "id": "ancient-city-3",
+          "title": "失われた町の記録",
+          "titleVi": "Hồ sơ thị trấn đã mất",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "一週間後、専門家の報告が資料館に届いた。報告によると、石の壁の年代は古い地図が作られた時期と重なる可能性が高いという。さらに、昔の市場の近くに石の建物があったという記録も見つかった。友人は「これで町全体が見つかったね」と言った。しかし、壁の一部が確認されたからといって、町全体が残っているというわけではない。二人は資料を整理し、故郷の町について小さな報告を書き始めた。地図から分かる位置、工事で確認された壁、専門家による年代の判断を別々に記した。大雨が町の一部を埋めたという記録も紹介したが、壁が埋まった原因までは断定しなかった。最後に、まだ分からない範囲を示し、今後の調査を専門家に任せると書いた。",
+          "translation": "Một tuần sau báo cáo chuyên gia đến bảo tàng. Theo báo cáo, niên đại tường đá có khả năng cao trùng thời kỳ lập bản đồ cũ. Cũng tìm thấy ghi chép về công trình đá gần chợ xưa. Bạn nói: “Vậy là tìm thấy cả thị trấn rồi.” Tuy nhiên xác nhận một phần tường không có nghĩa cả thị trấn còn tồn tại. Hai người sắp xếp tư liệu và bắt đầu viết báo cáo nhỏ về quê hương. Họ ghi riêng vị trí từ bản đồ, tường xác nhận khi thi công và nhận định niên đại của chuyên gia. Họ giới thiệu ghi chép mưa lớn vùi một phần thị trấn nhưng không khẳng định nguyên nhân tường bị vùi. Cuối cùng họ nêu phạm vi chưa rõ và viết rằng việc khảo sát tiếp sẽ do chuyên gia đảm nhiệm.",
+          "question": "報告の結論として適切なのはどれか。",
+          "options": [
+            "大雨が壁を埋めたことまで証明された。",
+            "町全体が残っていると確定した。",
+            "壁の年代と位置は昔の町との関係を示唆するが、町全体や埋没原因は未確定だ。"
+          ],
+          "answer": 2,
+          "evidence": [
+            "町全体が残っているというわけではない",
+            "壁が埋まった原因までは断定しなかった"
+          ],
+          "explanation": "町全体が残っているというわけではない／壁が埋まった原因までは断定しなかった",
+          "hint": "確認された範囲と未確認の範囲を比べよう。",
+          "optionFeedback": [
+            "Sai: nguyên nhân chưa xác định.",
+            "Sai: chỉ xác nhận một phần tường.",
+            "Đúng: bằng chứng gợi mối liên hệ, không chứng minh toàn bộ."
+          ],
+          "understandingFeedback": "「町全体が残っているというわけではない／壁が埋まった原因までは断定しなかった」 — Đúng: bằng chứng gợi mối liên hệ, không chứng minh toàn bộ.",
+          "targets": [
+            "友人",
+            "故郷",
+            "～始める",
+            "～わけではない",
+            "～かもしれない"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "ancient-city-3-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "報告メモ：①壁の位置は確認済み。②年代は古地図の時期と重なる可能性が高い。③壁の用途と埋没原因は不明。",
+                "vi": "Ghi chú báo cáo: 1 vị trí tường đã xác nhận; 2 niên đại có khả năng cao trùng thời kỳ bản đồ; 3 công dụng và nguyên nhân bị vùi chưa rõ."
+              },
+              "prompt": "報告書にふさわしい文はどれか。",
+              "options": [
+                "壁は市場の建物で、大雨で埋まった。",
+                "壁の位置は確認された。昔の町と関係があるかもしれないが、用途と原因は未確認だ。",
+                "年代が完全に一致したので町全体が発見された。"
+              ],
+              "expected": 1,
+              "hint": "確認済み・可能性・不明を区別。",
+              "feedback": "A và C khẳng định vượt dữ liệu; B giữ đúng mức độ chắc chắn."
+            }
+          ],
+          "writing": {
+            "context": "Bảo tàng trường có ảnh lớp học năm 1980, sổ ghi tên giáo viên cùng năm, nhưng chưa xác định người trong ảnh.",
+            "prompt": "三～五文で資料の内容と限界を報告しよう。",
+            "sample": "写真には昔の教室が写っている。同じ年の記録には先生の名前がある。写真の人はその先生かもしれない。ただし、名前の記録があるからといって、写真の人がその先生だと確認できたわけではない。別の資料を調べたい。",
+            "sampleTranslation": "Ảnh chụp lớp học xưa. Hồ sơ cùng năm có tên giáo viên. Người trong ảnh có thể là giáo viên đó. Tuy nhiên có tên trong hồ sơ không có nghĩa đã xác nhận người trong ảnh là giáo viên ấy. Tôi muốn tra thêm tư liệu.",
+            "selfAssessment": [
+              "tách sự kiện và giả thuyết",
+              "かもしれない",
+              "わけではない"
+            ],
+            "cue": "tách sự kiện và giả thuyết; かもしれない; わけではない",
+            "fields": [
+              "日本語"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "island",
+      "title": "無人島からの脱出",
+      "vi": "Thoát khỏi đảo hoang",
+      "world": "冒険・探検",
+      "cover": "series-desert-island",
+      "episodes": [
+        {
+          "id": "island-1",
+          "title": "仲間との約束",
+          "question": "二人の約束は救助を待つ行動にどう影響したか。",
+          "options": [
+            "船の修理を優先し、別々の場所で作業した。",
+            "目印を作ることをやめ、岩場で救助を待った。",
+            "危険な岩場へ一人で行かず、安全な海岸で協力して目印を完成させた。"
+          ],
+          "answer": 2,
+          "explanation": "約束を思い出し、一緒に安全な海岸で作業を続けた",
+          "assetKey": "ep-desert-island",
+          "passage": "友人と島へ来たが、船が故障した。二人は一人で危険な場所へ行かないと約束した。水を確認してから海岸で木を集め始めた。途中で友人が遠くの岩場へ行こうとしたが、二人は約束を思い出し、一緒に安全な海岸で作業を続けた。救助する人から見える場所に大きな目印を作り上げた。日が暮れる前に安全な場所へ戻った。翌朝、目印に気づいた救助船が近づいてきた。二人は無事に島を出た。",
+          "translation": "Tôi cùng bạn đến đảo nhưng thuyền hỏng. Hai người hứa không đi một mình đến nơi nguy hiểm. Kiểm tra nước rồi bắt đầu gom gỗ trên bờ biển. Giữa chừng người bạn định đến bãi đá xa, nhưng cả hai nhớ lời hứa và tiếp tục làm việc cùng nhau trên bờ biển an toàn. Họ hoàn thành dấu hiệu lớn dễ thấy với người cứu hộ. Trước tối họ về nơi an toàn. Sáng hôm sau tàu cứu hộ thấy dấu hiệu và đến gần. Họ rời đảo an toàn.",
+          "hint": "Đối chiếu lời hứa ban đầu với quyết định khi người bạn định đến bãi đá.",
+          "understandingFeedback": "「約束を思い出し、一緒に安全な海岸で作業を続けた」 — Lời hứa giúp họ tránh tách nhau ở nơi nguy hiểm và hoàn thành công việc an toàn.",
+          "writing": {
+            "prompt": "Viết việc họ hoàn thành trước khi trời tối.",
+            "sample": "日が暮れる前に目印を作り上げた。",
+            "cue": "Kiểm tra 前に đặt mốc thời gian và 作り上げた chỉ việc hoàn thành.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "titleVi": "Lời hứa giữa những người bạn",
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "友人",
+            "～始める",
+            "～上げる"
+          ],
+          "evidence": [
+            "約束を思い出し、一緒に安全な海岸で作業を続けた"
+          ],
+          "optionFeedback": [
+            "Sai: họ không tách nhau sửa tàu.",
+            "Sai: họ hoàn thành dấu hiệu trên bờ.",
+            "Đúng: lời hứa giúp họ cùng làm việc ở nơi an toàn."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "island-1-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "二人の約束：一人で危険な場所へ行かない。作業記録：木を集め始めた。友人が岩場へ行こうとした。海岸で目印を作り上げた。",
+                "vi": "Lời hứa: không đi một mình đến nơi nguy hiểm. Nhật ký: bắt đầu gom gỗ, bạn định đến bãi đá, hoàn thành dấu hiệu trên bờ."
+              },
+              "prompt": "約束と記録に合う説明はどれか。",
+              "options": [
+                "目印を完成させてから木を集め始めた。",
+                "岩場へ一人で行く代わりに、二人で海岸の作業を続けた。",
+                "目印を作り始めたが、完成しなかった。"
+              ],
+              "expected": 1,
+              "hint": "始めると上げるの違いに注目。",
+              "feedback": "A đảo trình tự; B phù hợp lời hứa; C trái việc đã hoàn thành."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "island-1-writing-v403d",
+              "version": "V4.03D",
+              "context": "Hai bạn làm poster cho trường, bắt đầu buổi sáng và hoàn thành trước giờ họp.",
+              "prompt": "一、二文で作業の開始と完成を書こう。",
+              "sample": "朝から友人とポスターを作り始めた。会議の前に二人で作り上げた。",
+              "sampleTranslation": "Từ sáng tôi bắt đầu làm poster cùng bạn. Hai người hoàn thành trước cuộc họp.",
+              "selfAssessment": [
+                "始める",
+                "上げる",
+                "phân biệt bắt đầu và hoàn thành"
+              ],
+              "cue": "始める; 上げる; phân biệt bắt đầu và hoàn thành",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "island-2",
+          "title": "救助船の記録",
+          "titleVi": "Nhật ký tàu cứu hộ",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "島から無事に戻った翌日、友人と救助隊の事務所を訪ねた。隊員は二人のために救助の記録を見せてくれた。記録には、朝七時に海岸の目印を確認し、七時二十分に二人を船に乗せたと書いてあった。隊員は、目印を見つけてから海岸に近づく前に周囲の安全を確認したと説明した。二人は記録を読んで初めて、救助する側にも準備が必要だったことに気づいた。友人は島で岩場へ行こうとしたことを話した。隊員は、状況によって安全な行動は異なるので、危険な場所へ無理に移動しないようにと伝えた。",
+          "translation": "Ngày sau khi trở về an toàn, tôi cùng bạn đến văn phòng đội cứu hộ. Nhân viên cho hai người xem nhật ký cứu hộ. Nhật ký ghi 7 giờ sáng phát hiện dấu hiệu trên bờ, 7 giờ 20 đưa hai người lên tàu. Nhân viên giải thích sau khi thấy dấu hiệu, họ kiểm tra an toàn xung quanh trước khi tiến gần bờ. Đọc nhật ký, hai người mới nhận ra phía cứu hộ cũng cần chuẩn bị. Bạn kể chuyện định đến bãi đá trên đảo. Nhân viên nói hành động an toàn thay đổi tùy tình huống, không nên cố di chuyển đến nơi nguy hiểm.",
+          "question": "記録を読んで二人は何に気づいたか。",
+          "options": [
+            "救助する側も安全を確認してから行動していた。",
+            "救助船は目印を見る前に二人を乗せた。",
+            "岩場へ行けば必ず早く救助された。"
+          ],
+          "answer": 0,
+          "evidence": [
+            "海岸に近づく前に周囲の安全を確認した",
+            "救助する側にも準備が必要だった"
+          ],
+          "explanation": "海岸に近づく前に周囲の安全を確認した／救助する側にも準備が必要だった",
+          "hint": "救助隊の行動の順番に注目。",
+          "optionFeedback": [
+            "Đúng: đội cứu hộ cũng kiểm tra an toàn.",
+            "Sai: đảo trình tự.",
+            "Sai: không có bằng chứng và trái lời khuyên."
+          ],
+          "understandingFeedback": "「海岸に近づく前に周囲の安全を確認した／救助する側にも準備が必要だった」 — Đúng: đội cứu hộ cũng kiểm tra an toàn.",
+          "targets": [
+            "友人",
+            "～て初めて",
+            "～前に",
+            "～てから",
+            "～によって"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "island-2-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "架空の救助記録：7:00 目印確認。7:05 周囲の安全確認。7:10 海岸に接近。7:20 二人を船に乗せる。",
+                "vi": "Nhật ký giả tưởng: 7:00 thấy dấu hiệu; 7:05 kiểm tra an toàn; 7:10 tiến gần bờ; 7:20 đưa hai người lên tàu."
+              },
+              "prompt": "記録と一致する説明はどれか。",
+              "options": [
+                "海岸に近づいてから初めて安全を確認した。",
+                "二人を乗せてから目印を確認した。",
+                "目印を確認してから安全を確認し、その後海岸に近づいた。"
+              ],
+              "expected": 2,
+              "hint": "前に・てからの順序を確認。",
+              "feedback": "A và B đảo trình tự; C đúng cả ba mốc."
+            }
+          ],
+          "writing": {
+            "context": "Nhật ký sự kiện trường: 8:00 kiểm tra phòng, 8:15 chuẩn bị tài liệu, 8:30 đón khách.",
+            "prompt": "二、三文で記録の順序を説明しよう。",
+            "sample": "八時に部屋を確認した。部屋を確認してから資料を準備した。客を迎える前に準備を終えた。",
+            "sampleTranslation": "8 giờ kiểm tra phòng. Sau đó chuẩn bị tài liệu. Hoàn thành chuẩn bị trước khi đón khách.",
+            "selfAssessment": [
+              "đúng trình tự",
+              "てから",
+              "前に"
+            ],
+            "cue": "đúng trình tự; てから; 前に",
+            "fields": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "id": "island-3",
+          "title": "次の冒険への準備",
+          "titleVi": "Chuẩn bị cho chuyến phiêu lưu tiếp theo",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "救助の記録を読んだあと、二人は次の旅行の計画を作り始めた。今度は島へ行く前に、船を運航する会社に安全の確認方法を尋ねることにした。友人は食べ物や水を多く持っていけば十分だと考えた。しかし、荷物を増やせば安全になるというわけではない。天気や運航の情報を確認し、旅行の予定を家族に伝えることも必要だ。二人は旅行会社の案内を読み、悪天候で運航が中止された場合は別の日に変更すると決めた。連絡方法や集合場所も確認した。準備の一覧を作り上げたあと、二人は内容を担当者に見てもらった。担当者は、実際の状況によって判断が変わるため、当日の案内にも従うように伝えた。二人は冒険を楽しむためには、予定を変える勇気も大切だと学んだ。",
+          "translation": "Sau khi đọc nhật ký cứu hộ, hai người bắt đầu lập kế hoạch chuyến đi tiếp theo. Lần này trước khi ra đảo họ quyết định hỏi công ty vận hành tàu về cách xác nhận an toàn. Bạn nghĩ mang nhiều thức ăn và nước là đủ. Tuy nhiên tăng hành lý không có nghĩa sẽ an toàn. Cần kiểm tra thời tiết, thông tin vận hành và báo lịch cho gia đình. Họ đọc hướng dẫn của công ty du lịch, quyết định đổi ngày nếu tàu ngừng chạy vì thời tiết xấu. Họ cũng xác nhận cách liên lạc và nơi tập trung. Sau khi hoàn thành danh sách chuẩn bị, họ nhờ người phụ trách xem. Người này nhắc quyết định thay đổi tùy tình hình thực tế nên phải theo hướng dẫn trong ngày. Hai người học được rằng muốn tận hưởng phiêu lưu cũng cần can đảm thay đổi kế hoạch.",
+          "question": "二人の新しい計画で最も大切な考え方は何か。",
+          "options": [
+            "荷物を増やせば予定を変える必要はない。",
+            "運航や安全の情報を確認し、必要なら予定を変更する。",
+            "中止の案内があっても予定どおり島へ行く。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "悪天候で運航が中止された場合は別の日に変更する",
+            "当日の案内にも従う"
+          ],
+          "explanation": "悪天候で運航が中止された場合は別の日に変更する／当日の案内にも従う",
+          "hint": "準備と予定変更の条件を確認。",
+          "optionFeedback": [
+            "Sai: hành lý không bảo đảm an toàn.",
+            "Đúng: kiểm tra thông tin và điều chỉnh kế hoạch.",
+            "Sai: trái hướng dẫn vận hành."
+          ],
+          "understandingFeedback": "「悪天候で運航が中止された場合は別の日に変更する／当日の案内にも従う」 — Đúng: kiểm tra thông tin và điều chỉnh kế hoạch.",
+          "targets": [
+            "友人",
+            "～始める",
+            "～上げる",
+            "～前に",
+            "～によって",
+            "～わけではない"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "island-3-challenge-v403d",
+              "version": "V4.03D",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "架空の旅行案内：9時の船は悪天候で中止。翌日の便は当日朝に運航判断。変更希望は今日17時までに窓口へ連絡。",
+                "vi": "Thông báo giả tưởng: tàu 9 giờ hủy vì thời tiết xấu; chuyến ngày mai quyết định vận hành vào sáng mai; muốn đổi liên hệ quầy trước 17 giờ hôm nay."
+              },
+              "prompt": "案内に合う対応はどれか。",
+              "options": [
+                "今日17時までに変更を相談し、翌朝の運航情報を確認する。",
+                "翌日の便は必ず出るので確認しない。",
+                "中止された船の代わりに自分たちだけで島へ向かう。"
+              ],
+              "expected": 0,
+              "hint": "中止・変更期限・運航判断を区別。",
+              "feedback": "A đáp ứng cả ba điều kiện; B biến khả năng thành chắc chắn; C bỏ qua thông báo an toàn."
+            }
+          ],
+          "writing": {
+            "context": "Chuyến tham quan trường có thể hoãn vì mưa; cần xác nhận thông báo trước khi đi và báo gia đình nếu đổi lịch.",
+            "prompt": "三～五文で準備と変更時の対応を書こう。",
+            "sample": "出発前に学校の案内を確認する。もし雨で見学が中止になったら、別の日に変更する。予定を変更してから家族に連絡する。準備ができたからといって、必ず出発できるわけではない。",
+            "sampleTranslation": "Trước khi đi kiểm tra hướng dẫn trường. Nếu tham quan hủy vì mưa thì đổi ngày. Sau khi đổi lịch báo gia đình. Chuẩn bị xong không có nghĩa chắc chắn xuất phát được.",
+            "selfAssessment": [
+              "điều kiện thay đổi",
+              "trình tự",
+              "không tuyệt đối hóa"
+            ],
+            "cue": "điều kiện thay đổi; trình tự; không tuyệt đối hóa",
+            "fields": [
+              "日本語"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
