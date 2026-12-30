@@ -28,3 +28,4 @@ jobs:
             sleep 1
           done
           node scripts/n3-adventure-smoke.mjs
+          node scripts/n3-v4-smoke.mjs
