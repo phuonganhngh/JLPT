@@ -70,3 +70,24 @@ Lexical pattern screening (not semantic proof; inflections may be missed). Count
 | ～によって | 8 | 0 | 5 |
 
 Zero writing sample matches: 後輩、月、海、太陽、帰国、目上、帰省. These require review for recognition versus production intent, not automatic addition to every prompt.
+
+## V4.05 final editorial supplement
+
+Editorial acceptance: CLOSED for content authoring, subject to runtime release gates below. The earlier conditional status is superseded for editorial scope only.
+
+Academic contract: `N3-ADVENTURE-V4-ACADEMIC-CONTRACT.json` (commit 4a81f8d1e8ac6aa07845b7d17b93dc19fe3a4972). Adds 36 contextual recognition questions and 36 independent production prompts with required target, sample and self-check. All seven vocabulary gaps now have dedicated production tasks. No story edits. Normalized projection of 34 episodes and 10 activities; source blobs unchanged. Recognition is a basic contextual check, not empirical JLPT difficulty validation. Production is self-assessed, not evidence of mastery.
+
+Remote structural checks:
+- targetCount: PASS
+- recognitionUnique: PASS
+- productionUnique: PASS
+- recognitionAnswer: PASS
+- productionRequired: PASS
+- episodeCount: PASS
+- activityCount: PASS
+- writingIds: PASS
+- sourceIntegrity: PASS
+
+Actual curriculum file inspected: encrypted version 1 envelope at public/n3-materials/v2/curriculum.json. Existing source notes and declared IDs inspected; actual unlocked resolution cannot be certified from ciphertext. Do not bypass encryption. Verify 36/36 via normal authorized browser unlock in V4.07, before release. No guessed IDs.
+
+V4.06 must implement versioned storage, Japanese-first material, delayed answer/sample disclosure, normalized writing and branch adapters, preserve legacy completion and draft records, and avoid automatic FSRS/XP rewards for reveal. V4.07 must test these plus N1/N2, Library, Kanji, Companion, sync and production readiness. No Codex, merge or deploy in V4.05.
