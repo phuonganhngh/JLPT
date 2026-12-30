@@ -1,8 +1,12 @@
 import { activities, episodes, series } from './n3-adventure-content.js'
 
+import { v4Items, v4Targets, v4RecordId } from './n3-adventure-v4.js'
+
 const revision = 1
 const episodeIds = new Set(episodes.map(item => item.id))
 const activityIds = new Set(activities.map(item => item.id))
+for (const item of v4Items.values()) (item.kind === 'episode' ? episodeIds : activityIds).add(v4RecordId(item.id))
+for (let i=0;i<v4Targets.size;i++) activityIds.add(v4RecordId('target-'+i))
 export const stages = ['読む', '理解', '挑戦', '実践']
 export const freshAdventureRecord = () => ({ revision, stage: 0, answers: {}, draft: [], completed: false, updatedAt: new Date().toISOString() })
 
