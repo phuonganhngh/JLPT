@@ -1,5 +1,7 @@
 name: N3 browser regression
 on:
+  push:
+    branches: [feature/n3-adventure-v4]
   pull_request:
     branches: [main]
 permissions:
@@ -9,8 +11,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
       - uses: actions/setup-node@v5
         with:
           node-version: 24
