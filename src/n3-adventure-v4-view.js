@@ -70,7 +70,7 @@ export function mountV4(root,ctx,id,{save}) {
     check.type='checkbox';check.checked=Boolean(r.selfChecked);check.dataset.v4Check=''
     label.append(check,' 自己チェック');box.append(label)
   }
-  if(r.submitted)showSample()
+  if(r.submitted && r.draft.every(x=>x.trim()))showSample()
   const attempt=form=>{
     const i=Number(form.dataset.n3Task),answer=readTask(form,tasks[i]),answers={...r.answers}
     delete answers[i]
