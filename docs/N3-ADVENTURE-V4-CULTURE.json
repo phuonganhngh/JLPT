@@ -235,23 +235,32 @@
           "tasks": [],
           "editorialTaskExtensions": [
             {
-              "id": "yokai-3-challenge-v403b",
-              "version": "V4.03B",
+              "id": "yokai-3-challenge-v405",
+              "version": "V4.05",
               "simulated": true,
-              "type": "choice",
+              "type": "sort",
               "material": {
                 "ja": "展示資料①作者本人の創作「川の影」②古いノートの写し（記録年・場所不明）③今日撮影した石像の写真。規則：創作は作者を明記、出典不明は調査中、写真は撮影情報を記す。",
                 "vi": "1 truyện tác giả tự sáng tác; 2 bản sao sổ cũ chưa rõ năm/nơi ghi; 3 ảnh tượng chụp hôm nay. Quy tắc ghi tác giả, đang tìm hiểu, thông tin chụp tương ứng."
               },
-              "prompt": "三つの資料を正しく紹介する組み合わせはどれか。",
+              "prompt": "資料を展示の種類に分けよう。",
               "options": [
-                "①伝説・②実話・③創作",
-                "①創作（作者名）・②調査中・③写真（撮影情報）",
-                "①創作・②確認済みの伝説・③妖怪の存在証明"
+                "作者本人の創作「川の影」",
+                "記録年・場所不明のノートの写し",
+                "今日撮影した石像の写真"
               ],
-              "expected": 1,
-              "hint": "資料が示す範囲を超えない。",
-              "feedback": "0 sai cả phân loại; 1 đúng cả ba; 2 sai vì sổ chưa rõ nguồn và ảnh tượng không chứng minh yêu quái tồn tại."
+              "expected": [
+                1,
+                2,
+                0
+              ],
+              "hint": "作者と出典と撮影情報を確認。",
+              "feedback": "Sáng tác ghi tác giả; bản chép chưa rõ nguồn cần tra cứu; ảnh ghi thông tin chụp.",
+              "categories": [
+                "写真記録",
+                "創作",
+                "調査中"
+              ]
             }
           ],
           "writing": {
