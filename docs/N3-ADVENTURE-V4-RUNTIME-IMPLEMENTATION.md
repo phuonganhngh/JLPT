@@ -1,0 +1,5 @@
+# V4.06 runtime implementation — partial, not release-ready
+
+Isolated opt-in route #adventure/v4; original V3.1 routes unchanged. 34 episodes, 10 activities, 36 target pairs, branch adapter, separate record keys using fixed editorial revision, existing save and curriculum enrollment actions. No automatic FSRS or XP awards added. Static checks: {"datasetParity":true,"episodes":true,"activities":true,"targets":true,"answerBounds":true,"writing":true,"branch":true}. Remote files read back after writes. Added node regression tests but not executed in this environment.
+
+Remaining MUST FIX before V4.06 closure: integrate artwork and four-stage navigation in V4 route; verify actual legacy completion and draft access, task identity and sync conflict behavior; harden reveal state across reloads and completion save failures; validate target links with actual unlocked pack; run build, unit and browser tests. V4 currently displays all stages on one page and is opt-in, not replacement. No claim of production readiness or regression pass. No Codex, merge or deploy.
