@@ -23,3 +23,50 @@ Reviewed six datasets, 34 episodes, 10 activities, 36 declared targets. Structur
 - No merge/deploy. No Codex.
 
 Commits: f702ec782fb8ef60bc01d8aff14d410f81c81838, 882eb0054807e9d9efd8845b01c203d869da9c23, 052482be31b24ec039073351da842f95fdee3666, 136cd96c77651972580182f78260c841084f6093, c47a5350457074852db495285c7dd81ce2752823, ed49617800aaf5049b8842e9c97ca25a196859ef
+
+## Post-correction remote validation
+
+Evidence and task answer checks: PASS.
+
+Lexical pattern screening (not semantic proof; inflections may be missed). Counts restricted to items declaring the target. Writing counts sample occurrence, not mandatory production.
+
+| Target | Reading | Challenge material/options | Writing sample |
+|---|---:|---:|---:|
+| 突然 | 1 | 0 | 1 |
+| 音 | 1 | 1 | 1 |
+| 先輩 | 3 | 3 | 2 |
+| 後輩 | 1 | 1 | 0 |
+| 相手 | 4 | 3 | 3 |
+| 友人 | 18 | 6 | 5 |
+| 生年月日 | 1 | 1 | 1 |
+| 故郷 | 3 | 2 | 2 |
+| 重力 | 2 | 2 | 1 |
+| 約 | 2 | 3 | 3 |
+| 実験 | 3 | 2 | 2 |
+| 月 | 3 | 3 | 0 |
+| 海 | 2 | 2 | 0 |
+| 太陽 | 3 | 1 | 0 |
+| 年上 | 4 | 1 | 1 |
+| 知り合い | 2 | 0 | 1 |
+| 帰国 | 1 | 0 | 0 |
+| 目上 | 2 | 1 | 0 |
+| 帰省 | 1 | 0 | 0 |
+| 生活 | 3 | 1 | 2 |
+| ～はずだ | 1 | 1 | 2 |
+| ～ふりをする | 5 | 1 | 5 |
+| ～出す | 7 | 3 | 4 |
+| ～たまま | 3 | 3 | 4 |
+| ～始める | 9 | 2 | 2 |
+| ～て初めて | 4 | 0 | 5 |
+| ～だらけ | 1 | 2 | 2 |
+| ～上げる | 2 | 1 | 1 |
+| ～より | 4 | 2 | 3 |
+| ～前に | 8 | 2 | 6 |
+| もし～たら | 3 | 1 | 6 |
+| ～てから | 9 | 3 | 9 |
+| ～かもしれない | 2 | 0 | 4 |
+| ～わけではない | 9 | 0 | 9 |
+| ～がち | 1 | 1 | 2 |
+| ～によって | 8 | 0 | 5 |
+
+Zero writing sample matches: 後輩、月、海、太陽、帰国、目上、帰省. These require review for recognition versus production intent, not automatic addition to every prompt.
