@@ -1,9 +1,13 @@
+import art from './n3-art.json' with { type: 'json' }
 import { v4Items, v4Meta, v4Targets, v4RecordId, adaptV4, targetPractice } from './n3-adventure-v4.js'
 import { freshAdventureRecord, taskPassed } from './n3-adventure-state.js'
 import { taskView, readTask, updateWidget } from './n3-adventure-tasks.js'
 import { resolveN3Target } from './n3-adventure-content.js'
 import { escape as e } from './markup.js'
 
+const pendingV4 = new Map()
+const stages = ['読む / Đọc','理解 / Hiểu','挑戦 / Thử thách','実践 / Thực hành']
+const artwork = key => art[key] ? '<img class="n3-art" alt="" loading="lazy" src="'+e((import.meta.env?.BASE_URL ?? '/')+'n3/assets/'+key+'-'+art[key][0][0]+'.webp')+'">' : ''
 const href = id => '#adventure/v4/' + encodeURIComponent(id)
 const link = (id, label) => '<a class="button secondary" href="' + href(id) + '">' + e(label) + '</a>'
 const getItem = id => {
@@ -16,7 +20,7 @@ const getItem = id => {
   return raw && adaptV4(raw)
 }
 const kindOf = id => v4Items.get(id)?.kind === 'episode' ? 'episodes' : 'activities'
-const recordOf = (ctx,id) => ctx.data.adventure?.[kindOf(id)]?.[v4RecordId(id)] ?? freshAdventureRecord()
+const recordOf = (ctx,id) => pendingV4.get(id) ?? ctx.data.adventure?.[kindOf(id)]?.[v4RecordId(id)] ?? freshAdventureRecord()
 const legacyDone = (ctx,id) => Boolean(ctx.data.adventure?.[kindOf(id)]?.[id]?.completed)
 const done = (ctx,id) => legacyDone(ctx,id) || recordOf(ctx,id).completed
 const gate = (ctx,id) => id === 'story-sequence' && Array.from({length:7},(_,i)=>'school-'+(i+1)).some(x=>!done(ctx,x))
@@ -38,21 +42,25 @@ export function v4View(ctx,id) {
   const targetLinks=item.targets.map(label=>{const t=resolveN3Target(label,ctx.byId);return link('target-'+[...v4Targets.keys()].indexOf(label),label)+(t?'<button type="button" data-action="item" data-id="'+e(t.id)+'">教材</button><button type="button" data-action="enroll-adventure" data-id="'+e(t.id)+'">復習に追加</button>':'')}).join('')
   return '<section data-v4-item><h1>'+e(item.title??id)+'</h1>'+link('','一覧')+
     (legacyDone(ctx,id)?'<p>Đã hoàn thành V3.1; nhiệm vụ V4 là bổ sung.</p>':'')+
+    (ctx.data.adventure?.[kindOf(id)]?.[id]?'<a href="#adventure/'+(kindOf(id)==='episodes'?'episode':'activity')+'/'+e(id)+'">V3.1 — bản ghi cũ</a>':'')+
+    artwork(item.assetKey)+ '<nav class="n3-steps">'+stages.map((label,i)=>'<button type="button" data-v4-stage="'+i+'" '+(r.stage===i?'aria-current="step"':'')+'>'+label+'</button>').join('')+'</nav>'+
+    '<div data-v4-panel="0" '+(r.stage===0?'':'hidden')+'>'+
     (item.passage?'<article lang="ja"><h2>読む</h2><p>'+e(item.passage)+'</p><details><summary>訳を見る</summary><p lang="vi">'+e(item.translation)+'</p></details></article>':'')+
-    '<div class="actions">'+targetLinks+'</div><h2>理解・挑戦</h2>'+tasks.map((t,i)=>(t.material?'<p lang="ja">'+e(t.material.ja)+'</p>'+(t.material.vi?'<details><summary>訳を見る</summary><p lang="vi">'+e(t.material.vi)+'</p></details>':''):'')+taskView(t,i,r.attempts?.[i]??r.answers[i],false)).join('')+
-    '<form data-v4-writing><h2>実践</h2><p>'+e(w.prompt)+'</p>'+w.fields.map((label,i)=>'<label>'+e(label)+'<textarea maxlength="2000" data-v4-draft>'+e(r.draft[i]??'')+'</textarea></label>').join('')+
-    '<button type="submit">例文と比べる</button><div data-v4-sample></div></form><button type="button" data-v4-complete>完了</button><p role="status" data-v4-status></p></section>'
+    '<div class="actions">'+targetLinks+'</div></div>'+[1,2].map(stage=>'<div data-v4-panel="'+stage+'" '+(r.stage===stage?'':'hidden')+'>'+tasks.map((t,i)=>((item.passage?i===0: id.startsWith('target-'))?1:2)!==stage?'':(t.material?'<p lang="ja">'+e(t.material.ja)+'</p>'+(t.material.vi?'<details><summary>訳を見る</summary><p lang="vi">'+e(t.material.vi)+'</p></details>':''):'')+taskView(t,i,r.attempts?.[i]??r.answers[i],false)).join('')+'</div>').join('')+
+    '<div data-v4-panel="3" '+(r.stage===3?'':'hidden')+'><form data-v4-writing><h2>実践</h2><p>'+e(w.prompt)+'</p>'+w.fields.map((label,i)=>'<label>'+e(label)+'<textarea maxlength="2000" data-v4-draft>'+e(r.draft[i]??'')+'</textarea></label>').join('')+
+    '<button type="submit">例文と比べる</button><div data-v4-sample></div></form><button type="button" data-v4-complete>完了</button></div><p role="status" data-v4-status></p></section>'
 }
 export function mountV4(root,ctx,id,{save}) {
   const host=root.querySelector('[data-v4-item]'),item=getItem(id)
   if (!host||!item||gate(ctx,id)) return
   let r=recordOf(ctx,id), queue=Promise.resolve()
-  const revealed=new Set()
+  const revealed=new Set(r.revealed ?? [])
   const tasks=tasksOf(item), w=item.writing, status=host.querySelector('[data-v4-status]')
   const persist=patch=>{
     r={...r,...patch,updatedAt:new Date().toISOString()}
     const snapshot=r
-    queue=queue.catch(()=>{}).then(()=>save(kindOf(id),v4RecordId(id),snapshot)).catch(()=>{status.textContent='Lưu thất bại; hãy thử lại.'})
+    pendingV4.set(id,snapshot)
+    queue=queue.catch(()=>{}).then(()=>save(kindOf(id),v4RecordId(id),snapshot)).then(()=>{if(pendingV4.get(id)===snapshot)pendingV4.delete(id)}).catch(()=>{status.textContent='Lưu thất bại; hãy thử lại.'})
   }
   const showSample=()=>{
     const box=host.querySelector('[data-v4-sample]')
@@ -85,7 +93,7 @@ export function mountV4(root,ctx,id,{save}) {
     const form=ev.target
     if(form.matches('[data-n3-task]')){
       const i=Number(form.dataset.n3Task),t=tasks[i],answer=readTask(form,t),ok=taskPassed(t,answer)
-      if(revealed.has(i)){revealed.delete(i);status.textContent='Đã xem giải thích; hãy thử lại độc lập.';return}
+      if(revealed.has(i)){revealed.delete(i);persist({revealed:[...revealed]});status.textContent='Đã xem giải thích; hãy thử lại độc lập.';return}
       persist({attempts:{...r.attempts,[i]:answer},answers:{...r.answers,[i]:answer}})
       form.querySelector('[data-n3-feedback]').textContent=ok?t.feedback+(t.type==='branch'?' '+t.consequences[answer[0]][answer[1]]:''):'もう一度。 '+t.hint
     }else if(form.matches('[data-v4-writing]')){
@@ -100,10 +108,15 @@ export function mountV4(root,ctx,id,{save}) {
     if(form){
       const t=tasks[Number(form.dataset.n3Task)]
       if(b.hasAttribute('data-n3-hint'))form.querySelector('[data-n3-feedback]').textContent=t.hint
-      else if(b.hasAttribute('data-n3-reveal')){const i=Number(form.dataset.n3Task);revealed.add(i);const answers={...r.answers};delete answers[i];persist({answers});form.querySelector('[data-n3-feedback]').textContent=t.feedback}
+      else if(b.hasAttribute('data-n3-reveal')){const i=Number(form.dataset.n3Task);revealed.add(i);const answers={...r.answers};delete answers[i];persist({answers,revealed:[...revealed]});form.querySelector('[data-n3-feedback]').textContent=t.feedback}
       else if(updateWidget(form,t,b))attempt(form)
+    }else if(b.hasAttribute('data-v4-stage')){
+      const stage=Number(b.dataset.v4Stage)
+      persist({stage})
+      host.querySelectorAll('[data-v4-panel]').forEach(panel=>panel.hidden=Number(panel.dataset.v4Panel)!==stage)
+      host.querySelectorAll('[data-v4-stage]').forEach(button=>{if(button===b)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current')})
     }else if(b.hasAttribute('data-v4-complete')){
-      if(!tasks.every((t,i)=>taskPassed(t,r.answers[i]))||!r.submitted||!r.selfChecked){status.textContent='Hoàn thành nhiệm vụ và tự kiểm tra bài viết.';return}
+      if(revealed.size||!tasks.every((t,i)=>taskPassed(t,r.answers[i]))||!r.submitted||!r.selfChecked){status.textContent='Hoàn thành nhiệm vụ và tự kiểm tra bài viết.';return}
       persist({completed:true,completion:{writing:true,at:new Date().toISOString()}});queue.then(()=>{if(status.textContent!=='Lưu thất bại; hãy thử lại.')status.textContent='完了 / Hoàn thành'})
     }
   })
