@@ -214,23 +214,32 @@
           "tasks": [],
           "editorialTaskExtensions": [
             {
-              "id": "ancient-city-3-challenge-v403d",
-              "version": "V4.03D",
+              "id": "ancient-city-3-challenge-v405",
+              "version": "V4.05",
               "simulated": true,
-              "type": "choice",
+              "type": "sort",
               "material": {
                 "ja": "報告メモ：①壁の位置は確認済み。②年代は古地図の時期と重なる可能性が高い。③壁の用途と埋没原因は不明。",
                 "vi": "Ghi chú báo cáo: 1 vị trí tường đã xác nhận; 2 niên đại có khả năng cao trùng thời kỳ bản đồ; 3 công dụng và nguyên nhân bị vùi chưa rõ."
               },
-              "prompt": "報告書にふさわしい文はどれか。",
+              "prompt": "報告の内容を確実さによって分けよう。",
               "options": [
-                "壁は市場の建物で、大雨で埋まった。",
-                "壁の位置は確認された。昔の町と関係があるかもしれないが、用途と原因は未確認だ。",
-                "年代が完全に一致したので町全体が発見された。"
+                "壁の発見位置",
+                "古地図と年代が重なる可能性",
+                "壁が埋まった原因"
               ],
-              "expected": 1,
-              "hint": "確認済み・可能性・不明を区別。",
-              "feedback": "A và C khẳng định vượt dữ liệu; B giữ đúng mức độ chắc chắn."
+              "expected": [
+                0,
+                1,
+                2
+              ],
+              "hint": "確認済み・推定・不明を区別。",
+              "feedback": "Vị trí đã xác minh; niên đại là nhận định có khả năng cao; nguyên nhân chưa rõ.",
+              "categories": [
+                "確認済み",
+                "推定",
+                "不明"
+              ]
             }
           ],
           "writing": {
