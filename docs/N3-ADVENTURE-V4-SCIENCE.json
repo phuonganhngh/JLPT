@@ -1,0 +1,496 @@
+{
+  "version": "V4.03C",
+  "scope": "science",
+  "status": "editorial-accepted",
+  "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
+  "stageOrder": [
+    "読む",
+    "理解",
+    "挑戦",
+    "実践"
+  ],
+  "compatibility": {
+    "runtimeChanges": false,
+    "existingReadingAndChallengeAnswerContracts": "Original reading fields preserved; original runtime challenge contracts remain in source, not replaced by editorial extensions.",
+    "existingWriting": "Preserve original writing; use versioned editorialWritingExtensions for new sessions without reinterpreting historical drafts.",
+    "newEpisodesArtwork": "No new artwork keys assigned in this editorial dataset. Existing episode and series artwork references are retained.",
+    "targets": "Reuse V3.1 resolver labels and existing curriculum mappings. No new curriculum IDs.",
+    "challengeExtensions": "Preserve original tasks; new editorialTaskExtensions use stable IDs and version. New episodes use extensions as active challenge after runtime integration.",
+    "science": "All new numerical datasets are fictional teaching simulations; physical principles are established approximations, not new measurements."
+  },
+  "series": [
+    {
+      "id": "mars",
+      "title": "火星での30日間",
+      "vi": "30 ngày trên sao Hỏa",
+      "world": "科学シミュレーション",
+      "cover": "series-mars",
+      "episodes": [
+        {
+          "id": "mars-1",
+          "title": "月の重力：出発前の実験",
+          "question": "月の実験から何が分かるか。",
+          "options": [
+            "同じ初速なら月では地球より高く跳べる。",
+            "同じ初速なら月では地球より低く跳ぶ。",
+            "月では体の質量が地球の六分の一になる。"
+          ],
+          "answer": 0,
+          "explanation": "同じ初速で真上に跳ぶと、月では地球より高く跳べる",
+          "assetKey": "ep-mars",
+          "passage": "火星への出発前に宇宙飛行士たちは重力の実験をした。コンピューターで地球と月の条件を再現した。月の表面の重力加速度は地球の約六分の一だ。空気の影響を無視し、同じ初速で真上に跳ぶと、月では地球より高く跳べる。体に働く重力は小さくなるが、質量は変わらない。火星の条件では別の結果になった。実験の結果を比べ、飛行士たちは火星での移動方法を考えるために、さらに別の条件で実験することにした。",
+          "translation": "Trước khi đến Sao Hỏa, phi hành gia thí nghiệm trọng lực bằng mô phỏng Trái Đất và Mặt Trăng. Gia tốc trọng trường bề mặt Mặt Trăng khoảng một phần sáu Trái Đất. Bỏ qua không khí, cùng vận tốc ban đầu hướng thẳng lên thì nhảy cao hơn trên Mặt Trăng. Trọng lực giảm nhưng khối lượng không đổi. Điều kiện Sao Hỏa cho kết quả khác. So sánh kết quả, các phi hành gia quyết định thử thêm điều kiện khác để tìm cách di chuyển trên Sao Hỏa.",
+          "hint": "Giữ nguyên vận tốc ban đầu và bỏ qua không khí khi so sánh.",
+          "understandingFeedback": "「同じ初速で真上に跳ぶと、月では地球より高く跳べる」 — Với cùng vận tốc ban đầu hướng thẳng lên, gia tốc trọng trường nhỏ hơn cho độ cao lớn hơn. Khối lượng giữ nguyên.",
+          "writing": {
+            "prompt": "Viết tỷ lệ gia tốc trọng trường bề mặt Mặt Trăng so với Trái Đất.",
+            "sample": "月の重力加速度は地球の約六分の一だ。",
+            "cue": "Kiểm tra câu dùng 約 và nói về gia tốc trọng trường, không phải khối lượng.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "titleVi": "Trọng lực Mặt Trăng: thí nghiệm trước chuyến đi",
+          "status": "existingEditorialUpgrade",
+          "setting": "fictional simulation",
+          "targets": [
+            "重力",
+            "約",
+            "実験",
+            "～より",
+            "～前に"
+          ],
+          "evidence": [
+            "同じ初速で真上に跳ぶと、月では地球より高く跳べる"
+          ],
+          "optionFeedback": [
+            "Đúng: cùng vận tốc đầu, gia tốc nhỏ hơn cho độ cao lớn hơn.",
+            "Sai: chiều so sánh ngược.",
+            "Sai: khối lượng không đổi."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "mars-1-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "模擬条件：質量60kg、地球の重力加速度を1とすると月は約1/6。空気の影響なし、同じ初速。",
+                "vi": "Điều kiện giả lập: khối lượng 60 kg, gia tốc Trái Đất quy ước 1, Mặt Trăng khoảng 1/6. Bỏ qua không khí, cùng vận tốc đầu."
+              },
+              "prompt": "実験ノートに書く内容はどれか。",
+              "options": [
+                "月では質量が10kgになる。",
+                "月では質量は60kgのままで、地球より高く跳べる。",
+                "月では重力が地球より大きい。"
+              ],
+              "expected": 1,
+              "hint": "質量と重力加速度を区別。",
+              "feedback": "A nhầm khối lượng; B đúng điều kiện; C ngược tỷ lệ."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "mars-1-writing-v403c",
+              "version": "V4.03C",
+              "context": "Hai vật cùng khối lượng trong mô hình A và B; gia tốc B bằng một nửa A.",
+              "prompt": "一、二文で比較しよう。",
+              "sample": "Ｂの重力加速度はＡの約半分だ。物体の質量は変わらない。",
+              "sampleTranslation": "Gia tốc trọng trường B khoảng một nửa A. Khối lượng vật không đổi.",
+              "selfAssessment": [
+                "約",
+                "phân biệt khối lượng và gia tốc"
+              ],
+              "cue": "約; phân biệt khối lượng và gia tốc",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mars-2",
+          "title": "火星基地の一日",
+          "titleVi": "Một ngày tại căn cứ sao Hỏa",
+          "status": "newEditorial",
+          "setting": "fictional simulation",
+          "passage": "出発前の訓練が終わり、飛行士たちは火星基地での生活を想定した施設に入った。ここは地球にある訓練施設で、本物の火星ではない。午前中は実験室で作業し、午後は基地の外へ出る訓練をする予定だった。しかし、点検のため、東の通路は午後二時まで使えないという知らせが届いた。西の通路は東より長いが、使うことができる。飛行士たちは出発前に必要な道具を確認し、西の通路を通ることにした。予定を守るだけでなく、安全を確かめてから移動することが大切だと分かった。",
+          "translation": "Sau khi kết thúc huấn luyện trước chuyến đi, các phi hành gia vào cơ sở mô phỏng sinh hoạt tại căn cứ sao Hỏa. Đây là cơ sở huấn luyện trên Trái Đất, không phải sao Hỏa thật. Buổi sáng họ dự kiến làm việc trong phòng thí nghiệm, buổi chiều tập ra ngoài căn cứ. Tuy nhiên, thông báo cho biết hành lang Đông không sử dụng được đến 2 giờ chiều vì kiểm tra. Hành lang Tây dài hơn nhưng sử dụng được. Họ kiểm tra dụng cụ cần thiết trước khi xuất phát và quyết định đi hành lang Tây. Họ hiểu rằng không chỉ giữ lịch mà còn cần xác nhận an toàn rồi mới di chuyển.",
+          "question": "飛行士たちが西の通路を選んだ理由は何か。",
+          "options": [
+            "東の通路より短いから。",
+            "東の通路が点検中で、西は使えるから。",
+            "本物の火星に着いたから。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "東の通路は午後二時まで使えない",
+            "西の通路は東より長いが、使うことができる"
+          ],
+          "explanation": "東の通路は午後二時まで使えない／西の通路は東より長いが、使うことができる",
+          "hint": "通路の利用条件を比べよう。",
+          "optionFeedback": [
+            "Sai: hành lang Tây dài hơn.",
+            "Đúng: hành lang Đông đang kiểm tra, Tây sử dụng được.",
+            "Sai: đây là cơ sở huấn luyện trên Trái Đất."
+          ],
+          "understandingFeedback": "「東の通路は午後二時まで使えない／西の通路は東より長いが、使うことができる」 — Đúng: hành lang Đông đang kiểm tra, Tây sử dụng được.",
+          "targets": [
+            "実験",
+            "生活",
+            "～より",
+            "～前に",
+            "～てから"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "mars-2-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "訓練予定：13時30分集合。西通路は移動に10分、東通路は5分。東通路は14時まで閉鎖。集合前に道具の点検を終えること。現在13時10分、点検は5分かかる。",
+                "vi": "Lịch mô phỏng: tập trung 13:30. Tây mất 10 phút, Đông 5 phút nhưng đóng đến 14:00. Kiểm tra dụng cụ trước khi tập trung. Hiện 13:10, kiểm tra mất 5 phút."
+              },
+              "prompt": "予定と安全条件を満たす行動はどれか。",
+              "options": [
+                "点検をせず東通路を通る。",
+                "点検してから西通路を通り、13時25分に着く。",
+                "14時まで待って東通路を通る。"
+              ],
+              "expected": 1,
+              "hint": "閉鎖時間と点検の順番を確認。",
+              "feedback": "A bỏ qua kiểm tra và đường đóng; B đủ điều kiện, đến 13:25; C muộn giờ."
+            }
+          ],
+          "writing": {
+            "context": "Một phòng thí nghiệm trường học đóng lối A đến 10 giờ; lối B mở, cần đăng ký trước khi vào.",
+            "prompt": "二、三文で移動の手順を書こう。",
+            "sample": "Ａの通路は十時まで使えない。Ｂの通路を通る前に受付で名前を書く。許可をもらってから実験室へ入る。",
+            "sampleTranslation": "Lối A không dùng được đến 10 giờ. Ghi tên tại quầy trước khi đi lối B. Nhận phép rồi vào phòng thí nghiệm.",
+            "selfAssessment": [
+              "đúng điều kiện",
+              "前に và てから đúng trình tự"
+            ],
+            "cue": "đúng điều kiện; 前に và てから đúng trình tự",
+            "fields": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "id": "mars-3",
+          "title": "最後の実験報告",
+          "titleVi": "Báo cáo thí nghiệm cuối cùng",
+          "status": "newEditorial",
+          "setting": "fictional simulation",
+          "passage": "訓練の最終日、飛行士たちは移動についての実験報告を作り始めた。コンピューターの中で、同じ質量の荷物を地球と火星の条件で持ち上げる実験をした。火星の表面の重力加速度は地球の約〇・三八倍なので、荷物に働く重力は地球より小さくなる。しかし、質量が減るわけではない。別の実験では、訓練用の服を着た場合と着ない場合の移動時間を比べた。服を着た場合のほうが時間がかかった。ただし、この実験は地球の施設で行ったもので、火星での移動時間を直接測ったわけではない。飛行士たちは、結果と実験の条件を分けて報告することにした。実際の火星で安全に作業する方法を決める前に、さらに条件を変えて調べる必要があると考えた。",
+          "translation": "Ngày cuối huấn luyện, các phi hành gia bắt đầu lập báo cáo về di chuyển. Trên máy tính, họ mô phỏng nâng hành lý cùng khối lượng trong điều kiện Trái Đất và sao Hỏa. Gia tốc trọng trường bề mặt sao Hỏa khoảng 0,38 lần Trái Đất nên trọng lực tác dụng lên hành lý nhỏ hơn, nhưng khối lượng không giảm. Thí nghiệm khác so sánh thời gian di chuyển khi mặc và không mặc đồ huấn luyện. Khi mặc đồ thì mất nhiều thời gian hơn. Tuy nhiên, thí nghiệm này diễn ra tại cơ sở trên Trái Đất, không trực tiếp đo thời gian di chuyển trên sao Hỏa. Họ quyết định báo cáo riêng kết quả và điều kiện thí nghiệm. Trước khi quyết định cách làm việc an toàn trên sao Hỏa thật, cần khảo sát thêm các điều kiện khác.",
+          "question": "報告で注意するべきことは何か。",
+          "options": [
+            "訓練の結果をそのまま火星での実測値とする。",
+            "重力が小さければ質量も減ると書く。",
+            "結果と条件を区別し、実際の火星への適用には限界があると示す。"
+          ],
+          "answer": 2,
+          "evidence": [
+            "火星での移動時間を直接測ったわけではない",
+            "結果と実験の条件を分けて報告する"
+          ],
+          "explanation": "火星での移動時間を直接測ったわけではない／結果と実験の条件を分けて報告する",
+          "hint": "実験を行った場所と測った内容に注目。",
+          "optionFeedback": [
+            "Sai: không đo trực tiếp trên sao Hỏa.",
+            "Sai: khối lượng không đổi.",
+            "Đúng: phân biệt kết quả, điều kiện và giới hạn áp dụng."
+          ],
+          "understandingFeedback": "「火星での移動時間を直接測ったわけではない／結果と実験の条件を分けて報告する」 — Đúng: phân biệt kết quả, điều kiện và giới hạn áp dụng.",
+          "targets": [
+            "重力",
+            "約",
+            "実験",
+            "～より",
+            "～前に",
+            "～始める",
+            "～わけではない"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "mars-3-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "模擬記録：地球施設の同じ通路、服なし8分、訓練服あり12分。各条件1回。コンピューター計算：火星の重力加速度は地球の約0.38倍。",
+                "vi": "Dữ liệu giả lập: cùng hành lang trên Trái Đất, không mặc đồ 8 phút, mặc đồ 12 phút, mỗi điều kiện một lần. Mô phỏng máy tính: gia tốc sao Hỏa khoảng 0,38 lần Trái Đất."
+              },
+              "prompt": "記録に基づく報告はどれか。",
+              "options": [
+                "火星では必ず12分かかる。",
+                "訓練服ありの記録は4分長いが、火星での実測ではなく、追加実験が必要だ。",
+                "荷物の質量は約0.38倍になった。"
+              ],
+              "expected": 1,
+              "hint": "測定場所・回数・計算の対象を区別。",
+              "feedback": "A suy rộng sai; B đúng số liệu và giới hạn; C nhầm khối lượng với gia tốc."
+            }
+          ],
+          "writing": {
+            "context": "Thí nghiệm giả lập tại trường: xe đồ chơi chạy 5 giây trên mặt nhẵn, 8 giây trên mặt thô, mỗi điều kiện một lần.",
+            "prompt": "三～五文で結果と限界を報告しよう。",
+            "sample": "粗い面では滑らかな面より時間がかかった。差は約三秒だった。ただし、一回ずつ測っただけなので、いつも同じ結果になるわけではない。条件をそろえて、もう一度実験したい。",
+            "sampleTranslation": "Mặt thô mất nhiều thời gian hơn mặt nhẵn. Chênh lệch khoảng ba giây. Tuy nhiên chỉ đo mỗi điều kiện một lần nên không có nghĩa luôn ra kết quả như vậy. Tôi muốn thống nhất điều kiện rồi thí nghiệm lại.",
+            "selfAssessment": [
+              "so sánh đúng",
+              "nêu giới hạn",
+              "đề xuất kiểm tra lại"
+            ],
+            "cue": "so sánh đúng; nêu giới hạn; đề xuất kiểm tra lại",
+            "fields": [
+              "日本語"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "月が消えたら",
+      "vi": "Nếu Mặt Trăng biến mất",
+      "world": "科学シミュレーション",
+      "cover": "series-missing-moon",
+      "episodes": [
+        {
+          "id": "moon-1",
+          "title": "海の変化",
+          "question": "正しい結論はどれか。",
+          "options": [
+            "月が消えれば潮の満ち引きはどこでもなくなる。",
+            "太陽の影響が残るため、完全になくなるわけではない。",
+            "潮の高さの差はどこでも必ず大きくなる。"
+          ],
+          "answer": 1,
+          "explanation": "太陽の引力も関係している",
+          "assetKey": "ep-missing-moon",
+          "passage": "観測所で研究員たちは「もし月が消えたら、海はどうなるか」と考えた。一人は潮の満ち引きが完全になくなると予想した。しかし、資料によると太陽の引力も関係している。月がなくなれば、多くの場所で潮の高さの差は小さくなると考えられる。ただし、完全になくなるわけではない。地域による違いも調べる必要がある。研究員たちは地域ごとの観測記録を集め、太陽だけの影響を考えるための資料を準備した。",
+          "translation": "Tại đài quan sát, nhóm nghiên cứu giả định Mặt Trăng biến mất. Một người dự đoán thủy triều mất hoàn toàn. Nhưng tài liệu cho thấy lực hấp dẫn Mặt Trời cũng liên quan. Chênh lệch độ cao thủy triều có thể giảm ở nhiều nơi, không biến mất hoàn toàn. Cần xét khác biệt địa phương. Các nghiên cứu viên thu thập dữ liệu quan sát theo khu vực và chuẩn bị tài liệu để xem xét riêng ảnh hưởng của Mặt Trời.",
+          "hint": "Tìm yếu tố vẫn còn khi giả định Mặt Trăng biến mất.",
+          "understandingFeedback": "「太陽の引力も関係している」 — Lực hấp dẫn của Mặt Trời vẫn góp phần tạo thủy triều. Đây là hệ quả dự đoán của một giả định.",
+          "writing": {
+            "prompt": "Viết giả định Mặt Trăng biến mất và điều có thể thay đổi.",
+            "sample": "もし月が消えたら、潮の満ち引きは変化する。",
+            "cue": "Kiểm tra もし～たら đặt điều kiện; tránh khẳng định thủy triều biến mất hoàn toàn.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "titleVi": "Biến đổi của biển",
+          "status": "existingEditorialUpgrade",
+          "setting": "fictional simulation",
+          "targets": [
+            "月",
+            "海",
+            "太陽",
+            "もし～たら"
+          ],
+          "evidence": [
+            "太陽の引力も関係している"
+          ],
+          "optionFeedback": [
+            "Sai: Mặt Trời vẫn góp phần tạo thủy triều.",
+            "Đúng: ảnh hưởng Mặt Trời còn lại.",
+            "Sai: không thể khẳng định mọi nơi đều tăng."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "moon-1-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "模擬資料：海岸Ａの潮位差は月・太陽あり2.0m、太陽のみ0.7m。海岸Ｂはそれぞれ1.0m、0.4m。",
+                "vi": "Dữ liệu giả lập: bờ A chênh lệch thủy triều 2,0m khi có cả Mặt Trăng và Mặt Trời, 0,7m khi chỉ có Mặt Trời; B tương ứng 1,0m và 0,4m."
+              },
+              "prompt": "資料から言えることはどれか。",
+              "options": [
+                "両方の海岸で潮位差が0になる。",
+                "両方で差が小さくなるが、0にはならない。",
+                "世界中の海岸で必ず同じ差になる。"
+              ],
+              "expected": 1,
+              "hint": "二つの海岸の太陽のみの値を確認。",
+              "feedback": "A sai vì giá trị còn dương; B đúng cả hai mô hình; C suy rộng không có căn cứ."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "moon-1-writing-v403c",
+              "version": "V4.03C",
+              "context": "Giả định một trong hai nguồn sáng của phòng bị tắt.",
+              "prompt": "一、二文で予想を書こう。",
+              "sample": "もし一つの照明を消したら、部屋は暗くなるだろう。もう一つの照明の光は残る。",
+              "sampleTranslation": "Nếu tắt một đèn, phòng có lẽ tối hơn. Ánh sáng đèn còn lại vẫn tồn tại.",
+              "selfAssessment": [
+                "もし～たら",
+                "không tuyệt đối hóa"
+              ],
+              "cue": "もし～たら; không tuyệt đối hóa",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "moon-2",
+          "title": "月のない夜",
+          "titleVi": "Đêm không có Mặt Trăng",
+          "status": "newEditorial",
+          "setting": "fictional simulation",
+          "passage": "次に研究員たちは、もし月が消えたら夜の明るさはどう変わるかを調べ始めた。月は太陽の光を反射しているので、月がなくなれば月から届く反射光もなくなる。ただし、星の光や町の照明まで消えるわけではない。研究員たちは、雲がなく町の照明もない場所と、街灯が多い場所を想定して、コンピューターで夜の明るさを比べた。月の光がある場合とない場合の差は、照明の少ない場所のほうが目立った。これは設定した条件での結果だ。実際の夜空の明るさは天気や周囲の照明などによっても変わるため、研究員たちは条件を記録した。",
+          "translation": "Tiếp theo nhóm nghiên cứu bắt đầu tìm hiểu độ sáng ban đêm sẽ thay đổi thế nào nếu Mặt Trăng biến mất. Mặt Trăng phản xạ ánh sáng Mặt Trời, nên nếu không còn Mặt Trăng thì ánh sáng phản xạ từ nó cũng mất. Tuy nhiên ánh sao và đèn đô thị không biến mất theo. Họ mô phỏng hai nơi: trời không mây và không có đèn đô thị, và nơi có nhiều đèn đường. Chênh lệch giữa có và không có ánh trăng nổi bật hơn ở nơi ít đèn. Đây là kết quả trong điều kiện đã đặt. Độ sáng bầu trời đêm thực tế còn thay đổi theo thời tiết và ánh sáng xung quanh nên họ ghi lại điều kiện.",
+          "question": "実験の結果をどう理解するのが適切か。",
+          "options": [
+            "月がなくなると夜の光はすべて消える。",
+            "設定した条件では、照明の少ない場所で月の光の有無による差が目立った。",
+            "どの町でも同じ明るさになる。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "照明の少ない場所のほうが目立った",
+            "これは設定した条件での結果だ"
+          ],
+          "explanation": "照明の少ない場所のほうが目立った／これは設定した条件での結果だ",
+          "hint": "比較した場所と条件を確認。",
+          "optionFeedback": [
+            "Sai: ánh sao và đèn vẫn còn.",
+            "Đúng: kết quả chỉ trong điều kiện mô phỏng.",
+            "Sai: độ sáng phụ thuộc nhiều điều kiện."
+          ],
+          "understandingFeedback": "「照明の少ない場所のほうが目立った／これは設定した条件での結果だ」 — Đúng: kết quả chỉ trong điều kiện mô phỏng.",
+          "targets": [
+            "月",
+            "太陽",
+            "～始める",
+            "～によって",
+            "～わけではない",
+            "もし～たら"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "moon-2-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "模擬明るさ指数（単位なし）：場所Ａ・照明なし、月あり6／月なし1。場所Ｂ・照明あり、月あり20／月なし15。天気は同じ。",
+                "vi": "Chỉ số độ sáng giả lập không đơn vị: A không đèn, có trăng 6/không trăng 1; B có đèn, có trăng 20/không trăng 15. Cùng thời tiết."
+              },
+              "prompt": "表から言えることはどれか。",
+              "options": [
+                "月なしではＡもＢも指数が0になる。",
+                "ＡもＢも指数の差は5だが、月なしでもＢはＡより明るい。",
+                "Ｂでは月の光の影響がない。"
+              ],
+              "expected": 1,
+              "hint": "月あり・月なしの値をそれぞれ比べる。",
+              "feedback": "A sai vì cả hai còn ánh sáng; B đúng chênh lệch 5 và 15 lớn hơn 1; C sai vì B cũng thay đổi."
+            }
+          ],
+          "writing": {
+            "context": "Mô phỏng phòng học: nếu tắt đèn chính, ánh sáng cửa sổ vẫn còn; trời nhiều mây thì tối hơn.",
+            "prompt": "二、三文で条件と予想を書こう。",
+            "sample": "もし主な照明を消したら、部屋は暗くなるだろう。しかし、窓からの光までなくなるわけではない。明るさは天気によっても変わる。",
+            "sampleTranslation": "Nếu tắt đèn chính, phòng có lẽ tối hơn. Tuy nhiên ánh sáng từ cửa sổ không mất theo. Độ sáng còn thay đổi theo thời tiết.",
+            "selfAssessment": [
+              "giả định",
+              "không tuyệt đối hóa",
+              "によって"
+            ],
+            "cue": "giả định; không tuyệt đối hóa; によって",
+            "fields": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "id": "moon-3",
+          "title": "観測所からの報告",
+          "titleVi": "Báo cáo từ đài quan sát",
+          "status": "newEditorial",
+          "setting": "fictional simulation",
+          "passage": "研究員たちは海と夜の明るさについて、最後の報告を作ることにした。海の資料では、月の影響を除いた場合でも太陽による潮の満ち引きが残ると考えられた。夜の実験では、月の光を除くと暗くなったが、町の照明などは残った。二つの実験に共通するのは、一つの原因がなくなっても、ほかの原因までなくなるわけではないという点だ。しかし、海の形や水の深さによって潮の変化は異なり、夜の明るさも天気や照明によって変わる。研究員の一人は「月が消えたら、世界中で同じ変化が起こる」と書こうとしたが、友人の研究員が条件の違いを指摘した。二人は報告を書き直し、観測した事実と仮定に基づく予想を分けた。月が実際に消えたという報告ではないことも明記した。",
+          "translation": "Nhóm nghiên cứu quyết định lập báo cáo cuối về biển và độ sáng ban đêm. Tư liệu biển cho thấy ngay cả khi loại ảnh hưởng của Mặt Trăng, thủy triều do Mặt Trời vẫn được dự đoán còn tồn tại. Trong thí nghiệm ban đêm, bỏ ánh trăng khiến trời tối hơn nhưng đèn đô thị vẫn còn. Điểm chung là một nguyên nhân biến mất không có nghĩa các nguyên nhân khác cũng mất. Tuy nhiên biến đổi thủy triều khác nhau tùy hình dạng biển và độ sâu, độ sáng đêm cũng thay đổi tùy thời tiết và đèn. Một nghiên cứu viên định viết rằng nếu Mặt Trăng biến mất thì toàn thế giới thay đổi giống nhau, nhưng người bạn đồng nghiệp chỉ ra khác biệt điều kiện. Hai người viết lại báo cáo, tách sự kiện quan sát khỏi dự đoán dựa trên giả định. Họ ghi rõ đây không phải báo cáo Mặt Trăng thực sự biến mất.",
+          "question": "二人が報告を書き直した理由は何か。",
+          "options": [
+            "月が実際に消えたことを確認したから。",
+            "地域や条件の違いを無視せず、事実と予想を区別するため。",
+            "太陽の影響がないと分かったから。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "条件の違いを指摘した",
+            "観測した事実と仮定に基づく予想を分けた"
+          ],
+          "explanation": "条件の違いを指摘した／観測した事実と仮定に基づく予想を分けた",
+          "hint": "最初の結論と書き直した内容を比べよう。",
+          "optionFeedback": [
+            "Sai: đây không phải sự kiện thật.",
+            "Đúng: phân biệt điều kiện, sự kiện và dự đoán.",
+            "Sai: ảnh hưởng Mặt Trời vẫn còn."
+          ],
+          "understandingFeedback": "「条件の違いを指摘した／観測した事実と仮定に基づく予想を分けた」 — Đúng: phân biệt điều kiện, sự kiện và dự đoán.",
+          "targets": [
+            "月",
+            "海",
+            "太陽",
+            "友人",
+            "～によって",
+            "～わけではない",
+            "もし～たら"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "moon-3-challenge-v403c",
+              "version": "V4.03C",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "報告資料：①実際の観測記録では月が見えた。②月の影響を除く海のモデルでは潮の変化が残った。③夜のモデルでは街灯の光が残った。",
+                "vi": "Tài liệu: 1 quan sát thực tế thấy Mặt Trăng; 2 mô hình biển bỏ ảnh hưởng Mặt Trăng vẫn có biến đổi thủy triều; 3 mô hình đêm vẫn có ánh đèn đường."
+              },
+              "prompt": "事実と予想を正しく分けた報告はどれか。",
+              "options": [
+                "月が消えたことが①で確認された。",
+                "①は観測事実、②③は仮定に基づくモデル結果であり、地域差の検討が必要だ。",
+                "②③は世界中で同じ変化が起きた証拠だ。"
+              ],
+              "expected": 1,
+              "hint": "観測記録とモデルの区別。",
+              "feedback": "A trái quan sát; B đúng phân loại và giới hạn; C mô hình không chứng minh sự kiện toàn cầu."
+            }
+          ],
+          "writing": {
+            "context": "Giả định mất điện tại trường: đèn điện tắt nhưng ánh sáng cửa sổ còn; phòng khác nhau có độ sáng khác nhau. Chưa xảy ra mất điện thật.",
+            "prompt": "三～五文で予想と限界を説明しよう。",
+            "sample": "もし停電したら、電気の照明は消えるだろう。しかし、昼なら窓からの光までなくなるわけではない。明るさは部屋の位置によって変わる。これは実際の停電の記録ではなく、仮定に基づく予想だ。",
+            "sampleTranslation": "Nếu mất điện, đèn điện có lẽ tắt. Tuy nhiên ban ngày ánh sáng cửa sổ không mất theo. Độ sáng thay đổi tùy vị trí phòng. Đây không phải ghi chép mất điện thực tế mà là dự đoán dựa trên giả định.",
+            "selfAssessment": [
+              "điều kiện",
+              "nguyên nhân còn lại",
+              "giới hạn dự đoán"
+            ],
+            "cue": "điều kiện; nguyên nhân còn lại; giới hạn dự đoán",
+            "fields": [
+              "日本語"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
