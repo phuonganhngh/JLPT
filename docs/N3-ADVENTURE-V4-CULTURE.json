@@ -1,7 +1,7 @@
 {
   "version": "V4.03B",
   "scope": "culture",
-  "status": "editorial-review",
+  "status": "editorial-accepted",
   "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
   "stageOrder": [
     "読む",
@@ -100,7 +100,7 @@
               "options": [
                 "Aは創作、Bは写真による記録、Cは出典の確認が必要。",
                 "AとCは確認済みの伝説、Bは創作。",
-                "Aは実際の観察記録、BとCは確認済みの伝説。\nExpected 0. Hint: 自分で考えた・写真・出典不明. Feedback: 0 đúng, phân biệt sáng tác, ảnh và nguồn chưa rõ; 1 sai, A không phải truyền thuyết đã xác minh; 2 sai, ảnh không xác minh nguồn C và A là sáng tác."
+                "Aは実際の観察記録、BとCは確認済みの伝説。"
               ],
               "expected": 0,
               "hint": "自分で考えた・写真・出典不明",
@@ -142,7 +142,7 @@
           ],
           "answer": 1,
           "explanation": "どちらも川が舞台だが、河童の行動は違う／これは展示のために作った話です",
-          "hint": "共通点と違い、係員の説明に注目。 Feedback: 0 sai, không xác nhận địa phương hay truyền thuyết; 1 đúng, chung bối cảnh khác hành động; 2 sai, là sáng tác không phải ghi chép thực tế. understandingFeedback: 「どちらも川が舞台だが、河童の行動は違う／これは展示のために作った話です」 — Hai truyện sáng tác có chung bối cảnh sông, khác hành động.\nTargets: 知り合い・～ふりをする・～てから・～始める.\nChallenge material: 展示条件「共通点を一つ、違いを一つ書く。創作であることを明記する。」候補Ａ「川の物語。Ａは案内、Ｂは驚かせる。展示用の創作。」Ｂ「川の伝説。ＡもＢも人を助ける。」Ｃ「Ａは川、Ｂは山。昔の記録。」 VI: Điều kiện: ghi một điểm chung, một điểm khác, nói rõ là sáng tác. A: truyện về sông, A dẫn đường, B làm giật mình, sáng tác triển lãm. B: truyền thuyết sông, cả hai giúp người. C: A sông, B núi, ghi chép xưa.\nPrompt: 条件をすべて満たす展示カードはどれか。 Options A/B/C. Expected 0. Hint: 三つの条件を確認。 Feedback: A đủ ba điều kiện; B sai hành động và nguồn; C sai bối cảnh và nguồn.\nWriting: Hai truyện mới về chim: A chim dẫn người lạc, B chim giả vờ ngủ để quan sát. 二つの創作の共通点と違いを二、三文で紹介しよう。 Sample: どちらも鳥が登場する創作だ。Ａの鳥は人を案内するが、Ｂの鳥は眠っているふりをして人を観察する。 VI: Cả hai là truyện sáng tác có chim xuất hiện. Chim A dẫn đường, chim B giả vờ ngủ để quan sát người. Self-check: điểm chung, khác biệt, nhãn sáng tác, ふり đúng.",
+          "hint": "共通点と違い、係員の説明に注目。",
           "understandingFeedback": "「どちらも川が舞台だが、河童の行動は違う／これは展示のために作った話です」 — đúng, chung bối cảnh khác hành động",
           "optionFeedback": [
             "sai, không xác nhận địa phương hay truyền thuyết",
@@ -177,7 +177,7 @@
                 "C"
               ],
               "expected": 0,
-              "hint": "三つの条件を確認。 Feedback: A đủ ba điều kiện; B sai hành động và nguồn; C sai bối cảnh và nguồn.",
+              "hint": "三つの条件を確認。",
               "feedback": "A đủ ba điều kiện; B sai hành động và nguồn; C sai bối cảnh và nguồn."
             }
           ],
@@ -214,7 +214,7 @@
           ],
           "answer": 2,
           "explanation": "写真には撮影場所を、創作には作者を記した／出典が分からない話には「調査中」と表示した",
-          "hint": "書き直したカードの内容。 Feedback: 0 sai, ghi đang tìm hiểu; 1 sai, vẫn trưng bày sáng tác có nhãn; 2 đúng, phân biệt loại nguồn. understandingFeedback: 「写真には撮影場所を、創作には作者を記した／出典が分からない話には『調査中』と表示した」 — Ghi rõ loại nguồn và thông tin chưa xác minh. Use exact Japanese evidence strings in JSON.\nTargets: 友人・年上・～始める・～てから・～わけではない.\nChallenge material: 展示資料①作者本人の創作「川の影」②古いノートの写し（記録年・場所不明）③今日撮影した石像の写真。規則：創作は作者を明記、出典不明は調査中、写真は撮影情報を記す。 VI: 1 truyện tác giả tự sáng tác; 2 bản sao sổ cũ chưa rõ năm/nơi ghi; 3 ảnh tượng chụp hôm nay. Quy tắc ghi tác giả, đang tìm hiểu, thông tin chụp tương ứng.\nPrompt: 三つの資料を正しく紹介する組み合わせはどれか。 Options: ①伝説・②実話・③創作 / ①創作（作者名）・②調査中・③写真（撮影情報） / ①創作・②確認済みの伝説・③妖怪の存在証明. Expected 1. Hint: 資料が示す範囲を超えない。 Feedback: 0 sai cả phân loại; 1 đúng cả ba; 2 sai vì sổ chưa rõ nguồn và ảnh tượng không chứng minh yêu quái tồn tại.\nWriting: Bảo tàng trường có ảnh lễ hội, truyện học sinh tự viết, mẩu ghi chép không rõ nguồn. 三～五文で展示方針を説明しよう。 Sample: 写真には撮影した日と場所を書く。生徒の創作には作者の名前を書く。出典が不明な記録は、資料を調べてから紹介する。古い記録だからといって、内容がすべて正しいというわけではない。 VI: Ghi ngày và nơi chụp ảnh. Ghi tác giả truyện học sinh. Tra cứu tư liệu trước khi giới thiệu ghi chép chưa rõ nguồn. Ghi chép cũ không có nghĩa mọi nội dung đều đúng. Self-check: ba loại nguồn; trình tự kiểm tra; ～わけではない; không khẳng định vượt chứng cứ.",
+          "hint": "書き直したカードの内容。",
           "understandingFeedback": "「写真には撮影場所を、創作には作者を記した／出典が分からない話には「調査中」と表示した」 — đúng, phân biệt loại nguồn",
           "optionFeedback": [
             "sai, ghi đang tìm hiểu",
@@ -250,7 +250,7 @@
                 "①創作・②確認済みの伝説・③妖怪の存在証明"
               ],
               "expected": 1,
-              "hint": "資料が示す範囲を超えない。 Feedback: 0 sai cả phân loại; 1 đúng cả ba; 2 sai vì sổ chưa rõ nguồn và ảnh tượng không chứng minh yêu quái tồn tại.",
+              "hint": "資料が示す範囲を超えない。",
               "feedback": "0 sai cả phân loại; 1 đúng cả ba; 2 sai vì sổ chưa rõ nguồn và ảnh tượng không chứng minh yêu quái tồn tại."
             }
           ],
@@ -359,7 +359,7 @@
                 "二人とも名前だけで呼ぶ"
               ],
               "expected": 1,
-              "hint": "年齢より本人の希望と役割。 Feedback: 0 đảo cách gọi; 1 đúng cả hai; 2 không theo yêu cầu.",
+              "hint": "年齢より本人の希望と役割。",
               "feedback": "0 đảo cách gọi; 1 đúng cả hai; 2 không theo yêu cầu."
             }
           ],
@@ -399,7 +399,7 @@
           ],
           "answer": 1,
           "explanation": "食べ物は用意してあるので、何も持ってこなくて大丈夫です／今回は友人の言葉に従うことにした",
-          "hint": "今回のメッセージ。 Feedback: 0 sai, không phải quy tắc mọi nhà; 1 đúng, theo lời chủ nhà; 2 sai, không có thông tin giờ đóng cửa. understandingFeedback: 「食べ物は用意してあるので、何も持ってこなくて大丈夫です／今回は友人の言葉に従うことにした」 — Làm theo mong muốn cụ thể của bạn.\nTargets: 友人・年上・～前に・～てから・～によって.\nChallenge material: 追加メッセージ「予定が変わりました。三時半以降に来てください。着く前に連絡してください。玄関で靴を脱いでください。」 VI: Lịch thay đổi, đến từ 3:30 trở đi, liên lạc trước khi đến, cởi giày ở lối vào.\nPrompt: 新しい連絡に合う行動はどれか。 Options: 三時に着き、入ってから連絡する。 / 三時半に着く前に連絡し、靴を脱いでから入る。 / 三時半に着き、靴のまま入ってから連絡する。 Expected 1. Hint: 以降・前に・てから",
+          "hint": "今回のメッセージ。",
           "understandingFeedback": "「食べ物は用意してあるので、何も持ってこなくて大丈夫です／今回は友人の言葉に従うことにした」 — đúng, theo lời chủ nhà",
           "optionFeedback": [
             "sai, không phải quy tắc mọi nhà",
@@ -432,7 +432,7 @@
               "options": [
                 "三時に着き、入ってから連絡する。",
                 "三時半に着く前に連絡し、靴を脱いでから入る。",
-                "三時半に着き、靴のまま入ってから連絡する。 Expected 1. Hint: 以降・前に・てから. Feedback: 0 sai giờ và trình tự; 1 đúng cả ba; 2 sai hai yêu cầu trình tự."
+                "三時半に着き、靴のまま入ってから連絡する。"
               ],
               "expected": 1,
               "hint": "以降・前に・てから",
@@ -471,7 +471,7 @@
           ],
           "answer": 2,
           "explanation": "私は二人の希望を記録した／相手との関係や場面によって、適切な表現は変わる",
-          "hint": "紹介前と休憩中の行動。 Feedback: 0 sai, mỗi người có yêu cầu khác; 1 sai, truyền đạt lịch sự trong giờ nghỉ; 2 đúng, xác nhận và điều chỉnh. understandingFeedback: 「私は二人の希望を記録した／相手との関係や場面によって、適切な表現は変わる」 — Xác nhận mong muốn và chọn cách giới thiệu phù hợp.\nTargets: 友人・年上・目上・～前に・～てから・～によって・～わけではない.\nChallenge material: 司会メモ：Ａ 森さん「名前だけで紹介してください」／Ｂ 北大学の田中先生「所属と名前を紹介してください」／変更連絡「Ｂの講演を先に、Ａの自己紹介はその後」。 VI: A Mori-san muốn giới thiệu bằng tên; B giáo viên Tanaka thuộc Đại học Kita muốn nêu đơn vị và tên; thay đổi thứ tự: bài nói B trước, tự giới thiệu A sau. Tên trường giả tưởng.\nPrompt: 変更後の司会の言葉として適切なのはどれか。 Options: まず森さんの自己紹介です。次に田中さんです。 / まず北大学の田中先生にお話しいただきます。その後、森さんに自己紹介をお願いします。 / まず田中さんです。その後、森部長に自己紹介をお願いします。 Expected 1. Hint: 順番・所属・希望する呼び方。 Feedback: 0 sai thứ tự và thiếu đơn vị; 1 đúng cả ba; 2 thiếu đơn vị và tự thêm chức danh.\nWriting: Bạn dẫn hội thảo mới: khách A muốn gọi bằng tên, khách B muốn nêu tổ chức; B phát biểu trước. Có người chưa rõ cách gọi. 三～五文で司会の準備と対応を書こう。 Sample: 紹介を始める前に、二人の希望を確認する。Ｂさんの所属と名前を紹介してから、講演をお願いする。その後、Ａさんを希望する名前で紹介する。呼び方は相手や場面によって変わる。分からない場合は本人に丁寧に尋ねる。 VI: Xác nhận mong muốn hai người trước khi giới thiệu. Nêu đơn vị và tên B rồi mời phát biểu. Sau đó giới thiệu A theo tên mong muốn. Cách gọi thay đổi tùy người và hoàn cảnh. Khi không rõ, hỏi lịch sự. Self-check: đúng thứ tự; đúng mong muốn; dùng 前に・てから・によって; không áp đặt theo tuổi/quốc tịch.",
+          "hint": "紹介前と休憩中の行動。",
           "understandingFeedback": "「私は二人の希望を記録した／相手との関係や場面によって、適切な表現は変わる」 — đúng, xác nhận và điều chỉnh",
           "optionFeedback": [
             "sai, mỗi người có yêu cầu khác",
@@ -506,10 +506,10 @@
               "options": [
                 "まず森さんの自己紹介です。次に田中さんです。",
                 "まず北大学の田中先生にお話しいただきます。その後、森さんに自己紹介をお願いします。",
-                "まず田中さんです。その後、森部長に自己紹介をお願いします。 Expected 1. Hint: 順番・所属・希望する呼び方。 Feedback: 0 sai thứ tự và thiếu đơn vị; 1 đúng cả ba; 2 thiếu đơn vị và tự thêm chức danh."
+                "まず田中さんです。その後、森部長に自己紹介をお願いします。"
               ],
               "expected": 1,
-              "hint": "順番・所属・希望する呼び方。 Feedback: 0 sai thứ tự và thiếu đơn vị; 1 đúng cả ba; 2 thiếu đơn vị và tự thêm chức danh.",
+              "hint": "順番・所属・希望する呼び方。",
               "feedback": "0 sai thứ tự và thiếu đơn vị; 1 đúng cả ba; 2 thiếu đơn vị và tự thêm chức danh."
             }
           ],
