@@ -332,7 +332,48 @@
             "không suy diễn ngoài dữ kiện"
           ]
         }
-      ]
+      ],
+      "editorialBranchExtension": {
+        "id": "what-if-branch-v405",
+        "version": "V4.05",
+        "type": "branch",
+        "simulated": true,
+        "prompt": "もし次の世界に行けたら、何を調べる？",
+        "branches": [
+          {
+            "label": "百年前の故郷",
+            "actions": [
+              {
+                "label": "資料館で生活の記録を読む",
+                "consequence": "昔の生活について記録から学べる。",
+                "vi": "Học về đời sống xưa qua tư liệu."
+              },
+              {
+                "label": "案内人に昔の町について尋ねる",
+                "consequence": "話を聞けるが、別の資料でも確かめたい。",
+                "vi": "Nghe lời kể nhưng cần đối chiếu nguồn khác."
+              }
+            ]
+          },
+          {
+            "label": "月のない世界（仮定）",
+            "actions": [
+              {
+                "label": "海のモデルを比べる",
+                "consequence": "太陽による潮の変化が残る可能性を調べられる。",
+                "vi": "Xem khả năng thủy triều do Mặt Trời vẫn còn."
+              },
+              {
+                "label": "夜の明るさのモデルを比べる",
+                "consequence": "照明の条件による違いを調べられる。",
+                "vi": "Xem khác biệt theo điều kiện chiếu sáng."
+              }
+            ]
+          }
+        ],
+        "assessment": "All four paths valid; explain choice and consequence using もし～たら. No single correct branch.",
+        "runtimePolicy": "Preserve V3.1 branch records; new extension requires renderer and versioned storage."
+      }
     },
     {
       "id": "yokai-guide",
@@ -408,7 +449,7 @@
             "ja": "架空の調査：在宅学習で移動時間が減った。友人は歩く機会も減ったと言う。全員の運動量は未調査。",
             "vi": "Khảo sát giả tưởng: học tại nhà giảm thời gian đi lại; bạn nói ít cơ hội đi bộ; chưa khảo sát vận động mọi người."
           },
-          "prompt": "見出しと本文に合う判断は？",
+          "prompt": "調査資料に合う判断は？",
           "options": [
             "全員が健康になった。",
             "全員が運動不足になった。",
