@@ -542,23 +542,38 @@
           ],
           "editorialTaskExtensions": [
             {
-              "id": "school-7-challenge-v403e",
-              "version": "V4.03E",
+              "id": "school-7-challenge-v405",
+              "version": "V4.05",
               "simulated": true,
-              "type": "choice",
+              "type": "sort",
               "material": {
                 "ja": "最終記録：黒い箱＝録音、肖像画＝糸、電話＝友人、階段＝先生の協力、鏡＝録画、鍵＝教室への案内。カードは先輩への誕生日祝い。",
                 "vi": "Hồ sơ cuối: hộp đen phát ghi âm, tranh dùng chỉ, điện thoại là bạn, cầu thang có thầy hỗ trợ, gương là video, khóa dẫn lớp học; thiệp chúc sinh nhật tiền bối."
               },
-              "prompt": "六つの手掛かりと目的を結ぶ説明は？",
+              "prompt": "六つの手掛かりを仕掛けの種類に分けよう。",
               "options": [
-                "すべて本物の怪談だった。",
-                "友人が先生の協力を得て手掛かりを用意し、先輩の誕生日を祝った。",
-                "先生が卒業式の日程だけを知らせた。"
+                "黒い箱",
+                "肖像画",
+                "電話",
+                "階段",
+                "鏡",
+                "鍵"
               ],
-              "expected": 1,
-              "hint": "仕掛けの説明とカードの目的を結ぶ。",
-              "feedback": "A trái lời giải; B tổng hợp đủ cơ cấu và mục đích; C bỏ qua sinh nhật."
+              "expected": [
+                0,
+                1,
+                0,
+                2,
+                0,
+                2
+              ],
+              "hint": "音声・映像、物の動き、移動の案内を区別。",
+              "feedback": "Hộp, điện thoại, gương liên quan âm thanh/hình ảnh; tranh chuyển động bằng chỉ; cầu thang và khóa dẫn đường.",
+              "categories": [
+                "音声・映像",
+                "物の動き",
+                "移動の案内"
+              ]
             }
           ],
           "editorialWritingExtensions": [
@@ -676,8 +691,8 @@
           "titleVi": "Hai tin nhắn",
           "status": "newEditorial",
           "setting": "fiction",
-          "passage": "友人に電話のことを確認した翌日、知らない番号からメッセージが届いた。相手は友人のふりをして、「連絡先が変わったので、前の番号は使わないでほしい」と書いていた。一方、以前から知っている連絡先で友人に尋ねると、「番号は変えていない」という返事が来た。二つのメッセージを比べて初めて、内容が矛盾していることに気づいた。知らない相手のメッセージにはリンクもあったが、私は開かなかった。相手が誰かはまだ分からない。私は返信せず、友人と確認した内容を記録してから、メッセージを通報した。",
-          "translation": "Ngày sau khi xác minh cuộc gọi với bạn, tôi nhận tin nhắn từ số lạ. Người gửi giả làm bạn, viết rằng đã đổi liên hệ nên đừng dùng số cũ. Trong khi đó, hỏi bạn qua liên hệ đã biết thì nhận trả lời rằng số không đổi. So sánh hai tin nhắn mới nhận ra nội dung mâu thuẫn. Tin nhắn lạ có đường dẫn nhưng tôi không mở. Vẫn chưa biết người gửi là ai. Tôi không trả lời, ghi lại nội dung đã xác minh với bạn rồi báo cáo tin nhắn.",
+          "passage": "友人に電話のことを確認した翌日、知らない番号からメッセージが届いた。相手は友人のふりをしているようで、「連絡先が変わったので、前の番号は使わないでほしい」と書いていた。一方、以前から知っている連絡先で友人に尋ねると、「番号は変えていない」という返事が来た。二つのメッセージを比べて初めて、内容が矛盾していることに気づいた。知らない相手のメッセージにはリンクもあったが、私は開かなかった。相手が誰かはまだ分からない。私は返信せず、友人と確認した内容を記録してから、メッセージを通報した。",
+          "translation": "Ngày sau khi xác minh cuộc gọi với bạn, tôi nhận tin nhắn từ số lạ. Người gửi có vẻ đang giả làm bạn, viết rằng đã đổi liên hệ nên đừng dùng số cũ. Trong khi đó, hỏi bạn qua liên hệ đã biết thì nhận trả lời rằng số không đổi. So sánh hai tin nhắn mới nhận ra nội dung mâu thuẫn. Tin nhắn lạ có đường dẫn nhưng tôi không mở. Vẫn chưa biết người gửi là ai. Tôi không trả lời, ghi lại nội dung đã xác minh với bạn rồi báo cáo tin nhắn.",
           "question": "二つのメッセージを比べた結果、何が分かったか。",
           "options": [
             "知らない相手の名前が確認できた。",
