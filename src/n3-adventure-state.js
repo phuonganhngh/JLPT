@@ -84,6 +84,7 @@ export function validAdventure(progress) {
     ids.has(id) && object(record) && record.revision === revision
     && Number.isInteger(record.stage) && record.stage >= 0 && record.stage < stages.length
     && typeof record.completed === 'boolean' && Number.isFinite(Date.parse(record.updatedAt))
+    && (record.revealed === undefined || Array.isArray(record.revealed) && record.revealed.length <= 10 && record.revealed.every(i => Number.isInteger(i) && i >= 0 && i < 10))
     && validAnswers(record.answers) && (record.attempts === undefined || validAnswers(record.attempts))
     && Array.isArray(record.draft) && record.draft.length <= 3 && record.draft.every(v => typeof v === 'string' && v.length <= 2000)
     && (record.scroll === undefined || Number.isFinite(record.scroll) && record.scroll >= 0)
