@@ -6,12 +6,13 @@ import { activities, resolveN3Target } from './n3-adventure-content.js'
 import { escape as e } from './markup.js'
 
 const pendingV4 = new Map()
+const saveQueues = new Map()
 const stages = ['読む / Đọc','理解 / Hiểu','挑戦 / Thử thách','実践 / Thực hành']
 const artwork = key => art[key] ? '<img class="n3-art" alt="" loading="lazy" src="'+e((import.meta.env?.BASE_URL ?? '/')+'n3/assets/'+key+'-'+art[key][0][0]+'.webp')+'">' : ''
 const href = id => '#adventure/v4/' + encodeURIComponent(id)
 const link = (id, label) => '<a class="button secondary" href="' + href(id) + '">' + e(label) + '</a>'
 const getItem = id => {
-  if (id.startsWith('target-')) {
+  if (/^target-(0|[1-9]\d*)$/.test(id)) {
     const label = [...v4Targets.keys()][Number(id.slice(7))]
     const p = targetPractice(label)
     return p && { id, title: label, tasks: [p.recognition], writing: p.production, targets: [label] }
@@ -53,14 +54,16 @@ export function v4View(ctx,id) {
 export function mountV4(root,ctx,id,{save}) {
   const host=root.querySelector('[data-v4-item]'),item=getItem(id)
   if (!host||!item||gate(ctx,id)) return
-  let r=recordOf(ctx,id), queue=Promise.resolve()
+  let r=recordOf(ctx,id), queue=saveQueues.get(id) ?? Promise.resolve()
   const revealed=new Set(r.revealed ?? [])
   const tasks=tasksOf(item), w=item.writing, status=host.querySelector('[data-v4-status]')
   const persist=patch=>{
     r={...r,...patch,updatedAt:new Date().toISOString()}
     const snapshot=r
     pendingV4.set(id,snapshot)
-    queue=queue.catch(()=>{}).then(()=>save(kindOf(id),v4RecordId(id),snapshot)).then(()=>{if(pendingV4.get(id)===snapshot)pendingV4.delete(id)}).catch(()=>{status.textContent='Lưu thất bại; hãy thử lại.'})
+    queue=(saveQueues.get(id) ?? Promise.resolve()).catch(()=>{}).then(()=>save(kindOf(id),v4RecordId(id),snapshot)).then(()=>{if(pendingV4.get(id)===snapshot)pendingV4.delete(id);return true},()=>{status.textContent='Lưu thất bại; hãy thử lại.';return false})
+    saveQueues.set(id,queue)
+    return queue
   }
   const showSample=()=>{
     const box=host.querySelector('[data-v4-sample]')
@@ -117,7 +120,7 @@ export function mountV4(root,ctx,id,{save}) {
       host.querySelectorAll('[data-v4-stage]').forEach(button=>{if(button===b)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current')})
     }else if(b.hasAttribute('data-v4-complete')){
       if(revealed.size||!tasks.every((t,i)=>taskPassed(t,r.answers[i]))||!r.submitted||!r.selfChecked){status.textContent='Hoàn thành nhiệm vụ và tự kiểm tra bài viết.';return}
-      persist({completed:true,completion:{writing:true,at:new Date().toISOString()}});queue.then(()=>{if(status.textContent!=='Lưu thất bại; hãy thử lại.')status.textContent='完了 / Hoàn thành'})
+      persist({completed:true,completion:{writing:true,at:new Date().toISOString()}}).then(ok=>{if(ok)status.textContent='完了 / Hoàn thành'})
     }
   })
 }
