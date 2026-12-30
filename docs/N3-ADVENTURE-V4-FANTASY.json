@@ -194,23 +194,27 @@
           },
           "editorialTaskExtensions": [
             {
-              "id": "time-travel-2-challenge-v403a1",
-              "version": "V4.03A.1",
+              "id": "time-travel-2-challenge-v405",
+              "version": "V4.05",
               "simulated": true,
-              "type": "choice",
+              "type": "multi",
               "material": {
                 "ja": "手紙「看板が落ちた日の午後五時に、店の時計が止まった。」新聞「時計店が閉店し、跡地に広場ができた。」写真「店の名前と落ちかけた看板が写っている。」日記「午後五時、祖父の時計が止まった。」",
                 "vi": "Thư: Đồng hồ cửa hàng dừng lúc 5 giờ chiều ngày biển rơi. Báo: Cửa hàng đóng cửa, địa điểm trở thành quảng trường. Ảnh: tên cửa hàng và biển sắp rơi. Nhật ký: đồng hồ của ông dừng lúc 5 giờ chiều."
               },
-              "prompt": "二つの資料に共通する時刻を手掛かりにすると、どの考えが最も適切か。",
+              "prompt": "二つの時計が止まった時刻を確認できる資料をすべて選ぼう。",
               "options": [
-                "新聞と写真から、看板が落ちた時刻が分かる。",
-                "手紙と日記から、二つの時計が止まった時刻が同じだと分かる。",
-                "写真と日記から、祖父が時計を作った日が分かる。"
+                "手紙",
+                "新聞",
+                "写真",
+                "日記"
               ],
-              "expected": 1,
-              "hint": "時刻が書かれた資料を探そう。",
-              "feedback": "Thư và nhật ký cùng ghi năm giờ; báo và ảnh không xác nhận thời điểm biển rơi; ảnh và nhật ký không xác nhận ngày chế tạo. Đây chưa phải bằng chứng du hành thời gian."
+              "expected": [
+                0,
+                3
+              ],
+              "hint": "時刻の記載を確認。",
+              "feedback": "Thư và nhật ký ghi thời điểm dừng; báo và ảnh không ghi thời điểm đó."
             }
           ]
         },
@@ -572,7 +576,7 @@
               "type": "choice",
               "material": {
                 "ja": "未来都市設計会議. Simulated three-month data: 時間帯別の問い合わせ件数 6–10時 120件; 10–17時 45件; 17–22時 150件; 22–6時 30件. 利用者からの意見：「夜は画面の文字が読みにくいです。」「耳が聞こえにくいので、音声だけでは困ります。」「夕方は係員を待つ時間が長いです。」",
-                "vi": "Ban đêm khó đọc chữ; người nghe kém gặp khó nếu chỉ có âm thanh; buổi chiều tối phải chờ nhân viên lâu."
+                "vi": "Dữ liệu giả lập ba tháng: 6–10h 120 yêu cầu; 10–17h 45; 17–22h 150; 22–6h 30. Ban đêm khó đọc chữ; người nghe kém gặp khó nếu chỉ có âm thanh; buổi chiều tối phải chờ nhân viên lâu."
               },
               "prompt": "データと利用者の意見を踏まえ、最も適切な改善案を選ぼう。",
               "options": [
