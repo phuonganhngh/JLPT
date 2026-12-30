@@ -64,4 +64,30 @@ try {
   console.log('V4 PASS',width,result)
   await page.close()
  }
+ const page=await browser.newPage()
+ try{
+  await page.goto('http://localhost:3000/#adventure/v4/target-0')
+  await page.locator('[data-v4-item]').waitFor()
+  const waitRecord=async field=>page.waitForFunction(async field=>{
+   const {load}=await import('/src/storage.js')
+   const {v4RecordId}=await import('/src/n3-adventure-v4.js')
+   const r=(await load()).adventure?.activities[v4RecordId('target-0')]
+   return field==='reveal'?r?.revealed?.includes(0):field==='retry'?r?.revealed?.length===0&&!Object.hasOwn(r.answers,0):r?.draft?.[0]==='突然ベルが鳴った。'
+  },field)
+  await page.locator('[data-v4-stage="1"]').click()
+  await page.locator('[data-n3-reveal]').click()
+  await waitRecord('reveal')
+  await page.reload()
+  await page.locator('[data-v4-panel="1"]:visible').waitFor()
+  await page.locator('[data-n3-task] button[type=submit]').click()
+  await waitRecord('retry')
+  await page.locator('[data-v4-stage="3"]').click()
+  await page.locator('[data-v4-draft]').fill('突然ベルが鳴った。')
+  await waitRecord('draft')
+  await page.reload()
+  await page.locator('[data-v4-panel="3"]:visible').waitFor()
+  assert.equal(await page.locator('[data-v4-draft]').inputValue(),'突然ベルが鳴った。')
+  assert.equal((await page.locator('[data-v4-sample]').textContent()).trim(),'')
+  console.log('V4 PASS actual browser reload: reveal, retry without credit, draft, stage, sample visibility')
+ }finally{await page.close()}
 }finally{await browser.close()}
