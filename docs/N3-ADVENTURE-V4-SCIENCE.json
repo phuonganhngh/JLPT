@@ -145,23 +145,27 @@
           "tasks": [],
           "editorialTaskExtensions": [
             {
-              "id": "mars-2-challenge-v403c",
-              "version": "V4.03C",
+              "id": "mars-2-challenge-v405",
+              "version": "V4.05",
               "simulated": true,
-              "type": "choice",
+              "type": "order",
               "material": {
                 "ja": "訓練予定：13時30分集合。西通路は移動に10分、東通路は5分。東通路は14時まで閉鎖。集合前に道具の点検を終えること。現在13時10分、点検は5分かかる。",
                 "vi": "Lịch mô phỏng: tập trung 13:30. Tây mất 10 phút, Đông 5 phút nhưng đóng đến 14:00. Kiểm tra dụng cụ trước khi tập trung. Hiện 13:10, kiểm tra mất 5 phút."
               },
-              "prompt": "予定と安全条件を満たす行動はどれか。",
+              "prompt": "集合までの行動を順に並べよう。",
               "options": [
-                "点検をせず東通路を通る。",
-                "点検してから西通路を通り、13時25分に着く。",
-                "14時まで待って東通路を通る。"
+                "西通路を通る",
+                "集合場所に着く",
+                "道具を点検する"
               ],
-              "expected": 1,
-              "hint": "閉鎖時間と点検の順番を確認。",
-              "feedback": "A bỏ qua kiểm tra và đường đóng; B đủ điều kiện, đến 13:25; C muộn giờ."
+              "expected": [
+                2,
+                0,
+                1
+              ],
+              "hint": "点検の条件と通路の閉鎖時刻を確認。",
+              "feedback": "13:10–13:15 kiểm tra, 13:15–13:25 đi hành lang Tây, đến trước 13:30."
             }
           ],
           "writing": {
