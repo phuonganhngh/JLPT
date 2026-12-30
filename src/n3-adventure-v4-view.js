@@ -1,6 +1,7 @@
 import { v4Items, v4Meta, v4Targets, v4RecordId, adaptV4, targetPractice } from './n3-adventure-v4.js'
 import { freshAdventureRecord, taskPassed } from './n3-adventure-state.js'
 import { taskView, readTask, updateWidget } from './n3-adventure-tasks.js'
+import { resolveN3Target } from './n3-adventure-content.js'
 import { escape as e } from './markup.js'
 
 const href = id => '#adventure/v4/' + encodeURIComponent(id)
@@ -34,10 +35,11 @@ export function v4View(ctx,id) {
   }
   if (gate(ctx,id)) return '<h1>連続ストーリー</h1><p>Hoàn thành bảy tập School Mystery trước.</p>'+link('','戻る')
   const r=recordOf(ctx,id), tasks=tasksOf(item), w=item.writing
+  const targetLinks=item.targets.map(label=>{const t=resolveN3Target(label,ctx.byId);return link('target-'+[...v4Targets.keys()].indexOf(label),label)+(t?'<button type="button" data-action="item" data-id="'+e(t.id)+'">教材</button><button type="button" data-action="enroll-adventure" data-id="'+e(t.id)+'">復習に追加</button>':'')}).join('')
   return '<section data-v4-item><h1>'+e(item.title??id)+'</h1>'+link('','一覧')+
     (legacyDone(ctx,id)?'<p>Đã hoàn thành V3.1; nhiệm vụ V4 là bổ sung.</p>':'')+
     (item.passage?'<article lang="ja"><h2>読む</h2><p>'+e(item.passage)+'</p><details><summary>訳を見る</summary><p lang="vi">'+e(item.translation)+'</p></details></article>':'')+
-    '<h2>理解・挑戦</h2>'+tasks.map((t,i)=>(t.material?'<p lang="ja">'+e(t.material.ja)+'</p>'+(t.material.vi?'<details><summary>訳を見る</summary><p lang="vi">'+e(t.material.vi)+'</p></details>':''):'')+taskView(t,i,r.attempts?.[i]??r.answers[i],false)).join('')+
+    '<div class="actions">'+targetLinks+'</div><h2>理解・挑戦</h2>'+tasks.map((t,i)=>(t.material?'<p lang="ja">'+e(t.material.ja)+'</p>'+(t.material.vi?'<details><summary>訳を見る</summary><p lang="vi">'+e(t.material.vi)+'</p></details>':''):'')+taskView(t,i,r.attempts?.[i]??r.answers[i],false)).join('')+
     '<form data-v4-writing><h2>実践</h2><p>'+e(w.prompt)+'</p>'+w.fields.map((label,i)=>'<label>'+e(label)+'<textarea maxlength="2000" data-v4-draft>'+e(r.draft[i]??'')+'</textarea></label>').join('')+
     '<button type="submit">例文と比べる</button><div data-v4-sample></div></form><button type="button" data-v4-complete>完了</button><p role="status" data-v4-status></p></section>'
 }
@@ -102,7 +104,7 @@ export function mountV4(root,ctx,id,{save}) {
       else if(updateWidget(form,t,b))attempt(form)
     }else if(b.hasAttribute('data-v4-complete')){
       if(!tasks.every((t,i)=>taskPassed(t,r.answers[i]))||!r.submitted||!r.selfChecked){status.textContent='Hoàn thành nhiệm vụ và tự kiểm tra bài viết.';return}
-      persist({completed:true,completion:{writing:true,at:new Date().toISOString()}});status.textContent='完了 / Hoàn thành'
+      persist({completed:true,completion:{writing:true,at:new Date().toISOString()}});queue.then(()=>{if(status.textContent!=='Lưu thất bại; hãy thử lại.')status.textContent='完了 / Hoàn thành'})
     }
   })
 }
