@@ -1,7 +1,7 @@
 name: N3 integration checks
 on:
   push:
-    branches: [n3-adventure]
+    branches: [n3-adventure, feature/n3-adventure-v4]
   pull_request:
     branches: [main]
 permissions:
