@@ -40,3 +40,30 @@ test('ID-specific corrections are N1-only, preserve old source and are idempoten
   assert.ok(reviewedN1Domains(company).includes('Kinh doanh'))
   assert.deepEqual(reviewedN1Domains({...company,id:'v-other'}),[])
 })
+
+
+test('legacy semantic overlays preserve independent noun senses and both IDs',()=>{
+  const cases=[
+    ['v-n1pdf-177dee05e134f781dfb2','v-n1pdf-edf663f0d51cd217b04c','マスター','マスター',/chủ quán/],
+    ['v-n1pdf-c68dc8874d4110328074','v-n1pdf-d4836c8130f447c3dc9e','アップ','アップ',/cận cảnh/],
+    ['v-n1pdf-384915ed96f69cd3d3b4','v-n1pdf-c3328fdc485bcedb8d1a','シェア','シェア',/thị phần/],
+    ['v-98a34e4c4442dd381d07','v-n1pdf-7e280d2df152a7d0c2b4','試行','しこう',/thử nghiệm/],
+  ]
+  for(const [id,verbId,jp,kana,meaning] of cases){
+    const noun={id,kind:'vocabulary',jp,kana,vi:'source',sources:[{source:'A'}],domains:['Kinh doanh']}
+    const verb={id:verbId,kind:'vocabulary',jp:jp+'する',kana:kana+'する',vi:'source verb',sources:[{source:'B'}],domains:['Marketing']}
+    const items=new Map([[id,noun],[verbId,verb]])
+    groupEquivalentSuru(items)
+    assert.match(items.get(id).vi,meaning)
+    assert.equal(items.get(verbId).replacedBy,id)
+    assert.equal(items.get(id).suruId,verbId)
+    assert.equal(items.size,2)
+    assert.deepEqual(items.get(id).sources,[{source:'A'},{source:'B'}])
+    assert.deepEqual(items.get(id).domains,['Kinh doanh','Marketing'])
+    assert.equal(items.get(id).collocations.length,2)
+    assert.ok(items.get(id).examples[0].vi)
+    const after=structuredClone([...items])
+    groupEquivalentSuru(items)
+    assert.deepEqual([...items],after)
+  }
+})
