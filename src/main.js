@@ -982,3 +982,13 @@ if (new URLSearchParams(location.search).get('n3-audit') === '1') {
     await effectiveAudit(context(), Object.fromEntries(['N1','N3'].map(target => [target, catalogs(data,target)])))
   }
 }
+
+// Explicit N1 diagnostic, gated by URL and active unlocked level.
+if (new URLSearchParams(location.search).get('n1-audit') === '1') {
+  window.runN1EffectiveAudit = async () => {
+    if (!data || level !== 'N1' || !data.packs['tettei-new-n1']) throw new Error('Open unlocked N1 first')
+    const { effectiveN1Audit } = await import('./n1-effective-audit.js')
+    return effectiveN1Audit(context())
+  }
+}
+

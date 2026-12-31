@@ -1,3 +1,5 @@
+import { n1TopicLessons } from './n1-topic-lessons.js'
+
 // Original practice prompts built around entries already present in Tettei and Grammar N1 / NEW.
 export const additionalLessons = [
   {
@@ -102,6 +104,7 @@ export const additionalLessons = [
       ],
     },
   },
+  ...n1TopicLessons,
 ]
 
 export const lessonGlosses = {
@@ -132,3 +135,4 @@ export const lessonUsage = {
   '施設': { collocations: ['観光施設を利用する'], example: ['週末は周辺の施設も混雑する。', 'Cuối tuần, các cơ sở xung quanh cũng đông người.'] },
   '繁盛': { collocations: ['店が繁盛する'], example: ['行楽シーズンには沿道の店が繁盛する。', 'Vào mùa du ngoạn, các cửa hàng dọc đường buôn bán nhộn nhịp.'] },
 }
+
