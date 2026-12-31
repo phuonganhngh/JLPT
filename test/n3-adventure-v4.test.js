@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { v4Items, v4Targets, v4RecordId, adaptV4, targetPractice } from '../src/n3-adventure-v4.js'
+import { v4Items, v4Targets, v4RecordId, adaptV4, targetPractice, v4TaskKeys, normalizeV4Record } from '../src/n3-adventure-v4.js'
 import { freshAdventureRecord, validAdventure, storeAdventureRecord, taskPassed } from '../src/n3-adventure-state.js'
 
 test('V4 dataset counts and adapters',()=>{
@@ -29,4 +29,19 @@ test('V4 record does not overwrite V3.1',()=>{
   progress=storeAdventureRecord(progress,'activities',v4RecordId('target-0'),freshAdventureRecord())
   assert.deepEqual(progress.episodes['school-1'],old)
   assert.ok(validAdventure(progress))
+})
+
+test('V4 stable task IDs preserve positional records and validate backups',()=>{
+ for(const raw of v4Items.values()){
+  const keys=v4TaskKeys(adaptV4(raw))
+  assert.ok(keys.every(k=>typeof k==='string'&&k.length))
+  assert.equal(new Set(keys).size,keys.length)
+  const old={...freshAdventureRecord(),answers:{0:1},attempts:{0:1},revealed:[0],draft:['旧記録']}
+  const migrated=normalizeV4Record(old,keys)
+  assert.equal(migrated.answers[keys[0]],1)
+  assert.deepEqual(migrated.revealed,[keys[0]])
+  assert.deepEqual(migrated.draft,old.draft)
+  assert.deepEqual(normalizeV4Record(migrated,keys),migrated)
+  assert.ok(validAdventure(storeAdventureRecord(undefined,raw.kind==='episode'?'episodes':'activities',v4RecordId(raw.id),migrated)))
+ }
 })
