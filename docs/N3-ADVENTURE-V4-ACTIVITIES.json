@@ -1,0 +1,1149 @@
+{
+  "version": "V4.04",
+  "status": "editorial-accepted",
+  "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
+  "compatibility": {
+    "runtimeChanges": false,
+    "legacyActivityIdsAndArtwork": "Retain source activity metadata and original task contracts; new sessions use versioned extensions; preserve old records and drafts by revision.",
+    "writing": "Self-assessment only; no automated grading.",
+    "curriculum": "Encrypted hosted pack not unlocked in this environment; verify exact resolver results before runtime release."
+  },
+  "activities": [
+    {
+      "id": "mystery-file",
+      "targets": [
+        "～たまま",
+        "～はずだ"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "mystery-file-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "sort",
+          "material": {
+            "ja": "記録：窓は開いたまま。机の紙が動いた。廊下には誰もいなかった。風の強さは未確認。",
+            "vi": "Cửa sổ vẫn mở; giấy trên bàn chuyển động; hành lang không người; chưa đo gió."
+          },
+          "prompt": "記録・推測・根拠不足に分けよう。",
+          "options": [
+            "窓は開いたままだった。",
+            "風で紙が動いたかもしれない。",
+            "幽霊が動かしたに違いない。"
+          ],
+          "expected": [
+            0,
+            1,
+            2
+          ],
+          "categories": [
+            "記録",
+            "推測",
+            "根拠不足"
+          ],
+          "hint": "直接確認した内容と原因の判断を分ける。",
+          "feedback": "Câu 1 quan sát; 2 giả thuyết; 3 khẳng định thiếu căn cứ."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "mystery-file-writing-v404",
+          "version": "V4.04",
+          "context": "Phòng dự kiến trống nhưng nghe tiếng động; cửa vẫn mở.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "部屋には誰もいないはずだった。ドアは開いたままだった。音の原因はまだ分からない。",
+          "sampleTranslation": "Đáng lẽ phòng trống. Cửa vẫn mở. Chưa rõ nguồn âm.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunar-gravity",
+      "targets": [
+        "約",
+        "～より",
+        "もし～たら"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "lunar-gravity-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "理想モデル：質量60kg、月の重力加速度は地球の約1/6。空気抵抗なし、同じ鉛直初速。",
+            "vi": "Mô hình lý tưởng: 60 kg, gia tốc Mặt Trăng khoảng 1/6 Trái Đất, không cản khí, cùng vận tốc đầu thẳng đứng."
+          },
+          "prompt": "条件に合う予測を選ぼう。",
+          "options": [
+            "質量は約10kgになる。",
+            "質量は変わらず、月では地球より高く跳べる。",
+            "月では地球より低く跳ぶ。"
+          ],
+          "expected": 1,
+          "hint": "質量と力、初速の条件を確認。",
+          "feedback": "B đúng; A nhầm khối lượng; C ngược quan hệ gia tốc và độ cao."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "lunar-gravity-writing-v404",
+          "version": "V4.04",
+          "context": "Mô hình hành tinh B có gia tốc bằng nửa A, cùng vận tốc đầu và bỏ qua cản khí.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "もしＢで同じ初速で跳んだら、Ａより高く跳べる。Ｂの重力加速度はＡの約半分だ。",
+          "sampleTranslation": "Nếu nhảy trên B với cùng vận tốc đầu thì cao hơn A. Gia tốc B khoảng nửa A.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escape-lock",
+      "targets": [
+        "～てから"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "escape-lock-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "order",
+          "material": {
+            "ja": "架空のパズル：青2、赤5、白8、緑4。白は最後。緑を押してから青を押す。赤は青より先で、緑より後。",
+            "vi": "Câu đố giả tưởng: xanh dương 2, đỏ 5, trắng 8, xanh lá 4. Trắng cuối; xanh lá trước xanh dương; đỏ trước xanh dương nhưng sau xanh lá."
+          },
+          "prompt": "色を順に並べよう。",
+          "options": [
+            "青",
+            "赤",
+            "白",
+            "緑"
+          ],
+          "expected": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "hint": "三つの前後関係を同時に満たす。",
+          "feedback": "緑→赤→青→白, mã 4528; てから chỉ thứ tự."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "escape-lock-writing-v404",
+          "version": "V4.04",
+          "context": "Quy trình thư viện: đăng ký, nhận thẻ, mượn sách, trả sách.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "登録してからカードを受け取る。カードを受け取ってから本を借りる。最後に本を返す。",
+          "sampleTranslation": "Đăng ký rồi nhận thẻ. Nhận thẻ rồi mượn sách. Cuối cùng trả sách.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-diary",
+      "targets": [
+        "～たまま"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "grammar-diary-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "日記：傘を持って店に入った。傘は手から離さなかった。店を出る前に財布を確認した。",
+            "vi": "Nhật ký: vào cửa hàng cầm ô, không rời tay; kiểm tra ví trước khi ra."
+          },
+          "prompt": "状態が続いたことを表す文は？",
+          "options": [
+            "傘を持ったまま店に入った。",
+            "傘を置いてから店に入った。",
+            "財布を確認したふりをした。"
+          ],
+          "expected": 0,
+          "hint": "続く状態と行動の順序を区別。",
+          "feedback": "A giữ trạng thái cầm ô; B trái dữ kiện; C không có bằng chứng giả vờ."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "grammar-diary-writing-v404",
+          "version": "V4.04",
+          "context": "Bạn đeo tai nghe khi vào phòng, sau đó tháo ra trước khi nói chuyện.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "イヤホンをつけたまま部屋に入った。話す前にイヤホンを外した。",
+          "sampleTranslation": "Tôi vào phòng vẫn đeo tai nghe. Trước khi nói chuyện tôi tháo ra.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-mystery",
+      "targets": [
+        "故郷",
+        "～かもしれない"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "world-mystery-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "multi",
+          "material": {
+            "ja": "故郷の古地図：駅の東に市場。現在の地図：同じ場所に広場。写真：広場の工事で石が見つかった。石の年代は不明。",
+            "vi": "Bản đồ quê cũ: chợ phía đông ga. Bản đồ nay: quảng trường cùng vị trí. Ảnh: đá tìm thấy khi thi công; chưa rõ niên đại."
+          },
+          "prompt": "確認できる情報をすべて選ぼう。",
+          "options": [
+            "地図上の用途が変わった。",
+            "石が工事で見つかった。",
+            "石は市場の建物だったと確定した。",
+            "市場全体が残っている。"
+          ],
+          "expected": [
+            0,
+            1
+          ],
+          "hint": "地図と写真が直接示す範囲。",
+          "feedback": "0 và 1 có căn cứ; 2 và 3 chưa xác minh."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "world-mystery-writing-v404",
+          "version": "V4.04",
+          "context": "Ảnh quê cũ có cầu gỗ, bản đồ mới có cầu tại vị trí tương tự, chưa rõ có cùng cầu không.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "故郷の写真には木の橋が写っている。今の橋と関係があるかもしれない。記録を調べたい。",
+          "sampleTranslation": "Ảnh quê có cầu gỗ. Có thể liên quan cầu hiện nay. Tôi muốn tra hồ sơ.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-if",
+      "targets": [
+        "故郷",
+        "生活",
+        "もし～たら"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "what-if-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "仮想場面：百年前の故郷を訪ねる。資料館は開いているが、古い建物は立入禁止。生活を調べたい。",
+            "vi": "Giả tưởng về quê 100 năm trước; bảo tàng mở, nhà cũ cấm vào; muốn tìm hiểu đời sống."
+          },
+          "prompt": "目的と条件に合う選択は？",
+          "options": [
+            "立入禁止の建物に入る。",
+            "資料館で生活の記録を読む。",
+            "現在の生活と同じだと決める。"
+          ],
+          "expected": 1,
+          "hint": "目的と利用条件を照合。",
+          "feedback": "B đáp ứng mục đích và điều kiện; A vi phạm; C suy diễn."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "what-if-writing-v404",
+          "version": "V4.04",
+          "context": "Giả sử có thể đến quê 100 năm sau, chọn điều muốn tìm hiểu và giải thích.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "もし百年後の故郷に行けたら、人々の生活を調べたい。今と何が違うか知りたいからだ。",
+          "sampleTranslation": "Nếu đến quê 100 năm sau, tôi muốn tìm hiểu đời sống vì muốn biết khác hiện nay thế nào.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ],
+      "editorialBranchExtension": {
+        "id": "what-if-branch-v405",
+        "version": "V4.05",
+        "type": "branch",
+        "simulated": true,
+        "prompt": "もし次の世界に行けたら、何を調べる？",
+        "branches": [
+          {
+            "label": "百年前の故郷",
+            "actions": [
+              {
+                "label": "資料館で生活の記録を読む",
+                "consequence": "昔の生活について記録から学べる。",
+                "vi": "Học về đời sống xưa qua tư liệu."
+              },
+              {
+                "label": "案内人に昔の町について尋ねる",
+                "consequence": "話を聞けるが、別の資料でも確かめたい。",
+                "vi": "Nghe lời kể nhưng cần đối chiếu nguồn khác."
+              }
+            ]
+          },
+          {
+            "label": "月のない世界（仮定）",
+            "actions": [
+              {
+                "label": "海のモデルを比べる",
+                "consequence": "太陽による潮の変化が残る可能性を調べられる。",
+                "vi": "Xem khả năng thủy triều do Mặt Trời vẫn còn."
+              },
+              {
+                "label": "夜の明るさのモデルを比べる",
+                "consequence": "照明の条件による違いを調べられる。",
+                "vi": "Xem khác biệt theo điều kiện chiếu sáng."
+              }
+            ]
+          }
+        ],
+        "assessment": "All four paths valid; explain choice and consequence using もし～たら. No single correct branch.",
+        "runtimePolicy": "Preserve V3.1 branch records; new extension requires renderer and versioned storage."
+      }
+    },
+    {
+      "id": "yokai-guide",
+      "targets": [
+        "年上",
+        "目上",
+        "～ふりをする"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "yokai-guide-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "展示資料：Ａ 年上の知り合いが作った狐の話。Ｂ 作者不明の古い写し。Ｃ 今日撮った像の写真。先生は目上の人だが、年齢は不明。",
+            "vi": "A truyện cáo do người quen lớn tuổi sáng tác; B bản chép cũ không rõ tác giả; C ảnh tượng hôm nay; thầy có vai vế cao hơn, chưa rõ tuổi."
+          },
+          "prompt": "資料の分類として正しいものは？",
+          "options": [
+            "Ａは確認済みの伝承、Ｂは事実。",
+            "Ａは創作、Ｂは出典調査中、Ｃは写真記録。",
+            "先生は必ず年上なのでＡの作者だ。"
+          ],
+          "expected": 1,
+          "hint": "作者・出典・年齢と立場を区別。",
+          "feedback": "B phân loại đúng; A và C suy diễn."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "yokai-guide-writing-v404",
+          "version": "V4.04",
+          "context": "Tạo hồ sơ yêu quái hư cấu: tên, nơi sống, hành vi giả vờ; ghi rõ sáng tác.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "名前は森の狐だ。森に住み、眠っているふりをする。これは私が作った話で、伝承ではない。",
+          "sampleTranslation": "Tên là cáo rừng. Sống trong rừng, giả vờ ngủ. Đây là truyện tôi sáng tác, không phải truyền thuyết.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-news",
+      "targets": [
+        "生活",
+        "～がち",
+        "友人"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "future-news-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "架空の調査：在宅学習で移動時間が減った。友人は歩く機会も減ったと言う。全員の運動量は未調査。",
+            "vi": "Khảo sát giả tưởng: học tại nhà giảm thời gian đi lại; bạn nói ít cơ hội đi bộ; chưa khảo sát vận động mọi người."
+          },
+          "prompt": "調査資料に合う判断は？",
+          "options": [
+            "全員が健康になった。",
+            "全員が運動不足になった。",
+            "移動時間は減ったが、運動不足になりがちな人もいる可能性がある。"
+          ],
+          "expected": 2,
+          "hint": "利点と課題、調査範囲を確認。",
+          "feedback": "C nêu lợi ích và rủi ro có giới hạn; A/B tuyệt đối hóa."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "future-news-writing-v404",
+          "version": "V4.04",
+          "context": "Viết tiêu đề và bản tin ngắn về mua sắm trực tuyến, lợi ích và nguy cơ ít vận động.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "見出し：便利な生活と運動。本文：買い物の時間を減らせるが、外出が少なくなりがちだ。友人と散歩する時間を作りたい。",
+          "sampleTranslation": "Tiêu đề: Đời sống tiện lợi và vận động. Nội dung: Có thể giảm thời gian mua sắm nhưng dễ ít ra ngoài. Tôi muốn dành thời gian đi bộ với bạn.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fact-hypothesis",
+      "targets": [
+        "もし～たら",
+        "～わけではない"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "fact-hypothesis-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "sort",
+          "material": {
+            "ja": "資料：太陽も潮汐に影響する。月を除くモデルでは二地点とも潮位差が残った。現実には月は消えていない。",
+            "vi": "Mặt Trời cũng ảnh hưởng thủy triều; mô hình bỏ Mặt Trăng vẫn còn chênh lệch ở hai điểm; thực tế Mặt Trăng chưa biến mất."
+          },
+          "prompt": "事実・仮説・誤りに分けよう。",
+          "options": [
+            "太陽も潮汐に影響する。",
+            "もし月が消えたら、潮位差が変わるだろう。",
+            "月が消えたことが観測された。"
+          ],
+          "expected": [
+            0,
+            1,
+            2
+          ],
+          "categories": [
+            "事実",
+            "仮説",
+            "誤り"
+          ],
+          "hint": "現実の観測とモデルの条件を分ける。",
+          "feedback": "1 nguyên lý; 2 giả thuyết; 3 trái dữ kiện."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "fact-hypothesis-writing-v404",
+          "version": "V4.04",
+          "context": "Giả định tắt đèn chính ban ngày, ánh sáng cửa sổ vẫn còn.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "もし主な照明を消したら、部屋は暗くなるだろう。すべての光がなくなるわけではない。",
+          "sampleTranslation": "Nếu tắt đèn chính, phòng có lẽ tối hơn. Không có nghĩa mọi ánh sáng biến mất.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "story-sequence",
+      "targets": [
+        "～て初めて",
+        "～だらけ",
+        "～出す"
+      ],
+      "legacyPolicy": {
+        "preserveHistoricalData": true,
+        "sourceRevision": "V3.1",
+        "showInNewSessions": false
+      },
+      "editorialTaskExtensions": [
+        {
+          "id": "story-sequence-challenge-v404",
+          "version": "V4.04",
+          "simulated": true,
+          "type": "choice",
+          "material": {
+            "ja": "学校の記録：電話の絵→電話の指示→地図→鏡→鍵→教室。教室は古い紙だらけ。最後に誕生日の目的が分かった。",
+            "vi": "Hồ sơ trường: hình điện thoại → chỉ dẫn điện thoại → bản đồ → gương → khóa → lớp học đầy giấy cũ; cuối cùng hiểu mục đích sinh nhật."
+          },
+          "prompt": "次の行動の直接のきっかけを選ぼう。",
+          "options": [
+            "肖像画が動いたので教室の鍵が開いた。",
+            "鏡の裏で鍵を見つけたので教室へ入れた。",
+            "紙が多かったので電話が鳴り出した。"
+          ],
+          "expected": 1,
+          "hint": "発見と直後の行動を結ぶ。",
+          "feedback": "B đúng quan hệ nhân quả; A/C nối sai manh mối."
+        }
+      ],
+      "editorialWritingExtensions": [
+        {
+          "id": "story-sequence-writing-v404",
+          "version": "V4.04",
+          "context": "Truyện mới: tìm bản đồ, so sánh số phòng, thấy hộp đầy thư cũ, đọc thư rồi hiểu mục đích, mọi người bật cười.",
+          "prompt": "二、三文で説明しよう。",
+          "sample": "地図と部屋の番号を比べて初めて、場所が分かった。箱の中は古い手紙だらけだった。手紙を読んで目的が分かり、みんなが笑い出した。",
+          "sampleTranslation": "So sánh bản đồ và số phòng mới biết vị trí. Hộp đầy thư cũ. Đọc thư hiểu mục đích, mọi người bật cười.",
+          "fields": [
+            "日本語"
+          ],
+          "selfAssessment": [
+            "đáp ứng tình huống",
+            "dùng mẫu ngữ pháp phù hợp",
+            "không suy diễn ngoài dữ kiện"
+          ]
+        }
+      ],
+      "requiresEpisodes": [
+        "school-1",
+        "school-2",
+        "school-3",
+        "school-4",
+        "school-5",
+        "school-6",
+        "school-7"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "label": "突然",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "school-1"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "音",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "school-1"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "先輩",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-006",
+      "sourceNote": true,
+      "episodeIds": [
+        "school-2",
+        "school-4",
+        "school-7"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "後輩",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-007",
+      "sourceNote": true,
+      "episodeIds": [
+        "school-2"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "相手",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-009",
+      "sourceNote": true,
+      "episodeIds": [
+        "school-3",
+        "midnight-call-1",
+        "midnight-call-2",
+        "midnight-call-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "友人",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-011",
+      "sourceNote": true,
+      "episodeIds": [
+        "future-2",
+        "future-3",
+        "yokai-3",
+        "customs-1",
+        "customs-2",
+        "customs-3",
+        "moon-3",
+        "ancient-city-1",
+        "ancient-city-2",
+        "ancient-city-3",
+        "island-1",
+        "island-2",
+        "island-3",
+        "school-5",
+        "school-7",
+        "midnight-call-1",
+        "midnight-call-2",
+        "midnight-call-3"
+      ],
+      "activityIds": [
+        "future-news"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "生年月日",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-013",
+      "sourceNote": true,
+      "episodeIds": [
+        "school-6"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "故郷",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-017",
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-1",
+        "ancient-city-1",
+        "ancient-city-3"
+      ],
+      "activityIds": [
+        "world-mystery",
+        "what-if"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "重力",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "mars-1",
+        "mars-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "約",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "mars-1",
+        "mars-3"
+      ],
+      "activityIds": [
+        "lunar-gravity"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "実験",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "mars-1",
+        "mars-2",
+        "mars-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "月",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "moon-1",
+        "moon-2",
+        "moon-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "海",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "moon-1",
+        "moon-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "太陽",
+      "kind": "vocabulary",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "moon-1",
+        "moon-2",
+        "moon-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "年上",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-004",
+      "sourceNote": true,
+      "episodeIds": [
+        "yokai-1",
+        "yokai-3",
+        "customs-2",
+        "customs-3"
+      ],
+      "activityIds": [
+        "yokai-guide"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "知り合い",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-010",
+      "sourceNote": true,
+      "episodeIds": [
+        "yokai-1",
+        "yokai-2"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "帰国",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-034",
+      "sourceNote": true,
+      "episodeIds": [
+        "customs-1"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "目上",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-005",
+      "sourceNote": true,
+      "episodeIds": [
+        "customs-1",
+        "customs-3"
+      ],
+      "activityIds": [
+        "yokai-guide"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "帰省",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-035",
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-1"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "生活",
+      "kind": "vocabulary",
+      "declaredId": "v-n3-mimi-027",
+      "sourceNote": true,
+      "episodeIds": [
+        "future-1",
+        "future-2",
+        "mars-2"
+      ],
+      "activityIds": [
+        "what-if",
+        "future-news"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～はずだ",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "school-1"
+      ],
+      "activityIds": [
+        "mystery-file"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～ふりをする",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-098",
+      "sourceNote": true,
+      "episodeIds": [
+        "yokai-1",
+        "yokai-2",
+        "school-2",
+        "midnight-call-1",
+        "midnight-call-2"
+      ],
+      "activityIds": [
+        "yokai-guide"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～出す",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-108",
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-1",
+        "time-travel-2",
+        "time-travel-3",
+        "school-2",
+        "school-3",
+        "school-7",
+        "midnight-call-1"
+      ],
+      "activityIds": [
+        "story-sequence"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～たまま",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-095",
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-1",
+        "time-travel-2",
+        "school-3"
+      ],
+      "activityIds": [
+        "mystery-file",
+        "grammar-diary"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～始める",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-101",
+      "sourceNote": true,
+      "episodeIds": [
+        "yokai-2",
+        "yokai-3",
+        "mars-3",
+        "moon-2",
+        "ancient-city-3",
+        "island-1",
+        "island-3",
+        "school-4",
+        "midnight-call-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～て初めて",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-102",
+      "sourceNote": true,
+      "episodeIds": [
+        "ancient-city-1",
+        "ancient-city-2",
+        "island-2",
+        "school-5",
+        "midnight-call-2"
+      ],
+      "activityIds": [
+        "story-sequence"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～だらけ",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-111",
+      "sourceNote": true,
+      "episodeIds": [
+        "school-6"
+      ],
+      "activityIds": [
+        "story-sequence"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～上げる",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "island-1",
+        "island-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～より",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-3",
+        "mars-1",
+        "mars-2",
+        "mars-3"
+      ],
+      "activityIds": [
+        "lunar-gravity"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～前に",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "future-2",
+        "customs-2",
+        "customs-3",
+        "mars-1",
+        "mars-2",
+        "mars-3",
+        "island-2",
+        "island-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "もし～たら",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-3",
+        "moon-1",
+        "moon-2",
+        "moon-3"
+      ],
+      "activityIds": [
+        "lunar-gravity",
+        "what-if",
+        "fact-hypothesis"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～てから",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "future-2",
+        "future-3",
+        "yokai-2",
+        "yokai-3",
+        "customs-2",
+        "customs-3",
+        "mars-2",
+        "ancient-city-2",
+        "island-2",
+        "midnight-call-2"
+      ],
+      "activityIds": [
+        "escape-lock"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～かもしれない",
+      "kind": "grammar",
+      "declaredId": null,
+      "sourceNote": true,
+      "episodeIds": [
+        "time-travel-2",
+        "time-travel-3",
+        "ancient-city-3",
+        "midnight-call-3"
+      ],
+      "activityIds": [
+        "world-mystery"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～わけではない",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-039",
+      "sourceNote": true,
+      "episodeIds": [
+        "future-3",
+        "yokai-3",
+        "customs-3",
+        "mars-3",
+        "moon-2",
+        "moon-3",
+        "ancient-city-3",
+        "island-3",
+        "midnight-call-3"
+      ],
+      "activityIds": [
+        "fact-hypothesis"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～がち",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-110",
+      "sourceNote": true,
+      "episodeIds": [
+        "future-1"
+      ],
+      "activityIds": [
+        "future-news"
+      ],
+      "curriculumVerification": "pending-unlocked-resolver"
+    },
+    {
+      "label": "～によって",
+      "kind": "grammar",
+      "declaredId": "g-n3-riki-006",
+      "sourceNote": true,
+      "episodeIds": [
+        "future-3",
+        "customs-1",
+        "customs-2",
+        "customs-3",
+        "moon-2",
+        "moon-3",
+        "ancient-city-2",
+        "island-2",
+        "island-3"
+      ],
+      "activityIds": [],
+      "curriculumVerification": "pending-unlocked-resolver"
+    }
+  ]
+}

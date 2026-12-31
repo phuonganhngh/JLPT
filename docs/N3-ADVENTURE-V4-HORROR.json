@@ -1,0 +1,835 @@
+{
+  "version": "V4.03E",
+  "scope": "horror",
+  "status": "editorial-accepted",
+  "productionBaseline": "9753126b3e9c378bdc81d6423201967dcbb9e625",
+  "stageOrder": [
+    "読む",
+    "理解",
+    "挑戦",
+    "実践"
+  ],
+  "compatibility": {
+    "runtimeChanges": false,
+    "existingReadingAndChallengeAnswerContracts": "All eight original records preserved verbatim; runtime tasks remain in source. New extensions versioned.",
+    "existingWriting": "Preserve original writing; use versioned editorialWritingExtensions for new sessions without reinterpreting historical drafts.",
+    "newEpisodesArtwork": "No new artwork keys assigned in this editorial dataset. Existing episode and series artwork references are retained.",
+    "targets": "Reuse V3.1 resolver labels and existing curriculum mappings. No new curriculum IDs.",
+    "challengeExtensions": "Preserve original tasks; new editorialTaskExtensions use stable IDs and version. New episodes use extensions as active challenge after runtime integration.",
+    "setting": "Fictional school mystery and safe verification scenarios; preserve original school plot and translation terminology."
+  },
+  "series": [
+    {
+      "id": "school",
+      "title": "学校の七不思議",
+      "vi": "Bảy bí ẩn trường học",
+      "world": "怪談・ホラー",
+      "cover": "series-school-mysteries",
+      "episodes": [
+        {
+          "id": "school-1",
+          "title": "誰もいない音楽室",
+          "question": "二人が確認した事実と、まだ分からないことの組み合わせはどれか。",
+          "options": [
+            "音が止まったことは確認したが、部屋に人がいるかは分からない。",
+            "音が止まり、部屋には誰もいなかったが、音の原因はまだ分からない。",
+            "黒い箱を見つけ、その箱から音が出たことも確認した。"
+          ],
+          "answer": 1,
+          "explanation": "音が突然止まった／部屋には誰もいなかった",
+          "assetKey": "ep-school-01",
+          "passage": "卒業式まであと一週間。先輩と後輩は忘れ物を取りに夜の学校へ戻った。音楽室には誰もいないはずだったが、ピアノの音が聞こえた。先生を呼ぶと、先生は時計を見てからドアを開けた。その瞬間、音が突然止まった。部屋には誰もいなかったが、ピアノの近くに小さな黒い箱があった。先輩は手帳に記録した。後輩は怖くなったが、先輩は「まず何が起きたか確かめよう」と言った。",
+          "translation": "Còn một tuần đến lễ tốt nghiệp. Tiền bối và hậu bối quay lại trường buổi tối lấy đồ quên. Đáng lẽ phòng nhạc không có ai nhưng có tiếng piano. Họ gọi thầy. Thầy nhìn đồng hồ rồi mở cửa; tiếng đàn đột ngột dừng. Không có ai, nhưng cạnh đàn có hộp đen nhỏ. Tiền bối ghi vào sổ. Hậu bối thấy sợ, nhưng tiền bối nói: “Trước hết hãy xác minh chuyện gì đã xảy ra.”",
+          "hint": "Khi thầy mở cửa, hãy đối chiếu điều hai người nghe với điều họ nhìn thấy.",
+          "understandingFeedback": "「音が突然止まった／部屋には誰もいなかった」 — Tiếng đàn dừng và phòng trống là hai điều quan sát được. Hộp đen mới là manh mối, chưa xác định được nguồn âm thanh.",
+          "writing": {
+            "prompt": "Viết hai câu đối chiếu dự đoán về phòng nhạc và điều thực sự nghe thấy.",
+            "sample": "音楽室には誰もいないはずだった。しかし、突然音が聞こえた。",
+            "cue": "Kiểm tra はずだった nêu dự đoán; しかし nối với tiếng động thực sự nghe được.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "突然",
+            "音",
+            "～はずだ"
+          ],
+          "evidence": [
+            "音が突然止まった",
+            "部屋には誰もいなかった"
+          ],
+          "optionFeedback": [
+            "Sai: đã xác nhận phòng trống.",
+            "Đúng: âm thanh dừng, phòng trống, nguồn âm chưa rõ.",
+            "Sai: chưa xác nhận hộp phát âm."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-1-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "記録：図書室は閉館中。中から音がした。職員が確認すると人はいなかった。音の原因は未確認。",
+                "vi": "Thư viện đóng cửa, có tiếng động bên trong; nhân viên kiểm tra không có người; chưa rõ nguyên nhân."
+              },
+              "prompt": "記録に合う判断は？",
+              "options": [
+                "人が隠れていると確定した。",
+                "人はいないはずだったが音がした。原因はまだ不明だ。",
+                "音は聞こえなかった。"
+              ],
+              "expected": 1,
+              "hint": "予想と確認結果を区別。",
+              "feedback": "A suy đoán quá mức; B đúng dữ liệu; C trái ghi chép."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-1-writing-v403e",
+              "version": "V4.03E",
+              "context": "Phòng họp dự kiến trống nhưng đột nhiên có tiếng chuông.",
+              "prompt": "一、二文で書こう。",
+              "sample": "会議室には誰もいないはずだった。しかし、突然ベルの音がした。",
+              "sampleTranslation": "Đáng lẽ phòng họp không có ai. Tuy nhiên đột nhiên có tiếng chuông.",
+              "selfAssessment": [
+                "はずだ",
+                "突然"
+              ],
+              "cue": "はずだ; 突然",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-2",
+          "title": "動く肖像画",
+          "question": "二人がすぐに額に触れなかった理由は何か。",
+          "options": [
+            "糸が電話につながっていると確認できたから。",
+            "仕掛けの手掛かりを失わず、離れて観察するため。",
+            "電話の絵が仕掛けの正体を説明していたから。"
+          ],
+          "answer": 1,
+          "explanation": "少し離れた場所から観察した",
+          "assetKey": "ep-school-02",
+          "passage": "肖像画の目がゆっくり動き出した。先輩は後輩に「気づかないふりをしよう」とささやいた。二人は通り過ぎ、少し離れた場所から観察した。額の横には細い糸のようなものが見えた。後輩は何かの仕掛けかもしれないと思った。絵の下には電話の絵が描かれた紙が落ちていた。すぐに額に触れると仕掛けを見失うかもしれない。二人は糸の位置も記録した。",
+          "translation": "Mắt bức chân dung bắt đầu chuyển động. Tiền bối bảo hậu bối giả vờ không nhận ra. Họ đi ngang qua rồi đứng cách một đoạn để quan sát, thấy vật giống sợi chỉ cạnh khung. Hậu bối nghĩ có thể là cơ cấu được bố trí. Dưới tranh có giấy vẽ điện thoại. Nếu chạm ngay vào khung tranh, họ có thể bỏ lỡ cơ cấu. Hai người ghi lại cả vị trí sợi chỉ.",
+          "hint": "Xem hai người làm gì ngay sau khi đi qua tranh.",
+          "understandingFeedback": "「少し離れた場所から観察した」 — Họ giả vờ không nhận ra để quan sát từ xa và tránh làm mất dấu cơ cấu.",
+          "writing": {
+            "prompt": "Viết một câu đối chiếu điều đã nhận ra và hành vi giả vờ.",
+            "sample": "気づいたが、気づかないふりをした。",
+            "cue": "Kiểm tra hai vế trái nhau; dùng thể thường trước ふり.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "先輩",
+            "後輩",
+            "～ふりをする",
+            "～出す"
+          ],
+          "evidence": [
+            "少し離れた場所から観察した"
+          ],
+          "optionFeedback": [
+            "Sai: chưa xác nhận dây nối điện thoại.",
+            "Đúng: quan sát để giữ manh mối.",
+            "Sai: hình vẽ chưa giải thích cơ cấu."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-2-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "先輩は後輩の用意したカードに気づいたが、驚かせないように黙っていた。後輩は笑い出した。",
+                "vi": "Tiền bối nhận ra thiệp hậu bối chuẩn bị nhưng im lặng để không làm mất bất ngờ. Hậu bối bật cười."
+              },
+              "prompt": "状況を正しく表す文は？",
+              "options": [
+                "先輩は気づかないふりをした。",
+                "先輩は本当に何も知らなかった。",
+                "後輩は笑うのをやめた。"
+              ],
+              "expected": 0,
+              "hint": "実際の認識と表面の行動。",
+              "feedback": "A đúng hành vi giả vờ; B trái dữ kiện; C nhầm 出す với dừng."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-2-writing-v403e",
+              "version": "V4.03E",
+              "context": "Bạn đã biết món quà bất ngờ nhưng giả vờ không biết; người bạn bật cười.",
+              "prompt": "一、二文で書こう。",
+              "sample": "プレゼントのことを知っていたが、知らないふりをした。友人が笑い出した。",
+              "sampleTranslation": "Tôi biết về món quà nhưng giả vờ không biết. Bạn bật cười.",
+              "selfAssessment": [
+                "ふり",
+                "出す"
+              ],
+              "cue": "ふり; 出す",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-3",
+          "title": "夜中の電話",
+          "question": "電話の相手について、この時点でどこまで判断できるか。",
+          "options": [
+            "知っている人の可能性はあるが、誰かはまだ特定できない。",
+            "鏡の場所を知っているので、先生だと判断できる。",
+            "名前を言わなかったので、知らない人だと判断できる。"
+          ],
+          "answer": 0,
+          "explanation": "声には聞き覚えがあったが、誰かは分からなかった",
+          "assetKey": "ep-school-03",
+          "passage": "紙の絵を頼りに古い電話を見つけた。近づくと電話が鳴り出した。「二階の鏡を探してほしい」と相手は言った。先輩が名前を聞くと、相手は「もうすぐ分かるよ」と答え、名前を言わないまま電話を切った。声には聞き覚えがあったが、誰かは分からなかった。後輩は相手の言葉を手帳に書いた。「知っている人かな」と後輩が尋ねた。先輩は答えず、鏡を探すために階段へ向かった。",
+          "translation": "Theo hình vẽ họ tìm thấy điện thoại cũ. Điện thoại reo khi họ đến gần. Người gọi nhờ tìm gương tầng hai. Khi tiền bối hỏi tên, người ấy đáp “Sắp biết thôi” rồi cúp máy mà không nói tên. Giọng quen nhưng chưa biết là ai. Hậu bối ghi lời người gọi vào sổ. Hậu bối hỏi: “Có phải người quen không?” Tiền bối chưa trả lời mà đi về phía cầu thang để tìm gương.",
+          "hint": "Tách lời yêu cầu khỏi thông tin về danh tính người gọi.",
+          "understandingFeedback": "「声には聞き覚えがあったが、誰かは分からなかった」 — Hai người thấy giọng quen nhưng chưa xác định được người gọi.",
+          "writing": {
+            "prompt": "Viết người gọi cúp máy trong trạng thái nào.",
+            "sample": "相手は名前を言わないまま電話を切った。",
+            "cue": "Kiểm tra 言わないまま cho biết tên vẫn chưa được nói khi cúp máy.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "相手",
+            "～たまま",
+            "～出す"
+          ],
+          "evidence": [
+            "声には聞き覚えがあったが、誰かは分からなかった"
+          ],
+          "optionFeedback": [
+            "Đúng: giọng quen không đủ xác định danh tính.",
+            "Sai: biết gương không chứng minh là thầy.",
+            "Sai: không nói tên không chứng minh là người lạ."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-3-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "電話が鳴り出した。相手は集合場所だけを伝え、名前を言わずに切った。",
+                "vi": "Điện thoại bắt đầu reo. Người gọi chỉ nói nơi tập trung rồi cúp mà không nói tên."
+              },
+              "prompt": "記録に一致する文は？",
+              "options": [
+                "相手は名前を言ってから切った。",
+                "電話は鳴らなかった。",
+                "相手は名前を言わないまま電話を切った。"
+              ],
+              "expected": 2,
+              "hint": "終了時に残った状態。",
+              "feedback": "A đảo thông tin; B trái dữ kiện; C đúng trạng thái chưa nói tên."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-3-writing-v403e",
+              "version": "V4.03E",
+              "context": "Bạn ra khỏi phòng mà vẫn để sách mở; chuông bắt đầu reo.",
+              "prompt": "一、二文で書こう。",
+              "sample": "本を開いたまま部屋を出た。そのとき電話が鳴り出した。",
+              "sampleTranslation": "Tôi ra khỏi phòng mà vẫn để sách mở. Lúc ấy điện thoại bắt đầu reo.",
+              "selfAssessment": [
+                "たまま",
+                "出す"
+              ],
+              "cue": "たまま; 出す",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-4",
+          "title": "消えた階段",
+          "question": "先輩の判断を最もよく説明しているのはどれか。",
+          "options": [
+            "鏡を探すよりも、電話の相手を待つことを優先した。",
+            "紙の指示があれば、地図を確認しなくても安全だと考えた。",
+            "目的地は変えず、足元が見える安全な道を選んだ。"
+          ],
+          "answer": 2,
+          "explanation": "明るい廊下を通って二階へ行く道",
+          "assetKey": "ep-school-04",
+          "passage": "二人は階段を上り始めた。途中で明かりが消え、上の階段が暗闇に消えたように見えた。先輩は後輩を止めた。足元を照らすと「別の道を探せ」と書かれた紙があった。壁の地図には明るい廊下を通って二階へ行く道が描かれていた。二人は地図を確認してからその道を選んだ。後輩は急いで上りたかったが、先輩は足元が見えない場所を通るのは危険だと説明した。",
+          "translation": "Họ bắt đầu lên cầu thang. Đèn tắt khiến phần trên như biến mất. Tiền bối ngăn hậu bối. Chiếu sáng dưới chân, họ thấy giấy bảo tìm đường khác. Bản đồ chỉ đường qua hành lang sáng lên tầng hai. Họ kiểm tra rồi chọn đường đó. Hậu bối muốn lên nhanh, nhưng tiền bối giải thích rằng đi qua nơi không nhìn thấy dưới chân rất nguy hiểm.",
+          "hint": "Đối chiếu tình trạng cầu thang với lối đi trên bản đồ.",
+          "understandingFeedback": "「明るい廊下を通って二階へ行く道」 — Bản đồ cho thấy lối sáng lên tầng hai, giúp họ tránh cầu thang tối.",
+          "writing": {
+            "prompt": "Kể họ bắt đầu làm gì và sự việc nào làm gián đoạn.",
+            "sample": "階段を上り始めたが、明かりが消えた。",
+            "cue": "Kiểm tra 上り始めた nêu hành động bắt đầu, が nối với việc đèn tắt.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "先輩",
+            "～始める"
+          ],
+          "evidence": [
+            "明るい廊下を通って二階へ行く道"
+          ],
+          "optionFeedback": [
+            "Sai: mục tiêu vẫn là gương.",
+            "Sai: họ kiểm tra bản đồ.",
+            "Đúng: chọn đường sáng đến cùng đích."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-4-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "校内案内：Ａ階段は消灯中で通行禁止。Ｂ廊下は明るく二階へ通じる。Ｃ廊下は一階の出口へ通じる。目的地は二階。",
+                "vi": "Thông báo: cầu thang A tắt đèn, cấm đi; hành lang B sáng dẫn tầng hai; C dẫn cửa ra tầng một. Đích là tầng hai."
+              },
+              "prompt": "先輩が選ぶべき道は？",
+              "options": [
+                "Ａを上り始める。",
+                "Ｂを通って二階へ行く。",
+                "Ｃから一階の出口へ行く。"
+              ],
+              "expected": 1,
+              "hint": "目的地と通行条件を両方確認。",
+              "feedback": "A vi phạm cấm; B đúng đích và điều kiện; C sai đích."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-4-writing-v403e",
+              "version": "V4.03E",
+              "context": "Tiền bối và hậu bối bắt đầu chuẩn bị triển lãm; phòng A đóng nên chuyển sang phòng B theo thông báo.",
+              "prompt": "二、三文で書こう。",
+              "sample": "先輩と後輩は展示の準備を始めた。Ａ室は使えなかった。案内を確認してＢ室へ移動した。",
+              "sampleTranslation": "Tiền bối và hậu bối bắt đầu chuẩn bị triển lãm. Phòng A không dùng được. Họ xem thông báo rồi chuyển phòng B.",
+              "selfAssessment": [
+                "始める",
+                "đúng trình tự"
+              ],
+              "cue": "始める; đúng trình tự",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-5",
+          "title": "鏡の中の世界",
+          "question": "録画ではないかという推測を最も強く支える事実は何か。",
+          "options": [
+            "地図と廊下の番号が一致していたこと。",
+            "二人の動きに関係なく、映像が同じ動きを繰り返したこと。",
+            "鏡の横に裏側を指す矢印があったこと。"
+          ],
+          "answer": 1,
+          "explanation": "友人の映像は同じ動きを繰り返していた",
+          "assetKey": "ep-school-05",
+          "passage": "地図の目印と廊下の番号を比べて初めて、鏡の場所が分かった。鏡には友人の姿が映っていたが、振り返っても誰もいなかった。二人が手を振っても、友人の映像は同じ動きを繰り返していた。普通の鏡ではないかもしれない。鏡の横の矢印は裏側を指していた。後輩は映像が何度も同じところから始まることに気づいた。二人は録画ではないかと考え、裏側を調べることにした。",
+          "translation": "Chỉ sau khi so sánh ký hiệu bản đồ và số hành lang họ mới tìm thấy gương. Trong gương có hình bạn nhưng phía sau không ai. Dù họ vẫy tay, hình ảnh vẫn lặp động tác. Có thể không phải gương thường. Mũi tên chỉ mặt sau. Hậu bối nhận ra hình ảnh nhiều lần bắt đầu từ cùng một đoạn. Hai người nghi đó là video quay sẵn và quyết định kiểm tra mặt sau.",
+          "hint": "So sánh cử động của hai người với cử động trong gương.",
+          "understandingFeedback": "「友人の映像は同じ動きを繰り返していた」 — Hình ảnh lặp lại dù hai người vẫy tay, nên họ nghi có cơ cấu khác gương thường.",
+          "writing": {
+            "prompt": "Viết điều chỉ nhận ra sau khi quan sát hình ảnh.",
+            "sample": "映像を見て初めて、仕掛けの可能性に気づいた。",
+            "cue": "Kiểm tra ～て初めて nối quan sát với nhận định còn ở mức khả năng.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "友人",
+            "～て初めて"
+          ],
+          "evidence": [
+            "友人の映像は同じ動きを繰り返していた"
+          ],
+          "optionFeedback": [
+            "Sai: chỉ giúp tìm vị trí.",
+            "Đúng: lặp độc lập với cử động.",
+            "Sai: mũi tên chỉ vị trí kiểm tra."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-5-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "映像Ａ：手を振ると同時に動く。映像Ｂ：手を振っても同じ動きを繰り返す。装置の内部は未確認。",
+                "vi": "Hình A chuyển động đồng thời khi vẫy tay; B lặp động tác dù vẫy tay; chưa kiểm tra bên trong thiết bị."
+              },
+              "prompt": "録画の可能性を示す記録は？",
+              "options": [
+                "Ｂの反復。ただし装置の確認が必要だ。",
+                "Ａだけで録画だと確定する。",
+                "Ｂは本物の鏡だと証明された。"
+              ],
+              "expected": 0,
+              "hint": "動きへの反応を比較。",
+              "feedback": "A đúng mức suy luận; B và C khẳng định quá mức."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-5-writing-v403e",
+              "version": "V4.03E",
+              "context": "So sánh hai ảnh cũ, bạn mới nhận ra biển tên cửa hàng khác nhau; chưa biết lý do.",
+              "prompt": "二、三文で書こう。",
+              "sample": "友人と二枚の写真を比べて初めて、店の名前が違うことに気づいた。理由はまだ分からない。別の記録を調べたい。",
+              "sampleTranslation": "So sánh hai ảnh với bạn mới nhận ra tên cửa hàng khác nhau. Chưa biết lý do. Tôi muốn xem hồ sơ khác.",
+              "selfAssessment": [
+                "て初めて",
+                "giới hạn suy luận"
+              ],
+              "cue": "て初めて; giới hạn suy luận",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-6",
+          "title": "秘密の教室",
+          "question": "新しい紙から、この時点で何が推測できるか。",
+          "options": [
+            "冒険が誰かの誕生日や卒業前の出来事に関係している可能性がある。",
+            "紙に書かれた日付が卒業式の日だと確認できる。",
+            "箱を持ってきた友人の誕生日だと確認できる。"
+          ],
+          "answer": 0,
+          "explanation": "生年月日と「卒業前の最後の冒険」",
+          "assetKey": "ep-school-06",
+          "passage": "鏡の裏に鍵があった。鍵と同じ番号の教室に入ると、机の上は古い紙だらけだった。一枚だけ新しい紙があり、生年月日と「卒業前の最後の冒険」という言葉が書かれていた。後輩は今日が誰かの誕生日ではないかと考えた。先輩は日付を見て驚いたが、何も言わなかった。そのとき、眼鏡をかけた友人が箱を持って入ってきた。後輩は箱の中身を尋ねた。",
+          "translation": "Sau gương có chìa khóa. Vào phòng cùng số với khóa, họ thấy bàn đầy giấy cũ. Một tờ mới ghi ngày tháng năm sinh và cuộc phiêu lưu cuối trước tốt nghiệp. Hậu bối nghĩ hôm nay có thể là sinh nhật ai đó. Bạn đeo kính mang hộp bước vào. Tiền bối ngạc nhiên khi thấy ngày tháng nhưng không nói gì; hậu bối hỏi trong hộp có gì.",
+          "hint": "Đọc cả hai chi tiết trên tờ giấy mới.",
+          "understandingFeedback": "「生年月日と「卒業前の最後の冒険」」 — Hai chi tiết gợi mối liên hệ với sinh nhật và lễ tốt nghiệp, nhưng chưa xác định được ngày sinh của ai.",
+          "writing": {
+            "prompt": "Miêu tả thứ phủ đầy mặt bàn trong lớp học.",
+            "sample": "机の上は古い紙だらけだった。",
+            "cue": "Kiểm tra だらけ đứng sau danh từ và đúng với chi tiết trong truyện.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "生年月日",
+            "～だらけ"
+          ],
+          "evidence": [
+            "生年月日と「卒業前の最後の冒険」"
+          ],
+          "optionFeedback": [
+            "Đúng: gợi sinh nhật và tốt nghiệp.",
+            "Sai: chưa xác nhận ngày lễ.",
+            "Sai: chưa xác định chủ nhân."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-6-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "机には古い資料が多い。新しいカードには生年月日と「お祝い」とある。誰のカードかは不明。",
+                "vi": "Bàn có nhiều tư liệu cũ. Thiệp mới ghi ngày sinh và lời chúc. Chưa rõ của ai."
+              },
+              "prompt": "この段階で適切な記録は？",
+              "options": [
+                "先生の誕生日だと確定した。",
+                "古い資料は一枚もない。",
+                "机は古い資料だらけで、新しいカードは誕生日に関係するかもしれない。"
+              ],
+              "expected": 2,
+              "hint": "カードの内容と持ち主を区別。",
+              "feedback": "A chưa có danh tính; B trái dữ liệu; C đúng mô tả và giả thuyết."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-6-writing-v403e",
+              "version": "V4.03E",
+              "context": "Kho đầy hộp cũ; một nhãn mới ghi ngày sinh nhưng chưa rõ chủ nhân.",
+              "prompt": "二、三文で書こう。",
+              "sample": "倉庫は古い箱だらけだった。一枚の新しいラベルに生年月日が書いてあった。誰のものかはまだ分からない。",
+              "sampleTranslation": "Kho đầy hộp cũ. Một nhãn mới ghi ngày sinh. Chưa rõ của ai.",
+              "selfAssessment": [
+                "だらけ",
+                "生年月日",
+                "không suy diễn"
+              ],
+              "cue": "だらけ; 生年月日; không suy diễn",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "school-7",
+          "title": "最後の謎",
+          "question": "生年月日の紙と箱の中身を合わせて考えると、友人の目的は何か。",
+          "options": [
+            "昔の写真を使って卒業式の日程を知らせるため。",
+            "先生と協力して学校の不思議を本物だと信じさせるため。",
+            "先輩の誕生日を祝い、卒業前の思い出を作るため。"
+          ],
+          "answer": 2,
+          "explanation": "誕生日おめでとう／卒業前に三人の思い出を作りたかった",
+          "assetKey": "ep-school-07",
+          "passage": "生年月日は先輩のものだった。「誕生日おめでとう」と友人が笑った。卒業前に三人の思い出を作りたかったのだ。黒い箱は録音を流す機械で、先生が音を止めた。肖像画の目は糸で動き、電話の声は友人のものだった。先生は階段の明かりを消し、別の安全な道を用意していた。鏡には友人の録画が映る仕掛けがあり、裏の鍵が教室へ導いた。三人は笑い出し、記念写真を撮った。箱の中には三人で撮った昔の写真と誕生日のカードが入っていた。",
+          "translation": "Ngày sinh là của tiền bối. Bạn chúc mừng sinh nhật, muốn tạo kỷ niệm cho ba người trước tốt nghiệp. Hộp đen phát bản ghi âm, thầy tắt tiếng. Mắt tranh chuyển động bằng chỉ, giọng điện thoại là của bạn. Thầy tắt đèn và chuẩn bị đường an toàn khác. Gương hiển thị phim quay sẵn, khóa phía sau dẫn đến phòng học. Cả ba bật cười và chụp ảnh kỷ niệm. Trong hộp có ảnh cũ chụp chung ba người và thiệp sinh nhật.",
+          "hint": "Đọc lời chúc và lý do người bạn sắp đặt cuộc phiêu lưu.",
+          "understandingFeedback": "「誕生日おめでとう／卒業前に三人の思い出を作りたかった」 — Người bạn muốn chúc mừng sinh nhật tiền bối và tạo kỷ niệm trước lễ tốt nghiệp.",
+          "writing": {
+            "prompt": "Viết khi nào bạn hiểu được mục đích của cơ cấu.",
+            "sample": "友人の説明を聞いて初めて、仕掛けの目的が分かった。",
+            "cue": "Kiểm tra ～て初めて nối lời giải thích với phát hiện; nêu mục đích nếu viết thêm.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "先輩",
+            "友人",
+            "～出す"
+          ],
+          "evidence": [
+            "誕生日おめでとう",
+            "卒業前に三人の思い出を作りたかった"
+          ],
+          "optionFeedback": [
+            "Sai: không nhằm báo lịch.",
+            "Sai: không nhằm chứng minh chuyện ma.",
+            "Đúng: sinh nhật và kỷ niệm."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "school-7-challenge-v405",
+              "version": "V4.05",
+              "simulated": true,
+              "type": "sort",
+              "material": {
+                "ja": "最終記録：黒い箱＝録音、肖像画＝糸、電話＝友人、階段＝先生の協力、鏡＝録画、鍵＝教室への案内。カードは先輩への誕生日祝い。",
+                "vi": "Hồ sơ cuối: hộp đen phát ghi âm, tranh dùng chỉ, điện thoại là bạn, cầu thang có thầy hỗ trợ, gương là video, khóa dẫn lớp học; thiệp chúc sinh nhật tiền bối."
+              },
+              "prompt": "六つの手掛かりを仕掛けの種類に分けよう。",
+              "options": [
+                "黒い箱",
+                "肖像画",
+                "電話",
+                "階段",
+                "鏡",
+                "鍵"
+              ],
+              "expected": [
+                0,
+                1,
+                0,
+                2,
+                0,
+                2
+              ],
+              "hint": "音声・映像、物の動き、移動の案内を区別。",
+              "feedback": "Hộp, điện thoại, gương liên quan âm thanh/hình ảnh; tranh chuyển động bằng chỉ; cầu thang và khóa dẫn đường.",
+              "categories": [
+                "音声・映像",
+                "物の動き",
+                "移動の案内"
+              ]
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "school-7-writing-v403e",
+              "version": "V4.03E",
+              "context": "Một nhóm bạn tổ chức bất ngờ tốt nghiệp bằng ảnh, thư và bản nhạc; viết báo cáo ngắn về mục đích và phản ứng.",
+              "prompt": "三～五文で書こう。",
+              "sample": "友人たちは卒業前の思い出を作るために写真と手紙を用意した。音楽が流れ出した。先輩は手紙を読んで目的に気づいた。みんなが笑い出した。",
+              "sampleTranslation": "Bạn bè chuẩn bị ảnh và thư để tạo kỷ niệm trước tốt nghiệp. Nhạc bắt đầu vang lên. Tiền bối đọc thư và nhận ra mục đích. Mọi người bật cười.",
+              "selfAssessment": [
+                "mục đích",
+                "trình tự",
+                "出す"
+              ],
+              "cue": "mục đích; trình tự; 出す",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "midnight-call",
+      "title": "夜中の電話",
+      "vi": "Cuộc gọi lúc nửa đêm",
+      "world": "怪談・ホラー",
+      "cover": "series-midnight-call",
+      "episodes": [
+        {
+          "id": "midnight-call-1",
+          "title": "知らない声",
+          "question": "主人公の判断と翌日の確認を合わせて考えると、適切なのはどれか。",
+          "options": [
+            "名前を知らないことを疑う手掛かりとし、既知の連絡先で本人に確認した。",
+            "住所を聞かれた時点で相手の正体まで特定できた。",
+            "昔の友人と名乗ったので、その電話番号で本人確認をした。"
+          ],
+          "answer": 0,
+          "explanation": "以前から知っている連絡先で友人に確認すると",
+          "assetKey": "ep-midnight-call",
+          "passage": "ある夜、電話が突然鳴り出した。相手は昔の友人だと言ったが、私の名前を知らなかった。今の住所を聞かれた。友人なら名前を知っているはずだ。誰かが友人のふりをしているのかもしれない。住所を教えないまま電話を切った。翌日、以前から知っている連絡先で友人に確認すると、電話はしていないという返事が来た。私は知らない相手に個人情報を伝えず、確認できる連絡先を使うことの大切さを改めて感じた。",
+          "translation": "Một đêm điện thoại reo. Người gọi tự nhận là bạn cũ nhưng không biết tên tôi và hỏi địa chỉ hiện tại. Nếu là bạn thì phải biết tên. Có thể ai đó giả làm bạn. Tôi cúp máy không cung cấp địa chỉ. Hôm sau xác minh qua liên hệ đã biết, bạn nói không gọi. Tôi một lần nữa nhận ra tầm quan trọng của việc không cung cấp thông tin cá nhân cho người lạ và sử dụng thông tin liên hệ có thể xác minh.",
+          "hint": "Đối chiếu dấu hiệu khiến nhân vật nghi ngờ với cách xác minh vào hôm sau.",
+          "understandingFeedback": "「以前から知っている連絡先で友人に確認すると」 — Nhân vật không cung cấp địa chỉ, dùng liên hệ đã biết để xác minh và nhận được câu trả lời rằng người bạn không gọi.",
+          "writing": {
+            "prompt": "Viết điều bạn kỳ vọng ở một người bạn thật khi gọi điện.",
+            "sample": "友人なら名前を知っているはずだ。",
+            "cue": "Kiểm tra なら nêu điều kiện, はずだ nêu kỳ vọng có căn cứ.",
+            "fields": [
+              "日本語"
+            ]
+          },
+          "status": "existingEditorialUpgrade",
+          "setting": "fiction",
+          "targets": [
+            "相手",
+            "友人",
+            "～ふりをする",
+            "～出す"
+          ],
+          "evidence": [
+            "以前から知っている連絡先で友人に確認すると"
+          ],
+          "optionFeedback": [
+            "Đúng: nghi ngờ rồi xác minh độc lập.",
+            "Sai: chưa xác định danh tính.",
+            "Sai: không dùng số lạ để xác minh."
+          ],
+          "editorialTaskExtensions": [
+            {
+              "id": "midnight-call-1-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "知らない番号から友人を名乗る電話。住所を聞かれた。以前から知っている友人の連絡先がある。",
+                "vi": "Số lạ tự nhận là bạn, hỏi địa chỉ. Có thông tin liên hệ của bạn đã biết từ trước."
+              },
+              "prompt": "適切な確認方法は？",
+              "options": [
+                "住所を伝えてから確認する。",
+                "個人情報を伝えず、以前から知っている連絡先で確認する。",
+                "相手が友人だと決めつける。"
+              ],
+              "expected": 1,
+              "hint": "本人確認に使う連絡先の出所。",
+              "feedback": "A cung cấp dữ liệu trước xác minh; B an toàn; C chưa có căn cứ."
+            }
+          ],
+          "editorialWritingExtensions": [
+            {
+              "id": "midnight-call-1-writing-v403e",
+              "version": "V4.03E",
+              "context": "Một tin nhắn tự nhận là bạn và hỏi thông tin riêng; viết phản ứng.",
+              "prompt": "一、二文で書こう。",
+              "sample": "相手は友人のふりをしているかもしれない。個人情報を伝えず、以前から知っている連絡先で確認する。",
+              "sampleTranslation": "Người gửi có thể giả làm bạn. Tôi không cung cấp thông tin cá nhân và xác minh qua liên hệ đã biết.",
+              "selfAssessment": [
+                "ふり",
+                "xác minh độc lập"
+              ],
+              "cue": "ふり; xác minh độc lập",
+              "fields": [
+                "日本語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "midnight-call-2",
+          "title": "二つのメッセージ",
+          "titleVi": "Hai tin nhắn",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "友人に電話のことを確認した翌日、知らない番号からメッセージが届いた。相手は友人のふりをしているようで、「連絡先が変わったので、前の番号は使わないでほしい」と書いていた。一方、以前から知っている連絡先で友人に尋ねると、「番号は変えていない」という返事が来た。二つのメッセージを比べて初めて、内容が矛盾していることに気づいた。知らない相手のメッセージにはリンクもあったが、私は開かなかった。相手が誰かはまだ分からない。私は返信せず、友人と確認した内容を記録してから、メッセージを通報した。",
+          "translation": "Ngày sau khi xác minh cuộc gọi với bạn, tôi nhận tin nhắn từ số lạ. Người gửi có vẻ đang giả làm bạn, viết rằng đã đổi liên hệ nên đừng dùng số cũ. Trong khi đó, hỏi bạn qua liên hệ đã biết thì nhận trả lời rằng số không đổi. So sánh hai tin nhắn mới nhận ra nội dung mâu thuẫn. Tin nhắn lạ có đường dẫn nhưng tôi không mở. Vẫn chưa biết người gửi là ai. Tôi không trả lời, ghi lại nội dung đã xác minh với bạn rồi báo cáo tin nhắn.",
+          "question": "二つのメッセージを比べた結果、何が分かったか。",
+          "options": [
+            "知らない相手の名前が確認できた。",
+            "連絡先が変わったという説明と友人の返事が矛盾していた。",
+            "リンクを開けば本人だと確認できる。"
+          ],
+          "answer": 1,
+          "evidence": [
+            "番号は変えていない",
+            "内容が矛盾していることに気づいた"
+          ],
+          "explanation": "番号は変えていない／内容が矛盾していることに気づいた",
+          "hint": "二つの連絡先からの説明を比べよう。",
+          "optionFeedback": [
+            "Sai: chưa rõ danh tính.",
+            "Đúng: hai lời giải thích mâu thuẫn.",
+            "Sai: không mở liên kết lạ."
+          ],
+          "understandingFeedback": "「番号は変えていない／内容が矛盾していることに気づいた」 — Đúng: hai lời giải thích mâu thuẫn.",
+          "targets": [
+            "友人",
+            "相手",
+            "～ふりをする",
+            "～て初めて",
+            "～てから"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "midnight-call-2-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "架空の記録：Ａ＝未知の番号「番号を変更した」。Ｂ＝以前から知る連絡先「変更していない」。Ａにはリンクあり。",
+                "vi": "Hồ sơ giả tưởng: A số lạ nói đã đổi số; B liên hệ đã biết nói không đổi; A có đường dẫn."
+              },
+              "prompt": "記録に基づく対応は？",
+              "options": [
+                "Ａのリンクで確認する。",
+                "Ａの説明を事実として登録する。",
+                "Ｂで確認した内容を記録し、Ａには返信せず通報する。"
+              ],
+              "expected": 2,
+              "hint": "情報の出所と矛盾を確認。",
+              "feedback": "A và B tin nguồn chưa xác minh; C sử dụng kênh đã biết và báo cáo."
+            }
+          ],
+          "writing": {
+            "context": "Tin nhắn lạ nói trường đổi lịch; thông báo chính thức của trường nói lịch không đổi.",
+            "prompt": "二、三文で判断と対応を書こう。",
+            "sample": "二つの情報を比べて初めて、内容が違うことに気づいた。学校の公式案内を確認する。知らない相手には返信しない。",
+            "sampleTranslation": "So sánh hai thông tin mới nhận ra nội dung khác nhau. Tôi kiểm tra thông báo chính thức của trường. Không trả lời người lạ.",
+            "selfAssessment": [
+              "て初めて",
+              "nguồn chính thức",
+              "không trả lời"
+            ],
+            "cue": "て初めて; nguồn chính thức; không trả lời",
+            "fields": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "id": "midnight-call-3",
+          "title": "電話の向こう側",
+          "titleVi": "Phía bên kia cuộc gọi",
+          "status": "newEditorial",
+          "setting": "fiction",
+          "passage": "数日後、友人と話していると、友人にも似たメッセージが届いていたことが分かった。二人は、同じ相手が送ったのかもしれないと考えたが、送信者を特定できたわけではない。そこで、学校の相談窓口に事情を説明し、確認した事実とまだ分からないことを伝えた。担当者は、知らない相手に個人情報を渡さず、必要な場合は公式の窓口に相談するように助言した。二人は友人たちに注意を呼びかける文章を書き始めた。名前を名乗っただけでは本人だと確認できないこと、以前から知っている連絡先を使うこと、不審なリンクを開かないことをまとめた。相手の正体を調べるために連絡を続けるのではなく、安全を優先した。電話の謎は完全には解けなかったが、二人は確かな情報に基づいて行動する方法を学んだ。",
+          "translation": "Vài ngày sau, khi nói chuyện với bạn, tôi biết bạn cũng nhận tin nhắn tương tự. Hai người nghĩ có thể cùng người gửi nhưng chưa xác định được danh tính. Họ giải thích với bộ phận tư vấn của trường, trình bày sự kiện đã xác minh và điều chưa rõ. Người phụ trách khuyên không cung cấp thông tin cá nhân cho người lạ và khi cần hãy hỏi kênh chính thức. Hai người bắt đầu viết lời cảnh báo bạn bè: chỉ tự xưng tên không đủ xác minh, dùng liên hệ đã biết, không mở liên kết đáng ngờ. Thay vì tiếp tục liên lạc để tìm danh tính, họ ưu tiên an toàn. Bí ẩn cuộc gọi chưa giải hết, nhưng họ học cách hành động dựa trên thông tin đáng tin cậy.",
+          "question": "二人が最後に優先したことは何か。",
+          "options": [
+            "相手の正体を突き止めるまで連絡を続けること。",
+            "同じ送信者だと断定して名前を公表すること。",
+            "確認できた情報を共有し、安全な対応を広めること。"
+          ],
+          "answer": 2,
+          "evidence": [
+            "送信者を特定できたわけではない",
+            "安全を優先した"
+          ],
+          "explanation": "送信者を特定できたわけではない／安全を優先した",
+          "hint": "確認できた範囲と最後の行動を確認。",
+          "optionFeedback": [
+            "Sai: không tiếp tục liên lạc.",
+            "Sai: chưa xác định người gửi.",
+            "Đúng: chia sẻ thông tin xác minh và ưu tiên an toàn."
+          ],
+          "understandingFeedback": "「送信者を特定できたわけではない／安全を優先した」 — Đúng: chia sẻ thông tin xác minh và ưu tiên an toàn.",
+          "targets": [
+            "友人",
+            "相手",
+            "～始める",
+            "～かもしれない",
+            "～わけではない"
+          ],
+          "tasks": [],
+          "editorialTaskExtensions": [
+            {
+              "id": "midnight-call-3-challenge-v403e",
+              "version": "V4.03E",
+              "simulated": true,
+              "type": "choice",
+              "material": {
+                "ja": "相談メモ：①友人は電話していないと回答。②似たメッセージが二人に届いた。③送信者は不明。",
+                "vi": "Ghi chú tư vấn: 1 bạn xác nhận không gọi; 2 hai người nhận tin tương tự; 3 chưa rõ người gửi."
+              },
+              "prompt": "注意文として適切なのは？",
+              "options": [
+                "友人を名乗る連絡でも本人とは限らない。既知の連絡先で確認し、不審なリンクは開かない。",
+                "二つのメッセージは同じ人物からだと証明された。",
+                "相手に住所を伝えて正体を調べよう。"
+              ],
+              "expected": 0,
+              "hint": "確認済みの事実と推測を分ける。",
+              "feedback": "A phù hợp dữ kiện và an toàn; B vượt bằng chứng; C không an toàn."
+            }
+          ],
+          "writing": {
+            "context": "Nhóm lớp nhận tin nhắn tự nhận là giáo viên yêu cầu thông tin riêng; giáo viên qua kênh chính thức xác nhận không gửi.",
+            "prompt": "三～五文で注意文を書こう。",
+            "sample": "先生の名前が書いてあっても、本人からの連絡だと確認できたわけではない。知らない相手に個人情報を伝えない。学校の公式窓口で確認する。不審なリンクは開かない。必要なら先生に相談する。",
+            "sampleTranslation": "Dù ghi tên giáo viên, không có nghĩa đã xác minh là giáo viên gửi. Không cung cấp thông tin cá nhân cho người lạ. Xác minh qua kênh chính thức của trường. Không mở liên kết đáng ngờ. Khi cần hỏi giáo viên.",
+            "selfAssessment": [
+              "わけではない",
+              "xác minh",
+              "an toàn"
+            ],
+            "cue": "わけではない; xác minh; an toàn",
+            "fields": [
+              "日本語"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
