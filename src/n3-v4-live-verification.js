@@ -20,3 +20,13 @@ export async function progressFingerprint(adventure) {
 export async function liveReport(ctx) {
  return {schema:1,mode:'hosted-sync-preview',at:new Date().toISOString(),curriculum:curriculumReport(ctx.byId),sync:{...await progressFingerprint(ctx.data.adventure),lastSuccess:localStorage.getItem('kitsune-sync-preview-last-success'),status:document.querySelector('[data-sync-status]')?.textContent??null},liveSyncVerified:false}
 }
+
+export async function exportLiveReport(ctx) {
+ const report=await liveReport(ctx)
+ const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
+ const a=document.createElement('a')
+ a.href=url
+ a.download='v4-live-report.json'
+ a.click()
+ setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
