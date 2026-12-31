@@ -1,6 +1,4 @@
 // Explicit, local, READ-ONLY audit; only counts and opaque item IDs leave the renderer.
-import { detail } from './views.js'
-import { attachVocabularyDetail } from './vocabulary-detail-view.js'
 const safe = id => typeof id === 'string' && /^[vg]-[a-z0-9-]{1,100}$/i.test(id)
 const nonblank = node => Boolean(node?.textContent?.trim())
 const paired = (root, selector) => [...root.querySelectorAll(selector)].some(row =>
@@ -31,6 +29,8 @@ export function inventoryN1Vocabulary(ctx) {
 }
 
 export async function effectiveN1Audit(ctx) {
+  const { detail } = await import('./views.js')
+  const { attachVocabularyDetail } = await import('./vocabulary-detail-view.js')
   const pack = ctx.data.packs['tettei-new-n1']
   if (ctx.level !== 'N1' || !pack) throw new Error('Open unlocked N1 first')
   const vocabulary = ctx.items.filter(i=>i.kind==='vocabulary'&&!i.replacedBy)
