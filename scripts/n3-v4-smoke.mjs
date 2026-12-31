@@ -86,9 +86,14 @@ try {
    root.querySelector('[data-v4-complete]').click();await wait()
    if(data.adventure.activities[recordKey].completed)throw Error('premature completion')
    root.querySelector('[data-v4-writing]').requestSubmit()
-   root.querySelector('[data-v4-check]').click()
+   root.querySelector('[data-v4-check]').click();await wait()
+   reject=true
    root.querySelector('[data-v4-complete]').click();await wait()
-   if(!data.adventure.activities[recordKey].completed)throw Error('completion not saved')
+   if(data.adventure.activities[recordKey].completed)throw Error('failed completion persisted')
+   if(!root.querySelector('[data-v4-status]').textContent.includes('Lưu thất bại'))throw Error('completion failure not reported')
+   remount()
+   root.querySelector('[data-v4-complete]').click();await wait()
+   if(!data.adventure.activities[recordKey].completed)throw Error('completion retry not saved')
    let completed=0
    const {lunarPrediction}=await import('/src/n3-adventure-state.js')
    for(const itemId of [...v4Items.keys(),...Array.from({length:v4Targets.size},(_,i)=>'target-'+i)]){
