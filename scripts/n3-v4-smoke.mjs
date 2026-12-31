@@ -58,7 +58,38 @@ try {
    if(!validAdventure(backup))throw Error('backup validation')
    const merged=combineAdventure(backup,structuredClone(data.adventure))
    if(!validAdventure(merged)||!merged.episodes['school-1'].completed||merged.activities[v4RecordId('target-0')].draft[0]!==draft.value)throw Error('merge')
-   return {routes,images}
+   // Inject a rejected save and a delayed write across remounts.
+   const {v4View,mountV4}=await import('/src/n3-adventure-v4-view.js')
+   const id='target-1', recordKey=v4RecordId(id)
+   let reject=true, release, started=false
+   const controlledSave=async(kind,key,r)=>{
+    if(reject){reject=false;throw Error('injected storage failure')}
+    if(!started){started=true;await new Promise(resolve=>{release=resolve})}
+    await save(kind,key,r)
+   }
+   const remount=()=>{root.innerHTML=v4View(ctx,id);mountV4(root,ctx,id,{save:controlledSave})}
+   const fill=text=>{const field=root.querySelector('[data-v4-draft]');field.value=text;field.dispatchEvent(new Event('input',{bubbles:true}))}
+   remount();fill('first');await wait()
+   if(!root.querySelector('[data-v4-status]').textContent.includes('Lưu thất bại'))throw Error('save failure not reported')
+   remount()
+   if(root.querySelector('[data-v4-draft]').value!=='first')throw Error('failed draft lost')
+   fill('second');await wait()
+   if(!release)throw Error('delayed write not started')
+   remount();fill('third');release();await wait()
+   if(data.adventure.activities[recordKey].draft[0]!=='third')throw Error('concurrent write lost')
+   // Complete recognition and writing through actual UI controls.
+   const expected=[...v4Targets.values()][1].recognition.expected
+   const form=root.querySelector('[data-n3-task]')
+   const choice=form.querySelector('input[type=radio][value="'+expected+'"]')
+   if(!choice)throw Error('recognition control missing')
+   choice.click();form.requestSubmit()
+   root.querySelector('[data-v4-complete]').click();await wait()
+   if(data.adventure.activities[recordKey].completed)throw Error('premature completion')
+   root.querySelector('[data-v4-writing]').requestSubmit()
+   root.querySelector('[data-v4-check]').click()
+   root.querySelector('[data-v4-complete]').click();await wait()
+   if(!data.adventure.activities[recordKey].completed)throw Error('completion not saved')
+   return {routes,images,saveFailure:true,concurrentWrites:true,completion:true}
   })
   assert.equal(result.routes,80);assert.ok(result.images>=34)
   console.log('V4 PASS',width,result)
