@@ -1,4 +1,4 @@
-// Original academic review of 32 Revision 3 equivalents.
+// Semantic overlays for 87 legacy and 32 Revision 3 pairs.
 // The source catalogue and learner cards remain unchanged.
 const rows = [
   ["支援","hỗ trợ","support","Hỗ trợ người hoặc tổ chức, thường bằng nguồn lực.",["被災者を支援する","Hỗ trợ người gặp thiên tai"],["就職支援","Hỗ trợ tìm việc"],["会社は若者の就職を支援している。","Công ty hỗ trợ thanh niên tìm việc."]],
@@ -36,7 +36,7 @@ const rows = [
   ["露呈","bộc lộ, phơi bày","expose","Thường dùng cho khuyết điểm hoặc vấn đề bị lộ.",["欠点を露呈する","Bộc lộ khuyết điểm"],["矛盾が露呈する","Mâu thuẫn bị phơi bày"],["今回の事故で管理体制の欠陥が露呈した。","Sự cố lần này phơi bày khiếm khuyết quản lý."]],
   ["ケア","chăm sóc","care","Dùng trong y tế, dịch vụ và chăm sóc tinh thần.",["心のケア","Chăm sóc tinh thần"],["肌をケアする","Chăm sóc da"],["職場では社員の心のケアも重要だ。","Chăm sóc tinh thần nhân viên cũng quan trọng tại nơi làm việc."]],
   ["キャッチ","bắt, nắm bắt","catch","Dùng cho bóng, tín hiệu hoặc thông tin.",["情報をキャッチする","Nắm bắt thông tin"],["ボールをキャッチする","Bắt bóng"],["市場の変化を早くキャッチしたい。","Tôi muốn nhanh chóng nắm bắt thay đổi thị trường."]],
-  ["ダウン","giảm, suy sụp, ngừng hoạt động","down / fail","Cũng là lông tơ trong ダウンジャケット; nghĩa đó không dùng ダウンする.",["売上がダウンする","Doanh thu giảm"],["システムダウン","Hệ thống ngừng hoạt động"],["アクセスが集中し、サーバーがダウンした。","Lượng truy cập tập trung khiến máy chủ ngừng hoạt động."]],
+  ["ダウン","giảm, suy sụp, ngừng hoạt động; lông tơ","down / fail / down feathers","Cũng là lông tơ trong ダウンジャケット; nghĩa đó không dùng ダウンする.",["売上がダウンする","Doanh thu giảm"],["システムダウン","Hệ thống ngừng hoạt động"],["アクセスが集中し、サーバーがダウンした。","Lượng truy cập tập trung khiến máy chủ ngừng hoạt động."]],
   ["パンク","thủng lốp, quá tải; nhạc punk","puncture / overload / punk","パンクする dùng cho lốp hoặc quá tải; thể loại nhạc là nghĩa danh từ riêng.",["タイヤがパンクする","Lốp bị thủng"],["頭がパンクする","Đầu óc quá tải"],["通勤途中で自転車のタイヤがパンクした。","Lốp xe đạp bị thủng trên đường đi làm."]],
   ["リード","dẫn dắt, dẫn trước; dây dắt","lead / leash","リードする dùng cho dẫn dắt; dây dắt là nghĩa danh từ riêng.",["チームをリードする","Dẫn dắt đội"],["試合をリードする","Dẫn trước trong trận đấu"],["経験豊富な社員がチームをリードした。","Nhân viên giàu kinh nghiệm dẫn dắt đội."]],
   ["デビュー","ra mắt","debut","Lần đầu xuất hiện công khai hoặc bước vào lĩnh vực mới.",["歌手デビュー","Ra mắt với tư cách ca sĩ"],["社会人デビュー","Bắt đầu đời đi làm"],["彼女は昨年歌手としてデビューした。","Cô ấy ra mắt với tư cách ca sĩ năm ngoái."]],
@@ -230,12 +230,11 @@ export function enrichReviewedSuru(noun, verb) {
     for(const x of right??[]) if(!seen.has(key(x))){result.push(x);seen.add(key(x))}
     return result
   }
-  const phrase=x=>typeof x==='string'?x:Array.isArray(x)?x[0]:x?.jp
   return {...noun,vi:content.vi,en:noun.en||content.en,
-    note:noun.note?.includes(content.note)?noun.note:[noun.note,content.note].filter(Boolean).join('\n'),
+    note:[...new Set([noun.note,verb.note,content.note].filter(Boolean))].join('\n'),
     sources:merge(noun.sources,verb.sources,JSON.stringify),
     domains:[...new Set([...(noun.domains??[]),...(verb.domains??[])])],
-    examples:merge(noun.examples,content.examples,phrase),
-    collocations:merge(noun.collocations,content.collocations,phrase),
+    examples:merge(merge(noun.examples,verb.examples,JSON.stringify),content.examples,JSON.stringify),
+    collocations:merge(merge(noun.collocations,verb.collocations,JSON.stringify),content.collocations,JSON.stringify),
   }
 }
