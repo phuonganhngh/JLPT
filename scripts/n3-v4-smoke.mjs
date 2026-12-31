@@ -7,7 +7,7 @@ try {
   await page.goto('http://localhost:3000/')
   const result=await page.evaluate(async()=>{
    const {adventureView,mountAdventure}=await import('/src/n3-adventure-view.js')
-   const {v4Items,v4Targets,v4RecordId}=await import('/src/n3-adventure-v4.js')
+   const {v4Items,v4Targets,v4RecordId,adaptV4,targetPractice}=await import('/src/n3-adventure-v4.js')
    const {freshAdventureRecord,validAdventure,combineAdventure}=await import('/src/n3-adventure-state.js')
    const root=document.createElement('main');document.body.replaceChildren(root)
    const data={adventure:{version:1,episodes:{},activities:{}}}
@@ -89,9 +89,37 @@ try {
    root.querySelector('[data-v4-check]').click()
    root.querySelector('[data-v4-complete]').click();await wait()
    if(!data.adventure.activities[recordKey].completed)throw Error('completion not saved')
-   return {routes,images,saveFailure:true,concurrentWrites:true,completion:true}
+   let completed=0
+   const {lunarPrediction}=await import('/src/n3-adventure-state.js')
+   for(const itemId of [...v4Items.keys(),...Array.from({length:v4Targets.size},(_,i)=>'target-'+i)]){
+    render(itemId)
+    const raw=v4Items.get(itemId)
+    const item=raw?adaptV4(raw):{tasks:[targetPractice([...v4Targets.keys()][Number(itemId.slice(7))]).recognition]}
+    const tasks=[...(item.passage?[{type:'choice',expected:item.answer}]:[]),...item.tasks]
+    for(const [i,t] of tasks.entries()){
+     const form=root.querySelector('[data-n3-task="'+i+'"]')
+     const change=(el,value)=>{el.value=String(value);el.dispatchEvent(new Event('change',{bubbles:true}))}
+     if(t.type==='branch'){change(form.elements.branch,0);change(form.elements['branch-action'],0)}
+     else if(t.type==='sort')t.expected.forEach((v,j)=>change(form.elements['class-'+j],v))
+     else if(t.type==='order'){for(const [j,v] of t.expected.entries()){const li=form.querySelector('[data-index="'+v+'"]');while([...li.parentElement.children].indexOf(li)>j)li.querySelector('[data-n3-move="-1"]').click()}}
+     else if(t.type==='lock'){for(const v of t.expected)form.querySelector('[data-n3-lock-key="'+v+'"]').click()}
+     else if(t.type==='gap')change(form.elements.gap,t.expected)
+     else if(t.type==='lunar')change(form.elements.guess,lunarPrediction(Number(form.elements.mass.value)))
+     else {for(const v of [].concat(t.expected)){const el=form.querySelector('input[name=choice][value="'+v+'"]');if(!el.checked)el.click()}}
+     form.requestSubmit()
+    }
+    for(const field of root.querySelectorAll('[data-v4-draft]')){field.value='検証用の文章です。';field.dispatchEvent(new Event('input',{bubbles:true}))}
+    root.querySelector('[data-v4-writing]').requestSubmit()
+    root.querySelector('[data-v4-check]').click()
+    root.querySelector('[data-v4-complete]').click()
+    await wait()
+    const kind=raw?.kind==='episode'?'episodes':'activities'
+    if(!data.adventure[kind][v4RecordId(itemId)]?.completed)throw Error('completion '+itemId)
+    completed++
+   }
+   return {routes,images,saveFailure:true,concurrentWrites:true,completion:true,completed}
   })
-  assert.equal(result.routes,80);assert.ok(result.images>=34)
+  assert.equal(result.routes,80);assert.equal(result.completed,80);assert.ok(result.images>=34)
   console.log('V4 PASS',width,result)
   await page.close()
  }
