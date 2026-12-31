@@ -7,12 +7,35 @@ const paired = (root, selector) => [...root.querySelectorAll(selector)].some(row
   nonblank(row.querySelector('strong[lang="ja"],span[lang="ja"]')) &&
   nonblank(row.querySelector('span[lang="vi"],p[lang="vi"],small[lang="vi"]')))
 const blank = (item) => !item || !String(item).trim() || /^[-—–]+$/.test(String(item).trim())
+
+export function inventoryN1Vocabulary(ctx) {
+  const all=ctx.items.filter(i=>i.kind==='vocabulary')
+  const active=all.filter(i=>!i.replacedBy)
+  const raw=Object.values(ctx.data.packs).filter(p=>p.level==='N1').flatMap(p=>p.items??[]).filter(i=>i.kind==='vocabulary')
+  const norm=x=>String(x??'').normalize('NFKC').trim()
+  const groups=(items,key)=> {
+    const map=new Map()
+    for(const i of items){const k=key(i);if(!k||!safe(i.id))continue;const a=map.get(k)??[];a.push(i.id);map.set(k,a)}
+    return [...map.values()].filter(a=>a.length>1)
+  }
+  const byId=new Map(all.map(i=>[i.id,i]))
+  const ids=items=>items.map(i=>i.id).filter(safe)
+  return {rawRecords:raw.length, catalogRecords:all.length, activeRecords:active.length,redirects:all.length-active.length,
+    duplicateRawIds:groups(raw,i=>i.id), duplicateSpellingReading:groups(active,i=>norm(i.jp)&&norm(i.kana)?norm(i.jp)+'|'+norm(i.kana):''),
+    homographCandidates:groups(active,i=>norm(i.jp)),homophoneCandidates:groups(active,i=>norm(i.kana)),
+    missingSpellingIds:ids(active.filter(i=>blank(i.jp))),missingReadingIds:ids(active.filter(i=>blank(i.kana))),
+    missingSourceIds:ids(active.filter(i=>!Array.isArray(i.sources)||!i.sources.length)),
+    missingStoredNoteIds:ids(active.filter(i=>blank(i.note))),untaggedIds:ids(active.filter(i=>!i.domains?.length)),
+    invalidRedirectIds:ids(all.filter(i=>i.replacedBy&&(!byId.has(i.replacedBy)||i.id===i.replacedBy||byId.get(i.replacedBy)?.replacedBy))),
+    academicReviewPendingIds:ids(active)}
+}
+
 export async function effectiveN1Audit(ctx) {
   const pack = ctx.data.packs['tettei-new-n1']
   if (ctx.level !== 'N1' || !pack) throw new Error('Open unlocked N1 first')
-  const vocabulary = ctx.items.filter(i=>i.kind==='vocabulary')
+  const vocabulary = ctx.items.filter(i=>i.kind==='vocabulary'&&!i.replacedBy)
   const grammar = ctx.items.filter(i=>i.kind==='grammar')
-  const report = {schema:'kitsune-n1-effective-audit-v1',revision:pack.contentRevision??null,
+  const report = {schema:'kitsune-n1-effective-audit-v2',revision:pack.contentRevision??null,
     inventory:{vocabulary:vocabulary.length,grammar:grammar.length},vocabulary:{},grammar:{},errors:[]}
   const record = (group,key,value,id) => {
     const m = group[key] ??= {total:0,present:0,missing:0,unknown:0,missingIds:[],unknownIds:[]}
@@ -80,6 +103,14 @@ export async function effectiveN1Audit(ctx) {
     // Yield to the browser between batches without changing its storage or study state.
     if((index+1)%50===0)await new Promise(resolve=>setTimeout(resolve,0))
   }
+  report.structural=inventoryN1Vocabulary(ctx)
+  const union=(...lists)=>[...new Set(lists.flat())]
+  const missing=k=>report.vocabulary[k]?.missingIds??[]
+  const unknown=union(...Object.values(report.vocabulary).map(x=>x.unknownIds??[]))
+  report.remediation={mustFixIds:union(missing('meaning'),report.structural.missingSpellingIds,report.structural.missingReadingIds,report.structural.invalidRedirectIds,report.structural.duplicateRawIds.flat()),
+    shouldReviewIds:union(missing('english'),missing('usage'),missing('examples'),report.structural.missingSourceIds,report.structural.duplicateSpellingReading.flat()),
+    optionalTopicReviewIds:report.structural.untaggedIds,unknownRendererIds:unknown,academicReviewPendingIds:report.structural.academicReviewPendingIds,
+    settledIds:[],classificationNote:'Structural candidates require human review; homophones and untagged words are not inherently errors. Presence is not academic correctness.'}
   report.topics={uniqueTagged:vocabulary.filter(i=>i.domains.length).length,
     assignments:vocabulary.reduce((n,i)=>n+i.domains.length,0),
     counts:Object.fromEntries([...new Set(vocabulary.flatMap(i=>i.domains))].map(n=>[n,vocabulary.filter(i=>i.domains.includes(n)).length])),
