@@ -67,3 +67,30 @@ test('legacy semantic overlays preserve independent noun senses and both IDs',()
     assert.deepEqual([...items],after)
   }
 })
+
+import { reviewedSuruContent } from '../src/n1-suru-reviewed-content.js'
+
+test('all 119 suru pairs have complete bilingual semantic overlays and preserve IDs',()=>{
+  const names=["汚染","企画","危惧","拒否","拒絶","誇張","誇示","固定","固執","作用","思考","試行","施行","志向","志望","志願","支援","謝罪","謝絶","取材","修行","修業","助言","助長","是正","是認","阻止","阻害","多発","妥協","妥結","治療","派遣","派生","避難","非難","悲願","否決","否認","疲労","披露","普及","負担","負傷","浮上","腐敗","武装","捕獲","募集","募金","麻痺","魅惑","露呈","ケア","シェア","アップ","カット","キャッチ","ダウン","パンク","ガイド","リード","デビュー","オーケー","オーダー","アピール","サポート","ディベート","マスター","キャンセル","コメント","カウント","デザイン","アクセス","ミックス","リセット","アプローチ","マッサージ","エントリー","インプット","リラックス","アドバイス","リクエスト","コントロール","ロス","ジャンプ","エラー","おどおど","ぐずぐず","のびのび","ふらふら","ぶらぶら","ぺこぺこ","ちやほや","うとうと","くよくよ","くらくら","ぞくぞく","そわそわ","わくわく","じめじめ","支持","治癒","摩擦","始末","作動","オープン","マーク","タッチ","ヒット","チェンジ","ファイル","トレード","リコール","アンケート","おろおろ","はらはら","ひやひや","セーブ"]
+  assert.equal(reviewedSuruContent.size,119)
+  assert.equal(new Set(names).size,119)
+  for(const [index,jp] of names.entries()){
+    const c=reviewedSuruContent.get(jp)
+    assert.ok(c?.vi && c.en && c.note,jp)
+    assert.equal(c.collocations.length,2,jp)
+    assert.ok(c.collocations.every(x=>x.jp && x.vi),jp)
+    assert.ok(c.examples.length && c.examples.every(x=>x.jp && x.vi),jp)
+    const [id,verbId]=n1SuruPairs[index]
+    const noun={id,kind:'vocabulary',jp,kana:jp,sources:[{source:'A'}]}
+    const verb={id:verbId,kind:'vocabulary',jp:jp+'する',kana:jp+'する',sources:[{source:'B'}]}
+    const items=new Map([[id,noun],[verbId,verb]])
+    groupEquivalentSuru(items)
+    assert.equal(items.get(id).vi,c.vi,jp)
+    assert.equal(items.get(verbId).replacedBy,id,jp)
+    assert.equal(items.size,2,jp)
+    assert.deepEqual(items.get(id).sources,[{source:'A'},{source:'B'}],jp)
+    const after=structuredClone([...items])
+    groupEquivalentSuru(items)
+    assert.deepEqual([...items],after,jp)
+  }
+})
