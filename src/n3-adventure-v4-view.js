@@ -23,7 +23,7 @@ const getItem = id => {
 const kindOf = id => v4Items.get(id)?.kind === 'episode' ? 'episodes' : 'activities'
 const recordOf = (ctx,id) => pendingV4.get(id) ?? ctx.data.adventure?.[kindOf(id)]?.[v4RecordId(id)] ?? freshAdventureRecord()
 const legacyDone = (ctx,id) => Boolean(ctx.data.adventure?.[kindOf(id)]?.[id]?.completed)
-const done = (ctx,id) => legacyDone(ctx,id) || recordOf(ctx,id).completed
+const done = (ctx,id) => legacyDone(ctx,id) || Boolean(ctx.data.adventure?.[kindOf(id)]?.[v4RecordId(id)]?.completed)
 const gate = (ctx,id) => id === 'story-sequence' && Array.from({length:7},(_,i)=>'school-'+(i+1)).some(x=>!done(ctx,x))
 const tasksOf = item => [...(item.passage ? [{type:'choice',prompt:item.question,options:item.options,expected:item.answer,hint:item.hint,feedback:item.understandingFeedback}] : []), ...item.tasks]
 export function v4View(ctx,id) {
@@ -61,8 +61,8 @@ export function mountV4(root,ctx,id,{save}) {
   const persist=patch=>{
     r={...r,...patch,updatedAt:new Date().toISOString()}
     const snapshot=r
-    pendingV4.set(id,snapshot)
-    queue=(saveQueues.get(id) ?? Promise.resolve()).catch(()=>{}).then(()=>save(kindOf(id),v4RecordId(id),snapshot)).then(()=>{if(pendingV4.get(id)===snapshot)pendingV4.delete(id);return true},()=>{status.textContent='Lưu thất bại; hãy thử lại.';return false})
+    pendingV4.set(id,patch.completed ? {...snapshot,completed:false,completion:undefined} : snapshot)
+    queue=(saveQueues.get(id) ?? Promise.resolve()).catch(()=>{}).then(async()=>{const result=await save(kindOf(id),v4RecordId(id),snapshot);if(result===false)throw Error('save rejected')}).then(()=>{if(pendingV4.get(id)?.updatedAt===snapshot.updatedAt)pendingV4.delete(id);return true},()=>{if(patch.completed){r={...r,completed:false,completion:undefined};if(pendingV4.get(id)?.updatedAt===snapshot.updatedAt)pendingV4.set(id,r)}status.textContent='Lưu thất bại; hãy thử lại.';return false})
     saveQueues.set(id,queue)
     return queue
   }
