@@ -993,10 +993,8 @@ if (syncPreview && ['localhost','127.0.0.1'].includes(location.hostname) && new 
  button.addEventListener('click',async()=>{
   try {
    if(!data || level!=='N3' || !data.packs[hostedN3Id])throw Error('Open unlocked N3 first')
-   const {liveReport}=await import('./n3-v4-live-verification.js')
-   const report=await liveReport(context())
-   const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
-   const a=document.createElement('a');a.href=url;a.download='v4-live-report.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+   const {exportLiveReport}=await import('./n3-v4-live-verification.js')
+   await exportLiveReport(context())
   }catch(error){alert(error.message)}
  })
 }
