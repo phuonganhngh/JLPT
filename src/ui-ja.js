@@ -79,6 +79,11 @@ export const unitTitlesJa = {
   'marketing-response': '顧客の反応から考える宣伝チャネル',
   'hr-transfer': '異動と人材育成',
   'local-travel': '週末の行楽と地域ならではの魅力',
+  'digital-campaign-analysis': 'デジタル広告の効果分析',
+  'labor-contract-review': '雇用契約と労働法の確認',
+  'social-insurance-guidance': '社会保険の条件と給付',
+  'tax-document-review': '税務申告と帳簿の確認',
+  'mental-health-workplace': '職場のメンタルヘルス',
 }
 export const domainsJa = {
   'Kinh doanh': 'ビジネス', Marketing: 'マーケティング', 'Digital marketing': 'デジタルマーケティング',
@@ -123,3 +128,4 @@ export const petJa = {
   review: '復習お疲れさま！', unit: 'ユニット完了、おめでとう！',
   level: 'レベルアップ！', reward: 'すてきなごほうびだね！',
 }
+

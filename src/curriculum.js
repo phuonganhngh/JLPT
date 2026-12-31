@@ -1,5 +1,10 @@
 import { additionalLessons, lessonGlosses } from './lesson-data.js'
 import { groupEquivalentSuru } from './suru-equivalents.js'
+import { enrichN1Grammar } from './n1-grammar-content.js'
+import { enrichN1ContextGrammar } from './n1-grammar-context.js'
+import { additionalN1Domains } from './n1-domain-terms.js'
+import { enrichN1TopicVocabulary } from './n1-topic-lessons.js'
+import { reviewedN1Domains, enrichReviewedN1Vocabulary } from './n1-reviewed-vocabulary.js'
 
 export const domainMap = [
   ['Kinh doanh', '収益 経費 経営 業績 削減 規模 簿記 主導 契約 黒字 赤字 部署'],
@@ -78,10 +83,11 @@ export function catalogs(data, level) {
   const items = new Map()
   for (const pack of Object.values(data.packs).filter(value => value.level === level)) {
     for (const item of pack.items) {
-      items.set(item.id, {
+      const entry = {
         ...item, en: item.en || english[item.jp] || '',
-        domains: domainMap.filter(([, words]) => words.has(item.jp)).map(([name]) => name),
-      })
+        domains: [...new Set([...domainMap.filter(([, words]) => words.has(item.jp)).map(([name]) => name), ...(level === 'N1' ? [...additionalN1Domains(item), ...reviewedN1Domains(item)] : [])])],
+      }
+      items.set(item.id, level === 'N1' ? enrichReviewedN1Vocabulary(enrichN1TopicVocabulary(enrichN1ContextGrammar(enrichN1Grammar(entry)))) : entry)
     }
   }
   if (level === 'N1') groupEquivalentSuru(items)
@@ -118,4 +124,7 @@ export const grammarDetectionRules = {
   'N と相まって': /(?:と|が)相まって/gu,
   'N はおろか': /はおろか/gu,
   '〜べからず': /べからず/gu,
+  '〜てからでは': /てからでは/gu,
 }
+
+

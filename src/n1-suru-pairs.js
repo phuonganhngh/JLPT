@@ -87,4 +87,36 @@ export const n1SuruPairs = [
   ['v-n1pdf-660ff58cd0902b63da9e', 'v-n1pdf-63c21bf11eb1a08cc52e'], // ロス
   ['v-n1pdf-aeb7a40fb4494d71f9ed', 'v-n1pdf-46467cac034bbd8700b9'], // ジャンプ
   ['v-n1pdf-c6dd4366d1d75ebaf811', 'v-n1pdf-274ade14b735f3ef0b4a'], // エラー
+  ['v-n1pdf-96de1cd8bf0d9fbc9f91', 'v-n1pdf-16b4f845cbc184323ee0'], // おどおど — Revision 3 semantic review
+  ['v-n1pdf-6ab50ccbfc791354331e', 'v-n1pdf-469449f410424d22189c'], // ぐずぐず — Revision 3 semantic review
+  ['v-n1pdf-870d685d0788da1c1ae4', 'v-n1pdf-7bd0c77f0dc9ff639523'], // のびのび — Revision 3 semantic review
+  ['v-n1pdf-812241b4514320bab6ec', 'v-n1pdf-4b7d91a843db4fdae7ce'], // ふらふら — Revision 3 semantic review
+  ['v-n1pdf-70579f1ef1202343d820', 'v-n1pdf-3315d6a2972cf69deea5'], // ぶらぶら — Revision 3 semantic review
+  ['v-n1pdf-7e6eaf828fe97e0698b5', 'v-n1pdf-62516702ab6204f24938'], // ぺこぺこ — Revision 3 semantic review
+  ['v-n1pdf-385bcd5c00950701c7ff', 'v-n1pdf-7139ed38e94021dc5ceb'], // ちやほや — Revision 3 semantic review
+  ['v-n1pdf-b24efac1b3550b6519fe', 'v-n1pdf-238ea6db0aacedc48907'], // うとうと — Revision 3 semantic review
+  ['v-n1pdf-e07d40d4d04dab9c7759', 'v-n1pdf-a8110343fed832af261c'], // くよくよ — Revision 3 semantic review
+  ['v-n1pdf-3ccdd7565dd3f6692ae5', 'v-n1pdf-f7d08db4c6b8821ee198'], // くらくら — Revision 3 semantic review
+  ['v-n1pdf-6c7a206e6940b84932df', 'v-n1pdf-0a414b840c1b678ec47c'], // ぞくぞく — Revision 3 semantic review
+  ['v-n1pdf-f7c70b666bbd312df7fb', 'v-n1pdf-21f98527ef575ae44f92'], // そわそわ — Revision 3 semantic review
+  ['v-n1pdf-bda0774ce31af027f3dd', 'v-n1pdf-50c395ffb459c3e872e9'], // わくわく — Revision 3 semantic review
+  ['v-n1pdf-b2356ee1f30e7836f908', 'v-n1pdf-6437fafe34249cbedab4'], // じめじめ — Revision 3 semantic review
+  ['v-b9983d59699621752738', 'v-n1pdf-b211de7a23a80de8a7f2'], // 支持 — Revision 3 sense review
+  ['v-3f11b38b0514224f0604', 'v-n1pdf-57ae852694ea19fb5539'], // 治癒 — Revision 3 sense review
+  ['v-dd986874ca5defe64009', 'v-n1pdf-aae24e6040d6592f1300'], // 摩擦 — Revision 3 sense review
+  ['v-4e8526a1c57e016c39d1', 'v-n1pdf-16a45d5328b4725012c8'], // 始末 — Revision 3 sense review
+  ['v-b8d55b12cfe0fc2a6a1b', 'v-n1pdf-774d15156dcd142e2ccf'], // 作動 — Revision 3 sense review
+  ['v-n1pdf-e3231efe79e20b16fa7d', 'v-n1pdf-97b9235e791cb7b22b40'], // オープン — Revision 3 sense review
+  ['v-n1pdf-2ce5b42aad1293560ad7', 'v-n1pdf-4a3547cdde54263c6e0d'], // マーク — Revision 3 sense review
+  ['v-n1pdf-888cae4a6f942a5b9bf0', 'v-n1pdf-e6fe6c79b1dce8c83c20'], // タッチ — Revision 3 sense review
+  ['v-n1pdf-f4446e99de023d827bcb', 'v-n1pdf-03e42faa80147a8f498e'], // ヒット — Revision 3 sense review
+  ['v-n1pdf-8061b826af213daf05ed', 'v-n1pdf-d49625527eaf1f495253'], // チェンジ — Revision 3 sense review
+  ['v-n1pdf-b56a21dd666aea382ea7', 'v-n1pdf-b060d1240bb0de14d9b9'], // ファイル — Revision 3 sense review
+  ['v-n1pdf-ee10c73c4e3ad407b3fb', 'v-n1pdf-5751462349d91175d773'], // トレード — Revision 3 sense review
+  ['v-n1pdf-5a98534e903492465bee', 'v-n1pdf-4585a59aa8c98d3a86ca'], // リコール — Revision 3 sense review
+  ['v-n1pdf-5d01c603462a4fc20ef3', 'v-n1pdf-c1ed429e99572de713b8'], // アンケート — Revision 3 sense review
+  ['v-n1pdf-9bfc43a8f252df0e0c8f', 'v-n1pdf-c213b48e2e1fbd360685'], // おろおろ — Revision 3 sense review
+  ['v-n1pdf-23ec2901ecd5f14e0120', 'v-n1pdf-20a78a9788cb839524e2'], // はらはら — Revision 3 sense review
+  ['v-n1pdf-5aef37814a40994ff44b', 'v-n1pdf-acb9eb249e9d89caeb08'], // ひやひや — Revision 3 sense review
+  ['v-n1pdf-ffa921a07bbbdbdc9d09', 'v-n1pdf-56a23303d563c688c463'], // セーブ — Revision 3 sense review
 ]

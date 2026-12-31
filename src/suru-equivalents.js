@@ -1,5 +1,6 @@
 import { cardKey, dueQueue } from './model.js'
 import { n1SuruPairs } from './n1-suru-pairs.js'
+import { enrichReviewedSuru } from './n1-suru-reviewed-content.js'
 
 export function groupEquivalentSuru(items) {
   for (const [nounId, verbId] of n1SuruPairs) {
@@ -8,7 +9,9 @@ export function groupEquivalentSuru(items) {
     if (noun?.kind !== 'vocabulary' || verb?.kind !== 'vocabulary' || noun.replacedBy || verb.replacedBy ||
       `${noun.jp}する` !== verb.jp || !noun.kana || `${noun.kana}する` !== verb.kana) continue
 
-    items.set(nounId, { ...noun, suruForm: verb.jp, suruKana: verb.kana, suruId: verb.id })
+    const combined = enrichReviewedSuru(noun, verb)
+    const sources = [...new Map([...(noun.sources ?? []), ...(verb.sources ?? [])].map(source => [JSON.stringify(source), source])).values()]
+    items.set(nounId, { ...combined, sources, suruForm: verb.jp, suruKana: verb.kana, suruId: verb.id })
     items.set(verbId, { ...verb, replacedBy: nounId, suruRedirect: true })
   }
 }
@@ -29,3 +32,4 @@ export function courseDueQueue(ctx, data = ctx.data) {
     return !noun?.suruId || preferredSuruId(data, noun.id, noun.suruId, card.dimension) === card.itemId
   })
 }
+
