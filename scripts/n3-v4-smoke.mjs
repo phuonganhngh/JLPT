@@ -153,5 +153,21 @@ try {
   assert.equal(await page.locator('[data-v4-draft]').inputValue(),'突然ベルが鳴った。')
   assert.equal((await page.locator('[data-v4-sample]').textContent()).trim(),'')
   console.log('V4 PASS actual browser reload: reveal, retry without credit, draft, stage, sample visibility')
+  const downloadPromise=page.waitForEvent('download')
+  await page.evaluate(async()=>{
+   const {exportLiveReport}=await import('/src/n3-v4-live-verification.js')
+   await exportLiveReport({byId:new Map(),data:{adventure:{},token:'test-secret'}})
+  })
+  const download=await downloadPromise
+  assert.equal(download.suggestedFilename(),'v4-live-report.json')
+  const {readFile}=await import('node:fs/promises')
+  const json=await readFile(await download.path(),'utf8')
+  const report=JSON.parse(json)
+  assert.equal(report.curriculum.total,36)
+  assert.equal(report.curriculum.passed,0)
+  assert.equal(report.liveSyncVerified,false)
+  assert.ok(!json.includes('test-secret'))
+  console.log('V4 PASS browser report JSON download and redaction (fixture)')
+
  }finally{await page.close()}
 }finally{await browser.close()}
