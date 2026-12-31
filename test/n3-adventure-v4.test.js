@@ -45,3 +45,15 @@ test('V4 stable task IDs preserve positional records and validate backups',()=>{
   assert.ok(validAdventure(storeAdventureRecord(undefined,raw.kind==='episode'?'episodes':'activities',v4RecordId(raw.id),migrated)))
  }
 })
+
+test('V4 sync respects reveal removal alongside independent remote stage change',async()=>{
+ const {mergeProgress}=await import('../src/sync-merge.js')
+ const id=v4RecordId('target-0'), key='v405-r-1'
+ const record={...freshAdventureRecord(),revealed:[key]}
+ const wrap=r=>({adventure:{version:1,episodes:{},activities:{[id]:r}}})
+ const base=wrap(record), local=wrap({...record,revealed:[]}), remote=wrap({...record,stage:2})
+ const result=mergeProgress(local,remote,base).adventure
+ assert.deepEqual(result.activities[id].revealed,[])
+ assert.equal(result.activities[id].stage,2)
+ assert.ok(validAdventure(result))
+})
