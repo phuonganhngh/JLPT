@@ -1,5 +1,6 @@
 import { additionalLessons, lessonGlosses } from './lesson-data.js'
 import { groupEquivalentSuru } from './suru-equivalents.js'
+import { enrichN1Grammar } from './n1-grammar-content.js'
 
 export const domainMap = [
   ['Kinh doanh', '収益 経費 経営 業績 削減 規模 簿記 主導 契約 黒字 赤字 部署'],
@@ -78,10 +79,11 @@ export function catalogs(data, level) {
   const items = new Map()
   for (const pack of Object.values(data.packs).filter(value => value.level === level)) {
     for (const item of pack.items) {
-      items.set(item.id, {
+      const entry = {
         ...item, en: item.en || english[item.jp] || '',
         domains: domainMap.filter(([, words]) => words.has(item.jp)).map(([name]) => name),
-      })
+      }
+      items.set(item.id, level === 'N1' ? enrichN1Grammar(entry) : entry)
     }
   }
   if (level === 'N1') groupEquivalentSuru(items)
@@ -119,3 +121,4 @@ export const grammarDetectionRules = {
   'N はおろか': /はおろか/gu,
   '〜べからず': /べからず/gu,
 }
+
