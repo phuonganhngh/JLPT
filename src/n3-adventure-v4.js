@@ -28,3 +28,12 @@ export function targetPractice(label) {
   return { recognition: { ...t.recognition, type: 'choice', material: { ja: t.recognition.context }, hint: '文脈を確認しよう。' },
     production: { id: t.production.id, fields: ['日本語'], prompt: t.production.promptVi + ' (' + label + ')', sample: t.production.sampleJa, cue: t.production.selfAssessment.join(' ') } }
 }
+
+export function v4TaskKeys(item) {
+  return [...(item.passage ? [item.id+'-reading'] : []), ...item.tasks.map(t=>t.id)]
+}
+export function normalizeV4Record(record, keys) {
+  const key = k => /^\d+$/.test(String(k)) ? keys[Number(k)] : k
+  const convert = values => Object.fromEntries(Object.entries(values ?? {}).filter(([k])=>keys.includes(key(k))).map(([k,v])=>[key(k),v]))
+  return {...record,answers:convert(record.answers),attempts:convert(record.attempts),revealed:[...new Set((record.revealed??[]).map(key).filter(k=>keys.includes(k)))]}
+}
