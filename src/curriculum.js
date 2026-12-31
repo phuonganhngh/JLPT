@@ -1,6 +1,7 @@
 import { additionalLessons, lessonGlosses } from './lesson-data.js'
 import { groupEquivalentSuru } from './suru-equivalents.js'
 import { enrichN1Grammar } from './n1-grammar-content.js'
+import { enrichN1ContextGrammar } from './n1-grammar-context.js'
 import { additionalN1Domains } from './n1-domain-terms.js'
 import { enrichN1TopicVocabulary } from './n1-topic-lessons.js'
 import { reviewedN1Domains, enrichReviewedN1Vocabulary } from './n1-reviewed-vocabulary.js'
@@ -86,7 +87,7 @@ export function catalogs(data, level) {
         ...item, en: item.en || english[item.jp] || '',
         domains: [...new Set([...domainMap.filter(([, words]) => words.has(item.jp)).map(([name]) => name), ...(level === 'N1' ? [...additionalN1Domains(item), ...reviewedN1Domains(item)] : [])])],
       }
-      items.set(item.id, level === 'N1' ? enrichReviewedN1Vocabulary(enrichN1TopicVocabulary(enrichN1Grammar(entry))) : entry)
+      items.set(item.id, level === 'N1' ? enrichReviewedN1Vocabulary(enrichN1TopicVocabulary(enrichN1ContextGrammar(enrichN1Grammar(entry)))) : entry)
     }
   }
   if (level === 'N1') groupEquivalentSuru(items)

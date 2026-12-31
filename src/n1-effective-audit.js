@@ -22,7 +22,7 @@ export async function effectiveN1Audit(ctx) {
     else {m.missing++;if(safe(id))m.missingIds.push(id)}
   }
   const vkeys=['english','meaning','meaningSupport','usage','examples','related','practice','production']
-  const gkeys=['meaning','english','noteOrMemory','bilingualExample','memory','practice']
+  const gkeys=['meaning','english','noteOrMemory','bilingualExample','memory','practice','contextPractice']
   const inspected = [...vocabulary,...grammar]
   for (let index=0;index<inspected.length;index++){
     const item=inspected[index], isV=item.kind==='vocabulary'
@@ -70,6 +70,7 @@ export async function effectiveN1Audit(ctx) {
         result.bilingualExample=paired(dialog,'.example,[data-family-node]:not([hidden]) .gf-usage dd')
         result.memory=Boolean(dialog.querySelector('.grammar-memory'))
         result.practice=Boolean(dialog.querySelector('.grammar-mini-choices button,form[data-form="grammar-memory"]'))
+        result.contextPractice=Boolean(dialog.querySelector('[data-n1-context-practice] details summary'))
       }
     } catch { if(safe(item.id))report.errors.push({id:item.id,step}) }
     const group=isV?report.vocabulary:report.grammar

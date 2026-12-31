@@ -438,10 +438,724 @@ const domains = {
     [
       "Khách sạn và du lịch"
     ]
+  ],
+  "v-01a3abdf222b51561b0b": [
+    "不況",
+    "ふきょう",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-3e483631bee4ebd7b522": [
+    "検討",
+    "けんとう",
+    [
+      "Kinh doanh",
+      "Nhân sự"
+    ]
+  ],
+  "v-2da4f489c9f536bcfd2b": [
+    "損失",
+    "そんしつ",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-0c92d6795ee598dad253": [
+    "賃貸",
+    "ちんたい",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-98c4c6e68bd9348b3b50": [
+    "提案",
+    "ていあん",
+    [
+      "Kinh doanh",
+      "Marketing"
+    ]
+  ],
+  "v-814416666e4be7d6eee4": [
+    "採算",
+    "さいさん",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-29ef48abd83150c9d23d": [
+    "交渉",
+    "こうしょう",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-8e036efef767ecae3138": [
+    "効率",
+    "こうりつ",
+    [
+      "Kinh doanh",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-d08c8bd5eb7ab98bc735": [
+    "不景気",
+    "ふけいき",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-b0eee5fcc740cde6ff8f": [
+    "責任者",
+    "せきにんしゃ",
+    [
+      "Kinh doanh",
+      "Nhân sự",
+      "Luật lao động"
+    ]
+  ],
+  "v-n1pdf-8c647a3ed3faba3bd44d": [
+    "再検討",
+    "さいけんとう",
+    [
+      "Kinh doanh",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-a6f72b424aa4fd07e8b7": [
+    "好景気",
+    "こうけいき",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-24ba061dae463285f75e": [
+    "無計画",
+    "むけいかく",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-bd06ab3eef94cf2c62eb": [
+    "推移",
+    "すいい",
+    [
+      "Kinh doanh",
+      "Marketing",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-29b12b389e0004538f07": [
+    "承認",
+    "しょうにん",
+    [
+      "Kinh doanh",
+      "Nhân sự",
+      "Luật lao động"
+    ]
+  ],
+  "v-n1pdf-d8f2327b40b7e22a76cd": [
+    "成果",
+    "せいか",
+    [
+      "Kinh doanh",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-7babaa6be3c006dbd629": [
+    "調整",
+    "ちょうせい",
+    [
+      "Kinh doanh",
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-e4cee69c9028a4ac310a": [
+    "実績",
+    "じっせき",
+    [
+      "Kinh doanh",
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-7c0b617d4f0f6823e111": [
+    "計画が滞る",
+    "けいかくがとどこおる",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-fa3379fe34141866d869": [
+    "方針が定まる",
+    "ほうしんがさだまる",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-a6f5d14d80c35b94aa13": [
+    "方針を定める",
+    "ほうしんをさだめる",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-b4123ba46f93bb2f7741": [
+    "責任を負う",
+    "せきにんをおう",
+    [
+      "Kinh doanh",
+      "Nhân sự",
+      "Luật lao động"
+    ]
+  ],
+  "v-n1pdf-f3101d0c174a9145b6a4": [
+    "責任を担う",
+    "せきにんをになう",
+    [
+      "Kinh doanh",
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-c7f8320060bc40ef5c50": [
+    "労力を費やす",
+    "ろうりょくをついやす",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-44a8832513784a812a88": [
+    "採算がとれる",
+    "さいさんがとれる",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-815081d84515ab358f1c": [
+    "成果があがる",
+    "せいかがあがる",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-d8b12b48bc953bc95841": [
+    "効率がいい",
+    "こうりつがいい",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-d764d2fc42d0d9cfb3c6": [
+    "フル稼働",
+    "フルかどう",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-n1pdf-49807d3aa327cd574ea6": [
+    "伸び悩む",
+    "のびなやむ",
+    [
+      "Kinh doanh",
+      "Marketing"
+    ]
+  ],
+  "v-n1pdf-295287364c34d3cd0d7d": [
+    "稼働",
+    "かどう",
+    [
+      "Kinh doanh"
+    ]
+  ],
+  "v-14962329d807de7e1e48": [
+    "観客",
+    "かんきゃく",
+    [
+      "Marketing",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-c99d410f124e8a495cd5": [
+    "観衆",
+    "かんしゅう",
+    [
+      "Marketing",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-a020f125631a0fee584c": [
+    "背景",
+    "はいけい",
+    [
+      "Marketing"
+    ]
+  ],
+  "v-dec2b2f26dae32d99db5": [
+    "焦点",
+    "しょうてん",
+    [
+      "Marketing"
+    ]
+  ],
+  "v-n1pdf-79931962ce8c91e029fb": [
+    "接点",
+    "せってん",
+    [
+      "Marketing",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-03125d60470162938ac3": [
+    "外観",
+    "がいかん",
+    [
+      "Marketing",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-a357393fa5040556980e": [
+    "満足",
+    "まんぞく",
+    [
+      "Marketing",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-994816a85df538d3b0ee": [
+    "不満を呈する",
+    "ふまんをていする",
+    [
+      "Marketing",
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-50b5581d6b72f6095c9b": [
+    "不満足",
+    "ふまんぞく",
+    [
+      "Marketing",
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-1d93ac45d6da34f09d23": [
+    "客観的",
+    "きゃっかんてき",
+    [
+      "Marketing",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-5d22dc3a479591fb9792": [
+    "焦点を合わせる",
+    "しょうてんをあわせる",
+    [
+      "Marketing",
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-2adba9c2aee8201b33cc": [
+    "観察",
+    "かんさつ",
+    [
+      "Marketing"
+    ]
+  ],
+  "v-n1pdf-594705784ba8994189ee": [
+    "観点",
+    "かんてん",
+    [
+      "Marketing"
+    ]
+  ],
+  "v-n1pdf-768c6a28e9acd88a7443": [
+    "通信網",
+    "つうしんもう",
+    [
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-e42a15bf5c77f44151d0": [
+    "通信が絶える",
+    "つうしんがたえる",
+    [
+      "Digital marketing"
+    ]
+  ],
+  "v-n1pdf-0416f0d294e4712b7609": [
+    "情報網",
+    "じょうほうもう",
+    [
+      "Digital marketing"
+    ]
+  ],
+  "v-fbac4ce5216c37e59d0e": [
+    "過労",
+    "かろう",
+    [
+      "Nhân sự",
+      "Luật lao động",
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-f6bb95c3b054f378ab9d": [
+    "審査",
+    "しんさ",
+    [
+      "Nhân sự",
+      "Luật lao động",
+      "Bảo hiểm xã hội",
+      "Thuế Nhật Bản"
+    ]
+  ],
+  "v-e8af1e38865af457a655": [
+    "報酬",
+    "ほうしゅう",
+    [
+      "Nhân sự",
+      "Luật lao động",
+      "Bảo hiểm xã hội"
+    ]
+  ],
+  "v-5fb267bb89175654bade": [
+    "労力",
+    "ろうりょく",
+    [
+      "Nhân sự"
+    ]
+  ],
+  "v-421633694aa325dfec5a": [
+    "就労",
+    "しゅうろう",
+    [
+      "Nhân sự",
+      "Luật lao động",
+      "Bảo hiểm xã hội"
+    ]
+  ],
+  "v-n1pdf-681a60c4989761299ed0": [
+    "責任感",
+    "せきにんかん",
+    [
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-311c703c854fff33ddf6": [
+    "先入観",
+    "せんにゅうかん",
+    [
+      "Nhân sự",
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-486d4935143404e034a0": [
+    "無責任",
+    "むせきにん",
+    [
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-1c984da134b203c447fe": [
+    "労う",
+    "ねぎらう",
+    [
+      "Nhân sự",
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-1c5381d9ae1cffc005d3": [
+    "責任をまぬがれる",
+    "せきにんをまぬがれる",
+    [
+      "Nhân sự",
+      "Luật lao động"
+    ]
+  ],
+  "v-n1pdf-5657d24275489df54b8f": [
+    "労わる",
+    "いたわる",
+    [
+      "Nhân sự",
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-c70ff82f7210c34e2b7d": [
+    "天職",
+    "てんしょく",
+    [
+      "Nhân sự"
+    ]
+  ],
+  "v-n1pdf-7b5400c2013fa5645ee9": [
+    "宿直",
+    "しゅくちょく",
+    [
+      "Nhân sự",
+      "Luật lao động",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-061cd23a85f282329356": [
+    "会社を辞める",
+    "かいしゃをやめる",
+    [
+      "Nhân sự",
+      "Luật lao động"
+    ]
+  ],
+  "v-15290ae24a081288c87e": [
+    "治療",
+    "ちりょう",
+    [
+      "Bảo hiểm xã hội"
+    ]
+  ],
+  "v-n1pdf-31a87ab3e2067c7a7933": [
+    "手当て",
+    "てあて",
+    [
+      "Bảo hiểm xã hội"
+    ]
+  ],
+  "v-n1pdf-489dcdb53e6697f5b395": [
+    "税関",
+    "ぜいかん",
+    [
+      "Thuế Nhật Bản",
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-7f7fad645995111f3066": [
+    "悲観",
+    "ひかん",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-db94d556ccad60f4c013": [
+    "楽観",
+    "らっかん",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-909c504c2459f8f0816d": [
+    "人生観",
+    "じんせいかん",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-0c15c2b150f3bd9e4dc4": [
+    "不安定",
+    "ふあんてい",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-5cb41bdba7cb81d8a049": [
+    "心労",
+    "しんろう",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-691936295fea7807e4bb": [
+    "円満",
+    "えんまん",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-a1fd3ece83795a108dab": [
+    "不満",
+    "ふまん",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-aea0eec967eafe8b6bbc": [
+    "楽観的",
+    "らくかんてき",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-233a5e4960e07e86cf64": [
+    "悲観的",
+    "ひかんてき",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-0ba636e516a52ea48e21": [
+    "寝食を忘れる",
+    "しんしょくをわすれる",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-21b1f64bf2b213455f79": [
+    "悩ます",
+    "なやます",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-e6ad61fb0b778fae0c8f": [
+    "心配して損する",
+    "しんぱいしてそんする",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-49a76f80c971e0f9ef45": [
+    "不満をぶつける",
+    "ふまんをぶつける",
+    [
+      "Sức khỏe tâm thần"
+    ]
+  ],
+  "v-n1pdf-14134ec87016d15f7694": [
+    "接待",
+    "せったい",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-d868915af162f0eb24e1": [
+    "合宿",
+    "がっしゅく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-1574f9be16b77f9009a8": [
+    "食中毒",
+    "しょくちゅうどく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-02194d73dff12ffd13b6": [
+    "巡る",
+    "めぐる",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-b22b3e67e92aa4547099": [
+    "夜景",
+    "やけい",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-5c6c7dddc4b7a6dc4626": [
+    "夜食",
+    "やしょく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-8656c8630892d8882546": [
+    "和食",
+    "わしょく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-45c190a9ff8fe6004b65": [
+    "観賞",
+    "かんしょう",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-5986e73d1882f1f93983": [
+    "満開",
+    "まんかい",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-d4f825a08aee654675d3": [
+    "外食",
+    "がいしょく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-dce16a517a620c3b1dca": [
+    "軽食",
+    "けいしょく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-b0b8d3f63b3efcb1bf82": [
+    "応接",
+    "おうせつ",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-35e00ca0e72a3a84d01d": [
+    "情景",
+    "じょうけい",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-b61dae2b6073be8dec0e": [
+    "絶景",
+    "ぜっけい",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-1f3caaadb38f44a18a70": [
+    "満喫",
+    "まんきつ",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-0c59c26126adc12d267c": [
+    "隣接",
+    "りんせつ",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-dfbaf9c014106734cd93": [
+    "主食",
+    "しゅしょく",
+    [
+      "Khách sạn và du lịch"
+    ]
+  ],
+  "v-n1pdf-2c321b303677fbee69a9": [
+    "観戦",
+    "かんせん",
+    [
+      "Khách sạn và du lịch"
+    ]
   ]
 };
 
 const corrections = {
+  'v-n1pdf-3cd8310c39edd1c52c6a': ["密接", "みっせつ", "mật thiết, liên hệ chặt chẽ", "closely connected", "ナ形容詞", "密接な関係／密接に関係する; không mang nghĩa giỏi, nhuần nhuyễn.", ["密接な関係", "Mối quan hệ mật thiết."], ["密接に関わる", "Liên quan chặt chẽ."], ["職場環境と従業員の定着率は密接に関係している。", "Môi trường làm việc và tỷ lệ giữ chân nhân viên có liên hệ chặt chẽ."]],
+  'v-n1pdf-507935d47bea0fbe82fe': ["宿す", "やどす", "mang trong mình; chứa đựng; mang thai", "harbor / carry", "五段動詞", "命を宿す là mang sự sống; 光を宿す là ánh lên, chứa đựng ánh sáng; không phải nghĩa cho thuê phòng thông thường.", ["命を宿す", "Mang trong mình sự sống."], ["瞳に光を宿す", "Ánh mắt ánh lên niềm sáng."], ["彼女の瞳は希望の光を宿しているようだった。", "Đôi mắt cô ấy dường như chứa đựng ánh sáng hy vọng."]],
+  'v-n1pdf-b5d148384ee6c94fd54c': ["パンチを食らう", "パンチをくらう", "bị đấm, nhận một cú đấm; chịu đòn (nghĩa bóng)", "take a punch / suffer a blow", "連語", "食らう ở đây là hứng chịu; パンチで穴を開ける mới là dùng dụng cụ bấm lỗ.", ["強烈なパンチを食らう", "Nhận một cú đấm mạnh."], ["思わぬパンチを食らう", "Chịu một đòn bất ngờ."], ["試合の序盤で強烈なパンチを食らった。", "Ngay đầu trận, anh ấy đã nhận một cú đấm mạnh."]],
+  'v-n1pdf-2c321b303677fbee69a9': ["観戦", "かんせん", "xem, theo dõi trận thi đấu", "watch a sporting match", "名詞・サ変動詞", "観戦する là xem trận thi đấu thể thao, không phải quan sát chiến trường thông thường.", ["試合を観戦する", "Xem trận đấu."], ["観戦チケット", "Vé xem trận đấu."], ["宿泊客向けに地元の試合を観戦するツアーを企画した。", "Chúng tôi lên kế hoạch tour xem trận đấu địa phương cho khách lưu trú."]],
+  'v-n1pdf-dfbaf9c014106734cd93': ["主食", "しゅしょく", "lương thực chủ yếu, món ăn chính cung cấp tinh bột", "staple food", "名詞", "Chỉ loại thực phẩm cơ bản như cơm, bánh mì, mì; không phải cả bữa chính (食事).", ["米を主食とする", "Lấy gạo làm lương thực chủ yếu."], ["主食を選ぶ", "Chọn món tinh bột chính."], ["朝食では主食を米とパンから選べる。", "Trong bữa sáng, khách có thể chọn cơm hoặc bánh mì làm món chính."]],
+  'v-n1pdf-5c6c7dddc4b7a6dc4626': ["夜食", "やしょく", "bữa ăn khuya", "late-night snack / meal", "名詞", "夕食 là bữa tối; 夜食 là thức ăn hoặc bữa ăn thêm vào đêm muộn.", ["夜食を取る", "Ăn khuya."], ["軽い夜食", "Bữa khuya nhẹ."], ["当館では夜食として軽食をご用意している。", "Cơ sở chúng tôi chuẩn bị đồ ăn nhẹ cho bữa khuya."]],
+  'v-n1pdf-bd06ab3eef94cf2c62eb': ["推移", "すいい", "diễn biến, sự thay đổi theo thời gian", "trend / development over time", "名詞・サ変動詞", "Thường dùng khi theo dõi số liệu: 売上の推移, 来訪者数の推移; khác 過渡期 là giai đoạn chuyển tiếp.", ["売上の推移", "Diễn biến doanh số."], ["数値の推移を分析する", "Phân tích diễn biến số liệu."], ["予約件数の推移を踏まえて、配信の頻度を調整した。", "Dựa vào diễn biến số đặt phòng, chúng tôi đã điều chỉnh tần suất phân phối quảng cáo."]],
+  'v-n1pdf-31a87ab3e2067c7a7933': ["手当て", "てあて", "chăm sóc, xử lý vết thương; chuẩn bị; khoản phụ cấp", "treatment / provision / allowance", "名詞・サ変動詞", "手当てする thường là chăm sóc vết thương hoặc thu xếp; trợ cấp tiền thường viết 手当.", ["けがの手当てをする", "Chăm sóc vết thương."], ["資金の手当てをする", "Thu xếp nguồn vốn."], ["けが人が出た場合は、速やかに必要な手当てを行う。", "Nếu có người bị thương, nhanh chóng thực hiện việc chăm sóc cần thiết."]],
+  'v-n1pdf-1f3caaadb38f44a18a70': ["満喫", "まんきつ", "tận hưởng trọn vẹn, thưởng thức thỏa thích", "enjoy to the fullest", "名詞・サ変動詞", "満喫する thường dùng với 休暇・旅行・自然・温泉; không chỉ ăn no.", ["温泉を満喫する", "Tận hưởng suối nước nóng."], ["休暇を満喫する", "Tận hưởng kỳ nghỉ."], ["旅行者は地元ならではの料理と温泉を満喫した。", "Du khách tận hưởng trọn vẹn món ăn và suối nước nóng đặc trưng địa phương."]],
+
+  'v-n1pdf-cde134a3b87860a10961': ["オーバー", "オーバー", "áo khoác ngoài; (cách nói khác) quá mức, phóng đại", "overcoat / excessive", "名詞・ナ形容詞", "オーバー (áo khoác ngoài) là từ rút gọn của オーバーコート. Ngoài ra オーバーな表現 là cách diễn đạt phóng đại; 予算オーバー là vượt ngân sách. Giữ riêng động từ オーバーする để không đánh đồng nghĩa áo khoác.", ["オーバーを着る", "Mặc áo khoác ngoài."], ["オーバーな表現", "Cách diễn đạt phóng đại."], ["寒い日は厚手のオーバーを着て出かける。", "Vào ngày lạnh, tôi mặc áo khoác ngoài dày khi đi ra ngoài."]],
+  'v-n1pdf-9033d39ff8c7ca50efa2': ["オーバーする", "オーバーする", "vượt quá giới hạn, vượt mức", "exceed / go over", "サ変動詞", "予算・定員・制限時間などをオーバーする. Không mang nghĩa mặc áo khoác; phân biệt オーバーコート.", ["予算をオーバーする", "Vượt ngân sách."], ["制限時間をオーバーする", "Vượt thời gian giới hạn."], ["見積額が予算をオーバーしたため、計画を見直した。", "Vì số tiền dự toán vượt ngân sách nên chúng tôi đã xem lại kế hoạch."]],
+
   'v-n1pdf-039208b5eab5b395d85b': ['曲解','きょっかい','diễn giải sai lệch, bóp méo ý nghĩa','misinterpret / distort','名詞・サ変動詞','Khác với 解約 (hủy hợp đồng). 曲解 là hiểu hoặc diễn giải ý nghĩa theo cách sai lệch.',
     ['発言を曲解する','Bóp méo phát ngôn.'],['相手の意図を曲解する','Hiểu sai ý định đối phương.'],
     ['発言の一部だけを取り上げると、意図を曲解されかねない。','Nếu chỉ trích một phần phát ngôn, ý định có thể bị diễn giải sai lệch.']],

@@ -9,7 +9,9 @@ export function groupEquivalentSuru(items) {
     if (noun?.kind !== 'vocabulary' || verb?.kind !== 'vocabulary' || noun.replacedBy || verb.replacedBy ||
       `${noun.jp}する` !== verb.jp || !noun.kana || `${noun.kana}する` !== verb.kana) continue
 
-    items.set(nounId, { ...enrichReviewedSuru(noun, verb), suruForm: verb.jp, suruKana: verb.kana, suruId: verb.id })
+    const combined = enrichReviewedSuru(noun, verb)
+    const sources = [...new Map([...(noun.sources ?? []), ...(verb.sources ?? [])].map(source => [JSON.stringify(source), source])).values()]
+    items.set(nounId, { ...combined, sources, suruForm: verb.jp, suruKana: verb.kana, suruId: verb.id })
     items.set(verbId, { ...verb, replacedBy: nounId, suruRedirect: true })
   }
 }

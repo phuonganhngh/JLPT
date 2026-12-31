@@ -13,6 +13,7 @@ import { foxWorld, illustration, rewardsStrip } from './kitsune-views.js'
 import { vocabularyJourney } from './journey-view.js'
 import { usage } from './journeys.js'
 import { grammarMemory } from './grammar-memory.js'
+import { renderN1GrammarContext } from './n1-grammar-context-view.js'
 import { grammarFamilySources } from './grammar-family-data.js'
 import { grammarFamilyDetail, grammarFamilyMeaning, familyFormMatches } from './grammar-family-detail.js'
 import { vocabularyDetailDialog } from './vocabulary-detail-view.js'
@@ -364,7 +365,8 @@ export function detail(ctx, item) {
       <div class="tags">${item.domains.map(name => pill(domainsJa[name])).join('')}</div>
       <div class="review-status">${statusLabels.map(([name, value]) => label(name, value)).join('')}</div>`}
 
-  ${!family && item.examples?.length ? `<h3>${ui.sourceExamples}</h3>${item.examples.map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
+  ${ctx.level === 'N1' ? renderN1GrammarContext(item, escape) : ''}
+  ${!family && item.examples?.some(e => !item.contextExamples?.some(c => c.jp === e.jp)) ? `<h3>${ui.sourceExamples}</h3>${item.examples.filter(e => !item.contextExamples?.some(c => c.jp === e.jp)).map(example => `<p class="example"><strong lang="ja">${escape(example.jp)}</strong><span lang="vi">${escape(example.vi)}</span></p>`).join('')}` : ''}
   ${memory ? grammarMemorySection(memory, item.id, ctx.level === 'N3') : ''}
   ${contrast ? `<section><h3>使い分け <span class="pill">補足</span></h3><p lang="vi">${escape(contrast.explanation)}</p>
     ${action('item', jp(contrast.other.jp), 'secondary compact', `data-id="${escape(contrast.other.id)}"`)}</section>` : ''}
@@ -609,3 +611,4 @@ export function choiceDialog(ctx, ids) {
   return `<dialog id="item-dialog"><div class="dialog-body"><div class="dialog-top"><h2>${ui.analysisResults}</h2><form method="dialog"><button class="icon-button" aria-label="${ui.close}">×</button></form></div>
   <div class="word-grid">${ids.map(id => ctx.byId.get(id)).filter(Boolean).map(wordCard).join('')}</div></div></dialog>`
 }
+

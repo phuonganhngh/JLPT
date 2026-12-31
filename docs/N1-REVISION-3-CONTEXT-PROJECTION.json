@@ -1,0 +1,46 @@
+{
+  "revision": 3,
+  "inventory": {
+    "vocabulary": 7583,
+    "grammar": 152,
+    "redirects": 119
+  },
+  "grammar": {
+    "meaning": 152,
+    "english": 152,
+    "notes": 152,
+    "contextExamples": 152,
+    "contextExampleCount": 155,
+    "selfCheck": 152
+  },
+  "vocabulary": {
+    "meaning": 7583,
+    "english": 113,
+    "note": 611,
+    "bilingualExample": 90,
+    "bilingualCollocation": 90,
+    "allThree": 90,
+    "tagged": 474,
+    "assignments": 574,
+    "memoryMatches": 391,
+    "detailSupplements": 21
+  },
+  "topics": {
+    "units": 9,
+    "vocabularyTargets": 62,
+    "grammarTargets": 8,
+    "counts": {
+      "Kinh doanh": 119,
+      "Bảo hiểm xã hội": 27,
+      "Nhân sự": 91,
+      "Luật lao động": 62,
+      "Sức khỏe tâm thần": 76,
+      "Khách sạn và du lịch": 76,
+      "Thuế Nhật Bản": 31,
+      "Marketing": 50,
+      "Digital marketing": 42
+    }
+  },
+  "sourceDataUnchanged": true,
+  "scope": "Catalog overlay and authored self-check validation only. No renderer, academic QA or production acceptance."
+}

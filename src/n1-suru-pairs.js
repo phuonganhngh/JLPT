@@ -101,4 +101,22 @@ export const n1SuruPairs = [
   ['v-n1pdf-f7c70b666bbd312df7fb', 'v-n1pdf-21f98527ef575ae44f92'], // そわそわ — Revision 3 semantic review
   ['v-n1pdf-bda0774ce31af027f3dd', 'v-n1pdf-50c395ffb459c3e872e9'], // わくわく — Revision 3 semantic review
   ['v-n1pdf-b2356ee1f30e7836f908', 'v-n1pdf-6437fafe34249cbedab4'], // じめじめ — Revision 3 semantic review
+  ['v-b9983d59699621752738', 'v-n1pdf-b211de7a23a80de8a7f2'], // 支持 — Revision 3 sense review
+  ['v-3f11b38b0514224f0604', 'v-n1pdf-57ae852694ea19fb5539'], // 治癒 — Revision 3 sense review
+  ['v-dd986874ca5defe64009', 'v-n1pdf-aae24e6040d6592f1300'], // 摩擦 — Revision 3 sense review
+  ['v-4e8526a1c57e016c39d1', 'v-n1pdf-16a45d5328b4725012c8'], // 始末 — Revision 3 sense review
+  ['v-b8d55b12cfe0fc2a6a1b', 'v-n1pdf-774d15156dcd142e2ccf'], // 作動 — Revision 3 sense review
+  ['v-n1pdf-e3231efe79e20b16fa7d', 'v-n1pdf-97b9235e791cb7b22b40'], // オープン — Revision 3 sense review
+  ['v-n1pdf-2ce5b42aad1293560ad7', 'v-n1pdf-4a3547cdde54263c6e0d'], // マーク — Revision 3 sense review
+  ['v-n1pdf-888cae4a6f942a5b9bf0', 'v-n1pdf-e6fe6c79b1dce8c83c20'], // タッチ — Revision 3 sense review
+  ['v-n1pdf-f4446e99de023d827bcb', 'v-n1pdf-03e42faa80147a8f498e'], // ヒット — Revision 3 sense review
+  ['v-n1pdf-8061b826af213daf05ed', 'v-n1pdf-d49625527eaf1f495253'], // チェンジ — Revision 3 sense review
+  ['v-n1pdf-b56a21dd666aea382ea7', 'v-n1pdf-b060d1240bb0de14d9b9'], // ファイル — Revision 3 sense review
+  ['v-n1pdf-ee10c73c4e3ad407b3fb', 'v-n1pdf-5751462349d91175d773'], // トレード — Revision 3 sense review
+  ['v-n1pdf-5a98534e903492465bee', 'v-n1pdf-4585a59aa8c98d3a86ca'], // リコール — Revision 3 sense review
+  ['v-n1pdf-5d01c603462a4fc20ef3', 'v-n1pdf-c1ed429e99572de713b8'], // アンケート — Revision 3 sense review
+  ['v-n1pdf-9bfc43a8f252df0e0c8f', 'v-n1pdf-c213b48e2e1fbd360685'], // おろおろ — Revision 3 sense review
+  ['v-n1pdf-23ec2901ecd5f14e0120', 'v-n1pdf-20a78a9788cb839524e2'], // はらはら — Revision 3 sense review
+  ['v-n1pdf-5aef37814a40994ff44b', 'v-n1pdf-acb9eb249e9d89caeb08'], // ひやひや — Revision 3 sense review
+  ['v-n1pdf-ffa921a07bbbdbdc9d09', 'v-n1pdf-56a23303d563c688c463'], // セーブ — Revision 3 sense review
 ]

@@ -5,9 +5,9 @@ import { groupEquivalentSuru } from '../src/suru-equivalents.js'
 import { n1SuruPairs } from '../src/n1-suru-pairs.js'
 import { enrichReviewedN1Vocabulary, reviewedN1Domains } from '../src/n1-reviewed-vocabulary.js'
 
-test('101 reviewed redirects, retain both IDs and source records, no storage mutation',()=>{
-  assert.equal(n1SuruPairs.length,101)
-  assert.equal(new Set(n1SuruPairs.flat()).size,202)
+test('119 reviewed redirects, retain both IDs and source records, no storage mutation',()=>{
+  assert.equal(n1SuruPairs.length,119)
+  assert.equal(new Set(n1SuruPairs.flat()).size,238)
   const [nounId,verbId]=n1SuruPairs.find(([id])=>id==='v-n1pdf-7e6eaf828fe97e0698b5')
   const noun={id:nounId,kind:'vocabulary',jp:'ぺこぺこ',kana:'ぺこぺこ',vi:'test noun',sources:[{source:'A'}]}
   const verb={id:verbId,kind:'vocabulary',jp:'ぺこぺこする',kana:'ぺこぺこする',vi:'test verb',sources:[{source:'B'}]}
