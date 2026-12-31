@@ -39,13 +39,13 @@ try {
    reveal.click()
    await wait()
    const key=v4RecordId('target-0')
-   if(!data.adventure.activities[key].revealed?.includes(0))throw Error('reveal not persisted')
+   if(!data.adventure.activities[key].revealed?.includes('v405-r-1'))throw Error('reveal not persisted')
    data.adventure=JSON.parse(JSON.stringify(data.adventure))
    render('target-0')
    const restored=root.querySelector('[data-n3-task]')
    restored.requestSubmit()
    await wait()
-   if(Object.hasOwn(data.adventure.activities[key].answers,0))throw Error('reveal credited after remount')
+   if(Object.hasOwn(data.adventure.activities[key].answers,'v405-r-1'))throw Error('reveal credited after remount')
    render('target-0')
    root.querySelector('[data-v4-stage="3"]').click()
    const draft=root.querySelector('[data-v4-draft]');draft.value='突然ベルが鳴った。';draft.dispatchEvent(new Event('input',{bubbles:true}))
@@ -72,7 +72,7 @@ try {
    const {load}=await import('/src/storage.js')
    const {v4RecordId}=await import('/src/n3-adventure-v4.js')
    const r=(await load()).adventure?.activities[v4RecordId('target-0')]
-   return field==='reveal'?r?.revealed?.includes(0):field==='retry'?r?.revealed?.length===0&&!Object.hasOwn(r.answers,0):r?.draft?.[0]==='突然ベルが鳴った。'
+   return field==='reveal'?r?.revealed?.includes('v405-r-1'):field==='retry'?r?.revealed?.length===0&&!Object.hasOwn(r.answers,'v405-r-1'):r?.draft?.[0]==='突然ベルが鳴った。'
   },field)
   await page.locator('[data-v4-stage="1"]').click()
   await page.locator('[data-n3-reveal]').click()
