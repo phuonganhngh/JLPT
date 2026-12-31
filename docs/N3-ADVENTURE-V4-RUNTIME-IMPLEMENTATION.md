@@ -17,6 +17,6 @@ Runtime baseline accepted for technical verification, not release approval. Veri
 No Codex, merge, deployment or academic dataset changes.
 
 ## V4.07 acceptance update — 2026-12-31
-User-approved scope adjustment: Live Account Sync is optional, not a release gate. The historical handoff above is retained for traceability, not as an active checklist.
-Verified code commit d8981c4b650a71a4950b3e6c2cb6f8d419d7ab06: integration 52882774700 and browser 52882774728 passed. Stable task IDs, migration, save failure recovery, concurrent writes, 80/80 completion at both viewports, local persistence, sync compatibility fixtures and fixture report download accepted. Actual remote sync and Windows launcher execution remain unverified.
-Sole remaining mandatory gate: actual unlocked curriculum 36/36 using the authorized preview report. See N3-ADVENTURE-V4-LIVE-VERIFICATION.md and N3-ADVENTURE-V4-WINDOWS-QUICKSTART.md. No new code changes, Codex, merge or deployment authorized.
+User approved removal of the Live Verification Tool, Windows launcher, export UI, dedicated tests and manuals. No manual user testing is required. Live Account Sync is optional, not a release gate.
+Core technical evidence retained: integration 52882774700 and browser 52882774728 passed; stable task IDs, migration, save failure recovery, concurrent writes, 80/80 completion at both viewports, local persistence and sync compatibility fixtures. Actual remote sync remains unverified.
+Remaining mandatory gate: verify actual curriculum 36/36 through existing GitHub evidence and V3.1 resolver equivalence; if insufficient, request explicit approval before minimal Codex verification. No guessed IDs or decrypted curriculum export. No merge or deployment authorized.

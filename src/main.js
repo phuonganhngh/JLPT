@@ -982,19 +982,3 @@ if (new URLSearchParams(location.search).get('n3-audit') === '1') {
     await effectiveAudit(context(), Object.fromEntries(['N1','N3'].map(target => [target, catalogs(data,target)])))
   }
 }
-
-// Explicit localhost-only preview diagnostic; never enabled in production.
-if (syncPreview && ['localhost','127.0.0.1'].includes(location.hostname) && new URLSearchParams(location.search).get('v4-live') === '1') {
- const button=document.createElement('button')
- button.type='button'
- button.textContent='V4 Live Verification — Export report'
- button.style.cssText='position:fixed;bottom:12px;right:12px;z-index:9999;padding:10px'
- document.body.append(button)
- button.addEventListener('click',async()=>{
-  try {
-   if(!data || level!=='N3' || !data.packs[hostedN3Id])throw Error('Open unlocked N3 first')
-   const {exportLiveReport}=await import('./n3-v4-live-verification.js')
-   await exportLiveReport(context())
-  }catch(error){alert(error.message)}
- })
-}
