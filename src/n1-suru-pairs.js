@@ -87,4 +87,18 @@ export const n1SuruPairs = [
   ['v-n1pdf-660ff58cd0902b63da9e', 'v-n1pdf-63c21bf11eb1a08cc52e'], // ロス
   ['v-n1pdf-aeb7a40fb4494d71f9ed', 'v-n1pdf-46467cac034bbd8700b9'], // ジャンプ
   ['v-n1pdf-c6dd4366d1d75ebaf811', 'v-n1pdf-274ade14b735f3ef0b4a'], // エラー
+  ['v-n1pdf-96de1cd8bf0d9fbc9f91', 'v-n1pdf-16b4f845cbc184323ee0'], // おどおど — Revision 3 semantic review
+  ['v-n1pdf-6ab50ccbfc791354331e', 'v-n1pdf-469449f410424d22189c'], // ぐずぐず — Revision 3 semantic review
+  ['v-n1pdf-870d685d0788da1c1ae4', 'v-n1pdf-7bd0c77f0dc9ff639523'], // のびのび — Revision 3 semantic review
+  ['v-n1pdf-812241b4514320bab6ec', 'v-n1pdf-4b7d91a843db4fdae7ce'], // ふらふら — Revision 3 semantic review
+  ['v-n1pdf-70579f1ef1202343d820', 'v-n1pdf-3315d6a2972cf69deea5'], // ぶらぶら — Revision 3 semantic review
+  ['v-n1pdf-7e6eaf828fe97e0698b5', 'v-n1pdf-62516702ab6204f24938'], // ぺこぺこ — Revision 3 semantic review
+  ['v-n1pdf-385bcd5c00950701c7ff', 'v-n1pdf-7139ed38e94021dc5ceb'], // ちやほや — Revision 3 semantic review
+  ['v-n1pdf-b24efac1b3550b6519fe', 'v-n1pdf-238ea6db0aacedc48907'], // うとうと — Revision 3 semantic review
+  ['v-n1pdf-e07d40d4d04dab9c7759', 'v-n1pdf-a8110343fed832af261c'], // くよくよ — Revision 3 semantic review
+  ['v-n1pdf-3ccdd7565dd3f6692ae5', 'v-n1pdf-f7d08db4c6b8821ee198'], // くらくら — Revision 3 semantic review
+  ['v-n1pdf-6c7a206e6940b84932df', 'v-n1pdf-0a414b840c1b678ec47c'], // ぞくぞく — Revision 3 semantic review
+  ['v-n1pdf-f7c70b666bbd312df7fb', 'v-n1pdf-21f98527ef575ae44f92'], // そわそわ — Revision 3 semantic review
+  ['v-n1pdf-bda0774ce31af027f3dd', 'v-n1pdf-50c395ffb459c3e872e9'], // わくわく — Revision 3 semantic review
+  ['v-n1pdf-b2356ee1f30e7836f908', 'v-n1pdf-6437fafe34249cbedab4'], // じめじめ — Revision 3 semantic review
 ]
