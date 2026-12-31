@@ -12,8 +12,8 @@ const filingId = 'v-n1pdf-b060d1240bb0de14d9b9'
 const entries = [
   { id: nounId, kind: 'vocabulary', jp: '避難', kana: 'ひなん', vi: 'sơ tán' },
   { id: verbId, kind: 'vocabulary', jp: '避難する', kana: 'ひなんする', vi: 'lánh nạn' },
-  { id: fileId, kind: 'vocabulary', jp: 'ファイル', kana: 'ファイル', vi: 'kẹp hồ sơ' },
-  { id: filingId, kind: 'vocabulary', jp: 'ファイルする', kana: 'ファイルする', vi: 'lưu hồ sơ' },
+  { id: fileId, kind: 'vocabulary', jp: 'ファイル', kana: 'ファイル', vi: 'kẹp hồ sơ', sources: [{ source: 'noun' }], note: 'noun note', examples: [{ jp: 'ファイルを開く。', vi: 'Mở tệp.' }] },
+  { id: filingId, kind: 'vocabulary', jp: 'ファイルする', kana: 'ファイルする', vi: 'lưu hồ sơ', sources: [{ source: 'verb' }], note: 'verb note', examples: [{ jp: '書類をファイルした。', vi: 'Đã xếp tài liệu.' }], collocations: [{ jp: '書類をファイルする', vi: 'Xếp tài liệu.' }] },
 ]
 const state = () => ({ ...emptyState(), packs: { test: { level: 'N1', items: structuredClone(entries) } } })
 
@@ -21,7 +21,21 @@ test('reviewed equivalent forms share a visible entry without removing original 
   const data = state()
   const items = catalogs(data, 'N1')
   const visible = items.filter(item => !item.replacedBy)
-  assert.deepEqual(visible.map(item => item.id), [nounId, fileId, filingId])
+  assert.deepEqual(visible.map(item => item.id), [nounId, fileId])
+  const file = items.find(item => item.id === fileId)
+  const filing = items.find(item => item.id === filingId)
+  assert.equal(filing.replacedBy, fileId)
+  assert.equal(file.suruId, filingId)
+  assert.match(file.vi, /bìa hồ sơ/)
+  assert.match(file.vi, /xếp hồ sơ/)
+  assert.deepEqual(file.sources, [{ source: 'noun' }, { source: 'verb' }])
+  assert.match(file.note, /noun note/)
+  assert.match(file.note, /verb note/)
+  assert.ok(file.examples.some(x => x.jp === 'ファイルを開く。'))
+  assert.ok(file.examples.some(x => x.jp === '書類をファイルした。'))
+  assert.ok(file.collocations.some(x => x.vi === 'Xếp tài liệu.'))
+  assert.equal(filing.vi, 'lưu hồ sơ')
+  assert.equal(items.length, entries.length)
   assert.equal(visible[0].suruForm, '避難する')
   assert.equal(items.find(item => item.id === verbId).replacedBy, nounId)
   assert.deepEqual(data.packs.test.items, entries)
