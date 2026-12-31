@@ -1,6 +1,14 @@
 // Original academic review of 32 Revision 3 equivalents.
 // The source catalogue and learner cards remain unchanged.
 const rows = [
+  ["汚染","ô nhiễm","pollution / contaminate","環境や水を汚染する; 汚染される là bị ô nhiễm.",["水質汚染","Ô nhiễm nước."],["土壌を汚染する","Làm ô nhiễm đất."],["排水が河川を汚染するおそれがある。","Nước thải có nguy cơ làm ô nhiễm sông."]],
+  ["危惧","lo ngại nguy cơ","apprehension / fear","危惧する thường dùng trong văn viết về nguy cơ tương lai.",["事態の悪化を危惧する","Lo tình hình xấu đi."],["安全性への危惧","Lo ngại về an toàn."],["専門家は事態の悪化を危惧している。","Chuyên gia lo ngại tình hình xấu đi."]],
+  ["誇張","phóng đại","exaggeration","誇張する là nói quá sự thật; 強調 là nhấn mạnh.",["事実を誇張する","Phóng đại sự thật."],["誇張表現","Cách diễn đạt phóng đại."],["広告では効果を誇張してはならない。","Không được phóng đại hiệu quả trong quảng cáo."]],
+  ["誇示","phô trương","display / flaunt","誇示する là cố ý thể hiện sức mạnh hoặc thành tích.",["実力を誇示する","Phô trương thực lực."],["権力を誇示する","Phô trương quyền lực."],["彼は自分の実績を誇示した。","Anh ấy phô trương thành tích của mình."]],
+  ["固定","cố định","fix / secure","固定する dùng cho vật hoặc giá trị không thay đổi.",["器具を固定する","Cố định dụng cụ."],["固定費","Chi phí cố định."],["安全のため、器具を床に固定した。","Để đảm bảo an toàn, chúng tôi cố định dụng cụ xuống sàn."]],
+  ["固執","cố chấp, bám giữ","cling to / insist","固執する đi với に; thường mang sắc thái tiêu cực.",["旧来の方法に固執する","Cố chấp với phương pháp cũ."],["自説に固執する","Khăng khăng giữ quan điểm."],["従来の方法に固執せず、改善策を検討した。","Không cố chấp với cách cũ, chúng tôi xem xét phương án cải thiện."]],
+  ["作用","tác dụng, tác động","effect / act on","作用する thường đi với に; 作動する là máy vận hành.",["薬の作用","Tác dụng của thuốc."],["人体に作用する","Tác động lên cơ thể."],["この成分は神経に作用する。","Thành phần này tác động lên hệ thần kinh."]],
+  ["思考","tư duy, suy nghĩ","thinking / thought","思考する là suy nghĩ; 志向 là định hướng.",["論理的思考","Tư duy logic."],["思考を深める","Đào sâu suy nghĩ."],["研修では論理的思考を重視する。","Khóa đào tạo coi trọng tư duy logic."]],
   ["企画","lập kế hoạch, đề án, chương trình","plan / project","企画する là xây dựng ý tưởng và kế hoạch; 計画 nhấn mạnh kế hoạch thực hiện.",["企画を立てる","Lập đề án."],["イベントを企画する","Lên kế hoạch sự kiện."],["顧客の意見を踏まえて、新しい宿泊プランを企画した。","Dựa trên ý kiến khách hàng, chúng tôi xây dựng gói lưu trú mới."]],
   ["拒否","từ chối, không chấp nhận","refusal / refuse","Yêu cầu, đề nghị hoặc quyền truy cập có thể bị 拒否; 拒絶 thường có sắc thái bác bỏ mạnh hơn.",["要求を拒否する","Từ chối yêu cầu."],["アクセス拒否","Từ chối truy cập."],["理由を説明せずに要求を拒否すると、誤解を招きかねない。","Từ chối yêu cầu mà không giải thích có thể gây hiểu lầm."]],
   ["拒絶","bác bỏ, khước từ; phản ứng đào thải","rejection / reject","Dùng với đề nghị, quan hệ hoặc phản ứng miễn dịch; 拒絶反応 là phản ứng đào thải hoặc phản ứng bài xích.",["提案を拒絶する","Bác bỏ đề xuất."],["拒絶反応","Phản ứng đào thải."],["一方的に提案を拒絶するのではなく、まず理由を確認した。","Thay vì đơn phương bác bỏ đề xuất, trước hết chúng tôi xác nhận lý do."]],
