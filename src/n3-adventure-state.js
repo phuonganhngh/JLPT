@@ -1,7 +1,9 @@
 import { activities, episodes, series } from './n3-adventure-content.js'
 
-import { v4Items, v4Targets, v4RecordId } from './n3-adventure-v4.js'
+import { v4Items, v4Targets, v4RecordId, v4TaskKeys, adaptV4, targetPractice } from './n3-adventure-v4.js'
 
+const v4Keys = new Map([...v4Items.values()].map(x=>[v4RecordId(x.id),v4TaskKeys(adaptV4(x))]))
+for (const [i,label] of [...v4Targets.keys()].entries()) v4Keys.set(v4RecordId('target-'+i),[targetPractice(label).recognition.id])
 const revision = 1
 const episodeIds = new Set(episodes.map(item => item.id))
 const activityIds = new Set(activities.map(item => item.id))
@@ -78,14 +80,14 @@ export function validAdventure(progress) {
   const object = value => value && typeof value === 'object' && !Array.isArray(value)
   const safeAnswer = value => typeof value === 'string' && value.length <= 2000
     || Number.isFinite(value) || Array.isArray(value) && value.length <= 20 && value.every(Number.isFinite)
-  const validAnswers = answers => object(answers) && Object.entries(answers)
-    .every(([key, value]) => /^([0-9]|reading)$/.test(key) && safeAnswer(value))
+  const validAnswers = (answers,id) => object(answers) && Object.entries(answers)
+    .every(([key, value]) => (/^([0-9]|reading)$/.test(key) || v4Keys.get(id)?.includes(key)) && safeAnswer(value))
   const records = (value, ids) => object(value) && Object.entries(value).every(([id, record]) =>
     ids.has(id) && object(record) && record.revision === revision
     && Number.isInteger(record.stage) && record.stage >= 0 && record.stage < stages.length
     && typeof record.completed === 'boolean' && Number.isFinite(Date.parse(record.updatedAt))
-    && (record.revealed === undefined || Array.isArray(record.revealed) && record.revealed.length <= 10 && record.revealed.every(i => Number.isInteger(i) && i >= 0 && i < 10))
-    && validAnswers(record.answers) && (record.attempts === undefined || validAnswers(record.attempts))
+    && (record.revealed === undefined || Array.isArray(record.revealed) && record.revealed.length <= 10 && record.revealed.every(i => (Number.isInteger(i) && i >= 0 && i < 10 || v4Keys.get(id)?.includes(i))))
+    && validAnswers(record.answers,id) && (record.attempts === undefined || validAnswers(record.attempts,id))
     && Array.isArray(record.draft) && record.draft.length <= 3 && record.draft.every(v => typeof v === 'string' && v.length <= 2000)
     && (record.scroll === undefined || Number.isFinite(record.scroll) && record.scroll >= 0)
     && ['legacy', 'submitted', 'selfChecked', 'translated'].every(key => record[key] === undefined || typeof record[key] === 'boolean')
